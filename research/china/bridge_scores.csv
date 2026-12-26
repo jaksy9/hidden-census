@@ -24,8 +24,8 @@ test,units,method,wrong_place_percent,low,high,off_by_more_than_2_percent,factor
 "1393, 13 provinces",13,HYDE,36.3,21.4,46.4,54,4.03
 "1393, 13 provinces",13,spread evenly,45.5,30.3,55.6,46,5.16
 "1393, 13 provinces",13,county values of 1461,9.8,5.8,12.9,0,1.37
-"1393, south, against the county values",110,bridge,25.9,21.5,30.3,44,2.65
-"1393, south, against the county values",110,"first count, nothing changes",28.4,23.0,33.5,46,3.32
-"1393, south, against the county values",110,only 1820,34.3,29.6,38.6,55,3.61
-"1393, south, against the county values",110,HYDE,46.3,40.8,50.4,70,5.56
-"1393, south, against the county values",110,spread evenly,50.3,44.2,55.6,71,6.02
+"1393, south, against the county values",109,bridge,25.7,21.4,29.8,43,2.77
+"1393, south, against the county values",109,"first count, nothing changes",28.2,23.0,33.0,46,3.36
+"1393, south, against the county values",109,only 1820,34.4,29.7,38.8,54,3.79
+"1393, south, against the county values",109,HYDE,46.2,40.9,50.6,69,5.81
+"1393, south, against the county values",109,spread evenly,50.3,44.1,55.6,70,5.98

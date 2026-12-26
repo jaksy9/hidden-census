@@ -45,7 +45,9 @@ All scores: [results/README.md](results/README.md).
 
 **China by prefecture.** The old Chinese handbooks give a count for about 280 prefectures in 1080, 1102 and 1820, for the north in 1207 and for most of China in 1290. We read them out and checked them: [research/china](research/china/README.md). HYDE has 30 % of the people in the wrong prefecture around 1100 and 24 % around 1820. Knowing the total of every prefecture halves its error on blocks of 56 km.
 
-**Can we bridge years without a count?** Roughly. We hid the counts of 1207, 1290 and 1393 and estimated them from the years around them: 16 to 32 % of the households land in the wrong place, against 36 to 46 % for HYDE. The household groups of 1,362 Ming counties do better (10 %), so we have a first map of China [around 1393](research/china/README.md#the-county-values-of-1461-are-the-better-way).
+**Maps of China around 1102, 1393 and 1820.** Every prefecture has a number and a range: [tables and method](research/china/README.md#maps-around-1102-1393-and-1820). 95, 72 and 353 million people. HYDE puts 30, 40 and 22 % of them in the wrong prefecture, and it misses the collapse of Sichuan between 1102 and 1393.
+
+**Can we bridge years without a count?** Roughly. We hid the counts of 1207, 1290 and 1393 and estimated them from the years around them: 16 to 32 % of the households land in the wrong place, against 36 to 46 % for HYDE. The household groups of 1,362 Ming counties do better (10 %), so they carry our map of China [around 1393](research/china/README.md#the-county-values-of-1461-are-the-better-way).
 
 ![Our map, HYDE, and how sure ours is](research/map_1470/map_1470.png)
 
@@ -110,7 +112,7 @@ python -m hidden_census score my_method.py:nearest_year
 | Read more | |
 |---|---|
 | [data/datasets.csv](data/datasets.csv) | the source of each table and how it was checked |
-| [docs/sources.md](docs/sources.md) | everything we read for this project, 527 links; as a table in [docs/sources.csv](docs/sources.csv) |
+| [docs/sources.md](docs/sources.md) | everything we read for this project, 529 links; as a table in [docs/sources.csv](docs/sources.csv) |
 | [docs/number-check.md](docs/number-check.md) | how well AI helpers copy old tables: 827 of 839 numbers right |
 
 **The counts are not the truth.** Before 1800 most of them are estimates by historians. A perfect method would still seem to miss by several percent.

@@ -1,6 +1,6 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 527 links.
+Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 529 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
 - **164 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
@@ -10,9 +10,9 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 
 ## Contents
 
-- [Tables of old counts](#tables-of-old-counts): 53
+- [Tables of old counts](#tables-of-old-counts): 54
 - [Data sets from GitHub](#data-sets-from-github): 22
-- [Evidence and data on past populations](#evidence-and-data-on-past-populations): 63
+- [Evidence and data on past populations](#evidence-and-data-on-past-populations): 64
 - [Methods to fill gaps, and HYDE](#methods-to-fill-gaps-and-hyde): 47
 - [How real people reacted to famine, prices and disease](#how-real-people-reacted-to-famine-prices-and-disease): 46
 - [Groups and society](#groups-and-society): 41
@@ -79,6 +79,7 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - Hartwell, 2015: [Hartwell China Historical GIS](https://chgis.fas.harvard.edu/data/hartwell). approximate borders for 742, 1080, 1200, 1290, 1391. (Read: landing page)
 - Cao, 2024: [The Population History of China (1368-1953)](https://cqh.hku.hk/?p=20439). estimates by prefecture for nine years; under copyright. (Read: book page)
 - Wu and Bol: [Jinhua population figures](https://chinalocal.omeka.fas.harvard.edu/jinhua-population). one prefecture from 280 to 2001; checks our reading. (Read: table and notes)
+- Deng, 2013: [Demystifying growth and development in North Song China, 960–1127 (LSE Economic History Working Papers 178)](https://www.lse.ac.uk/asset-library/information/wp178.pdf). people per household in Song relief lists. (Read: only the passages found by search)
 
 ## Data sets from GitHub
 
@@ -170,6 +171,7 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - Dumolyn, 1999: [Population et structures professionnelles à Bruges aux XIVe et XVe siècles](https://doi.org/10.3406/rnord.1999.2905). (Read: full text through a reading tool)
 - Pirenne, 1903: [Les dénombrements de la population d’Ypres au XVe siècle (1412-1506)](https://orbi.uliege.be/bitstream/2268/332122/1/Pirenne_1903_Vierteljahrschrift_1.pdf). (Read: relevant part, through a reading tool)
 - Blockmans, 1987: [Finances publiques et inégalité sociale dans les Pays-Bas aux XIVe-XVIe siècles](https://scholarlypublications.universiteitleiden.nl/access/item%3A2721460/view). (Read: passage in a search result)
+- Robinson, 2017: [Why military institutions matter for Ming history (Journal of Chinese History 1)](https://doi.org/10.1017/jch.2016.36). (Read: only the passage found by search)
 
 ## Methods to fill gaps, and HYDE
 

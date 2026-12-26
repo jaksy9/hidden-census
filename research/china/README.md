@@ -83,13 +83,51 @@ The li are household groups of the tax register. The system was set up in 1381, 
 | prefectures of the Nanjing region | 15 | 39 % | **10 %** |
 | provinces | 13 | 36 % | **10 %** |
 
-So we can draw China around 1393: every province as counted in 1393, inside it the li of its counties. That is [china_1393.csv](china_1393.csv), 203 prefectures. HYDE has 46 % of the people in another prefecture than this map: far too few in Jiangxi and around Suzhou, far too many in Sichuan, Henan and the northwest.
+So we can draw China around 1393: every province as counted in 1393, inside it the li of its counties. That is [china_1393.csv](china_1393.csv), 204 prefectures. HYDE has 46 % of the people in another prefecture than this map: far too few in Jiangxi and around Suzhou, far too many in Sichuan, Henan and the northwest.
 
 **Limits:**
 - Soldiers' families are not in the counts of 1393. That makes the north and the borders too low.
-- 170 of the 1,362 counties (8 % of the li) were placed by their neighbours in the book, not by name. A few prefectures miss a county, so a single low value can be wrong.
+- 147 of the 1,362 counties (7 % of the li) were placed by their neighbours in the book, not by name. A single low value can still be wrong.
+- Corrected on 26 December: about 10 prefectures had the wrong counties, because places share a name (Datong and Yongping were missing). It moved 0.8 % of the households. No result changed.
 - Between 1500 and 1800 nothing could be checked. From the tests we expect about a quarter of the people in the wrong place there, a fifth with the right totals for every province.
 - Left out: see `SKIP` in [units.py](units.py). The main one is Kaifeng in 1207, whose number is 7 times that of 1152.
+
+## Maps around 1102, 1393 and 1820
+Every prefecture has a number of people and an 80 % range: [1102](china_map_1102.csv), [1393](china_map_1393.csv), [1820](china_map_1820.csv).
+
+| | Prefectures | People, millions | HYDE, millions | HYDE: people in the wrong prefecture | HYDE outside our range |
+|---|---:|---:|---:|---:|---:|
+| around 1102, Song empire | 319 | 95 (82 to 110) | 66 | 30 % | 237 prefectures |
+| around 1393, Ming empire | 255 | 72 (63 to 84) | 60 | 40 % | 172 prefectures |
+| around 1820, 18 provinces | 269 | 353 (328 to 392) | 309 | 22 % | 135 prefectures |
+
+**How the numbers are made**
+- **1102:** households times 5.4 people. The totals that historians give (Wu Songdi, in [Broadberry and Guan 2026](https://doi.org/10.1016/j.eeh.2026.101753)) come to 5.45 people for each counted household, the handbook of 1820 to 5.5, and Song relief lists to 5.3 to 5.5 ([Deng 2013](https://www.lse.ac.uk/asset-library/information/wp178.pdf)).
+- **1393:** the total of every province is from Broadberry and Guan, after Cao Shuji, for about 1400. Inside a province the li of 1461 decide.
+- **1820:** the total of every province is from Broadberry and Guan, between their 1770 and 1850. Inside a province the handbook decides.
+- **No count (26, 51 and 8 prefectures, 1 to 3 % of the people):** filled in from the neighbours and, for 1102 and 1393, from 1820. In a test with hidden prefectures the typical miss was a factor of 1.3 to 1.5, and 81 to 85 % fell into the 80 % range.
+- **HYDE:** version 3.2.1 for 1100 and 1820, 3.5 for 1400. It was not used for our numbers.
+
+**How the ranges are made.** 4,000 versions of every map, each with three kinds of error:
+
+| Error (spread, in log units) | 1102 | 1393 | 1820 | Where it comes from |
+|---|---:|---:|---:|---|
+| whole empire | 0.11 | 0.10 | 0.05 | our judgement, from how far historians' totals are apart |
+| province | 0.09 | 0.18 | 0.18 | historians' totals against the counts |
+| prefecture | 0.18 | 0.25 | 0.19 | 1080 against 1102; li against 23 real counts; people per household in 1820 |
+
+So a counted prefecture is known to a factor of about 1.3 (1102), 1.5 (1393) and 1.4 (1820).
+
+**What the maps show.** Sichuan had about 11 million people around 1102, 1.6 million around 1393, after the Mongol conquest and later wars, and 22 million in 1820. HYDE has 7.6, 7.1 and 37 million there, so it misses the collapse. (1102 means the four circuits of that time, which are not exactly the later province.) HYDE is also far too low in Jiangxi: 2 instead of 8 million in 1102 and 1393, 10 instead of 21 million in 1820.
+
+**Limits**
+- The totals rest on historians' judgement. If they are all wrong in the same way, our range does not show it.
+- The ranges of single prefectures come from few comparisons. No independent count tests the finished maps.
+- Soldiers' families are missing in the li, but should be in the historians' province totals. They were 10 to 20 % of the registered households, more in some places ([Robinson 2017](https://doi.org/10.1017/jch.2016.36)). So prefectures with many garrisons are too low in 1393.
+- Yunnan and Guizhou in 1393 have only a total each. The pattern inside is a guess.
+- No estimate, grey on the map: native lands in 1102, frontier garrisons and Taiwan in 1393.
+
+The picture and the interactive map are drawn with the borders of Zheng and Wu, so they are not in this repo. `draw_maps.py` draws the picture for anyone who has the borders.
 
 ## What may be passed on
 | Source | Rights | What we do |
@@ -103,4 +141,4 @@ So we can draw China around 1393: every province as counted in 1393, inside it t
 **So the counts can be public, the borders not.** A public map needs borders of our own or a permission.
 
 ## How to repeat it
-`fetch_books.py` gets the text, `handbook_1820_text.py`, `handbook_1820_entries.py` and `handbook_1820_numbers.py` read the book of 1820, `make_table.py` reads the others and writes the table, `ming_counties.py` writes the counties, `hyde_test.py` tests HYDE, `ming_place.py` puts the Ming counties on the map, and `bridge_test.py` runs the hidden years (areas in `units.py`, scores in [bridge_scores.csv](bridge_scores.csv)). Run them in this order in one folder.
+`fetch_books.py` gets the text, `handbook_1820_text.py`, `handbook_1820_entries.py` and `handbook_1820_numbers.py` read the book of 1820, `make_table.py` reads the others and writes the table, `ming_counties.py` writes the counties, `hyde_test.py` tests HYDE, `ming_place.py` puts the Ming counties on the map, and `bridge_test.py` runs the hidden years (areas in `units.py`, scores in [bridge_scores.csv](bridge_scores.csv)). `li_check.py` compares the li with 23 real counts, `china_maps.py` makes the three maps and their ranges, and `draw_maps.py` draws them. Run them in this order in one folder.

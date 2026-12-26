@@ -32,18 +32,26 @@ SEAT=dict(x.split(':') for x in '''大興縣:beijing 宛平縣:wanping 河間縣
 桂林縣:guilin 保昌縣:nanxiong 程鄉縣:jiaying 潁州:yingzhou 臨淮縣:linhuai 昌黎縣:changli 遷安縣:qianan 撫寧縣:funing 樂亭縣:laoting 崑山縣:kunshan 常熟縣:changshu 吳江縣:wujiang 太倉州:taicang 無錫縣:wuxi 宜興縣:yixing 蘭州:lanzhou 寶雞縣:baoji 乾州:qianzhou 碭山縣:dangshan 江夏縣:wuchang 南海縣:guangzhou 閩縣:fuzhou 建安縣:jianning 蘄水縣:qishui 黃陂縣:huangpi 臨胊縣:linqu 興寧縣:xingning 壺闗縣:huguan 將樂縣:jiangle'''.split())
 def place():
     m=pd.read_csv('ming_counties_1461.csv'); m['name']=m.county.map(clean).map(lambda n: n[-3:] if len(n)>3 else n); m['k']=m.county.map(py); m['c']=[cand(k) or (idx.get(SEAT.get(n,''),[])) for k,n in zip(m.k,m.name)]; m['c']=[(c or [])+[z for z in idx.get(SEAT.get(n,''),[]) if z not in (c or [])] for c,n in zip(m.c,m.name)]
-    # groups: 25 counties before and after in the book are close to each other on the map; start from names with one candidate
-    pos=np.full((len(m),2),np.nan); one=m.c.map(len)==1; pos[one.values]=[xy[c[0]] for c in m.c[one]]
-    for _ in range(4):
-        new=np.full((len(m),2),np.nan); pick=np.full(len(m),-1); far=np.full(len(m),np.nan)
+    # a county must lie in the right province of 1820 (or within 150 km of the middle of its chapter); among equal names the one closest to the counties of the same chapter wins
+    PR={'Zhili':(1,5),'Jiangsu Anhui':(6,18),'Shanxi':(19,21),'Shandong':(22,25),'Henan':(26,31),'Shaanxi Gansu':(32,37),'Zhejiang':(38,48),'Jiangxi':(49,58),'Hubei Hunan':(59,66),'Sichuan':(67,73),'Fujian':(74,78),'Guangdong':(79,82),'Guangxi':(83,85),'Yunnan':(86,87),'Gui':(88,88)}
+    prov={c:p.split() for p,(a,b) in PR.items() for c in range(a,b+1)}; pn=P.ProvNAM.astype(str).values
+    right=lambda ch,k: any(pn[k].startswith(x) for x in prov[ch])
+    pos=np.full((len(m),2),np.nan); pick=np.full(len(m),-1); far=np.full(len(m),np.nan)
+    c1=[[k for k in c if right(ch,k)] for c,ch in zip(m.c,m.chapter)]
+    for i in range(len(m)):
+        if len(c1[i])==1: pos[i]=xy[c1[i][0]]; pick[i]=c1[i][0]
+    for _ in range(6):
         for i in range(len(m)):
-            near=[j for j in range(max(0,i-9),min(len(m),i+10)) if j!=i and not np.isnan(pos[j,0])]
+            near=[j for j in range(max(0,i-7),min(len(m),i+8)) if j!=i and m.chapter[j]==m.chapter[i] and not np.isnan(pos[j,0])]
             if not near or not m.c[i]: continue
-            w=np.median(pos[near],0); d=np.hypot(*(xy[m.c[i]]-w).T); k=int(np.argmin(d))
-            if d[k]<330: new[i]=xy[m.c[i][k]]; pick[i]=m.c[i][k]; far[i]=d[k]
-        pos=new
-    # the rest: same place as the next county of the chapter that has one (in the book the seat comes first)
-    m['pick']=pick; m['far']=far; m['how']=np.where(pick>=0,'name','next'); p=m.pick.where(m.pick>=0); m['pick']=p.groupby(m.chapter).bfill().fillna(p.groupby(m.chapter).ffill()); return m
+            w=np.median(pos[near],0); c=c1[i] or [k for k in m.c[i] if np.hypot(*(xy[k]-w))<150]
+            if not c: continue
+            d=np.hypot(*(xy[c]-w).T); k=int(np.argmin(d)); far[i]=d[k]
+            if d[k]<400: pos[i]=xy[c[k]]; pick[i]=c[k]
+            else: pos[i]=np.nan; pick[i]=-1
+    m['pick']=pick; m['far']=far; m['how']=np.where(pick>=0,'name','next'); p=m.pick.where(m.pick>=0).astype(float)
+    # the rest: same place as the next county of the chapter that has one (in the book the seat of a prefecture comes first)
+    m['pick']=p.groupby(m.chapter).bfill().fillna(p.groupby(m.chapter).ffill()); return m
 if __name__=='__main__':
     m=place(); print(len(m),'names found',(m.c.map(len)>0).sum(),'placed',(m.how=='name').sum(),'li placed',m.li[m.how=='name'].sum()/m.li.sum(),'without place',m.pick.isna().sum(),'seat used twice',m.pick[m.pick>=0].duplicated().sum())
-    q=m[(m.how=='next')&(m.li>=40)]; print(' '.join(f'{a}{b}:{d}' for a,b,d in zip(q.chapter,q.name,q.li))); m['x']=[P.geom[int(z)].x if z==z else np.nan for z in m.pick]; m['y']=[P.geom[int(z)].y if z==z else np.nan for z in m.pick]; m.drop(columns='c').to_pickle('ming_placed.pkl')
+    q=m[(m.how=='next')&(m.li>=20)]; print(' '.join(f'{a}{b}:{d}' for a,b,d in zip(q.chapter,q.name,q.li))); m['x']=[P.geom[int(z)].x if z==z else np.nan for z in m.pick]; m['y']=[P.geom[int(z)].y if z==z else np.nan for z in m.pick]; m.drop(columns='c').to_pickle('ming_placed.pkl')
