@@ -1,0 +1,38 @@
+country,year,printed,allowed,note
+England,1086,1706436,3,rounding in the source
+England,1290,4751489,3,rounding in the source
+England,1377,2500000,3,rounding in the source
+England,1600,4114891,3,rounding in the source
+England,1761,6310338,3,rounding in the source
+England,1801,8671439,3,rounding in the source
+China,1400,71800000,500000,numbers are rounded to 0.1 million
+China,1580,162000000,500000,numbers are rounded to 0.1 million
+China,1770,284900000,500000,printed total 290.0 million minus 5.1 million in other territories
+China,1850,402800000,500000,printed total 412.0 million minus 9.2 million in other territories
+China 1776-1851,1776,306316000,320000,the printed table itself is 320000 short of its total
+China 1776-1851,1820,375723000,343000,the printed table itself is 343000 short of its total
+China 1776-1851,1851,426333000,0,
+France,1801,27349003,0,
+France,1811,29092734,0,
+France,1821,30461875,0,
+France,1831,32569223,0,
+France,1836,33540910,0,
+Sweden,1749,1764724,41000,national series; reason of the difference not checked
+Sweden,1772,2032235,7200,national series; reason of the difference not checked
+Sweden,1795,2281137,0,national series
+Sweden,1800,2347303,0,national series
+Sweden,1810,2396351,18500,national series; reason of the difference not checked
+Sweden,1830,2888082,0,national series
+Sweden,1860,3859728,0,national series
+Japan,1721,26049806,0,sum of the printed totals of the eight circuits
+Japan,1750,25820530,0,sum of the printed totals of the eight circuits
+Japan,1756,26048081,0,sum of the printed totals of the eight circuits
+Japan,1786,25060162,0,sum of the printed totals of the eight circuits
+Japan,1792,24864032,0,sum of the printed totals of the eight circuits
+Japan,1798,25442322,0,sum of the printed totals of the eight circuits
+Japan,1804,25576542,0,sum of the printed totals of the eight circuits
+Japan,1822,26532649,0,sum of the printed totals of the eight circuits
+Japan,1828,27129175,0,sum of the printed totals of the eight circuits
+Japan,1834,26996048,0,sum of the printed totals of the eight circuits
+Japan,1840,25854066,0,sum of the printed totals of the eight circuits
+Japan,1846,26836738,0,sum of the printed totals of the eight circuits

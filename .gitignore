@@ -1,0 +1,6 @@
+# downloaded tables that may not be passed on
+data/local/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

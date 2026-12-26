@@ -1,0 +1,243 @@
+country,hidden,hyde_year,from,region,people
+England,1290,1300,map,East,331262
+England,1290,1300,map,East Midlands,658293
+England,1290,1300,map,North East & Yorkshire,671668
+England,1290,1300,map,North West,339017
+England,1290,1300,map,South,740864
+England,1290,1300,map,South East & London,716975
+England,1290,1300,map,South West,647617
+England,1290,1300,map,West Midlands,465362
+England,1377,1400,map,East,149180
+England,1377,1400,map,East Midlands,296455
+England,1377,1400,map,North East & Yorkshire,302478
+England,1377,1400,map,North West,152673
+England,1377,1400,map,South,333640
+England,1377,1400,map,South East & London,322882
+England,1377,1400,map,South West,291647
+England,1377,1400,map,West Midlands,209571
+England,1600,1600,map,East,257207
+England,1600,1600,map,East Midlands,511129
+England,1600,1600,map,North East & Yorkshire,521514
+England,1600,1600,map,North West,263229
+England,1600,1600,map,South,575241
+England,1600,1600,map,South East & London,556693
+England,1600,1600,map,South West,502839
+England,1600,1600,map,West Midlands,361329
+England,1761,1760,province totals,East,507772
+England,1761,1760,province totals,East Midlands,913346
+England,1761,1760,province totals,North East & Yorkshire,962814
+England,1761,1760,province totals,North West,602970
+England,1761,1760,province totals,South,1035841
+England,1761,1760,province totals,South East & London,1397157
+England,1761,1760,province totals,South West,780819
+England,1761,1760,province totals,West Midlands,671599
+China,1580,1600,map,Anhui,4731713
+China,1580,1600,map,Fujian,2255408
+China,1580,1600,map,Guangdong,6680613
+China,1580,1600,map,Guangxi,2995119
+China,1580,1600,map,Guizhou,2480441
+China,1580,1600,map,Henan,6755846
+China,1580,1600,map,Hubei,4633238
+China,1580,1600,map,Hunan,5504989
+China,1580,1600,map,Jiangsu,8048336
+China,1580,1600,map,Jiangxi,2860774
+China,1580,1600,map,Shaanxi & Gansu,4763522
+China,1580,1600,map,Shandong,8723908
+China,1580,1600,map,Shanxi,2823237
+China,1580,1600,map,Sichuan,10266221
+China,1580,1600,map,Yunnan,2461589
+China,1580,1600,map,Zhejiang,4063548
+China,1580,1600,map,Zhili,6874888
+China,1770,1770,province totals,Anhui,10517126
+China,1770,1770,province totals,Fujian,5075454
+China,1770,1770,province totals,Guangdong,15168046
+China,1770,1770,province totals,Guangxi,6797464
+China,1770,1770,province totals,Guizhou,5450373
+China,1770,1770,province totals,Henan,15258422
+China,1770,1770,province totals,Hubei,10451742
+China,1770,1770,province totals,Hunan,12278234
+China,1770,1770,province totals,Jiangsu,18308368
+China,1770,1770,province totals,Jiangxi,6288955
+China,1770,1770,province totals,Shaanxi & Gansu,10678188
+China,1770,1770,province totals,Shandong,19510454
+China,1770,1770,province totals,Shanxi,6291262
+China,1770,1770,province totals,Sichuan,23295834
+China,1770,1770,province totals,Yunnan,5487867
+China,1770,1770,province totals,Zhejiang,9119070
+China,1770,1770,province totals,Zhili,15447723
+Japan,1750,1750,province totals,Chubu,3270767
+Japan,1750,1750,province totals,Chugoku,2560681
+Japan,1750,1750,province totals,Hokuriku,2725986
+Japan,1750,1750,province totals,Kansai,4527131
+Japan,1750,1750,province totals,Kanto,5195541
+Japan,1750,1750,province totals,Kyushu,4118291
+Japan,1750,1750,province totals,Shikoku,1901692
+Japan,1750,1750,province totals,Tohoku,3175216
+Japan,1786,1790,province totals,Chubu,3176305
+Japan,1786,1790,province totals,Chugoku,2502779
+Japan,1786,1790,province totals,Hokuriku,2691316
+Japan,1786,1790,province totals,Kansai,4421990
+Japan,1786,1790,province totals,Kanto,5050438
+Japan,1786,1790,province totals,Kyushu,4041659
+Japan,1786,1790,province totals,Shikoku,1864042
+Japan,1786,1790,province totals,Tohoku,3083579
+Japan,1792,1790,province totals,Chubu,3176305
+Japan,1792,1790,province totals,Chugoku,2502779
+Japan,1792,1790,province totals,Hokuriku,2691316
+Japan,1792,1790,province totals,Kansai,4421990
+Japan,1792,1790,province totals,Kanto,5050438
+Japan,1792,1790,province totals,Kyushu,4041659
+Japan,1792,1790,province totals,Shikoku,1864042
+Japan,1792,1790,province totals,Tohoku,3083579
+Japan,1804,1800,map,Chubu,3153778
+Japan,1804,1800,map,Chugoku,2485028
+Japan,1804,1800,map,Hokuriku,2672229
+Japan,1804,1800,map,Kansai,4390628
+Japan,1804,1800,map,Kanto,5014620
+Japan,1804,1800,map,Kyushu,4012995
+Japan,1804,1800,map,Shikoku,1850822
+Japan,1804,1800,map,Tohoku,3061710
+Japan,1828,1830,province totals,Chubu,3424102
+Japan,1828,1830,province totals,Chugoku,2698031
+Japan,1828,1830,province totals,Hokuriku,2901277
+Japan,1828,1830,province totals,Kansai,4766968
+Japan,1828,1830,province totals,Kanto,5444444
+Japan,1828,1830,province totals,Kyushu,4356966
+Japan,1828,1830,province totals,Shikoku,2009464
+Japan,1828,1830,province totals,Tohoku,3324142
+Japan,1840,1840,province totals,Chubu,3514210
+Japan,1840,1840,province totals,Chugoku,2769032
+Japan,1840,1840,province totals,Hokuriku,2977626
+Japan,1840,1840,province totals,Kansai,4892414
+Japan,1840,1840,province totals,Kanto,5587719
+Japan,1840,1840,province totals,Kyushu,4471623
+Japan,1840,1840,province totals,Shikoku,2062344
+Japan,1840,1840,province totals,Tohoku,3411619
+Sweden,1772,1770,province totals,Blekinge,50084
+Sweden,1772,1770,province totals,Dalarna,104636
+Sweden,1772,1770,province totals,Far North,64278
+Sweden,1772,1770,province totals,Gotland,26925
+Sweden,1772,1770,province totals,Halland,65430
+Sweden,1772,1770,province totals,Jönköping,105874
+Sweden,1772,1770,province totals,Kalmar,110752
+Sweden,1772,1770,province totals,Kronoberg,71625
+Sweden,1772,1770,province totals,Middle North,150898
+Sweden,1772,1770,province totals,Skåne,210007
+Sweden,1772,1770,province totals,Stockholm,167522
+Sweden,1772,1770,province totals,Södermanland,83188
+Sweden,1772,1770,province totals,Uppsala,64639
+Sweden,1772,1770,province totals,Värmland & Örebro,326167
+Sweden,1772,1770,province totals,Västmanland,75393
+Sweden,1772,1770,province totals,West,214154
+Sweden,1772,1770,province totals,Östergötland,137835
+Sweden,1795,1790,province totals,Blekinge,55666
+Sweden,1795,1790,province totals,Dalarna,109748
+Sweden,1795,1790,province totals,Far North,86189
+Sweden,1795,1790,province totals,Gotland,28325
+Sweden,1795,1790,province totals,Halland,67865
+Sweden,1795,1790,province totals,Jönköping,102204
+Sweden,1795,1790,province totals,Kalmar,120478
+Sweden,1795,1790,province totals,Kronoberg,79181
+Sweden,1795,1790,province totals,Middle North,173639
+Sweden,1795,1790,province totals,Skåne,233259
+Sweden,1795,1790,province totals,Stockholm,163194
+Sweden,1795,1790,province totals,Södermanland,87334
+Sweden,1795,1790,province totals,Uppsala,69489
+Sweden,1795,1790,province totals,Värmland & Örebro,334802
+Sweden,1795,1790,province totals,Västmanland,77577
+Sweden,1795,1790,province totals,West,244428
+Sweden,1795,1790,province totals,Östergötland,147002
+Sweden,1810,1810,province totals,Blekinge,68453
+Sweden,1810,1810,province totals,Dalarna,117035
+Sweden,1810,1810,province totals,Far North,66569
+Sweden,1810,1810,province totals,Gotland,33156
+Sweden,1810,1810,province totals,Halland,76155
+Sweden,1810,1810,province totals,Jönköping,109534
+Sweden,1810,1810,province totals,Kalmar,137305
+Sweden,1810,1810,province totals,Kronoberg,89508
+Sweden,1810,1810,province totals,Middle North,178734
+Sweden,1810,1810,province totals,Skåne,277180
+Sweden,1810,1810,province totals,Stockholm,164678
+Sweden,1810,1810,province totals,Södermanland,97948
+Sweden,1810,1810,province totals,Uppsala,77325
+Sweden,1810,1810,province totals,Värmland & Örebro,368239
+Sweden,1810,1810,province totals,Västmanland,83331
+Sweden,1810,1810,province totals,West,276011
+Sweden,1810,1810,province totals,Östergötland,165471
+Sweden,1830,1830,province totals,Blekinge,84320
+Sweden,1830,1830,province totals,Dalarna,131344
+Sweden,1830,1830,province totals,Far North,93678
+Sweden,1830,1830,province totals,Gotland,38752
+Sweden,1830,1830,province totals,Halland,90772
+Sweden,1830,1830,province totals,Jönköping,127986
+Sweden,1830,1830,province totals,Kalmar,163279
+Sweden,1830,1830,province totals,Kronoberg,107141
+Sweden,1830,1830,province totals,Middle North,220597
+Sweden,1830,1830,province totals,Skåne,348647
+Sweden,1830,1830,province totals,Stockholm,185619
+Sweden,1830,1830,province totals,Södermanland,105708
+Sweden,1830,1830,province totals,Uppsala,77524
+Sweden,1830,1830,province totals,Värmland & Örebro,454563
+Sweden,1830,1830,province totals,Västmanland,89450
+Sweden,1830,1830,province totals,West,356271
+Sweden,1830,1830,province totals,Östergötland,188626
+China 1776-1851,1820,1820,province totals,Anhui,16852005
+China 1776-1851,1820,1820,province totals,Fujian,8132600
+China 1776-1851,1820,1820,province totals,Gansu,8349743
+China 1776-1851,1820,1820,province totals,Guangdong,24304358
+China 1776-1851,1820,1820,province totals,Guangxi,10890274
+China 1776-1851,1820,1820,province totals,Guizhou,8733347
+China 1776-1851,1820,1820,province totals,Henan,24449170
+China 1776-1851,1820,1820,province totals,Hubei,16747238
+China 1776-1851,1820,1820,province totals,Hunan,19673899
+China 1776-1851,1820,1820,province totals,Jiangsu,29336219
+China 1776-1851,1820,1820,province totals,Jiangxi,10077040
+China 1776-1851,1820,1820,province totals,Shaanxi,8760325
+China 1776-1851,1820,1820,province totals,Shandong,31262369
+China 1776-1851,1820,1820,province totals,Shanxi,10080737
+China 1776-1851,1820,1820,province totals,Sichuan,37327832
+China 1776-1851,1820,1820,province totals,Yunnan,8789134
+China 1776-1851,1820,1820,province totals,Zhejiang,14611845
+China 1776-1851,1820,1820,province totals,Zhili,24752496
+France,1821,1820,province totals,Auvergne-Rhône-Alpes,3583066
+France,1821,1820,province totals,Bourgogne-Franche-Comté,2338004
+France,1821,1820,province totals,Bretagne,2004885
+France,1821,1820,province totals,Centre-Val de Loire,1549431
+France,1821,1820,province totals,Corse,179561
+France,1821,1820,province totals,Grand Est,3385213
+France,1821,1820,province totals,Hauts-de-France,2947499
+France,1821,1820,province totals,Normandie,2563211
+France,1821,1820,province totals,Nouvelle-Aquitaine,4124475
+France,1821,1820,province totals,Occitanie,3593937
+France,1821,1820,province totals,Pays de la Loire,1968296
+France,1821,1820,province totals,Provence-Alpes-Côte-d'Azur,1154183
+France,1821,1820,province totals,Île-de-France,1568279
+France,1831,1830,province totals,Auvergne-Rhône-Alpes,3750340
+France,1831,1830,province totals,Bourgogne-Franche-Comté,2393710
+France,1831,1830,province totals,Bretagne,2078861
+France,1831,1830,province totals,Centre-Val de Loire,1605344
+France,1831,1830,province totals,Corse,184780
+France,1831,1830,province totals,Grand Est,3511475
+France,1831,1830,province totals,Hauts-de-France,3090522
+France,1831,1830,province totals,Normandie,2602919
+France,1831,1830,province totals,Nouvelle-Aquitaine,4292325
+France,1831,1830,province totals,Occitanie,3735830
+France,1831,1830,province totals,Pays de la Loire,2092991
+France,1831,1830,province totals,Provence-Alpes-Côte-d'Azur,1211761
+France,1831,1830,province totals,Île-de-France,1704950
+Ireland,1831,1830,province totals,Connacht,1879754
+Ireland,1831,1830,province totals,Leinster,3113268
+Ireland,1831,1830,province totals,Munster,2301584
+Ireland,1831,1830,province totals,Ulster,2020942
+Ireland,1841,1840,province totals,Connacht,2005024
+Ireland,1841,1840,province totals,Leinster,3320295
+Ireland,1841,1840,province totals,Munster,2455082
+Ireland,1841,1840,province totals,Ulster,2034830
+Ireland,1851,1850,province totals,Connacht,1539505
+Ireland,1851,1850,province totals,Leinster,2878656
+Ireland,1851,1850,province totals,Munster,2001214
+Ireland,1851,1850,province totals,Ulster,1897729
+Ireland,1861,1860,province totals,Connacht,1349937
+Ireland,1861,1860,province totals,Leinster,2447923
+Ireland,1861,1860,province totals,Munster,1617038
+Ireland,1861,1860,province totals,Ulster,1796384

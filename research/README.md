@@ -1,0 +1,16 @@
+# Research of 25 and 26 December 2026
+
+- `notes/`: what the literature says, with links. Each source is marked with how far it was read.
+- `experiments/`: the code of the night and its score tables. It is a record, not a finished program: the paths (`work/...`) and some input files are not in this repo. The methods that proved useful are in `hidden_census/`.
+
+| Question | Code | Scores in `results/` |
+|---|---|---|
+| Do simple methods and a group simulation differ? | `run_regions.py`, `histsim.py`, `run_v2.py`, `smoother2.py` | `regions_scores.csv`, `regions_scores2.csv`, `v2_*.csv` |
+| Does a statistical map model help? | `gp_rival.py` | `gp_scores.csv` |
+| Does a neural network help? | `nn_gap.py` | `nn_scores.csv` |
+| How far apart may two counts be? | `gap.py` | `gap_scores.csv` |
+| Do real wages help the simulation? | `sim_wages.py`, `sim_wages_county.py`, `wage_test.py` | `sim_wages*.csv`, `wage_test.csv` |
+| Which clues are worth most? | `clues.py` | `clues_result.csv` |
+| Can villages as counts replace single persons? | `people_vs_groups.c`, `plague_groups.c` | `pvg_summary.csv` |
+| Do AI models know the tables by heart? | | `ai_direct_scores.csv`, `ai_recall_more.csv` |
+| Do AI peasants react like real ones? | | `ai_peasants.csv` |

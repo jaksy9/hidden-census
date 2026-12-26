@@ -1,0 +1,25 @@
+
+import os; os.environ['OPENBLAS_NUM_THREADS']='1'
+import sys; sys.path.insert(0,'work/exp'); from run_regions import *; import smoother2
+B={1190:3.10,1220:3.97,1250:4.23,1279:4.43,1315:4.69,1325:4.12,1348:4.81,1351:2.60,1400:2.08,1430:2.02,1450:1.90,1522:2.35,1541:2.83}
+reg=regions.england(); D=reg['data']; ys=sorted(set(list(D.columns)+list(B)))
+def assim(model,extra,M=1000,steps=4,seed=0,tsd=.10,shared=.05):
+    rng=np.random.default_rng(seed); Z=model.prior(M,rng); known=list(D.columns); n=len(D)
+    val=np.concatenate([np.log(D[y].values) for y in known]+[[np.log(B[y]*1e6/1.0131) for y in extra]]); m=len(val); C=np.zeros((m,m)); i=0
+    for y in known: s_=reg['sd'][y]; C[i:i+n,i:i+n]=np.eye(n)*s_**2+(shared*min(1,s_/.1))**2; i+=n
+    for y in extra: C[i,i]=tsd**2; i+=1
+    Lr=np.linalg.cholesky(C+1e-9*np.eye(m)); obs=lambda o: np.concatenate([o[y] for y in known]+[np.log(np.exp(o[y]).sum(1,keepdims=True)) for y in extra],1)
+    for k in range(steps):
+        O=obs(model.run(Z)); dO=O-O.mean(0); dZ=Z-Z.mean(0); K=np.linalg.solve(dO.T@dO/(M-1)+steps*C,(dO.T@dZ)/(M-1)); Z=Z+(val+np.sqrt(steps)*rng.standard_normal((M,m))@Lr.T-O)@K
+    return model.run(Z)
+def job(a):
+    extra,i=a; m=smoother2.Model(reg['coords'],reg['y0'],ys,np.log(D[1086].mean()),reg['shocks'],reg['drains'],best(4)[i]); o=assim(m,extra,seed=i); return np.stack([np.exp(o[y]).sum(1) for y in B],1)*1.0131/1e6
+from multiprocessing import Pool
+if __name__=='__main__':
+    sets=[[],[1450],[1400,1522]]; jobs=[(e,i) for e in sets for i in range(4)]
+    with Pool(2) as P: R=P.map(job,jobs)
+    rows=[]
+    for k,e in enumerate(sets):
+        T=np.concatenate(R[4*k:4*k+4]); q=np.percentile(T,[10,50,90],axis=0)
+        for j,y in enumerate(B): rows.append(dict(extra='+'.join(map(str,e)) or 'none',year=y,low=q[0,j],middle=q[1,j],high=q[2,j],published=B[y],miss=100*(q[1,j]/B[y]-1),inside=q[0,j]<=B[y]<=q[2,j]))
+    r=pd.DataFrame(rows); r.to_csv('work/exp/england_total_extra.csv',index=False); print(r.pivot(index='year',columns='extra',values='miss').round(1).to_string()); print(r.pivot(index='year',columns='extra',values='inside').to_string())

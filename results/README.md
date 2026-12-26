@@ -1,0 +1,41 @@
+# Scores of the baselines
+
+Written by `python -m hidden_census score --save`. Every number is the mean over the hidden years of a country.
+
+## Typical miss, a whole year hidden (%)
+Half of the units are closer than this.
+
+| Country | Hidden years | straight line | steady growth | simple rule |
+| --- | --- | ---: | ---: | ---: |
+| England | 1290, 1377, 1600, 1761 | 41.7 | 38.5 | 16.1 |
+| China | 1580, 1770 | 24.8 | 13.1 | 13.0 |
+| Japan | 1750, 1786, 1792, 1804, 1828, 1840 | 4.4 | 4.3 | 3.6 |
+| Sweden | 1772, 1795, 1810, 1830 | 14.6 | 6.9 | 6.6 |
+| China 1776-1851 | 1820 | 0.8 | 0.8 | 0.8 |
+| France | 1821, 1831 | 1.4 | 1.3 | 1.3 |
+| Ireland | 1831, 1841, 1851, 1861 | 12.8 | 13.7 | 7.7 |
+
+## Typical miss, the country's total is given (%)
+
+| Country | Hidden years | straight line | steady growth | simple rule |
+| --- | --- | ---: | ---: | ---: |
+| England | 1290, 1377, 1600, 1761 | 14.5 | 13.5 | 13.5 |
+| China | 1580, 1770 | 15.1 | 12.1 | 12.1 |
+| Japan | 1750, 1786, 1792, 1804, 1828, 1840 | 3.3 | 3.4 | 3.4 |
+| Sweden | 1772, 1795, 1810, 1830 | 6.0 | 3.8 | 3.8 |
+| China 1776-1851 | 1820 | 0.7 | 0.9 | 0.9 |
+| France | 1821, 1831 | 1.2 | 1.2 | 1.2 |
+| Ireland | 1831, 1841, 1851, 1861 | 3.4 | 3.8 | 3.8 |
+
+## People in the wrong region (%)
+HYDE is a world map that was not made from these counts.
+
+| Country | Hidden years | straight line | steady growth | simple rule | HYDE 3.5 |
+| --- | --- | ---: | ---: | ---: | ---: |
+| England | 1290, 1377, 1600, 1761 | 4.6 | 5.3 | 5.3 | 11.3 |
+| China | 1580, 1770 | 7.9 | 6.4 | 6.4 | 20.0 |
+| Japan | 1750, 1786, 1792, 1804, 1828, 1840 | 1.1 | 1.1 | 1.1 | 7.1 |
+| Sweden | 1772, 1795, 1810, 1830 | 3.0 | 2.3 | 2.3 | 7.1 |
+| China 1776-1851 | 1820 | 0.5 | 0.5 | 0.5 | 14.5 |
+| France | 1821, 1831 | 0.5 | 0.5 | 0.5 | 0.4 |
+| Ireland | 1831, 1841, 1851, 1861 | 1.7 | 1.8 | 1.8 | 12.1 |

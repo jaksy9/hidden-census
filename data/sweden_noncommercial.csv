@@ -1,0 +1,253 @@
+unit,year,people
+Blekinge,1749,28241
+Blekinge,1772,54252
+Blekinge,1795,59993
+Blekinge,1800,62402
+Blekinge,1805,67200
+Blekinge,1810,69195
+Blekinge,1815,72967
+Blekinge,1820,78951
+Blekinge,1830,85734
+Blekinge,1840,95807
+Blekinge,1850,107827
+Blekinge,1860,117875
+Dalarna,1749,93982
+Dalarna,1772,110484
+Dalarna,1795,119088
+Dalarna,1800,122624
+Dalarna,1805,124816
+Dalarna,1810,118652
+Dalarna,1815,119648
+Dalarna,1820,122840
+Dalarna,1830,134820
+Dalarna,1840,138141
+Dalarna,1850,151497
+Dalarna,1860,166899
+Far North,1749,34406
+Far North,1772,44185
+Far North,1795,67890
+Far North,1800,71372
+Far North,1805,67889
+Far North,1810,66135
+Far North,1815,70838
+Far North,1820,77506
+Far North,1830,93881
+Far North,1840,103931
+Far North,1850,126509
+Far North,1860,150703
+Gotland,1749,23902
+Gotland,1772,27987
+Gotland,1795,30012
+Gotland,1800,31291
+Gotland,1805,32988
+Gotland,1810,32607
+Gotland,1815,33380
+Gotland,1820,35564
+Gotland,1830,38954
+Gotland,1840,41575
+Gotland,1850,44572
+Gotland,1860,50137
+Göteborgs och Bohus,1749,75959
+Göteborgs och Bohus,1772,88105
+Göteborgs och Bohus,1795,110563
+Göteborgs och Bohus,1800,116674
+Göteborgs och Bohus,1805,118429
+Göteborgs och Bohus,1810,116620
+Göteborgs och Bohus,1815,125622
+Göteborgs och Bohus,1820,134919
+Göteborgs och Bohus,1830,154054
+Göteborgs och Bohus,1840,164974
+Göteborgs och Bohus,1850,187583
+Göteborgs och Bohus,1860,214342
+Halland,1749,56068
+Halland,1772,65973
+Halland,1795,69668
+Halland,1800,71599
+Halland,1805,73594
+Halland,1810,73686
+Halland,1815,77266
+Halland,1820,80093
+Halland,1830,88975
+Halland,1840,94934
+Halland,1850,105726
+Halland,1860,119578
+Jönköping,1749,85268
+Jönköping,1772,115560
+Jönköping,1795,113328
+Jönköping,1800,114480
+Jönköping,1805,117381
+Jönköping,1810,116131
+Jönköping,1815,117562
+Jönköping,1820,121554
+Jönköping,1830,137478
+Jönköping,1840,150477
+Jönköping,1850,163426
+Jönköping,1860,171011
+Kalmar,1749,92520
+Kalmar,1772,116424
+Kalmar,1795,129647
+Kalmar,1800,129548
+Kalmar,1805,136296
+Kalmar,1810,138421
+Kalmar,1815,140820
+Kalmar,1820,149901
+Kalmar,1830,165743
+Kalmar,1840,184557
+Kalmar,1850,202178
+Kalmar,1860,221029
+Kristianstad,1749,90615
+Kristianstad,1772,99864
+Kristianstad,1795,113264
+Kristianstad,1800,116681
+Kristianstad,1805,120547
+Kristianstad,1810,120511
+Kristianstad,1815,126119
+Kristianstad,1820,134683
+Kristianstad,1830,150372
+Kristianstad,1840,165880
+Kristianstad,1850,189627
+Kristianstad,1860,209581
+Kronoberg,1749,65290
+Kronoberg,1772,74219
+Kronoberg,1795,85767
+Kronoberg,1800,87604
+Kronoberg,1805,89631
+Kronoberg,1810,89977
+Kronoberg,1815,91880
+Kronoberg,1820,96019
+Kronoberg,1830,108741
+Kronoberg,1840,121454
+Kronoberg,1850,136623
+Kronoberg,1860,152225
+Malmöhus,1749,105578
+Malmöhus,1772,115861
+Malmöhus,1795,136776
+Malmöhus,1800,142056
+Malmöhus,1805,149892
+Malmöhus,1810,153824
+Malmöhus,1815,165432
+Malmöhus,1820,176637
+Malmöhus,1830,200103
+Malmöhus,1840,221670
+Malmöhus,1850,253084
+Malmöhus,1860,284430
+Middle North,1749,108282
+Middle North,1772,135524
+Middle North,1795,160707
+Middle North,1800,167760
+Middle North,1805,176302
+Middle North,1810,177273
+Middle North,1815,186261
+Middle North,1820,195742
+Middle North,1830,223382
+Middle North,1840,241441
+Middle North,1850,271987
+Middle North,1860,313948
+Skaraborg,1749,97118
+Skaraborg,1772,110365
+Skaraborg,1795,134939
+Skaraborg,1800,135697
+Skaraborg,1805,138410
+Skaraborg,1810,135489
+Skaraborg,1815,142178
+Skaraborg,1820,148531
+Skaraborg,1830,167384
+Skaraborg,1840,181048
+Skaraborg,1850,199897
+Skaraborg,1860,222240
+Stockholm,1749,86085
+Stockholm,1772,98631
+Stockholm,1795,92776
+Stockholm,1800,96280
+Stockholm,1805,99377
+Stockholm,1810,96688
+Stockholm,1815,97345
+Stockholm,1820,97704
+Stockholm,1830,104090
+Stockholm,1840,110279
+Stockholm,1850,114643
+Stockholm,1860,121737
+Stockholms stad,1749,55464
+Stockholms stad,1772,72444
+Stockholms stad,1795,75191
+Stockholms stad,1800,75517
+Stockholms stad,1805,72652
+Stockholms stad,1810,65474
+Stockholms stad,1815,72989
+Stockholms stad,1820,75569
+Stockholms stad,1830,80621
+Stockholms stad,1840,84161
+Stockholms stad,1850,93070
+Stockholms stad,1860,112391
+Södermanland,1749,76182
+Södermanland,1772,86581
+Södermanland,1795,94424
+Södermanland,1800,96547
+Södermanland,1805,98761
+Södermanland,1810,98663
+Södermanland,1815,99590
+Södermanland,1820,101291
+Södermanland,1830,108327
+Södermanland,1840,114920
+Södermanland,1850,120113
+Södermanland,1860,126705
+Uppsala,1749,62804
+Uppsala,1772,70283
+Uppsala,1795,78413
+Uppsala,1800,81131
+Uppsala,1805,84141
+Uppsala,1810,80577
+Uppsala,1815,80099
+Uppsala,1820,80216
+Uppsala,1830,81742
+Uppsala,1840,85294
+Uppsala,1850,89323
+Uppsala,1860,92536
+Värmland & Örebro,1749,168154
+Värmland & Örebro,1772,193776
+Värmland & Örebro,1795,224684
+Värmland & Örebro,1800,230463
+Värmland & Örebro,1805,240528
+Värmland & Örebro,1810,230044
+Värmland & Örebro,1815,237761
+Värmland & Örebro,1820,248719
+Värmland & Örebro,1830,289113
+Värmland & Örebro,1840,320607
+Värmland & Örebro,1850,359545
+Värmland & Örebro,1860,398822
+Västmanland,1749,70503
+Västmanland,1772,76667
+Västmanland,1795,80851
+Västmanland,1800,86583
+Västmanland,1805,84808
+Västmanland,1810,82201
+Västmanland,1815,83814
+Västmanland,1820,85635
+Västmanland,1830,89262
+Västmanland,1840,92494
+Västmanland,1850,96691
+Västmanland,1860,103300
+Älvsborg,1749,124119
+Älvsborg,1772,126525
+Älvsborg,1795,148144
+Älvsborg,1800,152937
+Älvsborg,1805,156271
+Älvsborg,1810,152363
+Älvsborg,1815,159664
+Älvsborg,1820,170070
+Älvsborg,1830,197697
+Älvsborg,1840,218618
+Älvsborg,1850,246136
+Älvsborg,1860,269322
+Östergötland,1749,123193
+Östergötland,1772,141327
+Östergötland,1795,155012
+Östergötland,1800,158057
+Östergötland,1805,162859
+Östergötland,1810,163320
+Östergötland,1815,163831
+Östergötland,1820,172546
+Östergötland,1830,187609
+Östergötland,1840,206625
+Östergötland,1850,222484
+Östergötland,1860,240917

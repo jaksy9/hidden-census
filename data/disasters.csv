@@ -1,0 +1,25 @@
+country,start,end,loss,kind,what
+England,1316,,0.10,shock,Great Famine
+England,1349,,0.45,shock,Black Death
+England,1361,,0.15,shock,plague
+England,1369,,0.08,shock,plague
+England,1375,,0.08,shock,plague
+England,1390,,0.06,shock,plague
+England,1400,,0.05,shock,plague
+England,1413,,0.04,shock,plague
+England,1434,,0.05,shock,plague
+England,1439,,0.05,shock,plague
+England,1464,,0.04,shock,plague
+England,1479,,0.08,shock,plague
+England,1558,,0.06,shock,influenza and fever
+England,1350,1500,0.004,drain,no recovery after the plague
+China,1644,,0.20,shock,"war, famine and plague at the fall of the Ming"
+Japan,1732,,0.03,shock,Kyoho famine
+Japan,1756,,0.015,shock,Horeki famine
+Japan,1784,,0.04,shock,Tenmei famine
+Japan,1787,,0.02,shock,Tenmei famine
+Japan,1837,,0.04,shock,Tenpo famine
+Ireland,1848,,0.20,shock,Great Famine: deaths and flight
+Ireland,1851,1911,0.012,drain,emigration
+Sweden,1773,,0.03,shock,famine
+Sweden,1809,,0.03,shock,war and disease

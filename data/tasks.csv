@@ -1,0 +1,24 @@
+country,hidden,known_years,leave_out,period
+England,1290,1086 1377 1600 1761 1801,Cornwall,main
+England,1377,1086 1290 1600 1761 1801,Cornwall,main
+England,1600,1086 1290 1377 1761 1801,Cornwall,main
+England,1761,1086 1290 1377 1600 1801,Cornwall,main
+China,1580,1400 1770 1850,,main
+China,1770,1400 1580 1850,,main
+Japan,1750,1721 1846,,main
+Japan,1786,1721 1846,,main
+Japan,1792,1721 1846,,main
+Japan,1804,1721 1846,,main
+Japan,1828,1721 1846,,main
+Japan,1840,1721 1846,,main
+Sweden,1772,1749 1860,,main
+Sweden,1795,1749 1860,,main
+Sweden,1810,1749 1860,,main
+Sweden,1830,1749 1860,,main
+China 1776-1851,1820,1776 1851,,after 1800
+France,1821,1811 1836,,after 1800
+France,1831,1811 1836,,after 1800
+Ireland,1831,1821 1871,,after 1800
+Ireland,1841,1821 1871,,after 1800
+Ireland,1851,1821 1871,,after 1800
+Ireland,1861,1821 1871,,after 1800
