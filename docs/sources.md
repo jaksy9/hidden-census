@@ -1,6 +1,6 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 507 links.
+Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 512 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
 - **164 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
@@ -12,7 +12,7 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 
 - [Tables of old counts](#tables-of-old-counts): 38
 - [Data sets from GitHub](#data-sets-from-github): 22
-- [Evidence and data on past populations](#evidence-and-data-on-past-populations): 58
+- [Evidence and data on past populations](#evidence-and-data-on-past-populations): 63
 - [Methods to fill gaps, and HYDE](#methods-to-fill-gaps-and-hyde): 47
 - [How real people reacted to famine, prices and disease](#how-real-people-reacted-to-famine-prices-and-disease): 46
 - [Groups and society](#groups-and-society): 41
@@ -150,6 +150,11 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - [Voutilainen 2020](https://link.springer.com/article/10.1007/s13524-020-00889-1). Finland, 177 parishes: 390,000 in 1700, 95 % range 318,000-454,000 (about ±17 %, own calc.); 1696-97 famine -20.6 % [14.8-26.8] (Voutilainen 2020). (Read: full text through a reading tool)
 - [White 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6431169). matches archaeology by eye; no correlation published (White 2019). (Read: full text through a reading tool)
 - [World cities, Reba](https://pmc.ncbi.nlm.nih.gov/articles/PMC4896125/). World cities, Reba | 10,353 values; 600+ cities have one value | - | figshare; CC0 for metadata. (Read: full text through a reading tool)
+- Prevenier and Blockmans, quoted by the University of St Andrews, 2015: [Medieval and Early Modern Migration from Flanders](https://flemish.wp.st-andrews.ac.uk/2015/11/27/medieval-and-early-modern-migration-from-flanders/). (Read: relevant part)
+- Thoen and Soens: [The Low Countries, 1000-1750](https://core.ac.uk/download/55720065.pdf). (Read: relevant part, through a reading tool)
+- Dumolyn, 1999: [Population et structures professionnelles à Bruges aux XIVe et XVe siècles](https://doi.org/10.3406/rnord.1999.2905). (Read: full text through a reading tool)
+- Pirenne, 1903: [Les dénombrements de la population d’Ypres au XVe siècle (1412-1506)](https://orbi.uliege.be/bitstream/2268/332122/1/Pirenne_1903_Vierteljahrschrift_1.pdf). (Read: relevant part, through a reading tool)
+- Blockmans, 1987: [Finances publiques et inégalité sociale dans les Pays-Bas aux XIVe-XVIe siècles](https://scholarlypublications.universiteitleiden.nl/access/item%3A2721460/view). (Read: passage in a search result)
 
 ## Methods to fill gaps, and HYDE
 

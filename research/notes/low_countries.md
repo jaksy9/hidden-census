@@ -72,6 +72,10 @@ The [Historical Atlas of the Low Countries](https://doi.org/10.34894/BTKFHV) dra
 - **The biggest towns are missing from most lists of the south:** Ghent, Bruges, Ypres, Lille, Arras, Amiens, Mons, Valenciennes and others, and Leiden and Dordrecht in Holland. Their places are left out of HYDE's sum too. HYDE's grid could still spill some of their people into the villages around them, so we repeated the comparison without everything within 8 and 12 km of 36 missing towns: 15.7 and 16.1 %. The districts of Hainaut (19.5 to 20.5 %) and Holland (25 to 28 %) hardly change either.
 - **Holland in 1400 is almost empty on HYDE's map:** 18,500 people in the area where 39,500 households were counted in 1477. In 1500 it has 148,100.
 
+HYDE's numbers for 1500 are its province totals of that year, spread like its map of 1400. There is no map file for 1500 here. Inside each province its maps of 1400 and 1600 have the same pattern, so the file would change nothing.
+
+More on this: [our own map of 1470](../map_1470/README.md).
+
 **Inside the three regions, people in the wrong district:**
 
 | Region | Steady growth | HYDE 3.5 |

@@ -38,6 +38,11 @@ How many people does a guess put into the wrong region of a country? Lower is be
 
 All scores: [results/README.md](results/README.md).
 
+## A first map of our own
+**[The Low Countries around 1470](research/map_1470/README.md)**, 9,956 places, each with a number and an 80 % range. HYDE has the same total (3.2 million) but 17 % of the people in the wrong territory. We hid 16 whole territories to see if gaps can be filled from their neighbours: the total is then off by a factor of 1.28 on average, against 1.46 for HYDE.
+
+![Our map, HYDE, and how sure ours is](research/map_1470/map_1470.png)
+
 ## Run it
 Needs Python 3.10 or newer.
 
@@ -99,7 +104,7 @@ python -m hidden_census score my_method.py:nearest_year
 | Read more | |
 |---|---|
 | [data/datasets.csv](data/datasets.csv) | the source of each table and how it was checked |
-| [docs/sources.md](docs/sources.md) | everything we read for this project, 507 links; as a table in [docs/sources.csv](docs/sources.csv) |
+| [docs/sources.md](docs/sources.md) | everything we read for this project, 512 links; as a table in [docs/sources.csv](docs/sources.csv) |
 | [docs/number-check.md](docs/number-check.md) | how well AI helpers copy old tables: 827 of 839 numbers right |
 
 **The counts are not the truth.** Before 1800 most of them are estimates by historians. A perfect method would still seem to miss by several percent.
