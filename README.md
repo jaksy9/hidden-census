@@ -29,7 +29,7 @@ How many people does a guess put into the wrong region of a country? Lower is be
 - The **simple rule** is steady growth between two known counts, plus a list of known disasters. It sees the counts of other years of the same country.
 - **HYDE** is a widely used world map of past population, also behind climate models. It was not made from these counts, so the table is no contest. It shows how much old counts are worth.
 - **France is the interesting row.** There HYDE is as good as the counts, and its French shares do move from decade to decade after 1800. In China, where the shares stand still until 1950, HYDE is far off.
-- In 78 of 113 countries, HYDE keeps every province at the same share of its country from 1000 to 1900: [baselines/hyde35_province_shares.csv](baselines/hyde35_province_shares.csv).
+- In 78 of 113 countries, HYDE keeps every province at the same share of its country from 1000 to 1900: [baselines/hyde35_province_shares.csv](baselines/hyde35_province_shares.csv). Its makers say why: numbers before the first regional source are calculated back with growth rates ([note](research/notes/why_hyde_stands_still.md)).
 - For Ireland (not in the table) and Sweden, HYDE also differs from good modern counts, by about 12 % and 5 %. So part of its error there has other reasons, such as borders.
 - **Brabant shows what a disaster does.** Its districts are missed by 6 to 13 % in the calm years 1464 to 1480, and by 53 % in 1496, after civil war and plague. Between 1480 and 1496 some districts lost most of their households. No disaster is listed for Brabant, because we had seen the numbers first.
 - **HYDE misses Holland's towns.** In 1632 the district around Amsterdam holds 20 % of the houses, and 4 % of the people on HYDE's map of 1600. In 1477, 39,500 households were counted in Holland; HYDE's map of 1400 has 18,500 people in the same area, that of 1500 has 148,000. Details: [research/notes/low_countries.md](research/notes/low_countries.md).
@@ -99,7 +99,7 @@ python -m hidden_census score my_method.py:nearest_year
 | Read more | |
 |---|---|
 | [data/datasets.csv](data/datasets.csv) | the source of each table and how it was checked |
-| [docs/sources.md](docs/sources.md) | everything we read for this project, 506 links; as a table in [docs/sources.csv](docs/sources.csv) |
+| [docs/sources.md](docs/sources.md) | everything we read for this project, 507 links; as a table in [docs/sources.csv](docs/sources.csv) |
 | [docs/number-check.md](docs/number-check.md) | how well AI helpers copy old tables: 827 of 839 numbers right |
 
 **The counts are not the truth.** Before 1800 most of them are estimates by historians. A perfect method would still seem to miss by several percent.

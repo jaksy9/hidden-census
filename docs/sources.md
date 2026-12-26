@@ -1,9 +1,9 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 506 links.
+Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 507 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
-- **163 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
+- **164 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
 - **Everything else was only read online.** Here are the link and what we noted. Such a page can change or disappear.
 - **"Read" says how far a source was read.** Without it, that was not noted. Many papers were read through a tool that returns a summary, so compare a number with the original before you publish it.
 - Titles come from arXiv and Crossref. Where neither knows the source, the short name from the notes is shown.
@@ -13,7 +13,7 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - [Tables of old counts](#tables-of-old-counts): 38
 - [Data sets from GitHub](#data-sets-from-github): 22
 - [Evidence and data on past populations](#evidence-and-data-on-past-populations): 58
-- [Methods to fill gaps, and HYDE](#methods-to-fill-gaps-and-hyde): 46
+- [Methods to fill gaps, and HYDE](#methods-to-fill-gaps-and-hyde): 47
 - [How real people reacted to famine, prices and disease](#how-real-people-reacted-to-famine-prices-and-disease): 46
 - [Groups and society](#groups-and-society): 41
 - [AI models as civilians](#ai-models-as-civilians): 44
@@ -177,6 +177,7 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - Kaplan and others, 2010: [Holocene carbon emissions as a result of anthropogenic land cover change](https://doi.org/10.1177/0959683610386983). (Read: methods and results)
 - Kaplan and others, 2017: [Constraining the Deforestation History of Europe: Evaluation of Historical Land Use Scenarios with Pollen-Based Land Cover Reconstructions](https://doi.org/10.3390/land6040091).
 - Klein Goldewijk and others, 2017: [Anthropogenic land use estimates for the Holocene – HYDE 3.2](https://doi.org/10.5194/essd-9-927-2017). (Read: methods and results; not read in full)
+- Klein Goldewijk and others, 2017: [Supplement to the HYDE 3.2 paper (A: population sources of every country)](https://essd.copernicus.org/articles/9/927/2017/essd-9-927-2017-supplement.zip). (Read: Supplement A by code, its first note and the test countries in full. File: `papers/HYDE 3.2 paper supplement.zip`)
 - Leasure and others, 2020: [National population mapping from sparse survey data: A hierarchical Bayesian modeling framework to account for uncertainty](https://doi.org/10.1073/pnas.1913050117). (Read: methods and results)
 - [Lee 2003](https://escholarship.org/content/qt9cc4263w/qt9cc4263w.pdf). ... the backward solution unstable, and calls migration from baptisms, burials and an end count alone mathematically undeterminable (Lee 2003). So: simulate forward, and let the evidence correct it. (Read: methods and results)
 - Láng-Ritter and others, 2025: [Global gridded population datasets systematically underrepresent rural population](https://doi.org/10.1038/s41467-025-56906-7). (Read: methods and results)
