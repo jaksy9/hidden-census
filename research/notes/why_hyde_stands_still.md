@@ -2,7 +2,7 @@
 
 26 December 2026. Answered from HYDE's own documents, without asking its makers.
 
-**It is a stopgap for missing numbers.** The first note of [Supplement A to the HYDE 3.2 paper](https://essd.copernicus.org/articles/9/927/2017/essd-9-927-2017-supplement.zip) says that population before the earliest source is calculated back with growth rates. "Populstat" marks sources with numbers below the country level. If a whole country is calculated back with one growth rate, its provinces keep their shares.
+**Very likely it is a stopgap for missing numbers.** The first note of [Supplement A to the HYDE 3.2 paper](https://essd.copernicus.org/articles/9/927/2017/essd-9-927-2017-supplement.zip) says that population before the earliest source is calculated back with growth rates. "Populstat" marks sources with numbers below the country level. If a whole country is calculated back with one growth rate, its provinces keep their shares. That last step is our reading; the supplement does not mention the shares.
 
 ## Check against the numbers
 Supplement A gives the first year of the regional source for each country. We compared it with the first year in which the provinces' shares move in HYDE 3.5 (`baselines/hyde35_province_shares.csv`).
