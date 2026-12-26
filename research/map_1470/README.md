@@ -61,7 +61,7 @@ We took counts away from the countryside (5,514 counted places on 58,500 km²) a
 - **Inside a district, HYDE's pattern does not help.** From five districts on, spreading people evenly is better.
 - Not in this test: the towns, errors in the totals themselves, and other regions and times.
 
-**What it means for the plan.** England's 39 counties (58 km wide on average) and Japan's 68 provinces (65 km) are about fine enough. China's 17 provinces are not: they are 480 km wide. China needs counts by prefecture. Table: [thinned.csv](thinned.csv).
+**What it means for the plan.** England's 39 counties (58 km wide on average) and Japan's 68 provinces (65 km) are about fine enough. China's 17 provinces are not: they are 480 km wide. China needs counts by prefecture. They exist: [research/china](../china/README.md). Table: [thinned.csv](thinned.csv).
 
 ## How it was made
 1. **Lists.** 28 lists from 1434 to 1541 (87 % of the counted people come from lists of 1458 to 1477), and for Flanders the estimates of Prevenier 1983 for what the list of 1469 leaves out. 5,656 counted areas, about 400,000 households. Which list speaks for a place: `PRIORITY` in [evidence.py](evidence.py).

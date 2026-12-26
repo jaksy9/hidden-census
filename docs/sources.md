@@ -1,6 +1,6 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 512 links.
+Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 527 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
 - **164 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
@@ -10,7 +10,7 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 
 ## Contents
 
-- [Tables of old counts](#tables-of-old-counts): 38
+- [Tables of old counts](#tables-of-old-counts): 53
 - [Data sets from GitHub](#data-sets-from-github): 22
 - [Evidence and data on past populations](#evidence-and-data-on-past-populations): 63
 - [Methods to fill gaps, and HYDE](#methods-to-fill-gaps-and-hyde): 47
@@ -64,6 +64,21 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - [Zhang Tingyu et al. 1739, Mingshi (History of Ming), juan 45, Geography](https://daizhige.org/%E5%8F%B2%E8%97%8F/%E6%AD%A3%E5%8F%B2/%E6%98%8E%E5%8F%B2/%E5%8D%B7045.html). (Read: web page via fetch extract)
 - [Zhang Tingyu et al. 1739, Mingshi (History of Ming), juan 46, Geography](https://daizhige.org/%E5%8F%B2%E8%97%8F/%E6%AD%A3%E5%8F%B2/%E6%98%8E%E5%8F%B2/%E5%8D%B7046.html). (Read: web page via fetch extract)
 - Stapel, Flens, Vaccari and Versmissen, 2025: [(Re)counting the Uncounted: Links between Censuses and Historical GIS](https://doi.org/10.34894/5LRQHF). says which place of the atlas belongs to which line of a list; CC BY-SA 4.0. (Read: files used by code. File: `datasets/Low Countries censuses/doi-10.34894-5lrqhf.zip`)
+- 穆彰阿 and others, 1842: [嘉慶重修一統志 (handbook of the Qing empire, state of 1820)](https://zh.wikisource.org/wiki/嘉慶重修一統志_(四部叢刊本)). China 1820: people by prefecture. (Read: all population entries, by program)
+- 脫脫 and others, 1345: [宋史 地理志, chapters 85 to 90 (History of the Song)](https://zh.wikisource.org/wiki/宋史/卷085). China 1102: households by prefecture. (Read: all six chapters, by program)
+- 王存 and others, 1085: [元豐九域志 (Song geography)](https://zh.wikisource.org/wiki/元豐九域志_(四庫全書本)). China 1080: households by prefecture. (Read: all chapters, by program)
+- 脫脫 and others, 1344: [金史 地理志, chapters 24 to 26 (History of the Jin)](https://zh.wikisource.org/wiki/金史/卷24). Northern China 1207: households by prefecture. (Read: all three chapters, by program)
+- 宋濂 and others, 1370: [元史 地理志, chapters 58 to 63 (History of the Yuan)](https://zh.wikisource.org/wiki/元史/卷058). China 1290: households and persons by prefecture. (Read: all six chapters, by program)
+- 張廷玉 and others, 1739: [明史 地理志, chapter 40 (History of the Ming)](https://zh.wikisource.org/wiki/明史/卷40). China 1393, 1491, 1578: tax households, the two capital regions. (Read: chapter 40, by program)
+- 李賢 and others, 1461: [明一統志 (handbook of the Ming empire)](https://zh.wikisource.org/wiki/明一統志_(四庫全書本)). China 1461: li of 1,362 counties. (Read: all chapters, by program)
+- 樂史, 983: [太平寰宇記 (Song geography)](https://zh.wikisource.org/wiki/太平寰宇記). China 980: households by prefecture; mostly not typed yet. (Read: parts)
+- Wikimedia, 2026: [Chinese Wikisource, bulk file of 1 December 2026](https://dumps.wikimedia.org/zhwikisource/20261201/). the text of all these books; CC BY-SA. (Read: the parts with the books)
+- Zheng and Wu, 2026: [Data of: County-level population dataset of ancient China](https://doi.org/10.6084/m9.figshare.30518417). prefecture shapes of 1102 and 1820, 674 county counts; no licence stated. (Read: tables and shapes)
+- Mostern and Meeks, 2022: [The Digital Gazetteer of the Song Dynasty](https://d-scholarship.pitt.edu/44108/). households of 980 and 1085 with coordinates; site keeps programs out. (Read: landing page and release notes)
+- Harvard and Fudan, 2016: [China Historical GIS, version 6](https://chgis.fas.harvard.edu/data/chgis/v6/). old borders of China; may not be passed on. (Read: search result only)
+- Hartwell, 2015: [Hartwell China Historical GIS](https://chgis.fas.harvard.edu/data/hartwell). approximate borders for 742, 1080, 1200, 1290, 1391. (Read: landing page)
+- Cao, 2024: [The Population History of China (1368-1953)](https://cqh.hku.hk/?p=20439). estimates by prefecture for nine years; under copyright. (Read: book page)
+- Wu and Bol: [Jinhua population figures](https://chinalocal.omeka.fas.harvard.edu/jinhua-population). one prefecture from 280 to 2001; checks our reading. (Read: table and notes)
 
 ## Data sets from GitHub
 
@@ -204,7 +219,7 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - Ward and others, 2016: [Dynamic calibration of agent-based models using data assimilation](https://doi.org/10.1098/rsos.150703). (Read: methods and results)
 - Wheldon and others, 2013: [Reconstructing Past Populations With Uncertainty From Fragmentary Data](https://doi.org/10.1080/01621459.2012.737729). (Read: methods and results)
 - Wilson and others, 2026: [The impact of subsistence change on demography: Theory-informed Approximate Bayesian Computation reveals 4-fold increase in carrying capacity following economic intensification](https://doi.org/10.1016/j.jas.2026.106523). (Read: abstract or landing page)
-- Zheng and Wu, 2026: [County-level population dataset of ancient China in 2, 742, 1102 &amp; 1820 AD](https://doi.org/10.1038/s41597-026-07086-6). (Read: methods and results; not read in full)
+- Zheng and Wu, 2026: [County-level population dataset of ancient China in 2, 742, 1102 & 1820 AD](https://doi.org/10.1038/s41597-026-07086-6). (Read: methods, data description and validation; read through PubMed Central)
 
 ## How real people reacted to famine, prices and disease
 
@@ -453,7 +468,7 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - Cortial and others, 2019: [Procedural Tectonic Planets](https://doi.org/10.1111/cgf.13614). (Read: not read in full)
 - Currie and Mace, 2009: [Political complexity predicts the spread of ethnolinguistic groups](https://doi.org/10.1073/pnas.0804698106). (Read: not read in full)
 - Derex and others, 2013: [Experimental evidence for the influence of group size on cultural complexity](https://doi.org/10.1038/nature12774). (Read: not read in full)
-- Dodd and others, 2026: [Guards &amp; Wards: The Creative Labour of GMs and Considerations for Designing with AI](https://doi.org/10.1145/3831320). (Read: not read in full)
+- Dodd and others, 2026: [Guards & Wards: The Creative Labour of GMs and Considerations for Designing with AI](https://doi.org/10.1145/3831320). (Read: not read in full)
 - Donges and others, 2020: [Earth system modeling with endogenous and dynamic human societies: the copan:CORE open World–Earth modeling framework](https://doi.org/10.5194/esd-11-395-2020). (Read: not read in full)
 - Ellis and others, 2013: [Used planet: A global history](https://doi.org/10.1073/pnas.1217241110). (Read: not read in full)
 - Feng and others, 2025: [Web World Models](https://arxiv.org/abs/2512.23676). (Read: not read in full)
@@ -467,7 +482,7 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - Gobbi and Goñi, 2020: [Childless Aristocrats: Inheritance and the Extensive Margin of Fertility](https://doi.org/10.1093/ej/ueaa126). (Read: not read in full)
 - Grimm and others, 2005: [Pattern-Oriented Modeling of Agent-Based Complex Systems: Lessons from Ecology](https://doi.org/10.1126/science.1116681). (Read: not read in full)
 - Grimm and others, 2020: [The ODD Protocol for Describing Agent-Based and Other Simulation Models: A Second Update to Improve Clarity, Replication, and Structural Realism](https://doi.org/10.18564/jasss.4259). (Read: not read in full)
-- Grinblat and Bucklew, 2017: [Subverting historical cause &amp; effect](https://doi.org/10.1145/3102071.3110574). (Read: not read in full)
+- Grinblat and Bucklew, 2017: [Subverting historical cause & effect](https://doi.org/10.1145/3102071.3110574). (Read: not read in full)
 - 2024: [Growth–Decline Patterns and Durations of Empires](https://doi.org/10.1017/9781009427814.018). Large empires spend about 180 years at more than half their largest size, lesser major states about 100: Taagepera 2024 (not read in full). Curves of single empires: Taagepera 1997 (not read in full). (Read: not read in full)
 - Génevaux and others, 2013: [Terrain generation using procedural models based on hydrology](https://doi.org/10.1145/2461912.2461996). (Read: not read in full)
 - Gómez and Verdú, 2017: [Network theory may explain the vulnerability of medieval human settlements to the Black Death pandemic](https://doi.org/10.1038/srep43467). (Read: not read in full)

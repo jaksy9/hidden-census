@@ -43,6 +43,8 @@ All scores: [results/README.md](results/README.md).
 
 **How few counts are enough?** One district total per 50 x 50 km halves HYDE's error. Totals of districts are worth far more than single villages: 25 of them do the work of about 250.
 
+**China by prefecture.** The old Chinese handbooks give a count for about 280 prefectures in 1080, 1102 and 1820, for the north in 1207 and for most of China in 1290. We read them out and checked them: [research/china](research/china/README.md). HYDE has 30 % of the people in the wrong prefecture around 1100 and 24 % around 1820. Knowing the total of every prefecture halves its error on blocks of 56 km.
+
 ![Our map, HYDE, and how sure ours is](research/map_1470/map_1470.png)
 
 ## Run it
@@ -106,7 +108,7 @@ python -m hidden_census score my_method.py:nearest_year
 | Read more | |
 |---|---|
 | [data/datasets.csv](data/datasets.csv) | the source of each table and how it was checked |
-| [docs/sources.md](docs/sources.md) | everything we read for this project, 512 links; as a table in [docs/sources.csv](docs/sources.csv) |
+| [docs/sources.md](docs/sources.md) | everything we read for this project, 527 links; as a table in [docs/sources.csv](docs/sources.csv) |
 | [docs/number-check.md](docs/number-check.md) | how well AI helpers copy old tables: 827 of 839 numbers right |
 
 **The counts are not the truth.** Before 1800 most of them are estimates by historians. A perfect method would still seem to miss by several percent.
@@ -124,7 +126,8 @@ python -m hidden_census score my_method.py:nearest_year
 ## Not done yet
 - the list of years that were really counted, province by province, for Italy
 - more years before 1700, outside England, China and the Low Countries
-- counts for China by prefecture: its 17 provinces are about ten times wider than our rule of thumb allows
+- China between 1300 and 1800: no counts by prefecture for the whole empire
+- borders of the old Chinese prefectures that we may pass on
 - an estimate of how uncertain the counts themselves are
 - sealed countries for the final test
 - a licence for the code
