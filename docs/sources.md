@@ -1,16 +1,17 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 476 links.
+Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 500 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
-- **131 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
+- **157 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
 - **Everything else was only read online.** Here are the link and what we noted. Such a page can change or disappear.
 - **"Read" says how far a source was read.** Without it, that was not noted. Many papers were read through a tool that returns a summary, so compare a number with the original before you publish it.
 - Titles come from arXiv and Crossref. Where neither knows the source, the short name from the notes is shown.
 
 ## Contents
 
-- [Tables of old counts](#tables-of-old-counts): 28
+- [Tables of old counts](#tables-of-old-counts): 30
+- [Data sets from GitHub](#data-sets-from-github): 22
 - [Evidence and data on past populations](#evidence-and-data-on-past-populations): 60
 - [Methods to fill gaps, and HYDE](#methods-to-fill-gaps-and-hyde): 46
 - [How real people reacted to famine, prices and disease](#how-real-people-reacted-to-famine-prices-and-disease): 46
@@ -38,10 +39,12 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - [History Lab, Vecinos, familias y habitantes seculares según el Catastro de Ensenada (1752)](https://historylab.es/es/vecinos-familias-y-habitantes-seculares-segun-el-catastro-de-ensenada-1752/). (Read: web page, extraction model)
 - Iglesies, 1957: [Distribucio comarcal de la poblacio catalana a la primera meitat del segle XVI](https://publicacions.iec.cat/repository/pdf/00000266/00000046.pdf). (Read: full text through extraction model (noisy OCR). File: `papers/Iglesies 1957 - Distribucio comarcal de la poblacio catalana a la primera meitat del segle XVI.pdf`)
 - INE: [Censo de pecheros. Carlos I, 1528, volume 1](https://www.ine.es/prodyser/pubweb/censo_pecheros/tomo1.pdf). (Read: first 100k characters of 702k, read through an extraction model. File: `papers/Spanish census 1528 - Censo de pecheros tomo 1.pdf`)
-- Insee: [Statistique generale de la France, Territoire et population](https://www.insee.fr/fr/statistiques/2591293). (Read: from the official file by code. File: `tables/`)
+- Insee: [Statistique generale de la France, Territoire et population](https://www.insee.fr/fr/statistiques/2591293). (Read: from the official file by code. File: `tables/TERR_T85.dbf, TERR_T86.dbf, TERR_T117.dbf`)
+- Istat: [Limiti amministrativi storici 1911: borders of the Italian provinces in 1911](https://www.istat.it/storage/cartografia/confini-amministrativi-storici/Limiti_1911.zip). to sum HYDE over the provinces that the Italian table of counts uses. (Read: files used by code. File: `borders/Italy provinces 1911 - Istat/`)
 - Japanese Wikipedia: [Population statistics of Edo Japan, after Hayami Akira](https://ja.wikipedia.org/wiki/江戸時代の日本の人口統計). (Read: copied by an AI helper)
 - [Malanima, Appendice (statistical appendix, il Mulino)](https://www.mulino.it/edizioni/volumi/espansioni/malanima/appendice_malanima.pdf). (Read: table pages. File: `papers/Malanima - Appendice statistica Italia.pdf`)
 - Mariella, Postigliola and Rota, 2020: [A Reconstruction of the Italian Provincial Population (ca. 1770-1861), Rivista di storia economica 36](https://doi.org/10.1410/98355). (Read: numbers read by code from the PDF. File: `papers/Mariella Postigliola Rota 2020 - Reconstruction of the Italian provincial population - journal.pdf`)
+- Mariella, Postigliola and Rota, 2020: [A Reconstruction of the Italian Provincial Population (ca. 1770-1861), copy on Academia](https://www.academia.edu/67511175/A_reconstruction_of_the_italian_provincial_population_ca_1770_1861_a_new_dataset). same paper as in Rivista di storia economica. (Read: numbers read by code from the PDF. File: `papers/Mariella Postigliola Rota 2020 - Reconstruction of the Italian provincial population - academia copy.pdf`)
 - Ni Yuping, 2020: [China's Road in the Great Divergence, thesis; table 1.1 after Cao Shuji](https://pure.rug.nl/ws/files/135977939/Complete_thesis.pdf). (Read: table page via fetch extract; read from the PDF by code. File: `papers/Ni Yuping 2020 - Chinas road in the great divergence - with Cao Shuji table 1.1.pdf`)
 - Perez Garcia: [La demografia espanola en la primera mitad del siglo XVIII](https://ifc.dpz.es/recursos/publicaciones/23/68/01seccion1.pdf). (Read: first 100k of 620k characters, extraction model. File: `papers/Perez Garcia - La demografia espanola en la primera mitad del siglo XVIII.pdf`)
 - [swepophist by Johan Junkka, county populations 1749-1860](https://github.com/junkka/swepophist). (Read: data file. File: `datasets/swepophist 714ce13.zip`)
@@ -54,12 +57,37 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - [Zhang Tingyu et al. 1739, Mingshi (History of Ming), juan 45, Geography](https://daizhige.org/%E5%8F%B2%E8%97%8F/%E6%AD%A3%E5%8F%B2/%E6%98%8E%E5%8F%B2/%E5%8D%B7045.html). (Read: web page via fetch extract)
 - [Zhang Tingyu et al. 1739, Mingshi (History of Ming), juan 46, Geography](https://daizhige.org/%E5%8F%B2%E8%97%8F/%E6%AD%A3%E5%8F%B2/%E6%98%8E%E5%8F%B2/%E5%8D%B7046.html). (Read: web page via fetch extract)
 
+## Data sets from GitHub
+
+- [adsouza/time-fly](https://github.com/adsouza/time-fly). 1823 cities with lat/lon and [year, pop] pairs, sources tagged per city (incl. chandler1987); compiled by a third party. (Read: files copied, version ef79a51. File: `datasets/time-fly ef79a51.zip`)
+- [alexandrosm/demograph](https://github.com/alexandrosm/demograph). Population by Cliopatria polity, derived from HYDE by a third party (method not checked). (Read: files copied, version d0378dd. File: `datasets/demograph d0378dd.zip`)
+- [CreatingData/Historical-Populations](https://github.com/CreatingData/Historical-Populations). US places, merged CESTA + Wikipedia (error-prone per author). (Read: files copied, version c7ef492. File: `datasets/Historical-Populations c7ef492.zip`)
+- [datasets/sweden-population](https://github.com/datasets/sweden-population). Sweden national, Statistics Sweden. (Read: files copied, version a52dff2. File: `datasets/sweden-population a52dff2.zip`)
+- [emileDesmaili/enso-famine-paper](https://github.com/emileDesmaili/enso-famine-paper). European grain harvest/price series (columns = sites); Famines and food disruptions list; NAO reconstruction. (Read: files copied, version 28cf5f6. File: `datasets/enso-famine-paper 28cf5f6.zip`)
+- [erikfetzer/worldhistory-map-web](https://github.com/erikfetzer/worldhistory-map-web). Chandler city populations (Reba et al. 2016 geocoded); wide table, one column per year; latin-1 characters; Modelski ancient (Reba); wide table, one column per year; latin-1 characters; Modelski modern (Reba); wide table, one column per year; latin-1 characters. (Read: files copied, version a9bba2c. File: `datasets/worldhistory-map-web a9bba2c.zip`)
+- [evansd/uk-ceremonial-counties](https://github.com/evansd/uk-ceremonial-counties). UK ceremonial counties: 74 features, closest found to historic English counties (NOT identical: has Cumbria, Greater London, Greater Manchester etc.; lacks Cumberland, Westmorland, Huntingdonshire, Middlesex); Irish counties. (Read: files copied, version 2b63603. File: `datasets/uk-ceremonial-counties 2b63603.zip`)
+- [fzhu2e/paper-volcENSO](https://github.com/fzhu2e/paper-volcENSO). (Read: files copied, version 19ef135. File: `datasets/paper-volcENSO 19ef135.zip`)
+- [JoshData/historical-state-population-csv](https://github.com/JoshData/historical-state-population-csv). US states only. (Read: files copied, version df66a9e. File: `datasets/historical-state-population-csv df66a9e.zip`)
+- [junkka/histmaps](https://github.com/junkka/histmaps). (Read: files copied, version 1f8878c. File: `datasets/histmaps 1f8878c.zip`)
+- [mdlincoln/europop](https://github.com/mdlincoln/europop). European city populations (R package europop); 0 and NA mean missing/small; Coordinates for those cities. (Read: files copied, version ce0810c. File: `datasets/europop ce0810c.zip`)
+- [nvkelso/natural-earth-vector](https://github.com/nvkelso/natural-earth-vector). Natural Earth first-level units: IRL counties, CHN provinces, JPN prefectures, SWE, FIN, FRA departments, ITA provinces. Modern borders; England is split into modern unitaries (shapefile: .shp/.shx/.prj beside it); Natural Earth countries (shapefile: .shp/.shx/.prj beside it). (Read: files copied, version ca96624. File: `datasets/natural-earth-vector ca96624.zip`)
+- [open-numbers/ddf--gapminder--systema_globalis](https://github.com/open-numbers/ddf--gapminder--systema_globalis). Gapminder country totals. (Read: files copied, version ee19060. File: `datasets/ddf--gapminder--systema_globalis ee19060.zip`)
+- [owid/co2-data](https://github.com/owid/co2-data). (Read: files copied, version 7c2082b. File: `datasets/co2-data 7c2082b.zip`)
+- [owid/importers](https://github.com/owid/importers). HYDE country totals (space separated). `region` = numeric country code, see HYDE_country_codes.xlsx beside it (826=UK: 1.70 M in 1000, 6.33 M 1300, 2.90 M 1400). HYDE release number not stated in file (likely 3.2); Code to country name; OWID merged country series. (Read: files copied, version 8c9f2ac. File: `datasets/owid_importers 8c9f2ac.zip`)
+- [paleoDA/ce_fields](https://github.com/paleoDA/ce_fields). eVolv2k v3 (Toohey & Sigl). (Read: files copied, version d7cb44d. File: `datasets/ce_fields d7cb44d.zip`)
+- [paleomitchelljs/timeline](https://github.com/paleomitchelljs/timeline). (Read: files copied, version 901c2fe. File: `datasets/timeline 901c2fe.zip`)
+- [rohitkast/people-earth](https://github.com/rohitkast/people-earth). OWID population density by country (HYDE 2023 before 1800). (Read: files copied, version f1f0093. File: `datasets/people-earth f1f0093.zip`)
+- [serroba/histeclipse](https://github.com/serroba/histeclipse). eVolv2k v4 eruptions as column arrays; Global temperature stacks (Kaufman, Osman, Bova): coarse time steps. (Read: files copied, version cd1a547. File: `datasets/histeclipse cd1a547.zip`)
+- [Seshat-Global-History-Databank/cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria). Seshat Cliopatria polity borders (was already there; checkout may be needed). (Read: files copied, version 04b4e06. File: `datasets/cliopatria 04b4e06.zip`)
+- [Tristan-Hotham/plague-map](https://github.com/Tristan-Hotham/plague-map). Biraben/Buentgen digitised plague outbreaks, town-years, geocoded. Presence only, NOT mortality; one row per town; towns first hit. (Read: files copied, version 2040a60. File: `datasets/plague-map 2040a60.zip`)
+- [willhs/footsteps](https://github.com/willhs/footsteps). (Read: files copied, version 661accf. File: `datasets/footsteps 661accf.zip`)
+
 ## Evidence and data on past populations
 
 - [1787](https://github.com/otoperalias/Lordships). Spain (17871860-1930 | municipalities; 9,130 fixed units from 1860 | 1808-14 | 1787 on GitHub, no licence stated.
 - [1860-1930](https://diposit.ub.edu/items/fb54dce5-2895-4c0e-b447-67c7adf71f94/full). Spain (17871860-1930 | municipalities; 9,130 fixed units from 1860 | 1808-14 | 1787 on GitHub, no licence stated.
 - [2018](https://www.repository.cam.ac.uk/handle/1810/303271). Thirty Years' War: building fell 32 / 41 / 68 % where population loss was <33 / 33-66 / >66 % (Ljungqvist 2022). Lowest 3-4 years after big plague outbreaks (2018). (Read: abstract or landing page)
-- [A perfect storm](https://github.com/christianvedels/A_perfect_storm). DenmarkB | 1,659-1,779 parishes; 1787, 1801, 1834, 1840, 1845, 1850, 1860, 1880, 1901 (I counted) | 1825 storm opened a sea channel: +27 % by 1901 (Vedel | GitHub, direct. No licence stated: ask. The total falls 1845-1850 (1.
+- [A perfect storm](https://github.com/christianvedels/A_perfect_storm). DenmarkB | 1,659-1,779 parishes; 1787, 1801, 1834, 1840, 1845, 1850, 1860, 1880, 1901 (I counted) | 1825 storm opened a sea channel: +27 % by 1901 (Vedel | GitHub, direct. No licence stated: ask. The total falls 1845-1850 (1. (File: `datasets/Denmark parishes - Popdata.csv`)
 - [Alfani & Percoco](https://www.ehes.org/wp/EHES_106.pdf). Italy (Alfani & Percoco | 35 cities at 50-year steps from 1600, with deaths | 1629-30 plague, median 38 % dead | numbers partly in PDF. (Read: full text through a reading tool)
 - [Bevan 2012](https://discovery-pp.ucl.ac.uk/1341767/1/1341767_ant0860492.pdf). needs a persons-per-hearth factor. The 4.75 used for Domesday is itself called a guess (Bevan 2012). (Read: full text through a reading tool)
 - Boillet and others, 2024: [The Socface Project: Large-Scale Collection, Processing, and Analysis of a Century of French Censuses](https://arxiv.org/abs/2404.18706). (Read: full text through a reading tool)
@@ -353,7 +381,7 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - Bennett and others, 2025: [Cliopatria - A geospatial database of world-wide political entities from 3400BCE to 2024CE](https://doi.org/10.1038/s41597-025-04516-9).
 - Bird and others, 2022: [p3k14c, a synthetic global database of archaeological radiocarbon dates](https://doi.org/10.1038/s41597-022-01118-7). (Read: not read in full)
 - Chini and others, 2021: [Land-use harmonization datasets for annual global carbon budgets](https://doi.org/10.5194/essd-13-4175-2021). (Read: not read in full)
-- [DANS](https://doi.org/10.17026/dans-25g-gez3). ... Confirmed with the original files of version 3.2 (DANS), which feeds the climate models' land maps, and of the newest version 3.5 (Utrecht). Its totals do contain the Black Death. But it gives each province one fixed share of i.
+- [DANS](https://doi.org/10.17026/dans-25g-gez3). ... Confirmed with the original files of version 3.2 (DANS), which feeds the climate models' land maps, and of the newest version 3.5 (Utrecht). Its totals do contain the Black Death. But it gives each province one fixed share of i. (File: `maps/HYDE 3.2.1/`)
 - [Díaz-Téllez 2026](https://consensus.app/papers/details/w:0b986ae9-9aa4-44a9-bb9c-c3ba4e4aa182/). ... A review of 127 works finds many uses of the main theory but few real tests (Díaz-Téllez 2026, not read in full). The best known model fits population density well but not the shape of single states: Madge 2019 (not read in full). (Read: not read in full)
 - [ESTER](https://ester-project.org/). ESTER, Kiel, about 2 million euros from the EU, since September 2025.
 - [Estimate, update 2024](https://www.researchgate.net/publication/396700970_Estimating_Swedens_population_in_the_Early_Modern_Period_-_methods_and_numbers_update_2024). Sweden | Counties, six years 1571 to 1751 | Estimate, update 2024. (Read: not read in full)
