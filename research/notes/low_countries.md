@@ -69,6 +69,7 @@ The [Historical Atlas of the Low Countries](https://doi.org/10.34894/BTKFHV) dra
 
 - **15.5 % of the people are in the wrong territory,** 20.2 % with HYDE's map of 1400. If a household held between 4 and 6 people, different from territory to territory, it is 13 to 20 %.
 - A household had about four to five people. So 9 to 12 people per household (Hainaut, Amiens, Vermandois) mean that HYDE has far too many people there, or that the lists missed many.
+- **The biggest towns are missing from most lists of the south:** Ghent, Bruges, Ypres, Lille, Arras, Amiens, Mons, Valenciennes and others, and Leiden and Dordrecht in Holland. Their places are left out of HYDE's sum too. HYDE's grid could still spill some of their people into the villages around them, so we repeated the comparison without everything within 8 and 12 km of 36 missing towns: 15.7 and 16.1 %. The districts of Hainaut (19.5 to 20.5 %) and Holland (25 to 28 %) hardly change either.
 - **Holland in 1400 is almost empty on HYDE's map:** 18,500 people in the area where 39,500 households were counted in 1477. In 1500 it has 148,100.
 
 **Inside the three regions, people in the wrong district:**
