@@ -1,6 +1,6 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 500 links.
+Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 501 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
 - **157 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
@@ -12,7 +12,7 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 
 - [Tables of old counts](#tables-of-old-counts): 30
 - [Data sets from GitHub](#data-sets-from-github): 22
-- [Evidence and data on past populations](#evidence-and-data-on-past-populations): 60
+- [Evidence and data on past populations](#evidence-and-data-on-past-populations): 61
 - [Methods to fill gaps, and HYDE](#methods-to-fill-gaps-and-hyde): 46
 - [How real people reacted to famine, prices and disease](#how-real-people-reacted-to-famine-prices-and-disease): 46
 - [Groups and society](#groups-and-society): 41
@@ -126,6 +126,7 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - [openICPSR](https://www.openicpsr.org/openicpsr/project/186141/version/V1/view?type=file). US counties (openICPSRUS cities | 1790-1950; 1790-2010 | frontier | counties: licence not stated; cities on GitHub.
 - [p3k14c](https://github.com/people3k/p3k14c). Radiocarbon | world | fails here: 2,000 simulated dates did not reliably show the Black Death; timing 70-130 years off (Contreras & Meadows 2014 | p3k14c | digs follow research money. (File: `datasets/p3k14c f61462b.zip`)
 - [paper](https://accesson.kr/rks/assets/pdf/7705/journal-13-3-89.pdf). the poor go unrecorded; hearths survive when people die (Roosen & Curtis 2018). Korean registers may hold only 30-50 % of people (paper). (Read: full text through a reading tool)
+- Paping, 2014: [General Dutch population development 1400-1850: cities and countryside](https://pure.rug.nl/ws/portalfiles/portal/15865622/articlesardinie21sep2014.pdf). Dutch provinces every 50 years from 1400 to 1849, appendix C; compared with HYDE. (Read: numbers through a reading tool, sums checked; PDF not compared yet)
 - [Pfister & Fertig 2024](https://www.degruyterbrill.com/document/doi/10.1515/ger-2024-0064/html). Germany, Thirty Years' War: no open regional before/after table found. The best overview, Pfister & Fertig 2024, is paywalled. One study uses 111 cities, 1600-1674, but publishes no file.
 - [Prussia, iPEHD](https://ifo.de/en/iPEHD). Prussia, iPEHD | 308-574 counties, 1816-1901 | 1840s | free, cite and email them; 1.4 MB zip.
 - [Roosen & Curtis 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6472643). the poor go unrecorded; hearths survive when people die (Roosen & Curtis 2018). Korean registers may hold only 30-50 % of people (paper). (Read: full text through a reading tool)
