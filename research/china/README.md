@@ -11,11 +11,11 @@
 | 1207 | 金史 地理志 | 182 | registered households | the north only |
 | 1290 | 元史 地理志 | 156, and 14 of other years | households and persons | **the north is much too low**: old lists of 1252 and 1270 |
 | 1393, 1491, 1578 | 明史 地理志 | 18, 28, 28 | tax households | only the two capital regions; a tax list, not a count |
-| 1461 | 明一統志 | **1,362 counties** | li, in theory 110 households each | tells the relative size at best |
+| 1461 | 明一統志 | **1,362 counties** | li, in theory 110 households each | good for shares, not for totals |
 | 1820 | 嘉慶重修一統志 | 268, and 8 without a count | **people of all ages** | a few impossible values |
 
 - The table is [counts.csv](counts.csv), the counties are in [ming_counties_1461.csv](ming_counties_1461.csv). Names are as in the books.
-- **The gap: 1300 to 1800.** No book gives real counts for the whole empire in this time. The historian Cao Shuji has estimates by prefecture for 1393, 1580, 1630, 1680 and 1776 ([book, 2024](https://cqh.hku.hk/?p=20439)). They are under copyright, and we found no open file.
+- **The gap: 1393 to 1820.** For 1393 we have real counts by province, and the county values of 1461 fill them in (see below). After that no book gives real counts for the whole empire. The historian Cao Shuji has estimates by prefecture for 1393, 1580, 1630, 1680 and 1776 ([book, 2024](https://cqh.hku.hk/?p=20439)). They are under copyright, and we found no open file.
 - 980 (太平寰宇記) also has counts, but its text is mostly not typed on Wikisource yet.
 
 ## Are our numbers right?
@@ -53,9 +53,43 @@ A test with real counts of 674 counties in 110 prefectures (from Zheng and Wu, a
 | prefecture totals, spread evenly | 25 % | 18 % | 13 % |
 | **prefecture totals, HYDE inside** | **20 %** | **13 %** | **9 %** |
 
-**Yes, for maps with blocks of 50 km and more.** There the total of every prefecture halves HYDE's error. For single counties a fifth stays wrong. The county values of 1461 may help there; that is not tested yet.
+**Yes, for maps with blocks of 50 km and more.** There the total of every prefecture halves HYDE's error. For single counties a fifth stays wrong.
 
 Not in this test: errors in the prefecture totals themselves. The 110 prefectures lie mostly in the south.
+
+## Can we bridge the years without a count?
+We hid a count, estimated it from the counts before and after, and compared. The bridge moves the share of every area evenly from one year to the other.
+
+![Share of households in the wrong place for HYDE, the bridge and the county values of 1461](bridge_test.png)
+
+| Hidden count | Areas | HYDE | Bridge | Only the count before |
+|---|---:|---:|---:|---:|
+| 1207, north, from 1102 and 1820 | 106 | 36 % | 26 % | 27 % |
+| 1290, south, from 1102 and 1820 | 103 | 41 % | 26 % | 25 % |
+| the same with Sichuan | 110 | 46 % | 32 % | 32 % |
+| 1393, Nanjing region, from 1290 and 1820 | 15 | 39 % | 16 % | 17 % |
+
+- **The bridge beats HYDE in every test**, by 10 to 22 points (90 % intervals 5 to 14, 8 to 19 and 7 to 32).
+- **It is still rough.** For a single area only 8 of 10 estimates are within a factor of about 3, and it is hardly better than the count before alone.
+- **Wars break it.** The largest misses are Sichuan and the Huai front after the Mongol conquest, and the old border between Song and Jin.
+- **The pattern swings back.** 1102 and 1820 are more alike (20 % apart) than 1102 and 1290 (32 %). So a long gap is not much worse than a short one.
+- Two counts only 22 years apart, 1080 and 1102, already differ by 9 %. That is roughly the floor.
+
+## The county values of 1461 are the better way
+The li are household groups of the tax register. The system was set up in 1381, and the table shows that the numbers of 1461 still fit the counts of 1393.
+
+| Check against the counts of 1393 | Areas | HYDE | li of 1461 |
+|---|---:|---:|---:|
+| prefectures of the Nanjing region | 15 | 39 % | **10 %** |
+| provinces | 13 | 36 % | **10 %** |
+
+So we can draw China around 1393: every province as counted in 1393, inside it the li of its counties. That is [china_1393.csv](china_1393.csv), 203 prefectures. HYDE has 46 % of the people in another prefecture than this map: far too few in Jiangxi and around Suzhou, far too many in Sichuan, Henan and the northwest.
+
+**Limits:**
+- Soldiers' families are not in the counts of 1393. That makes the north and the borders too low.
+- 170 of the 1,362 counties (8 % of the li) were placed by their neighbours in the book, not by name. A few prefectures miss a county, so a single low value can be wrong.
+- Between 1500 and 1800 nothing could be checked. From the tests we expect about a quarter of the people in the wrong place there, a fifth with the right totals for every province.
+- Left out: see `SKIP` in [units.py](units.py). The main one is Kaifeng in 1207, whose number is 7 times that of 1152.
 
 ## What may be passed on
 | Source | Rights | What we do |
@@ -69,4 +103,4 @@ Not in this test: errors in the prefecture totals themselves. The 110 prefecture
 **So the counts can be public, the borders not.** A public map needs borders of our own or a permission.
 
 ## How to repeat it
-`fetch_books.py` gets the text, `handbook_1820_text.py`, `handbook_1820_entries.py` and `handbook_1820_numbers.py` read the book of 1820, `make_table.py` reads the others and writes the table, `ming_counties.py` writes the counties, `hyde_test.py` runs the tests. Run them in this order in one folder.
+`fetch_books.py` gets the text, `handbook_1820_text.py`, `handbook_1820_entries.py` and `handbook_1820_numbers.py` read the book of 1820, `make_table.py` reads the others and writes the table, `ming_counties.py` writes the counties, `hyde_test.py` tests HYDE, `ming_place.py` puts the Ming counties on the map, and `bridge_test.py` runs the hidden years (areas in `units.py`, scores in [bridge_scores.csv](bridge_scores.csv)). Run them in this order in one folder.

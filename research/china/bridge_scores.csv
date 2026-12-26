@@ -1,0 +1,31 @@
+test,units,method,wrong_place_percent,low,high,off_by_more_than_2_percent,factor_80
+"1290, south",110,bridge,31.8,25.9,37.5,40,3.81
+"1290, south",110,"first count, nothing changes",31.7,25.3,38.0,38,3.89
+"1290, south",110,only 1820,35.3,29.9,40.7,51,4.18
+"1290, south",110,HYDE,45.8,40.0,51.2,67,5.93
+"1290, south",110,spread evenly,49.6,43.5,55.2,69,6.8
+"1290, south without Sichuan",103,bridge,26.1,21.2,31.2,36,3.26
+"1290, south without Sichuan",103,"first count, nothing changes",25.4,20.5,30.9,35,3.51
+"1290, south without Sichuan",103,only 1820,31.5,26.3,37.0,47,3.38
+"1290, south without Sichuan",103,HYDE,41.1,35.6,45.9,64,5.05
+"1290, south without Sichuan",103,spread evenly,44.7,38.8,49.9,64,5.86
+"1207, north",106,bridge,26.5,23.1,29.7,32,2.72
+"1207, north",106,"first count, nothing changes",26.8,23.4,30.2,33,2.78
+"1207, north",106,only 1820,28.6,24.8,32.1,34,2.6
+"1207, north",106,HYDE,35.9,30.5,40.8,45,3.02
+"1207, north",106,spread evenly,35.0,30.5,39.0,52,3.32
+"1393, southern capital region",15,bridge,16.4,10.4,21.1,7,1.83
+"1393, southern capital region",15,"first count, nothing changes",17.4,11.3,22.9,7,1.91
+"1393, southern capital region",15,only 1820,29.2,19.9,34.7,40,2.46
+"1393, southern capital region",15,HYDE,38.6,23.5,45.5,40,2.84
+"1393, southern capital region",15,spread evenly,46.5,32.0,54.6,73,3.58
+"1393, southern capital region",15,county values of 1461,9.7,6.0,14.1,13,1.52
+"1393, 13 provinces",13,only 1820,24.4,15.5,32.6,38,2.31
+"1393, 13 provinces",13,HYDE,36.3,21.4,46.4,54,4.03
+"1393, 13 provinces",13,spread evenly,45.5,30.3,55.6,46,5.16
+"1393, 13 provinces",13,county values of 1461,9.8,5.8,12.9,0,1.37
+"1393, south, against the county values",110,bridge,25.9,21.5,30.3,44,2.65
+"1393, south, against the county values",110,"first count, nothing changes",28.4,23.0,33.5,46,3.32
+"1393, south, against the county values",110,only 1820,34.3,29.6,38.6,55,3.61
+"1393, south, against the county values",110,HYDE,46.3,40.8,50.4,70,5.56
+"1393, south, against the county values",110,spread evenly,50.3,44.2,55.6,71,6.02

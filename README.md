@@ -45,6 +45,8 @@ All scores: [results/README.md](results/README.md).
 
 **China by prefecture.** The old Chinese handbooks give a count for about 280 prefectures in 1080, 1102 and 1820, for the north in 1207 and for most of China in 1290. We read them out and checked them: [research/china](research/china/README.md). HYDE has 30 % of the people in the wrong prefecture around 1100 and 24 % around 1820. Knowing the total of every prefecture halves its error on blocks of 56 km.
 
+**Can we bridge years without a count?** Roughly. We hid the counts of 1207, 1290 and 1393 and estimated them from the years around them: 16 to 32 % of the households land in the wrong place, against 36 to 46 % for HYDE. The household groups of 1,362 Ming counties do better (10 %), so we have a first map of China [around 1393](research/china/README.md#the-county-values-of-1461-are-the-better-way).
+
 ![Our map, HYDE, and how sure ours is](research/map_1470/map_1470.png)
 
 ## Run it
@@ -126,7 +128,7 @@ python -m hidden_census score my_method.py:nearest_year
 ## Not done yet
 - the list of years that were really counted, province by province, for Italy
 - more years before 1700, outside England, China and the Low Countries
-- China between 1300 and 1800: no counts by prefecture for the whole empire
+- China between 1500 and 1800: no counts for the whole empire, and nothing to check an estimate with
 - borders of the old Chinese prefectures that we may pass on
 - an estimate of how uncertain the counts themselves are
 - sealed countries for the final test
