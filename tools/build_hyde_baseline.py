@@ -142,6 +142,9 @@ SWEDEN = {"stockholm": "Stockholm", "uppsala": "Uppsala", "sodermanland": "Söde
           "jamtland": "Middle North", "vasterbotten": "Far North", "norrbotten": "Far North"}
 
 
+NETHERLANDS = {"drenthe": "Drenthe", "friesland": "Friesland", "gelderland": "Gelderland", "groningen": "Groningen",
+               "noord holland": "Holland", "zuid holland": "Holland", "limburg": "Limburg", "noord brabant": "North-Brabant",
+               "overijssel": "Overijssel", "utrecht": "Utrecht", "zeeland": "Zeeland"}  # Flevoland was under water
 SPAIN = {"Galicia": "Galicia", "Asturias": "Asturias", "Castilla y León": "Old Castile & Leon", "Cantabria": "Old Castile & Leon",
          "La Rioja": "Old Castile & Leon", "País Vasco": "Basque Country & Navarre", "Foral de Navarra": "Basque Country & Navarre",
          "Aragón": "Aragon", "Cataluña": "Catalonia", "Valenciana": "Valencia", "Murcia": "Murcia", "Andalucía": "Andalusia",
@@ -196,6 +199,7 @@ def main() -> None:
         "France": points(modern("France", france()), {"France"}, (41.2, 51.2, -5.2, 9.7)),
         "Italy": points(italy(), {"Italy"}, (35.2, 47.3, 6.4, 18.8)),
         "Spain": points(spain(), {"Spain"}, (35.8, 44, -9.5, 4.6)),
+        "Netherlands": points(modern("Netherlands", NETHERLANDS), {"Netherlands"}, (50.7, 53.7, 3.2, 7.3)),
         "Sweden": points(modern("Sweden", SWEDEN), {"Sweden"}, (55.2, 69.2, 10.8, 24.3)),
         "Ireland": points([(county(f["properties"]), sg.shape(f["geometry"]).buffer(0)) for f in ie]
                           + [(None, sg.shape(f["geometry"]).buffer(0)) for f in uk if f["properties"]["county"] in near_ireland],

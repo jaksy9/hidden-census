@@ -17,6 +17,7 @@ How many people does a guess put into the wrong region of a country? Lower is be
 | England | 1290, 1377, 1600, 1761 | 5.3 % | 11.3 % |
 | China | 1580, 1770 | 6.4 % | 20.0 % |
 | Japan | 1750 to 1840, six years | 1.1 % | 7.1 % |
+| Netherlands | 1650, 1750 | 6.7 % | 11.3 % |
 | Spain | 1752, 1787 | 2.5 % | 5.7 % |
 | Sweden | 1772 to 1830, four years | 2.3 % | 7.1 % |
 | Italy, after 1800 | 1821, 1841 | 1.4 % | 11.5 % |
@@ -82,8 +83,9 @@ python -m hidden_census score my_method.py:nearest_year
 | France | 86 departments | 1801 to 1836 | yes | Licence Ouverte 2.0 |
 | Spain | 12 regions | 1705, 1752, 1787, 1797 | 1787 and 1797 | none stated for 1705 and 1752 |
 | Italy | 69 provinces | 1774 to 1861 | no, by hand | none stated |
+| Netherlands | 10 provinces | 1500 to 1849 | no, by hand | personal use only |
 
-**Italy needs one step by hand.** Its paper sits on a site that checks for human visitors. `fetch` says where to download the PDF and where to put it. Without it, Italy is skipped.
+**Italy and the Netherlands need one step by hand.** Their papers sit on sites that keep programs out. `fetch` says where to download the PDF and where to put it. Without it, the country is skipped.
 
 | Read more | |
 |---|---|

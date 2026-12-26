@@ -1,6 +1,6 @@
 # The Low Countries before 1700: first look
 
-26 December 2026. The Dutch numbers were read by eye from the pages of Paping's paper (appendix C), and every column adds up to its printed total within 4,000 people, except the countryside in 1400 and 1450, where the paper leaves cells empty. They are not in this repository, because the paper states no terms of use.
+26 December 2026. The Dutch numbers come from the PDF of Paping's paper (appendix C), read by code. From 1500 on, cities plus countryside match the printed totals within 4,000 people. They are not in this repository, because the paper allows personal use only. `fetch` asks for the PDF.
 
 ## What HYDE 3.5 does here
 From HYDE's own province table (`subpop_4apr2025`), without any borders of ours:
@@ -21,7 +21,7 @@ People in the wrong province. For 1500, four provinces have only a rough value, 
 
 ## Sources
 - Richard Paping 2014, General Dutch population development 1400-1850: cities and countryside, [University of Groningen](https://pure.rug.nl/ws/portalfiles/portal/15865622/articlesardinie21sep2014.pdf), appendix C. Provisional estimates by province, every 50 years. Appendix B names the evidence for each province.
-- [(Re)counting the Uncounted](https://doi.org/10.34894/V06QW8), Stapel, Flens, Vaccari and Versmissen, CC BY-SA 4.0: 1,137 digitised lists of hearths, houses, communicants and people. 930 of them are older than 1800. **Not downloaded yet:** the site keeps automated programs out, so a person has to fetch it.
+- [(Re)counting the Uncounted](https://doi.org/10.34894/V06QW8), Stapel, Flens, Vaccari and Versmissen, CC BY-SA 4.0: 1,137 digitised lists of hearths, houses, communicants and people. 930 of them are older than 1800. The site keeps automated programs out, so a person has to download it.
 
 ## A reading error, found by the totals
 In the paper's countryside table, Drenthe, Friesland and Utrecht have empty cells at the left. The reading tool moved the numbers to the left. With the numbers moved back to the right, 1500, 1550 and 1600 add up (-1,000, +2,000 and 0), and the printed page confirms it. It is the same mistake as in the Chinese and Italian tables, see [number-check.md](../../docs/number-check.md).

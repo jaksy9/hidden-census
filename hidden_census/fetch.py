@@ -23,9 +23,10 @@ URL = {
     "perez_garcia": "https://ifc.dpz.es/recursos/publicaciones/23/68/01seccion1.pdf",
 }
 
-# Sites that check for human visitors: open the page yourself and save the file under this name in data/local/cache/
+# Sites that keep programs out: open the page yourself and save the file under this name in data/local/cache/
 BY_HAND = {
     "mariella": "https://www.researchgate.net/publication/345670919_A_Reconstruction_of_the_Italian_Provincial_Population",
+    "paping": "https://pure.rug.nl/ws/portalfiles/portal/15865622/articlesardinie21sep2014.pdf",
 }
 
 
@@ -173,7 +174,29 @@ def spain() -> pd.DataFrame:
     return _long(rows).groupby(["unit", "year"], as_index=False).people.sum()
 
 
-READ = {"England": england, "China": china, "China 1776-1851": china_qing, "France": france, "Italy": italy, "Spain": spain}
+def netherlands() -> pd.DataFrame:
+    """1500 to 1849, ten provinces (Holland as one): Paping 2014, appendix C, cities plus countryside.
+
+    Most values are calculated between two real estimates of different years (see his appendix B).
+    1400 and 1450 are left out: some provinces are empty there. Numbers in brackets are rougher.
+    """
+    years, part, rows = (), "", []
+    for line in pdf_lines("paping", [28, 29]):
+        if line in ("Cities", "Countryside"):
+            part = line
+        elif re.fullmatch(r"\d{4}( \d{4}){4}", line):
+            years = tuple(map(int, line.split()))
+        elif m := re.match(r"([A-Z][A-Za-z-]+) (\(?\d[\d,.() ]*)$", line):
+            x = [int(re.sub(r"\D", "", v)) for v in m[2].split()]
+            unit = "Holland" if m[1] in ("North-Holland", "South-Holland") else m[1]
+            rows += [(part, unit, y, v) for y, v in zip(years[-len(x):], x)]  # empty cells are always at the left
+    d = pd.DataFrame(rows, columns=["part", "unit", "year", "people"])
+    d = d.groupby(["unit", "year", "part"]).people.sum().unstack().dropna().sum(axis=1).reset_index(name="people")
+    return d[d.year >= 1500].astype({"people": "int64"})
+
+
+READ = {"England": england, "China": china, "China 1776-1851": china_qing, "France": france, "Italy": italy, "Spain": spain,
+        "Netherlands": netherlands}
 
 
 def main(countries: list[str]) -> int:

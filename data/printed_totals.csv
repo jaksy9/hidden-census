@@ -40,3 +40,11 @@ Spain,1705,7423000,0,sum of the three printed totals
 Spain,1752,9201000,0,sum of the three printed totals
 Spain,1787,10091737,7793,printed total 10268150 minus 176413 outside the test; the printed parts are 7793 short of it
 Spain,1797,10362110,0,printed total 10541221 minus 179111 outside the test
+Netherlands,1500,960000,4000,cities plus countryside; the parts are rounded
+Netherlands,1550,1150000,4000,cities plus countryside; the parts are rounded
+Netherlands,1600,1420000,4000,cities plus countryside; the parts are rounded
+Netherlands,1650,1825000,4000,cities plus countryside; the parts are rounded
+Netherlands,1700,1905000,4000,cities plus countryside; the parts are rounded
+Netherlands,1750,1915000,4000,cities plus countryside; the parts are rounded
+Netherlands,1800,2120000,4000,cities plus countryside; the parts are rounded
+Netherlands,1849,3057000,4000,cities plus countryside; the parts are rounded
