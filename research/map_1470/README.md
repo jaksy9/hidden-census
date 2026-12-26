@@ -57,7 +57,7 @@ Table: [hidden_territories.csv](hidden_territories.csv).
 Flanders is no full check, because both use the count of 1469. For the whole region the literature gives 2.3 to 2.6 million. Our land is larger (Vermandois, Cambrai, Groningen, Drenthe and others), and we add households that the lists may have left out.
 
 ## Weak points
-- **Liège was destroyed in 1468.** The list of 1470 has 667 households there, before the war it was about 20,000 people. We use about 6,000 with a very wide range.
+- **Liège was destroyed in 1468.** The list of 1470 has 667 households there, before the war it was about 20,000 people. We use about 7,000 with a very wide range (2,600 to 13,700).
 - **Drenthe has no list** and Groningen and Cambrai almost none. These numbers are guesses from the neighbours.
 - **The coast around Bruges:** only the total of the district is known. How it is spread over the villages is a guess.
 - **Some villages look too empty,** such as Oostkamp near Bruges, because the list has only a part of them.
