@@ -70,7 +70,7 @@ def summary(r: pd.DataFrame, h: pd.DataFrame) -> str:
     return "\n".join([
         "## Typical miss, a whole year hidden (%)", "Half of the units are closer than this.", "", _md(a, n),
         "", "## Typical miss, the country's total is given (%)", "", _md(g, n),
-        "", "## People in the wrong region (%)", "HYDE is a world map that was not made from these counts.", "", _md(w, n), ""])
+        "", "## People in the wrong region (%)", "HYDE is a world map that was not made from these counts. An empty cell means that we have no map of the old borders yet.", "", _md(w, n), ""])
 
 
 def _md(d: pd.DataFrame, years: pd.Series) -> str:

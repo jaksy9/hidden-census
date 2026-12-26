@@ -18,6 +18,8 @@ How many people does a guess put into the wrong region of a country? Lower is be
 | China | 1580, 1770 | 6.4 % | 20.0 % |
 | Japan | 1750 to 1840, six years | 1.1 % | 7.1 % |
 | Netherlands | 1650, 1750 | 6.7 % | 11.3 % |
+| Brabant | 1464 to 1496, four years | 2.9 % | no map yet |
+| Hainaut | 1458, 1531 | 4.8 % | no map yet |
 | Spain | 1752, 1787 | 2.5 % | 5.7 % |
 | Sweden | 1772 to 1830, four years | 2.3 % | 7.1 % |
 | Italy, after 1800 | 1821, 1841 | 1.4 % | 11.5 % |
@@ -28,6 +30,7 @@ How many people does a guess put into the wrong region of a country? Lower is be
 - **France is the interesting row.** There HYDE is as good as the counts, and its French shares do move from decade to decade after 1800. In China, where the shares stand still until 1950, HYDE is far off.
 - In 78 of 113 countries, HYDE keeps every province at the same share of its country from 1000 to 1900: [baselines/hyde35_province_shares.csv](baselines/hyde35_province_shares.csv).
 - For Ireland (not in the table) and Sweden, HYDE also differs from good modern counts, by about 12 % and 5 %. So part of its error there has other reasons, such as borders.
+- **Brabant shows what a disaster does.** Its districts are missed by 6 to 13 % in the calm years 1464 to 1480, and by 53 % in 1496, after civil war and plague. Between 1480 and 1496 some districts lost most of their households. No disaster is listed for Brabant, because we had seen the numbers first.
 - For Spain, HYDE was summed over today's regions, which are close to the old kingdoms but not the same. For Italy it was summed over the provinces of 1911, as in the table of counts.
 
 All scores: [results/README.md](results/README.md).
@@ -84,13 +87,15 @@ python -m hidden_census score my_method.py:nearest_year
 | Spain | 12 regions | 1705, 1752, 1787, 1797 | 1787 and 1797 | none stated for 1705 and 1752 |
 | Italy | 69 provinces | 1774 to 1861 | no, by hand | none stated |
 | Netherlands | 10 provinces | 1500 to 1849 | no, by hand | personal use only |
+| Brabant | 51 districts, households | 1437 to 1526 | yes | CC BY-SA 4.0 |
+| Hainaut | 483 places, households | 1444 to 1540 | yes | CC BY-SA 4.0 |
 
 **Italy and the Netherlands need one step by hand.** Their papers sit on sites that keep programs out. `fetch` says where to download the PDF and where to put it. Without it, the country is skipped.
 
 | Read more | |
 |---|---|
 | [data/datasets.csv](data/datasets.csv) | the source of each table and how it was checked |
-| [docs/sources.md](docs/sources.md) | everything we read for this project, 501 links; as a table in [docs/sources.csv](docs/sources.csv) |
+| [docs/sources.md](docs/sources.md) | everything we read for this project, 506 links; as a table in [docs/sources.csv](docs/sources.csv) |
 | [docs/number-check.md](docs/number-check.md) | how well AI helpers copy old tables: 827 of 839 numbers right |
 
 **The counts are not the truth.** Before 1800 most of them are estimates by historians. A perfect method would still seem to miss by several percent.
@@ -102,12 +107,13 @@ python -m hidden_census score my_method.py:nearest_year
 | `data/` | counts, regions, disasters, hidden years |
 | `baselines/` | HYDE 3.5 summed over our regions |
 | `results/` | scores |
-| `tools/` | rebuilds the HYDE files |
+| `tools/` | rebuilds the HYDE files and the Brabant and Hainaut tables |
 | `research/` | notes with sources, and the experiments of 25 and 26 December 2026 |
 
 ## Not done yet
 - the list of years that were really counted, province by province, for Italy
-- years before 1700 outside England and China; the Low Countries are begun, see [research/notes/low_countries.md](research/notes/low_countries.md)
+- the old borders of the Low Countries, to compare HYDE with Brabant, Hainaut and their neighbours: [research/notes/low_countries.md](research/notes/low_countries.md)
+- more years before 1700, outside England, China and the Low Countries
 - an estimate of how uncertain the counts themselves are
 - sealed countries for the final test
 - a licence for the code

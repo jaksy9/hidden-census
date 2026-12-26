@@ -1,18 +1,18 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 501 links.
+Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 506 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
-- **157 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
+- **161 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
 - **Everything else was only read online.** Here are the link and what we noted. Such a page can change or disappear.
 - **"Read" says how far a source was read.** Without it, that was not noted. Many papers were read through a tool that returns a summary, so compare a number with the original before you publish it.
 - Titles come from arXiv and Crossref. Where neither knows the source, the short name from the notes is shown.
 
 ## Contents
 
-- [Tables of old counts](#tables-of-old-counts): 30
+- [Tables of old counts](#tables-of-old-counts): 37
 - [Data sets from GitHub](#data-sets-from-github): 22
-- [Evidence and data on past populations](#evidence-and-data-on-past-populations): 61
+- [Evidence and data on past populations](#evidence-and-data-on-past-populations): 59
 - [Methods to fill gaps, and HYDE](#methods-to-fill-gaps-and-hyde): 46
 - [How real people reacted to famine, prices and disease](#how-real-people-reacted-to-famine-prices-and-disease): 46
 - [Groups and society](#groups-and-society): 41
@@ -26,28 +26,35 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 
 ## Tables of old counts
 
+- [(Re)counting the Uncounted: documentation and codebook](https://doi.org/10.34894/7QZHPR). explains the columns and the two-letter codes of the lists. (Read: codebook opened. File: `datasets/Low Countries censuses/doi-10.34894-7qzhpr.zip`)
 - Alfani, 2015: [Famines in late Medieval and Early Modern Italy, Dondena working paper 82](https://dondena.unibocconi.eu/sites/default/files/media/attach/Dondena_WP082.pdf). (Read: table page. File: `papers/Alfani 2015 - Famines in late medieval and early modern Italy.pdf`)
 - [Article on the provinces of 1813 (University of Murcia), author and title unknown](https://digitum.um.es/digitum/bitstream/10201/11754/1/1018646.pdf). (Read: first 100k of 116k characters, extraction model)
 - Broadberry and Guan, 2026: [Regional variation of GDP per head within China 1080-1850, open copy at Oxford](https://ora.ox.ac.uk/objects/uuid:e476fa36-62c7-4e27-b3df-b47073a5e26c/files/rk3569662j). (Read: fetch extract of tables. File: `papers/Broadberry Guan 2026 - Regional GDP per head in China 1080-1850.pdf`)
 - Broadberry and Guan, 2026: [Regional variation of GDP per head within China, 1080–1850: Implications for the great divergence debate](https://doi.org/10.1016/j.eeh.2026.101753). (Read: from the PDF by code. File: `papers/Broadberry Guan 2026 - Regional GDP per head in China 1080-1850.pdf`)
 - Broadberry, Campbell and van Leeuwen, 2010: [English medieval population: reconciling time series and cross sectional evidence](https://warwick.ac.uk/fac/soc/economics/seminars/seminars/conferences/venice3/programme/english_medieval_population.pdf). England 1086 to 1600 by county, table 8B. (Read: numbers from its own text; full text open; read from the PDF by code. File: `papers/Broadberry Campbell van Leeuwen 2010 - English medieval population.pdf`)
+- [Catalogue of premodern censuses in the Low Countries](https://hdl.handle.net/10622/4FWVNL). 2,462 known lists with year, area, unit and source. (Read: file used by code. File: `datasets/Low Countries censuses/Catalogue.xlsx`)
 - 1801: [Censo de la poblacion de Espana de el ano de 1797 ("Censo de Godoy"), volume 1, scan of the INE](https://www.ine.es/prodyser/pubweb/censo_godoy/Censo_Godoy_T1.pdf). (Read: 1787 and 1797 read by eye from the scan. File: `papers/Spanish census 1797 - Censo de Godoy tomo 1.pdf`)
 - Central Statistics Office, Ireland: [Census reports](https://www.cso.ie/en/census/). (Read: copied by an AI helper)
 - [Consiglio regionale Marche (Quaderni), Quaderni 409](https://www.consiglio.marche.it/informazione_e_comunicazione/pubblicazioni/quaderni/pdf/409.pdf). (Read: table, first part of document)
 - Deng, 2015: [Economic History Working Papers 219, LSE (numbers after Ge Jianxiong)](https://www.lse.ac.uk/asset-library/information/wp219.pdf). (Read: table via fetch extract. File: `papers/Deng 2015 - China population LSE working paper 219.pdf`)
 - [Guerry data, R package HistData](https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/HistData/Guerry.csv). (Read: full data file (via web fetch). File: `tables/guerry.csv`)
+- [Historical Atlas of the Low Countries, 1350-1800](https://hdl.handle.net/10622/PGFYTM). old borders as maps; needed to compare HYDE with the old regions. (Read: not opened yet)
 - [History Lab, Vecinos, familias y habitantes seculares según el Catastro de Ensenada (1752)](https://historylab.es/es/vecinos-familias-y-habitantes-seculares-segun-el-catastro-de-ensenada-1752/). (Read: web page, extraction model)
 - Iglesies, 1957: [Distribucio comarcal de la poblacio catalana a la primera meitat del segle XVI](https://publicacions.iec.cat/repository/pdf/00000266/00000046.pdf). (Read: full text through extraction model (noisy OCR). File: `papers/Iglesies 1957 - Distribucio comarcal de la poblacio catalana a la primera meitat del segle XVI.pdf`)
 - INE: [Censo de pecheros. Carlos I, 1528, volume 1](https://www.ine.es/prodyser/pubweb/censo_pecheros/tomo1.pdf). (Read: first 100k characters of 702k, read through an extraction model. File: `papers/Spanish census 1528 - Censo de pecheros tomo 1.pdf`)
 - Insee: [Statistique generale de la France, Territoire et population](https://www.insee.fr/fr/statistiques/2591293). (Read: from the official file by code. File: `tables/TERR_T85.dbf, TERR_T86.dbf, TERR_T117.dbf`)
 - Istat: [Limiti amministrativi storici 1911: borders of the Italian provinces in 1911](https://www.istat.it/storage/cartografia/confini-amministrativi-storici/Limiti_1911.zip). to sum HYDE over the provinces that the Italian table of counts uses. (Read: files used by code. File: `borders/Italy provinces 1911 - Istat/`)
 - Japanese Wikipedia: [Population statistics of Edo Japan, after Hayami Akira](https://ja.wikipedia.org/wiki/江戸時代の日本の人口統計). (Read: copied by an AI helper)
+- [Links between the census lists and the Historical Atlas](https://hdl.handle.net/10622/9ZTT0C). says which place of a list belongs to which area on the map. (Read: not opened yet)
 - [Malanima, Appendice (statistical appendix, il Mulino)](https://www.mulino.it/edizioni/volumi/espansioni/malanima/appendice_malanima.pdf). (Read: table pages. File: `papers/Malanima - Appendice statistica Italia.pdf`)
 - Mariella, Postigliola and Rota, 2020: [A Reconstruction of the Italian Provincial Population (ca. 1770-1861), Rivista di storia economica 36](https://doi.org/10.1410/98355). (Read: numbers read by code from the PDF. File: `papers/Mariella Postigliola Rota 2020 - Reconstruction of the Italian provincial population - journal.pdf`)
 - Mariella, Postigliola and Rota, 2020: [A Reconstruction of the Italian Provincial Population (ca. 1770-1861), copy on Academia](https://www.academia.edu/67511175/A_reconstruction_of_the_italian_provincial_population_ca_1770_1861_a_new_dataset). same paper as in Rivista di storia economica. (Read: numbers read by code from the PDF. File: `papers/Mariella Postigliola Rota 2020 - Reconstruction of the Italian provincial population - academia copy.pdf`)
 - Ni Yuping, 2020: [China's Road in the Great Divergence, thesis; table 1.1 after Cao Shuji](https://pure.rug.nl/ws/files/135977939/Complete_thesis.pdf). (Read: table page via fetch extract; read from the PDF by code. File: `papers/Ni Yuping 2020 - Chinas road in the great divergence - with Cao Shuji table 1.1.pdf`)
+- Paping, 2014: [General Dutch population development 1400-1850: cities and countryside](https://pure.rug.nl/ws/portalfiles/portal/15865622/articlesardinie21sep2014.pdf). Dutch provinces every 50 years from 1400 to 1849, appendix C; compared with HYDE. (Read: in full; table read by code. File: `papers/Paping 2014 - General Dutch population development 1400-1850.pdf`)
 - Perez Garcia: [La demografia espanola en la primera mitad del siglo XVIII](https://ifc.dpz.es/recursos/publicaciones/23/68/01seccion1.pdf). (Read: first 100k of 620k characters, extraction model. File: `papers/Perez Garcia - La demografia espanola en la primera mitad del siglo XVIII.pdf`)
+- Stapel, Flens, Vaccari and Versmissen, 2026: [(Re)counting the Uncounted: Repository of Digitised Premodern Censuses in the Low Countries](https://doi.org/10.34894/V06QW8). 1,137 lists of hearths, houses, communicants and people; Brabant and Hainaut in the test come from here; CC BY-SA 4.0. (Read: files used by code. File: `datasets/Low Countries censuses/doi-10.34894-v06qw8.zip`)
 - [swepophist by Johan Junkka, county populations 1749-1860](https://github.com/junkka/swepophist). (Read: data file. File: `datasets/swepophist 714ce13.zip`)
+- [The knighthood in and around late medieval Brussels (University of Amsterdam)](https://pure.uva.nl/ws/files/15604356/The_knighthood_in_and_around_late_medieval_Brussels.pdf). houses in Brussels and its district in 1472, after Cuvelier; used to check our Brabant table. (Read: only the passage in the search result)
 - [Zhai Runzhuo 2024, Agricultural Growth in the Yangzi Delta, 1393-1953](https://files.ehs.org.uk/wp-content/uploads/2024/03/07155318/Runzhuo-Zhai-2024.pdf). (Read: table via fetch extract. File: `papers/Zhai 2024 - Agricultural growth in the Yangzi Delta.pdf`)
 - [Zhang Tingyu et al. 1739, Mingshi (History of Ming), juan 40, Geography](https://daizhige.org/%E5%8F%B2%E8%97%8F/%E6%AD%A3%E5%8F%B2/%E6%98%8E%E5%8F%B2/%E5%8D%B7040.html). (Read: web page via fetch extract)
 - [Zhang Tingyu et al. 1739, Mingshi (History of Ming), juan 41, Geography](https://daizhige.org/%E5%8F%B2%E8%97%8F/%E6%AD%A3%E5%8F%B2/%E6%98%8E%E5%8F%B2/%E5%8D%B7041.html). (Read: web page via fetch extract)
@@ -116,7 +123,6 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - [LandClim II](https://doi.org/10.1594/PANGAEA.937075). ... Authors say no method yet gives absolute numbers (Izdebski 2022 | its Supplementary Data 2; LandClim II | average step 58 years; too few sites in central/northern England and the Low Countries.
 - [Lewis 2016](https://www.cambridge.org/core/journals/antiquity/article/disaster-recovery-new-archaeological-evidence-for-the-longterm-impact-of-the-calamitous-fourteenth-century/278BAD8206E24DE2D7C473B135F361EB). pottery users about 45 % lower after the Black Death (Lewis 2016). (Read: abstract or landing page)
 - Ljungqvist and others, 2022: [Regional Patterns of Late Medieval and Early Modern European Building Activity Revealed by Felling Dates](https://doi.org/10.3389/fevo.2021.825751). (Read: full text through a reading tool)
-- [Low Countries](https://doi.org/10.34894/V06QW8). Low CountriesBrabant 1374-1800 | village lists 1350-1800; 2,000+ known, ~750 used in the study, first batch online; map links | late-medieval slump, Dutch Revolt | CC BY-SA (Brabant: open access). DataverseNL, blocked from our s.
 - [map links](https://doi.org/10.34894/5LRQHF). village lists 1350-1800; 2,000+ known, ~750 used in the study, first batch online; map links.
 - [Matricula](https://data.matricula-online.eu/en/nutzungsbedingungen). Matricula, a major parish-register site, bans bulk download, scripts and AI agents, and allows no commercial use. Ask the dioceses for permission.
 - McConnell and others, 2018: [Lead pollution recorded in Greenland ice indicates European emissions tracked plagues, wars, and imperial expansion during antiquity](https://doi.org/10.1073/pnas.1721818115). (Read: abstract or landing page)
@@ -126,7 +132,6 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - [openICPSR](https://www.openicpsr.org/openicpsr/project/186141/version/V1/view?type=file). US counties (openICPSRUS cities | 1790-1950; 1790-2010 | frontier | counties: licence not stated; cities on GitHub.
 - [p3k14c](https://github.com/people3k/p3k14c). Radiocarbon | world | fails here: 2,000 simulated dates did not reliably show the Black Death; timing 70-130 years off (Contreras & Meadows 2014 | p3k14c | digs follow research money. (File: `datasets/p3k14c f61462b.zip`)
 - [paper](https://accesson.kr/rks/assets/pdf/7705/journal-13-3-89.pdf). the poor go unrecorded; hearths survive when people die (Roosen & Curtis 2018). Korean registers may hold only 30-50 % of people (paper). (Read: full text through a reading tool)
-- Paping, 2014: [General Dutch population development 1400-1850: cities and countryside](https://pure.rug.nl/ws/portalfiles/portal/15865622/articlesardinie21sep2014.pdf). Dutch provinces every 50 years from 1400 to 1849, appendix C; compared with HYDE. (Read: read in full; table read by code)
 - [Pfister & Fertig 2024](https://www.degruyterbrill.com/document/doi/10.1515/ger-2024-0064/html). Germany, Thirty Years' War: no open regional before/after table found. The best overview, Pfister & Fertig 2024, is paywalled. One study uses 111 cities, 1600-1674, but publishes no file.
 - [Prussia, iPEHD](https://ifo.de/en/iPEHD). Prussia, iPEHD | 308-574 counties, 1816-1901 | 1840s | free, cite and email them; 1.4 MB zip.
 - [Roosen & Curtis 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6472643). the poor go unrecorded; hearths survive when people die (Roosen & Curtis 2018). Korean registers may hold only 30-50 % of people (paper). (Read: full text through a reading tool)

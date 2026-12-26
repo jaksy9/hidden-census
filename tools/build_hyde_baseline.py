@@ -207,6 +207,8 @@ def main() -> None:
     }
     rows, years = [], [y for y in PROV.columns if y >= 1000]
     for c in data.cases():
+        if c.country not in maps:
+            continue  # Brabant and Hainaut: their old borders are not in our files yet
         y = min(years, key=lambda x: abs(x - c.hidden))
         cell, name, n = maps[c.country]
         s = pd.Series(grid(y).ravel()[cell] / n[cell]).groupby(name).sum()

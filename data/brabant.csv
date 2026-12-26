@@ -1,0 +1,307 @@
+unit,year,people
+'s-Hertogenbosch,1437,2883
+'s-Hertogenbosch,1464,2335
+'s-Hertogenbosch,1472,2351
+'s-Hertogenbosch,1480,2930
+'s-Hertogenbosch,1496,3456
+'s-Hertogenbosch,1526,4262
+Aarschot,1437,2089
+Aarschot,1464,1844
+Aarschot,1472,1620
+Aarschot,1480,1567
+Aarschot,1496,512
+Aarschot,1526,1360
+Antwerp,1437,3440
+Antwerp,1464,4459
+Antwerp,1472,4510
+Antwerp,1480,5479
+Antwerp,1496,6586
+Antwerp,1526,10479
+Arkel,1437,1203
+Arkel,1464,1154
+Arkel,1472,1084
+Arkel,1480,868
+Arkel,1496,979
+Arkel,1526,1525
+Bergen op Zoom,1437,2355
+Bergen op Zoom,1464,2642
+Bergen op Zoom,1472,2265
+Bergen op Zoom,1480,2751
+Bergen op Zoom,1496,3111
+Bergen op Zoom,1526,3896
+Breda,1437,4432
+Breda,1464,4388
+Breda,1472,4388
+Breda,1480,4503
+Breda,1496,4916
+Breda,1526,7595
+Brussels,1437,6376
+Brussels,1464,7165
+Brussels,1472,6731
+Brussels,1480,7414
+Brussels,1496,5784
+Brussels,1526,6398
+Diest,1437,2307
+Diest,1464,2088
+Diest,1472,1940
+Diest,1480,2021
+Diest,1496,1629
+Diest,1526,1595
+Diest (lordships),1437,650
+Diest (lordships),1464,761
+Diest (lordships),1472,719
+Diest (lordships),1480,758
+Diest (lordships),1496,342
+Diest (lordships),1526,715
+Gaasbeek,1437,1495
+Gaasbeek,1464,1419
+Gaasbeek,1472,1360
+Gaasbeek,1480,1258
+Gaasbeek,1496,1067
+Gaasbeek,1526,1697
+Geel,1437,1986
+Geel,1464,1911
+Geel,1472,1807
+Geel,1480,1699
+Geel,1496,1261
+Geel,1526,1689
+Geest-Gérompont,1437,135
+Geest-Gérompont,1464,113
+Geest-Gérompont,1472,99
+Geest-Gérompont,1480,90
+Geest-Gérompont,1496,40
+Geest-Gérompont,1526,106
+Genappe,1437,1250
+Genappe,1464,1307
+Genappe,1472,1246
+Genappe,1480,1089
+Genappe,1496,918
+Genappe,1526,1367
+Geten,1437,1117
+Geten,1464,900
+Geten,1472,808
+Geten,1480,706
+Geten,1496,277
+Geten,1526,672
+Geten (lordships),1437,437
+Geten (lordships),1464,385
+Geten (lordships),1472,318
+Geten (lordships),1480,368
+Geten (lordships),1496,166
+Geten (lordships),1526,302
+Grez,1437,354
+Grez,1464,329
+Grez,1472,311
+Grez,1480,265
+Grez,1496,219
+Grez,1526,304
+Hannut,1437,664
+Hannut,1464,549
+Hannut,1472,491
+Hannut,1480,532
+Hannut,1496,309
+Hannut,1526,605
+Herent sous le Duc,1437,537
+Herent sous le Duc,1464,471
+Herent sous le Duc,1472,454
+Herent sous le Duc,1480,413
+Herent sous le Duc,1496,258
+Herent sous le Duc,1526,382
+Herentals,1437,3863
+Herentals,1464,3906
+Herentals,1472,3160
+Herentals,1480,3157
+Herentals,1496,2528
+Herentals,1526,3284
+Heverlee,1437,381
+Heverlee,1464,360
+Heverlee,1472,304
+Heverlee,1480,369
+Heverlee,1496,61
+Heverlee,1526,331
+Hoogstraten,1437,2518
+Hoogstraten,1464,2641
+Hoogstraten,1472,2305
+Hoogstraten,1480,2005
+Hoogstraten,1496,2159
+Hoogstraten,1526,2994
+Incourt,1437,710
+Incourt,1464,711
+Incourt,1472,675
+Incourt,1480,611
+Incourt,1496,321
+Incourt,1526,805
+Jandrain,1437,221
+Jandrain,1464,253
+Jandrain,1472,218
+Jandrain,1480,218
+Jandrain,1496,120
+Jandrain,1526,268
+Jodoigne,1437,805
+Jodoigne,1464,796
+Jodoigne,1472,740
+Jodoigne,1480,686
+Jodoigne,1496,351
+Jodoigne,1526,679
+Kampenhout,1437,4430
+Kampenhout,1464,4364
+Kampenhout,1472,3942
+Kampenhout,1480,3954
+Kampenhout,1496,3206
+Kampenhout,1526,4791
+Kempenland,1437,3548
+Kempenland,1464,3971
+Kempenland,1472,3862
+Kempenland,1480,3602
+Kempenland,1496,3323
+Kempenland,1526,3887
+Kumtich,1437,823
+Kumtich,1464,716
+Kumtich,1472,675
+Kumtich,1480,652
+Kumtich,1496,401
+Kumtich,1526,656
+Kumtich (lordships),1437,1060
+Kumtich (lordships),1464,956
+Kumtich (lordships),1472,916
+Kumtich (lordships),1480,916
+Kumtich (lordships),1496,448
+Kumtich (lordships),1526,759
+La Hulpe,1437,606
+La Hulpe,1464,732
+La Hulpe,1472,594
+La Hulpe,1480,547
+La Hulpe,1496,403
+La Hulpe,1526,905
+Leuven,1437,3579
+Leuven,1464,3296
+Leuven,1472,3306
+Leuven,1480,3959
+Leuven,1496,3069
+Leuven,1526,3357
+Lier,1437,1550
+Lier,1464,1086
+Lier,1472,1481
+Lier,1480,1412
+Lier,1496,1207
+Lier,1526,1461
+Lubbeek sous le Duc,1437,890
+Lubbeek sous le Duc,1464,792
+Lubbeek sous le Duc,1472,744
+Lubbeek sous le Duc,1480,696
+Lubbeek sous le Duc,1496,526
+Lubbeek sous le Duc,1526,641
+Maasland,1437,2247
+Maasland,1464,1899
+Maasland,1472,1527
+Maasland,1480,1382
+Maasland,1496,1269
+Maasland,1526,2056
+Merchtem,1437,1221
+Merchtem,1464,1187
+Merchtem,1472,1161
+Merchtem,1480,1225
+Merchtem,1496,850
+Merchtem,1526,1396
+Mont-Saint-Guibert,1437,1542
+Mont-Saint-Guibert,1464,1687
+Mont-Saint-Guibert,1472,1516
+Mont-Saint-Guibert,1480,1444
+Mont-Saint-Guibert,1496,1313
+Mont-Saint-Guibert,1526,2293
+Nijvel,1437,1224
+Nijvel,1464,1388
+Nijvel,1472,1194
+Nijvel,1480,1256
+Nijvel,1496,1334
+Nijvel,1526,1267
+Nijvel (lordships),1437,1456
+Nijvel (lordships),1464,1618
+Nijvel (lordships),1472,1314
+Nijvel (lordships),1480,1334
+Nijvel (lordships),1496,824
+Nijvel (lordships),1526,1574
+Oisterwijk,1437,4007
+Oisterwijk,1464,3673
+Oisterwijk,1472,3508
+Oisterwijk,1480,3255
+Oisterwijk,1496,3200
+Oisterwijk,1526,4264
+Orp-le-Grand,1437,329
+Orp-le-Grand,1464,292
+Orp-le-Grand,1472,262
+Orp-le-Grand,1480,247
+Orp-le-Grand,1496,116
+Orp-le-Grand,1526,223
+Peelland,1437,5293
+Peelland,1464,5529
+Peelland,1472,4988
+Peelland,1480,4313
+Peelland,1496,4605
+Peelland,1526,5602
+Rijen,1437,1494
+Rijen,1464,1525
+Rijen,1472,1992
+Rijen,1480,1333
+Rijen,1496,1248
+Rijen,1526,2194
+Rotselaar,1437,749
+Rotselaar,1464,667
+Rotselaar,1472,566
+Rotselaar,1480,635
+Rotselaar,1496,405
+Rotselaar,1526,640
+Sint-Agatha-Rode,1437,270
+Sint-Agatha-Rode,1464,258
+Sint-Agatha-Rode,1472,258
+Sint-Agatha-Rode,1480,210
+Sint-Agatha-Rode,1496,146
+Sint-Agatha-Rode,1526,230
+Sint-Genesius-Rode,1437,1517
+Sint-Genesius-Rode,1464,1635
+Sint-Genesius-Rode,1472,1527
+Sint-Genesius-Rode,1480,1282
+Sint-Genesius-Rode,1496,1095
+Sint-Genesius-Rode,1526,1726
+Steenbergen,1437,1010
+Steenbergen,1464,664
+Steenbergen,1472,514
+Steenbergen,1480,591
+Steenbergen,1496,699
+Steenbergen,1526,1177
+Tienen,1437,3863
+Tienen,1464,3193
+Tienen,1472,2890
+Tienen,1480,2973
+Tienen,1496,1928
+Tienen,1526,2514
+Turnhout,1437,2832
+Turnhout,1464,2684
+Turnhout,1472,1707
+Turnhout,1480,2583
+Turnhout,1496,2649
+Turnhout,1526,2931
+Vilvoorde,1437,2251
+Vilvoorde,1464,2112
+Vilvoorde,1472,1986
+Vilvoorde,1480,1955
+Vilvoorde,1496,1251
+Vilvoorde,1526,2137
+Wezemaal,1437,106
+Wezemaal,1464,72
+Wezemaal,1472,63
+Wezemaal,1480,70
+Wezemaal,1496,45
+Wezemaal,1526,96
+Zandhoven,1437,1654
+Zandhoven,1464,1573
+Zandhoven,1472,1427
+Zandhoven,1480,1441
+Zandhoven,1496,1427
+Zandhoven,1526,1592
+Zichem,1437,1280
+Zichem,1464,1094
+Zichem,1472,992
+Zichem,1480,838
+Zichem,1496,520
+Zichem,1526,916
