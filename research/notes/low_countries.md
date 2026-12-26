@@ -1,6 +1,6 @@
 # The Low Countries before 1700: first look
 
-26 December 2026. The Dutch numbers come from the PDF of Paping's paper (appendix C), read by code. From 1500 on, cities plus countryside match the printed totals within 4,000 people. They are not in this repository, because the paper allows personal use only. `fetch` asks for the PDF.
+26 December 2026. The Dutch numbers of the first two parts come from the PDF of Paping's paper (appendix C), read by code. From 1500 on, cities plus countryside match the printed totals within 4,000 people. They are not in this repository, because the paper allows personal use only. `fetch` asks for the PDF.
 
 ## What HYDE 3.5 does here
 From HYDE's own province table (`subpop_4apr2025`), without any borders of ours:
@@ -37,11 +37,66 @@ The collection (Re)counting the Uncounted holds 1,137 digitised lists. Two regio
 - **Weak point in Hainaut:** the total rises by 37 % in nine years, from 1531 to 1540. The later count was probably more complete.
 - No disaster was added to our list for these two regions, because we had seen the numbers first.
 
-**Still missing:** the old borders. With the Historical Atlas of the Low Countries ([hdl:10622/PGFYTM](https://hdl.handle.net/10622/PGFYTM)) and its links to the lists ([hdl:10622/9ZTT0C](https://hdl.handle.net/10622/9ZTT0C)), HYDE could be compared with all of these regions. Good candidates for more tests: Luxembourg 1495, 1541 and 1552, and Holland 1494, 1514, 1622, 1632 and 1732.
+## Holland, 1494 to 1732
+Four lists cover the same ground: hearths in 1494, houses in 1514, 1632 and 1732. The places were joined until every area is covered by all four, which leaves 145 areas in 11 districts and 22,738, 25,991, 69,596 and 93,702 hearths or houses.
+
+| Hidden year | Known years | Typical miss of steady growth | Same, total given |
+|---|---|---:|---:|
+| 1514 | 1494 and 1732 | 14.1 % | 12.1 % |
+| 1632 | 1494 and 1732 | 31.5 % | 31.1 % |
+
+- **1632 falls in the boom.** Steady growth expects 31 % too few houses, because Holland grew most before 1632. Amsterdam and what is counted with it: 1,999, 2,622, 16,053 and 26,375.
+- **Not in the test:** Leiden and Dordrecht (missing in 1494), Delft and Rotterdam (no number for Rotterdam in 1514).
+- A house in a town held more people than a house in a village, so the towns are rather too small in these numbers.
+
+## HYDE on the old borders
+The [Historical Atlas of the Low Countries](https://doi.org/10.34894/BTKFHV) draws the borders of 1500, and [a table](https://doi.org/10.34894/5LRQHF) links the lists to it. So HYDE can be summed over the very places that were counted.
+
+**Ten territories around 1470, against HYDE's map of 1500:**
+
+| Territory | Year | Households | HYDE, people | People per household | Share counted | Share in HYDE |
+|---|---:|---:|---:|---:|---:|---:|
+| Brabant | 1464 | 91,352 | 358,600 | 3.9 | 30.0 % | 20.1 % |
+| Flanders, part | 1469 | 58,623 | 340,800 | 5.8 | 19.2 % | 19.1 % |
+| Holland | 1477 | 39,500 | 148,100 | 3.7 | 13.0 % | 8.3 % |
+| Hainaut | 1458 | 27,602 | 261,600 | 9.5 | 9.1 % | 14.6 % |
+| Artois | 1469 | 26,991 | 194,500 | 7.2 | 8.9 % | 10.9 % |
+| Liège | 1470 | 24,365 | 174,100 | 7.1 | 8.0 % | 9.7 % |
+| Amiens | 1469 | 12,215 | 145,000 | 11.9 | 4.0 % | 8.1 % |
+| Vermandois | 1469 | 11,270 | 101,400 | 9.0 | 3.7 % | 5.7 % |
+| Boulogne | 1469 | 6,395 | 38,100 | 6.0 | 2.1 % | 2.1 % |
+| Ponthieu | 1469 | 6,255 | 24,500 | 3.9 | 2.1 % | 1.4 % |
+
+- **15.5 % of the people are in the wrong territory,** 20.2 % with HYDE's map of 1400. If a household held between 4 and 6 people, different from territory to territory, it is 13 to 20 %.
+- A household had about four to five people. So 9 to 12 people per household (Hainaut, Amiens, Vermandois) mean that HYDE has far too many people there, or that the lists missed many.
+- **Holland in 1400 is almost empty on HYDE's map:** 18,500 people in the area where 39,500 households were counted in 1477. In 1500 it has 148,100.
+
+**Inside the three regions, people in the wrong district:**
+
+| Region | Steady growth | HYDE 3.5 |
+|---|---:|---:|
+| Brabant, 4 quarters, 1464 to 1496 | 2.9 % | 4.4 % |
+| Hainaut, 13 provostships, 1458 and 1531 | 4.8 % | 20.5 % |
+| Holland, 11 districts, 1514 and 1632 | 5.7 % | 27.7 % |
+
+- **Is Holland's 28 % real?** The test leaves out four towns, so it was repeated with complete lists. 1477 and 1494, same kind of districts: 26 %. 1514, 1632 and 1732, by the 32 to 47 districts of the atlas: 23, 34 and 33 %. The gaps are not the reason.
+- **Equal blocks of land,** so that the size of the districts plays no part. Complete lists, five positions of the grid:
+
+| List | 28 x 28 km | 56 x 56 km |
+|---|---:|---:|
+| Holland 1514, 1632, 1732 | 21, 29, 29 % | 12, 21, 19 % |
+| Brabant 1464, 1526 | 15, 15 % | 9, 7 % |
+| Hainaut 1458, 1540 | 22, 18 % | 19, 15 % |
+
+- **The main reason in Holland is the towns.** Around Amsterdam and the Gooi: 20 % of the houses in 1632, 4 % of HYDE's people in 1600. Kennemerland and Rijnland get too many.
+- 38 of Hainaut's 483 places are not in the atlas and were left out here.
+
+**Next candidate:** Luxembourg 1495, 1541 and 1552. Only 1541 is linked to the atlas so far, so a test over time needs the other two matched by name.
 
 ## Sources
 - Richard Paping 2014, General Dutch population development 1400-1850: cities and countryside, [University of Groningen](https://pure.rug.nl/ws/portalfiles/portal/15865622/articlesardinie21sep2014.pdf), appendix C. Provisional estimates by province, every 50 years. Appendix B names the evidence for each province.
-- [(Re)counting the Uncounted](https://doi.org/10.34894/V06QW8), Stapel, Flens, Vaccari and Versmissen, CC BY-SA 4.0: 1,137 digitised lists of hearths, houses, communicants and people. 930 of them are older than 1800. The site keeps automated programs out, so a person has to download it. `tools/build_low_countries.py` makes our two tables from the ZIP.
+- [(Re)counting the Uncounted](https://doi.org/10.34894/V06QW8), Stapel, Flens, Vaccari and Versmissen, CC BY-SA 4.0: 1,137 digitised lists of hearths, houses, communicants and people. 930 of them are older than 1800. The site keeps automated programs out, so a person has to download it. `tools/build_low_countries.py` makes our three tables from this ZIP and the two below.
+- [Links between the lists and the atlas](https://doi.org/10.34894/5LRQHF) and [Historical Atlas of the Low Countries, 1350-1800](https://doi.org/10.34894/BTKFHV), also downloaded by hand, both CC BY-SA 4.0. The atlas is by Rombert Stapel, who asks to cite his paper: [Stapel 2023](https://doi.org/10.1163/24523666-bja10033).
 
 ## A reading error, found by the totals
 In the paper's countryside table, Drenthe, Friesland and Utrecht have empty cells at the left. The reading tool moved the numbers to the left. With the numbers moved back to the right, 1500, 1550 and 1600 add up (-1,000, +2,000 and 0), and the printed page confirms it. It is the same mistake as in the Chinese and Italian tables, see [number-check.md](../../docs/number-check.md).

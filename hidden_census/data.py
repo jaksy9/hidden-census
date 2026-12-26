@@ -56,6 +56,12 @@ def units(country: str) -> pd.DataFrame:
     return u[u.country == country].drop(columns="country").set_index("unit")
 
 
+def on_map(country: str, units: pd.Index) -> pd.Index:
+    """For Brabant, Hainaut and Holland: the units whose old borders are in the atlas. Elsewhere: all."""
+    p = pd.read_csv(DATA / "low_countries_places.csv")
+    return units.intersection(p.unit[p.country == country]) if (p.country == country).any() else units
+
+
 def disasters(country: str) -> pd.DataFrame:
     d = pd.read_csv(DATA / "disasters.csv")
     return d[d.country == country].drop(columns="country").reset_index(drop=True)

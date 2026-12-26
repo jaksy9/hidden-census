@@ -370,537 +370,682 @@ Netherlands,North-Brabant,North-Brabant,51.56,5.19,5201
 Netherlands,Overijssel,Overijssel,52.45,6.43,3345
 Netherlands,Utrecht,Utrecht,52.1,5.17,1395
 Netherlands,Zeeland,Zeeland,51.45,3.82,1897
-Brabant,'s-Hertogenbosch,'s-Hertogenbosch,,,
-Brabant,Kempenland,'s-Hertogenbosch,,,
-Brabant,Maasland,'s-Hertogenbosch,,,
-Brabant,Oisterwijk,'s-Hertogenbosch,,,
-Brabant,Peelland,'s-Hertogenbosch,,,
-Brabant,Antwerp,Antwerp,,,
-Brabant,Arkel,Antwerp,,,
-Brabant,Bergen op Zoom,Antwerp,,,
-Brabant,Breda,Antwerp,,,
-Brabant,Geel,Antwerp,,,
-Brabant,Herentals,Antwerp,,,
-Brabant,Hoogstraten,Antwerp,,,
-Brabant,Lier,Antwerp,,,
-Brabant,Rijen,Antwerp,,,
-Brabant,Steenbergen,Antwerp,,,
-Brabant,Turnhout,Antwerp,,,
-Brabant,Zandhoven,Antwerp,,,
-Brabant,Brussels,Brussels,,,
-Brabant,Gaasbeek,Brussels,,,
-Brabant,Genappe,Brussels,,,
-Brabant,Grez,Brussels,,,
-Brabant,Kampenhout,Brussels,,,
-Brabant,La Hulpe,Brussels,,,
-Brabant,Merchtem,Brussels,,,
-Brabant,Mont-Saint-Guibert,Brussels,,,
-Brabant,Nijvel,Brussels,,,
-Brabant,Nijvel (lordships),Brussels,,,
-Brabant,Sint-Genesius-Rode,Brussels,,,
-Brabant,Vilvoorde,Brussels,,,
-Brabant,Aarschot,Leuven,,,
-Brabant,Diest,Leuven,,,
-Brabant,Diest (lordships),Leuven,,,
-Brabant,Geest-Gérompont,Leuven,,,
-Brabant,Geten,Leuven,,,
-Brabant,Geten (lordships),Leuven,,,
-Brabant,Hannut,Leuven,,,
-Brabant,Herent sous le Duc,Leuven,,,
-Brabant,Heverlee,Leuven,,,
-Brabant,Incourt,Leuven,,,
-Brabant,Jandrain,Leuven,,,
-Brabant,Jodoigne,Leuven,,,
-Brabant,Kumtich,Leuven,,,
-Brabant,Kumtich (lordships),Leuven,,,
-Brabant,Leuven,Leuven,,,
-Brabant,Lubbeek sous le Duc,Leuven,,,
-Brabant,Orp-le-Grand,Leuven,,,
-Brabant,Rotselaar,Leuven,,,
-Brabant,Sint-Agatha-Rode,Leuven,,,
-Brabant,Tienen,Leuven,,,
-Brabant,Wezemaal,Leuven,,,
-Brabant,Zichem,Leuven,,,
-Hainaut,Andricourt,Ath,,,
-Hainaut,Anserœul,Ath,,,
-Hainaut,Antoing,Ath,,,
-Hainaut,Anvaing,Ath,,,
-Hainaut,"Arbre, Attre ",Ath,,,
-Hainaut,Arc-Ainières,Ath,,,
-Hainaut,Arondeau,Ath,,,
+Brabant,'s-Hertogenbosch,'s-Hertogenbosch,51.69,5.33,28
+Brabant,Kempenland,'s-Hertogenbosch,51.37,5.34,671
+Brabant,Maasland,'s-Hertogenbosch,51.72,5.46,279
+Brabant,Oisterwijk,'s-Hertogenbosch,51.56,5.16,636
+Brabant,Peelland,'s-Hertogenbosch,51.47,5.63,901
+Brabant,Antwerp,Antwerp,51.21,4.41,19
+Brabant,Arkel,Antwerp,51.07,4.56,157
+Brabant,Bergen op Zoom,Antwerp,51.43,4.45,304
+Brabant,Breda,Antwerp,51.54,4.77,755
+Brabant,Geel,Antwerp,51.15,4.9,257
+Brabant,Herentals,Antwerp,51.19,5.01,490
+Brabant,Hoogstraten,Antwerp,51.32,4.58,411
+Brabant,Lier,Antwerp,51.14,4.61,83
+Brabant,Rijen,Antwerp,51.31,4.49,300
+Brabant,Steenbergen,Antwerp,51.59,4.4,166
+Brabant,Turnhout,Antwerp,51.34,4.89,445
+Brabant,Zandhoven,Antwerp,51.24,4.64,258
+Brabant,Brussels,Brussels,50.84,4.34,64
+Brabant,Gaasbeek,Brussels,50.81,4.18,142
+Brabant,Genappe,Brussels,50.57,4.49,204
+Brabant,Grez,Brussels,50.74,4.7,53
+Brabant,Kampenhout,Brussels,50.97,4.38,417
+Brabant,La Hulpe,Brussels,50.68,4.39,111
+Brabant,Merchtem,Brussels,50.96,4.29,122
+Brabant,Mont-Saint-Guibert,Brussels,50.64,4.63,262
+Brabant,Nijvel,Brussels,50.6,4.33,50
+Brabant,Nijvel (lordships),Brussels,50.6,4.23,200
+Brabant,Sint-Genesius-Rode,Brussels,50.81,4.29,138
+Brabant,Vilvoorde,Brussels,50.84,4.52,173
+Brabant,Aarschot,Leuven,50.95,4.82,143
+Brabant,Diest,Leuven,51.0,5.06,54
+Brabant,Diest (lordships),Leuven,51.04,5.15,148
+Brabant,Geest-Gérompont,Leuven,50.65,4.91,20
+Brabant,Geten,Leuven,50.77,5.04,71
+Brabant,Geten (lordships),Leuven,50.77,4.99,26
+Brabant,Hannut,Leuven,50.66,5.04,65
+Brabant,Herent sous le Duc,Leuven,50.9,4.65,56
+Brabant,Heverlee,Leuven,50.86,4.66,48
+Brabant,Incourt,Leuven,50.67,4.79,111
+Brabant,Jandrain,Leuven,50.68,4.94,37
+Brabant,Jodoigne,Leuven,50.72,4.86,74
+Brabant,Kumtich,Leuven,50.84,4.89,69
+Brabant,Kumtich (lordships),Leuven,50.83,4.95,68
+Brabant,Leuven,Leuven,50.89,4.71,21
+Brabant,Lubbeek sous le Duc,Leuven,50.89,4.78,85
+Brabant,Orp-le-Grand,Leuven,50.72,5.0,31
+Brabant,Rotselaar,Leuven,50.98,4.68,39
+Brabant,Sint-Agatha-Rode,Leuven,50.77,4.65,27
+Brabant,Tienen,Leuven,50.89,5.03,162
+Brabant,Wezemaal,Leuven,50.95,4.74,28
+Brabant,Zichem,Leuven,50.95,4.94,108
+Hainaut,Andricourt,Ath,50.61,3.69,1
+Hainaut,Anserœul,Ath,50.72,3.5,13
+Hainaut,Antoing,Ath,50.57,3.45,5
+Hainaut,Anvaing,Ath,50.69,3.57,8
+Hainaut,"Arbre, Attre ",Ath,50.61,3.83,7
+Hainaut,Arc-Ainières,Ath,50.71,3.53,13
+Hainaut,Arondeau,Ath,50.53,3.58,1
 Hainaut,Aubechies,Ath,,,
-Hainaut,Audemez,Ath,,,
-Hainaut,Autreppe (Ath),Ath,,,
-Hainaut,Barry,Ath,,,
-Hainaut,Basècles,Ath,,,
-Hainaut,Bauffe,Ath,,,
-Hainaut,Baugnies,Ath,,,
-Hainaut,Beclers,Ath,,,
-Hainaut,Belœil,Ath,,,
-Hainaut,Bernissart,Ath,,,
-Hainaut,Biévène,Ath,,,
-Hainaut,Blicquy,Ath,,,
-Hainaut,Boucaut,Ath,,,
-Hainaut,Bouvignies,Ath,,,
-Hainaut,Braffe,Ath,,,
-Hainaut,Brasmenil,Ath,,,
-Hainaut,Briffœil,Ath,,,
-Hainaut,Brugelette,Ath,,,
-Hainaut,Buissenal,Ath,,,
-Hainaut,Bury,Ath,,,
-Hainaut,Callenelle,Ath,,,
-Hainaut,Cambron-Casteau,Ath,,,
-Hainaut,Cambron-l’Abbaye,Ath,,,
-Hainaut,Celles,Ath,,,
-Hainaut,Chapelle-à-Oie,Ath,,,
+Hainaut,Audemez,Ath,50.54,3.53,1
+Hainaut,Autreppe (Ath),Ath,50.59,3.71,18
+Hainaut,Barry,Ath,50.59,3.54,5
+Hainaut,Basècles,Ath,50.53,3.65,9
+Hainaut,Bauffe,Ath,50.57,3.85,8
+Hainaut,Baugnies,Ath,50.57,3.55,5
+Hainaut,Beclers,Ath,50.62,3.51,9
+Hainaut,Belœil,Ath,50.54,3.75,13
+Hainaut,Bernissart,Ath,50.48,3.65,5
+Hainaut,Biévène,Ath,50.71,3.94,16
+Hainaut,Blicquy,Ath,50.6,3.68,1
+Hainaut,Boucaut,Ath,50.62,3.66,8
+Hainaut,Bouvignies,Ath,50.65,3.76,5
+Hainaut,Braffe,Ath,50.55,3.58,6
+Hainaut,Brasmenil,Ath,50.53,3.55,4
+Hainaut,Briffœil,Ath,50.55,3.55,2
+Hainaut,Brugelette,Ath,50.6,3.86,9
+Hainaut,Buissenal,Ath,50.67,3.66,6
+Hainaut,Bury,Ath,50.54,3.6,5
+Hainaut,Callenelle,Ath,50.53,3.52,2
+Hainaut,Cambron-Casteau,Ath,50.59,3.88,0
+Hainaut,Cambron-l’Abbaye,Ath,50.58,3.89,5
+Hainaut,Celles,Ath,50.7,3.44,21
+Hainaut,Chapelle-à-Oie,Ath,50.6,3.66,5
 Hainaut,Chapelle-à-Wattines,Ath,,,
-Hainaut,Cordes,Ath,,,
-Hainaut,Damerie,Ath,,,
-Hainaut,Dergneau,Ath,,,
-Hainaut,Ellignies-Sainte-Anne,Ath,,,
-Hainaut,Ellignies-lez-Frasnes,Ath,,,
-Hainaut,Escanaffles,Ath,,,
-Hainaut,Everbecq,Ath,,,
-Hainaut,Fontenoy,Ath,,,
-Hainaut,Forest (Ath),Ath,,,
-Hainaut,Fouleng,Ath,,,
-Hainaut,Frasnes-lez-Buissenal,Ath,,,
-Hainaut,Gages,Ath,,,
-Hainaut,Gallaix,Ath,,,
-Hainaut,Gammerages,Ath,,,
-Hainaut,Gaurain - Ramecroix,Ath,,,
-Hainaut,Ghislenghien,Ath,,,
-Hainaut,Gibecq,Ath,,,
-Hainaut,Gondregnies,Ath,,,
-Hainaut,Hacquegnies,Ath,,,
-Hainaut,Hardempont,Ath,,,
-Hainaut,Havinnes,Ath,,,
-Hainaut,Hellebecq,Ath,,,
-Hainaut,Hergnies,Ath,,,
-Hainaut,Houtaing,Ath,,,
-Hainaut,Huissignies,Ath,,,
-Hainaut,Hérinnes,Ath,,,
-Hainaut,Irchonwelz,Ath,,,
-Hainaut,Isières,Ath,,,
-Hainaut,Kain,Ath,,,
+Hainaut,Cordes,Ath,50.69,3.53,5
+Hainaut,Damerie,Ath,50.64,3.66,2
+Hainaut,Dergneau,Ath,50.72,3.57,5
+Hainaut,Ellignies-Sainte-Anne,Ath,50.55,3.69,11
+Hainaut,Ellignies-lez-Frasnes,Ath,50.68,3.59,2
+Hainaut,Escanaffles,Ath,50.76,3.61,0
+Hainaut,Everbecq,Ath,50.77,3.79,12
+Hainaut,Fontenoy,Ath,50.57,3.48,3
+Hainaut,Forest (Ath),Ath,50.67,3.54,6
+Hainaut,Fouleng,Ath,50.62,3.93,3
+Hainaut,Frasnes-lez-Buissenal,Ath,50.69,3.63,20
+Hainaut,Gages,Ath,50.61,3.89,6
+Hainaut,Gallaix,Ath,50.6,3.57,2
+Hainaut,Gammerages,Ath,50.76,3.96,12
+Hainaut,Gaurain - Ramecroix,Ath,50.59,3.49,17
+Hainaut,Ghislenghien,Ath,50.66,3.88,6
+Hainaut,Gibecq,Ath,50.63,3.89,7
+Hainaut,Gondregnies,Ath,50.62,3.91,4
+Hainaut,Hacquegnies,Ath,50.65,3.6,7
+Hainaut,Hardempont,Ath,50.57,3.77,6
+Hainaut,Havinnes,Ath,50.62,3.47,10
+Hainaut,Hellebecq,Ath,50.67,3.9,6
+Hainaut,Hergnies,Ath,50.48,3.53,11
+Hainaut,Houtaing,Ath,50.64,3.68,5
+Hainaut,Huissignies,Ath,50.57,3.74,6
+Hainaut,Hérinnes,Ath,50.69,3.37,9
+Hainaut,Irchonwelz,Ath,50.62,3.75,4
+Hainaut,Isières,Ath,50.67,3.82,7
+Hainaut,Kain,Ath,50.64,3.38,6
 Hainaut,Ladeuze,Ath,,,
-Hainaut,Lahamaide,Ath,,,
-Hainaut,Lanquesaint,Ath,,,
+Hainaut,Lahamaide,Ath,50.7,3.71,8
+Hainaut,Lanquesaint,Ath,50.65,3.81,3
 Hainaut,Le Tronquoi,Ath,,,
-Hainaut,Le Warmes,Ath,,,
-Hainaut,Ligne,Ath,,,
-Hainaut,Lombise,Ath,,,
-Hainaut,Mainvault,Ath,,,
-Hainaut,Maubray,Ath,,,
-Hainaut,Meslin-l’Évêque,Ath,,,
-Hainaut,Mont-Saint-Aubert,Ath,,,
-Hainaut,Montrœul-au-Bois,Ath,,,
-Hainaut,Moulbaix,Ath,,,
+Hainaut,Le Warmes,Ath,50.63,3.64,2
+Hainaut,Ligne,Ath,50.63,3.7,5
+Hainaut,Lombise,Ath,50.6,3.93,7
+Hainaut,Mainvault,Ath,50.66,3.71,14
+Hainaut,Maubray,Ath,50.55,3.5,12
+Hainaut,Meslin-l’Évêque,Ath,50.65,3.84,12
+Hainaut,Mont-Saint-Aubert,Ath,50.67,3.41,10
+Hainaut,Montrœul-au-Bois,Ath,50.65,3.57,5
+Hainaut,Moulbaix,Ath,50.6,3.71,5
 Hainaut,Mourcourt,Ath,,,
-Hainaut,Moustier,Ath,,,
-Hainaut,Mévergnies,Ath,,,
-Hainaut,Obigies,Ath,,,
-Hainaut,Ollignies,Ath,,,
-Hainaut,Ostiches,Ath,,,
-Hainaut,Popuelles,Ath,,,
+Hainaut,Moustier,Ath,50.65,3.63,10
+Hainaut,Mévergnies,Ath,50.62,3.85,5
+Hainaut,Obigies,Ath,50.66,3.37,7
+Hainaut,Ollignies,Ath,50.68,3.86,9
+Hainaut,Ostiches,Ath,50.68,3.76,9
+Hainaut,Popuelles,Ath,50.66,3.51,4
 Hainaut,"Pottes, Guermignies",Ath,,,
-Hainaut,Péruwelz,Ath,,,
-Hainaut,Quartes,Ath,,,
-Hainaut,Ramegnies,Ath,,,
-Hainaut,Rebaix,Ath,,,
-Hainaut,Rengies,Ath,,,
-Hainaut,Saint-Sauveur,Ath,,,
-Hainaut,Silly,Ath,,,
-Hainaut,Thieulain,Ath,,,
-Hainaut,Thimougies,Ath,,,
-Hainaut,Thoricourt,Ath,,,
-Hainaut,Thumaide,Ath,,,
-Hainaut,Tongre-Notre-Dame,Ath,,,
-Hainaut,Tongre-Saint-Martin,Ath,,,
-Hainaut,Tourpes,Ath,,,
-Hainaut,Vaulx-lez-Tournai,Ath,,,
+Hainaut,Péruwelz,Ath,50.51,3.59,14
+Hainaut,Quartes,Ath,50.65,3.51,5
+Hainaut,Ramegnies,Ath,50.55,3.64,1
+Hainaut,Rebaix,Ath,50.67,3.78,6
+Hainaut,Rengies,Ath,50.51,3.53,12
+Hainaut,Saint-Sauveur,Ath,50.71,3.61,12
+Hainaut,Silly,Ath,50.65,3.94,17
+Hainaut,Thieulain,Ath,50.62,3.59,12
+Hainaut,Thimougies,Ath,50.64,3.52,3
+Hainaut,Thoricourt,Ath,50.61,3.96,9
+Hainaut,Thumaide,Ath,50.55,3.62,4
+Hainaut,Tongre-Notre-Dame,Ath,50.58,3.77,3
+Hainaut,Tongre-Saint-Martin,Ath,50.59,3.79,2
+Hainaut,Tourpes,Ath,50.57,3.64,9
+Hainaut,Vaulx-lez-Tournai,Ath,50.59,3.44,4
 Hainaut,Velaines,Ath,,,
-Hainaut,Vezon,Ath,,,
-Hainaut,Vieux-Condé,Ath,,,
-Hainaut,Villers-Notre-Dame,Ath,,,
-Hainaut,Villers-Saint-Amand,Ath,,,
-Hainaut,Wannebecq,Ath,,,
-Hainaut,Wattripont,Ath,,,
+Hainaut,Vezon,Ath,50.57,3.5,2
+Hainaut,Vieux-Condé,Ath,50.47,3.57,11
+Hainaut,Villers-Notre-Dame,Ath,50.61,3.73,2
+Hainaut,Villers-Saint-Amand,Ath,50.63,3.73,7
+Hainaut,Wannebecq,Ath,50.7,3.79,7
+Hainaut,Wattripont,Ath,50.73,3.55,1
 Hainaut,Wiers,Ath,,,
-Hainaut,Willaupuis,Ath,,,
-Hainaut,Œudeghien,Ath,,,
-Hainaut,Anor,Avesnes,,,
-Hainaut,Fourmies,Avesnes,,,
-Hainaut,Wignehies,Avesnes,,,
-Hainaut,Audignies,Bavay,,,
-Hainaut,Bellignies,Bavay,,,
-Hainaut,Bermeries,Bavay,,,
-Hainaut,Bréaugies + Grandrieu,Bavay,,,
-Hainaut,Buvignies + Montbliart,Bavay,,,
-Hainaut,Gussignies + Rance,Bavay,,,
-Hainaut,Hargnies + Rousies,Bavay,,,
-Hainaut,Hon - Hergies  + Sivry,Bavay,,,
-Hainaut,Houdain + Solre-Saint-Géry,Bavay,,,
-Hainaut,"La Flamengrie + Virelles, Vaulx",Bavay,,,
-Hainaut,La Longueville,Bavay,,,
+Hainaut,Willaupuis,Ath,50.56,3.6,3
+Hainaut,Œudeghien,Ath,50.68,3.7,10
+Hainaut,Anor,Avesnes,50.0,4.12,23
+Hainaut,Fourmies,Avesnes,50.01,4.06,23
+Hainaut,Wignehies,Avesnes,50.01,4.01,14
+Hainaut,Audignies,Bavay,50.28,3.82,4
+Hainaut,Bellignies,Bavay,50.33,3.76,3
+Hainaut,Bermeries,Bavay,50.29,3.75,5
+Hainaut,Bréaugies + Grandrieu,Bavay,50.21,4.13,17
+Hainaut,Buvignies + Montbliart,Bavay,50.22,3.98,12
+Hainaut,Gussignies + Rance,Bavay,50.17,4.19,23
+Hainaut,Hargnies + Rousies,Bavay,50.27,3.92,11
+Hainaut,Hon - Hergies  + Sivry,Bavay,50.21,4.08,42
+Hainaut,Houdain + Solre-Saint-Géry,Bavay,50.25,4.08,33
+Hainaut,"La Flamengrie + Virelles, Vaulx",Bavay,50.09,4.29,26
+Hainaut,La Longueville,Bavay,50.3,3.87,18
 Hainaut,Louvignies-Bavay,Bavay,,,
-Hainaut,Mecquignies,Bavay,,,
-Hainaut,Obies,Bavay,,,
-Hainaut,Saint-Waast,Bavay,,,
-Hainaut,Taisnières-sur-Hon,Bavay,,,
-Hainaut,Beaufort,Beaumont,,,
-Hainaut,Ferrière-la-Grande,Beaumont,,,
-Hainaut,"Fourbechies, Froid-Chapelle",Beaumont,,,
-Hainaut,Alleu de Binche,Binche,,,
-Hainaut,Anderlues,Binche,,,
-Hainaut,Bellecourt,Binche,,,
-Hainaut,Bienne-lez-Happart,Binche,,,
-Hainaut,Bois-d’Haine,Binche,,,
-Hainaut,Boussoit,Binche,,,
-Hainaut,Bray,Binche,,,
-Hainaut,Carnières,Binche,,,
-Hainaut,Courcelles,Binche,,,
-Hainaut,Croix-lez-Rouveroy,Binche,,,
-Hainaut,Erquelinnes,Binche,,,
-Hainaut,Estinnes-au-Mont,Binche,,,
-Hainaut,Faurœulx,Binche,,,
-Hainaut,Fayt-lez-Seneffe,Binche,,,
-Hainaut,Forchies-la-Marche,Binche,,,
-Hainaut,"Grignart, Forestaille",Binche,,,
-Hainaut,Haine-Saint-Paul,Binche,,,
-Hainaut,Haine-Saint-Pierre,Binche,,,
-Hainaut,Haulchin (Binche),Binche,,,
-Hainaut,La Hestre,Binche,,,
-Hainaut,"Labuissière, Ghoy ",Binche,,,
-Hainaut,Leval (Binche),Binche,,,
-Hainaut,Marche-lez-Écaussinnes,Binche,,,
-Hainaut,Merbes-Sainte-Marie,Binche,,,
-Hainaut,Merbes-le-Château,Binche,,,
-Hainaut,Mont-Sainte-Aldegonde,Binche,,,
-Hainaut,Morlanwelz,Binche,,,
-Hainaut,Neuville (Binche),Binche,,,
-Hainaut,Peissant,Binche,,,
-Hainaut,Piéton,Binche,,,
-Hainaut,Péronnes,Binche,,,
-Hainaut,Ressaix,Binche,,,
-Hainaut,Rouveroy,Binche,,,
+Hainaut,Mecquignies,Bavay,50.27,3.8,5
+Hainaut,Obies,Bavay,50.27,3.78,5
+Hainaut,Saint-Waast,Bavay,50.3,3.75,6
+Hainaut,Taisnières-sur-Hon,Bavay,50.32,3.85,16
+Hainaut,Beaufort,Beaumont,50.22,3.97,13
+Hainaut,Ferrière-la-Grande,Beaumont,50.25,3.99,10
+Hainaut,"Fourbechies, Froid-Chapelle",Beaumont,50.13,4.34,47
+Hainaut,Alleu de Binche,Binche,50.38,4.2,34
+Hainaut,Anderlues,Binche,50.4,4.27,17
+Hainaut,Bellecourt,Binche,50.48,4.26,3
+Hainaut,Bienne-lez-Happart,Binche,50.36,4.21,4
+Hainaut,Bois-d’Haine,Binche,50.5,4.22,3
+Hainaut,Boussoit,Binche,50.46,4.08,2
+Hainaut,Bray,Binche,50.43,4.09,6
+Hainaut,Carnières,Binche,50.44,4.26,8
+Hainaut,Courcelles,Binche,50.46,4.37,15
+Hainaut,Croix-lez-Rouveroy,Binche,50.35,4.08,5
+Hainaut,Erquelinnes,Binche,50.32,4.12,7
+Hainaut,Estinnes-au-Mont,Binche,50.4,4.1,9
+Hainaut,Faurœulx,Binche,50.37,4.1,4
+Hainaut,Fayt-lez-Seneffe,Binche,50.49,4.23,2
+Hainaut,Forchies-la-Marche,Binche,50.43,4.32,6
+Hainaut,"Grignart, Forestaille",Binche,50.34,4.24,3
+Hainaut,Haine-Saint-Paul,Binche,50.46,4.19,3
+Hainaut,Haine-Saint-Pierre,Binche,50.45,4.2,5
+Hainaut,Haulchin (Binche),Binche,50.38,4.07,9
+Hainaut,La Hestre,Binche,50.47,4.23,2
+Hainaut,"Labuissière, Ghoy ",Binche,50.33,4.2,12
+Hainaut,Leval (Binche),Binche,50.42,4.22,8
+Hainaut,Marche-lez-Écaussinnes,Binche,50.55,4.19,10
+Hainaut,Merbes-Sainte-Marie,Binche,50.35,4.17,6
+Hainaut,Merbes-le-Château,Binche,50.33,4.16,7
+Hainaut,Mont-Sainte-Aldegonde,Binche,50.43,4.23,3
+Hainaut,Morlanwelz,Binche,50.45,4.23,5
+Hainaut,Neuville (Binche),Binche,50.32,4.14,2
+Hainaut,Peissant,Binche,50.35,4.12,9
+Hainaut,Piéton,Binche,50.44,4.29,7
+Hainaut,Péronnes,Binche,50.43,4.16,10
+Hainaut,Ressaix,Binche,50.42,4.19,4
+Hainaut,Rouveroy,Binche,50.35,4.06,7
 Hainaut,Saulchoit,Binche,,,
-Hainaut,Solre-sur-Sambre,Binche,,,
-Hainaut,Strépy-Bracquegnies,Binche,,,
+Hainaut,Solre-sur-Sambre,Binche,50.3,4.15,12
+Hainaut,Strépy-Bracquegnies,Binche,50.48,4.12,8
 Hainaut,Trahegnies,Binche,,,
-Hainaut,Trivières,Binche,,,
-Hainaut,Vellereille-le-Sec,Binche,,,
-Hainaut,Vellereille-les-Brayeux,Binche,,,
-Hainaut,Villers-Saint-Ghislain,Binche,,,
-Hainaut,Épinois,Binche,,,
-Hainaut,Aniche,Bouchain,,,
-Hainaut,Auberchicourt,Bouchain,,,
-Hainaut,Aubigny-au-Bac,Bouchain,,,
-Hainaut,Avesnes-le-Sec,Bouchain,,,
-Hainaut,Azincourt,Bouchain,,,
-Hainaut,Bellaing,Bouchain,,,
-Hainaut,Bruille-lez-Marchiennes,Bouchain,,,
-Hainaut,Brunémont,Bouchain,,,
-Hainaut,Bugnicourt,Bouchain,,,
-Hainaut,Campeau,Bouchain,,,
-Hainaut,Dechy,Bouchain,,,
-Hainaut,Denain,Bouchain,,,
-Hainaut,Douchy,Bouchain,,,
-Hainaut,Ecaillon,Bouchain,,,
+Hainaut,Trivières,Binche,50.45,4.14,7
+Hainaut,Vellereille-le-Sec,Binche,50.41,4.05,4
+Hainaut,Vellereille-les-Brayeux,Binche,50.37,4.13,16
+Hainaut,Villers-Saint-Ghislain,Binche,50.43,4.05,3
+Hainaut,Épinois,Binche,50.4,4.21,4
+Hainaut,Aniche,Bouchain,50.33,3.26,7
+Hainaut,Auberchicourt,Bouchain,50.33,3.23,7
+Hainaut,Aubigny-au-Bac,Bouchain,50.27,3.17,5
+Hainaut,Avesnes-le-Sec,Bouchain,50.25,3.37,11
+Hainaut,Azincourt,Bouchain,50.31,3.26,5
+Hainaut,Bellaing,Bouchain,50.37,3.43,3
+Hainaut,Bruille-lez-Marchiennes,Bouchain,50.36,3.24,4
+Hainaut,Brunémont,Bouchain,50.27,3.14,2
+Hainaut,Bugnicourt,Bouchain,50.29,3.15,6
+Hainaut,Campeau,Bouchain,50.36,3.26,2
+Hainaut,Dechy,Bouchain,50.35,3.13,9
+Hainaut,Denain,Bouchain,50.33,3.39,12
+Hainaut,Douchy,Bouchain,50.3,3.39,9
+Hainaut,Ecaillon,Bouchain,50.35,3.22,4
 Hainaut,Emerchicourt,Bouchain,,,
-Hainaut,Erchin,Bouchain,,,
-Hainaut,Escaudain,Bouchain,,,
+Hainaut,Erchin,Bouchain,50.32,3.17,5
+Hainaut,Escaudain,Bouchain,50.33,3.34,10
 Hainaut,Escaudœuvres,Bouchain,,,
-Hainaut,Fenain,Bouchain,,,
+Hainaut,Fenain,Bouchain,50.37,3.3,6
 Hainaut,Flesquières,Bouchain,,,
-Hainaut,Fressain,Bouchain,,,
-Hainaut,Féchain,Bouchain,,,
-Hainaut,Férin,Bouchain,,,
-Hainaut,Guesnain,Bouchain,,,
+Hainaut,Fressain,Bouchain,50.28,3.19,6
+Hainaut,Féchain,Bouchain,50.27,3.21,5
+Hainaut,Férin,Bouchain,50.33,3.08,6
+Hainaut,Guesnain,Bouchain,50.35,3.15,4
 Hainaut,Gœulzin,Bouchain,,,
-Hainaut,Hartaing,Bouchain,,,
-Hainaut,Hasnon,Bouchain,,,
-Hainaut,Haspres,Bouchain,,,
-Hainaut,Haulchin (Bouchain),Bouchain,,,
-Hainaut,Haveluy,Bouchain,,,
-Hainaut,Hordain,Bouchain,,,
-Hainaut,Hornaing,Bouchain,,,
-Hainaut,Hélesmes,Bouchain,,,
-Hainaut,Hérin,Bouchain,,,
-Hainaut,Iwuy,Bouchain,,,
-Hainaut,Lallaing,Bouchain,,,
-Hainaut,Lieu-Saint-Amand,Bouchain,,,
-Hainaut,Loffre,Bouchain,,,
-Hainaut,Lourches,Bouchain,,,
-Hainaut,Marchiennes-Campagne,Bouchain,,,
-Hainaut,Marcq,Bouchain,,,
-Hainaut,Masny,Bouchain,,,
-Hainaut,Mastaing,Bouchain,,,
-Hainaut,Monchecourt,Bouchain,,,
-Hainaut,Neuville-sur-l’Escaut,Bouchain,,,
-Hainaut,Noyelles-sur-Selle,Bouchain,,,
-Hainaut,Oisy,Bouchain,,,
-Hainaut,Pecquencourt,Bouchain,,,
-Hainaut,Prouvy,Bouchain,,,
-Hainaut,Rieulay,Bouchain,,,
+Hainaut,Hartaing,Bouchain,50.38,3.39,21
+Hainaut,Hasnon,Bouchain,50.41,3.39,13
+Hainaut,Haspres,Bouchain,50.26,3.41,12
+Hainaut,Haulchin (Bouchain),Bouchain,50.31,3.42,5
+Hainaut,Haveluy,Bouchain,50.35,3.4,5
+Hainaut,Hordain,Bouchain,50.26,3.33,6
+Hainaut,Hornaing,Bouchain,50.37,3.34,9
+Hainaut,Hélesmes,Bouchain,50.37,3.36,7
+Hainaut,Hérin,Bouchain,50.36,3.45,4
+Hainaut,Iwuy,Bouchain,50.23,3.34,13
+Hainaut,Lallaing,Bouchain,50.39,3.17,6
+Hainaut,Lieu-Saint-Amand,Bouchain,50.27,3.35,5
+Hainaut,Loffre,Bouchain,50.35,3.17,3
+Hainaut,Lourches,Bouchain,50.31,3.36,3
+Hainaut,Marchiennes-Campagne,Bouchain,50.39,3.27,6
+Hainaut,Marcq,Bouchain,50.29,3.23,6
+Hainaut,Masny,Bouchain,50.34,3.2,7
+Hainaut,Mastaing,Bouchain,50.31,3.3,6
+Hainaut,Monchecourt,Bouchain,50.31,3.21,7
+Hainaut,Neuville-sur-l’Escaut,Bouchain,50.29,3.35,5
+Hainaut,Noyelles-sur-Selle,Bouchain,50.28,3.38,5
+Hainaut,Oisy,Bouchain,50.35,3.43,3
+Hainaut,Pecquencourt,Bouchain,50.38,3.22,10
+Hainaut,Prouvy,Bouchain,50.32,3.46,4
+Hainaut,Rieulay,Bouchain,50.38,3.25,2
 Hainaut,Rieux,Bouchain,,,
-Hainaut,Roucourt,Bouchain,,,
-Hainaut,Rouvignies,Bouchain,,,
-Hainaut,Rœulx,Bouchain,,,
-Hainaut,Somain,Bouchain,,,
-Hainaut,Thiant,Bouchain,,,
+Hainaut,Roucourt,Bouchain,50.33,3.15,3
+Hainaut,Rouvignies,Bouchain,50.33,3.44,3
+Hainaut,Rœulx,Bouchain,50.31,3.33,4
+Hainaut,Somain,Bouchain,50.36,3.28,10
+Hainaut,Thiant,Bouchain,50.3,3.44,8
 Hainaut,Villers-au-Bois,Bouchain,,,
-Hainaut,Villers-au-Tertre,Bouchain,,,
-Hainaut,Villers-en-Cauchies,Bouchain,,,
+Hainaut,Villers-au-Tertre,Bouchain,50.3,3.18,5
+Hainaut,Villers-en-Cauchies,Bouchain,50.23,3.39,9
 Hainaut,Wallers (Bouchain),Bouchain,,,
-Hainaut,Wasnes-au-Bac,Bouchain,,,
-Hainaut,Wavrechain-sous-Denain,Bouchain,,,
-Hainaut,Wavrechain-sous-Faulx,Bouchain,,,
+Hainaut,Wasnes-au-Bac,Bouchain,50.27,3.25,5
+Hainaut,Wavrechain-sous-Denain,Bouchain,50.33,3.42,2
+Hainaut,Wavrechain-sous-Faulx,Bouchain,50.27,3.28,4
 Hainaut,Waziers,Bouchain,,,
-Hainaut,Baileux + Bois-Seigneur-Isaac,Braine-le-Comte,,,
-Hainaut,"Bailièvre + Braine-le-Château, Haut-Ittre",Braine-le-Comte,,,
-Hainaut,Feluy,Braine-le-Comte,,,
-Hainaut,Henripont,Braine-le-Comte,,,
-Hainaut,La Longue-Rue,Braine-le-Comte,,,
-Hainaut,Saintes,Braine-le-Comte,,,
-Hainaut,Steenkerque,Braine-le-Comte,,,
-Hainaut,Beauwelz + Bierghes,Chimay,,,
-Hainaut,Bourlers + Castre,Chimay,,,
-Hainaut,Boutonville + Ghoy,Chimay,,,
-Hainaut,Forges,Chimay,,,
-Hainaut,Hautecroix + Imbrechies,Chimay,,,
-Hainaut,Hoves + Momignies,Chimay,,,
-Hainaut,Marcq + Monceau,Chimay,,,
-Hainaut,Oetinghen + Robechies,Chimay,,,
-Hainaut,Pepinghen + Saint-Remy,Chimay,,,
-Hainaut,Quenast + Seloignes,Chimay,,,
-Hainaut,Aibes + Bois-de-Lessines,Flobecq et Lessines,,,
-Hainaut,Assevent + Ellezelles,Flobecq et Lessines,,,
-Hainaut,Aulnoye + Flobecq,Flobecq et Lessines,,,
-Hainaut,Aymeries + Ogy,Flobecq et Lessines,,,
-Hainaut,Bachant + Papignies,Flobecq et Lessines,,,
-Hainaut,Baives + Wodecq,Flobecq et Lessines,,,
-Hainaut,Amfroipret,Le Quesnoy,,,
-Hainaut,Beaudignies,Le Quesnoy,,,
-Hainaut,Beaurain,Le Quesnoy,,,
-Hainaut,Berlaimont,Le Quesnoy,,,
-Hainaut,Bermerain,Le Quesnoy,,,
+Hainaut,Baileux + Bois-Seigneur-Isaac,Braine-le-Comte,50.03,4.39,41
+Hainaut,"Bailièvre + Braine-le-Château, Haut-Ittre",Braine-le-Comte,50.52,4.27,28
+Hainaut,Feluy,Braine-le-Comte,50.56,4.24,16
+Hainaut,Henripont,Braine-le-Comte,50.6,4.18,1
+Hainaut,La Longue-Rue,Braine-le-Comte,50.67,4.36,0
+Hainaut,Saintes,Braine-le-Comte,50.7,4.15,16
+Hainaut,Steenkerque,Braine-le-Comte,50.64,4.07,12
+Hainaut,Beauwelz + Bierghes,Chimay,50.46,4.13,16
+Hainaut,Bourlers + Castre,Chimay,50.28,4.26,30
+Hainaut,Boutonville + Ghoy,Chimay,50.73,3.81,10
+Hainaut,Forges,Chimay,50.0,4.32,15
+Hainaut,Hautecroix + Imbrechies,Chimay,50.44,4.15,13
+Hainaut,Hoves + Momignies,Chimay,50.24,4.13,51
+Hainaut,Marcq + Monceau,Chimay,50.67,3.99,21
+Hainaut,Oetinghen + Robechies,Chimay,50.49,4.15,13
+Hainaut,Pepinghen + Saint-Remy,Chimay,50.42,4.22,20
+Hainaut,Quenast + Seloignes,Chimay,49.99,4.26,32
+Hainaut,Aibes + Bois-de-Lessines,Flobecq et Lessines,50.47,3.99,19
+Hainaut,Assevent + Ellezelles,Flobecq et Lessines,50.7,3.7,26
+Hainaut,Aulnoye + Flobecq,Flobecq et Lessines,50.67,3.75,28
+Hainaut,Aymeries + Ogy,Flobecq et Lessines,50.55,3.79,12
+Hainaut,Bachant + Papignies,Flobecq et Lessines,50.35,3.86,13
+Hainaut,Baives + Wodecq,Flobecq et Lessines,50.5,3.89,24
+Hainaut,Amfroipret,Le Quesnoy,50.28,3.74,2
+Hainaut,Beaudignies,Le Quesnoy,50.23,3.59,8
+Hainaut,Beaurain,Le Quesnoy,50.18,3.55,1
+Hainaut,Berlaimont,Le Quesnoy,50.21,3.79,13
+Hainaut,Bermerain,Le Quesnoy,50.26,3.54,7
 Hainaut,Bousies,Le Quesnoy,,,
 Hainaut,Briastre,Le Quesnoy,,,
-Hainaut,Bry,Le Quesnoy,,,
-Hainaut,Buat,Le Quesnoy,,,
+Hainaut,Bry,Le Quesnoy,50.32,3.68,3
+Hainaut,Buat,Le Quesnoy,50.24,3.56,5
 Hainaut,Busigny,Le Quesnoy,,,
 Hainaut,Capelle,Le Quesnoy,,,
 Hainaut,Caudry,Le Quesnoy,,,
-Hainaut,Croix,Le Quesnoy,,,
-Hainaut,Englefontaine,Le Quesnoy,,,
-Hainaut,Escarmain,Le Quesnoy,,,
-Hainaut,Fontaine-au-Bois,Le Quesnoy,,,
-Hainaut,Forest (Le Quesnoy),Le Quesnoy,,,
-Hainaut,Frasnoy,Le Quesnoy,,,
-Hainaut,Ghissignies,Le Quesnoy,,,
-Hainaut,Gommegnies,Le Quesnoy,,,
-Hainaut,Haussy,Le Quesnoy,,,
-Hainaut,Hecq,Le Quesnoy,,,
-Hainaut,Jenlain,Le Quesnoy,,,
-Hainaut,Louvignies-Quesnoy,Le Quesnoy,,,
+Hainaut,Croix,Le Quesnoy,50.15,3.59,4
+Hainaut,Englefontaine,Le Quesnoy,50.19,3.64,5
+Hainaut,Escarmain,Le Quesnoy,50.22,3.55,6
+Hainaut,Fontaine-au-Bois,Le Quesnoy,50.14,3.64,8
+Hainaut,Forest (Le Quesnoy),Le Quesnoy,50.14,3.57,9
+Hainaut,Frasnoy,Le Quesnoy,50.27,3.66,6
+Hainaut,Ghissignies,Le Quesnoy,50.23,3.62,5
+Hainaut,Gommegnies,Le Quesnoy,50.27,3.71,16
+Hainaut,Haussy,Le Quesnoy,50.22,3.48,16
+Hainaut,Hecq,Le Quesnoy,50.18,3.65,1
+Hainaut,Jenlain,Le Quesnoy,50.31,3.63,6
+Hainaut,Louvignies-Quesnoy,Le Quesnoy,50.22,3.64,8
 Hainaut,Malmaison,Le Quesnoy,,,
-Hainaut,Marbaix,Le Quesnoy,,,
-Hainaut,Maresches,Le Quesnoy,,,
-Hainaut,Maroilles,Le Quesnoy,,,
+Hainaut,Marbaix,Le Quesnoy,50.13,3.84,7
+Hainaut,Maresches,Le Quesnoy,50.29,3.58,5
+Hainaut,Maroilles,Le Quesnoy,50.13,3.76,22
 Hainaut,Molain,Le Quesnoy,,,
-Hainaut,Neuville (Le Quesnoy),Le Quesnoy,,,
-Hainaut,Noyelles,Le Quesnoy,,,
-Hainaut,Orsinval,Le Quesnoy,,,
-Hainaut,Poix-du-Nord,Le Quesnoy,,,
-Hainaut,Potelle,Le Quesnoy,,,
-Hainaut,Preux-au-Bois,Le Quesnoy,,,
-Hainaut,Preux-au-Sart,Le Quesnoy,,,
-Hainaut,Raucourt,Le Quesnoy,,,
-Hainaut,Robersart,Le Quesnoy,,,
-Hainaut,Romeries,Le Quesnoy,,,
-Hainaut,Ruesnes,Le Quesnoy,,,
-Hainaut,Saint-Martin-sur-Écaillon,Le Quesnoy,,,
-Hainaut,Saint-Python,Le Quesnoy,,,
-Hainaut,Salesches,Le Quesnoy,,,
-Hainaut,Sassegnies,Le Quesnoy,,,
-Hainaut,Sepmeries,Le Quesnoy,,,
-Hainaut,Sommaing,Le Quesnoy,,,
-Hainaut,Taisnières-en-Thiérache,Le Quesnoy,,,
-Hainaut,Vendegies-au-Bois,Le Quesnoy,,,
-Hainaut,Vendegies-sur-Écaillon,Le Quesnoy,,,
-Hainaut,Vertain,Le Quesnoy,,,
-Hainaut,Villereau,Le Quesnoy,,,
+Hainaut,Neuville (Le Quesnoy),Le Quesnoy,50.2,3.58,3
+Hainaut,Noyelles,Le Quesnoy,50.16,3.8,7
+Hainaut,Orsinval,Le Quesnoy,50.27,3.63,3
+Hainaut,Poix-du-Nord,Le Quesnoy,50.19,3.62,9
+Hainaut,Potelle,Le Quesnoy,50.24,3.67,4
+Hainaut,Preux-au-Bois,Le Quesnoy,50.17,3.66,4
+Hainaut,Preux-au-Sart,Le Quesnoy,50.29,3.7,5
+Hainaut,Raucourt,Le Quesnoy,50.21,3.66,1
+Hainaut,Robersart,Le Quesnoy,50.16,3.65,2
+Hainaut,Romeries,Le Quesnoy,50.2,3.54,6
+Hainaut,Ruesnes,Le Quesnoy,50.26,3.58,7
+Hainaut,Saint-Martin-sur-Écaillon,Le Quesnoy,50.24,3.52,5
+Hainaut,Saint-Python,Le Quesnoy,50.19,3.47,7
+Hainaut,Salesches,Le Quesnoy,50.21,3.6,5
+Hainaut,Sassegnies,Le Quesnoy,50.18,3.8,4
+Hainaut,Sepmeries,Le Quesnoy,50.28,3.56,6
+Hainaut,Sommaing,Le Quesnoy,50.27,3.49,4
+Hainaut,Taisnières-en-Thiérache,Le Quesnoy,50.15,3.81,9
+Hainaut,Vendegies-au-Bois,Le Quesnoy,50.18,3.58,10
+Hainaut,Vendegies-sur-Écaillon,Le Quesnoy,50.26,3.51,7
+Hainaut,Vertain,Le Quesnoy,50.21,3.52,6
+Hainaut,Villereau,Le Quesnoy,50.25,3.68,6
 Hainaut,Wagnonville,Le Quesnoy,,,
-Hainaut,Wargnies-le-Grand,Le Quesnoy,,,
-Hainaut,Wargnies-le-Petit,Le Quesnoy,,,
-Hainaut,Barbençon,Maubeuge,,,
-Hainaut,Beaurepaire,Maubeuge,,,
-Hainaut,Beaurieux,Maubeuge,,,
-Hainaut,Berelles,Maubeuge,,,
-Hainaut,Bersillies,Maubeuge,,,
-Hainaut,Bersillies-l’Abbaye,Maubeuge,,,
-Hainaut,Bettignies,Maubeuge,,,
-Hainaut,Boussois,Maubeuge,,,
-Hainaut,Boussu-lez-Walcourt,Maubeuge,,,
-Hainaut,Cerfontaine,Maubeuge,,,
-Hainaut,Chevireuil,Maubeuge,,,
-Hainaut,Choisies,Maubeuge,,,
-Hainaut,Clairfayts,Maubeuge,,,
-Hainaut,Colleret,Maubeuge,,,
-Hainaut,Cousolre,Maubeuge,,,
-Hainaut,"Dourlers, Saint-Aubin",Maubeuge,,,
-Hainaut,Eccles,Maubeuge,,,
-Hainaut,Eclaibes,Maubeuge,,,
-Hainaut,Ecuelin,Maubeuge,,,
-Hainaut,Elesmes,Maubeuge,,,
-Hainaut,Eppe-Sauvage,Maubeuge,,,
-Hainaut,Erpion,Maubeuge,,,
-Hainaut,Ferrière-la-Petite,Maubeuge,,,
-Hainaut,Floursies,Maubeuge,,,
+Hainaut,Wargnies-le-Grand,Le Quesnoy,50.31,3.66,6
+Hainaut,Wargnies-le-Petit,Le Quesnoy,50.3,3.68,5
+Hainaut,Barbençon,Maubeuge,50.22,4.31,21
+Hainaut,Beaurepaire,Maubeuge,50.06,3.8,8
+Hainaut,Beaurieux,Maubeuge,50.18,4.14,7
+Hainaut,Berelles,Maubeuge,50.21,4.1,6
+Hainaut,Bersillies,Maubeuge,50.32,4.0,3
+Hainaut,Bersillies-l’Abbaye,Maubeuge,50.27,4.15,4
+Hainaut,Bettignies,Maubeuge,50.33,3.97,5
+Hainaut,Boussois,Maubeuge,50.29,4.05,6
+Hainaut,Boussu-lez-Walcourt,Maubeuge,50.21,4.38,18
+Hainaut,Cerfontaine,Maubeuge,50.26,4.02,4
+Hainaut,Chevireuil,Maubeuge,50.04,3.88,17
+Hainaut,Choisies,Maubeuge,50.21,4.05,3
+Hainaut,Clairfayts,Maubeuge,50.16,4.12,8
+Hainaut,Colleret,Maubeuge,50.26,4.09,16
+Hainaut,Cousolre,Maubeuge,50.25,4.17,33
+Hainaut,"Dourlers, Saint-Aubin",Maubeuge,50.17,3.93,19
+Hainaut,Eccles,Maubeuge,50.2,4.1,4
+Hainaut,Eclaibes,Maubeuge,50.2,3.94,5
+Hainaut,Ecuelin,Maubeuge,50.19,3.9,3
+Hainaut,Elesmes,Maubeuge,50.3,4.01,6
+Hainaut,Eppe-Sauvage,Maubeuge,50.12,4.17,17
+Hainaut,Erpion,Maubeuge,50.2,4.35,7
+Hainaut,Ferrière-la-Petite,Maubeuge,50.24,4.03,5
+Hainaut,Floursies,Maubeuge,50.19,3.97,5
 Hainaut,"Floyon, Le Plouy",Maubeuge,,,
 Hainaut,Glageon,Maubeuge,,,
-Hainaut,Gœgnies-Chaussée,Maubeuge,,,
-Hainaut,Hestrud,Maubeuge,,,
-Hainaut,Jeumont,Maubeuge,,,
-Hainaut,Lameries,Maubeuge,,,
-Hainaut,Leval (Maubeuge),Maubeuge,,,
-Hainaut,Leval-Chaudeville,Maubeuge,,,
-Hainaut,Liessies,Maubeuge,,,
-Hainaut,Louvroil,Maubeuge,,,
-Hainaut,Lès-Fontaine,Maubeuge,,,
-Hainaut,Mairieux,Maubeuge,,,
-Hainaut,Marpent,Maubeuge,,,
-Hainaut,Monceau-Saint-Waast,Maubeuge,,,
-Hainaut,Montignies-Saint-Christophe,Maubeuge,,,
-Hainaut,Moustier-en-Fagne,Maubeuge,,,
-Hainaut,Neuf-Mesnil,Maubeuge,,,
-Hainaut,Obrechies,Maubeuge,,,
-Hainaut,Ostergnies,Maubeuge,,,
-Hainaut,Quiévelon,Maubeuge,,,
-Hainaut,Rainsars,Maubeuge,,,
-Hainaut,Recquignies,Maubeuge,,,
-Hainaut,Renlies,Maubeuge,,,
-Hainaut,Rocq,Maubeuge,,,
-Hainaut,Semousies,Maubeuge,,,
-Hainaut,Senzeille,Maubeuge,,,
-Hainaut,Solre-le-Château,Maubeuge,,,
-Hainaut,Solrinnes,Maubeuge,,,
-Hainaut,Thirimont,Maubeuge,,,
-Hainaut,"Trélon, Ohain ",Maubeuge,,,
-Hainaut,Vergnies,Maubeuge,,,
+Hainaut,Gœgnies-Chaussée,Maubeuge,50.33,3.94,9
+Hainaut,Hestrud,Maubeuge,50.2,4.14,6
+Hainaut,Jeumont,Maubeuge,50.29,4.1,11
+Hainaut,Lameries,Maubeuge,50.32,4.07,3
+Hainaut,Leval (Maubeuge),Maubeuge,50.18,3.83,6
+Hainaut,Leval-Chaudeville,Maubeuge,50.23,4.22,4
+Hainaut,Liessies,Maubeuge,50.1,4.08,18
+Hainaut,Louvroil,Maubeuge,50.26,3.95,6
+Hainaut,Lès-Fontaine,Maubeuge,50.17,4.06,5
+Hainaut,Mairieux,Maubeuge,50.31,3.97,7
+Hainaut,Marpent,Maubeuge,50.29,4.08,5
+Hainaut,Monceau-Saint-Waast,Maubeuge,50.17,3.86,6
+Hainaut,Montignies-Saint-Christophe,Maubeuge,50.28,4.19,5
+Hainaut,Moustier-en-Fagne,Maubeuge,50.09,4.2,7
+Hainaut,Neuf-Mesnil,Maubeuge,50.27,3.91,1
+Hainaut,Obrechies,Maubeuge,50.22,4.04,5
+Hainaut,Ostergnies,Maubeuge,50.26,4.05,3
+Hainaut,Quiévelon,Maubeuge,50.24,4.07,4
+Hainaut,Rainsars,Maubeuge,50.07,4.0,6
+Hainaut,Recquignies,Maubeuge,50.28,4.04,4
+Hainaut,Renlies,Maubeuge,50.18,4.27,15
+Hainaut,Rocq,Maubeuge,50.28,4.06,2
+Hainaut,Semousies,Maubeuge,50.16,3.97,3
+Hainaut,Senzeille,Maubeuge,50.16,4.46,22
+Hainaut,Solre-le-Château,Maubeuge,50.17,4.1,14
+Hainaut,Solrinnes,Maubeuge,50.2,4.07,5
+Hainaut,Thirimont,Maubeuge,50.26,4.24,12
+Hainaut,"Trélon, Ohain ",Maubeuge,50.07,4.12,51
+Hainaut,Vergnies,Maubeuge,50.19,4.32,12
 Hainaut,Vieux-Mesnil,Maubeuge,,,
-Hainaut,Villers-Sire-Nicole,Maubeuge,,,
-Hainaut,Wallers (Maubeuge),Maubeuge,,,
-Hainaut,Wattignies,Maubeuge,,,
-Hainaut,Wihéries (Maubeuge),Maubeuge,,,
-Hainaut,Willies,Maubeuge,,,
-Hainaut,Angre,Mons,,,
-Hainaut,Angreau,Mons,,,
-Hainaut,Anzin + Casteau,Mons,,,
-Hainaut,Artres + Gottignies,Mons,,,
-Hainaut,Asquillies,Mons,,,
-Hainaut,Athis,Mons,,,
-Hainaut,Audregnies,Mons,,,
-Hainaut,Aulnois,Mons,,,
-Hainaut,Autreppe (Mons),Mons,,,
-Hainaut,Baisieux,Mons,,,
-Hainaut,Baudour,Mons,,,
-Hainaut,Beugnies,Mons,,,
-Hainaut,Beuvrages + La Vallée,Mons,,,
+Hainaut,Villers-Sire-Nicole,Maubeuge,50.34,4.01,9
+Hainaut,Wallers (Maubeuge),Maubeuge,50.06,4.17,8
+Hainaut,Wattignies,Maubeuge,50.2,4.0,6
+Hainaut,Wihéries (Maubeuge),Maubeuge,50.29,4.17,3
+Hainaut,Willies,Maubeuge,50.12,4.1,4
+Hainaut,Angre,Mons,50.36,3.69,6
+Hainaut,Angreau,Mons,50.35,3.68,4
+Hainaut,Anzin + Casteau,Mons,50.49,3.89,14
+Hainaut,Artres + Gottignies,Mons,50.43,3.89,19
+Hainaut,Asquillies,Mons,50.4,3.96,2
+Hainaut,Athis,Mons,50.37,3.78,3
+Hainaut,Audregnies,Mons,50.38,3.73,6
+Hainaut,Aulnois,Mons,50.34,3.9,3
+Hainaut,Autreppe (Mons),Mons,50.35,3.73,2
+Hainaut,Baisieux,Mons,50.39,3.69,7
+Hainaut,Baudour,Mons,50.48,3.83,35
+Hainaut,Beugnies,Mons,50.41,4.02,11
+Hainaut,Beuvrages + La Vallée,Mons,50.49,3.94,15
 Hainaut,Blaregnies,Mons,,,
-Hainaut,Blaugies,Mons,,,
-Hainaut,Bougnies,Mons,,,
-Hainaut,Boussu,Mons,,,
-Hainaut,Bruay-sur-l’Escaut + Maurage,Mons,,,
-Hainaut,Cambron-Saint-Vincent,Mons,,,
-Hainaut,Chaussée-Notre-Dame,Mons,,,
-Hainaut,Ciply,Mons,,,
-Hainaut,Crespin + Mignault,Mons,,,
-Hainaut,Cuesmes,Mons,,,
-Hainaut,Curgies + Naast,Mons,,,
-Hainaut,Dour,Mons,,,
-Hainaut,Erbaut,Mons,,,
-Hainaut,Erbisœul,Mons,,,
-Hainaut,Erquennes,Mons,,,
-Hainaut,Eugies,Mons,,,
-Hainaut,Fayt-le-Franc,Mons,,,
-Hainaut,Frameries,Mons,,,
-Hainaut,Genly,Mons,,,
-Hainaut,Ghlin,Mons,,,
-Hainaut,Hainin,Mons,,,
-Hainaut,Harchies,Mons,,,
+Hainaut,Blaugies,Mons,50.37,3.82,8
+Hainaut,Bougnies,Mons,50.39,3.94,3
+Hainaut,Boussu,Mons,50.42,3.79,11
+Hainaut,Bruay-sur-l’Escaut + Maurage,Mons,50.42,3.82,13
+Hainaut,Cambron-Saint-Vincent,Mons,50.58,3.93,8
+Hainaut,Chaussée-Notre-Dame,Mons,50.6,4.0,8
+Hainaut,Ciply,Mons,50.41,3.95,2
+Hainaut,Crespin + Mignault,Mons,50.47,3.9,19
+Hainaut,Cuesmes,Mons,50.43,3.92,9
+Hainaut,Curgies + Naast,Mons,50.48,3.95,20
+Hainaut,Dour,Mons,50.39,3.8,12
+Hainaut,Erbaut,Mons,50.53,3.89,4
+Hainaut,Erbisœul,Mons,50.51,3.9,6
+Hainaut,Erquennes,Mons,50.36,3.8,3
+Hainaut,Eugies,Mons,50.39,3.86,8
+Hainaut,Fayt-le-Franc,Mons,50.36,3.76,3
+Hainaut,Frameries,Mons,50.41,3.9,9
+Hainaut,Genly,Mons,50.39,3.91,5
+Hainaut,Ghlin,Mons,50.48,3.9,21
+Hainaut,Hainin,Mons,50.43,3.77,3
+Hainaut,Harchies,Mons,50.48,3.69,10
 Hainaut,Harmignies,Mons,,,
-Hainaut,Harveng,Mons,,,
-Hainaut,Hautrage,Mons,,,
-Hainaut,"Havay, Ihy ",Mons,,,
-Hainaut,Havré,Mons,,,
-Hainaut,Hensies,Mons,,,
-Hainaut,Herchies,Mons,,,
-Hainaut,Hornu,Mons,,,
-Hainaut,Horrues,Mons,,,
-Hainaut,Hyon,Mons,,,
-Hainaut,Jemappes,Mons,,,
-Hainaut,Jurbise,Mons,,,
-Hainaut,Lens,Mons,,,
-Hainaut,Louvignies,Mons,,,
-Hainaut,Maisières + Nimy,Mons,,,
-Hainaut,Marchipont,Mons,,,
-Hainaut,Masnuy-Saint-Jean,Mons,,,
-Hainaut,Masnuy-Saint-Pierre,Mons,,,
-Hainaut,Mesvin,Mons,,,
-Hainaut,Montignies-lez-Lens,Mons,,,
-Hainaut,Montignies-sur-Roc,Mons,,,
-Hainaut,Montrœul-sur-Haine,Mons,,,
-Hainaut,Neufmaison,Mons,,,
-Hainaut,Neufvilles,Mons,,,
-Hainaut,Noirchain,Mons,,,
-Hainaut,Nouvelles,Mons,,,
-Hainaut,Obourg,Mons,,,
-Hainaut,Onnezies,Mons,,,
-Hainaut,Quaregnon,Mons,,,
-Hainaut,Quiévrain,Mons,,,
-Hainaut,Quévy-le-Grand,Mons,,,
-Hainaut,Quévy-le-Petit,Mons,,,
-Hainaut,Roisin,Mons,,,
-Hainaut,Saint-Denis,Mons,,,
-Hainaut,Saint-Symphorien,Mons,,,
-Hainaut,Saint-Vaast,Mons,,,
+Hainaut,Harveng,Mons,50.39,3.99,6
+Hainaut,Hautrage,Mons,50.47,3.76,12
+Hainaut,"Havay, Ihy ",Mons,50.36,3.98,9
+Hainaut,Havré,Mons,50.46,4.04,17
+Hainaut,Hensies,Mons,50.44,3.68,10
+Hainaut,Herchies,Mons,50.53,3.84,20
+Hainaut,Hornu,Mons,50.42,3.82,7
+Hainaut,Horrues,Mons,50.61,4.03,22
+Hainaut,Hyon,Mons,50.43,3.96,4
+Hainaut,Jemappes,Mons,50.45,3.9,8
+Hainaut,Jurbise,Mons,50.53,3.92,7
+Hainaut,Lens,Mons,50.56,3.9,16
+Hainaut,Louvignies,Mons,50.58,3.98,5
+Hainaut,Maisières + Nimy,Mons,50.49,3.96,10
+Hainaut,Marchipont,Mons,50.37,3.67,1
+Hainaut,Masnuy-Saint-Jean,Mons,50.52,3.95,16
+Hainaut,Masnuy-Saint-Pierre,Mons,50.54,3.97,4
+Hainaut,Mesvin,Mons,50.42,3.96,2
+Hainaut,Montignies-lez-Lens,Mons,50.56,3.95,11
+Hainaut,Montignies-sur-Roc,Mons,50.37,3.74,3
+Hainaut,Montrœul-sur-Haine,Mons,50.43,3.71,5
+Hainaut,Neufmaison,Mons,50.53,3.79,5
+Hainaut,Neufvilles,Mons,50.56,4.01,19
+Hainaut,Noirchain,Mons,50.4,3.93,3
+Hainaut,Nouvelles,Mons,50.41,3.97,3
+Hainaut,Obourg,Mons,50.48,4.0,9
+Hainaut,Onnezies,Mons,50.36,3.71,4
+Hainaut,Quaregnon,Mons,50.43,3.86,13
+Hainaut,Quiévrain,Mons,50.41,3.7,9
+Hainaut,Quévy-le-Grand,Mons,50.36,3.95,11
+Hainaut,Quévy-le-Petit,Mons,50.37,3.93,10
+Hainaut,Roisin,Mons,50.33,3.71,12
+Hainaut,Saint-Denis,Mons,50.5,4.03,5
+Hainaut,Saint-Symphorien,Mons,50.44,4.01,7
+Hainaut,Saint-Vaast,Mons,50.47,4.18,15
 Hainaut,Saisinne,Mons,,,
-Hainaut,Sars,Mons,,,
-Hainaut,Sirault,Mons,,,
+Hainaut,Sars,Mons,50.37,3.87,8
+Hainaut,Sirault,Mons,50.51,3.78,17
 Hainaut,Sirieux,Mons,,,
-Hainaut,Spiennes,Mons,,,
-Hainaut,Stambruges,Mons,,,
-Hainaut,Thieu,Mons,,,
+Hainaut,Spiennes,Mons,50.42,3.99,5
+Hainaut,Stambruges,Mons,50.51,3.72,10
+Hainaut,Thieu,Mons,50.48,4.1,7
 Hainaut,Thieusies,Mons,,,
-Hainaut,Thulin,Mons,,,
-Hainaut,"Ville, Pommerœul",Mons,,,
-Hainaut,Ville-sur-Haine,Mons,,,
-Hainaut,Villerot,Mons,,,
-Hainaut,Wasmes,Mons,,,
-Hainaut,Wasmuel,Mons,,,
-Hainaut,Wihéries (Mons),Mons,,,
-Hainaut,Élouges,Mons,,,
-Hainaut,Aulnoy,Valenciennes,,,
-Hainaut,Escaupont,Valenciennes,,,
-Hainaut,Estreux,Valenciennes,,,
-Hainaut,Famars,Valenciennes,,,
-Hainaut,Les Bosqueaux,Valenciennes,,,
-Hainaut,"Maing, Trith, Werchinel ",Valenciennes,,,
-Hainaut,Marly,Valenciennes,,,
-Hainaut,Maugré,Valenciennes,,,
-Hainaut,Monchaux,Valenciennes,,,
-Hainaut,Odomez,Valenciennes,,,
+Hainaut,Thulin,Mons,50.43,3.74,9
+Hainaut,"Ville, Pommerœul",Mons,50.47,3.73,16
+Hainaut,Ville-sur-Haine,Mons,50.48,4.07,5
+Hainaut,Villerot,Mons,50.49,3.79,3
+Hainaut,Wasmes,Mons,50.41,3.84,7
+Hainaut,Wasmuel,Mons,50.44,3.84,2
+Hainaut,Wihéries (Mons),Mons,50.38,3.76,5
+Hainaut,Élouges,Mons,50.4,3.75,10
+Hainaut,Aulnoy,Valenciennes,50.33,3.54,6
+Hainaut,Escaupont,Valenciennes,50.42,3.55,6
+Hainaut,Estreux,Valenciennes,50.35,3.6,5
+Hainaut,Famars,Valenciennes,50.31,3.52,5
+Hainaut,Les Bosqueaux,Valenciennes,50.41,3.61,4
+Hainaut,"Maing, Trith, Werchinel ",Valenciennes,50.32,3.49,22
+Hainaut,Marly,Valenciennes,50.35,3.55,8
+Hainaut,Maugré,Valenciennes,50.27,3.46,10
+Hainaut,Monchaux,Valenciennes,50.28,3.46,5
+Hainaut,Odomez,Valenciennes,50.45,3.54,5
 Hainaut,Pont,Valenciennes,,,
-Hainaut,Préseau,Valenciennes,,,
-Hainaut,Quiévrechain,Valenciennes,,,
-Hainaut,Quérénaing,Valenciennes,,,
-Hainaut,"Raismes, Petite-Forêt",Valenciennes,,,
-Hainaut,Rombies,Valenciennes,,,
-Hainaut,Saint-Saulve,Valenciennes,,,
-Hainaut,Saultain,Valenciennes,,,
-Hainaut,Sebourg,Valenciennes,,,
-Hainaut,Thivencelles,Valenciennes,,,
+Hainaut,Préseau,Valenciennes,50.31,3.57,6
+Hainaut,Quiévrechain,Valenciennes,50.39,3.66,5
+Hainaut,Quérénaing,Valenciennes,50.28,3.51,4
+Hainaut,"Raismes, Petite-Forêt",Valenciennes,50.41,3.49,38
+Hainaut,Rombies,Valenciennes,50.37,3.64,5
+Hainaut,Saint-Saulve,Valenciennes,50.38,3.57,12
+Hainaut,Saultain,Valenciennes,50.34,3.58,6
+Hainaut,Sebourg,Valenciennes,50.34,3.65,14
+Hainaut,Thivencelles,Valenciennes,50.45,3.63,4
 Hainaut,Verchain,Valenciennes,,,
 Hainaut,Vicq,Valenciennes,,,
+Holland,"'s-Heeraartsberg, Bergambacht",Blois,51.95,4.83,9
+Holland,Bloemendaal,Blois,52.03,4.69,13
+Holland,Gouda,Blois,52.01,4.71,2
+Holland,Gouderak,Blois,51.99,4.7,11
+Holland,Haastrecht,Blois,52.0,4.79,15
+Holland,Liesveld,Blois,51.92,4.85,16
+Holland,Nieuwpoort,Blois,51.93,4.87,0
+Holland,Schoonhoven,Blois,51.95,4.86,1
+Holland,"Vlist, Bonrepas",Blois,51.98,4.82,10
+Holland,"'s-Gravenhage, Oostambacht, Hof and others",Delfland,52.07,4.27,45
+Holland,'s-Gravenzande,Delfland,52.0,4.16,1
+Holland,Berkel,Delfland,52.0,4.47,20
+Holland,Bleiswijk,Delfland,52.02,4.53,22
+Holland,Dorp,Delfland,51.97,4.31,5
+Holland,Hodenpijl,Delfland,51.99,4.31,4
+Holland,Kethel,Delfland,51.94,4.39,15
+Holland,Maasland,Delfland,51.94,4.27,45
+Holland,Nieuwveen,Delfland,52.05,4.4,3
+Holland,Pijnacker,Delfland,52.02,4.44,19
+Holland,Ruiven,Delfland,52.0,4.41,2
+Holland,Scheveningen,Delfland,52.11,4.27,12
+Holland,Vlaardingen,Delfland,51.91,4.34,2
+Holland,Vlaardinger-Ambacht,Delfland,51.92,4.34,22
+Holland,Zandambacht,Delfland,51.97,4.07,142
+Holland,Amstelveen,Gooiland met Amsterdam,52.31,4.86,66
+Holland,Amsterdam and others,Gooiland met Amsterdam,52.36,4.95,54
+Holland,Blaricum,Gooiland met Amsterdam,52.28,5.27,14
+Holland,Huizen,Gooiland met Amsterdam,52.29,5.23,22
+Holland,Laren,Gooiland met Amsterdam,52.25,5.21,14
+Holland,Loenen-Kronenburg,Gooiland met Amsterdam,52.21,5.0,5
+Holland,Loosdrecht,Gooiland met Amsterdam,52.2,5.08,28
+Holland,Mijnden,Gooiland met Amsterdam,52.19,5.02,3
+Holland,Muiden,Gooiland met Amsterdam,52.34,5.06,32
+Holland,Muiderberg,Gooiland met Amsterdam,52.33,5.11,5
+Holland,"Naarden, Hilversum",Gooiland met Amsterdam,52.26,5.17,95
+Holland,Teckop,Gooiland met Amsterdam,52.13,4.92,5
+Holland,Arkel,Gorinchem,51.86,4.99,8
+Holland,Gorinchem and others,Gorinchem,51.84,4.96,16
+Holland,Hoogblokland,Gorinchem,51.88,4.98,8
+Holland,Hoornaar,Gorinchem,51.87,4.94,6
+Holland,"Kedichem, Oosterwijk",Gorinchem,51.88,5.05,10
+Holland,"Leerbroek, Middelcoop",Gorinchem,51.92,5.04,12
+Holland,Nieuwland,Gorinchem,51.89,5.02,10
+Holland,Avenhorn,Hoorn,52.62,4.94,3
+Holland,Beets,Hoorn,52.59,4.97,4
+Holland,Grosthuizen,Hoorn,52.62,4.98,6
+Holland,Hauwert,Hoorn,52.7,5.1,6
+Holland,"Hoorn, Berkhout",Hoorn,52.63,5.04,67
+Holland,Nibbixwoud,Hoorn,52.69,5.07,5
+Holland,Oudendijk,Hoorn,52.6,4.98,4
+Holland,Schardam,Hoorn,52.6,5.02,3
+Holland,Scharwoude,Hoorn,52.62,5.01,3
+Holland,"Wognum, Wadway",Hoorn,52.68,5.01,17
+Holland,Zwaag,Hoorn,52.67,5.07,8
+Holland,Aalsmeer,Kennemerland,52.28,4.75,50
+Holland,Assendelft,Kennemerland,52.46,4.73,38
+Holland,Beverwijk,Kennemerland,52.47,4.67,5
+Holland,Castricum,Kennemerland,52.55,4.64,26
+Holland,Haarlem,Kennemerland,52.38,4.64,6
+Holland,Haarlemmerliede,Kennemerland,52.38,4.67,11
+Holland,Heemskerk,Kennemerland,52.51,4.64,33
+Holland,Heemstede,Kennemerland,52.32,4.66,50
+Holland,Katwoude,Kennemerland,52.48,5.04,8
+Holland,"Langedijk: Zuid-Scharwoude, Noord-Scharwoude, Broek op Langedijk",Kennemerland,52.69,4.81,16
+Holland,Limmen,Kennemerland,52.56,4.7,13
+Holland,"Nieuwerkerk, Rietwijk",Kennemerland,52.33,4.74,50
+Holland,"Nieuwland: Sint Maarten, Valkkoog, Eenigenburg",Kennemerland,52.76,4.75,14
+Holland,"Oostzaan, Oost-Zaandam",Kennemerland,52.45,4.86,33
+Holland,Schoorl,Kennemerland,52.71,4.66,43
+Holland,"Schoten, Schoter-Vlieland, Schoterbos, Akendam",Kennemerland,52.41,4.65,7
+Holland,"Sloten, Osdorp, Vrije Ambachten: Polanen, Houtrijk, Raasdorp, Vrije Geer and others",Kennemerland,52.38,4.79,78
+Holland,Spaarndam,Kennemerland,52.43,4.68,4
+Holland,Spaarnwoude,Kennemerland,52.39,4.7,14
+Holland,"Tetterode, Aalbertsberg",Kennemerland,52.39,4.58,47
+Holland,Uitgeest,Kennemerland,52.52,4.73,23
+Holland,Velsen,Kennemerland,52.45,4.62,50
+Holland,"Westzaan, Krommenie",Kennemerland,52.45,4.79,49
+Holland,Wijk aan Duin,Kennemerland,52.49,4.67,8
+Holland,Wijk aan Zee,Kennemerland,52.49,4.61,5
+Holland,Zandvoort,Kennemerland,52.36,4.53,46
+Holland,"Alkemade, Rijnsaterwoude, Leimuiden, Oude Wetering",Rijnland met Noordwijk,52.22,4.63,78
+Holland,Alphen aan den Rijn,Rijnland met Noordwijk,52.11,4.67,23
+Holland,Benthuizen,Rijnland met Noordwijk,52.09,4.55,7
+Holland,De Lier,Rijnland met Noordwijk,51.98,4.24,7
+Holland,Hazerswoude,Rijnland met Noordwijk,52.1,4.59,35
+Holland,Heer Jacobs Woude,Rijnland met Noordwijk,52.17,4.62,23
+Holland,"Hillegom, Sassenheim",Rijnland met Noordwijk,52.27,4.6,49
+Holland,Honterland,Rijnland met Noordwijk,51.95,4.2,11
+Holland,Kalslagen,Rijnland met Noordwijk,52.22,4.74,8
+Holland,Katwijk aan Zee,Rijnland met Noordwijk,52.2,4.39,0
+Holland,"Katwijk aan de Rijn, Valkenburg",Rijnland met Noordwijk,52.19,4.4,22
+Holland,Koudekerk aan den Rijn,Rijnland met Noordwijk,52.14,4.6,10
+Holland,Leiderdorp,Rijnland met Noordwijk,52.16,4.53,15
+Holland,Lisse,Rijnland met Noordwijk,52.25,4.56,23
+Holland,Meije,Rijnland met Noordwijk,52.15,4.8,35
+Holland,"Naaldwijk, Ter Heijde, Wateringen and others",Rijnland met Noordwijk,52.03,4.22,70
+Holland,Nieuwveen 2,Rijnland met Noordwijk,52.19,4.76,12
+Holland,Noordwijk,Rijnland met Noordwijk,52.27,4.46,59
+Holland,Noordwijkerhout,Rijnland met Noordwijk,52.27,4.51,23
+Holland,Oegstgeest,Rijnland met Noordwijk,52.18,4.47,17
+Holland,Rijswijk,Rijnland met Noordwijk,52.04,4.33,23
+Holland,"Sluipwijk, Nieuwbroek, Ravensburg",Rijnland met Noordwijk,52.04,4.75,10
+Holland,Ter Aar,Rijnland met Noordwijk,52.18,4.72,18
+Holland,Voorburg,Rijnland met Noordwijk,52.08,4.36,9
+Holland,"Voorhout, Teylingen",Rijnland met Noordwijk,52.23,4.49,13
+Holland,Voorschoten,Rijnland met Noordwijk,52.12,4.43,21
+Holland,Waddinxveen,Rijnland met Noordwijk,52.05,4.63,24
+Holland,Warmond,Rijnland met Noordwijk,52.2,4.52,15
+Holland,Wassenaar,Rijnland met Noordwijk,52.14,4.36,77
+Holland,Zegwaart,Rijnland met Noordwijk,52.06,4.52,16
+Holland,"Zevenhoven, Noorden",Rijnland met Noordwijk,52.18,4.81,15
+Holland,"Zoeterwoude, Zoetermeer",Rijnland met Noordwijk,52.09,4.47,84
+Holland,"Zwammerdam, Reeuwijk and others",Rijnland met Noordwijk,52.07,4.72,28
+Holland,Capelle,Schieland,51.93,4.58,15
+Holland,Hillegersberg,Schieland,51.97,4.51,35
+Holland,Kralingen,Schieland,51.92,4.53,16
+Holland,Nieuwerkerk,Schieland,51.97,4.62,21
+Holland,Schiebroek,Schieland,51.96,4.47,6
+Holland,Schiedam,Schieland,51.91,4.4,4
+Holland,Zevenhuizen,Schieland,52.01,4.58,34
+Holland,"Landsmeer, Zuiderwoude, Zunderdorp, Ransdorp, Broek in Waterland, Schellingwoude","Waterland, Zeevang, Amstelland",52.42,5.0,104
+Holland,Ouderkerk aan de Amstel,"Waterland, Zeevang, Amstelland",52.28,4.91,40
+Holland,"Warder, Middelie, Kwadijk","Waterland, Zeevang, Amstelland",52.55,5.02,31
+Holland,"Weesp, Weesperkarspel","Waterland, Zeevang, Amstelland",52.3,5.03,48
+Holland,"Barsingerhorn, Haringhuizen",West-Friesland,52.79,4.86,18
+Holland,Callantsoog,West-Friesland,52.85,4.71,49
+Holland,Enkhuizen,West-Friesland,52.72,5.28,27
+Holland,"Grootebroek, Lutjebroek, Hoogkarspel, Bovenkarspel",West-Friesland,52.72,5.21,65
+Holland,"Hoogwoud, Aartswoud",West-Friesland,52.74,4.96,35
+Holland,"Medemblik, Oostwoud, Wervershoof, Opperdoes",West-Friesland,52.75,5.11,53
+Holland,"Oosterleek, Wijdenes",West-Friesland,52.63,5.17,15
+Holland,Opmeer,West-Friesland,52.71,4.94,7
+Holland,"Oude-Niedorp, Nieuwe-Niedorp, Winkel",West-Friesland,52.75,4.89,44
+Holland,Schagen,West-Friesland,52.79,4.8,20
+Holland,Schellinkhout,West-Friesland,52.63,5.13,11
+Holland,"Sijbekarspel, Benningbroek",West-Friesland,52.71,5.01,16
+Holland,Spanbroek,West-Friesland,52.68,4.95,13
+Holland,"Venhuizen, Hem",West-Friesland,52.66,5.21,29
+Holland,"Westwoud, Oosterblokker, Westerblokker, Binnenwijzend",West-Friesland,52.67,5.12,26
+Holland,"Wieringen: Oosterland, Westerland, Hippolytushoef, Stroe",West-Friesland,52.91,4.97,73
+Holland,Bodegraven,Woerden,52.09,4.78,25
+Holland,Indijk,Woerden,52.1,4.96,6
+Holland,"Lange Linschoten, Snelrewaard",Woerden,52.04,4.9,11
+Holland,Waarder,Woerden,52.06,4.83,11
+Holland,Woerden,Woerden,52.09,4.89,0

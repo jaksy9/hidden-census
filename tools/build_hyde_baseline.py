@@ -7,6 +7,7 @@ You only need this to rebuild the file. It wants two folders:
   --shapes  ne_10m_admin_0_countries and ne_10m_admin_1_states_provinces (Natural Earth),
             uk-ceremonial-counties.geojson and ireland-counties.geojson, and Province_1911 (Istat, borders of 1911,
             https://www.istat.it/notizia/confini-statistico-amministrativi-analisi-storica/)
+            and "HALC 1500.gpkg" (Historical Atlas of the Low Countries, https://doi.org/10.34894/BTKFHV)
 Run `python -m hidden_census fetch` first. This tool also needs shapely, pyshp and pyproj.
 
 HYDE has one map per century before 1700, so the nearest map year is used.
@@ -16,6 +17,7 @@ import argparse
 import io
 import json
 import re
+import sqlite3
 import sys
 import unicodedata
 import zipfile
@@ -169,6 +171,18 @@ def italy():
     return [(ITALY.get(r["DEN_PROV"], r["DEN_PROV"]), transform(to, shape(f, i))) for i, r in enumerate(f.iterRecords())]
 
 
+def low_countries(country: str):
+    """The old borders around 1500: every unit of the test as one shape."""
+    p = pd.read_csv(data.DATA / "low_countries_places.csv")
+    p = p[p.country == country].set_index("atlas_id").unit
+    c = sqlite3.connect(O.shapes / "HALC 1500.gpkg")
+    q = [(p[r[0]], r[1]) for r in c.execute('select SHORT_ID, geom from "HALC 1500"') if r[0] in p.index]
+    c.close()
+    head = {0: 8, 1: 40, 2: 56, 3: 56, 4: 72}  # length of the GeoPackage header
+    g = shapely.make_valid(shapely.from_wkb([b[head[(b[3] >> 1) & 7]:] for _, b in q]))
+    return [(k, shapely.union_all(v.to_numpy())) for k, v in pd.Series(g).groupby([u for u, _ in q])]
+
+
 def france() -> dict[str, str]:
     """Today's departments, put into the region that held their land before 1836. Savoy and Nice were not French."""
     u = data.units("France").region
@@ -200,6 +214,9 @@ def main() -> None:
         "Italy": points(italy(), {"Italy"}, (35.2, 47.3, 6.4, 18.8)),
         "Spain": points(spain(), {"Spain"}, (35.8, 44, -9.5, 4.6)),
         "Netherlands": points(modern("Netherlands", NETHERLANDS), {"Netherlands"}, (50.7, 53.7, 3.2, 7.3)),
+        "Brabant": points(low_countries("Brabant"), set(), (50.4, 52.0, 3.8, 6.2), k=12),
+        "Hainaut": points(low_countries("Hainaut"), set(), (49.8, 50.9, 3.0, 4.7), k=12),
+        "Holland": points(low_countries("Holland"), set(), (51.5, 53.3, 3.8, 5.4), k=12),
         "Sweden": points(modern("Sweden", SWEDEN), {"Sweden"}, (55.2, 69.2, 10.8, 24.3)),
         "Ireland": points([(county(f["properties"]), sg.shape(f["geometry"]).buffer(0)) for f in ie]
                           + [(None, sg.shape(f["geometry"]).buffer(0)) for f in uk if f["properties"]["county"] in near_ireland],
@@ -207,14 +224,13 @@ def main() -> None:
     }
     rows, years = [], [y for y in PROV.columns if y >= 1000]
     for c in data.cases():
-        if c.country not in maps:
-            continue  # Brabant and Hainaut: their old borders are not in our files yet
         y = min(years, key=lambda x: abs(x - c.hidden))
         cell, name, n = maps[c.country]
         s = pd.Series(grid(y).ravel()[cell] / n[cell]).groupby(name).sum()
-        units = data.units(c.country).region.reindex(c.truth.index)
-        if set(units.index) <= set(s.index):  # this map knows the single units: leave out those the test leaves out
-            s = s.reindex(units.index).groupby(units).sum()
+        units = data.units(c.country).region.reindex(data.on_map(c.country, c.truth.index))
+        none = set(units.index) - set(s.index)
+        if len(none) < 0.05 * len(units):  # this map knows the single units: leave out those the test leaves out
+            s = s.reindex(units.index).fillna(0).groupby(units).sum()  # a tiny place can miss every point
         assert set(s.index) == set(units), (c.country, set(s.index) ^ set(units))
         rows += [(c.country, c.hidden, y, "map" if y in MAPS else "province totals", k, round(v)) for k, v in s.items()]
     d = pd.DataFrame(rows, columns=["country", "hidden", "hyde_year", "from", "region", "people"])

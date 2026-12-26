@@ -48,8 +48,8 @@ def hyde(countries: list[str] | None = None) -> pd.DataFrame:
     h = pd.read_csv(data.ROOT / "baselines" / "hyde35_regions.csv")
     rows = []
     for c in data.cases(countries):
-        region = data.units(c.country).region.reindex(c.truth.index)
-        t = c.truth.groupby(region).sum()
+        truth = c.truth.loc[data.on_map(c.country, c.truth.index)]
+        t = truth.groupby(data.units(c.country).region.reindex(truth.index)).sum()
         q = h[(h.country == c.country) & (h.hidden == c.hidden)].set_index("region").people.reindex(t.index)
         if q.isna().any():
             continue
@@ -70,7 +70,7 @@ def summary(r: pd.DataFrame, h: pd.DataFrame) -> str:
     return "\n".join([
         "## Typical miss, a whole year hidden (%)", "Half of the units are closer than this.", "", _md(a, n),
         "", "## Typical miss, the country's total is given (%)", "", _md(g, n),
-        "", "## People in the wrong region (%)", "HYDE is a world map that was not made from these counts. An empty cell means that we have no map of the old borders yet.", "", _md(w, n), ""])
+        "", "## People in the wrong region (%)", "HYDE is a world map that was not made from these counts.", "", _md(w, n), ""])
 
 
 def _md(d: pd.DataFrame, years: pd.Series) -> str:
