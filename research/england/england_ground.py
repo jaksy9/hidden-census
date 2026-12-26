@@ -1,0 +1,20 @@
+"""Everything for England on one fine grid: old counties, HYDE, places of Domesday Book and today's villages. Writes E.pkl, P.pkl, OA.pkl, counties.pkl and m.pkl.
+Needs in one folder: hct/a (borders, https://county-borders.co.uk, definition A, WGS84, simplified), os/names.zip (OS Open Names, CSV), dd (https://github.com/Tristan-Hotham/domesday-destiny), the HYDE maps as popc_YEAR.npz in HY, and england.csv (table 8B of Broadberry, Campbell and van Leeuwen 2010, made by hidden_census.fetch)."""
+import os,re,io,zipfile,pickle,numpy as np,pandas as pd,pyproj,shapefile,shapely
+from shapely.geometry import shape
+D=os.environ.get('ENGLAND','./'); HY=os.environ.get('HYDE','../data/'); T=pyproj.Transformer.from_crs('EPSG:4326','EPSG:27700',always_xy=True)
+ENG='Bedfordshire Berkshire Buckinghamshire Cambridgeshire Cheshire Cornwall Cumberland Derbyshire Devon Dorset Durham Essex Gloucestershire Hampshire Herefordshire Hertfordshire Huntingdonshire Kent Lancashire Leicestershire Lincolnshire Middlesex Norfolk Northamptonshire Northumberland Nottinghamshire Oxfordshire Rutland Shropshire Somerset Staffordshire Suffolk Surrey Sussex Warwickshire Westmorland Wiltshire Worcestershire Yorkshire'.split()
+def main():
+    rd=shapefile.Reader(D+'hct/a/UKDefinitionA'); names=[r[0] for r in rd.records()]; UK={n:shapely.transform(shapely.make_valid(shape(s.__geo_interface__)),lambda a:np.c_[T.transform(a[:,0],a[:,1])]) for n,s in zip(names,rd.shapes())}; pickle.dump(dict(UK=UK,ENG=[n for n in names if n in ENG]),open(D+'counties.pkl','wb'))
+    # every HYDE cell (5 minutes) is cut into 36; its people are shared among the parts that lie on land
+    K=6; la=np.arange(56-1/12/K/2,49.8,-1/12/K); lo=np.arange(-6.5+1/12/K/2,2,1/12/K); LO,LA=[a.ravel() for a in np.meshgrid(lo,la)]; X,Y=T.transform(LO,LA); a,b=shapely.STRtree([UK[n] for n in names]).query(shapely.points(X,Y),predicate='intersects'); c=np.full(len(X),-1); c[a]=b
+    S=pd.DataFrame(dict(x=X,y=Y,lat=LA,lon=LO,c=c)); S['row']=((90-S.lat)*12).astype(int); S['col']=((S.lon+180)*12).astype(int); S=S[S.c>=0].reset_index(drop=True); S['county']=[names[i] for i in S.c]; S['km2']=(111.32/12/K)**2*np.cos(np.radians(S.lat)); S['n']=S.groupby(['row','col']).x.transform('size')
+    for k,f in dict(h1000='hyde35/popc_1000',h1100='hyde32/popc_1100',h1300='hyde35/popc_1300',h1400='hyde35/popc_1400',h1600='hyde35/popc_1600').items(): v=np.nan_to_num(np.load(f'{HY}{f}.npz')['g'][S.row,S.col].astype(float)); S[k]=np.where(v<0,0,v)/S.n
+    E=S[S.county.isin(ENG)].reset_index(drop=True); E.to_pickle(D+'E.pkl')
+    P=pd.read_csv(D+'dd/data/domesday_places.csv',low_memory=False); k=P.lat.notna(); P.loc[k,'x'],P.loc[k,'y']=T.transform(P.lng[k].values,P.lat[k].values); P.to_pickle(D+'P.pkl')
+    z=zipfile.ZipFile(D+'os/names.zip'); cols=pd.read_csv(io.BytesIO(z.read('Doc/OS_Open_Names_Header.csv')),nrows=1,header=None,encoding='utf-8-sig').iloc[0].tolist(); fr=[]
+    for n in z.namelist():
+        if re.fullmatch(r'(N[TUXYZDJ]|S[DEJKOPRSTUXYZWHMN]|T[AFGLMQRV])\d\d\.csv',os.path.basename(n)): d=pd.read_csv(io.BytesIO(z.read(n)),header=None,names=cols,low_memory=False,encoding='utf-8-sig'); fr.append(d[d.TYPE.eq('populatedPlace')&d.LOCAL_TYPE.isin(['City','Town','Village','Hamlet','Other Settlement'])][['NAME1','LOCAL_TYPE','GEOMETRY_X','GEOMETRY_Y']])
+    O=pd.concat(fr).rename(columns={'NAME1':'name','LOCAL_TYPE':'t','GEOMETRY_X':'x','GEOMETRY_Y':'y'}).reset_index(drop=True); O.to_pickle(D+'O.pkl'); i,j=shapely.STRtree([UK[n] for n in ENG]).query(shapely.points(O.x,O.y),predicate='intersects'); O['county']=None; O.loc[O.index[i],'county']=np.array(ENG)[j]; O[O.county.notna()&(O.t!='Other Settlement')].to_pickle(D+'OA.pkl')
+    m=E.groupby('county')[['km2','h1000','h1100','h1300','h1400','h1600']].sum().join(pd.read_csv(D+'england.csv').pivot(index='unit',columns='year',values='people')); m['x']=[UK[n].centroid.x/1e3 for n in m.index]; m['y']=[UK[n].centroid.y/1e3 for n in m.index]; m.to_pickle(D+'m.pkl'); print(len(E),'cells,',len(P),'places of 1086, HYDE in millions:',(m[['h1100','h1300','h1400']].sum()/1e6).round(2).to_dict())
+if __name__=='__main__': main()

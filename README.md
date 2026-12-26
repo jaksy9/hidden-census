@@ -43,6 +43,8 @@ All scores: [results/README.md](results/README.md).
 
 **How few counts are enough?** One district total per 50 x 50 km halves HYDE's error. Totals of districts are worth far more than single villages: 25 of them do the work of about 250.
 
+**England around 1086, 1290 and 1377.** [Maps on squares of 10 km, and a test across the Black Death](research/england/README.md). HYDE's totals are close, but 16 to 25 % of the people are in the wrong county, and Norfolk in 1290 has less than a quarter of its people. Hidden counties can be estimated with 7 to 12 % in the wrong place, HYDE has 16 to 21 %. Inside two counties, checked village by village for 1377, HYDE is worse than spreading the people evenly.
+
 **China by prefecture.** The old Chinese handbooks give a count for about 280 prefectures in 1080, 1102 and 1820, for the north in 1207 and for most of China in 1290. We read them out and checked them: [research/china](research/china/README.md). HYDE has 30 % of the people in the wrong prefecture around 1100 and 24 % around 1820. Knowing the total of every prefecture halves its error on blocks of 56 km.
 
 **Maps of China around 1102, 1393 and 1820.** Every prefecture has a number and a range: [tables and method](research/china/README.md#maps-around-1102-1393-and-1820). 95, 72 and 353 million people. HYDE puts 30, 40 and 22 % of them in the wrong prefecture, and it misses the collapse of Sichuan between 1102 and 1393.
@@ -112,7 +114,7 @@ python -m hidden_census score my_method.py:nearest_year
 | Read more | |
 |---|---|
 | [data/datasets.csv](data/datasets.csv) | the source of each table and how it was checked |
-| [docs/sources.md](docs/sources.md) | everything we read for this project, 529 links; as a table in [docs/sources.csv](docs/sources.csv) |
+| [docs/sources.md](docs/sources.md) | everything we read for this project, 538 links; as a table in [docs/sources.csv](docs/sources.csv) |
 | [docs/number-check.md](docs/number-check.md) | how well AI helpers copy old tables: 827 of 839 numbers right |
 
 **The counts are not the truth.** Before 1800 most of them are estimates by historians. A perfect method would still seem to miss by several percent.

@@ -1,18 +1,18 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 529 links.
+Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 538 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
-- **164 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
+- **167 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
 - **Everything else was only read online.** Here are the link and what we noted. Such a page can change or disappear.
 - **"Read" says how far a source was read.** Without it, that was not noted. Many papers were read through a tool that returns a summary, so compare a number with the original before you publish it.
 - Titles come from arXiv and Crossref. Where neither knows the source, the short name from the notes is shown.
 
 ## Contents
 
-- [Tables of old counts](#tables-of-old-counts): 54
-- [Data sets from GitHub](#data-sets-from-github): 22
-- [Evidence and data on past populations](#evidence-and-data-on-past-populations): 64
+- [Tables of old counts](#tables-of-old-counts): 58
+- [Data sets from GitHub](#data-sets-from-github): 24
+- [Evidence and data on past populations](#evidence-and-data-on-past-populations): 67
 - [Methods to fill gaps, and HYDE](#methods-to-fill-gaps-and-hyde): 47
 - [How real people reacted to famine, prices and disease](#how-real-people-reacted-to-famine-prices-and-disease): 46
 - [Groups and society](#groups-and-society): 41
@@ -80,6 +80,10 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - Cao, 2024: [The Population History of China (1368-1953)](https://cqh.hku.hk/?p=20439). estimates by prefecture for nine years; under copyright. (Read: book page)
 - Wu and Bol: [Jinhua population figures](https://chinalocal.omeka.fas.harvard.edu/jinhua-population). one prefecture from 280 to 2001; checks our reading. (Read: table and notes)
 - Deng, 2013: [Demystifying growth and development in North Song China, 960–1127 (LSE Economic History Working Papers 178)](https://www.lse.ac.uk/asset-library/information/wp178.pdf). people per household in Song relief lists. (Read: only the passages found by search)
+- Palmer and Slater: [Hull Domesday Project](https://digitalcollections.hull.ac.uk/collections/3t945r28b). original of the Domesday table; CC BY-NC-SA. (Read: named by the GitHub table, not opened)
+- 1959: [Poll-tax payers of 1377 (Victoria County History, Wiltshire, volume 4)](https://www.british-history.ac.uk/vch/wilts/vol4/pp304-313). taxpayers of 529 villages and towns; all rights reserved. (Read: whole table read by code)
+- Hoskins and McKinley (editors), 1955: [Victoria County History, Leicestershire, volume 3, population tables, pages 129 to 175](https://archive.org/details/victoriahistory03pageuoft). taxpayers of 236 places in 1377. (Read: table II read from the photo of the pages. File: `datasets/England 1086 to 1377/leicestershire_1377.csv`)
+- [Wikipedia: towns and cities in England by historical population](https://en.wikipedia.org/wiki/List_of_towns_and_cities_in_England_by_historical_population). sizes of 54 towns in 1086 and 1377, after Russell and Darby. (Read: tables read through a fetch tool)
 
 ## Data sets from GitHub
 
@@ -105,6 +109,8 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - [Seshat-Global-History-Databank/cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria). Seshat Cliopatria polity borders (was already there; checkout may be needed). (Read: files copied, version 04b4e06. File: `datasets/cliopatria 04b4e06.zip`)
 - [Tristan-Hotham/plague-map](https://github.com/Tristan-Hotham/plague-map). Biraben/Buentgen digitised plague outbreaks, town-years, geocoded. Presence only, NOT mortality; one row per town; towns first hit. (Read: files copied, version 2040a60. File: `datasets/plague-map 2040a60.zip`)
 - [willhs/footsteps](https://github.com/willhs/footsteps). (Read: files copied, version 661accf. File: `datasets/footsteps 661accf.zip`)
+- Hotham, 2026: [Is Domesday Destiny? Size in 1086 and size today in 7,641 English parishes](https://github.com/Tristan-Hotham/domesday-destiny). (Read: files used by code. File: `datasets/England 1086 to 1377/domesday_places.csv`)
+- Hotham, 2026: [The Villages That Vanished: 2,222 deserted medieval villages](https://github.com/Tristan-Hotham/lost-villages). (Read: table opened)
 
 ## Evidence and data on past populations
 
@@ -172,6 +178,9 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - Pirenne, 1903: [Les dénombrements de la population d’Ypres au XVe siècle (1412-1506)](https://orbi.uliege.be/bitstream/2268/332122/1/Pirenne_1903_Vierteljahrschrift_1.pdf). (Read: relevant part, through a reading tool)
 - Blockmans, 1987: [Finances publiques et inégalité sociale dans les Pays-Bas aux XIVe-XVIe siècles](https://scholarlypublications.universiteitleiden.nl/access/item%3A2721460/view). (Read: passage in a search result)
 - Robinson, 2017: [Why military institutions matter for Ming history (Journal of Chinese History 1)](https://doi.org/10.1017/jch.2016.36). (Read: only the passage found by search)
+- [Historic County Borders Project](https://county-borders.co.uk). borders of the 39 old counties; free for all uses. (Read: file used by code. File: `borders/Historic counties UK definition A.zip`)
+- Ordnance Survey, 2026: [OS Open Names](https://www.ordnancesurvey.co.uk/products/os-open-names). (Read: file used by code)
+- 2014: [Taxatio database: church tax of 1291](https://www.dhi.ac.uk/taxatio/). a value for every parish, could improve 1290; the site keeps programs out, a copy is at the UK Data Service (study 3897). (Read: description only)
 
 ## Methods to fill gaps, and HYDE
 
