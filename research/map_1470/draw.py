@@ -1,4 +1,4 @@
-"""Step 4: the pictures. Run: python research/map_1470/draw.py --out DIR      (DIR holds the files of make_map.py)"""
+"""Step 6: the pictures. Run: python research/map_1470/draw.py --out DIR      (DIR holds the files of make_map.py)"""
 import argparse
 from pathlib import Path
 
@@ -117,6 +117,41 @@ def territories(o):
     return fig
 
 
+def thinning(r):
+    hyde = r[r.method == "HYDE as it is"].wrong_block.iloc[0]
+    fig, ax = plt.subplots(1, 2, figsize=(10, 4.9), sharey=True, gridspec_kw=dict(width_ratios=[1.6, 1], wspace=0.06))
+
+    def line(a, way, method, x, color, marker, dash, label):
+        g = r[(r.way == way) & (r.method == method)].groupby("known")
+        m, k = g.wrong_block.mean(), g[x].mean() if x != "known" else None
+        xs = m.index.to_numpy() if k is None else 100 * k.to_numpy()
+        a.fill_between(xs, g.wrong_block.min(), g.wrong_block.max(), color=color, alpha=0.15, linewidth=0)
+        a.plot(xs, m, dash, color=color, marker=marker, markersize=6, linewidth=1.8, label=label)
+
+    line(ax[0], "districts", "spread evenly", "known", "#1B6CA8", "o", "-", "totals of districts")
+    line(ax[0], "villages", "neighbours", "known", "#C2571A", "s", "--", "single villages")
+    line(ax[1], "territories", "neighbours", "land_known", "#3E7D4F", "^", "-", "whole territories")
+    for a in ax:
+        a.axhline(hyde, color="#555555", linewidth=1.2, linestyle=":")
+        a.set_ylim(0, 26)
+        a.grid(axis="y", color="#DDDDDD", linewidth=0.6)
+        a.set_axisbelow(True)
+    ax[0].text(2600, hyde + 0.3, "HYDE", color="#555555", va="bottom", ha="right", fontsize=plt.rcParams["legend.fontsize"])
+    ax[0].set_xscale("log")
+    ax[0].set_xticks([1, 10, 100, 1000])
+    ax[0].set_xticklabels(["1", "10", "100", "1,000"])
+    ax[0].minorticks_off()
+    ax[0].set_xlabel("Counts that are left")
+    ax[1].set_xlabel("Land with full lists (%)")
+    ax[1].set_xlim(0, 80)
+    ax[0].set_ylabel("People in the wrong 28 km block (%)")
+    ax[0].set_title("Counts spread over the whole region")
+    ax[1].set_title("Lists for a few territories only")
+    ax[0].legend(loc="lower left")
+    ax[1].legend(loc="lower left")
+    return fig
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", type=Path, required=True)
@@ -124,3 +159,5 @@ if __name__ == "__main__":
     A, T = pd.read_pickle(d / "map_1470.pkl"), pd.read_pickle(d / "towns.pkl")
     maps(A, T).savefig(d / "map_1470.png", dpi=200)
     territories(pd.read_csv(d / "territories_1470.csv", keep_default_na=False)).savefig(d / "territories_1470.png", dpi=200)
+    if (d / "thinned.csv").exists():
+        thinning(pd.read_csv(d / "thinned.csv")).savefig(d / "thinned.png", dpi=200, bbox_inches="tight")

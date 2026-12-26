@@ -1,0 +1,653 @@
+way,known,repeat,method,land_known,total_factor,wrong_block,wrong_territory,typical_village,villages_in_range,territories_in_range,total_in_range
+nothing,0,0,HYDE as it is,0.0,1.316,19.035,14.365,68.622,,,
+nothing,0,0,same density everywhere,0.0,1.0,20.057,16.229,48.274,,,
+districts,1,0,spread evenly,0.0,1.0,20.057,16.229,48.274,,,
+districts,1,0,spread like HYDE,0.0,1.0,19.035,14.365,54.842,,,
+districts,1,1,spread evenly,0.0,1.0,20.057,16.229,48.274,,,
+districts,1,1,spread like HYDE,0.0,1.0,19.035,14.365,54.842,,,
+districts,1,2,spread evenly,0.0,1.0,20.057,16.229,48.274,,,
+districts,1,2,spread like HYDE,0.0,1.0,19.035,14.365,54.842,,,
+districts,1,3,spread evenly,0.0,1.0,20.057,16.229,48.274,,,
+districts,1,3,spread like HYDE,0.0,1.0,19.035,14.365,54.842,,,
+districts,1,4,spread evenly,0.0,1.0,20.057,16.229,48.274,,,
+districts,1,4,spread like HYDE,0.0,1.0,19.035,14.365,54.842,,,
+districts,1,5,spread evenly,0.0,1.0,20.057,16.229,48.274,,,
+districts,1,5,spread like HYDE,0.0,1.0,19.035,14.365,54.842,,,
+districts,1,6,spread evenly,0.0,1.0,20.057,16.229,48.274,,,
+districts,1,6,spread like HYDE,0.0,1.0,19.035,14.365,54.842,,,
+districts,1,7,spread evenly,0.0,1.0,20.057,16.229,48.274,,,
+districts,1,7,spread like HYDE,0.0,1.0,19.035,14.365,54.842,,,
+districts,1,8,spread evenly,0.0,1.0,20.057,16.229,48.274,,,
+districts,1,8,spread like HYDE,0.0,1.0,19.035,14.365,54.842,,,
+districts,1,9,spread evenly,0.0,1.0,20.057,16.229,48.274,,,
+districts,1,9,spread like HYDE,0.0,1.0,19.035,14.365,54.842,,,
+districts,5,0,spread evenly,0.0,1.0,16.478,11.451,41.609,,,
+districts,5,0,spread like HYDE,0.0,1.0,16.974,11.824,52.021,,,
+districts,5,0,smoothed,0.0,1.0,15.634,9.89,41.932,,,
+districts,5,1,spread evenly,0.0,1.0,15.646,9.266,41.661,,,
+districts,5,1,spread like HYDE,0.0,1.0,15.953,11.09,51.237,,,
+districts,5,1,smoothed,0.0,1.0,14.954,8.04,41.444,,,
+districts,5,2,spread evenly,0.0,1.0,16.209,11.104,41.694,,,
+districts,5,2,spread like HYDE,0.0,1.0,16.914,11.426,51.831,,,
+districts,5,2,smoothed,0.0,1.0,15.222,9.318,41.726,,,
+districts,5,3,spread evenly,0.0,1.0,16.138,10.956,41.586,,,
+districts,5,3,spread like HYDE,0.0,1.0,16.865,11.346,51.832,,,
+districts,5,3,smoothed,0.0,1.0,15.14,9.166,41.588,,,
+districts,5,4,spread evenly,0.0,1.0,16.777,11.547,41.954,,,
+districts,5,4,spread like HYDE,0.0,1.0,16.734,11.738,51.802,,,
+districts,5,4,smoothed,0.0,1.0,15.859,10.045,41.68,,,
+districts,5,5,spread evenly,0.0,1.0,15.637,9.694,41.699,,,
+districts,5,5,spread like HYDE,0.0,1.0,16.31,9.929,51.215,,,
+districts,5,5,smoothed,0.0,1.0,14.39,7.973,40.594,,,
+districts,5,6,spread evenly,0.0,1.0,16.343,11.328,41.595,,,
+districts,5,6,spread like HYDE,0.0,1.0,16.964,11.61,51.892,,,
+districts,5,6,smoothed,0.0,1.0,15.402,9.614,41.756,,,
+districts,5,7,spread evenly,0.0,1.0,16.193,10.977,41.582,,,
+districts,5,7,spread like HYDE,0.0,1.0,16.598,11.16,51.665,,,
+districts,5,7,smoothed,0.0,1.0,15.291,9.256,41.503,,,
+districts,5,8,spread evenly,0.0,1.0,15.663,9.614,41.788,,,
+districts,5,8,spread like HYDE,0.0,1.0,16.393,10.074,51.335,,,
+districts,5,8,smoothed,0.0,1.0,14.396,7.894,40.707,,,
+districts,5,9,spread evenly,0.0,1.0,16.341,11.368,41.594,,,
+districts,5,9,spread like HYDE,0.0,1.0,17.022,11.707,51.85,,,
+districts,5,9,smoothed,0.0,1.0,15.45,9.695,41.761,,,
+districts,10,0,spread evenly,0.0,1.0,14.108,6.197,40.961,,,
+districts,10,0,spread like HYDE,0.0,1.0,14.056,5.77,50.523,,,
+districts,10,0,smoothed,0.0,1.0,13.416,5.621,40.835,,,
+districts,10,1,spread evenly,0.0,1.0,13.672,5.581,41.624,,,
+districts,10,1,spread like HYDE,0.0,1.0,13.993,4.986,51.372,,,
+districts,10,1,smoothed,0.0,1.0,12.964,4.688,40.885,,,
+districts,10,2,spread evenly,0.0,1.0,14.344,8.269,41.107,,,
+districts,10,2,spread like HYDE,0.0,1.0,14.207,6.72,50.306,,,
+districts,10,2,smoothed,0.0,1.0,13.444,7.055,40.619,,,
+districts,10,3,spread evenly,0.0,1.0,14.83,6.135,41.613,,,
+districts,10,3,spread like HYDE,0.0,1.0,14.377,5.692,49.946,,,
+districts,10,3,smoothed,0.0,1.0,13.712,4.865,40.687,,,
+districts,10,4,spread evenly,0.0,1.0,13.624,7.095,40.651,,,
+districts,10,4,spread like HYDE,0.0,1.0,14.493,6.463,51.026,,,
+districts,10,4,smoothed,0.0,1.0,12.927,5.737,39.841,,,
+districts,10,5,spread evenly,0.0,1.0,13.59,5.777,40.973,,,
+districts,10,5,spread like HYDE,0.0,1.0,14.253,5.88,51.274,,,
+districts,10,5,smoothed,0.0,1.0,12.776,4.85,39.557,,,
+districts,10,6,spread evenly,0.0,1.0,13.431,6.197,40.609,,,
+districts,10,6,spread like HYDE,0.0,1.0,13.942,6.018,50.294,,,
+districts,10,6,smoothed,0.0,1.0,12.808,5.334,40.342,,,
+districts,10,7,spread evenly,0.0,1.0,13.485,6.249,40.684,,,
+districts,10,7,spread like HYDE,0.0,1.0,14.469,5.489,51.001,,,
+districts,10,7,smoothed,0.0,1.0,12.709,4.89,39.878,,,
+districts,10,8,spread evenly,0.0,1.0,14.146,6.673,40.271,,,
+districts,10,8,spread like HYDE,0.0,1.0,14.714,5.584,50.718,,,
+districts,10,8,smoothed,0.0,1.0,13.017,5.614,39.288,,,
+districts,10,9,spread evenly,0.0,1.0,14.133,7.723,39.805,,,
+districts,10,9,spread like HYDE,0.0,1.0,14.509,6.819,50.29,,,
+districts,10,9,smoothed,0.0,1.0,13.425,6.185,39.524,,,
+districts,25,0,spread evenly,0.0,1.0,9.961,2.296,37.899,,,
+districts,25,0,spread like HYDE,0.0,1.0,11.228,3.24,48.326,,,
+districts,25,0,smoothed,0.0,1.0,9.076,1.643,36.418,,,
+districts,25,1,spread evenly,0.0,1.0,10.165,2.768,37.676,,,
+districts,25,1,spread like HYDE,0.0,1.0,11.55,3.874,47.086,,,
+districts,25,1,smoothed,0.0,1.0,9.518,2.383,36.522,,,
+districts,25,2,spread evenly,0.0,1.0,9.702,2.941,38.184,,,
+districts,25,2,spread like HYDE,0.0,1.0,11.619,3.533,47.667,,,
+districts,25,2,smoothed,0.0,1.0,9.367,2.515,36.931,,,
+districts,25,3,spread evenly,0.0,1.0,9.981,3.082,37.902,,,
+districts,25,3,spread like HYDE,0.0,1.0,12.772,4.431,48.174,,,
+districts,25,3,smoothed,0.0,1.0,9.017,2.286,36.548,,,
+districts,25,4,spread evenly,0.0,1.0,9.399,2.849,37.585,,,
+districts,25,4,spread like HYDE,0.0,1.0,12.287,3.751,48.594,,,
+districts,25,4,smoothed,0.0,1.0,9.083,2.356,36.178,,,
+districts,25,5,spread evenly,0.0,1.0,9.206,2.381,37.237,,,
+districts,25,5,spread like HYDE,0.0,1.0,12.264,3.571,48.727,,,
+districts,25,5,smoothed,0.0,1.0,8.643,2.164,35.835,,,
+districts,25,6,spread evenly,0.0,1.0,9.506,2.576,37.416,,,
+districts,25,6,spread like HYDE,0.0,1.0,11.391,3.443,47.926,,,
+districts,25,6,smoothed,0.0,1.0,9.193,1.807,36.056,,,
+districts,25,7,spread evenly,0.0,1.0,9.916,2.755,37.462,,,
+districts,25,7,spread like HYDE,0.0,1.0,11.852,3.699,47.945,,,
+districts,25,7,smoothed,0.0,1.0,9.24,2.481,36.108,,,
+districts,25,8,spread evenly,0.0,1.0,9.23,2.087,37.319,,,
+districts,25,8,spread like HYDE,0.0,1.0,12.032,3.416,47.765,,,
+districts,25,8,smoothed,0.0,1.0,8.771,1.812,36.147,,,
+districts,25,9,spread evenly,0.0,1.0,10.535,3.568,38.48,,,
+districts,25,9,spread like HYDE,0.0,1.0,10.905,3.463,47.111,,,
+districts,25,9,smoothed,0.0,1.0,9.909,2.89,36.639,,,
+districts,50,0,spread evenly,0.0,1.0,6.912,1.565,35.869,,,
+districts,50,0,spread like HYDE,0.0,1.0,9.923,2.083,46.87,,,
+districts,50,0,smoothed,0.0,1.0,6.578,1.378,34.85,,,
+districts,50,1,spread evenly,0.0,1.0,7.32,1.922,36.238,,,
+districts,50,1,spread like HYDE,0.0,1.0,9.705,2.197,45.972,,,
+districts,50,1,smoothed,0.0,1.0,6.847,1.733,34.802,,,
+districts,50,2,spread evenly,0.0,1.0,7.478,1.912,35.91,,,
+districts,50,2,spread like HYDE,0.0,1.0,9.732,1.747,46.136,,,
+districts,50,2,smoothed,0.0,1.0,7.028,1.722,35.051,,,
+districts,50,3,spread evenly,0.0,1.0,7.201,1.891,35.04,,,
+districts,50,3,spread like HYDE,0.0,1.0,9.472,2.946,46.04,,,
+districts,50,3,smoothed,0.0,1.0,6.788,1.698,34.554,,,
+districts,50,4,spread evenly,0.0,1.0,7.221,1.729,36.19,,,
+districts,50,4,spread like HYDE,0.0,1.0,10.104,1.872,45.795,,,
+districts,50,4,smoothed,0.0,1.0,6.603,1.66,35.096,,,
+districts,50,5,spread evenly,0.0,1.0,7.275,1.598,35.388,,,
+districts,50,5,spread like HYDE,0.0,1.0,9.834,1.784,45.766,,,
+districts,50,5,smoothed,0.0,1.0,6.802,1.489,34.704,,,
+districts,50,6,spread evenly,0.0,1.0,7.346,2.104,35.495,,,
+districts,50,6,spread like HYDE,0.0,1.0,9.664,2.538,46.108,,,
+districts,50,6,smoothed,0.0,1.0,6.857,2.005,34.384,,,
+districts,50,7,spread evenly,0.0,1.0,7.463,2.037,35.635,,,
+districts,50,7,spread like HYDE,0.0,1.0,9.485,2.123,45.056,,,
+districts,50,7,smoothed,0.0,1.0,7.113,1.752,35.148,,,
+districts,50,8,spread evenly,0.0,1.0,7.366,1.776,35.353,,,
+districts,50,8,spread like HYDE,0.0,1.0,9.808,3.053,46.351,,,
+districts,50,8,smoothed,0.0,1.0,7.022,1.647,34.497,,,
+districts,50,9,spread evenly,0.0,1.0,6.893,2.03,35.4,,,
+districts,50,9,spread like HYDE,0.0,1.0,9.098,2.284,45.775,,,
+districts,50,9,smoothed,0.0,1.0,6.301,2.088,34.845,,,
+districts,100,0,spread evenly,0.0,1.0,5.587,1.574,35.263,,,
+districts,100,0,spread like HYDE,0.0,1.0,7.699,1.469,45.573,,,
+districts,100,0,smoothed,0.0,1.0,5.241,1.401,34.162,,,
+districts,100,1,spread evenly,0.0,1.0,5.98,1.416,35.024,,,
+districts,100,1,spread like HYDE,0.0,1.0,8.059,1.418,44.732,,,
+districts,100,1,smoothed,0.0,1.0,5.521,1.213,34.299,,,
+districts,100,2,spread evenly,0.0,1.0,5.614,1.22,35.194,,,
+districts,100,2,spread like HYDE,0.0,1.0,7.104,1.41,44.777,,,
+districts,100,2,smoothed,0.0,1.0,4.874,1.143,34.821,,,
+districts,100,3,spread evenly,0.0,1.0,5.761,1.385,35.098,,,
+districts,100,3,spread like HYDE,0.0,1.0,7.362,1.404,45.543,,,
+districts,100,3,smoothed,0.0,1.0,5.182,1.201,34.277,,,
+districts,100,4,spread evenly,0.0,1.0,5.582,1.523,34.936,,,
+districts,100,4,spread like HYDE,0.0,1.0,6.904,1.774,43.868,,,
+districts,100,4,smoothed,0.0,1.0,5.123,1.489,34.283,,,
+districts,100,5,spread evenly,0.0,1.0,5.528,1.551,34.85,,,
+districts,100,5,spread like HYDE,0.0,1.0,7.142,1.407,43.915,,,
+districts,100,5,smoothed,0.0,1.0,5.305,1.375,34.085,,,
+districts,100,6,spread evenly,0.0,1.0,5.51,1.343,34.471,,,
+districts,100,6,spread like HYDE,0.0,1.0,6.677,1.072,44.631,,,
+districts,100,6,smoothed,0.0,1.0,4.982,1.179,33.841,,,
+districts,100,7,spread evenly,0.0,1.0,5.492,1.36,35.25,,,
+districts,100,7,spread like HYDE,0.0,1.0,7.284,1.527,45.113,,,
+districts,100,7,smoothed,0.0,1.0,5.045,1.258,34.411,,,
+districts,100,8,spread evenly,0.0,1.0,5.57,1.106,35.145,,,
+districts,100,8,spread like HYDE,0.0,1.0,7.046,1.503,44.613,,,
+districts,100,8,smoothed,0.0,1.0,5.072,1.09,34.281,,,
+districts,100,9,spread evenly,0.0,1.0,5.285,1.311,34.466,,,
+districts,100,9,spread like HYDE,0.0,1.0,6.531,1.934,44.253,,,
+districts,100,9,smoothed,0.0,1.0,4.825,1.127,33.536,,,
+districts,250,0,spread evenly,0.0,1.0,3.489,1.048,32.437,,,
+districts,250,0,spread like HYDE,0.0,1.0,4.525,1.012,42.556,,,
+districts,250,0,smoothed,0.0,1.0,3.412,0.934,32.738,,,
+districts,250,1,spread evenly,0.0,1.0,3.494,1.052,33.821,,,
+districts,250,1,spread like HYDE,0.0,1.0,4.84,0.597,41.897,,,
+districts,250,1,smoothed,0.0,1.0,3.406,1.001,33.275,,,
+districts,250,2,spread evenly,0.0,1.0,3.708,1.095,33.074,,,
+districts,250,2,spread like HYDE,0.0,1.0,4.756,0.739,42.303,,,
+districts,250,2,smoothed,0.0,1.0,3.548,0.939,32.967,,,
+districts,250,3,spread evenly,0.0,1.0,3.131,0.9,32.979,,,
+districts,250,3,spread like HYDE,0.0,1.0,4.491,0.658,41.62,,,
+districts,250,3,smoothed,0.0,1.0,3.123,0.789,32.744,,,
+districts,250,4,spread evenly,0.0,1.0,3.407,0.825,33.417,,,
+districts,250,4,spread like HYDE,0.0,1.0,4.564,0.855,42.443,,,
+districts,250,4,smoothed,0.0,1.0,3.159,0.783,32.894,,,
+districts,250,5,spread evenly,0.0,1.0,3.888,0.915,33.344,,,
+districts,250,5,spread like HYDE,0.0,1.0,4.55,1.023,41.918,,,
+districts,250,5,smoothed,0.0,1.0,3.667,0.821,32.924,,,
+districts,250,6,spread evenly,0.0,1.0,3.578,0.977,33.144,,,
+districts,250,6,spread like HYDE,0.0,1.0,4.511,0.826,42.356,,,
+districts,250,6,smoothed,0.0,1.0,3.227,0.897,32.672,,,
+districts,250,7,spread evenly,0.0,1.0,3.223,1.035,33.145,,,
+districts,250,7,spread like HYDE,0.0,1.0,5.055,0.783,41.224,,,
+districts,250,7,smoothed,0.0,1.0,2.914,0.953,32.911,,,
+districts,250,8,spread evenly,0.0,1.0,3.457,0.994,33.425,,,
+districts,250,8,spread like HYDE,0.0,1.0,4.564,0.943,42.485,,,
+districts,250,8,smoothed,0.0,1.0,3.271,0.847,33.047,,,
+districts,250,9,spread evenly,0.0,1.0,3.361,1.004,32.801,,,
+districts,250,9,spread like HYDE,0.0,1.0,4.472,0.789,41.823,,,
+districts,250,9,smoothed,0.0,1.0,3.106,0.927,32.697,,,
+districts,500,0,spread evenly,0.0,1.0,2.593,0.885,32.118,,,
+districts,500,0,spread like HYDE,0.0,1.0,3.593,0.781,39.03,,,
+districts,500,0,smoothed,0.0,1.0,2.415,0.847,31.894,,,
+districts,500,1,spread evenly,0.0,1.0,2.27,0.705,31.828,,,
+districts,500,1,spread like HYDE,0.0,1.0,3.192,0.449,38.563,,,
+districts,500,1,smoothed,0.0,1.0,2.205,0.642,31.571,,,
+districts,500,2,spread evenly,0.0,1.0,2.854,0.617,32.125,,,
+districts,500,2,spread like HYDE,0.0,1.0,3.787,0.889,39.721,,,
+districts,500,2,smoothed,0.0,1.0,2.64,0.547,31.889,,,
+districts,500,3,spread evenly,0.0,1.0,2.556,0.842,31.408,,,
+districts,500,3,spread like HYDE,0.0,1.0,3.944,0.761,39.903,,,
+districts,500,3,smoothed,0.0,1.0,2.379,0.735,31.127,,,
+districts,500,4,spread evenly,0.0,1.0,2.694,0.751,31.782,,,
+districts,500,4,spread like HYDE,0.0,1.0,3.672,0.721,39.661,,,
+districts,500,4,smoothed,0.0,1.0,2.514,0.689,31.627,,,
+districts,500,5,spread evenly,0.0,1.0,2.403,0.721,31.528,,,
+districts,500,5,spread like HYDE,0.0,1.0,3.23,0.856,39.372,,,
+districts,500,5,smoothed,0.0,1.0,2.328,0.666,31.525,,,
+districts,500,6,spread evenly,0.0,1.0,2.513,0.804,32.58,,,
+districts,500,6,spread like HYDE,0.0,1.0,4.271,0.739,39.836,,,
+districts,500,6,smoothed,0.0,1.0,2.364,0.775,32.324,,,
+districts,500,7,spread evenly,0.0,1.0,2.248,0.467,32.005,,,
+districts,500,7,spread like HYDE,0.0,1.0,3.348,0.62,40.629,,,
+districts,500,7,smoothed,0.0,1.0,2.146,0.434,31.902,,,
+districts,500,8,spread evenly,0.0,1.0,2.624,0.759,31.793,,,
+districts,500,8,spread like HYDE,0.0,1.0,3.788,0.84,39.085,,,
+districts,500,8,smoothed,0.0,1.0,2.389,0.679,31.151,,,
+districts,500,9,spread evenly,0.0,1.0,2.633,0.69,31.798,,,
+districts,500,9,spread like HYDE,0.0,1.0,3.397,0.758,39.125,,,
+districts,500,9,smoothed,0.0,1.0,2.561,0.638,31.328,,,
+districts,1000,0,spread evenly,0.0,1.0,1.402,0.483,29.753,,,
+districts,1000,0,spread like HYDE,0.0,1.0,2.364,0.444,35.961,,,
+districts,1000,0,smoothed,0.0,1.0,1.356,0.454,29.581,,,
+districts,1000,1,spread evenly,0.0,1.0,1.503,0.551,29.823,,,
+districts,1000,1,spread like HYDE,0.0,1.0,2.013,0.52,35.708,,,
+districts,1000,1,smoothed,0.0,1.0,1.421,0.497,29.558,,,
+districts,1000,2,spread evenly,0.0,1.0,1.576,0.46,30.093,,,
+districts,1000,2,spread like HYDE,0.0,1.0,2.08,0.429,35.504,,,
+districts,1000,2,smoothed,0.0,1.0,1.49,0.402,29.503,,,
+districts,1000,3,spread evenly,0.0,1.0,1.501,0.424,30.056,,,
+districts,1000,3,spread like HYDE,0.0,1.0,1.719,0.531,36.092,,,
+districts,1000,3,smoothed,0.0,1.0,1.443,0.398,29.768,,,
+districts,1000,4,spread evenly,0.0,1.0,1.643,0.573,29.775,,,
+districts,1000,4,spread like HYDE,0.0,1.0,2.262,0.538,35.372,,,
+districts,1000,4,smoothed,0.0,1.0,1.576,0.508,29.233,,,
+districts,1000,5,spread evenly,0.0,1.0,1.571,0.4,29.889,,,
+districts,1000,5,spread like HYDE,0.0,1.0,2.304,0.373,35.613,,,
+districts,1000,5,smoothed,0.0,1.0,1.578,0.345,29.521,,,
+districts,1000,6,spread evenly,0.0,1.0,1.668,0.482,30.126,,,
+districts,1000,6,spread like HYDE,0.0,1.0,2.165,0.513,35.642,,,
+districts,1000,6,smoothed,0.0,1.0,1.545,0.458,29.989,,,
+districts,1000,7,spread evenly,0.0,1.0,2.093,0.561,30.024,,,
+districts,1000,7,spread like HYDE,0.0,1.0,2.646,0.487,35.914,,,
+districts,1000,7,smoothed,0.0,1.0,2.049,0.545,29.553,,,
+districts,1000,8,spread evenly,0.0,1.0,1.61,0.443,29.805,,,
+districts,1000,8,spread like HYDE,0.0,1.0,2.186,0.422,35.466,,,
+districts,1000,8,smoothed,0.0,1.0,1.552,0.441,29.104,,,
+districts,1000,9,spread evenly,0.0,1.0,1.771,0.519,29.983,,,
+districts,1000,9,spread like HYDE,0.0,1.0,2.401,0.479,35.558,,,
+districts,1000,9,smoothed,0.0,1.0,1.805,0.454,29.631,,,
+villages,10,0,neighbours,0.001,1.368,17.925,7.347,68.802,84.411,93.75,True
+villages,10,0,"HYDE, scaled to what is known",0.001,1.442,19.02,14.334,78.122,,,
+villages,10,0,same density everywhere,0.001,1.4,20.015,16.179,59.605,,,
+villages,10,1,neighbours,0.002,1.94,20.392,18.162,145.697,55.85,31.25,False
+villages,10,1,"HYDE, scaled to what is known",0.002,1.401,18.994,14.325,74.877,,,
+villages,10,1,same density everywhere,0.002,1.951,20.044,16.229,110.593,,,
+villages,10,2,neighbours,0.001,1.713,20.756,17.037,108.633,81.632,56.25,False
+villages,10,2,"HYDE, scaled to what is known",0.001,1.001,18.985,14.342,54.948,,,
+villages,10,2,same density everywhere,0.001,1.482,20.049,16.22,65.83,,,
+villages,10,3,neighbours,0.001,1.301,20.552,17.781,67.74,67.097,62.5,True
+villages,10,3,"HYDE, scaled to what is known",0.001,1.172,19.015,14.32,52.515,,,
+villages,10,3,same density everywhere,0.001,1.254,20.049,16.22,53.634,,,
+villages,10,4,neighbours,0.001,1.068,19.819,14.899,62.427,56.286,75.0,True
+villages,10,4,"HYDE, scaled to what is known",0.001,1.164,19.03,14.343,59.994,,,
+villages,10,4,same density everywhere,0.001,1.047,20.033,16.212,49.187,,,
+villages,10,5,neighbours,0.002,1.935,20.552,18.111,51.13,48.51,50.0,False
+villages,10,5,"HYDE, scaled to what is known",0.002,1.947,19.023,14.333,57.786,,,
+villages,10,5,same density everywhere,0.002,1.36,20.062,16.227,50.288,,,
+villages,10,6,neighbours,0.002,1.183,17.254,14.276,46.162,88.408,93.75,True
+villages,10,6,"HYDE, scaled to what is known",0.002,1.239,18.984,14.352,63.312,,,
+villages,10,6,same density everywhere,0.002,1.017,19.977,16.209,48.476,,,
+villages,10,7,neighbours,0.002,1.642,20.697,15.648,91.335,82.249,81.25,False
+villages,10,7,"HYDE, scaled to what is known",0.002,1.467,18.999,14.347,80.062,,,
+villages,10,7,same density everywhere,0.002,1.546,20.055,16.182,70.509,,,
+villages,10,8,neighbours,0.002,1.364,18.201,10.305,50.052,67.387,81.25,True
+villages,10,8,"HYDE, scaled to what is known",0.002,1.041,18.994,14.346,56.032,,,
+villages,10,8,same density everywhere,0.002,1.162,20.035,16.199,51.182,,,
+villages,10,9,neighbours,0.001,1.319,24.452,17.638,62.942,69.422,81.25,True
+villages,10,9,"HYDE, scaled to what is known",0.001,1.062,19.021,14.359,53.789,,,
+villages,10,9,same density everywhere,0.001,1.194,20.029,16.201,48.784,,,
+villages,25,0,neighbours,0.009,1.268,16.253,12.372,60.361,78.375,75.0,False
+villages,25,0,"HYDE, scaled to what is known",0.009,1.173,18.951,14.306,52.462,,,
+villages,25,0,same density everywhere,0.009,1.504,19.755,15.945,51.495,,,
+villages,25,1,neighbours,0.005,1.081,15.169,12.495,46.361,81.162,81.25,True
+villages,25,1,"HYDE, scaled to what is known",0.005,1.26,18.9,14.319,51.934,,,
+villages,25,1,same density everywhere,0.005,1.271,19.915,16.129,49.222,,,
+villages,25,2,neighbours,0.004,1.364,15.79,8.406,43.992,65.549,75.0,False
+villages,25,2,"HYDE, scaled to what is known",0.004,1.432,18.935,14.298,77.387,,,
+villages,25,2,same density everywhere,0.004,1.311,20.001,16.168,55.873,,,
+villages,25,3,neighbours,0.003,1.078,19.444,11.204,52.141,62.634,81.25,True
+villages,25,3,"HYDE, scaled to what is known",0.003,1.044,18.998,14.336,55.919,,,
+villages,25,3,same density everywhere,0.003,1.028,19.985,16.153,48.669,,,
+villages,25,4,neighbours,0.004,1.014,20.429,17.21,53.408,79.596,75.0,True
+villages,25,4,"HYDE, scaled to what is known",0.004,1.365,18.975,14.281,52.189,,,
+villages,25,4,same density everywhere,0.004,1.334,19.951,16.121,49.895,,,
+villages,25,5,neighbours,0.004,1.057,13.186,6.734,41.367,76.262,100.0,True
+villages,25,5,"HYDE, scaled to what is known",0.004,1.277,18.936,14.241,51.912,,,
+villages,25,5,same density everywhere,0.004,1.004,19.97,16.151,48.306,,,
+villages,25,6,neighbours,0.004,1.664,19.373,14.132,68.786,77.373,56.25,False
+villages,25,6,"HYDE, scaled to what is known",0.004,1.295,18.973,14.382,67.019,,,
+villages,25,6,same density everywhere,0.004,1.492,19.997,16.228,66.476,,,
+villages,25,7,neighbours,0.004,1.621,24.913,23.775,60.508,76.171,68.75,False
+villages,25,7,"HYDE, scaled to what is known",0.004,1.159,19.018,14.43,59.867,,,
+villages,25,7,same density everywhere,0.004,1.357,20.042,16.208,57.594,,,
+villages,25,8,neighbours,0.005,1.011,18.945,16.616,50.094,71.926,81.25,True
+villages,25,8,"HYDE, scaled to what is known",0.005,1.116,18.966,14.277,53.003,,,
+villages,25,8,same density everywhere,0.005,1.394,19.886,16.089,50.334,,,
+villages,25,9,neighbours,0.005,1.519,16.056,9.444,55.394,57.169,62.5,False
+villages,25,9,"HYDE, scaled to what is known",0.005,1.672,18.951,14.285,96.448,,,
+villages,25,9,same density everywhere,0.005,1.376,19.94,16.112,58.557,,,
+villages,50,0,neighbours,0.008,1.426,13.774,9.178,51.188,63.324,43.75,False
+villages,50,0,"HYDE, scaled to what is known",0.008,1.037,18.931,14.247,55.682,,,
+villages,50,0,same density everywhere,0.008,1.336,20.002,16.167,56.918,,,
+villages,50,1,neighbours,0.006,1.042,16.48,12.615,43.818,78.734,68.75,True
+villages,50,1,"HYDE, scaled to what is known",0.006,1.162,18.94,14.316,52.927,,,
+villages,50,1,same density everywhere,0.006,1.104,19.994,16.183,48.36,,,
+villages,50,2,neighbours,0.013,1.07,12.246,7.571,43.309,80.015,87.5,True
+villages,50,2,"HYDE, scaled to what is known",0.013,1.101,18.764,14.136,57.586,,,
+villages,50,2,same density everywhere,0.013,1.239,19.68,15.894,48.981,,,
+villages,50,3,neighbours,0.006,1.073,15.455,12.706,45.846,74.78,68.75,True
+villages,50,3,"HYDE, scaled to what is known",0.006,1.02,18.977,14.298,55.464,,,
+villages,50,3,same density everywhere,0.006,1.047,19.961,16.145,49.216,,,
+villages,50,4,neighbours,0.01,1.128,12.3,7.483,44.686,77.324,81.25,True
+villages,50,4,"HYDE, scaled to what is known",0.01,1.109,18.897,14.282,58.146,,,
+villages,50,4,same density everywhere,0.01,1.101,19.86,16.08,49.87,,,
+villages,50,5,neighbours,0.009,1.098,14.657,10.111,42.368,81.955,75.0,True
+villages,50,5,"HYDE, scaled to what is known",0.009,1.09,18.993,14.298,53.206,,,
+villages,50,5,same density everywhere,0.009,1.031,19.879,16.087,48.788,,,
+villages,50,6,neighbours,0.012,1.2,14.543,7.756,44.408,60.102,62.5,False
+villages,50,6,"HYDE, scaled to what is known",0.012,1.615,18.754,14.118,92.574,,,
+villages,50,6,same density everywhere,0.012,1.262,19.95,16.092,54.136,,,
+villages,50,7,neighbours,0.007,1.149,13.51,8.344,44.649,72.163,62.5,False
+villages,50,7,"HYDE, scaled to what is known",0.007,1.123,18.79,14.162,53.05,,,
+villages,50,7,same density everywhere,0.007,1.112,19.91,16.116,50.085,,,
+villages,50,8,neighbours,0.009,1.211,18.616,13.722,48.167,69.436,75.0,False
+villages,50,8,"HYDE, scaled to what is known",0.009,1.12,18.965,14.403,58.708,,,
+villages,50,8,same density everywhere,0.009,1.129,19.945,16.189,50.52,,,
+villages,50,9,neighbours,0.012,1.184,14.765,12.933,52.628,66.783,68.75,False
+villages,50,9,"HYDE, scaled to what is known",0.012,1.089,18.8,14.239,53.458,,,
+villages,50,9,same density everywhere,0.012,1.128,19.764,15.968,48.318,,,
+villages,100,0,neighbours,0.023,1.13,11.802,6.215,46.816,81.751,75.0,False
+villages,100,0,"HYDE, scaled to what is known",0.023,1.205,18.611,13.931,52.537,,,
+villages,100,0,same density everywhere,0.023,1.13,19.671,15.811,48.301,,,
+villages,100,1,neighbours,0.019,1.195,13.84,10.629,50.917,75.453,50.0,False
+villages,100,1,"HYDE, scaled to what is known",0.019,1.202,18.901,14.155,61.666,,,
+villages,100,1,same density everywhere,0.019,1.034,19.666,15.84,49.171,,,
+villages,100,2,neighbours,0.018,1.242,16.634,12.672,47.256,72.811,62.5,False
+villages,100,2,"HYDE, scaled to what is known",0.018,1.018,18.705,14.046,55.525,,,
+villages,100,2,same density everywhere,0.018,1.038,19.708,15.882,49.05,,,
+villages,100,3,neighbours,0.016,1.089,14.413,10.859,47.544,76.672,56.25,True
+villages,100,3,"HYDE, scaled to what is known",0.016,1.092,18.89,14.276,53.235,,,
+villages,100,3,same density everywhere,0.016,1.08,19.843,16.062,49.374,,,
+villages,100,4,neighbours,0.023,1.007,12.108,8.093,41.63,75.803,81.25,True
+villages,100,4,"HYDE, scaled to what is known",0.023,1.313,18.554,14.255,51.799,,,
+villages,100,4,same density everywhere,0.023,1.228,19.494,15.925,48.805,,,
+villages,100,5,neighbours,0.017,1.061,13.498,8.722,41.549,77.891,68.75,True
+villages,100,5,"HYDE, scaled to what is known",0.017,1.156,18.697,14.133,52.994,,,
+villages,100,5,same density everywhere,0.017,1.058,19.691,15.949,48.249,,,
+villages,100,6,neighbours,0.017,1.089,14.996,9.088,42.703,74.898,81.25,True
+villages,100,6,"HYDE, scaled to what is known",0.017,1.015,18.718,14.137,55.187,,,
+villages,100,6,same density everywhere,0.017,1.016,19.735,16.031,48.241,,,
+villages,100,7,neighbours,0.018,1.005,12.009,5.418,41.86,71.832,87.5,True
+villages,100,7,"HYDE, scaled to what is known",0.018,1.236,18.487,14.19,52.306,,,
+villages,100,7,same density everywhere,0.018,1.077,19.65,15.867,48.266,,,
+villages,100,8,neighbours,0.016,1.291,12.928,8.41,46.211,77.355,37.5,False
+villages,100,8,"HYDE, scaled to what is known",0.016,1.186,18.72,14.117,60.642,,,
+villages,100,8,same density everywhere,0.016,1.167,19.825,16.123,51.275,,,
+villages,100,9,neighbours,0.021,1.102,14.479,9.948,42.9,72.977,62.5,False
+villages,100,9,"HYDE, scaled to what is known",0.021,1.142,18.918,14.242,59.576,,,
+villages,100,9,same density everywhere,0.021,1.033,19.813,16.103,48.934,,,
+villages,250,0,neighbours,0.04,1.004,9.211,5.68,38.962,77.907,87.5,True
+villages,250,0,"HYDE, scaled to what is known",0.04,1.103,18.155,13.854,52.915,,,
+villages,250,0,same density everywhere,0.04,1.038,19.389,15.648,49.088,,,
+villages,250,1,neighbours,0.045,1.058,10.756,7.597,40.032,74.886,50.0,True
+villages,250,1,"HYDE, scaled to what is known",0.045,1.027,18.562,14.044,54.302,,,
+villages,250,1,same density everywhere,0.045,1.019,19.252,15.716,48.032,,,
+villages,250,2,neighbours,0.05,1.098,9.432,4.356,39.94,77.242,87.5,False
+villages,250,2,"HYDE, scaled to what is known",0.05,1.002,17.985,13.355,54.631,,,
+villages,250,2,same density everywhere,0.05,1.027,19.31,15.333,48.584,,,
+villages,250,3,neighbours,0.044,1.037,9.188,6.076,39.614,75.0,81.25,True
+villages,250,3,"HYDE, scaled to what is known",0.044,1.048,18.327,13.826,54.338,,,
+villages,250,3,same density everywhere,0.044,1.056,19.212,15.497,48.331,,,
+villages,250,4,neighbours,0.05,1.076,10.341,6.174,42.607,78.438,68.75,False
+villages,250,4,"HYDE, scaled to what is known",0.05,1.046,18.201,13.679,54.389,,,
+villages,250,4,same density everywhere,0.05,1.054,19.124,15.485,48.583,,,
+villages,250,5,neighbours,0.048,1.068,10.654,7.439,38.844,68.731,68.75,True
+villages,250,5,"HYDE, scaled to what is known",0.048,1.042,18.322,13.992,54.255,,,
+villages,250,5,same density everywhere,0.048,1.019,19.186,15.713,48.122,,,
+villages,250,6,neighbours,0.049,1.117,10.404,5.762,43.767,82.998,56.25,False
+villages,250,6,"HYDE, scaled to what is known",0.049,1.068,18.361,13.84,57.179,,,
+villages,250,6,same density everywhere,0.049,1.046,19.099,15.366,48.317,,,
+villages,250,7,neighbours,0.041,1.046,9.767,4.609,38.809,75.836,75.0,True
+villages,250,7,"HYDE, scaled to what is known",0.041,1.101,18.379,13.84,57.422,,,
+villages,250,7,same density everywhere,0.041,1.07,19.298,15.517,49.405,,,
+villages,250,8,neighbours,0.05,1.086,9.66,5.781,39.642,79.863,62.5,False
+villages,250,8,"HYDE, scaled to what is known",0.05,1.023,18.095,13.53,54.156,,,
+villages,250,8,same density everywhere,0.05,1.028,19.342,15.693,48.03,,,
+villages,250,9,neighbours,0.046,1.078,11.272,6.507,41.234,73.727,75.0,False
+villages,250,9,"HYDE, scaled to what is known",0.046,1.111,18.158,13.726,52.71,,,
+villages,250,9,same density everywhere,0.046,1.164,19.184,15.499,48.225,,,
+villages,500,0,neighbours,0.086,1.073,8.655,4.685,37.772,78.939,93.75,False
+villages,500,0,"HYDE, scaled to what is known",0.086,1.043,17.272,12.885,55.976,,,
+villages,500,0,same density everywhere,0.086,1.037,18.475,14.673,48.991,,,
+villages,500,1,neighbours,0.081,1.113,8.431,4.73,39.107,80.794,68.75,False
+villages,500,1,"HYDE, scaled to what is known",0.081,1.093,17.474,13.447,56.966,,,
+villages,500,1,same density everywhere,0.081,1.093,18.503,15.074,49.641,,,
+villages,500,2,neighbours,0.095,1.067,9.113,3.71,40.796,78.52,68.75,False
+villages,500,2,"HYDE, scaled to what is known",0.095,1.02,17.412,13.289,54.161,,,
+villages,500,2,same density everywhere,0.095,1.017,18.392,14.835,48.02,,,
+villages,500,3,neighbours,0.092,1.099,8.581,4.493,41.051,77.164,75.0,False
+villages,500,3,"HYDE, scaled to what is known",0.092,1.009,17.229,13.237,55.408,,,
+villages,500,3,same density everywhere,0.092,1.028,18.131,14.774,48.045,,,
+villages,500,4,neighbours,0.089,1.071,7.844,4.647,40.187,78.759,81.25,False
+villages,500,4,"HYDE, scaled to what is known",0.089,1.043,17.877,13.41,56.535,,,
+villages,500,4,same density everywhere,0.089,1.022,18.589,15.164,48.57,,,
+villages,500,5,neighbours,0.091,1.065,8.287,3.309,39.353,77.204,81.25,False
+villages,500,5,"HYDE, scaled to what is known",0.091,1.015,17.076,12.636,54.587,,,
+villages,500,5,same density everywhere,0.091,1.005,18.275,14.702,48.584,,,
+villages,500,6,neighbours,0.092,1.034,7.832,4.259,36.72,75.05,81.25,True
+villages,500,6,"HYDE, scaled to what is known",0.092,1.008,17.472,13.241,54.788,,,
+villages,500,6,same density everywhere,0.092,1.014,18.171,14.516,47.958,,,
+villages,500,7,neighbours,0.102,1.074,6.971,3.56,39.321,79.059,75.0,False
+villages,500,7,"HYDE, scaled to what is known",0.102,1.02,17.344,12.983,55.209,,,
+villages,500,7,same density everywhere,0.102,1.049,17.801,14.461,48.328,,,
+villages,500,8,neighbours,0.083,1.139,9.249,6.18,39.242,76.346,62.5,False
+villages,500,8,"HYDE, scaled to what is known",0.083,1.077,17.411,12.84,57.261,,,
+villages,500,8,same density everywhere,0.083,1.123,18.501,15.057,50.895,,,
+villages,500,9,neighbours,0.101,1.059,8.895,4.156,39.606,80.854,75.0,False
+villages,500,9,"HYDE, scaled to what is known",0.101,1.074,17.028,12.766,53.622,,,
+villages,500,9,same density everywhere,0.101,1.122,18.055,14.262,48.43,,,
+villages,1000,0,neighbours,0.186,1.025,6.261,2.297,35.833,77.692,81.25,True
+villages,1000,0,"HYDE, scaled to what is known",0.186,1.042,15.537,11.632,53.994,,,
+villages,1000,0,same density everywhere,0.186,1.019,16.313,12.865,47.724,,,
+villages,1000,1,neighbours,0.17,1.057,7.102,3.245,38.083,76.65,56.25,False
+villages,1000,1,"HYDE, scaled to what is known",0.17,1.007,15.964,11.476,55.854,,,
+villages,1000,1,same density everywhere,0.17,1.022,16.857,13.911,49.12,,,
+villages,1000,2,neighbours,0.185,1.088,6.614,2.374,37.797,80.284,62.5,False
+villages,1000,2,"HYDE, scaled to what is known",0.185,1.059,15.539,11.615,56.85,,,
+villages,1000,2,same density everywhere,0.185,1.036,16.456,13.255,48.658,,,
+villages,1000,3,neighbours,0.19,1.084,7.537,3.739,40.207,77.226,56.25,False
+villages,1000,3,"HYDE, scaled to what is known",0.19,1.027,15.621,11.634,55.087,,,
+villages,1000,3,same density everywhere,0.19,1.035,16.744,13.751,49.153,,,
+villages,1000,4,neighbours,0.173,1.062,6.367,3.747,36.586,78.378,62.5,False
+villages,1000,4,"HYDE, scaled to what is known",0.173,1.016,15.379,11.351,54.834,,,
+villages,1000,4,same density everywhere,0.173,1.046,16.888,13.68,49.555,,,
+villages,1000,5,neighbours,0.181,1.076,6.525,3.047,37.394,76.783,56.25,False
+villages,1000,5,"HYDE, scaled to what is known",0.181,1.032,15.567,12.008,54.519,,,
+villages,1000,5,same density everywhere,0.181,1.02,16.457,13.529,47.719,,,
+villages,1000,6,neighbours,0.185,1.068,8.121,5.594,39.124,79.42,75.0,False
+villages,1000,6,"HYDE, scaled to what is known",0.185,1.012,16.052,11.741,55.234,,,
+villages,1000,6,same density everywhere,0.185,1.002,17.039,13.592,48.279,,,
+villages,1000,7,neighbours,0.185,1.067,7.189,3.514,37.091,77.537,50.0,False
+villages,1000,7,"HYDE, scaled to what is known",0.185,1.027,15.549,11.7,54.236,,,
+villages,1000,7,same density everywhere,0.185,1.013,16.226,13.366,47.824,,,
+villages,1000,8,neighbours,0.167,1.07,6.513,3.755,37.85,73.926,62.5,False
+villages,1000,8,"HYDE, scaled to what is known",0.167,1.09,16.392,12.651,57.844,,,
+villages,1000,8,same density everywhere,0.167,1.1,17.193,13.851,49.22,,,
+villages,1000,9,neighbours,0.187,1.06,7.102,3.833,38.232,75.676,68.75,False
+villages,1000,9,"HYDE, scaled to what is known",0.187,1.008,15.628,11.41,55.943,,,
+villages,1000,9,same density everywhere,0.187,1.008,16.43,13.436,48.779,,,
+villages,2500,0,neighbours,0.456,1.004,4.42,1.451,35.17,76.974,86.667,True
+villages,2500,0,"HYDE, scaled to what is known",0.456,1.018,10.851,8.372,54.526,,,
+villages,2500,0,same density everywhere,0.456,1.013,11.548,9.051,48.888,,,
+villages,2500,1,neighbours,0.446,1.032,4.584,2.372,36.552,75.713,64.286,False
+villages,2500,1,"HYDE, scaled to what is known",0.446,1.012,11.54,8.105,54.382,,,
+villages,2500,1,same density everywhere,0.446,1.003,11.584,9.079,48.048,,,
+villages,2500,2,neighbours,0.452,1.024,4.211,1.636,36.688,78.235,73.333,False
+villages,2500,2,"HYDE, scaled to what is known",0.452,1.016,10.925,8.142,56.478,,,
+villages,2500,2,same density everywhere,0.452,1.011,11.459,8.842,48.006,,,
+villages,2500,3,neighbours,0.432,1.044,4.76,2.012,37.57,79.031,72.727,False
+villages,2500,3,"HYDE, scaled to what is known",0.432,1.015,11.159,8.067,54.615,,,
+villages,2500,3,same density everywhere,0.432,1.017,12.469,9.96,49.744,,,
+villages,2500,4,neighbours,0.467,1.057,4.076,1.854,38.239,78.467,57.143,False
+villages,2500,4,"HYDE, scaled to what is known",0.467,1.002,10.468,7.566,55.642,,,
+villages,2500,4,same density everywhere,0.467,1.002,10.86,8.684,49.316,,,
+villages,2500,5,neighbours,0.458,1.041,4.656,2.096,37.367,77.837,60.0,False
+villages,2500,5,"HYDE, scaled to what is known",0.458,1.009,11.216,7.923,54.549,,,
+villages,2500,5,same density everywhere,0.458,1.011,11.548,9.097,48.767,,,
+villages,2500,6,neighbours,0.446,1.034,4.358,1.811,37.084,80.226,53.333,False
+villages,2500,6,"HYDE, scaled to what is known",0.446,1.023,10.613,7.513,54.147,,,
+villages,2500,6,same density everywhere,0.446,1.018,11.626,8.812,48.369,,,
+villages,2500,7,neighbours,0.461,1.037,3.877,2.014,37.356,76.642,85.714,False
+villages,2500,7,"HYDE, scaled to what is known",0.461,1.018,11.186,7.754,56.163,,,
+villages,2500,7,same density everywhere,0.461,1.015,11.079,8.546,47.603,,,
+villages,2500,8,neighbours,0.458,1.045,3.998,1.731,36.839,78.301,71.429,False
+villages,2500,8,"HYDE, scaled to what is known",0.458,1.005,10.945,8.183,56.376,,,
+villages,2500,8,same density everywhere,0.458,1.013,10.961,8.405,49.386,,,
+villages,2500,9,neighbours,0.459,1.019,4.488,1.639,36.344,76.111,86.667,False
+villages,2500,9,"HYDE, scaled to what is known",0.459,1.028,11.427,8.034,53.668,,,
+villages,2500,9,same density everywhere,0.459,1.028,11.421,8.815,48.32,,,
+territories,1,0,neighbours,0.024,1.013,19.074,15.496,48.478,76.842,93.333,True
+territories,1,0,"HYDE, scaled to what is known",0.024,1.74,19.035,14.365,55.398,,,
+territories,1,0,same density everywhere,0.024,1.14,20.057,16.229,48.445,,,
+territories,1,1,neighbours,0.073,1.29,21.842,17.65,51.961,74.418,73.333,True
+territories,1,1,"HYDE, scaled to what is known",0.073,1.474,19.019,14.365,53.35,,,
+territories,1,1,same density everywhere,0.073,1.249,20.005,16.229,49.64,,,
+territories,1,2,neighbours,0.024,1.026,19.733,15.955,48.783,75.35,100.0,True
+territories,1,2,"HYDE, scaled to what is known",0.024,1.74,19.035,14.365,55.398,,,
+territories,1,2,same density everywhere,0.024,1.14,20.057,16.229,48.445,,,
+territories,1,3,neighbours,0.079,1.206,20.417,16.641,63.472,78.885,93.333,True
+territories,1,3,"HYDE, scaled to what is known",0.079,1.045,18.649,14.365,60.296,,,
+territories,1,3,same density everywhere,0.079,1.192,20.014,16.229,56.234,,,
+territories,1,4,neighbours,0.062,1.08,16.137,13.682,47.838,79.429,86.667,True
+territories,1,4,"HYDE, scaled to what is known",0.062,1.215,18.525,14.365,61.718,,,
+territories,1,4,same density everywhere,0.062,1.019,18.759,16.229,48.041,,,
+territories,1,5,neighbours,0.127,1.396,17.899,14.015,44.898,77.974,86.667,True
+territories,1,5,"HYDE, scaled to what is known",0.127,1.532,18.713,14.365,53.703,,,
+territories,1,5,same density everywhere,0.127,1.949,19.881,16.229,58.865,,,
+territories,1,6,neighbours,0.073,1.225,21.055,17.007,51.514,76.409,73.333,True
+territories,1,6,"HYDE, scaled to what is known",0.073,1.474,19.019,14.365,53.35,,,
+territories,1,6,same density everywhere,0.073,1.249,20.005,16.229,49.64,,,
+territories,1,7,neighbours,0.09,1.702,22.794,20.169,140.055,79.0,40.0,False
+territories,1,7,"HYDE, scaled to what is known",0.09,1.133,18.456,14.365,58.905,,,
+territories,1,7,same density everywhere,0.09,1.038,18.925,16.229,49.288,,,
+territories,1,8,neighbours,0.016,1.881,18.489,15.526,52.91,65.349,66.667,False
+territories,1,8,"HYDE, scaled to what is known",0.016,1.368,18.996,14.365,70.673,,,
+territories,1,8,same density everywhere,0.016,2.011,19.946,16.229,57.851,,,
+territories,1,9,neighbours,0.073,1.292,21.485,17.37,51.612,75.632,80.0,True
+territories,1,9,"HYDE, scaled to what is known",0.073,1.474,19.019,14.365,53.35,,,
+territories,1,9,same density everywhere,0.073,1.249,20.005,16.229,49.64,,,
+territories,2,0,neighbours,0.171,1.387,19.349,15.454,46.071,67.542,78.571,False
+territories,2,0,"HYDE, scaled to what is known",0.171,1.445,18.537,14.365,53.555,,,
+territories,2,0,same density everywhere,0.171,1.62,19.754,16.229,54.307,,,
+territories,2,1,neighbours,0.143,1.652,16.582,12.588,46.511,72.577,78.571,True
+territories,2,1,"HYDE, scaled to what is known",0.143,1.445,18.385,14.149,51.65,,,
+territories,2,1,same density everywhere,0.143,1.956,19.775,16.229,59.209,,,
+territories,2,2,neighbours,0.161,1.362,14.411,12.338,76.718,81.555,78.571,False
+territories,2,2,"HYDE, scaled to what is known",0.161,1.332,18.142,14.365,70.897,,,
+territories,2,2,same density everywhere,0.161,1.445,17.947,16.116,70.694,,,
+territories,2,3,neighbours,0.088,1.281,15.955,9.56,58.439,86.843,100.0,True
+territories,2,3,"HYDE, scaled to what is known",0.088,1.155,16.608,14.365,51.66,,,
+territories,2,3,same density everywhere,0.088,1.2,18.704,15.863,52.998,,,
+territories,2,4,neighbours,0.117,1.027,17.699,12.856,49.387,84.822,100.0,True
+territories,2,4,"HYDE, scaled to what is known",0.117,1.677,18.67,14.365,55.035,,,
+territories,2,4,same density everywhere,0.117,2.155,19.666,16.229,59.684,,,
+territories,2,5,neighbours,0.134,1.349,21.12,19.051,85.786,82.245,78.571,True
+territories,2,5,"HYDE, scaled to what is known",0.134,1.01,17.412,13.272,54.867,,,
+territories,2,5,same density everywhere,0.134,1.001,18.562,15.887,49.19,,,
+territories,2,6,neighbours,0.201,1.443,19.597,15.421,46.576,67.926,64.286,False
+territories,2,6,"HYDE, scaled to what is known",0.201,1.505,18.699,14.365,53.939,,,
+territories,2,6,same density everywhere,0.201,1.617,19.824,16.229,54.157,,,
+territories,2,7,neighbours,0.172,1.447,20.222,16.9,94.786,80.672,78.571,True
+territories,2,7,"HYDE, scaled to what is known",0.172,1.092,16.002,11.582,57.745,,,
+territories,2,7,same density everywhere,0.172,1.339,18.569,14.77,59.568,,,
+territories,2,8,neighbours,0.171,1.289,18.712,14.906,45.336,75.894,78.571,True
+territories,2,8,"HYDE, scaled to what is known",0.171,1.445,18.537,14.365,53.555,,,
+territories,2,8,same density everywhere,0.171,1.62,19.754,16.229,54.307,,,
+territories,2,9,neighbours,0.076,1.337,20.004,17.16,51.147,82.435,92.857,True
+territories,2,9,"HYDE, scaled to what is known",0.076,1.627,19.035,14.365,54.567,,,
+territories,2,9,same density everywhere,0.076,1.92,20.057,16.229,56.483,,,
+territories,4,0,neighbours,0.207,1.145,12.506,7.013,51.19,86.602,91.667,True
+territories,4,0,"HYDE, scaled to what is known",0.207,1.301,16.015,14.025,50.582,,,
+territories,4,0,same density everywhere,0.207,1.279,16.23,14.102,49.257,,,
+territories,4,1,neighbours,0.203,1.098,19.159,17.199,52.272,81.778,91.667,True
+territories,4,1,"HYDE, scaled to what is known",0.203,1.168,17.111,13.057,51.66,,,
+territories,4,1,same density everywhere,0.203,1.123,18.72,15.887,48.37,,,
+territories,4,2,neighbours,0.338,1.353,15.269,13.793,81.896,79.168,58.333,False
+territories,4,2,"HYDE, scaled to what is known",0.338,1.244,14.016,12.721,70.737,,,
+territories,4,2,same density everywhere,0.338,1.402,18.084,15.863,89.608,,,
+territories,4,3,neighbours,0.311,1.212,10.928,8.096,73.787,78.54,75.0,False
+territories,4,3,"HYDE, scaled to what is known",0.311,1.086,14.352,12.865,55.762,,,
+territories,4,3,same density everywhere,0.311,1.035,15.032,13.318,54.964,,,
+territories,4,4,neighbours,0.174,1.04,14.368,10.52,53.929,84.144,91.667,True
+territories,4,4,"HYDE, scaled to what is known",0.174,1.243,17.647,13.329,65.019,,,
+territories,4,4,same density everywhere,0.174,1.184,15.884,12.142,52.544,,,
+territories,4,5,neighbours,0.311,1.043,12.387,10.765,46.67,74.274,50.0,True
+territories,4,5,"HYDE, scaled to what is known",0.311,1.095,13.434,10.017,59.464,,,
+territories,4,5,same density everywhere,0.311,1.085,16.457,14.36,52.548,,,
+territories,4,6,neighbours,0.18,1.042,16.26,13.53,53.213,70.69,75.0,True
+territories,4,6,"HYDE, scaled to what is known",0.18,1.223,17.628,13.618,55.251,,,
+territories,4,6,same density everywhere,0.18,1.129,18.134,14.711,51.039,,,
+territories,4,7,neighbours,0.151,1.042,16.648,14.234,48.953,75.266,83.333,True
+territories,4,7,"HYDE, scaled to what is known",0.151,1.037,17.835,13.639,59.495,,,
+territories,4,7,same density everywhere,0.151,1.083,19.257,15.51,54.294,,,
+territories,4,8,neighbours,0.324,1.193,15.508,11.517,43.978,74.553,83.333,True
+territories,4,8,"HYDE, scaled to what is known",0.324,1.274,17.595,13.958,56.514,,,
+territories,4,8,same density everywhere,0.324,1.251,17.713,14.711,50.336,,,
+territories,4,9,neighbours,0.298,1.269,15.289,12.274,41.975,79.275,83.333,True
+territories,4,9,"HYDE, scaled to what is known",0.298,1.243,16.657,13.057,49.164,,,
+territories,4,9,same density everywhere,0.298,1.474,18.213,15.887,50.73,,,
+territories,8,0,neighbours,0.378,1.024,8.087,5.154,45.507,83.297,100.0,True
+territories,8,0,"HYDE, scaled to what is known",0.378,1.072,13.089,11.633,49.838,,,
+territories,8,0,same density everywhere,0.378,1.081,14.048,13.76,48.815,,,
+territories,8,1,neighbours,0.489,1.052,7.827,5.599,44.223,81.006,75.0,True
+territories,8,1,"HYDE, scaled to what is known",0.489,1.154,10.756,9.314,47.596,,,
+territories,8,1,same density everywhere,0.489,1.047,9.354,6.826,40.61,,,
+territories,8,2,neighbours,0.435,1.006,8.399,6.072,49.088,82.962,87.5,True
+territories,8,2,"HYDE, scaled to what is known",0.435,1.146,12.856,11.849,50.329,,,
+territories,8,2,same density everywhere,0.435,1.077,13.655,13.76,50.126,,,
+territories,8,3,neighbours,0.577,1.022,6.656,4.078,48.95,83.284,100.0,True
+territories,8,3,"HYDE, scaled to what is known",0.577,1.031,7.063,5.154,54.068,,,
+territories,8,3,same density everywhere,0.577,1.087,9.803,7.341,58.675,,,
+territories,8,4,neighbours,0.455,1.068,9.098,6.594,41.811,80.904,87.5,True
+territories,8,4,"HYDE, scaled to what is known",0.455,1.058,10.457,9.015,52.101,,,
+territories,8,4,same density everywhere,0.455,1.004,11.553,9.759,50.539,,,
+territories,8,5,neighbours,0.64,1.008,6.102,4.107,43.612,77.266,62.5,True
+territories,8,5,"HYDE, scaled to what is known",0.64,1.033,7.426,4.321,51.461,,,
+territories,8,5,same density everywhere,0.64,1.043,6.081,4.437,39.973,,,
+territories,8,6,neighbours,0.46,1.181,9.81,7.74,37.576,74.806,87.5,False
+territories,8,6,"HYDE, scaled to what is known",0.46,1.242,15.255,12.319,53.465,,,
+territories,8,6,same density everywhere,0.46,1.301,16.1,14.711,49.068,,,
+territories,8,7,neighbours,0.55,1.079,9.343,7.622,44.748,77.964,62.5,True
+territories,8,7,"HYDE, scaled to what is known",0.55,1.093,10.675,7.986,66.665,,,
+territories,8,7,same density everywhere,0.55,1.096,11.387,8.206,47.037,,,
+territories,8,8,neighbours,0.489,1.178,9.518,8.717,54.303,78.385,37.5,False
+territories,8,8,"HYDE, scaled to what is known",0.489,1.034,9.577,8.243,49.395,,,
+territories,8,8,same density everywhere,0.489,1.061,10.474,9.016,41.912,,,
+territories,8,9,neighbours,0.428,1.228,10.845,9.552,82.07,80.282,62.5,False
+territories,8,9,"HYDE, scaled to what is known",0.428,1.012,9.703,7.904,53.804,,,
+territories,8,9,same density everywhere,0.428,1.146,13.616,12.302,57.238,,,
+territories,12,0,neighbours,0.814,1.002,2.391,2.288,41.595,76.957,100.0,True
+territories,12,0,"HYDE, scaled to what is known",0.814,1.079,7.734,5.992,75.112,,,
+territories,12,0,same density everywhere,0.814,1.0,3.007,2.127,47.419,,,
+territories,12,1,neighbours,0.788,1.052,3.9,4.118,49.107,77.745,75.0,True
+territories,12,1,"HYDE, scaled to what is known",0.788,1.044,4.397,4.008,48.052,,,
+territories,12,1,same density everywhere,0.788,1.014,2.542,2.623,41.379,,,
+territories,12,2,neighbours,0.719,1.052,4.293,3.456,46.543,84.288,100.0,True
+territories,12,2,"HYDE, scaled to what is known",0.719,1.036,7.169,6.538,50.379,,,
+territories,12,2,same density everywhere,0.719,1.034,4.835,4.517,41.396,,,
+territories,12,3,neighbours,0.698,1.008,3.359,1.787,33.321,89.926,100.0,True
+territories,12,3,"HYDE, scaled to what is known",0.698,1.043,8.365,7.281,51.837,,,
+territories,12,3,same density everywhere,0.698,1.017,6.391,4.517,40.925,,,
+territories,12,4,neighbours,0.823,1.014,2.929,1.255,40.708,80.536,100.0,True
+territories,12,4,"HYDE, scaled to what is known",0.823,1.024,4.951,4.71,50.608,,,
+territories,12,4,same density everywhere,0.823,1.082,6.786,7.276,47.989,,,
+territories,12,5,neighbours,0.676,1.02,4.32,2.456,43.083,80.676,100.0,True
+territories,12,5,"HYDE, scaled to what is known",0.676,1.068,8.25,7.29,52.209,,,
+territories,12,5,same density everywhere,0.676,1.047,6.29,4.859,43.185,,,
+territories,12,6,neighbours,0.667,1.013,4.498,2.182,39.822,84.302,100.0,True
+territories,12,6,"HYDE, scaled to what is known",0.667,1.141,11.185,10.908,51.646,,,
+territories,12,6,same density everywhere,0.667,1.176,11.05,11.792,48.157,,,
+territories,12,7,neighbours,0.753,1.039,3.891,3.217,56.771,75.502,100.0,True
+territories,12,7,"HYDE, scaled to what is known",0.753,1.097,7.887,7.563,72.989,,,
+territories,12,7,same density everywhere,0.753,1.13,9.877,9.829,99.152,,,
+territories,12,8,neighbours,0.751,1.048,5.805,3.903,49.559,79.899,75.0,True
+territories,12,8,"HYDE, scaled to what is known",0.751,1.007,5.972,5.532,56.001,,,
+territories,12,8,same density everywhere,0.751,1.035,7.268,7.276,47.666,,,
+territories,12,9,neighbours,0.689,1.032,5.466,3.009,39.477,81.874,100.0,True
+territories,12,9,"HYDE, scaled to what is known",0.689,1.083,7.113,6.21,42.941,,,
+territories,12,9,same density everywhere,0.689,1.146,9.647,9.135,42.205,,,

@@ -6,13 +6,15 @@ Run: python research/map_1470/make_map.py --out DIR      (DIR holds the files of
 Writes map_1470.csv (one row per area), territories_1470.csv and map_1470.pkl (with the outlines, for the picture).
 """
 import argparse
+import sys
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 import shapely
 
-import fill
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import fill  # noqa: E402
 
 N = 1000
 LOW_COUNTRIES = "AM PO AR TR BG BR ME DA VA FL FS GE BU CU VI HA HO ZE LG HR TH LM HT LU BL NA ST OV UT VE DR GR CA TO".split()
@@ -77,6 +79,7 @@ def main(out):
     for c in ("r1400", "r1500a", "r1500b", "h1400", "h1500a", "h1500b"):
         a[c] = [p[c][q].sum() for q in a.places]
     a["name"] = [p.NAME[q[int(np.argmax(k))]] for q, k in zip(a.places, w)]
+    a["size"] = [fill.size(p.KM2[q]) for q in a.places]
 
     # --- land without a list: learn from the neighbours, the best method in the test of step 2
     d = fill.rural(e.drop(columns="town"), pd.read_pickle(out / "towns.pkl"), p)
@@ -89,6 +92,7 @@ def main(out):
     for c in ("lat", "lon", "sand", "marsh", "wood", "heath", "water", "r1400", "r1500a", "r1500b", "h1400", "h1500a", "h1500b"):
         k[c] = [p[c][q[0]] for q in k.places]
     k["km2"], k["name"], k["home"] = [p.KM2[q[0]] for q in k.places], [p.NAME[q[0]] for q in k.places], "FL"
+    k["size"] = [fill.size(p.KM2[q]) for q in k.places]
     k["list"], k["year"], k["how"], k["town"], k["extra"], k["households"] = "FL1469b", 1469, "estimate", -1, -1, np.nan
     k["total"] = k.group.map(cast.households)
     a = pd.concat([a[a.how != "castellany"], k], ignore_index=True)

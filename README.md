@@ -39,7 +39,9 @@ How many people does a guess put into the wrong region of a country? Lower is be
 All scores: [results/README.md](results/README.md).
 
 ## A first map of our own
-**[The Low Countries around 1470](research/map_1470/README.md)**, 9,956 places, each with a number and an 80 % range. HYDE has the same total (3.2 million) but 17 % of the people in the wrong territory. We hid 16 whole territories to see if gaps can be filled from their neighbours: the total is then off by a factor of 1.28 on average, against 1.46 for HYDE.
+**[The Low Countries around 1470](research/map_1470/README.md)**, 9,956 places, each with a number and an 80 % range. HYDE has nearly the same total (3.2 against 3.1 million) but 17 % of the people in the wrong territory. We hid 16 whole territories to see if gaps can be filled from their neighbours: the total is then off by a factor of 1.26 on average, against 1.46 for HYDE.
+
+**How few counts are enough?** One district total per 50 x 50 km halves HYDE's error. Totals of districts are worth far more than single villages: 25 of them do the work of about 250.
 
 ![Our map, HYDE, and how sure ours is](research/map_1470/map_1470.png)
 
@@ -122,6 +124,7 @@ python -m hidden_census score my_method.py:nearest_year
 ## Not done yet
 - the list of years that were really counted, province by province, for Italy
 - more years before 1700, outside England, China and the Low Countries
+- counts for China by prefecture: its 17 provinces are about ten times wider than our rule of thumb allows
 - an estimate of how uncertain the counts themselves are
 - sealed countries for the final test
 - a licence for the code
