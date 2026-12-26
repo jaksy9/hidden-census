@@ -279,3 +279,84 @@ France,Haute-Vienne,Nouvelle-Aquitaine,45.9,1.23,5510
 France,Vosges,Grand Est,48.2,6.4,5990
 France,Yonne,Bourgogne-Franche-Comté,47.84,3.55,7490
 France,Meurthe,Grand Est,48.79,6.16,5220
+Italy,Aquila,Abruzzo & Molise,42.18,13.51,6451
+Italy,Campobasso,Abruzzo & Molise,41.69,14.59,4404
+Italy,Chieti,Abruzzo & Molise,42.11,14.34,2979
+Italy,Teramo,Abruzzo & Molise,42.57,13.8,2744
+Italy,Bari,Apulia,40.98,16.64,5366
+Italy,Foggia,Apulia,41.54,15.58,6996
+Italy,Lecce,Apulia,40.4,17.72,6942
+Italy,Potenza,Basilicata,40.5,16.08,10073
+Italy,Catanzaro,Calabria,38.93,16.57,5302
+Italy,Cosenza,Calabria,39.56,16.32,6710
+Italy,Reggio Calabria,Calabria,38.24,16.03,3210
+Italy,Avellino,Campania,40.99,15.1,3049
+Italy,Benevento,Campania,41.25,14.75,2127
+Italy,Caserta,Campania,41.33,13.96,5292
+Italy,Napoli,Campania,40.82,14.3,919
+Italy,Salerno,Campania,40.44,15.23,4954
+Italy,Bologna,Emilia,44.43,11.34,3789
+Italy,Ferrara,Emilia,44.79,11.85,2651
+Italy,Forli,Emilia,44.06,12.27,1899
+Italy,Modena,Emilia,44.53,10.88,2616
+Italy,Parma,Emilia,44.67,10.07,3258
+Italy,Piacenza,Emilia,44.87,9.66,2466
+Italy,Ravenna,Emilia,44.37,12.0,1859
+Italy,Reggio Emilia,Emilia,44.61,10.55,2291
+Italy,Roma,Lazio,41.98,12.55,12101
+Italy,Genova,Liguria,44.34,8.93,4111
+Italy,Porto Maurizio,Liguria,43.95,7.81,1155
+Italy,Bergamo,Lombardy,45.8,9.78,2783
+Italy,Brescia,Lombardy,45.7,10.31,4735
+Italy,Como,Lombardy,45.91,9.11,2840
+Italy,Cremona,Lombardy,45.22,10.0,1770
+Italy,Mantova,Lombardy,45.12,10.76,2341
+Italy,Milano,Lombardy,45.45,9.21,3178
+Italy,Pavia,Lombardy,45.06,9.07,3382
+Italy,Sondrio,Lombardy,46.3,9.91,3196
+Italy,Ancona,Marche,43.5,13.16,1963
+Italy,Ascoli,Marche,42.98,13.56,2091
+Italy,Macerata,Marche,43.19,13.24,2779
+Italy,Pesaro,Marche,43.72,12.63,2897
+Italy,Alessandria,Piedmont,44.84,8.52,5069
+Italy,Cuneo,Piedmont,44.48,7.59,6895
+Italy,Novara,Piedmont,45.73,8.31,6596
+Italy,Torino,Piedmont,45.33,7.42,10088
+Italy,Cagliari,Sardinia,39.64,8.99,13417
+Italy,Sassari,Sardinia,40.64,9.08,10683
+Italy,Caltanissetta,Sicily,37.39,14.16,3338
+Italy,Catania,Sicily,37.56,14.75,4949
+Italy,Girgenti,Sicily,37.43,13.51,3053
+Italy,Messina,Sicily,38.04,14.94,3266
+Italy,Palermo,Sicily,37.87,13.59,4970
+Italy,Siracusa,Sicily,37.0,14.88,3748
+Italy,Trapani,Sicily,37.81,12.71,2508
+Italy,Arezzo,Tuscany,43.53,11.86,3306
+Italy,Firenze,Tuscany,43.87,11.31,5844
+Italy,Grosseto,Tuscany,42.79,11.25,4503
+Italy,Livorno,Tuscany,42.98,10.3,350
+Italy,Lucca,Tuscany,43.93,10.52,1443
+Italy,Massa Carrara,Tuscany,44.22,10.11,1771
+Italy,Pisa,Tuscany,43.41,10.63,3053
+Italy,Siena,Tuscany,43.19,11.46,3821
+Italy,Perugia,Umbria,42.87,12.54,9799
+Italy,Belluno,Veneto & Friuli,46.29,12.18,3304
+Italy,Padova,Veneto & Friuli,45.35,11.81,2144
+Italy,Rovigo,Veneto & Friuli,45.01,11.93,1819
+Italy,Treviso,Veneto & Friuli,45.79,12.22,2480
+Italy,Udine,Veneto & Friuli,46.18,12.97,6658
+Italy,Venezia,Veneto & Friuli,45.51,12.46,2473
+Italy,Verona,Veneto & Friuli,45.42,11.04,3071
+Italy,Vicenza,Veneto & Friuli,45.67,11.49,2711
+Spain,Andalusia,Andalusia,37.5,-4.7,87599
+Spain,Aragon,Aragon,41.5,-0.7,47720
+Spain,Asturias,Asturias,43.3,-6.0,10604
+Spain,Balearic Islands,Balearic Islands,39.6,3.0,4992
+Spain,Basque Country & Navarre,Basque Country & Navarre,42.8,-2.0,17625
+Spain,Catalonia,Catalonia,41.8,1.5,32108
+Spain,Extremadura,Extremadura,39.2,-6.2,41635
+Spain,Galicia,Galicia,42.8,-7.9,29575
+Spain,Murcia,Murcia,38.0,-1.5,11314
+Spain,New Castile,New Castile,39.6,-3.0,87489
+Spain,Old Castile & Leon,Old Castile & Leon,42.0,-4.5,104590
+Spain,Valencia,Valencia,39.4,-0.6,23255

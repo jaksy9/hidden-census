@@ -1,0 +1,43 @@
+table,province,region,people_1787,people_1797,printed_difference
+1,Madrid (city),New Castile,147543,167607,20064
+2,Alava,Basque Country & Navarre,70710,67523,-3187
+3,Aragon,Aragon,614070,657376,43306
+4,Asturias,Asturias,345833,364238,18405
+5,Avila,Old Castile & Leon,113762,118061,4299
+6,Burgos,Old Castile & Leon,460395,470588,10193
+7,Catalonia,Catalonia,801602,858818,57216
+8,Cordoba,Andalusia,231139,252028,20889
+9,Cuenca,New Castile,263927,294290,30363
+10,Extremadura,Extremadura,412041,428493,16452
+11,Galicia,Galicia,1340192,1142630,-197562
+12,Granada,Andalusia,652990,692924,39934
+13,Guadalajara,New Castile,112750,121115,8365
+14,Guipuzcoa,Basque Country & Navarre,119128,104491,-14637
+15,Jaen,Andalusia,173475,206807,33332
+16,Leon,Old Castile & Leon,248168,239812,-8356
+17,Madrid (without the city),New Castile,58273,60913,2640
+18,La Mancha,New Castile,204436,205548,1112
+19,Murcia,Murcia,332474,383226,50752
+20,Navarre,Basque Country & Navarre,224549,221728,-2821
+21,New settlements of Sierra Morena and Andalusia,Andalusia,7868,6196,-1672
+22,Palencia,Old Castile & Leon,111143,118064,6921
+23,Salamanca,Old Castile & Leon,206107,209988,3881
+24,Segovia,Old Castile & Leon,165805,164007,-1798
+25,Seville,Andalusia,738153,746221,8068
+26,Aranjuez,New Castile,2593,4226,1633
+27,El Pardo,New Castile,568,581,13
+28,San Lorenzo,New Castile,1998,2372,374
+29,"San Ildefonso, Valsain and Riofrio",Old Castile & Leon,4287,3856,-431
+30,Soria,Old Castile & Leon,169403,198107,28704
+31,Toledo,New Castile,327583,370641,43058
+32,Toro,Old Castile & Leon,91532,97370,5838
+33,Valencia,Valencia,771881,825059,53178
+34,Valladolid,Old Castile & Leon,192661,187390,-5271
+35,Biscay,Basque Country & Navarre,114863,111436,-3427
+36,Zamora,Old Castile & Leon,73890,71401,-2489
+37,Majorca,Balearic Islands,134787,140699,5912
+38,Menorca,Balearic Islands,27728,30990,3262
+39,Ibiza and Formentera,Balearic Islands,13637,15290,1653
+40,Canary Islands,,167243,173865,6622
+41,Ceuta,,7076,3002,-4074
+42,"Melilla, Alhucemas and Penon",,2094,2244,150

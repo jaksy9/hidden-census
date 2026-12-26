@@ -17,7 +17,9 @@ How many people does a guess put into the wrong region of a country? Lower is be
 | England | 1290, 1377, 1600, 1761 | 5.3 % | 11.3 % |
 | China | 1580, 1770 | 6.4 % | 20.0 % |
 | Japan | 1750 to 1840, six years | 1.1 % | 7.1 % |
+| Spain | 1752, 1787 | 2.5 % | 5.7 % |
 | Sweden | 1772 to 1830, four years | 2.3 % | 7.1 % |
+| Italy, after 1800 | 1821, 1841 | 1.4 % | 11.5 % |
 | France, after 1800 | 1821, 1831 | 0.5 % | 0.4 % |
 
 - The **simple rule** is steady growth between two known counts, plus a list of known disasters. It sees the counts of other years of the same country.
@@ -25,6 +27,7 @@ How many people does a guess put into the wrong region of a country? Lower is be
 - **France is the interesting row.** There HYDE is as good as the counts, and its French shares do move from decade to decade after 1800. In China, where the shares stand still until 1950, HYDE is far off.
 - In 78 of 113 countries, HYDE keeps every province at the same share of its country from 1000 to 1900: [baselines/hyde35_province_shares.csv](baselines/hyde35_province_shares.csv).
 - For Ireland (not in the table) and Sweden, HYDE also differs from good modern counts, by about 12 % and 5 %. So part of its error there has other reasons, such as borders.
+- For Spain, HYDE was summed over today's regions, which are close to the old kingdoms but not the same. For Italy it was summed over the provinces of 1911, as in the table of counts.
 
 All scores: [results/README.md](results/README.md).
 
@@ -77,8 +80,16 @@ python -m hidden_census score my_method.py:nearest_year
 | Sweden | 21 counties | 1749 to 1860 | yes | CC BY-NC-SA 4.0, **not for commercial use** |
 | Ireland | 31 counties | 1821 to 1871 | yes | to be confirmed |
 | France | 86 departments | 1801 to 1836 | yes | Licence Ouverte 2.0 |
+| Spain | 12 regions | 1705, 1752, 1787, 1797 | 1787 and 1797 | none stated for 1705 and 1752 |
+| Italy | 69 provinces | 1774 to 1861 | no, by hand | none stated |
 
-Sources and how each table was checked: [data/datasets.csv](data/datasets.csv). How well AI helpers copy such tables: [docs/number-check.md](docs/number-check.md).
+**Italy needs one step by hand.** Its paper sits on a site that checks for human visitors. `fetch` says where to download the PDF and where to put it. Without it, Italy is skipped.
+
+| Read more | |
+|---|---|
+| [data/datasets.csv](data/datasets.csv) | the source of each table and how it was checked |
+| [docs/sources.md](docs/sources.md) | everything we read for this project, 476 links; as a table in [docs/sources.csv](docs/sources.csv) |
+| [docs/number-check.md](docs/number-check.md) | how well AI helpers copy old tables: 827 of 839 numbers right |
 
 **The counts are not the truth.** Before 1800 most of them are estimates by historians. A perfect method would still seem to miss by several percent.
 
@@ -93,7 +104,7 @@ Sources and how each table was checked: [data/datasets.csv](data/datasets.csv). 
 | `research/` | notes with sources, and the experiments of 25 and 26 December 2026 |
 
 ## Not done yet
-- Italy 1774 to 1841 and Spain 1705 to 1797 are collected, but not checked against the printed tables
+- the list of years that were really counted, province by province, for Italy
 - years before 1700 outside England and China
 - an estimate of how uncertain the counts themselves are
 - sealed countries for the final test

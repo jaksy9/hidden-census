@@ -36,3 +36,7 @@ Japan,1828,27129175,0,sum of the printed totals of the eight circuits
 Japan,1834,26996048,0,sum of the printed totals of the eight circuits
 Japan,1840,25854066,0,sum of the printed totals of the eight circuits
 Japan,1846,26836738,0,sum of the printed totals of the eight circuits
+Spain,1705,7423000,0,sum of the three printed totals
+Spain,1752,9201000,0,sum of the three printed totals
+Spain,1787,10091737,7793,printed total 10268150 minus 176413 outside the test; the printed parts are 7793 short of it
+Spain,1797,10362110,0,printed total 10541221 minus 179111 outside the test

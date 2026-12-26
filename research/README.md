@@ -1,6 +1,6 @@
 # Research of 25 and 26 December 2026
 
-- `notes/`: what the literature says, with links. Each source is marked with how far it was read.
+- `notes/`: what the literature says, with links. Each source is marked with how far it was read. All links in one list: [docs/sources.md](../docs/sources.md).
 - `experiments/`: the code of the night and its score tables. It is a record, not a finished program: the paths (`work/...`) and some input files are not in this repo. The methods that proved useful are in `hidden_census/`.
 
 | Question | Code | Scores in `results/` |

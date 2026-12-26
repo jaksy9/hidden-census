@@ -5,7 +5,9 @@ You only need this to rebuild the file. It wants two folders:
             1000AD_pop.zip 1300AD_pop.zip 1400AD_pop.zip 1600AD_pop.zip 1700AD_pop.zip 1800AD_pop.zip 2020AD_pop.zip,
             general_files.zip and subpop_4apr2025 (.csv or .txt)
   --shapes  ne_10m_admin_0_countries and ne_10m_admin_1_states_provinces (Natural Earth),
-            uk-ceremonial-counties.geojson and ireland-counties.geojson
+            uk-ceremonial-counties.geojson and ireland-counties.geojson, and Province_1911 (Istat, borders of 1911,
+            https://www.istat.it/notizia/confini-statistico-amministrativi-analisi-storica/)
+Run `python -m hidden_census fetch` first. This tool also needs shapely, pyshp and pyproj.
 
 HYDE has one map per century before 1700, so the nearest map year is used.
 For years without a downloaded map, HYDE's own province totals of that year are spread like the nearest map.
@@ -140,6 +142,30 @@ SWEDEN = {"stockholm": "Stockholm", "uppsala": "Uppsala", "sodermanland": "Söde
           "jamtland": "Middle North", "vasterbotten": "Far North", "norrbotten": "Far North"}
 
 
+SPAIN = {"Galicia": "Galicia", "Asturias": "Asturias", "Castilla y León": "Old Castile & Leon", "Cantabria": "Old Castile & Leon",
+         "La Rioja": "Old Castile & Leon", "País Vasco": "Basque Country & Navarre", "Foral de Navarra": "Basque Country & Navarre",
+         "Aragón": "Aragon", "Cataluña": "Catalonia", "Valenciana": "Valencia", "Murcia": "Murcia", "Andalucía": "Andalusia",
+         "Castilla-La Mancha": "New Castile", "Madrid": "New Castile", "Extremadura": "Extremadura", "Islas Baleares": "Balearic Islands"}
+ITALY = {"Aquila degli Abruzzi": "Aquila", "Ascoli Piceno": "Ascoli", "Bari delle Puglie": "Bari", "Forlì": "Forli",
+         "Massa e Carrara": "Massa Carrara", "Pesaro e Urbino": "Pesaro", "Reggio di Calabria": "Reggio Calabria",
+         "Reggio nell'Emilia": "Reggio Emilia"}  # name on the map: name in the table
+
+
+def spain():
+    """Today's autonomous communities. They are close to the old kingdoms, but not the same."""
+    p = {norm(k): v for k, v in SPAIN.items()}
+    return [(p.get(norm(r["region"])), shape(ADM1, i)) for i, r in enumerate(ADM1.iterRecords()) if r["admin"] == "Spain"]
+
+
+def italy():
+    import pyproj
+    from shapely.ops import transform
+
+    f = shapefile.Reader(str(O.shapes / "Province_1911.shp"), encoding="utf-8")
+    to = pyproj.Transformer.from_crs(32632, 4326, always_xy=True).transform
+    return [(ITALY.get(r["DEN_PROV"], r["DEN_PROV"]), transform(to, shape(f, i))) for i, r in enumerate(f.iterRecords())]
+
+
 def france() -> dict[str, str]:
     """Today's departments, put into the region that held their land before 1836. Savoy and Nice were not French."""
     u = data.units("France").region
@@ -168,18 +194,23 @@ def main() -> None:
         "China 1776-1851": points(modern("China", qing), {"China"}, china_box),
         "Japan": points(modern("Japan", JAPAN), {"Japan"}, (30, 42, 128, 143)),
         "France": points(modern("France", france()), {"France"}, (41.2, 51.2, -5.2, 9.7)),
+        "Italy": points(italy(), {"Italy"}, (35.2, 47.3, 6.4, 18.8)),
+        "Spain": points(spain(), {"Spain"}, (35.8, 44, -9.5, 4.6)),
         "Sweden": points(modern("Sweden", SWEDEN), {"Sweden"}, (55.2, 69.2, 10.8, 24.3)),
         "Ireland": points([(county(f["properties"]), sg.shape(f["geometry"]).buffer(0)) for f in ie]
                           + [(None, sg.shape(f["geometry"]).buffer(0)) for f in uk if f["properties"]["county"] in near_ireland],
                           {"Ireland", "United Kingdom"}, (51.3, 55.6, -10.8, -5.3)),
     }
     rows, years = [], [y for y in PROV.columns if y >= 1000]
-    for r in pd.read_csv(data.DATA / "tasks.csv").itertuples():
-        y = min(years, key=lambda x: abs(x - r.hidden))
-        cell, region, n = maps[r.country]
-        s = pd.Series(grid(y).ravel()[cell] / n[cell]).groupby(region).sum()
-        assert set(s.index) == set(data.units(r.country).region), (r.country, set(s.index) ^ set(data.units(r.country).region))
-        rows += [(r.country, r.hidden, y, "map" if y in MAPS else "province totals", k, round(v)) for k, v in s.items()]
+    for c in data.cases():
+        y = min(years, key=lambda x: abs(x - c.hidden))
+        cell, name, n = maps[c.country]
+        s = pd.Series(grid(y).ravel()[cell] / n[cell]).groupby(name).sum()
+        units = data.units(c.country).region.reindex(c.truth.index)
+        if set(units.index) <= set(s.index):  # this map knows the single units: leave out those the test leaves out
+            s = s.reindex(units.index).groupby(units).sum()
+        assert set(s.index) == set(units), (c.country, set(s.index) ^ set(units))
+        rows += [(c.country, c.hidden, y, "map" if y in MAPS else "province totals", k, round(v)) for k, v in s.items()]
     d = pd.DataFrame(rows, columns=["country", "hidden", "hyde_year", "from", "region", "people"])
     d.to_csv(data.ROOT / "baselines" / "hyde35_regions.csv", index=False)
     print(d.groupby(["country", "hidden", "hyde_year", "from"]).people.agg(["size", "sum"]).to_string())

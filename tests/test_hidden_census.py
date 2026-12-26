@@ -61,9 +61,15 @@ def test_tables_add_up():
 
 def test_hyde_covers_every_hidden_year():
     h = pd.read_csv(data.ROOT / "baselines" / "hyde35_regions.csv")
-    for r in pd.read_csv(data.DATA / "tasks.csv").itertuples():
-        q = h[(h.country == r.country) & (h.hidden == r.hidden)]
-        assert set(q.region) == set(data.units(r.country).region)
+    for c in data.cases():
+        q = h[(h.country == c.country) & (h.hidden == c.hidden)]
+        assert set(q.region) == set(data.units(c.country).region.reindex(c.truth.index)), (c.country, c.hidden)
+
+
+def test_spanish_census_fits_itself():
+    d = pd.read_csv(data.DATA / "spain_census_1787_1797.csv")
+    assert (d.people_1797 - d.people_1787 == d.printed_difference).all()
+    assert d.people_1797.sum() == 10541221
 
 
 def test_names():

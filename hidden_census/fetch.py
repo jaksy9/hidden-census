@@ -20,13 +20,25 @@ URL = {
     "broadberry_guan": "https://ora.ox.ac.uk/objects/uuid:e476fa36-62c7-4e27-b3df-b47073a5e26c/files/rk3569662j",
     "ni": "https://pure.rug.nl/ws/files/135977939/Complete_thesis.pdf",
     "insee": "https://www.insee.fr/fr/statistiques/fichier/2591293/TERR_T86.dbf",
+    "perez_garcia": "https://ifc.dpz.es/recursos/publicaciones/23/68/01seccion1.pdf",
 }
+
+# Sites that check for human visitors: open the page yourself and save the file under this name in data/local/cache/
+BY_HAND = {
+    "mariella": "https://www.researchgate.net/publication/345670919_A_Reconstruction_of_the_Italian_Provincial_Population",
+}
+
+
+class ByHand(Exception):
+    """The file has to be downloaded by a person."""
 
 
 def download(key: str) -> bytes:
     """One polite request. The file is kept, so a second run does not ask again."""
     f = data.LOCAL / "cache" / key
     if not f.exists():
+        if key in BY_HAND:
+            raise ByHand(f"please download the PDF from {BY_HAND[key]} and save it as {f}")
         f.parent.mkdir(parents=True, exist_ok=True)
         q = urllib.request.Request(URL[key], headers={"User-Agent": "hidden-census (research, one download per file)"})
         with urllib.request.urlopen(q, timeout=120) as r:
@@ -127,12 +139,50 @@ def france() -> pd.DataFrame:
     return _long(rows)
 
 
-READ = {"England": england, "China": china, "China 1776-1851": china_qing, "France": france}
+def italy() -> pd.DataFrame:
+    """1774 to 1861, 69 provinces in the borders of 1911: Mariella, Postigliola and Rota 2020, table A1.
+
+    The table is partly calculated: numbers between two counts lie on a line (see their table 1).
+    """
+    years = (1774, 1782, 1791, 1801, 1821, 1831, 1841, 1851, 1861)
+    full = {"Calabria": "Reggio Calabria", "Carrara": "Massa Carrara", "Maurizio": "Porto Maurizio"}  # names on two lines
+    rows = []
+    for line in pdf_lines("mariella", [21, 22, 23]):
+        m = re.match(r"([A-Z][^\d]+?) ((?:[\d,.]{5,}\s*){7,9})$", line)
+        if m:
+            x = m[2].split()  # empty cells are always at the left
+            rows += [(full.get(m[1], m[1]), y, round(float(v.replace(",", "")))) for y, v in zip(years[-len(x):], x)]
+    return _long(rows)
+
+
+def spain() -> pd.DataFrame:
+    """1705 and 1752: Perez Garcia, tables 1B, 3B and 5B (estimates from baptisms).
+    1787 and 1797: the census printed in 1801, copied by eye from the scan of the INE; it is in this repo."""
+    region = {"Galicia": "Galicia", "Asturias": "Asturias", "Cantabria": "Old Castile & Leon", "(sin Álava)": "Basque Country & Navarre",
+              "Cataluña": "Catalonia", "Valencia": "Valencia", "Andalucía Oriental": "Andalusia", "Murcia": "Murcia",
+              "Baleares": "Balearic Islands", "Castilla-León": "Old Castile & Leon", "Castilla-La Mancha": "New Castile",
+              "Extremadura": "Extremadura", "Andalucía Occiden.": "Andalusia", "Álava/Navarra": "Basque Country & Navarre", "Aragón": "Aragon"}
+    rows = []
+    for line in pdf_lines("perez_garcia", [11, 16, 20]):
+        m = re.match(r"(\D+?) (\d{1,3}(?:\.\d{3})+)\** (\d{1,3}(?:\.\d{3})+)\** \+", line)
+        if m and m[1] in region:
+            rows += [(region[m[1]], y, int(v.replace(".", ""))) for y, v in ((1705, m[2]), (1752, m[3]))]
+    c = pd.read_csv(data.DATA / "spain_census_1787_1797.csv").dropna(subset="region")
+    for y in (1787, 1797):
+        rows += list(zip(c.region, [y] * len(c), c[f"people_{y}"]))
+    return _long(rows).groupby(["unit", "year"], as_index=False).people.sum()
+
+
+READ = {"England": england, "China": china, "China 1776-1851": china_qing, "France": france, "Italy": italy, "Spain": spain}
 
 
 def main(countries: list[str]) -> int:
     for c in countries or [c for c, r in data.datasets().iterrows() if r.in_repo == "no"]:
-        d = READ[c]()
+        try:
+            d = READ[c]()
+        except ByHand as e:
+            print(f"{c}: {e}")
+            continue
         data.path(c).parent.mkdir(parents=True, exist_ok=True)
         d.to_csv(data.path(c), index=False)
         print(f"{c}: {d.unit.nunique()} units, years {sorted(d.year.unique().tolist())} -> {data.path(c)}")

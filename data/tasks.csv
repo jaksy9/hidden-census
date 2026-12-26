@@ -11,6 +11,8 @@ Japan,1792,1721 1846,,main
 Japan,1804,1721 1846,,main
 Japan,1828,1721 1846,,main
 Japan,1840,1721 1846,,main
+Spain,1752,1705 1787 1797,,main
+Spain,1787,1705 1752 1797,Galicia,main
 Sweden,1772,1749 1860,,main
 Sweden,1795,1749 1860,,main
 Sweden,1810,1749 1860,,main
@@ -22,3 +24,5 @@ Ireland,1831,1821 1871,,after 1800
 Ireland,1841,1821 1871,,after 1800
 Ireland,1851,1821 1871,,after 1800
 Ireland,1861,1821 1871,,after 1800
+Italy,1821,1774 1861,,after 1800
+Italy,1841,1774 1861,,after 1800
