@@ -74,3 +74,28 @@ Catalonia | 300 | Barcelona,Gerona,Lérida,Tarragona
 Valencia | 255 | Valencia,Castellón,Alicante
 Majorca | 50 | Baleares"""
 CH={'ZH':'Zürich','LU':'Lucerne','UR':'Uri','SZ':'Schwyz','OW':'Obwalden','NW':'Nidwalden','GL':'Glarus','ZG':'Zug','FR':'Fribourg','SO':'Solothurn','SH':'Schaffhausen','SG':'Sankt Gallen','GR':'Graubünden','AG':'Aargau','TG':'Thurgau','TI':'Ticino','VD':'Vaud','VS':'Valais','NE':'Neuchâtel','GE':'Genève','BE (1)':'Bern','JU':'Jura','BS':'Basel-Stadt','BL':'Basel-Landschaft','AR':'Appenzell Ausserrhoden','AI':'Appenzell Innerrhoden'}
+# Norway: Aschehoug 1890, p. 14, country districts by county in 1665 and 1769 (printed parts add up to 410 000 and 658 871); towns of 1769 from the census page (64 747); the 30 000 townspeople of 1665 are shared out like those of 1769 without the mining town Kongsberg
+NO_AMT='''Akershus | 22360 47684 7496 | Akershus
+Smaalenene | 21300 36712 6405 | Østfold
+Hedemarken | 19760 48389 0 | Hedmark
+Kristians | 26120 56258 0 | Oppland
+Buskerud | 17820 43870 4442+8086 | Buskerud
+Jarlsberg and Larvik | 16980 27001 4393 | Vestfold
+Bratsberg | 15790 34869 3195 | Telemark
+Nedenes | 19610 27998 2471 | Aust-Agder
+Lister and Mandal | 26970 30409 3034 | Vest-Agder
+Stavanger | 25050 33500 2154 | Rogaland
+Søndre Bergenhus | 34780 50532 13735 | Hordaland
+Nordre Bergenhus | 33860 44082 0 | Sogn og Fjordane
+Romsdal | 36120 47473 1858 | Møre og Romsdal
+Søndre Trondhjem | 29680 39648 7478 | Sør-Trøndelag
+Nordre Trondhjem | 25050 30872 0 | Nord-Trøndelag
+Nordland | 29530 40975 0 | Nordland
+Tromsø | 6220 12615 0 | Troms
+Finmarken | 3000 5984 0 | Finnmark'''
+# Wales: census of 1801 by county, as printed in the census of 1861 (table V); Wales as a whole in 1290, 1600 and 1761 after the estimates for 1292, 1536, 1620 and 1770
+WALES01={'Anglesey':(33806,{'Anglesey':1}),'Brecon':(32325,{'Powys':.35}),'Cardigan':(42956,{'Ceredigion':1}),'Carmarthen':(67317,{'Carmarthenshire':1}),'Caernarvon':(41521,{'Gwynedd':.5,'Conwy':.55}),'Denbigh':(60299,{'Denbighshire':.65,'Conwy':.45,'Wrexham':.85}),'Flint':(39469,{'Flintshire':1,'Denbighshire':.25,'Wrexham':.15}),'Glamorgan':(70879,{'Swansea':1,'Neath Port Talbot':1,'Bridgend':1,'Vale of Glamorgan':1,'Cardiff':1,'Rhondda, Cynon, Taff':1,'Merthyr Tydfil':1,'Caerphilly':.5}),'Merioneth':(29506,{'Gwynedd':.5,'Denbighshire':.1}),'Montgomery':(48184,{'Powys':.42}),'Pembroke':(56280,{'Pembrokeshire':1}),'Radnor':(19135,{'Powys':.23}),'Monmouth':(45568,{'Monmouthshire':1,'Newport':1,'Torfaen':1,'Blaenau Gwent':1,'Caerphilly':.5})}
+WALES_ALL={1290:300e3,1600:338e3,1761:480e3}
+# Finland: population by province in 1850 (Statistical Yearbook of Finland 1972, table 12, thousands); the south-east that was Russian from 1743 ("Old Finland") in 1755 and 1802
+FI1850={'Uusimaa':(160.3,{'Uusimaa':1,'Kymenlaakso':.3}),'Turku and Pori':(276.3,{'Finland Proper':1,'Satakunta':1,'Pirkanmaa':.45}),'Åland':(15.8,{'ALD':1}),'Häme':(152.5,{'Tavastia Proper':1,'Päijät-Häme':.6,'Pirkanmaa':.55,'Central Finland':.1}),'Viipuri':(273.0,{'South Karelia':1,'Kymenlaakso':.6}),'Mikkeli':(148.0,{'Southern Savonia':1,'Päijät-Häme':.4,'Kymenlaakso':.1}),'Kuopio':(196.2,{'Northern Savonia':1,'North Karelia':1,'Central Finland':.15}),'Vaasa':(257.8,{'Ostrobothnia':1,'Southern Ostrobothnia':1,'Central Ostrobothnia':1,'Central Finland':.75}),'Oulu':(130.0,{'Northern Ostrobothnia':1,'Kainuu':1}),'Lapland':(27.0,{'Lapland':1})}
+FI_OLD={1755:(116000,455000),1802:(195000,856000)}; FI_OLDP={'South Karelia':1,'Kymenlaakso':.6,'Southern Savonia':.25}

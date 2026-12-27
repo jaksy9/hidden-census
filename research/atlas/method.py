@@ -30,6 +30,8 @@ class Country:
         s.P={}
         if k is None: s.P[ref]=s.start; return
         order=[a for a in s.anch if a[0]<=s.anch[k][0]][::-1]; p=s.start
+        fine=[a for a in s.anch if s.anch[k][0]<a[0]<=ref+60 and len(a[2])>len(s.anch[k][2])]   # a finer count soon after 1800 gives the pattern inside the few big units of the first one
+        if fine: p=s.rake(min(fine,key=lambda a:a[0]),p)
         for a in order: p=s.rake(a,p); s.P[a[0]]=p
         p=s.P[s.anch[k][0]]
         for a in s.anch:

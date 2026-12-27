@@ -22,20 +22,31 @@ L=pd.read_csv('/home/claude/hidden-census/research/map_1470/map_1470.csv'); la=[
 be=C.iso.isin(['BEL','LUX','NLD']); d,i=cKDTree(C.loc[be,['lat','lon']].values).query(L[[la[0],lo[0]]].values); L=L[d<.08].assign(base=C.base[be].values[i[d<.08]]); v=L.groupby('base')[pc].sum(); v=v[v.index.str[:3]!='NLD']; print('1470 by province of today:',v.round(-2).to_dict())
 co=[(('Belgium',1470,'1470',k,x)) for k,x in v.items()]; pa=[('Belgium','1470',k,k,1.) for k in v.index]
 CO=pd.concat([M.CO[M.CO.scheme!='abs'],pd.DataFrame(co,columns='country year scheme unit value'.split())]); PA=pd.concat([M.PA[M.PA.scheme!='abs'],pd.DataFrame(pa,columns='country scheme unit base weight'.split())])
-for name,g_,pick,vals in (('Czechoslovakia','Czech lands and Slovakia',lambda x:x[:3]=='SVK',{1495:413500,1787:1974483}),('Romania','Romania',lambda x:x in set(M.PA[(M.PA.country=='Romania')].base),{1495:454000,1787:1440986}),('Germany','Germany',lambda x:x=='DEU:Schleswig-Holstein',{1283:420/618.1*.0400*16.7e6,1353:230/618.1*.0400*16.7e6})):
-    bs=sorted(C[C.group==g_].base.unique()); w=dict(M.PA[M.PA.country==name][['base','weight']].values) if name=='Romania' else {x:1. for x in bs if pick(x)}
-    for y,v0 in vals.items():
-        t=T[T.group==g_].set_index('year').people; tot=float(np.exp(np.interp(y,t.index,np.log(t)))); CO=pd.concat([CO,pd.DataFrame([(name,y,'part','known part',v0),(name,y,'part','rest',tot-v0)],columns=CO.columns)])
-    PA=pd.concat([PA,pd.DataFrame([(name,'part','known part',x,w[x]) for x in bs if x in w]+[(name,'part','rest',x,1-w.get(x,0)) for x in bs if w.get(x,0)<1],columns=PA.columns)])
+def addpart(name,g_,y,units,by='part'):
+    "units with a known number of people, and the rest of the country = total minus what is known"
+    global CO,PA
+    bs=sorted(C[C.group==g_].base.unique()); t=T[T.group==g_].set_index('year').people; tot=float(np.exp(np.interp(y,t.index,np.log(t)))); s={x:0. for x in bs}; sc=f'{by} {y}'; c,p=[],[]
+    for u,(v,q) in units.items():
+        c.append((name,y,sc,u,v)); p+=[(name,sc,u,b,w) for b,w in q if b in s]
+        for b,w in q: 
+            if b in s: s[b]+=w
+    known=sum(v for v,_ in units.values()); c.append((name,y,sc,'rest',tot-known)); p+=[(name,sc,'rest',b,1-w) for b,w in s.items() if w<.98]; print(name,y,'known',round(known),'rest',round(tot-known))
+    CO=pd.concat([CO,pd.DataFrame(c,columns=CO.columns)]); PA=pd.concat([PA,pd.DataFrame(p,columns=PA.columns)])
+CP={(n,y):d for n,y,d in pickle.load(open(B+'central_parts.pkl','rb'))}; tr=[(b,w) for b,w in M.PA[M.PA.country=='Romania'][['base','weight']].drop_duplicates().values]
+addpart('Czechoslovakia','Czech lands and Slovakia',1495,CP['Czechoslovakia',1495]); addpart('Romania','Romania',1495,CP['Romania',1495])
+addpart('Romania','Romania',1800,{**{u:(v*np.exp(-.03),q) for u,(v,q) in CP['Romania',1805].items()},'Transylvania':(1440986*np.exp(.006*13),tr)})   # counts of 1805 and 1787 moved to 1800
+addpart('Balkans','Balkans',1495,CP['Balkans',1495]); addpart('Balkans','Balkans',1805,CP['Balkans',1805]); addpart('Russia','Russia, Ukraine, Belarus, Baltic',1495,CP['Russia',1495]); addpart('Russia','Russia, Ukraine, Belarus, Baltic',1805,CP['Russia',1805])
+for y,v0 in {1283:420/618.1*.0400*16.7e6,1353:230/618.1*.0400*16.7e6}.items(): addpart('Germany','Germany',y,{'Schleswig-Holstein':(v0,[('DEU:Schleswig-Holstein',1.)])})
 # Balkans, Russia and others: the places of the old units must lie inside the group
-M.CO,M.PA=CO,PA; NAME={'Scotland':'Scotland','Poland':'Poland','Germany':'Germany','Norway':'Norway','Denmark':'Denmark','Switzerland':'Switzerland','France':'France','Spain':'Spain','Portugal':'Portugal','Austria':'Austria','Netherlands':'Netherlands','England and Wales':'England','Korea':'Korea','Japan':'Japan','China':'China','Italy':'Italy','Sweden':'Sweden','Ireland':'Ireland','Balkans':'Balkans','Russia, Ukraine, Belarus, Baltic':'Russia','Czech lands and Slovakia':'Czechoslovakia','Romania':'Romania','Belgium and Luxembourg':'Belgium'}
+M.CO,M.PA=CO,PA; NAME={'Scotland':'Scotland','Poland':'Poland','Germany':'Germany','Norway':'Norway','Denmark':'Denmark','Switzerland':'Switzerland','France':'France','Spain':'Spain','Portugal':'Portugal','Austria':'Austria','Netherlands':'Netherlands','England and Wales':'England','Korea':'Korea','Japan':'Japan','China':'China','Italy':'Italy','Sweden':'Sweden','Ireland':'Ireland','Balkans':'Balkans','Russia, Ukraine, Belarus, Baltic':'Russia','Czech lands and Slovakia':'Czechoslovakia','Hungary':'Hungary','Finland':'Finland','Romania':'Romania','Belgium and Luxembourg':'Belgium'}
 x_=T.groupby('group').year.nunique(); print('incomplete',x_[x_<9].to_dict(),T.columns.tolist()); print('groups without a total:',sorted(set(C.group)-set(T.group)),'sizes',C[~C.group.isin(T.group)].iso.value_counts().to_dict(),C[~C.group.isin(T.group)].prov.value_counts().head(5).to_dict()); C=C[C.group.isin(T.group)]
 a,tau=2.,400.; k_=lambda d:a+np.exp(-np.abs(d)/tau); res=[]
 for g_ in sorted(C.group.unique()):
     bs=sorted(C[C.group==g_].base.unique()); K=Country(NAME.get(g_,'-'),bs); l=K.bs.l.fillna(0).values; l=l/max(l.sum(),1e-9); ys=sorted(K.P) if K.anch else []
     def pr(t): h=hs(t).reindex(bs).fillna(0).values; return np.log(.8*h/max(h.sum(),1e-9)+.2*l+1e-9) if h.sum()>0 else np.log(l+1e-9)
     lp=np.array([np.log(np.maximum(K.P[t],1e-9)) for t in ys]).reshape(len(ys),len(bs)); mk=np.array([pr(t) for t in ys]).reshape(len(ys),len(bs)); t=np.array(ys,float); p=RF['china' if g_=='China' else 'other']; wd=1 if g_=='China' else RF['widen']
-    cov=[np.clip(A_[4].sum(0),0,1) for A_ in K.anch] if K.anch else []; ay=[A_[0] for A_ in K.anch] if K.anch else []; solo=[ (A_[4]*(A_[4]@np.ones(len(bs)))[:,None]).max(0) for A_ in K.anch] if K.anch else []
+    known=lambda A_:np.array([u!='rest' and v<.6*A_[3].sum() for u,v in zip(A_[2],A_[3])])[:,None]   # the rest of a country, or a unit with most of its people, says nothing about one region
+    cov=[np.clip((A_[4]*known(A_)).sum(0),0,1) for A_ in K.anch] if K.anch else []; ay=[A_[0] for A_ in K.anch] if K.anch else []; solo=[ (A_[4]*(A_[4]@np.ones(len(bs)))[:,None]).max(0) for A_ in K.anch] if K.anch else []
     for y in CEN:
         r_=T[(T.group==g_)&(T.year==y)].iloc[0]; m=pr(y)
         if ys: KK=k_(t[:,None]-t[None])+1e-9*np.eye(len(t)); w=np.linalg.solve(KK,k_(t-y)); m=m+w@(lp-mk)

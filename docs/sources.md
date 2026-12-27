@@ -1,16 +1,16 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 585 links.
+Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 605 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
-- **184 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
+- **194 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
 - **Everything else was only read online.** Here are the link and what we noted. Such a page can change or disappear.
 - **"Read" says how far a source was read.** Without it, that was not noted. Many papers were read through a tool that returns a summary, so compare a number with the original before you publish it.
 - Titles come from arXiv and Crossref. Where neither knows the source, the short name from the notes is shown.
 
 ## Contents
 
-- [Tables of old counts](#tables-of-old-counts): 105
+- [Tables of old counts](#tables-of-old-counts): 125
 - [Data sets from GitHub](#data-sets-from-github): 24
 - [Evidence and data on past populations](#evidence-and-data-on-past-populations): 67
 - [Methods to fill gaps, and HYDE](#methods-to-fill-gaps-and-hyde): 47
@@ -131,6 +131,26 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - Ref, Eberhard: [Pfälzisches Mühlenlexikon: mills to 1789 by territory](https://www.eberhard-ref.net/pf%C3%A4lzisches-m%C3%BChlenlexikon/%C3%BCbersichten/m%C3%BChlen-bis-1789-nach-pol-herrschaften/). quotes Heinz 2010: Duchy of Zweibrücken from 1606 to 1780. (Read: parts read. File: `tables/Web pages read for Germany.zip`)
 - [Geschichtsforum: Tote im 30-jährigen Krieg](https://www.geschichtsforum.de/thema/tote-im-30-jaehrigen-krieg.17705/). quotes the loss classes of Franz 1979 by region. (Read: through a summary)
 - Pfister, 2020: [Urban population in Germany, 1500 to 1850](https://www.wiwi.uni-muenster.de/oeew/sites/oeew/files/CQE_paper/cqe_wp_90_2020.pdf). the city of Brunswick in 1671. (Read: parts read. File: `papers/Pfister 2020 - Urban population in Germany 1500 to 1850.pdf`)
+- Kubinyi, András, 1996: [A Magyar Királyság népessége a 15. század végén (The population of the Kingdom of Hungary at the end of the 15th century), Történelmi Szemle 38](https://epa.oszk.hu/00600/00617/00074/pdf/EPA00617_tortenelmi_szemle_1996_02-03_135-162.pdf). people and area of 72 counties of old Hungary in 1495. (Read: tables read; the counties add up to the printed total. File: `papers/Kubinyi 1996 - Population of Hungary at the end of the 15th century.pdf`)
+- Schwartner, Martin von, 1811: [Statistik des Königreichs Ungern, second edition, part 2, pages 519 to 521](https://archive.org/details/statistikdeskon00schwgoog). old Hungary by county in 1805. (Read: table read from the page pictures; the total fits without the Croatian counties. File: `tables/Hungary 1805 by county - from Schwartner 1811.csv`)
+- Ponfikl, Joseph Eduard, 1822: [Vollständiger Umriß einer statistischen Topographie des Königreichs Böhmen, volume 1, table B](https://archive.org/details/10010909bsb). Bohemia by district in 1820. (Read: table read from the page picture; adds up to the printed total. File: `tables/Bohemia 1702 and 1820, Moravia 1775 by district.csv`)
+- Schwoy, Franz Joseph, 1793: [Topographie vom Markgrafthum Mähren, volume 1](https://archive.org/details/10011318bsb). Moravia: district of Olmütz in 1775 and 1791. (Read: pages with the counts read. File: `tables/Bohemia 1702 and 1820, Moravia 1775 by district.csv`)
+- Schwoy, Franz Joseph, 1793: [Topographie vom Markgrafthum Mähren, volume 2](https://archive.org/details/10011319bsb). Moravia: districts of Brünn and Hradisch in 1775 and 1791. (Read: pages with the counts read. File: `tables/Bohemia 1702 and 1820, Moravia 1775 by district.csv`)
+- Schwoy, Franz Joseph, 1794: [Topographie vom Markgrafthum Mähren, volume 3](https://archive.org/details/10011320bsb). Moravia: districts of Prerau, Znaim and Iglau in 1775 and 1791. (Read: pages with the counts read. File: `tables/Bohemia 1702 and 1820, Moravia 1775 by district.csv`)
+- [Wikipedia (Czech): Boleslavský kraj, and the pages of 13 other old districts of Bohemia](https://cs.wikipedia.org/wiki/Boleslavsk%C3%BD_kraj). salt census of 1702 by district (after Maur and Píšová 1994). (Read: numbers read by code. File: `tables/Bohemia 1702 and 1820, Moravia 1775 by district.csv`)
+- [Wikipedia: Demographics of the Czech Republic](https://en.wikipedia.org/wiki/Demographics_of_the_Czech_Republic). people of the Czech lands from 1785 on. (Read: table read by code)
+- Aschehoug, Torkel Halvorsen, 1890: [Statistiske studier over folkemængde og jordbrug i Norges landdistrikter i det syttende og attende aarhundrede, pages 8 to 14](https://archive.org/details/statistiskestud00aschgoog). Norway by county in 1665 and 1769. (Read: summary table read from the page picture; adds up. File: `tables/Norway 1665 and 1769 by county - from Aschehoug 1890.csv`)
+- [Wikipedia (Norwegian): Norges demografi](https://no.wikipedia.org/wiki/Norges_demografi). people of Norway around 1300, in the 1530s and in 1665. (Read: text read by code)
+- 1909: [Naturen, volume 33](https://archive.org/details/naturenillustre331909berg). people of Norway in 1701. (Read: search extract only)
+- Great Britain, Census Office, 1862: [Census of England and Wales for the year 1861: population tables, volume 1, table V](https://archive.org/details/b24751261_0001). Wales by county in 1801. (Read: table read by code; adds up to the printed total. File: `tables/Wales 1801 by county and Finland 1850 by province.csv`)
+- [Wikipedia: Demography of Wales](https://en.wikipedia.org/wiki/Demography_of_Wales). people of Wales in 1536, 1620, 1770 and 1801. (Read: table read by code)
+- [Cambridge Urban History of Britain: Wales and the Marches (summary)](https://www.cambridge.org/core/books/abs/cambridge-urban-history-of-britain/wales-and-the-marches/F4834D0AE9A0BA119DB34065CB30F0CA). people of Wales in 1292. (Read: search extract only)
+- 2025: [Local Population Studies 114, note on the population of Wales](https://www.localpopulationstudies.org.uk/wp-content/uploads/12-SHAW-TAYLOR-ELECTRONIC.pdf). names the county estimates of Owen 1959 for 1550 and 1670, which we could not open. (Read: search extract only)
+- Statistics Finland, 1972: [Statistical Yearbook of Finland 1972 (table 12) and 2001 (table 29), copies in one item](https://archive.org/details/educacion-finlandia-1991). Finland by province in 1850; people of Finland from 1750. (Read: two tables read. File: `tables/Wales 1801 by county and Finland 1850 by province.csv`)
+- [Wikipedia (Swedish): Gamla Finland](https://sv.wikipedia.org/wiki/Gamla_Finland). people of the part of Finland that was Russian, 1755 and 1802. (Read: text read by code)
+- [Wikipedia (Finnish): Suomen väestö](https://fi.wikipedia.org/wiki/Suomen_v%C3%A4est%C3%B6). people of Finland in the 16th century and in 1749. (Read: text read by code)
+- Falbe-Hansen, Vigand Andreas, 1888: [Stavnsbaands-løsningen og landboreformerne, volume 1](https://archive.org/details/stavnsbaandsls01falb). country people of Denmark by part of the country in 1769, 1787 and 1801; not used yet. (Read: two tables read)
+- GeoNames: [geonamescache: towns of the world with coordinates](https://pypi.org/project/geonamescache/). places the old counties of Hungary and the Czech lands by their towns. (Read: used by the code)
 
 ## Data sets from GitHub
 

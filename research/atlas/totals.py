@@ -16,7 +16,14 @@ def me(i,key):
         o=len(r)-len(h); n=r[o if o>0 else 0]
         if n.startswith(key): return {int(h[j]):float(re.sub(r'[^\d]','',r[j+o]))*1000 for j in range(len(h)) if re.fullmatch(r'\d+',h[j]) and 900<int(h[j])<1860 and 0<=j+o<len(r) and re.sub(r'[^\d]','',r[j+o])}
 RM=rows(tables(text('en','Demographics of Europe'))[1]); MA={re.sub(r'\W+$','',r[1]):{y:float(re.sub(r'[^\d]','',r[k]))*1000 for y,k in ((1000,3),(1500,4),(1600,5),(1700,6),(1820,7)) if k<len(r) and re.sub(r'[^\d]','',r[k])} for r in RM[1:] if len(r)>7}
-OWN={'England and Wales':{1086:(1.75e6,1.4e6,2.2e6),1290:(5.05e6,4.3e6,5.8e6),1377:(2.65e6,2.3e6,3.1e6)},   # England from our maps of 1086, 1290, 1377 plus about 5 % for Wales
+OWN={# Norway: 1665, 1769 and 1801 counted, 1701 estimated from a list of men; before that the usual Norwegian estimates (300-560 thousand in 1300, under 200 thousand in the 1530s)
+'Norway':{1300:(400e3,300e3,560e3),1500:(190e3,150e3,300e3),1600:(290e3,230e3,400e3),1665:(440e3,410e3,480e3),1701:(504e3,470e3,560e3),1769:(724e3,715e3,750e3),1801:(883e3,875e3,900e3)},
+# Finland in today's borders: 1647 and 1700 after Voutilainen, Helske and Hogmander 2020, 1800 counted; about 250 thousand in the 16th century; 1500 is the middle of McEvedy and Jones and Maddison
+'Finland':{1500:(173e3,100e3,300e3),1570:(250e3,200e3,350e3),1647:(390e3,340e3,440e3),1700:(345e3,280e3,405e3),1800:(911e3,880e3,960e3)},
+# Czech lands and Slovakia: 1800 from the counts of 1784-1820 with the usual correction for the people they missed; 1700 from the salt census of 1702 in Bohemia and the later size of Moravia, Silesia and Slovakia against Bohemia
+'Hungary':{1495:(1.15e6,1.02e6,1.4e6),1800:(3.1e6,2.95e6,3.5e6)},   # Kubinyi 1996 for 1495 and Schwartner's table of 1805, cut to today's borders
+'Czech lands and Slovakia':{1700:(3.6e6,3.1e6,4.6e6),1800:(6.68e6,6.1e6,7.0e6)},
+'England and Wales':{1086:(1.75e6,1.4e6,2.2e6),1290:(5.05e6,4.3e6,5.8e6),1377:(2.65e6,2.3e6,3.1e6)},   # England from our maps of 1086, 1290, 1377 plus about 5 % for Wales
 'China':{1102:(94.9e6,82e6,110e6),1393:(71.7e6,63e6,84e6),1820:(353.5e6,328e6,392e6)},
 'Korea':{1400:(5.73e6,4.5e6,8e6),1500:(9.42e6,5.5e6,10.5e6),1600:(11.72e6,9e6,14e6),1700:(14.35e6,9.5e6,16e6),1750:(18.65e6,12e6,19.5e6),1790:(18.22e6,12e6,19e6)},
 # Germany: Pfister and Fertig 2010 cut to today's borders with the counts of 1816 (x .861); the wide end is McEvedy and Jones. Maddison and HYDE count the borders of 1871 or more
