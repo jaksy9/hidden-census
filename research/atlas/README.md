@@ -13,15 +13,15 @@ A first complete map: 1,282 regions, every century from 1000 to 1800, each numbe
 
 ![Our rule and HYDE on hidden counts](atlas_tests.png)
 
-We hid 28 old counts of 12 countries, one after the other, and worked them out from the other counts. The settings were chosen on the other countries only. Our rule was closer to the hidden count than HYDE in 25 of 28. Averaged over the countries, it puts 10.7 % of the people into the wrong region, HYDE 16.0 %. HYDE is as good as we are for Austria and France, and in Korea in 1432.
+We hid 33 old counts of 14 countries, one after the other, and worked them out from the other counts. The settings were chosen on the other countries only. Our rule was closer to the hidden count than HYDE in 29 of 33. Averaged over the countries, it puts 10.5 % of the people into the wrong region, HYDE 15.5 %. HYDE is as good as we are for Austria and France, for Korea in 1432 and for Poland in 1662.
 
-HYDE and our map disagree on where 19 to 31 % of all people lived, depending on the century.
+HYDE and our map disagree on where 19 to 32 % of all people lived, depending on the century.
 
 ## How it works
 
 1. **Country totals.** Published estimates (McEvedy and Jones, Maddison, HYDE). Where there are counts, the counts.
-2. **Regions.** About 3,800 old numbers from 16 countries. Every region has a long-run place in its country. A war or an epidemic moves it away, and it comes back slowly, over about 400 years. On the hidden counts this rule is a little better than a straight line between two counts (10.7 % against 11.4 % in the wrong region). HYDE's pattern is the background where nothing is known.
-3. **Ranges.** The misses on the hidden counts set the width. For a typical region the range goes from half to double. With the countries left out, ranges of 80 % held the hidden number in 78 % of the cases. China needs its own, wider ranges, because its regions rose and fell much more.
+2. **Regions.** About 3,900 old numbers from 22 countries. Every region has a long-run place in its country. A war or an epidemic moves it away, and it comes back slowly, over about 400 years. On the hidden counts of the first round this rule was a little better than a straight line between two counts (10.7 % against 11.4 % in the wrong region). How long the memory is, the counts do not say clearly: 400 and 800 years do equally well. HYDE's pattern is the background where nothing is known.
+3. **Ranges.** The misses on the hidden counts set the width. For a typical region the range goes from half to double. With the countries left out, ranges of 80 % held the hidden number in 80 % of the cases (China 58 %). China needs its own, wider ranges, because its regions rose and fell much more.
 4. **Inside a region** people are spread mostly evenly. In England this was better than HYDE's pattern.
 
 ## What we found on the way
@@ -34,10 +34,11 @@ HYDE and our map disagree on where 19 to 31 % of all people lived, depending on 
 
 ## What is weak
 
-- **Before 1100 most of the map is a guess.** 81 % of the people in 1000 live in regions whose first count is later, and 14 % in regions without any old count.
-- **No old regional counts yet** for Germany, Poland, the Czech lands, Scotland, Wales, Denmark, Norway, Finland, Switzerland, and most of Hungary. There the pattern is HYDE's, with wide ranges (typically 2.5 times up or down).
+- **Before 1100 most of the map is a guess.** 85 % of the people in 1000 live in regions whose first count is later, and 10 % in regions without any old count.
+- **No old regional counts yet** for the Czech lands, Wales, Finland and most of Hungary. There the pattern is HYDE's, with wide ranges (typically 3 times up or down). The Hungarian census of 1787 is online, but the site keeps programs out.
+- **Only one late count** for Germany (1816), Norway (1769), Denmark (1787) and Switzerland (1798). It fixes the late centuries and says little about the early ones. The losses of the Thirty Years' War in Germany are therefore not in the map.
 - Old regions were placed on today's provinces by hand, with rough shares where borders cut through.
-- The numbers for Austria, the Netherlands before 1795, and Japan before 1721 are estimates by researchers, not counts. HYDE may use some of the same ones.
+- The numbers for Austria, Poland, the Netherlands before 1795, and Japan before 1721 are estimates by researchers, not counts. HYDE may use some of the same ones.
 - The Portuguese shares of 1527 come from rounded student notes and need a better source.
 - The north of China has no usable count in 1290. Its level is taken between 1207 and 1393.
 
@@ -46,9 +47,9 @@ HYDE and our map disagree on where 19 to 31 % of all people lived, depending on 
 | File | What it is |
 |---|---|
 | `atlas_countries.csv` | people by country and century with range, beside HYDE |
-| `atlas_regions_free.csv` | the same by region, for the countries whose sources may be shared. England, the Netherlands, Italy, Spain and Sweden are left out because of the rights |
+| `atlas_regions_free.csv` | the same by region, for the countries whose sources may be shared. England, the Netherlands, Italy, Spain, Sweden and Denmark are left out because of the rights |
 | `atlas_tests.csv` | the hidden counts, with the share of people in the wrong region |
-| `data_west.py`, `data_east.py`, `kuni.txt` | the old counts and where their regions lie today |
+| `data_west.py`, `data_east.py`, `data_more.py`, `scotland.txt`, `kuni.txt` | the old counts and where their regions lie today |
 | `build.py`, `china_add.py` | put all counts into one form |
 | `method.py`, `tests.py`, `gpfit.py` | the method, the list of hidden counts, and the search for the best rule |
 | `ranges.py`, `totals.py`, `atlas.py`, `grid.py` | ranges, country totals, the atlas, the half-degree map. `all.sh` runs everything in order |

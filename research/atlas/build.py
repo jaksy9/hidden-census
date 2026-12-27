@@ -49,7 +49,7 @@ L=lambda t:[x.split(' | ') for x in t.split('\n')]; dep=lambda s:','.join(W.DEP[
 F=rd('france.csv').pivot(index='unit',columns='year',values='people'); FM={'Seine':'75 92 93 94','Seine-et-Oise':'78 91 95','Corse':'2A 2B','Haut-Rhin':'68 90','Meurthe':'54','Moselle':'57'}; import unicodedata; ac=lambda x:unicodedata.normalize('NFD',x).encode('ascii','ignore').decode().lower(); NM0={ac(v):k for k,v in W.DEP.items()}; NM0.update({'seine-et-marne':'77','bas-rhin':'67','basses-alpes':'04','basses-pyrenees':'64','charente-inferieure':'17','cotes-du-nord':'22','loire-inferieure':'44','seine-inferieure':'76'}); NM={u:NM0[ac(u)] for u in F.index if ac(u) in NM0}
 fr={u:(dep(FM.get(u) or NM[u]),F.loc[u].tolist()) for u in F.index if u in FM or u in NM}; print('France 1801 not placed:',[u for u in F.index if u not in fr])
 add('France','1801',F.columns.tolist(),fr,'FRA'); add('France','1700',[1700],{a:(dep(c),[int(b)]) for a,b,c in L(W.FR1700)},'FRA'); add('France','1328',[1328],{a:(dep(c),[int(b)]) for a,b,c in L(W.FR1328)},'FRA')
-S=rd('local/spain.csv').pivot(index='unit',columns='year',values='people'); add('Spain','regions',S.columns.tolist(),{u:(W.ESREG[u],S.loc[u].tolist()) for u in S.index},'ESP'); add('Spain','1528',[1528],{a:(c,[int(b)]) for a,b,c in L(W.ES1528)},'ESP')
+S=rd('local/spain.csv').pivot(index='unit',columns='year',values='people'); add('Spain','regions',S.columns.tolist(),{u:(W.ESREG[u],S.loc[u].tolist()) for u in S.index},'ESP'); 0
 add('Portugal','provinces',[1527,1801],{u:(c,[W.PT[y][i] for y in (1527,1801)]) for i,(u,c) in enumerate(W.PTU.items())},'PRT')
 AUT={'Niederösterreich':[500,580,630,922,1028.2],'Oberösterreich':[335,380,450,526,626]}
 import html
@@ -73,5 +73,12 @@ print('Japan',len(ja),'missing',[u for u in E1.index if u not in ja][:8],[k for 
 C_=0
 SW=rd('sweden_noncommercial.csv').pivot(index='unit',columns='year',values='people'); g=SW.groupby([O.SWS.get(u,u) for u in SW.index]).sum(); add('Sweden','counties',g.columns.tolist(),{u:(O.SWU.get(u,u),g.loc[u].tolist()) for u in g.index},'SWE')
 IR=rd('ireland.csv').pivot(index='unit',columns='year',values='people'); g=IR.groupby([O.IRS.get(u,u) for u in IR.index]).sum(); add('Ireland','counties',g.columns.tolist(),{u:([('IRL:Ulster, north-east',1.)] if u[:3]=='Uls' else O.IRU.get(u,u),g.loc[u].tolist()) for u in g.index},'IRL'); add('Czechoslovakia','abs',[1495,1787],O.HU1,'SVK'); add('Romania','abs',[1495,1787],O.HU2,'ROU')
-print('places not found:',sorted(bad))
+import data_more as N, openpyxl
+sc={x.split()[0]:[int(v) for v in x.split()[1:]] for x in open(A+'build/scotland.txt').read().strip().split('\n')}; add('Scotland','counties',[1755,1801],{a:(c,[sum(sc[k][i] for k in b.split(',')) for i in (0,1)]) for a,b,c in L(N.SCOT)},'SCO')
+add('Poland','voivodeships',[1578,1662],{a:(c,[float(v)*1000 for v in b.split()]) for a,b,c in L(N.PL_A)},'POL')
+for i,y in enumerate((1000,1340,1650,1790)): add('Poland',f'lands {y}',[y],{a:(c,[float(b.split()[i])*float(k)*1000]) for a,b,k,c in L(N.PL_B)},'POL')
+add('Poland','Prussian provinces',[1817],{a:(c,[int(b)]) for a,b,c in L(N.PL_C)},'POL'); add('Germany','states',[1816],{a:(c,[float(b)*1000]) for a,b,c in L(N.DE)},'DEU'); add('Norway','dioceses',[1769],{a:(c,[int(b)]) for a,b,c in L(N.NO)},'NOR'); add('Spain','around 1510',[1510],{a:(c,[float(b)*1000]) for a,b,c in L(N.ES)},'ESP')
+w_=[r for r in openpyxl.load_workbook(A+'src/hsso1a.xlsx',data_only=True).active.iter_rows(values_only=True) if r[0]]; h_=[r for r in w_ if r[0]=='Jahr'][0]; v_=[r for r in w_ if str(r[0]).startswith('1798')][0]; add('Switzerland','cantons',[1798],{k:(N.CH[k],[v]) for k,v in zip(h_,v_) if k in N.CH},'CHE')
+dk=pd.read_csv('/home/claude/night/data/denmark_parishes.csv').merge(pd.read_csv('/home/claude/night/data/denmark_coords.csv'),on='parish'); k_=C[C.iso=='DNK']; dk['b']=k_.base.values[cKDTree(k_[['lat','lon']].values).query(dk[['lat','lon']].values)[1]]; g=dk.groupby('b')['1787'].sum(); add('Denmark','country parishes',[1787],{b:([(b,.8 if b.endswith('Syddanmark') else 1.)],[int(v)]) for b,v in g.items() if not b.endswith('Hovedstaden')},'DNK')
+print('Swiss cantons without a place',[v for v in N.CH.values() if 'CHE:'+v not in have]); print('places not found:',sorted(bad))
 pd.DataFrame(counts,columns='country year scheme unit value'.split()).to_csv(A+'build/counts0.csv',index=False); pd.DataFrame(parts,columns='country scheme unit base weight'.split()).to_csv(A+'build/parts0.csv',index=False); C.to_pickle(A+'build/cells.pkl'); print(len(counts),len(parts),C.base.nunique())

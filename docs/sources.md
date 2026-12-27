@@ -1,6 +1,6 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 556 links.
+Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 564 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
 - **167 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
@@ -10,7 +10,7 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 
 ## Contents
 
-- [Tables of old counts](#tables-of-old-counts): 76
+- [Tables of old counts](#tables-of-old-counts): 84
 - [Data sets from GitHub](#data-sets-from-github): 24
 - [Evidence and data on past populations](#evidence-and-data-on-past-populations): 67
 - [Methods to fill gaps, and HYDE](#methods-to-fill-gaps-and-hyde): 47
@@ -102,6 +102,14 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - McEvedy, Jones, 1978: [Atlas of World Population History, table in Japanese Wikipedia](https://ja.wikipedia.org/wiki/歴史上の推定地域人口). country totals 1000 to 1800; France 1600 is misprinted there and left out. (Read: tables read by code)
 - Maddison: [Wikipedia: Demographics of Europe](https://en.wikipedia.org/wiki/Demographics_of_Europe). country totals 1000 to 1820. (Read: table read by code)
 - Federico, Malanima, 2004: [Progress, decline, growth: product and productivity in Italian agriculture](https://web.stanford.edu/~avner/Greif_228_2005/Federico%20and%20Malanima%202004%20EHR%201000-2000.pdf). totals of Italy 1000 to 1800. (Read: search result only)
+- Webster; Kyd (ed.), 1755; 1952: [Scottish Population Statistics, including Webster's Analysis of Population 1755, appendix I](https://deriv.nls.uk/dcn23/1266/1377/126613778.23.pdf). 33 counties of Scotland in 1755 and 1801; both columns add up exactly to the printed totals. (Read: table read by eye)
+- Glowny Urzad Statystyczny, 1993: [Historia Polski w liczbach, tables 5 and 9 (after Gieysztorowa and Vielrose)](https://statlibr.stat.gov.pl/exlibris/aleph/a22_1/apache_media/ENGE1XTELCYA9YFD3XDCTXQ37VP5F3.pdf). Poland by old voivodeship around 1578 and 1662, and density of three lands in 1000, 1340, 1580, 1650, 1660, 1790. (Read: tables read in full)
+- [Wikipedia (Norwegian): census of 1769](https://no.wikipedia.org/wiki/Folketellingen_1769). Norway by diocese in 1769. (Read: table read by code)
+- Historical Statistics of Switzerland, 2012: [Table B.1a: population by canton](https://hsso.ch/de/2012/b/1a). Swiss cantons in 1798. (Read: table read by code)
+- [Wikipedia (German): German Confederation, population of the states 1816](https://de.wikipedia.org/wiki/Deutscher_Bund). Germany by state in 1816. (Read: table read by code)
+- [Wikipedia (German): Prussian provinces, population 1816 to 1819](https://de.wikipedia.org/wiki/Provinz_Schlesien). Silesia, Posen, West Prussia, Pomerania, Brandenburg, Saxony, Rhine Province. (Read: tables read by code)
+- Ladero Quesada: [Población de las ciudades en la baja Edad Media (Castilla, Aragón, Navarra)](https://chi.guimaraes.pt/actas/1CHI/vol1/1chi-vol1-007.pdf). Castile by region in 1528 after Ruiz Martin, and the other kingdoms of Iberia about 1490. (Read: tables read in full)
+- [The first Hungarian census 1784-1787 (1960), Hungaricana](https://library.hungaricana.hu/hu/view/NEDA_1784_elso_magyar/). Hungary by county in 1787; the site keeps programs out, so it is not used yet. (Read: not opened)
 
 ## Data sets from GitHub
 
