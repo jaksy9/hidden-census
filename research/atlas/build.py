@@ -60,7 +60,6 @@ I=rd('local/italy.csv'); I=I.merge(U[U.country=='Italy'][['unit','region']],on='
 N=rd('local/netherlands.csv').pivot(index='unit',columns='year',values='people'); add('Netherlands','provinces',N.columns.tolist(),{u:(W.NLU[u],N.loc[u].tolist()) for u in N.index},'NLD')
 Q=pd.read_csv('/home/claude/hidden-census/data/local/england.csv',encoding='utf-8-sig').pivot(index='unit',columns='year',values='people'); add('England','counties',Q.columns.tolist(),{u:([('ENG:'+u,1.)],Q.loc[u].tolist()) for u in Q.index if 'ENG:'+u in have},'ENG'); print('England not placed',[u for u in Q.index if 'ENG:'+u not in have])
 R=[k for k in O.KOU]; add('Korea','provinces',list(O.KO),{u:([('KOR:'+u,1.)],[v[i] for v in O.KO.values()]) for i,u in enumerate(R)},'KOR')
-add('Russia','regions',[1678,1719,1782,1795],{u:(p,[None if a is None else a[0]/a[1]*100 for a in v]) for u,(v,p) in O.RU.items()},'RUS')
 add('Balkans','sancaks',[1525],{a:(c,[int(b)]) for a,b,c in L(O.BA)},'BGR')
 from wikipedia_page import text,tables,rows
 R=rows(tables(text('ja','近代以前の日本の人口統計'))[4]); num=lambda x:float(re.sub(r'[^\d.]','',x) or 0); JK={a:b.replace('_',' ') for a,b in (l.split() for l in open(A+'build/kuni.txt',encoding='utf8'))}; jr={}
@@ -77,9 +76,11 @@ import data_more as N, openpyxl
 sc={x.split()[0]:[int(v) for v in x.split()[1:]] for x in open(A+'build/scotland.txt').read().strip().split('\n')}; add('Scotland','counties',[1755,1801],{a:(c,[sum(sc[k][i] for k in b.split(',')) for i in (0,1)]) for a,b,c in L(N.SCOT)},'SCO')
 add('Poland','voivodeships',[1578,1662],{a:(c,[float(v)*1000 for v in b.split()]) for a,b,c in L(N.PL_A)},'POL')
 for i,y in enumerate((1000,1340,1650,1790)): add('Poland',f'lands {y}',[y],{a:(c,[float(b.split()[i])*float(k)*1000]) for a,b,k,c in L(N.PL_B)},'POL')
-add('Poland','Prussian provinces',[1817],{a:(c,[int(b)]) for a,b,c in L(N.PL_C)},'POL'); add('Germany','states',[1816],{a:(c,[float(b)*1000]) for a,b,c in L(N.DE)},'DEU'); tw=[eval(b.split()[2]) for a,b,c in L(N.NO_AMT)]; t65=[x-(8086 if x==12528 else 0) for x in tw]; add('Norway','counties',[1665,1769],{a:(c,[int(b.split()[0])+30000*q/sum(t65),int(b.split()[1])+x]) for (a,b,c),x,q in zip(L(N.NO_AMT),tw,t65)},'NOR'); add('Spain','around 1510',[1510],{a:(c,[float(b)*1000]) for a,b,c in L(N.ES)},'ESP')
+add('Germany','states',[1816],{a:(c,[float(b)*1000]) for a,b,c in L(N.DE)},'DEU'); tw=[eval(b.split()[2]) for a,b,c in L(N.NO_AMT)]; t65=[x-(8086 if x==12528 else 0) for x in tw]; add('Norway','counties',[1665,1769],{a:(c,[int(b.split()[0])+30000*q/sum(t65),int(b.split()[1])+x]) for (a,b,c),x,q in zip(L(N.NO_AMT),tw,t65)},'NOR'); add('Spain','around 1510',[1510],{a:(c,[float(b)*1000]) for a,b,c in L(N.ES)},'ESP')
 w_=[r for r in openpyxl.load_workbook(A+'src/hsso1a.xlsx',data_only=True).active.iter_rows(values_only=True) if r[0]]; h_=[r for r in w_ if r[0]=='Jahr'][0]; v_=[r for r in w_ if str(r[0]).startswith('1798')][0]; add('Switzerland','cantons',[1798],{k:(N.CH[k],[v]) for k,v in zip(h_,v_) if k in N.CH},'CHE')
-dk=pd.read_csv('/home/claude/night/data/denmark_parishes.csv').merge(pd.read_csv('/home/claude/night/data/denmark_coords.csv'),on='parish'); k_=C[C.iso=='DNK']; dk['b']=k_.base.values[cKDTree(k_[['lat','lon']].values).query(dk[['lat','lon']].values)[1]]; g=dk.groupby('b')['1787'].sum(); add('Denmark','country parishes',[1787],{b:([(b,.8 if b.endswith('Syddanmark') else 1.)],[int(v)]) for b,v in g.items() if not b.endswith('Hovedstaden')},'DNK')
+dk=pd.read_csv('/home/claude/night/data/denmark_parishes.csv').merge(pd.read_csv('/home/claude/night/data/denmark_coords.csv'),on='parish'); k_=C[C.iso=='DNK']; dk['b']=k_.base.values[cKDTree(k_[['lat','lon']].values).query(dk[['lat','lon']].values)[1]]; g=dk.groupby('b')['1787'].sum(); import data_gov as Z
+dr=lambda b,v: (lambda r: r['Jutland'] if b.endswith('jylland') else ((v-Z.DK['Funen'][1])*r['Jutland']+Z.DK['Funen'][0])/v if b.endswith('Syddanmark') else sum(Z.DK[k][0] for k in('Zealand','Lolland-Falster'))/sum(Z.DK[k][1] for k in('Zealand','Lolland-Falster')))({k:a/c for k,(a,c) in Z.DK.items()}); print('Denmark 1769 against 1787',{b:round(dr(b,v),3) for b,v in g.items()})
+add('Denmark','country parishes',[1769,1787],{b:([(b,.8 if b.endswith('Syddanmark') else 1.)],[v*dr(b,v),int(v)]) for b,v in g.items() if not b.endswith('Hovedstaden')},'DNK')
 h18=np.nan_to_num(np.load('/home/claude/night/data/hyde35/popc_1800.npz')['g'][C.row.values,C.col.values].astype(float)).clip(0); mb=(.8*pd.Series(h18).groupby(C.base.values).sum()/h18.sum()+.2*BASES.km2/BASES.km2.sum())
 def shared(units):
     "old units that cut through today's regions: their people go to the regions like HYDE's people of 1800 and a little like the land; region -> people"
@@ -92,5 +93,30 @@ wal=[b for b in BASES.index if b[:4]=='WAL:']; f_=Q[1801].sum()/(8350859-45568);
 from pathlib import Path
 ced=(C.iso=='RUS')&(((C.lat>61.2)&(C.lat<62.95)&(C.lon<32.0))|((C.lat>60.15)&(C.lat<=61.2)&(C.lon<30.4)&(C.lon>27.5))); fin=lambda P:sum(h18[(C.base=='FIN:'+b).values].sum()*w for b,w in P.items()); sv=fin({'South Karelia':1,'Kymenlaakso':.6}); sv=sv/(sv+h18[ced.values].sum()); so=fin(N.FI_OLDP); so=so/(so+h18[ced.values].sum()); print('part of the old province of Viipuri that is Finnish today',round(sv,2),'of Old Finland',round(so,2)); ald=[b for b in BASES.index if b[:4]=='ALD:']; fp=lambda p:[(x,w) for b,w in p.items() for x in (ald if b=='ALD' else ['FIN:'+b])]
 add('Finland','provinces',[1850],{b:([(b,1.)],[v]) for b,v in shared([(v*1000*(sv if k=='Viipuri' else 1),fp(p)) for k,(v,p) in N.FI1850.items()]).items()},'FIN'); fb=[b for b in BASES.index if b[:4] in('FIN:','ALD:')]; add('Finland','old',list(N.FI_OLD),{'Old Finland':(fp(N.FI_OLDP),[a*so for a,_ in N.FI_OLD.values()]),'Swedish Finland':([(b,1-N.FI_OLDP.get(b[4:],0)) for b in fb if N.FI_OLDP.get(b[4:],0)<1],[b for _,b in N.FI_OLD.values()])},'FIN')
+import data_gov as Z
+def olds(tab,pre):
+    "old unit -> [(region of today, part of it that lay in the unit)]"
+    q={}
+    for l in tab.strip().split('\n'):
+        a,b=l.split('|'); bs=[x for x in BASES.index if x[:4]==a[:4]] if a.endswith('*') else [a if a[3:4]==':' else pre+a]
+        for x in bs:
+            if x not in BASES.index: bad.add(x); continue
+            for t in b.split(','): u,w=(t.split(':')+['1'])[:2]; q.setdefault(u,[]).append((x,float(w)))
+    return q
+QU=olds(Z.P_RU,'RUS:'); BK={u:[None if a is None else a[0]/a[1]*1e5 for a in v] for u,(v,p) in O.RU.items()}; fk={u:BK[u][3]/sum(Z.GOV[g] for g in gs) for u,gs in Z.BIG.items()}; f0=sum(BK[u][3] for u in Z.BIG)/sum(Z.GOV[g] for gs in Z.BIG.values() for g in gs); print('Hassel 1805 to Bruk and Kabuzan 1795, by large area:',{u:round(v,2) for u,v in fk.items()},'all',round(f0,3))
+inb={g:u for u,gs in Z.BIG.items() for g in gs}; GV={g:v*fk[inb[g]] if g in inb else v*f0 for g,v in Z.GOV.items()}; GA={k:v*Z.G98 for k,v in Z.GAL.items()}; VU={**GV,**GA,'Bessarabia':Z.BESS*f0,'Dorohoi':5*sum(Z.MOL['Dorohoi'])*.7}; QU['Bukowina'].append(('ROU:Suceava',.6)); QU['Dorohoi'].append(('ROU:Botosani',.5))
+assert not set(QU)-set(VU),set(QU)-set(VU); print('without a place',set(VU)-set(QU)); sr=shared([(VU[u],q) for u,q in QU.items()]); ru={b:v for b,v in sr.items() if b[:3] in ('RUS','UKR','BLR','LTU','LVA','EST','MDA')}; full={b:min(1,sum(w for q in QU.values() for x,w in q if x==b)) for b in sr}
+def big(u):
+    w={}
+    for g in Z.BIG[u]:
+        for b,x in QU.get(g,[]): w[b]=w.get(b,0)+x
+    return [(b,round(min(1,x),3)) for b,x in w.items() if b[:3] in('RUS','UKR','BLR','LTU','LVA','EST','MDA')]
+add('Russia','regions',[1678,1719,1782],{u:(big(u),v[:3]) for u,v in BK.items()},'RUS')
+add('Russia','governorates',[1795],{b:([(b,1.)],[v/full[b]]) for b,v in ru.items()},'RUS'); print('Russian governorates, Galicia and Bessarabia around 1795:',round(sum(ru.values())/1e6,2),'million in',len(ru),'regions')
+g17=Z.G98**((1837-1817)/39); PL17={b:v/full[b]*g17/Z.G98 for b,v in sr.items() if b in('POL:Subcarpathian','POL:Lesser Poland')}; print('Galician part of Poland 1817',{k:round(v) for k,v in PL17.items()}); add('Poland','Prussian provinces',[1817],{**{a:(c,[int(b)]) for a,b,c in L(N.PL_C)},**{b[4:]:([(b,1.)],[v]) for b,v in PL17.items()}},'POL')
+QR=olds(Z.P_RO,'ROU:'); VR={**{k:5.*sum(v) for k,v in {**Z.WAL,**{('Vaslui' if k=='Vaslui' else k):v for k,v in Z.MOL.items()}}.items()},'Bukowina':Z.GAL['Bukowina']}; QR['Bukowina'].append(('UKR:Chernivtsi',.6)); QR['Dorohoi'].append(('UKR:Chernivtsi',.05)); assert set(QR)==set(VR),set(QR)^set(VR); ro={b:v for b,v in shared([(VR[u],q) for u,q in QR.items()]).items() if b[:3]=='ROU'}
+add('Romania','districts',[1844],{b:([(b,1.)],[v]) for b,v in ro.items()},'ROU'); print('Wallachia and Moldavia',round(sum(ro.values())/1e6,2),'million in',len(ro),'regions')
+pickle_={'Russia':(1795,{u:(VU[u],q) for u,q in QU.items() if u not in('Bukowina','Dorohoi') and all(b[:3]!='POL' for b,_ in q)}),'Romania':(1844,{u:(VR[u],q) for u,q in QR.items() if u not in('Bukowina','Dorohoi')}),'Poland':(1798,{u:(GA[u],q) for u,q in QU.items() if u in ('Wadowice','Bochnia','Sandec')})}
+import pickle; pickle.dump(pickle_,open(A+'build/gov_raw.pkl','wb'))
 print('Swiss cantons without a place',[v for v in N.CH.values() if 'CHE:'+v not in have]); print('places not found:',sorted(bad))
 pd.DataFrame(counts,columns='country year scheme unit value'.split()).to_csv(A+'build/counts0.csv',index=False); pd.DataFrame(parts,columns='country scheme unit base weight'.split()).to_csv(A+'build/parts0.csv',index=False); C.to_pickle(A+'build/cells.pkl'); print(len(counts),len(parts),C.base.nunique())

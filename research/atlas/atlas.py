@@ -32,7 +32,7 @@ def addpart(name,g_,y,units,by='part'):
             if b in s: s[b]+=w
     known=sum(v for v,_ in units.values()); c.append((name,y,sc,'rest',tot-known)); p+=[(name,sc,'rest',b,1-w) for b,w in s.items() if w<.98]; print(name,y,'known',round(known),'rest',round(tot-known))
     CO=pd.concat([CO,pd.DataFrame(c,columns=CO.columns)]); PA=pd.concat([PA,pd.DataFrame(p,columns=PA.columns)])
-CP={(n,y):d for n,y,d in pickle.load(open(B+'central_parts.pkl','rb'))}; tr=[(b,w) for b,w in M.PA[M.PA.country=='Romania'][['base','weight']].drop_duplicates().values]
+CP={(n,y):d for n,y,d in pickle.load(open(B+'central_parts.pkl','rb'))}; tr=[(b,w) for b,w in M.PA[(M.PA.country=='Romania')&(M.PA.scheme=='abs')][['base','weight']].drop_duplicates().values]
 addpart('Czechoslovakia','Czech lands and Slovakia',1495,CP['Czechoslovakia',1495]); addpart('Romania','Romania',1495,CP['Romania',1495])
 addpart('Romania','Romania',1800,{**{u:(v*np.exp(-.03),q) for u,(v,q) in CP['Romania',1805].items()},'Transylvania':(1440986*np.exp(.006*13),tr)})   # counts of 1805 and 1787 moved to 1800
 addpart('Balkans','Balkans',1495,CP['Balkans',1495]); addpart('Balkans','Balkans',1805,CP['Balkans',1805]); addpart('Russia','Russia, Ukraine, Belarus, Baltic',1495,CP['Russia',1495]); addpart('Russia','Russia, Ukraine, Belarus, Baltic',1805,CP['Russia',1805])

@@ -1,6 +1,6 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 605 links.
+Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 612 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
 - **194 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
@@ -10,7 +10,7 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 
 ## Contents
 
-- [Tables of old counts](#tables-of-old-counts): 125
+- [Tables of old counts](#tables-of-old-counts): 132
 - [Data sets from GitHub](#data-sets-from-github): 24
 - [Evidence and data on past populations](#evidence-and-data-on-past-populations): 67
 - [Methods to fill gaps, and HYDE](#methods-to-fill-gaps-and-hyde): 47
@@ -149,8 +149,15 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - Statistics Finland, 1972: [Statistical Yearbook of Finland 1972 (table 12) and 2001 (table 29), copies in one item](https://archive.org/details/educacion-finlandia-1991). Finland by province in 1850; people of Finland from 1750. (Read: two tables read. File: `tables/Wales 1801 by county and Finland 1850 by province.csv`)
 - [Wikipedia (Swedish): Gamla Finland](https://sv.wikipedia.org/wiki/Gamla_Finland). people of the part of Finland that was Russian, 1755 and 1802. (Read: text read by code)
 - [Wikipedia (Finnish): Suomen väestö](https://fi.wikipedia.org/wiki/Suomen_v%C3%A4est%C3%B6). people of Finland in the 16th century and in 1749. (Read: text read by code)
-- Falbe-Hansen, Vigand Andreas, 1888: [Stavnsbaands-løsningen og landboreformerne, volume 1](https://archive.org/details/stavnsbaandsls01falb). country people of Denmark by part of the country in 1769, 1787 and 1801; not used yet. (Read: two tables read)
+- Falbe-Hansen, Vigand Andreas, 1888: [Stavnsbaands-løsningen og landboreformerne, volume 1](https://archive.org/details/stavnsbaandsls01falb). country people of Denmark by part of the country in 1769, 1787 and 1801: the change from 1769 to 1787. (Read: two tables read)
 - GeoNames: [geonamescache: towns of the world with coordinates](https://pypi.org/project/geonamescache/). places the old counties of Hungary and the Czech lands by their towns. (Read: used by the code)
+- Hassel, Johann Georg Heinrich, 1805: [Statistischer Umriss der sämtlichen europäischen Staaten, part 1](https://archive.org/details/10326195bsb). people of the Russian governorates around 1800, with western Ukraine and the Baltic lands (pages 10 and 11). (Read: two tables read from the page pictures, sums checked)
+- Becher, Siegfried, 1841: [Statistische Übersicht der Bevölkerung der österreichischen Monarchie, 1834 bis 1840](https://archive.org/details/bub_gb_DqUuAQAAIAAJ). people of Galicia and Bukovina by district at the start of 1837 (page 54). (Read: one table read from the page picture, sum checked)
+- Becher, Siegfried, 1846: [Die Bevölkerungs-Verhältnisse der österreichischen Monarchie](https://archive.org/details/10008912bsb). Galicia by district in 1840 and 1843 (page 42); only to compare. (Read: one table read)
+- Demian, Johann Andreas, 1804: [Darstellung der Oesterreichischen Monarchie nach den neuesten statistischen Beziehungen, part 2](https://archive.org/details/10009348bsb). people of Galicia 1776 to 1801 and of its three western districts in 1798 (page 14). (Read: the pages on population read)
+- Neigebaur, J. F., 1854: [Beschreibung der Moldau und Walachei](https://archive.org/details/beschreibungdermoldauundwalachei). families by district: Moldavia 1838 (pages 116 and 117), Wallachia 1844 (pages 125 to 127). (Read: the tables read from the page pictures, sums checked)
+- Арсеньев, Константин Иванович, 1848: [Статистические очерки России](https://archive.org/details/statisticheskieocherkirossii69). people of the Russian governorates in 1846; not used, too late. (Read: one table seen)
+- [Wikipedia (English): Bessarabia](https://en.wikipedia.org/wiki/Bessarabia). people of Bessarabia in the Russian count of 1817. (Read: text read by code)
 
 ## Data sets from GitHub
 
