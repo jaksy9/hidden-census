@@ -1,9 +1,9 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 612 links.
+Every page, paper and data set behind this project, collected from 24 to 27 December 2026: 612 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
-- **194 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
+- **198 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
 - **Everything else was only read online.** Here are the link and what we noted. Such a page can change or disappear.
 - **"Read" says how far a source was read.** Without it, that was not noted. Many papers were read through a tool that returns a summary, so compare a number with the original before you publish it.
 - Titles come from arXiv and Crossref. Where neither knows the source, the short name from the notes is shown.
@@ -151,11 +151,11 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - [Wikipedia (Finnish): Suomen väestö](https://fi.wikipedia.org/wiki/Suomen_v%C3%A4est%C3%B6). people of Finland in the 16th century and in 1749. (Read: text read by code)
 - Falbe-Hansen, Vigand Andreas, 1888: [Stavnsbaands-løsningen og landboreformerne, volume 1](https://archive.org/details/stavnsbaandsls01falb). country people of Denmark by part of the country in 1769, 1787 and 1801: the change from 1769 to 1787. (Read: two tables read)
 - GeoNames: [geonamescache: towns of the world with coordinates](https://pypi.org/project/geonamescache/). places the old counties of Hungary and the Czech lands by their towns. (Read: used by the code)
-- Hassel, Johann Georg Heinrich, 1805: [Statistischer Umriss der sämtlichen europäischen Staaten, part 1](https://archive.org/details/10326195bsb). people of the Russian governorates around 1800, with western Ukraine and the Baltic lands (pages 10 and 11). (Read: two tables read from the page pictures, sums checked)
-- Becher, Siegfried, 1841: [Statistische Übersicht der Bevölkerung der österreichischen Monarchie, 1834 bis 1840](https://archive.org/details/bub_gb_DqUuAQAAIAAJ). people of Galicia and Bukovina by district at the start of 1837 (page 54). (Read: one table read from the page picture, sum checked)
-- Becher, Siegfried, 1846: [Die Bevölkerungs-Verhältnisse der österreichischen Monarchie](https://archive.org/details/10008912bsb). Galicia by district in 1840 and 1843 (page 42); only to compare. (Read: one table read)
+- Hassel, Johann Georg Heinrich, 1805: [Statistischer Umriss der sämtlichen europäischen Staaten, part 1](https://archive.org/details/10326195bsb). people of the Russian governorates around 1800, with western Ukraine and the Baltic lands (pages 10 and 11). (Read: two tables read from the page pictures, sums checked. File: `tables/Russia around 1800 by governorate - from Hassel 1805.csv`)
+- Becher, Siegfried, 1841: [Statistische Übersicht der Bevölkerung der österreichischen Monarchie, 1834 bis 1840](https://archive.org/details/bub_gb_DqUuAQAAIAAJ). people of Galicia and Bukovina by district at the start of 1837 (page 54). (Read: one table read from the page picture, sum checked. File: `tables/Galicia 1837 by district - from Becher 1841.csv`)
+- Becher, Siegfried, 1846: [Die Bevölkerungs-Verhältnisse der österreichischen Monarchie](https://archive.org/details/10008912bsb). Galicia by district in 1840 and 1843 (page 42); only to compare. (Read: one table read. File: `tables/Page pictures of old counts - Russia Galicia Romania.zip`)
 - Demian, Johann Andreas, 1804: [Darstellung der Oesterreichischen Monarchie nach den neuesten statistischen Beziehungen, part 2](https://archive.org/details/10009348bsb). people of Galicia 1776 to 1801 and of its three western districts in 1798 (page 14). (Read: the pages on population read)
-- Neigebaur, J. F., 1854: [Beschreibung der Moldau und Walachei](https://archive.org/details/beschreibungdermoldauundwalachei). families by district: Moldavia 1838 (pages 116 and 117), Wallachia 1844 (pages 125 to 127). (Read: the tables read from the page pictures, sums checked)
+- Neigebaur, J. F., 1854: [Beschreibung der Moldau und Walachei](https://archive.org/details/beschreibungdermoldauundwalachei). families by district: Moldavia 1838 (pages 116 and 117), Wallachia 1844 (pages 125 to 127). (Read: the tables read from the page pictures, sums checked. File: `tables/Moldavia 1838 and Wallachia 1844 by district - from Neigebaur 1854.csv`)
 - Арсеньев, Константин Иванович, 1848: [Статистические очерки России](https://archive.org/details/statisticheskieocherkirossii69). people of the Russian governorates in 1846; not used, too late. (Read: one table seen)
 - [Wikipedia (English): Bessarabia](https://en.wikipedia.org/wiki/Bessarabia). people of Bessarabia in the Russian count of 1817. (Read: text read by code)
 
