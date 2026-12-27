@@ -22,7 +22,7 @@ L=pd.read_csv('/home/claude/hidden-census/research/map_1470/map_1470.csv'); la=[
 be=C.iso.isin(['BEL','LUX','NLD']); d,i=cKDTree(C.loc[be,['lat','lon']].values).query(L[[la[0],lo[0]]].values); L=L[d<.08].assign(base=C.base[be].values[i[d<.08]]); v=L.groupby('base')[pc].sum(); v=v[v.index.str[:3]!='NLD']; print('1470 by province of today:',v.round(-2).to_dict())
 co=[(('Belgium',1470,'1470',k,x)) for k,x in v.items()]; pa=[('Belgium','1470',k,k,1.) for k in v.index]
 CO=pd.concat([M.CO[M.CO.scheme!='abs'],pd.DataFrame(co,columns='country year scheme unit value'.split())]); PA=pd.concat([M.PA[M.PA.scheme!='abs'],pd.DataFrame(pa,columns='country scheme unit base weight'.split())])
-for name,g_,pick,vals in (('Czechoslovakia','Czech lands and Slovakia',lambda x:x[:3]=='SVK',{1495:413500,1787:1974483}),('Romania','Romania',lambda x:x in set(M.PA[(M.PA.country=='Romania')].base),{1495:454000,1787:1440986})):
+for name,g_,pick,vals in (('Czechoslovakia','Czech lands and Slovakia',lambda x:x[:3]=='SVK',{1495:413500,1787:1974483}),('Romania','Romania',lambda x:x in set(M.PA[(M.PA.country=='Romania')].base),{1495:454000,1787:1440986}),('Germany','Germany',lambda x:x=='DEU:Schleswig-Holstein',{1283:420/618.1*.0400*16.7e6,1353:230/618.1*.0400*16.7e6})):
     bs=sorted(C[C.group==g_].base.unique()); w=dict(M.PA[M.PA.country==name][['base','weight']].values) if name=='Romania' else {x:1. for x in bs if pick(x)}
     for y,v0 in vals.items():
         t=T[T.group==g_].set_index('year').people; tot=float(np.exp(np.interp(y,t.index,np.log(t)))); CO=pd.concat([CO,pd.DataFrame([(name,y,'part','known part',v0),(name,y,'part','rest',tot-v0)],columns=CO.columns)])

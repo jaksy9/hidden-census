@@ -40,10 +40,13 @@ Hanover, Oldenburg, Brunswick | 1773 | Niedersachsen
 Thuringia and the Province of Saxony | 1880 | Sachsen-Anhalt,Thüringen
 Brandenburg | 980 | Brandenburg
 Kingdom of Saxony | 1193 | Sachsen
-Hesse and Nassau | 1489 | Hessen,Rheinland-Pfalz:.25
-Bavaria with the Palatinate | 3560 | Bayern,Rheinland-Pfalz:.3,Saarland:.1
+Hesse and Nassau | 1489 | Hessen,Rheinland-Pfalz:.13
+Bavaria with the Palatinate | 3560 | Bayern,Rheinland-Pfalz:.36,Saarland:.1
 Baden and Württemberg | 2416 | Baden-Württemberg
-Rhine Province | 1973 | Nordrhein-Westfalen:.5,Rheinland-Pfalz:.45,Saarland:.9"""
+Westphalia and Lippe | 1137 | Nordrhein-Westfalen:.5
+Rhine Province | 1973 | Nordrhein-Westfalen:.5,Rheinland-Pfalz:.51,Saarland:.9
+Rhineland-Palatinate in today's borders | 1202 | Rheinland-Pfalz
+Saarland in today's borders | 147 | Saarland"""
 NO="""Akershus | 315181 | Akershus,Østfold,Hedmark,Oppland,Buskerud,Vestfold,Telemark
 Christiansand | 113185 | Aust-Agder,Vest-Agder,Rogaland
 Bergen | 130440 | Hordaland,Sogn og Fjordane,Møre og Romsdal:.5

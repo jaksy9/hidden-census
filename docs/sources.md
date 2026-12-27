@@ -1,16 +1,16 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 565 links.
+Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 585 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
-- **180 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
+- **184 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
 - **Everything else was only read online.** Here are the link and what we noted. Such a page can change or disappear.
 - **"Read" says how far a source was read.** Without it, that was not noted. Many papers were read through a tool that returns a summary, so compare a number with the original before you publish it.
 - Titles come from arXiv and Crossref. Where neither knows the source, the short name from the notes is shown.
 
 ## Contents
 
-- [Tables of old counts](#tables-of-old-counts): 85
+- [Tables of old counts](#tables-of-old-counts): 105
 - [Data sets from GitHub](#data-sets-from-github): 24
 - [Evidence and data on past populations](#evidence-and-data-on-past-populations): 67
 - [Methods to fill gaps, and HYDE](#methods-to-fill-gaps-and-hyde): 47
@@ -110,7 +110,27 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - [Wikipedia (German): Prussian provinces, population 1816 to 1819](https://de.wikipedia.org/wiki/Provinz_Schlesien). Silesia, Posen, West Prussia, Pomerania, Brandenburg, Saxony, Rhine Province. (Read: tables read by code)
 - Ladero Quesada: [Población de las ciudades en la baja Edad Media (Castilla, Aragón, Navarra)](https://chi.guimaraes.pt/actas/1CHI/vol1/1chi-vol1-007.pdf). Castile by region in 1528 after Ruiz Martin, and the other kingdoms of Iberia about 1490. (Read: tables read in full. File: `papers/Ladero Quesada - Poblacion de las ciudades en la baja Edad Media.pdf`)
 - [The first Hungarian census 1784-1787 (1960), Hungaricana](https://library.hungaricana.hu/hu/view/NEDA_1784_elso_magyar/). Hungary by county in 1787; the site keeps programs out, so it is not used yet. (Read: not opened)
-- Pfister, Fertig, 2010: [The population history of Germany: research strategy and preliminary results](https://www.demogr.mpg.de/papers/working/wp-2010-035.pdf). totals of Germany 1500 to 1840; no old counts by region, so not used in the atlas. (Read: parts read. File: `papers/Pfister Fertig 2010 - The population history of Germany.pdf`)
+- Pfister, Fertig, 2010: [The population history of Germany: research strategy and preliminary results](https://www.demogr.mpg.de/papers/working/wp-2010-035.pdf). totals of Germany 1500 to 1840, and pairs of old counts for Bavaria, Bamberg, Oldenburg and parishes on the Rhine and the Mosel. (Read: parts read. File: `papers/Pfister Fertig 2010 - The population history of Germany.pdf`)
+- Inama-Sternegg, Häpke, 1909: [Bevölkerungswesen: population of the Middle Ages and the modern age to 1800, in Handwörterbuch der Staatswissenschaften, 3rd edition, volume 2, pages 883 to 888](https://archive.org/details/handwrterbuchd02jena). Württemberg 1598 to 1794, Hesse-Darmstadt, the Prussian provinces 1688 to 1804, Magdeburg, Electoral Saxony. (Read: section read in full. File: `papers/Handwoerterbuch der Staatswissenschaften 1909 - old population of Germany.txt`)
+- Inama-Sternegg, Häpke, 1924: [The same section in the 4th edition of the Handwörterbuch, volume 2](https://archive.org/details/handworterbuchde0002ddrl). check of the Prussian table. (Read: parts read)
+- Statistisches Landesamt Schleswig-Holstein, 1967: [Beiträge zur historischen Statistik Schleswig-Holsteins](https://www.statistischebibliothek.de/mir/servlets/MCRFileNodeServlet/SHMonografie_derivate_00000004/1226-20.pdf). Schleswig, Holstein and Lauenburg from 600 to 1803 (Wegemann) and every year from 1735 (Gudme). (Read: table read in full. File: `papers/Schleswig-Holstein 1967 - historical statistics.pdf`)
+- [Wikipedia (German): Mark Brandenburg](https://de.wikipedia.org/wiki/Mark_Brandenburg). Brandenburg from 1320 to 1801. (Read: table read by code)
+- [Wikipedia (German): Kurfürstentum Sachsen](https://de.wikipedia.org/wiki/Kurf%C3%BCrstentum_Sachsen). Electoral Saxony from 1608 to 1829, after Blaschke and Schunka. (Read: table read by code)
+- [Wikipedia (German): Herzogtum Württemberg](https://de.wikipedia.org/wiki/Herzogtum_W%C3%BCrttemberg). Württemberg in 1515. (Read: numbers read by code)
+- [Wikipedia (German): Schwäbischer Reichskreis](https://de.wikipedia.org/wiki/Schw%C3%A4bischer_Reichskreis). Swabia around 1700 and 1800. (Read: numbers read by code)
+- [Wikipedia (German): Fürstentum Braunschweig-Wolfenbüttel](https://de.wikipedia.org/wiki/F%C3%BCrstentum_Braunschweig-Wolfenb%C3%BCttel). Brunswick from 1663 to 1804. (Read: table read by code)
+- [Wikipedia (German): Herzogtum Westfalen](https://de.wikipedia.org/wiki/Herzogtum_Westfalen). Duchy of Westphalia in the 15th century. (Read: numbers read by code)
+- [Wikipedia (German): Geschichte Westfalens](https://de.wikipedia.org/wiki/Geschichte_Westfalens). Westphalian territories around 1800. (Read: table read by code)
+- [Wikipedia (German): Provinz Westfalen](https://de.wikipedia.org/wiki/Provinz_Westfalen). Westphalia in 1816. (Read: table read by code)
+- [Wikipedia (German): Rheinland-Pfalz and Saarland, population in today's borders](https://de.wikipedia.org/wiki/Rheinland-Pfalz). the Palatinate in 1815 and the Saar in 1802 and 1818. (Read: numbers read by code)
+- [Wikipedia (English): Swedish Pomerania](https://en.wikipedia.org/wiki/Swedish_Pomerania). Swedish Pomerania from 1764 to 1805. (Read: numbers read by code)
+- [Wikipedia (English): Holy Roman Empire](https://en.wikipedia.org/wiki/Holy_Roman_Empire). Bavaria in the early 17th century, after Wilson 2009. (Read: numbers read by code)
+- [eMecklenburg: history of Mecklenburg](https://www.emecklenburg.de/Mecklenburg/l21.php). Mecklenburg in 1496 from the imperial tax lists. (Read: search extract only)
+- [Jüdische Konversionen im 18. Jahrhundert im Herzogtum Mecklenburg-Schwerin](https://www.academia.edu/90306388/J%C3%BCdische_Konversionen_im_18_Jahrhundert_im_Herzogtum_Mecklenburg_Schwerin). quotes Rudert: Mecklenburg in 1703 and 1819. (Read: search extract only)
+- [Historisches Lexikon Bayerns: Städte und Märkte in Altbayern](https://www.historisches-lexikon-bayerns.de/Lexikon/St%C3%A4dte_und_M%C3%A4rkte_in_Altbayern_(Mittelalter/Fr%C3%BChe_Neuzeit)). Old Bavaria and its towns at the end of the Old Empire. (Read: search extract only)
+- Ref, Eberhard: [Pfälzisches Mühlenlexikon: mills to 1789 by territory](https://www.eberhard-ref.net/pf%C3%A4lzisches-m%C3%BChlenlexikon/%C3%BCbersichten/m%C3%BChlen-bis-1789-nach-pol-herrschaften/). quotes Heinz 2010: Duchy of Zweibrücken from 1606 to 1780. (Read: parts read. File: `tables/Web pages read for Germany.zip`)
+- [Geschichtsforum: Tote im 30-jährigen Krieg](https://www.geschichtsforum.de/thema/tote-im-30-jaehrigen-krieg.17705/). quotes the loss classes of Franz 1979 by region. (Read: through a summary)
+- Pfister, 2020: [Urban population in Germany, 1500 to 1850](https://www.wiwi.uni-muenster.de/oeew/sites/oeew/files/CQE_paper/cqe_wp_90_2020.pdf). the city of Brunswick in 1671. (Read: parts read. File: `papers/Pfister 2020 - Urban population in Germany 1500 to 1850.pdf`)
 
 ## Data sets from GitHub
 

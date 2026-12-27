@@ -6,7 +6,7 @@ A first complete map: 1,282 regions, every century from 1000 to 1800, each numbe
 
 | | 1000 | 1100 | 1200 | 1300 | 1400 | 1500 | 1600 | 1700 | 1800 |
 |---|---|---|---|---|---|---|---|---|---|
-| Europe, million | 36 | 44 | 57 | 81 | 61 | 78 | 100 | 115 | 185 |
+| Europe, million | 36 | 44 | 57 | 81 | 61 | 76 | 99 | 112 | 179 |
 | East Asia, million | 71 | 111 | 128 | 98 | 95 | 125 | 177 | 194 | 362 |
 
 ## Is it better than HYDE?
@@ -20,9 +20,21 @@ HYDE and our map disagree on where 19 to 32 % of all people lived, depending on 
 ## How it works
 
 1. **Country totals.** Published estimates (McEvedy and Jones, Maddison, HYDE). Where there are counts, the counts.
-2. **Regions.** About 3,900 old numbers from 22 countries. Every region has a long-run place in its country. A war or an epidemic moves it away, and it comes back slowly, over about 400 years. On the hidden counts of the first round this rule was a little better than a straight line between two counts (10.7 % against 11.4 % in the wrong region). How long the memory is, the counts do not say clearly: 400 and 800 years do equally well. HYDE's pattern is the background where nothing is known.
+2. **Regions.** About 3,900 old numbers from 22 countries, and 21 series of single German territories. Every region has a long-run place in its country. A war or an epidemic moves it away, and it comes back slowly, over about 400 years. On the hidden counts of the first round this rule was a little better than a straight line between two counts (10.7 % against 11.4 % in the wrong region). How long the memory is, the counts do not say clearly: 400 and 800 years do equally well. HYDE's pattern is the background where nothing is known.
 3. **Ranges.** The misses on the hidden counts set the width. For a typical region the range goes from half to double. With the countries left out, ranges of 80 % held the hidden number in 80 % of the cases (China 58 %). China needs its own, wider ranges, because its regions rose and fell much more.
 4. **Inside a region** people are spread mostly evenly. In England this was better than HYDE's pattern.
+
+## Germany
+
+![Germany in 1618, 1650, 1700 and 1800](germany_1618_1800.png)
+
+Germany had no count of the whole country before 1816, but many of its territories made tax lists, church lists and counts of their own. We collected 21 such series, from Holstein to Württemberg ([germany_territories.csv](germany_territories.csv)). Each one says how full a territory was compared with 1800. A region takes the level of the territories in it.
+
+- **The Thirty Years' War is now in the data.** The territories together fall from 10.8 to 7.9 million. Württemberg had only 37 % of its people of 1622 left in 1652. Schleswig and Holstein lost about a tenth. A national estimate by Pfister and Fertig (2010), cut to the same borders, falls from 11.6 to 6.8 million.
+- **HYDE has too many people in Germany.** For 1800 it has 22.8 million. The state counts of 1816 add up to 17.6 million, without a few small states. HYDE and Maddison seem to use the borders of 1871, which were much larger. Our first version had the same mistake, and it is corrected now: 16.7 million in 1800.
+- **HYDE has twice the people of 1816 in Westphalia** and 1.7 times those in Saxony.
+- **How much the old lists change:** with the count of 1816 alone, 4 to 13 % of the people would sit in another region than the territories say. For HYDE it is 6 to 19 %. In 1655 HYDE is closer than the count of 1816 alone.
+- **What is weak here:** the series cover a part of each region, and we take the rest to have moved the same way. Thuringia has no series. Mecklenburg has none for the years of the war. The list after the war is of 1669 for Hesse, so its loss looks too small. Lower Saxony and the Rhine have no list from before the war, so we used the small losses that Franz (1979) gives for the north-west. The estimate of 200,000 people in Brandenburg in 1320 is left out, because it would mean that the Black Death brought growth. These estimates start from the count of 1816, so they are not a fair test against HYDE and are not among the 33 hidden counts.
 
 ## What we found on the way
 
@@ -34,9 +46,10 @@ HYDE and our map disagree on where 19 to 32 % of all people lived, depending on 
 
 ## What is weak
 
-- **Before 1100 most of the map is a guess.** 85 % of the people in 1000 live in regions whose first count is later, and 10 % in regions without any old count.
+- **Before 1100 most of the map is a guess.** 86 % of the people in 1000 live in regions whose first count is later, and 9 % in regions without any old count.
 - **No old regional counts yet** for the Czech lands, Wales, Finland and most of Hungary. There the pattern is HYDE's, with wide ranges (typically 3 times up or down). The Hungarian census of 1787 is online, but the site keeps programs out.
-- **Only one late count** for Germany (1816), Norway (1769), Denmark (1787) and Switzerland (1798). It fixes the late centuries and says little about the early ones. The losses of the Thirty Years' War in Germany are therefore not in the map.
+- **Only one late count** for Norway (1769), Denmark (1787) and Switzerland (1798). It fixes the late centuries and says little about the early ones.
+- **Germany before 1816** rests on single territories, not on a count of the whole country. See below.
 - Old regions were placed on today's provinces by hand, with rough shares where borders cut through.
 - The numbers for Austria, Poland, the Netherlands before 1795, and Japan before 1721 are estimates by researchers, not counts. HYDE may use some of the same ones.
 - The Portuguese shares of 1527 come from rounded student notes and need a better source.
@@ -51,6 +64,7 @@ HYDE and our map disagree on where 19 to 32 % of all people lived, depending on 
 | `atlas_tests.csv` | the hidden counts, with the share of people in the wrong region |
 | `data_west.py`, `data_east.py`, `data_more.py`, `scotland.txt`, `kuni.txt` | the old counts and where their regions lie today |
 | `build.py`, `china_add.py` | put all counts into one form |
+| `germany.py`, `germany_territories.csv`, `germany_test.py` | the 21 German series, how they become regions, and the comparison with HYDE |
 | `method.py`, `tests.py`, `gpfit.py` | the method, the list of hidden counts, and the search for the best rule |
 | `ranges.py`, `totals.py`, `atlas.py`, `grid.py` | ranges, country totals, the atlas, the half-degree map. `all.sh` runs everything in order |
 
