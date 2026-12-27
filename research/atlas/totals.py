@@ -1,0 +1,62 @@
+"""How many people lived in every country in every century: three published world estimates and, where there are counts, the counts"""
+import numpy as np, pandas as pd, sys, re
+sys.path.insert(0,'/home/claude/night/atlas'); from wikipedia_page import text,tables,rows
+from method import *
+CEN=[1000,1100,1200,1300,1400,1500,1600,1700,1800]
+G={ # group: (today's countries or old regions, McEvedy row, Maddison row)
+'England and Wales':('ENG WAL','1a.',None),'Scotland':('SCO','1b.',None),'Ireland':('IRL','1c.',None),'Denmark':('DNK FRO','2a.','Denmark'),'Sweden':('SWE','2b.','Sweden'),'Norway':('NOR','2c.','Norway'),'Finland':('FIN ALD','2d.','Finland'),'France':('FRA MCO','3.','France'),
+'Belgium and Luxembourg':('BEL LUX','4a.','Belgium'),'Netherlands':('NLD','4b.','Netherlands'),'Germany':('DEU','5.','Germany'),'Poland':('POL','6.','Poland'),'Czech lands and Slovakia':('CZE SVK','8.','Czechoslovakia'),'Switzerland':('CHE LIE','9a.','Switzerland'),'Austria':('AUT','9b.','Austria'),'Hungary':('HUN','10.','Hungary'),'Romania':('ROU','11.','Romania'),
+'Spain':('ESP AND GIB','12a.','Spain'),'Portugal':('PRT','12b.','Portugal'),'Italy':('ITA SMR VAT','13.','Italy'),'Former Yugoslavia':('SRB KOS BIH HRV SVN MNE MKD','14a.','Yugoslavia'),'Albania':('ALB','14b.','Albania'),'Greece':('GRC','14c.','Greece'),'Bulgaria':('BGR','14d.','Bulgaria'),'Turkey in Europe':('TUR','14e.',None),
+'Russia, Ukraine, Belarus, Baltic':('RUS UKR BLR LTU LVA EST MDA','7.',None),'Iceland':('ISL','15c.',None),'Malta':('MLT','15b.',None),
+'China':('CNP','4c.',None),'Korea':('KOR','5.',None),'Japan':('JPN','6.',None)}
+J=text('ja','歴史上の推定地域人口'); TJ=tables(J)
+def me(i,key):
+    R=rows(TJ[i]); h=R[0]
+    for r in R[1:]:
+        o=len(r)-len(h); n=r[o if o>0 else 0]
+        if n.startswith(key): return {int(h[j]):float(re.sub(r'[^\d]','',r[j+o]))*1000 for j in range(len(h)) if re.fullmatch(r'\d+',h[j]) and 900<int(h[j])<1860 and 0<=j+o<len(r) and re.sub(r'[^\d]','',r[j+o])}
+RM=rows(tables(text('en','Demographics of Europe'))[1]); MA={re.sub(r'\W+$','',r[1]):{y:float(re.sub(r'[^\d]','',r[k]))*1000 for y,k in ((1000,3),(1500,4),(1600,5),(1700,6),(1820,7)) if k<len(r) and re.sub(r'[^\d]','',r[k])} for r in RM[1:] if len(r)>7}
+OWN={'England and Wales':{1086:(1.75e6,1.4e6,2.2e6),1290:(5.05e6,4.3e6,5.8e6),1377:(2.65e6,2.3e6,3.1e6)},   # England from our maps of 1086, 1290, 1377 plus about 5 % for Wales
+'China':{1102:(94.9e6,82e6,110e6),1393:(71.7e6,63e6,84e6),1820:(353.5e6,328e6,392e6)},
+'Korea':{1400:(5.73e6,4.5e6,8e6),1500:(9.42e6,5.5e6,10.5e6),1600:(11.72e6,9e6,14e6),1700:(14.35e6,9.5e6,16e6),1750:(18.65e6,12e6,19.5e6),1790:(18.22e6,12e6,19e6)},
+'Austria':{1527:(1.516e6,1.3e6,1.75e6),1600:(1.805e6,1.6e6,2.0e6),1700:(2.12e6,1.95e6,2.3e6),1754:(2.728e6,2.65e6,2.8e6),1800:(3.064e6,3.0e6,3.13e6)},
+'Italy':{1000:(5.2e6,3.8e6,7e6),1100:(6.5e6,4.9e6,8.5e6),1300:(12.5e6,10.3e6,14.5e6),1400:(8.0e6,6.6e6,9.6e6),1500:(9.0e6,8.0e6,10.5e6),1600:(13.27e6,12.1e6,14.0e6),1700:(13.48e6,12.6e6,14.3e6),1800:(18.09e6,17.4e6,18.8e6)},
+'Japan':{900:(5.9e6,4.4e6,7.0e6),1150:(6.2e6,5.5e6,7.0e6),1280:(6.0e6,5.6e6,8.5e6),1450:(10e6,8e6,13e6),1600:(15e6,12.27e6,19e6),1700:(28.3e6,26e6,30e6),1800:(30.6e6,29e6,33e6)}}
+FL={1000:.30,1100:.28,1200:.25,1300:.22,1400:.22,1500:.18,1600:.15,1700:.12,1800:.08}   # my choice: no range is narrower than this unless there are counts
+def ip(d,y,gap=160):
+    Y=sorted(d); 
+    if y in d: return d[y]
+    a=[t for t in Y if t<y]; b=[t for t in Y if t>y]
+    if a and b and b[0]-a[-1]<=gap*2: w=(y-a[-1])/(b[0]-a[-1]); return float(np.exp((1-w)*np.log(d[a[-1]])+w*np.log(d[b[0]])))
+    return None
+pre=C.base.str.split(':').str[0]; eu=(C.area=='EU'); keep=np.ones(len(C),bool); keep&=~((C.iso=='RUS')&(C.lon>=60)); keep&=~((C.iso=='TUR')&~((C.lat>40.0)&(C.lon<29.05)&~((C.lat<40.45)&(C.lon>26.6)|(C.lat<40.25)&(C.lon>26.2)))); keep&=~((C.iso=='RUS')&(C.lat<45.5)&(C.lon>37))
+C['group']=''
+for g_,(p,_,_) in G.items(): C.loc[pre.isin(p.split())&keep,'group']=g_
+C.loc[C.iso.isin(['MNG','TWN'])&(C.group==''),'group']='Mongolia'; C.loc[C.iso=='TWN','group']=np.where(C.group[C.iso=='TWN']=='China','China','Taiwan'); C.loc[(pre=='CNO'),'group']='China beyond the provinces'
+hy={y:pd.Series(hyde(y)).groupby(C.group.values).sum() for y in CEN}; out=[]
+for g_ in [x for x in C.group.unique() if x]:
+    p,mk,mk2=G.get(g_,(None,None,None)); M=me(10 if g_ in('China','Korea','Japan') else 7,mk) if mk else None
+    if g_=='France': M.pop(1600)     # printed as 10,500 thousand between 15,000 and 21,000: a slip in the page
+    for y in CEN:
+        s={'HYDE':hy[y][g_]}; 
+        if M and ip(M,y): s['McEvedy']=ip(M,y)
+        if mk2 in MA and ip(MA[mk2],y,260): s['Maddison']=ip(MA[mk2],y,260)
+        s={k:v for k,v in s.items() if v}; f=FL[y]; o=OWN.get(g_,{}); own=None
+        if o and min(o)<=y<=max(o)+20 or (g_=='China' and y==1800): c=ip({k:v[0] for k,v in o.items()},min(y,max(o)),400); own=c,ip({k:v[1] for k,v in o.items()},min(y,max(o)),400),ip({k:v[2] for k,v in o.items()},min(y,max(o)),400); near=min(abs(k-y) for k in o)
+        L=list(s.values())
+        if not L: print('nothing for',g_,y); L=[1.]
+        if own and near<=30: c,lo,hi=own
+        elif own and near<=60: c=float(np.exp(.5*np.log(own[0])+.5*np.mean(np.log(L)))); lo,hi=min(own[1],c*(1-f)),max(own[2],c/(1-f))
+        else:
+            if g_=='Korea': L=[L[1],L[1]*5.73/3.5] if len(L)>1 else L
+            c=float(np.exp(np.median(np.log(L)))) if len(L)>2 else float(np.exp(np.mean(np.log(L)))); lo,hi=min(min(L),c*(1-f)),max(max(L),c/(1-f))
+        out.append(dict(group=g_,year=y,people=c,low=lo,high=hi,**s))
+t=pd.DataFrame(out)
+# China between the counts: the wars and epidemics make a straight line between counts wrong, so the published curve gives the shape
+c=t.group=='China'; M=me(10,'4c.'); own=OWN['China']
+for y in CEN:
+    r=c&(t.year==y); near=min(own,key=lambda k:abs(k-y)); adj={k:own[k][0]/ip({**M,1820:373e6},k) for k in own}; a=float(np.interp(y,sorted(adj),[adj[k] for k in sorted(adj)])); v=M[y]*a; h=hy[y]['China']; f=FL[y]+(.1 if min(abs(k-y) for k in own)>50 else 0); t.loc[r,['people','low','high']]=[v,min(v*(1-f),h),max(v/(1-f),h)]
+r=c&(t.year==1100); t.loc[r,['people','low','high']]=[94.5e6,82e6,110e6]; r=c&(t.year==1400); t.loc[r,['people','low','high']]=[72.5e6,63e6,85e6]
+t.assign(**{k:t[k].round(-3) for k in t.columns if k not in('group','year')}).to_csv(B+'totals.csv',index=False); C.to_pickle(B+'cells3.pkl')
+p=t.pivot(index='group',columns='year',values='people')/1e6; print(p.round(1).to_string()); e=[g_ for g_ in p.index if g_ not in('China','Korea','Japan','Mongolia','Taiwan','China beyond the provinces')]; print('Europe',p.loc[e].sum().round(1).tolist(),'HYDE',[round(hy[y][e].sum()/1e6,1) for y in CEN]); print('HYDE China',[round(hy[y]['China']/1e6,1) for y in CEN],'Korea',[round(hy[y]['Korea']/1e6,1) for y in CEN],'Japan',[round(hy[y]['Japan']/1e6,1) for y in CEN])
+q=t[t.group.isin(['China','France','Germany','England and Wales','Japan','Korea'])&t.year.isin([1000,1200,1300,1500,1700])]; print((q.assign(r=(q.low/1e6).round(1).astype(str)+'-'+(q.high/1e6).round(1).astype(str)).pivot(index='group',columns='year',values='r')).to_string())

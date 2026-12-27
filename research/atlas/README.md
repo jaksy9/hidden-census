@@ -1,0 +1,56 @@
+# Europe and East Asia from 1000 to 1800
+
+A first complete map: 1,282 regions, every century from 1000 to 1800, each number with a range.
+
+![Maps for five centuries](atlas_maps.png)
+
+| | 1000 | 1100 | 1200 | 1300 | 1400 | 1500 | 1600 | 1700 | 1800 |
+|---|---|---|---|---|---|---|---|---|---|
+| Europe, million | 36 | 44 | 57 | 81 | 61 | 78 | 100 | 115 | 185 |
+| East Asia, million | 71 | 111 | 128 | 98 | 95 | 125 | 177 | 194 | 362 |
+
+## Is it better than HYDE?
+
+![Our rule and HYDE on hidden counts](atlas_tests.png)
+
+We hid 28 old counts of 12 countries, one after the other, and worked them out from the other counts. The settings were chosen on the other countries only. Our rule was closer to the hidden count than HYDE in 25 of 28. Averaged over the countries, it puts 10.7 % of the people into the wrong region, HYDE 16.0 %. HYDE is as good as we are for Austria and France, and in Korea in 1432.
+
+HYDE and our map disagree on where 19 to 31 % of all people lived, depending on the century.
+
+## How it works
+
+1. **Country totals.** Published estimates (McEvedy and Jones, Maddison, HYDE). Where there are counts, the counts.
+2. **Regions.** About 3,800 old numbers from 16 countries. Every region has a long-run place in its country. A war or an epidemic moves it away, and it comes back slowly, over about 400 years. On the hidden counts this rule is a little better than a straight line between two counts (10.7 % against 11.4 % in the wrong region). HYDE's pattern is the background where nothing is known.
+3. **Ranges.** The misses on the hidden counts set the width. For a typical region the range goes from half to double. With the countries left out, ranges of 80 % held the hidden number in 78 % of the cases. China needs its own, wider ranges, because its regions rose and fell much more.
+4. **Inside a region** people are spread mostly evenly. In England this was better than HYDE's pattern.
+
+## What we found on the way
+
+- **China in 1200.** The belt between the Jin and the Song, along the Huai and the Han, was almost empty. The counts of 1207 and 1223 show it, HYDE does not.
+- **Sichuan** fell from about 12 million in 1200 to 1 million in 1300.
+- **HYDE has a jump** in the lands of former Yugoslavia: 1.9 million in 1100, 3.6 in 1200, 2.2 in 1300. We smooth such jumps out.
+- **HYDE puts 22 million people into Manchuria in 1800**, McEvedy and Jones 6 million together with Inner Mongolia. We use the lower number and keep HYDE's as the top of the range.
+- **A slip in Vauban's table:** Limoges is printed as 385,000 in the copy we used. The printed total only fits with 585,000.
+
+## What is weak
+
+- **Before 1100 most of the map is a guess.** 81 % of the people in 1000 live in regions whose first count is later, and 14 % in regions without any old count.
+- **No old regional counts yet** for Germany, Poland, the Czech lands, Scotland, Wales, Denmark, Norway, Finland, Switzerland, and most of Hungary. There the pattern is HYDE's, with wide ranges (typically 2.5 times up or down).
+- Old regions were placed on today's provinces by hand, with rough shares where borders cut through.
+- The numbers for Austria, the Netherlands before 1795, and Japan before 1721 are estimates by researchers, not counts. HYDE may use some of the same ones.
+- The Portuguese shares of 1527 come from rounded student notes and need a better source.
+- The north of China has no usable count in 1290. Its level is taken between 1207 and 1393.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `atlas_countries.csv` | people by country and century with range, beside HYDE |
+| `atlas_regions_free.csv` | the same by region, for the countries whose sources may be shared. England, the Netherlands, Italy, Spain and Sweden are left out because of the rights |
+| `atlas_tests.csv` | the hidden counts, with the share of people in the wrong region |
+| `data_west.py`, `data_east.py`, `kuni.txt` | the old counts and where their regions lie today |
+| `build.py`, `china_add.py` | put all counts into one form |
+| `method.py`, `tests.py`, `gpfit.py` | the method, the list of hidden counts, and the search for the best rule |
+| `ranges.py`, `totals.py`, `atlas.py`, `grid.py` | ranges, country totals, the atlas, the half-degree map. `all.sh` runs everything in order |
+
+The code is a record of our run: it reads HYDE, the China files of [research/china](../china/README.md), the England squares and some tables that are not in this repo. Sources: [docs/sources.md](../../docs/sources.md), marked `research/atlas/README.md`. Tables from Wikipedia are CC BY-SA.

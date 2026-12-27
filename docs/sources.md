@@ -1,6 +1,6 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 538 links.
+Every page, paper and data set behind this project, collected from 24 to 26 December 2026: 556 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
 - **167 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
@@ -10,7 +10,7 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 
 ## Contents
 
-- [Tables of old counts](#tables-of-old-counts): 58
+- [Tables of old counts](#tables-of-old-counts): 76
 - [Data sets from GitHub](#data-sets-from-github): 24
 - [Evidence and data on past populations](#evidence-and-data-on-past-populations): 67
 - [Methods to fill gaps, and HYDE](#methods-to-fill-gaps-and-hyde): 47
@@ -84,6 +84,24 @@ Every page, paper and data set behind this project, collected from 24 to 26 Dece
 - 1959: [Poll-tax payers of 1377 (Victoria County History, Wiltshire, volume 4)](https://www.british-history.ac.uk/vch/wilts/vol4/pp304-313). taxpayers of 529 villages and towns; all rights reserved. (Read: whole table read by code)
 - Hoskins and McKinley (editors), 1955: [Victoria County History, Leicestershire, volume 3, population tables, pages 129 to 175](https://archive.org/details/victoriahistory03pageuoft). taxpayers of 236 places in 1377. (Read: table II read from the photo of the pages. File: `datasets/England 1086 to 1377/leicestershire_1377.csv`)
 - [Wikipedia: towns and cities in England by historical population](https://en.wikipedia.org/wiki/List_of_towns_and_cities_in_England_by_historical_population). sizes of 54 towns in 1086 and 1377, after Russell and Darby. (Read: tables read through a fetch tool)
+- Lot, 1929: [L'état des paroisses et des feux de 1328 (list of parishes and hearths)](http://sourcesmedievales.unblog.fr/). hearths of France in 1328 by bailiwick; added up to 0.2 % off the printed total. (Read: list read by code)
+- Vauban, 1707: [La dixme royale, chapter 7: people of France by generality around 1700](http://echo.auxerre.free.fr/dossier_telechargement/Vauban/La%20dixme%20royale.pdf). 28 regions of France around 1700; Limoges is printed as 385,000 there, the printed total needs 585,000. (Read: table read in full)
+- Instituto Nacional de Estadística: [Censo de Pecheros 1528](https://www.ine.es/prodyser/pubweb/censo_pecheros/tomo1.pdf). tax households of Castile by district. (Read: summary table read in full)
+- Palma, Reis, Zhang, 2019: [Reconstruction of regional and national population: Portugal 1527-1864](https://pure.manchester.ac.uk/ws/files/131903948/PalmaReisZhang2019.pdf). what the Portuguese counts of 1527 to 1864 are. (Read: parts read)
+- [Portuguese households by province 1527 (student notes, rounded shares)](https://www.studocu.com/pt/document/universidade-nova-de-lisboa/history-of-modern-portugal-15th-17th-century/apontamentos-historia-portugal-moderno/2094971). shares of six provinces in 1527; a better source should replace it. (Read: search result only)
+- [A população portuguesa nos inícios de século XIX](https://www.cepese.pt/). people of Portugal by province in 1801. (Read: search result only)
+- Klein; Statistik Austria, 1973: [Population of the Austrian provinces since 1527, at bevoelkerung.at](http://bevoelkerung.at/). the nine provinces in 1527, 1600, 1700, 1754, 1800; adds up to the printed totals. (Read: tables read by code)
+- Bruk, Kabuzan: [Numbers and settlement of the Russian people 1678-1917](https://www.politpros.com/journal/read/?ID=431). people of 16 regions of Russia in 1678, 1719, 1782, 1795. (Read: tables read through a fetch tool)
+- Barkan, Todorov, 1983: [Taxable households in the Balkan provinces 1520-1535, in a thesis of METU](https://open.metu.edu.tr/bitstream/handle/11511/15676/index.pdf). hearths of 26 Ottoman provinces. (Read: table read in full)
+- National Institute of Korean History: [Households and people by province, 1404 to 1432](https://contents.history.go.kr/mobile/nh/view.do?levelId=nh_025_0020_0010_0020). eight provinces of Korea in 1432. (Read: table read through a fetch tool)
+- National Institute of Korean History: [People by province, 1648 to 1910](https://contents.history.go.kr/mobile/nh/view.do?levelId=nh_033_0020_0010_0020). eight provinces of Korea and Seoul in 1669 to 1807. (Read: table read through a fetch tool)
+- Kwon, Shin, 1977: [Population of Korea 1400 to 1850 (estimates)](https://contents.nahf.or.kr/item/level.do?levelId=edeah.d_0004_0030_0020_0030). totals of Korea. (Read: search result only)
+- Ma Duanlin, 1317: [Wenxian tongkao, chapter 11: households by circuit in 1223](http://www.guoxue123.com/shibu/0401/01wxtk/012.htm). the south of China in 1223 by 15 circuits; rows add up to the printed total within 100. (Read: passage read in full)
+- Kocsis: [Changing ethnic patterns: Slovakia, Transcarpathia and others](https://hungarian-geography.hu/konyvtar/kiadv/etnika/ethnicMAP/002_session_e.html). people of Upper Hungary in 1495 and 1787. (Read: parts read)
+- [Wikipedia (Japanese): population of Japan before modern times](https://ja.wikipedia.org/wiki/近代以前の日本の人口統計). estimates by province for 725, 800, 900, 1150, 1600 after Kito. (Read: table read by code)
+- McEvedy, Jones, 1978: [Atlas of World Population History, table in Japanese Wikipedia](https://ja.wikipedia.org/wiki/歴史上の推定地域人口). country totals 1000 to 1800; France 1600 is misprinted there and left out. (Read: tables read by code)
+- Maddison: [Wikipedia: Demographics of Europe](https://en.wikipedia.org/wiki/Demographics_of_Europe). country totals 1000 to 1820. (Read: table read by code)
+- Federico, Malanima, 2004: [Progress, decline, growth: product and productivity in Italian agriculture](https://web.stanford.edu/~avner/Greif_228_2005/Federico%20and%20Malanima%202004%20EHR%201000-2000.pdf). totals of Italy 1000 to 1800. (Read: search result only)
 
 ## Data sets from GitHub
 
