@@ -1,16 +1,16 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 27 December 2026: 612 links.
+Every page, paper and data set behind this project, collected from 24 to 27 December 2026: 616 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
-- **198 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
+- **201 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
 - **Everything else was only read online.** Here are the link and what we noted. Such a page can change or disappear.
 - **"Read" says how far a source was read.** Without it, that was not noted. Many papers were read through a tool that returns a summary, so compare a number with the original before you publish it.
 - Titles come from arXiv and Crossref. Where neither knows the source, the short name from the notes is shown.
 
 ## Contents
 
-- [Tables of old counts](#tables-of-old-counts): 132
+- [Tables of old counts](#tables-of-old-counts): 136
 - [Data sets from GitHub](#data-sets-from-github): 24
 - [Evidence and data on past populations](#evidence-and-data-on-past-populations): 67
 - [Methods to fill gaps, and HYDE](#methods-to-fill-gaps-and-hyde): 47
@@ -158,6 +158,10 @@ Every page, paper and data set behind this project, collected from 24 to 27 Dece
 - Neigebaur, J. F., 1854: [Beschreibung der Moldau und Walachei](https://archive.org/details/beschreibungdermoldauundwalachei). families by district: Moldavia 1838 (pages 116 and 117), Wallachia 1844 (pages 125 to 127). (Read: the tables read from the page pictures, sums checked. File: `tables/Moldavia 1838 and Wallachia 1844 by district - from Neigebaur 1854.csv`)
 - Арсеньев, Константин Иванович, 1848: [Статистические очерки России](https://archive.org/details/statisticheskieocherkirossii69). people of the Russian governorates in 1846; not used, too late. (Read: one table seen)
 - [Wikipedia (English): Bessarabia](https://en.wikipedia.org/wiki/Bessarabia). people of Bessarabia in the Russian count of 1817. (Read: text read by code)
+- Canzler, Johann Georg, 1776: [Mémoires pour servir à la connoissance des affaires politiques et économiques du royaume de Suède](https://archive.org/details/memoirespourserv00canz). people of Sweden and Finland by province in 1754 and 1769 (table XVII, after page 174). (Read: the table read from the page picture, sums checked. File: `tables/Finland 1754, 1769 and 1800 by province.csv`)
+- Rühs, Friedrich, 1809: [Finland und seine Bewohner](https://archive.org/details/10452453bsb). people of Finland in 1749 and 1800, by province (page 291) and by landscape (pages 371 to 403). (Read: the pages read from the pictures, sum checked. File: `tables/Finland 1754, 1769 and 1800 by province.csv`)
+- Büsching, Anton Friedrich; Rühs, Friedrich, 1807: [Schweden (new edition of Büsching’s Erdbeschreibung)](https://archive.org/details/10714417bsb). people of the Finnish provinces in 1795 (pages 101 and 102) and of the landscapes in 1800. (Read: the pages read from the pictures; one number of 1795 is blurred, so 1795 is not used. File: `tables/Finland 1754, 1769 and 1800 by province.csv`)
+- Helske, Jouni and others, 2020: [finpop: births and deaths of 197 Finnish parish units, 1648 to 1850](https://github.com/helske/finpop). births by parish; not used, because the units have numbers and no names. (Read: data read by code; no licence, so not copied here)
 
 ## Data sets from GitHub
 

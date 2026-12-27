@@ -13,14 +13,14 @@ A first complete map: 1,282 regions, every century from 1000 to 1800, each numbe
 
 ![Our rule and HYDE on hidden counts](atlas_tests.png)
 
-We hid 38 old counts of 18 countries, one after the other, and worked them out from the other counts. The settings were chosen on the other countries only. Our rule was closer to the hidden count than HYDE in 34 of 38. Averaged over the countries, it puts 10.6 % of the people into the wrong region, HYDE 14.8 %. HYDE is as good as we are for Austria and France, for Korea in 1432 and for Poland in 1662.
+We hid 40 old counts of 19 countries, one after the other, and worked them out from the other counts. The settings were chosen on the other countries only. Our rule was closer to the hidden count than HYDE in 36 of 40. Averaged over the countries, it puts 10.4 % of the people into the wrong region, HYDE 14.9 %. HYDE is as good as we are for Austria and France, for Korea in 1432 and for Poland in 1662.
 
 HYDE and our map disagree on where 20 to 32 % of all people lived, depending on the century.
 
 ## How it works
 
 1. **Country totals.** Published estimates (McEvedy and Jones, Maddison, HYDE). Where there are counts, the counts.
-2. **Regions.** About 4,200 old numbers from 24 countries, and 21 series of single German territories. Every region has a long-run place in its country. A war or an epidemic moves it away, and it comes back slowly, over about 400 years. On the hidden counts of the first round this rule was a little better than a straight line between two counts (10.7 % against 11.4 % in the wrong region). How long the memory is, the counts do not say clearly: 400 and 800 years do equally well. HYDE's pattern is the background where nothing is known.
+2. **Regions.** About 4,250 old numbers from 24 countries, and 21 series of single German territories. Every region has a long-run place in its country. A war or an epidemic moves it away, and it comes back slowly, over about 400 years. On the hidden counts of the first round this rule was a little better than a straight line between two counts (10.7 % against 11.4 % in the wrong region). How long the memory is, the counts do not say clearly: 400 and 800 years do equally well. HYDE's pattern is the background where nothing is known.
 3. **Ranges.** The misses on the hidden counts set the width. For a typical region the range goes from half to double. With the countries left out, ranges of 80 % held the hidden number in 82 % of the cases (China 68 %). China needs its own, wider ranges, because its regions rose and fell much more.
 4. **Inside a region** people are spread mostly evenly. In England this was better than HYDE's pattern.
 
@@ -47,14 +47,16 @@ These had no old count by region, or a single rough one. Now they have:
 | Bohemia | 1702 by district (salt census, people over ten years old); 1820 by district | Czech Wikipedia after Maur and Píšová 1994; Ponfikl 1822 |
 | Moravia | 1775 by district | Schwoy 1793 and 1794 |
 | Wales | 1801 by county, and all of Wales in 1292, 1536, 1620 and 1770 | census report of 1861, Demography of Wales |
-| Finland | 1850 by province; the south-east that was Russian in 1755 and 1802 | Statistical Yearbook 1972, Swedish Wikipedia |
+| Finland | 1754 and 1769 by province (4); 1800 by province (6) and by old landscape (8); 1850 by province; the south-east that was Russian in 1755 and 1802 | Canzler 1776, Rühs 1809 and 1807, Statistical Yearbook 1972, Swedish Wikipedia |
 | Norway | 1665 and 1769 by county | Aschehoug 1890 |
 
-The tables of 1495, 1665, 1769, 1801 and 1820 add up to their printed totals exactly. The table of 1805 fits once the Croatian counties are added that it leaves out. The six districts of Moravia miss the printed total by 264 people. The old counties of Hungary and the districts of the Czech lands were placed by the towns that lay in them.
+The tables of Hungary 1495, Norway 1665 and 1769, Wales 1801 and Bohemia 1820 add up to their printed totals exactly. The table of 1805 fits once the Croatian counties are added that it leaves out. The six districts of Moravia miss the printed total by 264 people. The old counties of Hungary and the districts of the Czech lands were placed by the towns that lay in them.
 
 - **Hungary turned around.** In 1495 the hills of the south-west were full: Baranya and Tolna had about twice the people that HYDE gives them. After the Turkish wars the south never got this place back. HYDE does not show it.
 - **Slovakia held about 15 % of the people of the Czech lands and Slovakia in 1500, and 30 % in 1800.**
-- **Finland:** in 1800 HYDE puts almost twice as many people into the region of Helsinki as the counts, and half as many into Southern Savonia. The Åland islands have less than a third of their people in HYDE.
+- **Finland:** in 1800 HYDE puts almost twice as many people into the region of Helsinki as the counts, half as many into the region of Turku, and a third as many into Southern Savonia. The Åland islands have a fifth of their people in HYDE.
+- **The Finnish numbers.** The column of 1769 adds up to its printed total exactly, the one of 1754 is 100 people short. The Swedish half of the same table differs from the Swedish series we had by 1 to 2 %. For 1800 Rühs prints people per square mile. Multiplied by the area they give 838,000, his total is 837,000. His numbers by landscape are rounded to ten thousands. The two lists of 1800 do not fit each other exactly, so the map takes a middle way: it is within 6 % of the provinces and of the landscapes.
+- **Finland as a hidden count:** 1754 (four provinces and the Russian part), with 1769 hidden too, 6.5 % in the wrong place against 20.9 % for HYDE. 1800, from 1850 alone, 7.1 against 15.2 %.
 - **Hidden counts:** 1702 in Bohemia, 4.6 % in the wrong region against 5.8 % for HYDE. Norway 1665: 10.6 against 12.2 %. Hungary 1495: 15.0 against 16.4 %. The gain is small here, because we have only one later count to work from.
 
 ## Russia, Ukraine, the Baltic lands, Galicia and Romania
@@ -88,7 +90,7 @@ The tables of Hassel, Becher and Moldavia add up to their printed totals exactly
 
 - **Before 1100 most of the map is a guess.** 87 % of the people in 1000 live in regions whose first count is later, and 7 % in regions without any old count.
 - **Between 1495 and 1800 Hungary has no count.** The Turkish time is missing: the empty years around 1700 in the Banat and the Batschka do not show. A tax list of 1720 exists (Acsády 1896), but we have not found it online.
-- **Finland has no count by region before 1850,** except for the south-east. The Swedish parish tables of 1749 on are published, but we could not open them yet.
+- **Finland has nothing by region before 1754.** The parish births of 1648 to 1850 behind the study of Voutilainen and others (2020) are public, but their 197 units carry only numbers, no names, and we found no key. So the famine of 1696 and 1697 and the Russian occupation after 1713 do not show by region.
 - **Wales has no count by county before 1801.** Owen (1959) worked out 1550 and 1670, but the site of the journal keeps programs out.
 - **Western Ukraine, Galicia, the Baltic lands and Moldova have nothing before 1795,** and Wallachia and Moldavia nothing before 1838. Earlier centuries only carry that pattern back. The wars and raids of the 17th century do not show.
 - **The lists of Moldavia and Wallachia count families for the tax,** 40 years after 1800. The author himself doubts them. We use only how they divide the country.
