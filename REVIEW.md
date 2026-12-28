@@ -22,7 +22,7 @@ At most three, in one line each. No remarks about style, names or things that `c
 ## Risk
 - **Low:** texts, comments, new tests beside the old ones.
 - **Normal:** code, new scripts, new pictures, changed tests, `README.md` and `AGENTS.md` (others rely on them).
-- **High:** numbers in `open_map/`, the rule of the map, a new source, licences, deleted files, `CLAUDE.md`, `REVIEW.md`, `.claude/`, `.github/`, `tools/auto_merge.py`.
+- **High:** numbers in `open_map/`, the rule of the map, a new source, licences, deleted files, `CLAUDE.md`, `REVIEW.md`, `.claude/`, `.github/`, `tools/auto_merge.py`, `docs/release.md`, a new or changed task in `ROADMAP.md` (a finished task that moves to "Done" and a new idea are low).
 
 The change decides about the risk, not its author. One file of a higher level lifts the whole pull request.
 
@@ -46,8 +46,8 @@ GitHub merges a pull request without jaksy9 if **all** of this is true (`tools/a
 - jaksy9 opened it, from a branch in this repository
 - it adds or changes only files in `docs/` and `ROADMAP.md`. A deleted or moved file is high risk
 - the check `check` is green on the newest commit
-- the newest comment of jaksy9 is the verdict `MERGE (low risk)` for the newest commit
+- the newest comment under the account jaksy9 is the verdict `MERGE (low risk)` for the newest commit. Claude writes under this account too
 
 So on such a pull request the verdict is the last look. If you doubt the risk, take the higher one.
 
-If something is missing, nothing happens and jaksy9 merges by hand. **To stop it:** write any comment, or make it a draft again. **To undo it:** press "Revert" in the pull request, each is one commit.
+If something is missing, nothing happens and jaksy9 merges by hand. **To stop it** before the last condition is met: write a new comment, or make it a draft again. **To undo it:** press "Revert" in the pull request, each is one commit. GitHub then opens a second pull request that jaksy9 merges.

@@ -17,7 +17,7 @@ permissions:
 jobs:
   merge:
     if: github.event_name != 'issue_comment' || (github.event.issue.pull_request && github.event.comment.user.login == 'jaksy9')
-    concurrency: auto-merge   # one at a time. Each run looks at all open pull requests, so none is missed
+    concurrency: auto-merge   # one at a time. Each run looks at all open pull requests, so a run that was replaced is not missed
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:

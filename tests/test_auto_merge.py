@@ -106,12 +106,11 @@ def test_verdict_missing(comments):
     assert len(why) == 1 and "newest comment" in why[0]
 
 
-@pytest.mark.parametrize("dry_run, refused", [(False, False), (True, False), (False, True)])
-def test_merge_call(monkeypatch, capsys, dry_run, refused):
+def run(monkeypatch, dry_run=False, refused=False, **other):
+    """Lets the program run with invented answers of GitHub. Returns its result and the merges it asked for."""
+    lists = {"pulls": [{"number": 7}], "pulls/7/files": GOOD["files"], f"commits/{SHA}/check-runs": GOOD["checks"],
+             "issues/7/comments": GOOD["comments"], "pulls/7/reviews": [], "pulls/7/comments": []} | other
     merges = []
-    answers = {"pulls?": [{"number": 7}, {"number": 8}], "pulls/7/files": GOOD["files"], "pulls/8/files": GOOD["files"],
-               "commits/": {"check_runs": GOOD["checks"]}, "issues/7/": GOOD["comments"], "issues/8/": [],
-               "pulls/7/reviews": [], "pulls/8/reviews": [], "pulls/7/comments": [], "pulls/8/comments": [], "pulls/": GOOD["pr"]}
 
     def api(path, *more):
         if more:
@@ -119,12 +118,42 @@ def test_merge_call(monkeypatch, capsys, dry_run, refused):
             if refused:
                 raise subprocess.CalledProcessError(1, "gh")
             return {"merged": True}
-        return next(answer for start, answer in answers.items() if path.startswith(start))
+        if path == "pulls/7":
+            return GOOD["pr"] | {"changed_files": len(lists["pulls/7/files"])}
+        page = int(re.search(r"per_page=100&page=(\d+)$", path)[1])
+        part = lists[path.split("?")[0]][100 * page - 100:100 * page]
+        return {"check_runs": part} if "check-runs" in path else part
 
     monkeypatch.setattr(auto_merge, "api", api)
-    assert auto_merge.main(dry_run) is not refused
-    assert merges == ([] if dry_run else [("pulls/7/merge", "-X", "PUT", "-f", "merge_method=squash", "-f", f"sha={SHA}")])
-    assert "#8 stays open" in capsys.readouterr().out
+    return auto_merge.main(dry_run), merges
+
+
+MERGE_CALL = ("pulls/7/merge", "-X", "PUT", "-f", "merge_method=squash", "-f", f"sha={SHA}")
+
+
+def test_merges_once_and_only_the_checked_commit(monkeypatch):
+    assert run(monkeypatch) == (True, [MERGE_CALL])
+    assert run(monkeypatch, refused=True) == (False, [MERGE_CALL])
+    assert run(monkeypatch, dry_run=True) == (True, [])
+
+
+OTHERS = [says("hello", OTHER)] * 100
+DOCS = [{"filename": f"docs/{i}.md", "status": "added"} for i in range(100)]
+
+
+@pytest.mark.parametrize("other", [
+    {"issues/7/comments": [VERDICT, says("Please wait.")]},
+    {"pulls/7/reviews": [{"user": ME, "submitted_at": "2026-12-28T13:00:00Z", "body": "Please wait."}]},
+    {"pulls/7/comments": [says("Please wait.")]},
+    {"issues/7/comments": [VERDICT] + OTHERS + [says("Please wait.")]},              # on the second page
+    {"pulls/7/files": DOCS + [{"filename": "README.md", "status": "modified"}]},     # on the second page
+])
+def test_does_not_merge(monkeypatch, other):
+    assert run(monkeypatch, **other) == (True, [])
+
+
+def test_long_lists_are_read_to_the_end(monkeypatch):
+    assert run(monkeypatch, **{"pulls/7/files": DOCS * 2, "issues/7/comments": OTHERS + [VERDICT]}) == (True, [MERGE_CALL])
 
 
 def test_rules_and_program_agree_on_the_form():

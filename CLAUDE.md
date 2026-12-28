@@ -6,7 +6,7 @@ Start with [ROADMAP.md](ROADMAP.md), then read what [docs/log.md](docs/log.md) s
 
 ## One task at a time
 - Take one task from ROADMAP.md. "Done when" decides if it is finished, not your impression.
-- Work on your own branch and open one draft pull request. Never push to `main`, never merge. jaksy9 merges, and GitHub merges what is of low risk ([REVIEW.md](REVIEW.md)).
+- Work on your own branch and open one draft pull request. Never push to `main`, never merge. jaksy9 merges, and GitHub merges low risk in `docs/` and `ROADMAP.md` by itself ([REVIEW.md](REVIEW.md)).
 - Commit and push after every finished step. The cloud machine can disappear, unpushed work with it.
 - A big task (a new file format, a new rule, a new part of the world) starts with a plan of one page as a draft pull request: goal, steps, "done when", open questions. A fresh thread builds it after jaksy9's OK.
 - No side work. Put ideas under "Ideas" in ROADMAP.md.
@@ -16,7 +16,7 @@ Start with [ROADMAP.md](ROADMAP.md), then read what [docs/log.md](docs/log.md) s
 2. New or changed numbers: let the sub-agent `checker` open the source and compare. Do not tell it what you expect.
 3. Changed rule of the map: hidden counts before and after, all countries, misses too. Never choose a setting on the count you test it on.
 4. Update ROADMAP.md, and add one line to docs/log.md if you learned something, above all if it failed.
-5. Let the sub-agent `reviewer` read the pull request ([REVIEW.md](REVIEW.md)). Fix what is Important and let it look again, **at most three rounds**. If you think a finding is wrong, answer it with proof. It writes its verdict into the pull request itself, do not reword it. High risk: ask for a second review in a separate thread. Still open after three rounds: stop and say why.
+5. Let the sub-agent `reviewer` read the pull request ([REVIEW.md](REVIEW.md)). Fix what is Important and let it look again, **at most three rounds**. If you think a finding is wrong, answer it with proof. It writes its verdict into the pull request itself, do not reword it. After the last verdict `MERGE` mark the pull request as ready and write no comment there: any new comment stops the automatic merge. High risk: ask for a second review in a separate thread. Still open after three rounds: stop and say why.
 
 ## Stop and ask jaksy9
 - a source with unclear rights, a licence, or anything that costs money
