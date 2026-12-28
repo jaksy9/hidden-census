@@ -80,8 +80,6 @@ Republic of Venice: Udine, Pordenone, Treviso, Venezia, Padova, Vicenza, Verona,
 State of Milan: Milano, Monza e Brianza, Varese, Como, Lecco, Lodi, Pavia, Novara, Verbano-Cusio-Ossola, Cremona .8, Bergamo .15, Alessandria .305, Vercelli .27
 Piedmont: Torino, Cuneo, Asti, Aosta, Biella, Vercelli .73, Alessandria .512
 Mantua: Mantova
-Modena, Parma and Piacenza: Modena, Reggio Emilia, Parma, Piacenza
-Valtellina: Sondrio
 Genoa: Genova, Savona, Imperia, La Spezia, Alessandria .183
 Sardinia: Cagliari, Carbonia-Iglesias, Medio Campidano, Nuoro, Ogliastra, Olbia-Tempio, Oristrano, Sassari"""
 # "Tuscany and Lucca" is the whole region of today (Beloch, page 21). The Grand Duchy alone had the Lunigiana, but not Massa. The Garfagnana, 7 % of the province of Lucca, belonged to Modena (Hassel 1824, pages 200 to 202). Pietrasanta and Barga, also in the province of Lucca, were Tuscan (pages 198 and 201), but we found no number for them, so they stay with Lucca, as in the count of 1800
