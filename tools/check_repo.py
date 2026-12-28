@@ -13,7 +13,7 @@ MAY_BE_PASSED_ON = re.compile(r"public domain|CC BY(-SA)?\b(?!-N)|Licence Ouvert
 NOT_ALLOWED = re.compile(r"NC\b|ND\b|none stated|unclear|personal use|all rights", re.I)
 KINDS = {".py", ".csv", ".md", ".png", ".txt", ".json", ".c", ".toml", ".sh", ".ini", ".gz", ".yml", ".cff", ""}   # no PDFs, spreadsheets, archives, borders or pickles
 LARGEST = 2_000_000
-MACHINE = re.compile(r"/home/claude|/root/|/mnt/user-data|[A-Z]:\\Users\\")
+MACHINE = re.compile(r"/home/claude|/root/|/mnt/user-data|[A-Z]:\\Users\\|[\"'](\./)?work/")   # work/ was the folder of the first night, it is not in the repository
 
 
 def problems(strict: bool = False) -> list[str]:
