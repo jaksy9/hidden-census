@@ -14,7 +14,7 @@
 Only one task is "now". Order and content are decided by jaksy9.
 
 ### 1. Check the workplace (now)
-Every tool in the table of CLAUDE.md is tried once, tests and checks run, the private files open.
+Every tool in the table of CLAUDE.md is tried once, tests and checks run, the private files open, one file is fetched from the private data set and a small test file is saved there.
 **Done when:** a short table says for each tool whether it works, and `pytest` passes in the cloud.
 
 ### 2. Free the full map from the old machine

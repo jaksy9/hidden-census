@@ -26,7 +26,7 @@ Start with [ROADMAP.md](ROADMAP.md), then read what [docs/log.md](docs/log.md) s
 Say what is missing and stop. Never fill a gap with a guess, a typical value or a number from memory.
 
 ## Private data
-Tables that we may not pass on lie only in the private project files (`/mnt/project-files`). They never go into this repository, a pull request, a picture or a test, not even as a single value.
+Tables that we may not pass on lie only in the private project files (`/mnt/project-files`) and in the private data set on Hugging Face that the project instructions name. They never go into this repository, a pull request, a picture or a test, not even as a single value.
 
 ## Tools
 | Job | Use | If that fails |
@@ -36,6 +36,7 @@ Tables that we may not pass on lie only in the private project files (`/mnt/proj
 | Read a page or PDF | web fetch | download with `curl`; else ask jaksy9 to download it |
 | Copy a table from an old book | sub-agent `source-reader` | read it yourself, twice |
 | Charts and statistics | Claude Science | Python with matplotlib |
+| Papers, data sets, old tables | single files from the private data set (`hf download NAME "folder/file" --repo-type dataset`), save new sources there with `hf upload`, delete nothing | ask jaksy9 |
 | Files only on the PC | ask for a task on the PC | - |
 
 Leave out the sites listed in docs/log.md. If a site refuses programs, do not go round it.
