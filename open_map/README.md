@@ -126,7 +126,7 @@ A check of random numbers had found two mistakes in the counts of China. The rep
 
 The 86 tests of the other countries did not change. The li did come closer to 26 real counts that we have beside them, but only a little: around Nanjing in 1393 9.6 instead of 9.8 % in the wrong place, around Beijing in 1491 7.2 instead of 7.7 %. Between 13 provinces they fit a little worse, 10.2 instead of 9.8 %. So the repair is right because of what the books say, not because of a better score.
 
-**40 random numbers of China against their books**, drawn after the repair from the 976 rows in `counts.csv` (all six counts, fixed seed 20261228): 39 were right, with their year. One was wrong: Huzhou, see the table. We then compared the year of every number of 1102, 1207 and 1290 with our reading of the books, and found no other.
+**40 random numbers of China against their books**, drawn after the repair from the 976 rows in `counts.csv` (fixed seed 20261228; 17 of 1102, 1 of 1207, 7 of 1290, 5 of 1393, 10 of 1820, none of the 14 of 1223): 39 were right, with their year. One was wrong: Huzhou, see the table. We then compared the year of every number of 1102, 1207 and 1290 with our reading of the books, and found no other.
 
 Made with the code of commit `8fae58cf674c719b7681234ce787c359606a2a66`. Private data set: `c96ac85614ea77914e5aeabc1468c27bd1dac9b4`. The tables in `research/china/` were made with `51c0018e94b784f88f6e9991e99698537be97cd8`. To repeat it: [china_rows.py](how_it_was_made/china_rows.py).
 
