@@ -167,7 +167,7 @@ bash research/atlas/all.sh full                    # the map of this page
 bash research/atlas/all.sh open                    # the open map, with its tables
 ```
 
-Each run starts from nothing, takes under a minute and ends with a comparison. On 28 December 2026 both maps came out the same as before: all 11,538 numbers and both ends of their ranges, with a largest difference below 0.001 %. Nothing in `open_map/` is changed by a run.
+Each run starts from nothing, takes under a minute and ends with a comparison. On 28 December 2026 both maps came out the same as our saved copies: all 11,538 numbers and both ends of their ranges, with a largest difference below 0.001 %. Against the published `open_map/estimates.csv`, 94 of the 34,614 numbers are one person higher, all of them below 100 people. That is rounding. Nothing in `open_map/` is changed by a run.
 
 Taken as they are, not worked out again: the list of map cells with their region of today, the borders of the Chinese prefectures as cells (`research/china/ground.py`), the England squares, the Danish parishes with their places, and the map of 1470. The pictures on this page have no script here.
 

@@ -11,5 +11,5 @@ They show how the old books became the tables. They run together with the code i
 | `central.py` | places the counties of old Hungary and the districts of Bohemia by their towns |
 | `china_add.py` | China, only from our own reading of the old books |
 | `tests.py` | the list of hidden counts |
-| `export_open.py` | writes the tables of `open_map/`, except `disasters.csv`, which is written by hand, and `tests.csv`, which comes from the public code. Some other names of towns in `towns.csv` were added later |
+| `export_open.py` | writes the tables of `open_map/`, except `disasters.csv`, which is written by hand, and `tests.csv`, which comes from the public code. Do not copy its output over `open_map/`: the other names of nine towns in `towns.csv` and the entry for `disasters.csv` in `datapackage.json` were added later and would be lost |
 | `larger_regions.csv` | which larger region of today (such as Tuscany) a region of Italy, France or Spain lies in, from Natural Earth |

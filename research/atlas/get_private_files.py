@@ -2,7 +2,8 @@
 
     python research/atlas/get_private_files.py NAME      # NAME of the private data set on Hugging Face
 
-Only inputs go to the work folder. The results of the last run go to before/, so that same_as_before.py can compare and no script can read them by mistake."""
+The results of the last run of the map go to before/, apart from the inputs, so that same_as_before.py can compare and no script of the map can read them by mistake.
+Two old results go to first_night/out/, because scripts in research/experiments start from them: tune_england.json and england_total.csv."""
 import shutil, sys, zipfile
 from pathlib import Path
 from huggingface_hub import hf_hub_download

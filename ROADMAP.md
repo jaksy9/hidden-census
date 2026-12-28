@@ -34,6 +34,6 @@ Not decided. Add one line each.
 - A script for the list of map cells with their regions of today, and for the pictures of the full map. We have only the results.
 
 ## Done
-- 28 December 2026: the full map can be rebuilt in a fresh cloud session, with no difference (task 2). [How](research/atlas/README.md#work-it-out-again)
+- 28 December 2026: the full map can be rebuilt in a fresh cloud session, less than 0.001 % different (task 2). [How](research/atlas/README.md#work-it-out-again)
 - 28 December 2026: the workplace in the cloud was checked (task 1). [What works](docs/workplace.md)
 - 28 December 2026: open map, commands and server for AI, test of a simulation, great disasters between the centuries
