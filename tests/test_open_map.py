@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from hidden_census import openmap as om
+from hidden_census import __version__, openmap as om
 
 
 def test_every_number_can_be_worked_out_again():
@@ -121,3 +121,10 @@ def test_the_instructions_name_commands_that_exist():
     for c in commands:
         p = subprocess.run([sys.executable, *shlex.split(c)[1:]], cwd=om.DATA.parent, capture_output=True, text=True, encoding="utf-8")
         assert p.returncode == 0 and p.stdout, c
+
+
+def test_the_citation_is_the_same_everywhere():
+    root = om.DATA.parent
+    cff = dict(re.findall(r'^([a-z-]+): "?(.+?)"?$', (root / "CITATION.cff").read_text(encoding="utf-8"), re.M))
+    cite = f'"{cff["title"]}, version {cff["version"]}, {cff["url"]}", {cff["license"].replace("CC-BY-SA-", "CC BY-SA ")}'
+    assert cff["version"] == __version__ and cite in (root / "AGENTS.md").read_text(encoding="utf-8")
