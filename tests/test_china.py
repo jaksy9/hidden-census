@@ -78,6 +78,8 @@ def test_every_answer_says_that_a_prefecture_is_uncertain():
         assert not any(sentence in n for n in om.people(i, 1400)["notes"]), i
     assert not any(sentence in n for n in om.people("CHN:146", 1100)["notes"])   # a year on which 1393 has no weight
     assert 1400 in om.over_time("CHN:146").attrs["unsettled"] and om.over_time("CHN:104").attrs["unsettled"] == [] == om.over_time("China", [1400]).attrs["unsettled"]
+    d = om.compare_with_hyde("China", 1400)
+    assert set(d.region_id[d.note == "1393 uncertain"]) == set(s.index[s > 0]) and "note" not in om.compare_with_hyde("China", 1100) and "note" not in om.compare_with_hyde("Italy", 1400)
     c = om.table("counts")
     c = c[(c.country == "China") & (c["count"].astype(str) == "1393") & c.counted.str.contains("uncertain")]
     assert set("CHN:" + c.unit.str.extract(r"\((\d+)\)$")[0]) == {"CHN:49", "CHN:54", "CHN:74", "CHN:141", "CHN:146", "CHN:156", "CHN:234"}

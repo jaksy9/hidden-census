@@ -44,6 +44,7 @@ Not decided. Add one line each.
 
 - China in 1080 as a count of its own: 元豐九域志 has 283 prefectures and we have read them. Then the 45 older numbers in the count of 1102 can go there.
 - The li of 靈璧縣, 上思州, 懷安縣, 瀧水縣 (later 羅定州) and 龍州 (later 平武縣), and those of the old counties that lost land after 1461, from a print of 1461 instead of the later edition on Wikisource.
+- `area` and `time` stop with an error where the map has 0 people, for example `python -m hidden_census time CHN:318`. This was so before the repair of China.
 - New saved copies of both maps in the private data set, so that `same_as_before.py` can end with "SAME" again.
 
 ## Done

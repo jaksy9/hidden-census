@@ -77,4 +77,9 @@ def test_the_tools_say_which_prefectures_of_china_are_uncertain():
     assert "No old book settles the number of this prefecture in 1393" in text
     assert "No old book settles" in ask("people_over_time", places=["CHN:146"])[1] and "No old book settles" not in ask("people_over_time", places=["CHN:104"])[1]
     assert "Luoding Zhou" in ask("list_regions", country="Guangdong", century=1400)[1].split("No old book settles")[1]
+    s = om.table("china_shares")
+    names = om.table("regions").set_index("region_id").region[s[(s.year == 1393) & (s.doubt > 0)].region_id]
+    told = ask("list_regions", country="China", century=1400)[1].split("No old book settles")[1]
+    assert len(names) == 60 and all(n in told for n in names) and "Shuntian" not in told
+    assert "1393 uncertain: no old book" in ask("compare_with_hyde", country="Guangdong", year=1400)[1] and "uncertain" not in ask("compare_with_hyde", country="Guangdong", year=1100)[1]
     assert "uncertain" in ask("old_counts", place="CHN:146")[1]

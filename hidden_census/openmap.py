@@ -199,15 +199,16 @@ def people(place: str | None = None, year: int = 1500, lat: float | None = None,
 
 
 UNSETTLED = "No old book settles the number of this prefecture in 1393, so the range is wider."
+UNCERTAIN = "1393 uncertain: no old book settles the number of this prefecture in 1393, so its range is wider."
 
 
-def unsettled(r: pd.DataFrame, year: int) -> list[str]:
-    """Which of these regions have a wider range in this year, because no old book settles their number of 1393 (only China). For a country as a whole it does not matter."""
+def unsettled(r: pd.DataFrame, year: int, one_by_one: bool = False) -> list[str]:
+    """Which of these regions have a wider range in this year, because no old book settles their number of 1393 (only China). For the sum of a whole country it does not matter; one_by_one is for a list with a number for every region."""
     out = []
     for n, g in r.groupby("country"):
         c = _country(n)
-        if len(g) < len(c.ids):
-            out += [x.region for x in g.itertuples() if c._doubted(year)[c.ids.index(x.region_id)] > .1]
+        if one_by_one or len(g) < len(c.ids):
+            out += [x.region_id for x in g.itertuples() if c._doubted(year)[c.ids.index(x.region_id)] > .1]
     return out
 
 
@@ -305,6 +306,8 @@ def over_time(places, years=CENTURIES) -> pd.DataFrame:
     d.attrs["counts"] = sorted(int(y) for y in p.year.unique())
     r = pd.concat([resolve(p) for p in places]).drop_duplicates("region_id")
     d.attrs["unsettled"] = [int(y) for y in years if unsettled(r, int(y))]
+    if d.attrs["unsettled"]:
+        d["note"] = ["1393 uncertain" if y in d.attrs["unsettled"] else "" for y in d.year]
     return d
 
 
@@ -328,7 +331,7 @@ def regions(name: str | None = None) -> pd.DataFrame:
 
 
 def compare_with_hyde(name: str | None = None, year: int = 1500) -> pd.DataFrame:
-    """Our number and HYDE's for every region, with the shares of the whole. attrs['percent_elsewhere']: people that the two put in different regions."""
+    """Our number and HYDE's for every region, with the shares of the whole. attrs['percent_elsewhere']: people that the two put in different regions. note: only for China, where no old book settles the number of 1393."""
     a, b, w = _centuries(year)
     e = table("estimates")
     e = e[(e.year == (a if w < .5 else b)) & e.region_id.isin(regions(name).region_id)]
@@ -337,6 +340,9 @@ def compare_with_hyde(name: str | None = None, year: int = 1500) -> pd.DataFrame
     d["difference"] = (d.percent_of_all - d.percent_of_all_hyde).round(2)
     d = d.sort_values("difference", key=np.abs, ascending=False)[["region_id", "region", "year", "people", "low", "high", "hyde_people", "percent_of_all", "percent_of_all_hyde", "difference"]]
     d.attrs["percent_elsewhere"] = round(float(50 * np.abs(s - h).sum()), 1)
+    r = regions(name)
+    if len(e) and (open_ := unsettled(r, int(e.year.iloc[0]), one_by_one=True)):
+        d["note"] = np.where(d.region_id.isin(open_), "1393 uncertain", "")
     return d.reset_index(drop=True)
 
 
@@ -721,7 +727,7 @@ def run(o) -> int:
             x = compare_with_hyde(o.name, o.year)
             if not o.json:
                 print(f"{x.attrs['percent_elsewhere']} % of the people live in another region than in HYDE. Largest differences first, in percent of all people:")
-            print(_show(x, o.json))
+            print(_show(x, o.json) + (f"\n{UNCERTAIN}" if "note" in x and not o.json else ""))
         elif o.do == "rebuild":
             new = rebuild()
             x = new.merge(table("estimates")[["region_id", "year", "people", "low", "high"]], on=["region_id", "year"], suffixes=("", "_file"))

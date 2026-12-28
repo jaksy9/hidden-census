@@ -100,9 +100,9 @@ def list_regions(country: Annotated[str, Field(description="A country, state, la
     d = d[["region_id", "region", *(["part_of"] if d.part_of.notna().any() else []), "people", "low", "high", "hyde_people", "evidence", "closest_count"]]
     if d.closest_count.notna().any():
         d["closest_count"] = d.closest_count.astype("Int64")
-    open_ = openmap.unsettled(r, century)
+    open_ = r.region[r.region_id.isin(openmap.unsettled(r, century, one_by_one=True))]
     return _csv(d, f"{country}: {len(d)} regions in {century}", ["Each number is for a whole region, town and country together. For the sum of several regions ask people with all of them, so that the range is right.",
-        *([f"No old book settles the number of 1393 for these, so their ranges are wider: {', '.join(open_)}."] if open_ else [])])
+        *([f"No old book settles the number of 1393 for these, so their ranges are wider: {', '.join(open_)}."] if len(open_) else [])])
 
 
 @server.tool(title="Old counts behind a region", annotations=READ, structured_output=False)
@@ -135,7 +135,8 @@ def compare_with_hyde(country: Annotated[str, Field(description="A country, stat
     if d.empty:
         raise ToolError(f"No country or larger region called {country!r}.")
     return _csv(d.head(rows), f"{country}, {d.year.iloc[0]}: {d.attrs['percent_elsewhere']} % of the people live in another region than in HYDE. {min(rows, len(d))} of {len(d)} regions, largest differences first", [
-        "percent_of_all: share of the people of this area; difference in percentage points. A difference does not say who is right; hide_a_count and how_reliable do."])
+        "percent_of_all: share of the people of this area; difference in percentage points. A difference does not say who is right; hide_a_count and how_reliable do.",
+        *([openmap.UNCERTAIN] if "note" in d and d.head(rows).note.any() else [])])
 
 
 @server.tool(title="Test the map on a count", annotations=READ, structured_output=False)
