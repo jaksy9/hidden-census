@@ -37,7 +37,7 @@ Tables that we may not pass on lie only in the private project files (`/mnt/proj
 ## New results
 Every new result (number, table, picture, test score) names the two commits it was made with, beside the result and in the pull request:
 - **the code:** `git rev-parse HEAD`. Commit the code first, then make the result.
-- **the private data set:** the `sha` that `hf datasets info NAME` shows. If the result uses no private file, write "private data set: not used".
+- **the private data set:** the `sha` that `hf datasets info NAME` shows **before** you fetch the files. Then fetch them with `--revision SHA`, because other threads save there all the time. If the result uses no file from there, write "private data set: not used".
 
 ## New sources
 - Every paper, book, table or map that you download and use goes to the private data set **at once**, not at the end of the task. So does every file that jaksy9 puts into the project. Use the folder where such files already lie (`papers/`, `tables/`, `datasets/`, `borders/`, `maps/`) and the name `Author year - title`.
@@ -54,7 +54,7 @@ Every new result (number, table, picture, test score) names the two commits it w
 | Read a page or PDF | web fetch | download with `curl`; else ask jaksy9, see "New sources" |
 | Copy a table from an old book | sub-agent `source-reader` | read it yourself, twice |
 | Charts and statistics | Claude Science | Python with matplotlib |
-| Papers, data sets, old tables | single files from the private data set (`hf download NAME "folder/file" --repo-type dataset`), delete nothing, see "New sources" | ask jaksy9 |
+| Papers, data sets, old tables | single files from the private data set (`hf download NAME "folder/file" --repo-type dataset`, for a result also `--revision SHA`, see "New results"), delete nothing, see "New sources" | ask jaksy9 |
 | Files only on the PC | ask for a task on the PC | - |
 
 Leave out the sites listed in docs/log.md. If a site refuses programs, do not go round it.
