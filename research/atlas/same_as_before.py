@@ -1,9 +1,10 @@
-"""Is the map that was just worked out the same as the one before? Compares every column and stops with an error from 1 % difference.
+"""Is the map that was just worked out the same as the one before? Compares every column of the map and stops with an error from 0.001 % difference.
+The other tables are not compared.
 The map before: the private copy that get_private_files.py put into before/. For the open map also open_map/estimates.csv.
 Also an error: an empty number, a row that is missing, new or there twice, or any other difference in a column of words."""
 import sys, pandas as pd
 from where import B, OPEN, REPO, WORK
-LIMIT = 1.   # percent
+LIMIT = .001   # percent; another version of numpy changes the numbers by about 0.000003 %
 
 def faults(new, old, keys, numbers, what, whole=False):
     """prints the largest difference of every column and gives back a list of what is wrong.
@@ -22,7 +23,7 @@ def faults(new, old, keys, numbers, what, whole=False):
                 continue
             d = (m[c]-m[c+'_old']).abs(); one = (d == 1) & whole; p = (100*d/m[c+'_old'].abs().clip(lower=1e-9)).mask(one, 0).max()
             print(f'  {c}: largest difference {p:.2g} %' + (f', and {int(one.sum())} numbers with one person more or less (rounding, the largest is {int(m[c+"_old"][one].max())})' if one.any() else ''))
-            if not p < LIMIT: wrong.append(f'{c}: {p:.2g} % different')
+            if not p < LIMIT: wrong.append(f'{c}: {p:.2g} % different, the limit is {LIMIT:g} %')
     return [f'{what}: {w}' for w in wrong]
 
 if __name__ == '__main__':

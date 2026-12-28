@@ -32,6 +32,7 @@ More of the world. Farmland last.
 ## Ideas
 Not decided. Add one line each.
 - A script for the list of map cells with their regions of today, and for the pictures of the full map. We have only the results.
+- Three names of Chinese regions are misspelt in `research/atlas/atlas_regions_free.csv` (Chengdufu, Lan Zhoufu, Suntian Fu). `open_map/regions.csv` has them right.
 
 ## Done
 - 28 December 2026: the full map can be rebuilt in a fresh cloud session, less than 0.001 % different (task 2). [How](research/atlas/README.md#work-it-out-again)

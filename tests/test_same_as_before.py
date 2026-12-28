@@ -1,4 +1,4 @@
-"""The comparison at the end of research/atlas/all.sh must notice every kind of difference. The numbers here are made up."""
+"""The comparison at the end of research/atlas/all.sh must notice what can go wrong in a run. The numbers here are made up."""
 from pathlib import Path
 import pandas as pd, pytest
 
@@ -15,7 +15,7 @@ def test_the_same_table_has_no_faults(faults):
     assert faults(table(), table()) == []
     assert faults(table().sample(frac=1, random_state=1), table()) == []
 
-@pytest.mark.parametrize("column, value", [("people", 1020.), ("people", float("nan")), ("hyde", 950.), ("evidence", "guess"), ("evidence", None), ("region", "C"), ("year", 1600)])
+@pytest.mark.parametrize("column, value", [("people", 1020.), ("people", 1000.1), ("people", float("nan")), ("hyde", 950.), ("evidence", "guess"), ("evidence", None), ("region", "C"), ("year", 1600)])
 def test_one_changed_cell_is_a_fault(faults, column, value):
     new = table(); new.loc[0, column] = value
     assert faults(new, table()) and faults(table(), new)
