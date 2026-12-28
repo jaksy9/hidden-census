@@ -19,7 +19,7 @@ test,units,method,wrong_place_percent,low,high,off_by_more_than_2_percent,factor
 "1393, southern capital region",15,only 1820,29.2,19.9,34.7,40,2.46
 "1393, southern capital region",15,HYDE,38.6,23.5,45.5,40,2.84
 "1393, southern capital region",15,spread evenly,46.5,32.0,54.6,73,3.58
-"1393, southern capital region",15,county values of 1461,9.2,5.5,13.3,7,1.43
+"1393, southern capital region",15,county values of 1461,9.2,5.5,13.4,7,1.43
 "1393, 13 provinces",13,only 1820,24.4,15.5,32.6,38,2.31
 "1393, 13 provinces",13,HYDE,36.3,21.4,46.4,54,4.03
 "1393, 13 provinces",13,spread evenly,45.5,30.3,55.6,46,5.16
