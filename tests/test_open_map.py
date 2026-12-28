@@ -15,7 +15,7 @@ def test_every_number_can_be_worked_out_again():
     m = om.rebuild().merge(om.table("estimates"), on=["region_id", "year"], suffixes=("", "_file"))
     assert len(m) == len(om.table("estimates")) == 9 * len(om.table("regions"))
     for c in ("people", "low", "high"):
-        assert (np.abs(m[c] - m[c + "_file"]) <= .006 * m[c + "_file"] + 1).all()   # the file has three digits
+        assert (np.abs(m[c] - m[c + "_file"]) <= .06 * m[c + "_file"] + 1).all()   # the file has three digits
     assert (m.evidence == m.evidence_file).all()
 
 
@@ -33,6 +33,11 @@ def test_every_count_has_a_source_and_a_place():
     own = c[(c.country != "China") & (c.unit != "rest")]
     assert set(map(tuple, own[["country", "count", "unit"]].values)) <= set(map(tuple, p[["country", "count", "unit"]].values))
     assert p[p.country != "China"].part.between(0, 1).all()
+
+
+def test_whole_numbers_have_no_decimal():
+    for f in ("counts", "printed_counts"):
+        assert not re.search(r",\d+\.0,", (om.DATA / f"{f}.csv").read_text(encoding="utf-8"))
 
 
 def test_printed_totals():

@@ -1,469 +1,469 @@
 country,year,unit,as_printed,number,counted,source_id
-England,1086,Kent,12205,12205.0,heads of household named in the book,domesday
-England,1086,Sussex,10410,10410.0,heads of household named in the book,domesday
-England,1086,Surrey,4383,4383.0,heads of household named in the book,domesday
-England,1086,Hampshire,10373,10373.0,heads of household named in the book,domesday
-England,1086,Berkshire,6324,6324.0,heads of household named in the book,domesday
-England,1086,Wiltshire,10150,10150.0,heads of household named in the book,domesday
-England,1086,Dorset,7807,7807.0,heads of household named in the book,domesday
-England,1086,Somerset,13764,13764.0,heads of household named in the book,domesday
-England,1086,Devon,17434,17434.0,heads of household named in the book,domesday
-England,1086,Cornwall,5438,5438.0,heads of household named in the book,domesday
-England,1086,Middlesex,2302,2302.0,heads of household named in the book,domesday
-England,1086,Hertfordshire,4927,4927.0,heads of household named in the book,domesday
-England,1086,Buckinghamshire,5420,5420.0,heads of household named in the book,domesday
-England,1086,Oxfordshire,6775,6775.0,heads of household named in the book,domesday
-England,1086,Gloucestershire,8366,8366.0,heads of household named in the book,domesday
-England,1086,Worcestershire,4625,4625.0,heads of household named in the book,domesday
-England,1086,Herefordshire,5368,5368.0,heads of household named in the book,domesday
-England,1086,Cambridgeshire,5204,5204.0,heads of household named in the book,domesday
-England,1086,Huntingdonshire,2914,2914.0,heads of household named in the book,domesday
-England,1086,Bedfordshire,3875,3875.0,heads of household named in the book,domesday
-England,1086,Northamptonshire,8441,8441.0,heads of household named in the book,domesday
-England,1086,Leicestershire,6772,6772.0,heads of household named in the book,domesday
-England,1086,Warwickshire,6574,6574.0,heads of household named in the book,domesday
-England,1086,Staffordshire,3178,3178.0,heads of household named in the book,domesday
-England,1086,Shropshire,5080,5080.0,heads of household named in the book,domesday
-England,1086,Cheshire,2349,2349.0,heads of household named in the book,domesday
-England,1086,Derbyshire,3041,3041.0,heads of household named in the book,domesday
-England,1086,Nottinghamshire,5686,5686.0,heads of household named in the book,domesday
-England,1086,Rutland,862,862.0,heads of household named in the book,domesday
-England,1086,Yorkshire,8055,8055.0,heads of household named in the book,domesday
-England,1086,Lincolnshire,25305,25305.0,heads of household named in the book,domesday
-England,1086,Essex,16060,16060.0,heads of household named in the book,domesday
-England,1086,Norfolk,27087,27087.0,heads of household named in the book,domesday
-England,1086,Suffolk,20491,20491.0,heads of household named in the book,domesday
-England,1377,Bedfordshire,20339,20339.0,taxed people over 14: county + towns,polltax
-England,1377,Berkshire,22723,22723.0,taxed people over 14: county + towns,polltax
-England,1377,Buckinghamshire,24672,24672.0,taxed people over 14: county + towns,polltax
-England,1377,Cambridgeshire,27350 + 1902,29252.0,taxed people over 14: county + towns,polltax
-England,1377,Cornwall,34274,34274.0,taxed people over 14: county + towns,polltax
-England,1377,Cumberland,11841 + 678,12519.0,taxed people over 14: county + towns,polltax
-England,1377,Derbyshire,23243 + 1046,24289.0,taxed people over 14: county + towns,polltax
-England,1377,Devon,45635 + 1560 + 506,47701.0,taxed people over 14: county + towns,polltax
-England,1377,Dorset,34241,34241.0,taxed people over 14: county + towns,polltax
-England,1377,Essex,47962 + 2955,50917.0,taxed people over 14: county + towns,polltax
-England,1377,Gloucestershire,36730 + 2239 + 6345,45314.0,taxed people over 14: county + towns,polltax
-England,1377,Herefordshire,15318 + 1403,16721.0,taxed people over 14: county + towns,polltax
-England,1377,Hertfordshire,19975,19975.0,taxed people over 14: county + towns,polltax
-England,1377,Huntingdonshire,14169,14169.0,taxed people over 14: county + towns,polltax
-England,1377,Kent,56307 + 2574 + 570,59451.0,taxed people over 14: county + towns,polltax
-England,1377,Lancashire,23880,23880.0,taxed people over 14: county + towns,polltax
-England,1377,Leicestershire,31730 + 2101,33831.0,taxed people over 14: county + towns,polltax
-England,1377,Lincolnshire,47303 + 21566 + 18592 + 3412 + 157 + 1218 + 2871,95119.0,taxed people over 14: county + towns,polltax
-England,1377,Middlesex,11243 + 23314,34557.0,taxed people over 14: county + towns,polltax
-England,1377,Norfolk,88797 + 3952 + 3127 + 1941,97817.0,taxed people over 14: county + towns,polltax
-England,1377,Northamptonshire,40225 + 1477,41702.0,taxed people over 14: county + towns,polltax
-England,1377,Northumberland,14162 + 2647,16809.0,taxed people over 14: county + towns,polltax
-England,1377,Nottinghamshire,26260 + 1447 + 1178,28885.0,taxed people over 14: county + towns,polltax
-England,1377,Oxfordshire,24981 + 2357,27338.0,taxed people over 14: county + towns,polltax
-England,1377,Rutland,5994,5994.0,taxed people over 14: county + towns,polltax
-England,1377,Shropshire,23574 + 2082 + 1172,26828.0,taxed people over 14: county + towns,polltax
-England,1377,Somerset,54603 + 570 + 901,56074.0,taxed people over 14: county + towns,polltax
-England,1377,Staffordshire,21465 + 1024,22489.0,taxed people over 14: county + towns,polltax
-England,1377,Suffolk,58610 + 1507 + 2445,62562.0,taxed people over 14: county + towns,polltax
-England,1377,Surrey,18039,18039.0,taxed people over 14: county + towns,polltax
-England,1377,Sussex,35326 + 869,36195.0,taxed people over 14: county + towns,polltax
-England,1377,Hampshire,33241 + 4733 + 1152,39126.0,taxed people over 14: county + towns,polltax
-England,1377,Warwickshire,25447 + 4817,30264.0,taxed people over 14: county + towns,polltax
-England,1377,Westmorland,7389,7389.0,taxed people over 14: county + towns,polltax
-England,1377,Worcestershire,14542 + 1557,16099.0,taxed people over 14: county + towns,polltax
-England,1377,Wiltshire,42599 + 3226,45825.0,taxed people over 14: county + towns,polltax
-England,1377,Yorkshire,38238 + 48149 + 33185 + 7248 + 2663 + 1557,131040.0,taxed people over 14: county + towns,polltax
-Kingdom of Hungary,1494,Szepes,1962,1962.0,households that owed one florin,engel
+England,1086,Kent,12205,12205,heads of household named in the book,domesday
+England,1086,Sussex,10410,10410,heads of household named in the book,domesday
+England,1086,Surrey,4383,4383,heads of household named in the book,domesday
+England,1086,Hampshire,10373,10373,heads of household named in the book,domesday
+England,1086,Berkshire,6324,6324,heads of household named in the book,domesday
+England,1086,Wiltshire,10150,10150,heads of household named in the book,domesday
+England,1086,Dorset,7807,7807,heads of household named in the book,domesday
+England,1086,Somerset,13764,13764,heads of household named in the book,domesday
+England,1086,Devon,17434,17434,heads of household named in the book,domesday
+England,1086,Cornwall,5438,5438,heads of household named in the book,domesday
+England,1086,Middlesex,2302,2302,heads of household named in the book,domesday
+England,1086,Hertfordshire,4927,4927,heads of household named in the book,domesday
+England,1086,Buckinghamshire,5420,5420,heads of household named in the book,domesday
+England,1086,Oxfordshire,6775,6775,heads of household named in the book,domesday
+England,1086,Gloucestershire,8366,8366,heads of household named in the book,domesday
+England,1086,Worcestershire,4625,4625,heads of household named in the book,domesday
+England,1086,Herefordshire,5368,5368,heads of household named in the book,domesday
+England,1086,Cambridgeshire,5204,5204,heads of household named in the book,domesday
+England,1086,Huntingdonshire,2914,2914,heads of household named in the book,domesday
+England,1086,Bedfordshire,3875,3875,heads of household named in the book,domesday
+England,1086,Northamptonshire,8441,8441,heads of household named in the book,domesday
+England,1086,Leicestershire,6772,6772,heads of household named in the book,domesday
+England,1086,Warwickshire,6574,6574,heads of household named in the book,domesday
+England,1086,Staffordshire,3178,3178,heads of household named in the book,domesday
+England,1086,Shropshire,5080,5080,heads of household named in the book,domesday
+England,1086,Cheshire,2349,2349,heads of household named in the book,domesday
+England,1086,Derbyshire,3041,3041,heads of household named in the book,domesday
+England,1086,Nottinghamshire,5686,5686,heads of household named in the book,domesday
+England,1086,Rutland,862,862,heads of household named in the book,domesday
+England,1086,Yorkshire,8055,8055,heads of household named in the book,domesday
+England,1086,Lincolnshire,25305,25305,heads of household named in the book,domesday
+England,1086,Essex,16060,16060,heads of household named in the book,domesday
+England,1086,Norfolk,27087,27087,heads of household named in the book,domesday
+England,1086,Suffolk,20491,20491,heads of household named in the book,domesday
+England,1377,Bedfordshire,20339,20339,taxed people over 14: county + towns,polltax
+England,1377,Berkshire,22723,22723,taxed people over 14: county + towns,polltax
+England,1377,Buckinghamshire,24672,24672,taxed people over 14: county + towns,polltax
+England,1377,Cambridgeshire,27350 + 1902,29252,taxed people over 14: county + towns,polltax
+England,1377,Cornwall,34274,34274,taxed people over 14: county + towns,polltax
+England,1377,Cumberland,11841 + 678,12519,taxed people over 14: county + towns,polltax
+England,1377,Derbyshire,23243 + 1046,24289,taxed people over 14: county + towns,polltax
+England,1377,Devon,45635 + 1560 + 506,47701,taxed people over 14: county + towns,polltax
+England,1377,Dorset,34241,34241,taxed people over 14: county + towns,polltax
+England,1377,Essex,47962 + 2955,50917,taxed people over 14: county + towns,polltax
+England,1377,Gloucestershire,36730 + 2239 + 6345,45314,taxed people over 14: county + towns,polltax
+England,1377,Herefordshire,15318 + 1403,16721,taxed people over 14: county + towns,polltax
+England,1377,Hertfordshire,19975,19975,taxed people over 14: county + towns,polltax
+England,1377,Huntingdonshire,14169,14169,taxed people over 14: county + towns,polltax
+England,1377,Kent,56307 + 2574 + 570,59451,taxed people over 14: county + towns,polltax
+England,1377,Lancashire,23880,23880,taxed people over 14: county + towns,polltax
+England,1377,Leicestershire,31730 + 2101,33831,taxed people over 14: county + towns,polltax
+England,1377,Lincolnshire,47303 + 21566 + 18592 + 3412 + 157 + 1218 + 2871,95119,taxed people over 14: county + towns,polltax
+England,1377,Middlesex,11243 + 23314,34557,taxed people over 14: county + towns,polltax
+England,1377,Norfolk,88797 + 3952 + 3127 + 1941,97817,taxed people over 14: county + towns,polltax
+England,1377,Northamptonshire,40225 + 1477,41702,taxed people over 14: county + towns,polltax
+England,1377,Northumberland,14162 + 2647,16809,taxed people over 14: county + towns,polltax
+England,1377,Nottinghamshire,26260 + 1447 + 1178,28885,taxed people over 14: county + towns,polltax
+England,1377,Oxfordshire,24981 + 2357,27338,taxed people over 14: county + towns,polltax
+England,1377,Rutland,5994,5994,taxed people over 14: county + towns,polltax
+England,1377,Shropshire,23574 + 2082 + 1172,26828,taxed people over 14: county + towns,polltax
+England,1377,Somerset,54603 + 570 + 901,56074,taxed people over 14: county + towns,polltax
+England,1377,Staffordshire,21465 + 1024,22489,taxed people over 14: county + towns,polltax
+England,1377,Suffolk,58610 + 1507 + 2445,62562,taxed people over 14: county + towns,polltax
+England,1377,Surrey,18039,18039,taxed people over 14: county + towns,polltax
+England,1377,Sussex,35326 + 869,36195,taxed people over 14: county + towns,polltax
+England,1377,Hampshire,33241 + 4733 + 1152,39126,taxed people over 14: county + towns,polltax
+England,1377,Warwickshire,25447 + 4817,30264,taxed people over 14: county + towns,polltax
+England,1377,Westmorland,7389,7389,taxed people over 14: county + towns,polltax
+England,1377,Worcestershire,14542 + 1557,16099,taxed people over 14: county + towns,polltax
+England,1377,Wiltshire,42599 + 3226,45825,taxed people over 14: county + towns,polltax
+England,1377,Yorkshire,38238 + 48149 + 33185 + 7248 + 2663 + 1557,131040,taxed people over 14: county + towns,polltax
+Kingdom of Hungary,1494,Szepes,1962,1962,households that owed one florin,engel
 Kingdom of Hungary,1495,Szepes,1501.5,1501.5,households that owed one florin,engel
 Kingdom of Hungary,1494,Közép-Szolnok,2454.5,2454.5,households that owed one florin,engel
-Kingdom of Hungary,1495,Közép-Szolnok,2610,2610.0,households that owed one florin,engel
+Kingdom of Hungary,1495,Közép-Szolnok,2610,2610,households that owed one florin,engel
 Kingdom of Hungary,1494,Sopron,1978.5,1978.5,households that owed one florin,engel
-Kingdom of Hungary,1495,Sopron,2140,2140.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Ung,2653,2653.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Ung,2410,2410.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Komárom,2195,2195.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Komárom,2161,2161.0,households that owed one florin,engel
+Kingdom of Hungary,1495,Sopron,2140,2140,households that owed one florin,engel
+Kingdom of Hungary,1494,Ung,2653,2653,households that owed one florin,engel
+Kingdom of Hungary,1495,Ung,2410,2410,households that owed one florin,engel
+Kingdom of Hungary,1494,Komárom,2195,2195,households that owed one florin,engel
+Kingdom of Hungary,1495,Komárom,2161,2161,households that owed one florin,engel
 Kingdom of Hungary,1494,Trencsén,3791.5,3791.5,households that owed one florin,engel
 Kingdom of Hungary,1495,Trencsén,3608.5,3608.5,households that owed one florin,engel
-Kingdom of Hungary,1494,Zemplén,6243,6243.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Zemplén,6012,6012.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Abaúj,3460,3460.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Abaúj,3530,3530.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Hont,3659,3659.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Hont,3600,3600.0,households that owed one florin,engel
+Kingdom of Hungary,1494,Zemplén,6243,6243,households that owed one florin,engel
+Kingdom of Hungary,1495,Zemplén,6012,6012,households that owed one florin,engel
+Kingdom of Hungary,1494,Abaúj,3460,3460,households that owed one florin,engel
+Kingdom of Hungary,1495,Abaúj,3530,3530,households that owed one florin,engel
+Kingdom of Hungary,1494,Hont,3659,3659,households that owed one florin,engel
+Kingdom of Hungary,1495,Hont,3600,3600,households that owed one florin,engel
 Kingdom of Hungary,1494,Vas,4505.5,4505.5,households that owed one florin,engel
-Kingdom of Hungary,1495,Vas,5051,5051.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Fejér,3090,3090.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Fejér,3068,3068.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Solt,2739,2739.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Solt,2755,2755.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Külső-Szolnok,2350,2350.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Külső-Szolnok,2553,2553.0,households that owed one florin,engel
+Kingdom of Hungary,1495,Vas,5051,5051,households that owed one florin,engel
+Kingdom of Hungary,1494,Fejér,3090,3090,households that owed one florin,engel
+Kingdom of Hungary,1495,Fejér,3068,3068,households that owed one florin,engel
+Kingdom of Hungary,1494,Solt,2739,2739,households that owed one florin,engel
+Kingdom of Hungary,1495,Solt,2755,2755,households that owed one florin,engel
+Kingdom of Hungary,1494,Külső-Szolnok,2350,2350,households that owed one florin,engel
+Kingdom of Hungary,1495,Külső-Szolnok,2553,2553,households that owed one florin,engel
 Kingdom of Hungary,1494,Borsod,4708.5,4708.5,households that owed one florin,engel
-Kingdom of Hungary,1495,Borsod,5000,5000.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Nógrád,5026,5026.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Nógrád,4911,4911.0,households that owed one florin,engel
+Kingdom of Hungary,1495,Borsod,5000,5000,households that owed one florin,engel
+Kingdom of Hungary,1494,Nógrád,5026,5026,households that owed one florin,engel
+Kingdom of Hungary,1495,Nógrád,4911,4911,households that owed one florin,engel
 Kingdom of Hungary,1494,Veszprém,3461.5,3461.5,households that owed one florin,engel
-Kingdom of Hungary,1495,Veszprém,3500,3500.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Bereg,2860,2860.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Bereg,2567,2567.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Ugocsa,1368,1368.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Ugocsa,1271,1271.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Baranya,15018,15018.0,households that owed one florin,engel
+Kingdom of Hungary,1495,Veszprém,3500,3500,households that owed one florin,engel
+Kingdom of Hungary,1494,Bereg,2860,2860,households that owed one florin,engel
+Kingdom of Hungary,1495,Bereg,2567,2567,households that owed one florin,engel
+Kingdom of Hungary,1494,Ugocsa,1368,1368,households that owed one florin,engel
+Kingdom of Hungary,1495,Ugocsa,1271,1271,households that owed one florin,engel
+Kingdom of Hungary,1494,Baranya,15018,15018,households that owed one florin,engel
 Kingdom of Hungary,1495,Baranya,15018.5,15018.5,households that owed one florin,engel
-Kingdom of Hungary,1494,Somogy,11012,11012.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Somogy,11085,11085.0,households that owed one florin,engel
+Kingdom of Hungary,1494,Somogy,11012,11012,households that owed one florin,engel
+Kingdom of Hungary,1495,Somogy,11085,11085,households that owed one florin,engel
 Kingdom of Hungary,1494,Tolna,9924.5,9924.5,households that owed one florin,engel
 Kingdom of Hungary,1495,Tolna,10031.5,10031.5,households that owed one florin,engel
 Kingdom of Hungary,1494,Nyitra,7003.5,7003.5,households that owed one florin,engel
-Kingdom of Hungary,1495,Nyitra,6751,6751.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Győr,2003,2003.0,households that owed one florin,engel
+Kingdom of Hungary,1495,Nyitra,6751,6751,households that owed one florin,engel
+Kingdom of Hungary,1494,Győr,2003,2003,households that owed one florin,engel
 Kingdom of Hungary,1495,Győr,1973.5,1973.5,households that owed one florin,engel
-Kingdom of Hungary,1494,Sáros,2200,2200.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Sáros,1995,1995.0,households that owed one florin,engel
+Kingdom of Hungary,1494,Sáros,2200,2200,households that owed one florin,engel
+Kingdom of Hungary,1495,Sáros,1995,1995,households that owed one florin,engel
 Kingdom of Hungary,1494,Pest,4097.5,4097.5,households that owed one florin,engel
-Kingdom of Hungary,1495,Pest,4500,4500.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Pilis,1956,1956.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Pilis,1746,1746.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Heves,5428,5428.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Heves,5722,5722.0,households that owed one florin,engel
+Kingdom of Hungary,1495,Pest,4500,4500,households that owed one florin,engel
+Kingdom of Hungary,1494,Pilis,1956,1956,households that owed one florin,engel
+Kingdom of Hungary,1495,Pilis,1746,1746,households that owed one florin,engel
+Kingdom of Hungary,1494,Heves,5428,5428,households that owed one florin,engel
+Kingdom of Hungary,1495,Heves,5722,5722,households that owed one florin,engel
 Kingdom of Hungary,1494,Gömör,4013.5,4013.5,households that owed one florin,engel
 Kingdom of Hungary,1495,Gömör,3907.5,3907.5,households that owed one florin,engel
-Kingdom of Hungary,1494,Torna,1000,1000.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Torna,832,832.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Bars,2787,2787.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Bars,2660,2660.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Esztergom,1322,1322.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Esztergom,1100,1100.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Zólyom,1546,1546.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Zólyom,1421,1421.0,households that owed one florin,engel
+Kingdom of Hungary,1494,Torna,1000,1000,households that owed one florin,engel
+Kingdom of Hungary,1495,Torna,832,832,households that owed one florin,engel
+Kingdom of Hungary,1494,Bars,2787,2787,households that owed one florin,engel
+Kingdom of Hungary,1495,Bars,2660,2660,households that owed one florin,engel
+Kingdom of Hungary,1494,Esztergom,1322,1322,households that owed one florin,engel
+Kingdom of Hungary,1495,Esztergom,1100,1100,households that owed one florin,engel
+Kingdom of Hungary,1494,Zólyom,1546,1546,households that owed one florin,engel
+Kingdom of Hungary,1495,Zólyom,1421,1421,households that owed one florin,engel
 Kingdom of Hungary,1494,Turóc,976.5,976.5,households that owed one florin,engel
 Kingdom of Hungary,1495,Turóc,944.5,944.5,households that owed one florin,engel
 Kingdom of Hungary,1494,Liptó,854.5,854.5,households that owed one florin,engel
-Kingdom of Hungary,1495,Liptó,791,791.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Árva,299,299.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Árva,301,301.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Zala,9553,9553.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Zala,8979,8979.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Pozsony and Moson,4661,4661.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Pozsony,4435,4435.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Moson,923,923.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Szabolcs,4578,4578.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Szabolcs,4308,4308.0,households that owed one florin,engel
+Kingdom of Hungary,1495,Liptó,791,791,households that owed one florin,engel
+Kingdom of Hungary,1494,Árva,299,299,households that owed one florin,engel
+Kingdom of Hungary,1495,Árva,301,301,households that owed one florin,engel
+Kingdom of Hungary,1494,Zala,9553,9553,households that owed one florin,engel
+Kingdom of Hungary,1495,Zala,8979,8979,households that owed one florin,engel
+Kingdom of Hungary,1494,Pozsony and Moson,4661,4661,households that owed one florin,engel
+Kingdom of Hungary,1495,Pozsony,4435,4435,households that owed one florin,engel
+Kingdom of Hungary,1495,Moson,923,923,households that owed one florin,engel
+Kingdom of Hungary,1494,Szabolcs,4578,4578,households that owed one florin,engel
+Kingdom of Hungary,1495,Szabolcs,4308,4308,households that owed one florin,engel
 Kingdom of Hungary,1494,Szatmár,5935.5,5935.5,households that owed one florin,engel
-Kingdom of Hungary,1495,Szatmár,6184,6184.0,households that owed one florin,engel
+Kingdom of Hungary,1495,Szatmár,6184,6184,households that owed one florin,engel
 Kingdom of Hungary,1494,Pozsega,3647.5,3647.5,households that owed one florin,engel
-Kingdom of Hungary,1495,Pozsega,2827,2827.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Kraszna,704,704.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Kraszna,800,800.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Máramaros,1718,1718.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Kolozs,5643,5643.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Kolozs,5583,5583.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Fehér,6788,6788.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Fehér,6688,6688.0,households that owed one florin,engel
-Kingdom of Hungary,1494,Belső-Szolnok,2806,2806.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Belső-Szolnok,2756,2756.0,households that owed one florin,engel
+Kingdom of Hungary,1495,Pozsega,2827,2827,households that owed one florin,engel
+Kingdom of Hungary,1494,Kraszna,704,704,households that owed one florin,engel
+Kingdom of Hungary,1495,Kraszna,800,800,households that owed one florin,engel
+Kingdom of Hungary,1495,Máramaros,1718,1718,households that owed one florin,engel
+Kingdom of Hungary,1494,Kolozs,5643,5643,households that owed one florin,engel
+Kingdom of Hungary,1495,Kolozs,5583,5583,households that owed one florin,engel
+Kingdom of Hungary,1494,Fehér,6788,6788,households that owed one florin,engel
+Kingdom of Hungary,1495,Fehér,6688,6688,households that owed one florin,engel
+Kingdom of Hungary,1494,Belső-Szolnok,2806,2806,households that owed one florin,engel
+Kingdom of Hungary,1495,Belső-Szolnok,2756,2756,households that owed one florin,engel
 Kingdom of Hungary,1494,Doboka,3102.5,3102.5,households that owed one florin,engel
-Kingdom of Hungary,1495,Doboka,3100,3100.0,households that owed one florin,engel
+Kingdom of Hungary,1495,Doboka,3100,3100,households that owed one florin,engel
 Kingdom of Hungary,1494,Hunyad,5654.5,5654.5,households that owed one florin,engel
 Kingdom of Hungary,1495,Hunyad,5604.5,5604.5,households that owed one florin,engel
-Kingdom of Hungary,1494,Küküllő,3377,3377.0,households that owed one florin,engel
-Kingdom of Hungary,1495,Küküllő,3307,3307.0,households that owed one florin,engel
+Kingdom of Hungary,1494,Küküllő,3377,3377,households that owed one florin,engel
+Kingdom of Hungary,1495,Küküllő,3307,3307,households that owed one florin,engel
 Kingdom of Hungary,1494,Torda,4071.5,4071.5,households that owed one florin,engel
 Kingdom of Hungary,1495,Torda,4051.5,4051.5,households that owed one florin,engel
-Kingdom of Hungary,1494,Slavonia,31225,31225.0,smokes that paid half a florin,engel
-Kingdom of Hungary,1495,Slavonia,29390,29390.0,smokes that paid half a florin,engel
-Netherlands,1795,Groningen,114655,114655.0,people,wur
-Netherlands,1830,Groningen,157504,157504.0,people,wur
-Netherlands,1849,Groningen,188442,188442.0,people,wur
-Netherlands,1795,Friesland,161513,161513.0,people,wur
-Netherlands,1830,Friesland,204909,204909.0,people,wur
-Netherlands,1849,Friesland,247360,247360.0,people,wur
-Netherlands,1795,Drenthe,39672,39672.0,people,wur
-Netherlands,1830,Drenthe,63868,63868.0,people,wur
-Netherlands,1849,Drenthe,82738,82738.0,people,wur
-Netherlands,1795,Overijssel,135375,135375.0,people,wur
-Netherlands,1830,Overijssel,178895,178895.0,people,wur
-Netherlands,1849,Overijssel,215763,215763.0,people,wur
-Netherlands,1795,Gelderland,223012,223012.0,people,wur
-Netherlands,1830,Gelderland,309793,309793.0,people,wur
-Netherlands,1849,Gelderland,370716,370716.0,people,wur
-Netherlands,1795,Utrecht,97142,97142.0,people,wur
-Netherlands,1830,Utrecht,132359,132359.0,people,wur
-Netherlands,1849,Utrecht,149380,149380.0,people,wur
-Netherlands,1795,Noord-Holland,408126,408126.0,people,wur
-Netherlands,1830,Noord-Holland,413988,413988.0,people,wur
-Netherlands,1849,Noord-Holland,477079,477079.0,people,wur
-Netherlands,1795,Zuid-Holland,386020,386020.0,people,wur
-Netherlands,1830,Zuid-Holland,479737,479737.0,people,wur
-Netherlands,1849,Zuid-Holland,563425,563425.0,people,wur
-Netherlands,1795,Zeeland,114616,114616.0,people,wur
-Netherlands,1830,Zeeland,137262,137262.0,people,wur
-Netherlands,1849,Zeeland,160295,160295.0,people,wur
-Netherlands,1795,Noord-Brabant,260241,260241.0,people,wur
-Netherlands,1830,Noord-Brabant,348891,348891.0,people,wur
-Netherlands,1849,Noord-Brabant,396420,396420.0,people,wur
-Netherlands,1795,Limburg,138115,138115.0,people,wur
-Netherlands,1830,Limburg,186281,186281.0,people,wur
-Netherlands,1849,Limburg,205261,205261.0,people,wur
-Sweden,1751,Stockholms stad,55700,55700.0,people,scb
-Sweden,1772,Stockholms stad,72444,72444.0,people,scb
-Sweden,1800,Stockholms stad,75517,75517.0,people,scb
-Sweden,1830,Stockholms stad,80621,80621.0,people,scb
-Sweden,1860,Stockholms stad,112391,112391.0,people,scb
-Sweden,1751,Stockholms län,91399,91399.0,people,scb
-Sweden,1772,Stockholms län,98631,98631.0,people,scb
-Sweden,1800,Stockholms län,96280,96280.0,people,scb
-Sweden,1830,Stockholms län,104090,104090.0,people,scb
-Sweden,1860,Stockholms län,121737,121737.0,people,scb
-Sweden,1751,Uppsala,63895,63895.0,people,scb
-Sweden,1772,Uppsala,70283,70283.0,people,scb
-Sweden,1800,Uppsala,81131,81131.0,people,scb
-Sweden,1830,Uppsala,81742,81742.0,people,scb
-Sweden,1860,Uppsala,92536,92536.0,people,scb
-Sweden,1751,Södermanland,79817,79817.0,people,scb
-Sweden,1772,Södermanland,86581,86581.0,people,scb
-Sweden,1800,Södermanland,96547,96547.0,people,scb
-Sweden,1830,Södermanland,108327,108327.0,people,scb
-Sweden,1860,Södermanland,126705,126705.0,people,scb
-Sweden,1751,Östergötland,128911,128911.0,people,scb
-Sweden,1772,Östergötland,141327,141327.0,people,scb
-Sweden,1800,Östergötland,158057,158057.0,people,scb
-Sweden,1830,Östergötland,187609,187609.0,people,scb
-Sweden,1860,Östergötland,240917,240917.0,people,scb
-Sweden,1751,Jönköping,106317,106317.0,people,scb
-Sweden,1772,Jönköping,115560,115560.0,people,scb
-Sweden,1800,Jönköping,114480,114480.0,people,scb
-Sweden,1830,Jönköping,137478,137478.0,people,scb
-Sweden,1860,Jönköping,171011,171011.0,people,scb
-Sweden,1751,Kronoberg,67283,67283.0,people,scb
-Sweden,1772,Kronoberg,74219,74219.0,people,scb
-Sweden,1800,Kronoberg,87604,87604.0,people,scb
-Sweden,1830,Kronoberg,108741,108741.0,people,scb
-Sweden,1860,Kronoberg,152225,152225.0,people,scb
-Sweden,1751,Kalmar,96053,96053.0,people,scb
-Sweden,1772,Kalmar,116424,116424.0,people,scb
-Sweden,1800,Kalmar,129548,129548.0,people,scb
-Sweden,1830,Kalmar,165743,165743.0,people,scb
-Sweden,1860,Kalmar,221029,221029.0,people,scb
-Sweden,1751,Gotland,24562,24562.0,people,scb
-Sweden,1772,Gotland,27987,27987.0,people,scb
-Sweden,1800,Gotland,31291,31291.0,people,scb
-Sweden,1830,Gotland,38954,38954.0,people,scb
-Sweden,1860,Gotland,50137,50137.0,people,scb
-Sweden,1751,Blekinge,35694,35694.0,people,scb
-Sweden,1772,Blekinge,54252,54252.0,people,scb
-Sweden,1800,Blekinge,62402,62402.0,people,scb
-Sweden,1830,Blekinge,85734,85734.0,people,scb
-Sweden,1860,Blekinge,117875,117875.0,people,scb
-Sweden,1751,Kristianstad,90335,90335.0,people,scb
-Sweden,1772,Kristianstad,99864,99864.0,people,scb
-Sweden,1800,Kristianstad,116681,116681.0,people,scb
-Sweden,1830,Kristianstad,150372,150372.0,people,scb
-Sweden,1860,Kristianstad,209581,209581.0,people,scb
-Sweden,1751,Malmöhus,105163,105163.0,people,scb
-Sweden,1772,Malmöhus,115861,115861.0,people,scb
-Sweden,1800,Malmöhus,142056,142056.0,people,scb
-Sweden,1830,Malmöhus,200103,200103.0,people,scb
-Sweden,1860,Malmöhus,284430,284430.0,people,scb
-Sweden,1751,Halland,58234,58234.0,people,scb
-Sweden,1772,Halland,65973,65973.0,people,scb
-Sweden,1800,Halland,71599,71599.0,people,scb
-Sweden,1830,Halland,88975,88975.0,people,scb
-Sweden,1860,Halland,119578,119578.0,people,scb
-Sweden,1751,Göteborg och Bohus,76537,76537.0,people,scb
-Sweden,1772,Göteborg och Bohus,88105,88105.0,people,scb
-Sweden,1800,Göteborg och Bohus,116674,116674.0,people,scb
-Sweden,1830,Göteborg och Bohus,154054,154054.0,people,scb
-Sweden,1860,Göteborg och Bohus,214342,214342.0,people,scb
-Sweden,1751,Älvsborg,115853,115853.0,people,scb
-Sweden,1772,Älvsborg,126525,126525.0,people,scb
-Sweden,1800,Älvsborg,152937,152937.0,people,scb
-Sweden,1830,Älvsborg,197697,197697.0,people,scb
-Sweden,1860,Älvsborg,269322,269322.0,people,scb
-Sweden,1751,Skaraborg,97918,97918.0,people,scb
-Sweden,1772,Skaraborg,110365,110365.0,people,scb
-Sweden,1800,Skaraborg,135697,135697.0,people,scb
-Sweden,1830,Skaraborg,167384,167384.0,people,scb
-Sweden,1860,Skaraborg,222240,222240.0,people,scb
-Sweden,1751,Värmland och Örebro,173917,173917.0,people,scb
-Sweden,1772,Värmland och Örebro,193776,193776.0,people,scb
-Sweden,1800,Värmland och Örebro,230463,230463.0,people,scb
-Sweden,1830,Värmland och Örebro,289113,289113.0,people,scb
-Sweden,1860,Värmland och Örebro,398822,398822.0,people,scb
-Sweden,1751,Västmanland,71952,71952.0,people,scb
-Sweden,1772,Västmanland,76667,76667.0,people,scb
-Sweden,1800,Västmanland,86583,86583.0,people,scb
-Sweden,1830,Västmanland,89262,89262.0,people,scb
-Sweden,1860,Västmanland,103300,103300.0,people,scb
-Sweden,1751,Kopparberg,97428,97428.0,people,scb
-Sweden,1772,Kopparberg,110484,110484.0,people,scb
-Sweden,1800,Kopparberg,122624,122624.0,people,scb
-Sweden,1830,Kopparberg,134820,134820.0,people,scb
-Sweden,1860,Kopparberg,166899,166899.0,people,scb
-Sweden,1751,Norra mitten,111890,111890.0,people,scb
-Sweden,1772,Norra mitten,135524,135524.0,people,scb
-Sweden,1800,Norra mitten,167760,167760.0,people,scb
-Sweden,1830,Norra mitten,223382,223382.0,people,scb
-Sweden,1860,Norra mitten,313948,313948.0,people,scb
-Sweden,1751,Västerbotten och Norrbotten,36869,36869.0,people,scb
-Sweden,1772,Västerbotten och Norrbotten,44185,44185.0,people,scb
-Sweden,1800,Västerbotten och Norrbotten,71372,71372.0,people,scb
-Sweden,1830,Västerbotten och Norrbotten,93881,93881.0,people,scb
-Sweden,1860,Västerbotten och Norrbotten,150703,150703.0,people,scb
-Denmark,1801,Copenhagen,100975,100975.0,"people, by Amt",dst
-Denmark,1801,København,46894,46894.0,"people, by Amt",dst
-Denmark,1801,Frederiksborg,48339,48339.0,"people, by Amt",dst
-Denmark,1801,Holbæk,48171,48171.0,"people, by Amt",dst
-Denmark,1801,Sorø,43521,43521.0,"people, by Amt",dst
-Denmark,1801,Præstø,54629,54629.0,"people, by Amt",dst
-Denmark,1801,Bornholm,19507,19507.0,"people, by Amt",dst
-Denmark,1801,Maribo,52896,52896.0,"people, by Amt",dst
-Denmark,1801,Svendborg,62776,62776.0,"people, by Amt",dst
-Denmark,1801,Odense,66169,66169.0,"people, by Amt",dst
-Denmark,1801,Vejle,44506,44506.0,"people, by Amt",dst
-Denmark,1801,Aarhus,53318,53318.0,"people, by Amt",dst
-Denmark,1801,Randers,49858,49858.0,"people, by Amt",dst
-Denmark,1801,Aalborg,45627,45627.0,"people, by Amt",dst
-Denmark,1801,Hjørring,45327,45327.0,"people, by Amt",dst
-Denmark,1801,Thisted,30032,30032.0,"people, by Amt",dst
-Denmark,1801,Viborg,41564,41564.0,"people, by Amt",dst
-Denmark,1801,Ringkøbing,40346,40346.0,"people, by Amt",dst
-Denmark,1801,Ribe,34546,34546.0,"people, by Amt",dst
-Ireland,1790,Antrim,29122,29122.0,houses,beaufort
-Ireland,1790,Armagh,21983,21983.0,houses,beaufort
-Ireland,1790,Down,36636,36636.0,houses,beaufort
-Ireland,1790,Londonderry,25007,25007.0,houses,beaufort
-Ireland,1790,Tyrone,28704,28704.0,houses,beaufort
-Ireland,1790,Donegal,23521,23521.0,houses,beaufort
-Ireland,1790,Fermanagh,11969,11969.0,houses,beaufort
-Ireland,1790,Cavan,16314,16314.0,houses,beaufort
-Ireland,1790,Monaghan,21523,21523.0,houses,beaufort
-Ireland,1790,Louth,11545,11545.0,houses,beaufort
-Ireland,1790,Meath,22468,22468.0,houses,beaufort
-Ireland,1790,Dublin,25510,25510.0,houses,beaufort
-Ireland,1790,Wicklow,11546,11546.0,houses,beaufort
-Ireland,1790,Wexford,21040,21040.0,houses,beaufort
-Ireland,1790,Kilkenny,17569,17569.0,houses,beaufort
-Ireland,1790,Carlow,8763,8763.0,houses,beaufort
-Ireland,1790,Kildare,11205,11205.0,houses,beaufort
-Ireland,1790,Laois,15048,15048.0,houses,beaufort
-Ireland,1790,Offaly,13536,13536.0,houses,beaufort
-Ireland,1790,Westmeath,13693,13693.0,houses,beaufort
-Ireland,1790,Longford,10026,10026.0,houses,beaufort
-Ireland,1790,Roscommon,17137,17137.0,houses,beaufort
-Ireland,1790,Leitrim,10993,10993.0,houses,beaufort
-Ireland,1790,Sligo,11509,11509.0,houses,beaufort
-Ireland,1790,Mayo,27970,27970.0,houses,beaufort
-Ireland,1790,Galway,28212,28212.0,houses,beaufort
-Ireland,1790,Clare,17396,17396.0,houses,beaufort
-Ireland,1790,Limerick,28748,28748.0,houses,beaufort
-Ireland,1790,Kerry,19395,19395.0,houses,beaufort
-Ireland,1790,Cork,76739,76739.0,houses,beaufort
-Ireland,1790,Waterford,18796,18796.0,houses,beaufort
-Ireland,1790,Tipperary,30703,30703.0,houses,beaufort
-Italy,1789,"Turin with Ivrea, Susa and Pinerolo",309637 + 135741 + 65004 + 114837,625219.0,people,hassel
-Italy,1789,"Cuneo with Saluzzo, Mondovì and Alba",126148 + 140945 + 129435 + 94965,491493.0,people,hassel
-Italy,1789,Asti,110623,110623.0,people,hassel
-Italy,1789,"Alessandria with Acqui, Tortona, Casale and Novi",91535 + 70728 + 39993 + 94370 + 66479,363105.0,people,hassel
-Italy,1789,"Voghera, Mortara and Vigevano",103957 + 54831 + 24206,182994.0,people,hassel
-Italy,1789,Biella,102716,102716.0,people,hassel
-Italy,1789,Vercelli and Varallo,96773 + 36327,133100.0,people,hassel
-Italy,1789,Novara,99686,99686.0,people,hassel
-Italy,1789,Pallanza and Ossola,105029 + 20752,125781.0,people,hassel
-Italy,1789,Aosta,65481,65481.0,people,hassel
-Italy,1802,Western Liguria with Oneglia,72345 + 105863 + 28704,206912.0,people,hassel
-Italy,1802,Genoa and Chiavari,160666 + 80326,240992.0,people,hassel
-Italy,1802,Sarzana,104777,104777.0,people,hassel
-Italy,1817,Milan,428551,428551.0,people,hassel
-Italy,1817,Pavia,142664,142664.0,people,hassel
-Italy,1817,Lodi and Crema,191665,191665.0,people,hassel
-Italy,1817,Cremona,168281,168281.0,people,hassel
-Italy,1817,Como,315634,315634.0,people,hassel
-Italy,1817,Sondrio,77523,77523.0,people,hassel
-Italy,1817,Bergamo,300225,300225.0,people,hassel
-Italy,1817,Brescia,305719,305719.0,people,hassel
-Italy,1817,Mantua,230424,230424.0,people,hassel
-Italy,1817,Venice,256934,256934.0,people,hassel
-Italy,1817,Padua,288051,288051.0,people,hassel
-Italy,1817,Polesine,135135,135135.0,people,hassel
-Italy,1817,Verona,269194,269194.0,people,hassel
-Italy,1817,Vicenza,294331,294331.0,people,hassel
-Italy,1817,Treviso,229552,229552.0,people,hassel
-Italy,1817,Belluno,114772,114772.0,people,hassel
-Italy,1817,Udine,339181,339181.0,people,hassel
-Italy,1808,Trent and Rovereto,136706 + 85837,222543.0,people,hassel
+Kingdom of Hungary,1494,Slavonia,31225,31225,smokes that paid half a florin,engel
+Kingdom of Hungary,1495,Slavonia,29390,29390,smokes that paid half a florin,engel
+Netherlands,1795,Groningen,114655,114655,people,wur
+Netherlands,1830,Groningen,157504,157504,people,wur
+Netherlands,1849,Groningen,188442,188442,people,wur
+Netherlands,1795,Friesland,161513,161513,people,wur
+Netherlands,1830,Friesland,204909,204909,people,wur
+Netherlands,1849,Friesland,247360,247360,people,wur
+Netherlands,1795,Drenthe,39672,39672,people,wur
+Netherlands,1830,Drenthe,63868,63868,people,wur
+Netherlands,1849,Drenthe,82738,82738,people,wur
+Netherlands,1795,Overijssel,135375,135375,people,wur
+Netherlands,1830,Overijssel,178895,178895,people,wur
+Netherlands,1849,Overijssel,215763,215763,people,wur
+Netherlands,1795,Gelderland,223012,223012,people,wur
+Netherlands,1830,Gelderland,309793,309793,people,wur
+Netherlands,1849,Gelderland,370716,370716,people,wur
+Netherlands,1795,Utrecht,97142,97142,people,wur
+Netherlands,1830,Utrecht,132359,132359,people,wur
+Netherlands,1849,Utrecht,149380,149380,people,wur
+Netherlands,1795,Noord-Holland,408126,408126,people,wur
+Netherlands,1830,Noord-Holland,413988,413988,people,wur
+Netherlands,1849,Noord-Holland,477079,477079,people,wur
+Netherlands,1795,Zuid-Holland,386020,386020,people,wur
+Netherlands,1830,Zuid-Holland,479737,479737,people,wur
+Netherlands,1849,Zuid-Holland,563425,563425,people,wur
+Netherlands,1795,Zeeland,114616,114616,people,wur
+Netherlands,1830,Zeeland,137262,137262,people,wur
+Netherlands,1849,Zeeland,160295,160295,people,wur
+Netherlands,1795,Noord-Brabant,260241,260241,people,wur
+Netherlands,1830,Noord-Brabant,348891,348891,people,wur
+Netherlands,1849,Noord-Brabant,396420,396420,people,wur
+Netherlands,1795,Limburg,138115,138115,people,wur
+Netherlands,1830,Limburg,186281,186281,people,wur
+Netherlands,1849,Limburg,205261,205261,people,wur
+Sweden,1751,Stockholms stad,55700,55700,people,scb
+Sweden,1772,Stockholms stad,72444,72444,people,scb
+Sweden,1800,Stockholms stad,75517,75517,people,scb
+Sweden,1830,Stockholms stad,80621,80621,people,scb
+Sweden,1860,Stockholms stad,112391,112391,people,scb
+Sweden,1751,Stockholms län,91399,91399,people,scb
+Sweden,1772,Stockholms län,98631,98631,people,scb
+Sweden,1800,Stockholms län,96280,96280,people,scb
+Sweden,1830,Stockholms län,104090,104090,people,scb
+Sweden,1860,Stockholms län,121737,121737,people,scb
+Sweden,1751,Uppsala,63895,63895,people,scb
+Sweden,1772,Uppsala,70283,70283,people,scb
+Sweden,1800,Uppsala,81131,81131,people,scb
+Sweden,1830,Uppsala,81742,81742,people,scb
+Sweden,1860,Uppsala,92536,92536,people,scb
+Sweden,1751,Södermanland,79817,79817,people,scb
+Sweden,1772,Södermanland,86581,86581,people,scb
+Sweden,1800,Södermanland,96547,96547,people,scb
+Sweden,1830,Södermanland,108327,108327,people,scb
+Sweden,1860,Södermanland,126705,126705,people,scb
+Sweden,1751,Östergötland,128911,128911,people,scb
+Sweden,1772,Östergötland,141327,141327,people,scb
+Sweden,1800,Östergötland,158057,158057,people,scb
+Sweden,1830,Östergötland,187609,187609,people,scb
+Sweden,1860,Östergötland,240917,240917,people,scb
+Sweden,1751,Jönköping,106317,106317,people,scb
+Sweden,1772,Jönköping,115560,115560,people,scb
+Sweden,1800,Jönköping,114480,114480,people,scb
+Sweden,1830,Jönköping,137478,137478,people,scb
+Sweden,1860,Jönköping,171011,171011,people,scb
+Sweden,1751,Kronoberg,67283,67283,people,scb
+Sweden,1772,Kronoberg,74219,74219,people,scb
+Sweden,1800,Kronoberg,87604,87604,people,scb
+Sweden,1830,Kronoberg,108741,108741,people,scb
+Sweden,1860,Kronoberg,152225,152225,people,scb
+Sweden,1751,Kalmar,96053,96053,people,scb
+Sweden,1772,Kalmar,116424,116424,people,scb
+Sweden,1800,Kalmar,129548,129548,people,scb
+Sweden,1830,Kalmar,165743,165743,people,scb
+Sweden,1860,Kalmar,221029,221029,people,scb
+Sweden,1751,Gotland,24562,24562,people,scb
+Sweden,1772,Gotland,27987,27987,people,scb
+Sweden,1800,Gotland,31291,31291,people,scb
+Sweden,1830,Gotland,38954,38954,people,scb
+Sweden,1860,Gotland,50137,50137,people,scb
+Sweden,1751,Blekinge,35694,35694,people,scb
+Sweden,1772,Blekinge,54252,54252,people,scb
+Sweden,1800,Blekinge,62402,62402,people,scb
+Sweden,1830,Blekinge,85734,85734,people,scb
+Sweden,1860,Blekinge,117875,117875,people,scb
+Sweden,1751,Kristianstad,90335,90335,people,scb
+Sweden,1772,Kristianstad,99864,99864,people,scb
+Sweden,1800,Kristianstad,116681,116681,people,scb
+Sweden,1830,Kristianstad,150372,150372,people,scb
+Sweden,1860,Kristianstad,209581,209581,people,scb
+Sweden,1751,Malmöhus,105163,105163,people,scb
+Sweden,1772,Malmöhus,115861,115861,people,scb
+Sweden,1800,Malmöhus,142056,142056,people,scb
+Sweden,1830,Malmöhus,200103,200103,people,scb
+Sweden,1860,Malmöhus,284430,284430,people,scb
+Sweden,1751,Halland,58234,58234,people,scb
+Sweden,1772,Halland,65973,65973,people,scb
+Sweden,1800,Halland,71599,71599,people,scb
+Sweden,1830,Halland,88975,88975,people,scb
+Sweden,1860,Halland,119578,119578,people,scb
+Sweden,1751,Göteborg och Bohus,76537,76537,people,scb
+Sweden,1772,Göteborg och Bohus,88105,88105,people,scb
+Sweden,1800,Göteborg och Bohus,116674,116674,people,scb
+Sweden,1830,Göteborg och Bohus,154054,154054,people,scb
+Sweden,1860,Göteborg och Bohus,214342,214342,people,scb
+Sweden,1751,Älvsborg,115853,115853,people,scb
+Sweden,1772,Älvsborg,126525,126525,people,scb
+Sweden,1800,Älvsborg,152937,152937,people,scb
+Sweden,1830,Älvsborg,197697,197697,people,scb
+Sweden,1860,Älvsborg,269322,269322,people,scb
+Sweden,1751,Skaraborg,97918,97918,people,scb
+Sweden,1772,Skaraborg,110365,110365,people,scb
+Sweden,1800,Skaraborg,135697,135697,people,scb
+Sweden,1830,Skaraborg,167384,167384,people,scb
+Sweden,1860,Skaraborg,222240,222240,people,scb
+Sweden,1751,Värmland och Örebro,173917,173917,people,scb
+Sweden,1772,Värmland och Örebro,193776,193776,people,scb
+Sweden,1800,Värmland och Örebro,230463,230463,people,scb
+Sweden,1830,Värmland och Örebro,289113,289113,people,scb
+Sweden,1860,Värmland och Örebro,398822,398822,people,scb
+Sweden,1751,Västmanland,71952,71952,people,scb
+Sweden,1772,Västmanland,76667,76667,people,scb
+Sweden,1800,Västmanland,86583,86583,people,scb
+Sweden,1830,Västmanland,89262,89262,people,scb
+Sweden,1860,Västmanland,103300,103300,people,scb
+Sweden,1751,Kopparberg,97428,97428,people,scb
+Sweden,1772,Kopparberg,110484,110484,people,scb
+Sweden,1800,Kopparberg,122624,122624,people,scb
+Sweden,1830,Kopparberg,134820,134820,people,scb
+Sweden,1860,Kopparberg,166899,166899,people,scb
+Sweden,1751,Norra mitten,111890,111890,people,scb
+Sweden,1772,Norra mitten,135524,135524,people,scb
+Sweden,1800,Norra mitten,167760,167760,people,scb
+Sweden,1830,Norra mitten,223382,223382,people,scb
+Sweden,1860,Norra mitten,313948,313948,people,scb
+Sweden,1751,Västerbotten och Norrbotten,36869,36869,people,scb
+Sweden,1772,Västerbotten och Norrbotten,44185,44185,people,scb
+Sweden,1800,Västerbotten och Norrbotten,71372,71372,people,scb
+Sweden,1830,Västerbotten och Norrbotten,93881,93881,people,scb
+Sweden,1860,Västerbotten och Norrbotten,150703,150703,people,scb
+Denmark,1801,Copenhagen,100975,100975,"people, by Amt",dst
+Denmark,1801,København,46894,46894,"people, by Amt",dst
+Denmark,1801,Frederiksborg,48339,48339,"people, by Amt",dst
+Denmark,1801,Holbæk,48171,48171,"people, by Amt",dst
+Denmark,1801,Sorø,43521,43521,"people, by Amt",dst
+Denmark,1801,Præstø,54629,54629,"people, by Amt",dst
+Denmark,1801,Bornholm,19507,19507,"people, by Amt",dst
+Denmark,1801,Maribo,52896,52896,"people, by Amt",dst
+Denmark,1801,Svendborg,62776,62776,"people, by Amt",dst
+Denmark,1801,Odense,66169,66169,"people, by Amt",dst
+Denmark,1801,Vejle,44506,44506,"people, by Amt",dst
+Denmark,1801,Aarhus,53318,53318,"people, by Amt",dst
+Denmark,1801,Randers,49858,49858,"people, by Amt",dst
+Denmark,1801,Aalborg,45627,45627,"people, by Amt",dst
+Denmark,1801,Hjørring,45327,45327,"people, by Amt",dst
+Denmark,1801,Thisted,30032,30032,"people, by Amt",dst
+Denmark,1801,Viborg,41564,41564,"people, by Amt",dst
+Denmark,1801,Ringkøbing,40346,40346,"people, by Amt",dst
+Denmark,1801,Ribe,34546,34546,"people, by Amt",dst
+Ireland,1790,Antrim,29122,29122,houses,beaufort
+Ireland,1790,Armagh,21983,21983,houses,beaufort
+Ireland,1790,Down,36636,36636,houses,beaufort
+Ireland,1790,Londonderry,25007,25007,houses,beaufort
+Ireland,1790,Tyrone,28704,28704,houses,beaufort
+Ireland,1790,Donegal,23521,23521,houses,beaufort
+Ireland,1790,Fermanagh,11969,11969,houses,beaufort
+Ireland,1790,Cavan,16314,16314,houses,beaufort
+Ireland,1790,Monaghan,21523,21523,houses,beaufort
+Ireland,1790,Louth,11545,11545,houses,beaufort
+Ireland,1790,Meath,22468,22468,houses,beaufort
+Ireland,1790,Dublin,25510,25510,houses,beaufort
+Ireland,1790,Wicklow,11546,11546,houses,beaufort
+Ireland,1790,Wexford,21040,21040,houses,beaufort
+Ireland,1790,Kilkenny,17569,17569,houses,beaufort
+Ireland,1790,Carlow,8763,8763,houses,beaufort
+Ireland,1790,Kildare,11205,11205,houses,beaufort
+Ireland,1790,Laois,15048,15048,houses,beaufort
+Ireland,1790,Offaly,13536,13536,houses,beaufort
+Ireland,1790,Westmeath,13693,13693,houses,beaufort
+Ireland,1790,Longford,10026,10026,houses,beaufort
+Ireland,1790,Roscommon,17137,17137,houses,beaufort
+Ireland,1790,Leitrim,10993,10993,houses,beaufort
+Ireland,1790,Sligo,11509,11509,houses,beaufort
+Ireland,1790,Mayo,27970,27970,houses,beaufort
+Ireland,1790,Galway,28212,28212,houses,beaufort
+Ireland,1790,Clare,17396,17396,houses,beaufort
+Ireland,1790,Limerick,28748,28748,houses,beaufort
+Ireland,1790,Kerry,19395,19395,houses,beaufort
+Ireland,1790,Cork,76739,76739,houses,beaufort
+Ireland,1790,Waterford,18796,18796,houses,beaufort
+Ireland,1790,Tipperary,30703,30703,houses,beaufort
+Italy,1789,"Turin with Ivrea, Susa and Pinerolo",309637 + 135741 + 65004 + 114837,625219,people,hassel
+Italy,1789,"Cuneo with Saluzzo, Mondovì and Alba",126148 + 140945 + 129435 + 94965,491493,people,hassel
+Italy,1789,Asti,110623,110623,people,hassel
+Italy,1789,"Alessandria with Acqui, Tortona, Casale and Novi",91535 + 70728 + 39993 + 94370 + 66479,363105,people,hassel
+Italy,1789,"Voghera, Mortara and Vigevano",103957 + 54831 + 24206,182994,people,hassel
+Italy,1789,Biella,102716,102716,people,hassel
+Italy,1789,Vercelli and Varallo,96773 + 36327,133100,people,hassel
+Italy,1789,Novara,99686,99686,people,hassel
+Italy,1789,Pallanza and Ossola,105029 + 20752,125781,people,hassel
+Italy,1789,Aosta,65481,65481,people,hassel
+Italy,1802,Western Liguria with Oneglia,72345 + 105863 + 28704,206912,people,hassel
+Italy,1802,Genoa and Chiavari,160666 + 80326,240992,people,hassel
+Italy,1802,Sarzana,104777,104777,people,hassel
+Italy,1817,Milan,428551,428551,people,hassel
+Italy,1817,Pavia,142664,142664,people,hassel
+Italy,1817,Lodi and Crema,191665,191665,people,hassel
+Italy,1817,Cremona,168281,168281,people,hassel
+Italy,1817,Como,315634,315634,people,hassel
+Italy,1817,Sondrio,77523,77523,people,hassel
+Italy,1817,Bergamo,300225,300225,people,hassel
+Italy,1817,Brescia,305719,305719,people,hassel
+Italy,1817,Mantua,230424,230424,people,hassel
+Italy,1817,Venice,256934,256934,people,hassel
+Italy,1817,Padua,288051,288051,people,hassel
+Italy,1817,Polesine,135135,135135,people,hassel
+Italy,1817,Verona,269194,269194,people,hassel
+Italy,1817,Vicenza,294331,294331,people,hassel
+Italy,1817,Treviso,229552,229552,people,hassel
+Italy,1817,Belluno,114772,114772,people,hassel
+Italy,1817,Udine,339181,339181,people,hassel
+Italy,1808,Trent and Rovereto,136706 + 85837,222543,people,hassel
 Italy,1808,Etsch and three quarters of the Pustertal,99782 + .75*103650,177519.5,people,hassel
-Italy,1810,"Parma, Borgo San Donnino and Piacenza",173697 + 127398 + 102799,403894.0,people,hassel
-Italy,1810,Modena,166468,166468.0,people,hassel
-Italy,1810,Reggio and Guastalla,161612 + 7200,168812.0,people,hassel
-Italy,1810,Massa,26927,26927.0,people,hassel
-Italy,1812,"Florence with Arezzo, Pistoia and Lunigiana",643385,643385.0,people,hassel
-Italy,1812,Pisa with Livorno and Elba,345016,345016.0,people,hassel
-Italy,1812,Siena,101050,101050.0,people,hassel
-Italy,1812,Grosseto,87615,87615.0,people,hassel
-Italy,1806,Lucca and Garfagnana,137523 + 10580,148103.0,people,hassel
-Italy,1816,Bologna,280701,280701.0,people,hassel
-Italy,1816,Ferrara,170727,170727.0,people,hassel
-Italy,1816,Ravenna,123767,123767.0,people,hassel
-Italy,1816,Forlì,150933,150933.0,people,hassel
-Italy,1816,Urbino and Pesaro,198145,198145.0,people,hassel
-Italy,1816,Ancona,147355,147355.0,people,hassel
-Italy,1816,Macerata and Camerino,197313 + 31136,228449.0,people,hassel
-Italy,1816,Fermo,77089,77089.0,people,hassel
-Italy,1816,Ascoli,69058,69058.0,people,hassel
-Italy,1816,Perugia and Spoleto,181542 + 102053,283595.0,people,hassel
-Italy,1816,Rieti,65754,65754.0,people,hassel
-Italy,1816,Viterbo,114488,114488.0,people,hassel
-Italy,1816,"Rome with Tivoli, Subiaco and Civitavecchia",132078 + 113381 + 19266,264725.0,people,hassel
-Italy,1816,Frosinone,159766,159766.0,people,hassel
-Italy,1793,Naples,723296,723296.0,people,hassel
-Italy,1793,Terra di Lavoro,584804,584804.0,people,hassel
-Italy,1793,Principato Citra,428285,428285.0,people,hassel
-Italy,1793,Principato Ultra and Benevento,362361 + 20184,382545.0,people,hassel
-Italy,1793,Molise,209675,209675.0,people,hassel
-Italy,1793,L'Aquila,249598,249598.0,people,hassel
-Italy,1793,Teramo,157516,157516.0,people,hassel
-Italy,1793,Chieti,222773,222773.0,people,hassel
-Italy,1793,Capitanata,251828,251828.0,people,hassel
-Italy,1793,Terra di Bari,281873,281873.0,people,hassel
-Italy,1793,Terra d'Otranto,288793,288793.0,people,hassel
-Italy,1793,Basilicata,359439,359439.0,people,hassel
-Italy,1793,Calabria Citra,345532,345532.0,people,hassel
-Italy,1793,Catanzaro,228500,228500.0,people,hassel
-Italy,1793,Reggio Calabria,205417,205417.0,people,hassel
-Italy,1817,Palermo,405231,405231.0,people,hassel
-Italy,1817,Messina,236784,236784.0,people,hassel
-Italy,1817,Catania,289406,289406.0,people,hassel
-Italy,1817,Siracusa,192710,192710.0,people,hassel
-Italy,1817,Caltanissetta,155225,155225.0,people,hassel
-Italy,1817,Girgenti,288877,288877.0,people,hassel
-Italy,1817,Trapani,145712,145712.0,people,hassel
-Italy,1780,Cagliari,289008,289008.0,people,hassel
-Italy,1780,Sassari,161125,161125.0,people,hassel
-Austria,1816,Niederösterreich,1045412,1045412.0,people,hassel
-Austria,1816,Oberösterreich,176028 + 76066 + 163803 + 181633,597530.0,people,hassel
-Austria,1816,Salzburg,141699,141699.0,people,hassel
-Austria,1816,Steiermark,286442 + 62538 + 87388,436368.0,people,hassel
-Austria,1817,Kärnten,156298 + 110717,267015.0,people,hassel
+Italy,1810,"Parma, Borgo San Donnino and Piacenza",173697 + 127398 + 102799,403894,people,hassel
+Italy,1810,Modena,166468,166468,people,hassel
+Italy,1810,Reggio and Guastalla,161612 + 7200,168812,people,hassel
+Italy,1810,Massa,26927,26927,people,hassel
+Italy,1812,"Florence with Arezzo, Pistoia and Lunigiana",643385,643385,people,hassel
+Italy,1812,Pisa with Livorno and Elba,345016,345016,people,hassel
+Italy,1812,Siena,101050,101050,people,hassel
+Italy,1812,Grosseto,87615,87615,people,hassel
+Italy,1806,Lucca and Garfagnana,137523 + 10580,148103,people,hassel
+Italy,1816,Bologna,280701,280701,people,hassel
+Italy,1816,Ferrara,170727,170727,people,hassel
+Italy,1816,Ravenna,123767,123767,people,hassel
+Italy,1816,Forlì,150933,150933,people,hassel
+Italy,1816,Urbino and Pesaro,198145,198145,people,hassel
+Italy,1816,Ancona,147355,147355,people,hassel
+Italy,1816,Macerata and Camerino,197313 + 31136,228449,people,hassel
+Italy,1816,Fermo,77089,77089,people,hassel
+Italy,1816,Ascoli,69058,69058,people,hassel
+Italy,1816,Perugia and Spoleto,181542 + 102053,283595,people,hassel
+Italy,1816,Rieti,65754,65754,people,hassel
+Italy,1816,Viterbo,114488,114488,people,hassel
+Italy,1816,"Rome with Tivoli, Subiaco and Civitavecchia",132078 + 113381 + 19266,264725,people,hassel
+Italy,1816,Frosinone,159766,159766,people,hassel
+Italy,1793,Naples,723296,723296,people,hassel
+Italy,1793,Terra di Lavoro,584804,584804,people,hassel
+Italy,1793,Principato Citra,428285,428285,people,hassel
+Italy,1793,Principato Ultra and Benevento,362361 + 20184,382545,people,hassel
+Italy,1793,Molise,209675,209675,people,hassel
+Italy,1793,L'Aquila,249598,249598,people,hassel
+Italy,1793,Teramo,157516,157516,people,hassel
+Italy,1793,Chieti,222773,222773,people,hassel
+Italy,1793,Capitanata,251828,251828,people,hassel
+Italy,1793,Terra di Bari,281873,281873,people,hassel
+Italy,1793,Terra d'Otranto,288793,288793,people,hassel
+Italy,1793,Basilicata,359439,359439,people,hassel
+Italy,1793,Calabria Citra,345532,345532,people,hassel
+Italy,1793,Catanzaro,228500,228500,people,hassel
+Italy,1793,Reggio Calabria,205417,205417,people,hassel
+Italy,1817,Palermo,405231,405231,people,hassel
+Italy,1817,Messina,236784,236784,people,hassel
+Italy,1817,Catania,289406,289406,people,hassel
+Italy,1817,Siracusa,192710,192710,people,hassel
+Italy,1817,Caltanissetta,155225,155225,people,hassel
+Italy,1817,Girgenti,288877,288877,people,hassel
+Italy,1817,Trapani,145712,145712,people,hassel
+Italy,1780,Cagliari,289008,289008,people,hassel
+Italy,1780,Sassari,161125,161125,people,hassel
+Austria,1816,Niederösterreich,1045412,1045412,people,hassel
+Austria,1816,Oberösterreich,176028 + 76066 + 163803 + 181633,597530,people,hassel
+Austria,1816,Salzburg,141699,141699,people,hassel
+Austria,1816,Steiermark,286442 + 62538 + 87388,436368,people,hassel
+Austria,1817,Kärnten,156298 + 110717,267015,people,hassel
 Austria,1808,Tirol,114715 + 99015 + .25*103650,239642.5,people,hassel
-Austria,1808,Vorarlberg,76254,76254.0,people,hassel
-Switzerland,1822,Zürich,193100,193100.0,people,hassel
-Switzerland,1822,Bern with Jura,343100,343100.0,people,hassel
-Switzerland,1822,Luzern,103900,103900.0,people,hassel
-Switzerland,1822,Uri,12000,12000.0,people,hassel
-Switzerland,1822,Schwyz,34900,34900.0,people,hassel
-Switzerland,1822,Unterwalden,21800,21800.0,people,hassel
-Switzerland,1822,Glarus,29100,29100.0,people,hassel
-Switzerland,1822,Zug,15000,15000.0,people,hassel
-Switzerland,1822,Freiburg,72500,72500.0,people,hassel
-Switzerland,1822,Solothurn,53700,53700.0,people,hassel
-Switzerland,1822,Basel,51800,51800.0,people,hassel
-Switzerland,1822,Schaffhausen,27100,27100.0,people,hassel
-Switzerland,1822,Appenzell,55000,55000.0,people,hassel
-Switzerland,1822,St. Gallen,143200,143200.0,people,hassel
-Switzerland,1822,Graubünden,83500,83500.0,people,hassel
-Switzerland,1822,Aargau,147000,147000.0,people,hassel
-Switzerland,1822,Thurgau,82900,82900.0,people,hassel
-Switzerland,1822,Ticino,95800,95800.0,people,hassel
-Switzerland,1822,Vaud,158200,158200.0,people,hassel
-Switzerland,1822,Valais,67400,67400.0,people,hassel
-Switzerland,1822,Neuchâtel,52200,52200.0,people,hassel
-Switzerland,1822,Geneva,42100,42100.0,people,hassel
+Austria,1808,Vorarlberg,76254,76254,people,hassel
+Switzerland,1822,Zürich,193100,193100,people,hassel
+Switzerland,1822,Bern with Jura,343100,343100,people,hassel
+Switzerland,1822,Luzern,103900,103900,people,hassel
+Switzerland,1822,Uri,12000,12000,people,hassel
+Switzerland,1822,Schwyz,34900,34900,people,hassel
+Switzerland,1822,Unterwalden,21800,21800,people,hassel
+Switzerland,1822,Glarus,29100,29100,people,hassel
+Switzerland,1822,Zug,15000,15000,people,hassel
+Switzerland,1822,Freiburg,72500,72500,people,hassel
+Switzerland,1822,Solothurn,53700,53700,people,hassel
+Switzerland,1822,Basel,51800,51800,people,hassel
+Switzerland,1822,Schaffhausen,27100,27100,people,hassel
+Switzerland,1822,Appenzell,55000,55000,people,hassel
+Switzerland,1822,St. Gallen,143200,143200,people,hassel
+Switzerland,1822,Graubünden,83500,83500,people,hassel
+Switzerland,1822,Aargau,147000,147000,people,hassel
+Switzerland,1822,Thurgau,82900,82900,people,hassel
+Switzerland,1822,Ticino,95800,95800,people,hassel
+Switzerland,1822,Vaud,158200,158200,people,hassel
+Switzerland,1822,Valais,67400,67400,people,hassel
+Switzerland,1822,Neuchâtel,52200,52200,people,hassel
+Switzerland,1822,Geneva,42100,42100,people,hassel

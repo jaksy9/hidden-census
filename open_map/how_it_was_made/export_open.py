@@ -34,7 +34,7 @@ S={'hyde':('HYDE 3.5 for 1000, 1300, 1400, 1600, 1700 and 1800, HYDE 3.2 for the
 'wur':('Censuses 1795 to 1971 by province, Wageningen University report 429176, table 2','https://edepot.wur.nl/429176',Q_),
 'map1470':('Our map of the Low Countries around 1470, made from (Re)counting the Uncounted, Stapel and others','https://doi.org/10.34894/V06QW8',BYSA),
 'peuchet':('J. Peuchet, Statistique élémentaire de la France, 1805, pages 78, 79, 254 and 255',A_+'statistiquelmen00peucgoog',PD_),
-'lot':("L'état des paroisses et des feux de 1328, after F. Lot 1929",'http://sourcesmedievales.unblog.fr/',PD_),
+'lot':("L'état des paroisses et des feux de 1328, after F. Lot 1929",'http://sourcesmedievales.unblog.fr/2008/05/14/letat-des-paroisses-et-des-feux-de-1328/',PD_),
 'vauban':('S. de Vauban, La dixme royale, 1707, chapter 7','http://echo.auxerre.free.fr/dossier_telechargement/Vauban/La%20dixme%20royale.pdf',PD_),
 'insee':('Insee, Statistique générale de la France, Territoire et population, table T86','https://www.insee.fr/fr/statistiques/2591293','Licence Ouverte 2.0'),
 'gonzalez':('T. González, Censo de población de las provincias y partidos de la Corona de Castilla en el siglo XVI, 1829, pages 387 to 390','https://ine.es/dyngs/PUB/en/index.htm?cid=1442',PD_),
@@ -45,7 +45,7 @@ S={'hyde':('HYDE 3.5 for 1000, 1300, 1400, 1600, 1700 and 1800, HYDE 3.2 for the
 'hassel':('G. Hassel, Statistischer Umriss der sämmtlichen europäischen Staaten, part 1, 1823, and part 2, 1824',A_+'10326198bsb',PD_),
 'hassel1805':('G. Hassel, Statistischer Umriss, part 1, 1805, pages 10 and 11; Galicia: S. Becher 1841 and J. A. Demian 1804; Bessarabia: Wikipedia',A_+'10326195bsb',PD_+' / '+BYSA),
 'wikiat':('German Wikipedia: Niederösterreich, and Demografie Österreichs','https://de.wikipedia.org/wiki/Demografie_%C3%96sterreichs',BYSA),
-'scb':('Statistiska centralbyrån, Historisk statistik för Sverige, part 1, 1969, table 5','https://www.scb.se/','CC BY 4.0'),
+'scb':('Statistiska centralbyrån, Historisk statistik för Sverige, part 1, 1969, table 5','https://share.scb.se/OV9993/Data/Historisk%20statistik/Historisk%20statistik%20f%C3%B6r%20Sverige%201700-1900-tal/Del1-Befolkning-1720-1967.pdf','CC BY 4.0'),
 'dst':('Danmarks Statistik, Befolkningsforholdene i Danmark i det 19. Aarhundrede, 1905, table 6','https://dst.dk/pubfile/19256/Befolk1905',PD_),
 'falbe':('V. Falbe-Hansen, Stavnsbaands-løsningen og landboreformerne, vol. 1, 1888, page 126',A_+'stavnsbaandsls01falb',PD_),
 'aschehoug':('T. H. Aschehoug, Statistiske studier over folkemængde og jordbrug i Norges landdistrikter, 1890, pages 8 to 14',A_+'statistiskestud00aschgoog',PD_),
@@ -71,7 +71,7 @@ S={'hyde':('HYDE 3.5 for 1000, 1300, 1400, 1600, 1700 and 1800, HYDE 3.2 for the
 'korea':('People by province 1648 to 1910, National Institute of Korean History','https://contents.history.go.kr/mobile/nh/view.do?levelId=nh_033_0020_0010_0020',Q_),
 'songshi':('宋史 地理志, chapters 85 to 90 (History of the Song), households by prefecture','https://zh.wikisource.org/wiki/宋史/卷085',PD_),
 'jinshi':('金史 地理志, chapters 24 to 26 (History of the Jin), households by prefecture','https://zh.wikisource.org/wiki/金史/卷24',PD_),
-'wenxian':('文獻通考, chapter 11, households by circuit','https://zh.wikisource.org/wiki/文獻通考',PD_),
+'wenxian':('文獻通考, chapter 11, households by circuit','https://zh.wikisource.org/wiki/文獻通考/卷十一',PD_),
 'yuanshi':('元史 地理志, chapters 58 to 63 (History of the Yuan), households by prefecture','https://zh.wikisource.org/wiki/元史/卷058',PD_),
 'ming':('Provinces: Broadberry and Guan 2026, after Cao Shuji; inside a province the county values (li) of the handbook of 1461, 大明一統志','https://doi.org/10.1016/j.eeh.2026.101753','CC BY 4.0 / '+PD_),
 'qing':('嘉慶重修一統志 (handbook of the Qing empire, state of 1820), people by prefecture','https://zh.wikisource.org/wiki/嘉慶重修一統志_(四部叢刊本)',PD_)}
@@ -114,7 +114,7 @@ for sc,sid,what,kind in (('1102','songshi','households','tax list'),('1207','jin
     pr+=[('China',sc,u if sc in per else u.split(' ',1)[1]+f' ({u.split(" ")[0]})',rid(b),None) for u,b in zip(w.unit,w.base)]
 CT=pd.DataFrame(cr,columns='country count year unit number counted kind source_id'.split()); PL=pd.DataFrame(pr,columns='country count unit region_id part'.split()).drop_duplicates(); 
 CT=CT.groupby(['country','count','year','unit'],as_index=False,sort=False).agg({'number':'first','counted':'first','kind':'first','source_id':'first'}) if CT.duplicated(['country','count','year','unit']).any() else CT
-print('double units',CT.duplicated(['country','count','year','unit']).sum(),'sources not used',set(S)-used-{'hyde'}); CT.to_csv(O/'counts.csv',index=False); PL.to_csv(O/'places.csv',index=False)
+print('double units',CT.duplicated(['country','count','year','unit']).sum(),'sources not used',set(S)-used-{'hyde'}); whole=lambda s: pd.Series([int(v) if v==int(v) else v for v in s],index=s.index,dtype=object); CT.assign(number=whole(CT.number)).to_csv(O/'counts.csv',index=False); PL.to_csv(O/'places.csv',index=False)
 Kc=X.Country('China',sorted(b for b in sz[sz.country=='China'].region)); cs=[]
 for (y,sc,u,v,WW) in Kc.anch:
     cov=np.clip(WW.sum(0),0,1); solo=(WW*(WW@np.ones(len(Kc.b)))[:,None]).max(0); cs+=[(y,rid(b),float(f'{s:.6g}'),round(float(c),3),round(float(o),2)) for b,s,c,o in zip(Kc.b,Kc.P[y],cov,solo)]
@@ -155,7 +155,7 @@ for u,v in DO.SE.items(): [P_('Sweden',y,u,x,'people','scb') for y,x in zip(DO.S
 [P_('Denmark',1801,a,b,'people, by Amt','dst') for a,b in {'Copenhagen':100975,'København':46894,'Frederiksborg':48339,'Holbæk':48171,'Sorø':43521,'Præstø':54629,'Bornholm':19507,'Maribo':52896,'Svendborg':62776,'Odense':66169,'Vejle':44506,'Aarhus':53318,'Randers':49858,'Aalborg':45627,'Hjørring':45327,'Thisted':30032,'Viborg':41564,'Ringkøbing':40346,'Ribe':34546}.items()]
 [P_('Ireland',1790,a,b,'houses','beaufort') for a,b in DO.IE.items()]; [P_('Italy',int(y),a,b,'people','hassel') for a,y,b,_ in X_(DO.IT1800)]
 [P_('Austria',1808 if a in('Tirol','Vorarlberg') else 1817 if a=='Kärnten' else 1816,a,b,'people','hassel') for a,b,_ in X_(DO.AT1816)]; [P_('Switzerland',1822,a,b,'people','hassel') for a,b,_ in X_(DO.CH1822)]
-pd.DataFrame(pc,columns='country year unit as_printed number counted source_id'.split()).to_csv(O/'printed_counts.csv',index=False); print(len(pc),'printed counts')
+pd.DataFrame(pc,columns='country year unit as_printed number counted source_id'.split()).assign(number=lambda d: whole(d.number)).to_csv(O/'printed_counts.csv',index=False); print(len(pc),'printed counts')
 # ------------------------------------------------ description of the tables for machines
 F=dict(estimates=('People by region and century: the map itself',dict(region_id='key of the region, see regions.csv',region='name of the region today; in China the prefecture of 1820',country='group of countries whose total was divided',year='1000, 1100 ... 1800',people='best estimate, three digits',low='low end of the range that should hold the true number in 8 of 10 cases',high='high end of that range',hyde_people='people of HYDE inside the same region',evidence='count within 60 years | between counts | before the first count | no old count',closest_count='year of the closest count that covers more than half of the region',years_to_closest_count='distance in years')),
 regions=('The 1,282 regions',dict(region_id='key',region='name',other_names='other names, divided by semicolons',country='group of countries',state_today='state or part of a state today',larger_region='only Italy, France and Spain: region or autonomous community of today, such as Tuscany',province_1820='only China: province in 1820',lat='centre of the inhabited land; empty for China',lon='centre of the inhabited land; empty for China',land_km2='inhabited land, km2')),
