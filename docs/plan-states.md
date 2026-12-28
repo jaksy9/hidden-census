@@ -4,12 +4,12 @@ Draft of 28 December 2026. Nothing is built. It starts when the [mistakes in the
 
 **Goal.** A simulation in which states and their people rise, grow and collapse, to find out which theory comes closest to what really happened. It runs on rules: no single people, no AI that plays them, no game.
 
-**The test.** Each theory becomes a set of rules in one program. All start from the same real borders and the same people (our map), and say what the world looks like 100 years later.
-- **To set the values** (at most three per theory): the starts 1000, 1100, 1200 and 1300. **Hidden, opened once:** the starts 1400, 1500, 1600 and 1700.
-- **Borders decide.** Are two regions less than 300 km apart in the same state 100 years later? Each theory runs 200 times and so gives a chance. We square how far it was off, and each pair counts by its people in the start year. A state that only changes its name is no miss.
-- **People are shown beside it:** how many are in the wrong region, only where our map has a count within 60 years.
+**The test.** Each theory becomes a set of rules in one program. All start from the same real borders and people (our map) and say what the world looks like 100 years later.
+- **To set the values** (at most three per theory): the starts 1000 to 1300. **Hidden, opened once:** the starts 1400 to 1700.
+- **Borders decide.** Are two regions less than 300 km apart in the same state 100 years later? Each theory runs 200 times and so gives a chance. We square how far it was off, and each pair counts by its people in the start year. A new name for the same state is no miss.
+- **People are shown beside it:** how many are in the wrong region, where our map has a count within 60 years.
 
-**The simple rule to beat.** Everything stays as it is, except for the usual change: pairs split and pairs join as often as they did from 1000 to 1400, and every region keeps its share of the people. It knows nothing about war, wealth or land.
+**The simple rule to beat.** Everything stays as it is, except for the usual change: pairs split and join as often as from 1000 to 1400, and every region keeps its share of the people.
 
 | First four theories | Rule in one sentence |
 |---|---|
@@ -21,15 +21,9 @@ Draft of 28 December 2026. Nothing is built. It starts when the [mistakes in the
 In all four, people grow steadily, and war and collapse cost lives. Yearly births and moves [did not help](log.md).
 
 ## Old borders
-| We may use | What it has | Rights |
-|---|---|---|
-| **[Cliopatria](https://doi.org/10.1038/s41597-025-04516-9)**, main source | states of the world, 3400 BCE to 2024 | CC BY 4.0 |
-| [Historical Atlas of the Low Countries](https://doi.org/10.34894/BTKFHV), as a check of 1500 | borders by locality, so far only around 1500 | CC BY-SA 4.0 |
-| [OpenHistoricalMap](https://www.openhistoricalmap.org/copyright), for gaps | the world, unfinished | CC0, parts CC BY or CC BY-SA |
-
-**Read the terms first:** [Abramson, Carter and Ying 2022](https://doi.org/10.7910/DVN/5O3EOW), Europe every five years from 1200 to 1790. The archive is closed until January 2027. **Not to use:** Euratlas (no commercial use), CHGIS for China (may not be passed on), GeaCron (needs a licence), [historical-basemaps](https://github.com/aourednik/historical-basemaps) (does not say where its borders come from).
-
-Cliopatria does not say how sure its borders are. It draws the Holy Roman Empire as one state until 1259, then as some states and one large rest. So pairs inside the Empire do not count, and neither do regions without a state.
+- **We may use:** [Cliopatria](https://doi.org/10.1038/s41597-025-04516-9) as main source (states of the world, 3400 BCE to 2024, CC BY 4.0), [OpenHistoricalMap](https://www.openhistoricalmap.org/copyright) for gaps (unfinished, CC0, parts CC BY or CC BY-SA), and the [Historical Atlas of the Low Countries](https://doi.org/10.34894/BTKFHV) (CC BY-SA 4.0, so far only around 1500).
+- **Read the terms first:** [Abramson, Carter and Ying 2022](https://doi.org/10.7910/DVN/5O3EOW), Europe every five years from 1200 to 1790. The archive is closed until January 2027.
+- **Not to use:** Euratlas (no commercial use), CHGIS for China (may not be passed on), GeaCron (needs a licence), [historical-basemaps](https://github.com/aourednik/historical-basemaps) (does not say where its borders come from).
 
 ## Models that exist
 | Model | How close it came |
@@ -47,13 +41,15 @@ Cliopatria does not say how sure its borders are. It draws the Holy Roman Empire
 3. **The other three.** Then rules, values and score are fixed in one commit.
 4. **Open the hidden years once** and write it up. **Stop** if no theory has a miss at least 10 % smaller than the simple rule, and smaller in three of the four hidden centuries. Then we add no new rules.
 
-After these four, more needs a new OK. **Done when** is in the [roadmap](../ROADMAP.md).
+More than these four needs a new OK. **Done when** is in the [roadmap](../ROADMAP.md).
 
 ## Weak points
-- **Not a blind test:** we and the AI know this history. So no rule may name a state or a place, and everything is fixed before step 4.
+- **Not a blind test.** We and the AI know this history. Claude also counted roughly how many pairs of regions change from 1000 to 1800 before it chose the bar of 10 % and three of four centuries. No theory was run. So no rule may name a state or a place, and everything is fixed before step 4.
+- **The middle of Europe is missing.** Cliopatria draws the Holy Roman Empire as one state until 1259 and in parts from 1260. So pairs inside its borders of 1200 count in no year. Regions without a state do not count either.
+- **China comes later,** because its regions have no place in the public files (task 4). Japan and Korea have few states.
 - **Our early numbers know the future.** They lean on later counts and on HYDE. So every theory also runs with land instead of people. If it wins only with our people, we call it possible hindsight.
-- **Without the Empire and China the test is smaller.** China's regions have no place in the public files (task 4), and Cliopatria shows few states in Japan and Korea.
 
 ## For jaksy9 to decide
 1. Europe first, China after task 4? I recommend yes.
-2. Are 10 % and three of four centuries the right bar? I recommend yes. It must be fixed before step 1.
+2. Do borders decide, with the people shown beside them? I recommend yes: our map has few real counts before 1500.
+3. Are 10 % and three of four centuries the right bar? I recommend yes. It must be fixed before step 1.
