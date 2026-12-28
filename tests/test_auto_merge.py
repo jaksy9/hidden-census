@@ -1,4 +1,5 @@
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -6,6 +7,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
+import auto_merge  # noqa: E402
 from auto_merge import LOW_RISK, missing  # noqa: E402
 
 SHA = "5848087" + "a" * 33
@@ -102,6 +104,27 @@ def test_check_not_green(checks):
 def test_verdict_missing(comments):
     why = missing(**GOOD | {"comments": comments})
     assert len(why) == 1 and "newest comment" in why[0]
+
+
+@pytest.mark.parametrize("dry_run, refused", [(False, False), (True, False), (False, True)])
+def test_merge_call(monkeypatch, capsys, dry_run, refused):
+    merges = []
+    answers = {"pulls?": [{"number": 7}, {"number": 8}], "pulls/7/files": GOOD["files"], "pulls/8/files": GOOD["files"],
+               "commits/": {"check_runs": GOOD["checks"]}, "issues/7/": GOOD["comments"], "issues/8/": [],
+               "pulls/7/reviews": [], "pulls/8/reviews": [], "pulls/7/comments": [], "pulls/8/comments": [], "pulls/": GOOD["pr"]}
+
+    def api(path, *more):
+        if more:
+            merges.append((path, *more))
+            if refused:
+                raise subprocess.CalledProcessError(1, "gh")
+            return {"merged": True}
+        return next(answer for start, answer in answers.items() if path.startswith(start))
+
+    monkeypatch.setattr(auto_merge, "api", api)
+    assert auto_merge.main(dry_run) is not refused
+    assert merges == ([] if dry_run else [("pulls/7/merge", "-X", "PUT", "-f", "merge_method=squash", "-f", f"sha={SHA}")])
+    assert "#8 stays open" in capsys.readouterr().out
 
 
 def test_rules_and_program_agree_on_the_form():
