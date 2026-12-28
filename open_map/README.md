@@ -95,6 +95,8 @@ How well did the map do before it knew them, and how well now? People in the wro
 
 All tests: [older_counts_tests.csv](how_it_was_made/older_counts_tests.csv). To repeat them: `python open_map/how_it_was_made/older_counts.py before`.
 
+Made with the code of commit `e405bd14e2b919561c0fe508c3c073b45c8f66cf`. Private data set: `ebdddb89b889152a96023d754250c0dbf0b35833` (the scanned books, compared with the table; the script itself reads only files of this repository).
+
 ## How it differs from the full map
 
 The [full map](../research/atlas/README.md) also uses tables that we may not pass on. In the open map these are replaced by old books: England 1086 and 1377, the Netherlands 1795, Sweden from 1751, Denmark 1801, Ireland 1712 to 1790, Italy from 1505, Austria from 1754, Switzerland in 1822, Hungary 1494 and 1495.
