@@ -51,7 +51,7 @@ We hid 66 counts of 23 countries like this ([tests.csv](tests.csv)). **On averag
 | `estimates.csv` | **the map**: people by region and century, low, high, HYDE's number, evidence, distance to the closest count |
 | `regions.csv` | the regions: name, country, larger region, centre, inhabited land |
 | `countries.csv` | the country totals that are divided among the regions |
-| `counts.csv` | the 4,247 old numbers that the map uses, with what was counted and the source (and 17 rests of country totals) |
+| `counts.csv` | the 4,248 old numbers that the map uses, with what was counted and the source (and 17 rests of country totals) |
 | `places.csv` | which regions of today lie in which old unit |
 | `disasters.csv` | 50 rows: the great disasters of Europe from 1315 to 1741, with the share of people lost, low, high and source |
 | `sources.csv` | 57 sources with links and licences |
@@ -104,31 +104,31 @@ A check of random numbers had found two mistakes in the counts of China. The rep
 | Count | What was wrong | Now |
 |---|---|---|
 | 1102 | 45 of the 284 numbers are older. [The book](https://zh.wikisource.org/wiki/宋史/卷090) dates 44 of them to 1078 to 1085. One has no year, but the same number stands in a book of 1080 | they carry the year 1080 and their own line in `sources.csv`. Three more numbers have no year in the book and say so |
-| 1393 | 147 of 1,362 counties were placed by a guess, beside the next county in the book. 58 counties (1.5 % of the li, the tax units behind this count) stood in a wrong prefecture, 47 of them guesses | the handbook of 1820 tells for every county where it belonged: [1,229 by their name, 172 by hand](../research/china/ming_counties_1820.csv), with volume and page and the words of the book (20 entries say nothing about the Ming), none by a guess |
+| 1393 | 147 of 1,362 counties were placed by a guess, beside the next county in the book. 57 counties (1.4 % of the li, the tax units behind this count) stood in a wrong prefecture, 47 of them guesses | the handbook of 1820 tells for every county where it belonged: [1,229 by their name, 172 by hand](../research/china/ming_counties_1820.csv), with volume and page and the words of the book (at five the words are missing or cut off), none by a guess. For one, Haimen, the book leaves it open: see below |
 | 1393 | the land that 34 prefectures and states ruled themselves stands in another place of the book and was never read | read, 1,019 li |
 | 1290 | the number of Huzhou is a tax list of about 1330, as the book says. The check below found it | it carries the year 1330 and its own line in `sources.csv` |
 
-**Uncertain in 1393:** 59 prefectures. For 54 no old book that we have gives a usable number: 22 in Yunnan, 16 in Guizhou, 14 that were mostly native or garrison land, Fogang (cut out of other counties in 1811) and Haimen (its ground rose from the sea later; the old county of that name was joined to Tong Zhou in 1672, and its li stand there now). Five have a number with a gap in it, for example Luoding, where only two counties founded in 1577 have li. [china_doubt.csv](../research/china/china_doubt.csv) gives the reasons. The typical range of the 59 in 1400 is a factor of 5.5 up and down, before 2.9.
+**Uncertain in 1393:** 60 prefectures. For 53 no old book that we have gives a usable number: 22 in Yunnan, 16 in Guizhou, 13 that were mostly native or garrison land, and Fogang and Huangzhou, which were cut out of other counties later. Seven have a number with a gap in it. In Luoding, for example, only two counties founded in 1577 have li. Haimen and Tong Zhou share one gap: the sea took the old county of Haimen, its last land was joined to Tong Zhou in 1672, and the ground of the later Haimen rose from the sea after that. We leave its 37 li with Haimen and give both a wider range. [china_doubt.csv](../research/china/china_doubt.csv) gives the reasons. The typical range of the 60 in 1400 is a factor of 5.6 up and down, before 2.9. Another 14 prefectures, Taiwan and 13 on the northern and western border, lie outside the count of 1393. They had no number before the repair either and are filled in from their neighbours.
 
-**How much it changed.** Of the 255 prefectures in 1393, 80 changed by more than a factor of 1.1, and 23 by more than 1.5. Zi Zhou in Sichuan, the example that led to the repair, has 6,793 households instead of 3,628. In 1400, 3.1 % of the people of China moved to another prefecture, in 1800 0.2 %. No number of people, range or test of another country changed. Only the note how often the ranges held a hidden number changed for France (89 to 87 %) and the Netherlands (77 to 73 %), because that check fits the width on all other countries, China too.
+**How much it changed.** Of the 255 prefectures in 1393, 76 changed by more than a factor of 1.1, and 22 by more than 1.5. Zi Zhou in Sichuan, the example that led to the repair, has 6,793 households instead of 3,628. In 1400, 2.9 % of the people of China moved to another prefecture, in 1800 0.2 %. No number of people, range or test of another country changed. Only the note how often the ranges held a hidden number changed for France (89 to 87 %) and the Netherlands (77 to 73 %), because that check fits the width on all other countries, China too.
 
-**Is the map better now?** On the hidden counts, no: four are a little worse, two a little better, one the same. People in the wrong prefecture:
+**Is the map better now?** On the hidden counts, no: three are a little worse, two a little better, two the same. People in the wrong prefecture:
 
 | Hidden count of China | Before | Now | HYDE before | HYDE now |
 |---|---:|---:|---:|---:|
 | 1102 | 25.2 % | 25.3 % | 29.3 % | 29.3 % |
 | 1207, 1290 hidden too | 25.9 % | 26.3 % | 35.5 % | 35.5 % |
-| 1223, 1207 and 1290 hidden too | 21.7 % | 21.8 % | 37.3 % | 37.3 % |
-| 1290, 1207 hidden too | 22.6 % | 22.4 % | 45.7 % | 45.7 % |
-| 1393 | 27.8 % | 28.0 % | 40.4 % | 39.8 % |
+| 1223, 1207 and 1290 hidden too | 21.7 % | 21.7 % | 37.3 % | 37.3 % |
+| 1290, 1207 hidden too | 22.6 % | 22.5 % | 45.7 % | 45.7 % |
+| 1393 | 27.8 % | 28.0 % | 40.4 % | 39.9 % |
 | 1102, all but 1820 hidden | 22.7 % | 22.7 % | 29.3 % | 29.3 % |
-| 1393, all but 1820 hidden | 31.5 % | 31.0 % | 40.4 % | 39.8 % |
+| 1393, all but 1820 hidden | 31.5 % | 31.1 % | 40.4 % | 39.9 % |
 
-The 86 tests of the other countries did not change. 54 of the 255 units of 1393 in this test have no count of their own (before 51), they are filled in from their neighbours and from 1820. On the counted ones alone it is 27.8 before and 27.9 % now, and with only 1820 known 30.9 and 30.4 %. The li did come closer to the real counts that we have beside them, but only a little: 9.2 instead of 9.7 % in the wrong place in 15 prefectures around Nanjing in 1393 (9.6 % with three more that can be compared now), 7.2 instead of 7.4 % in 8 around Beijing in 1491. Between 13 provinces they fit a little worse, 10.2 instead of 9.8 %. So the repair is right because of what the books say, not because of a better score.
+The 86 tests of the other countries did not change. 53 of the 255 units of 1393 in this test have no count of their own (before 51), they are filled in from their neighbours and from 1820. On the counted ones alone it is 27.8 before and 28.0 % now, and with only 1820 known 30.9 and 30.5 %. The li did come closer to the real counts that we have beside them, but only a little: 9.2 instead of 9.7 % in the wrong place in 15 prefectures around Nanjing in 1393 (9.6 % with three more that can be compared now), 7.2 instead of 7.4 % in 8 around Beijing in 1491. Between 13 provinces they fit a little worse, 10.2 instead of 9.8 %. So the repair is right because of what the books say, not because of a better score.
 
-**40 random numbers of China against their books**, drawn after the repair from the 976 rows in `counts.csv` (fixed seed 20261228; 17 of 1102, 1 of 1207, 7 of 1290, 5 of 1393, 10 of 1820, none of the 14 of 1223): 39 were right, with their year. One was wrong: Huzhou, see the table. We then compared the year of every number of 1102, 1207 and 1290 with our reading of the books, and found no other.
+**40 random numbers of China against their books**, drawn after the first round of the repair from the 976 rows of China in `counts.csv` of commit `aaf59e2` (fixed seed 20261228; 17 of 1102, 1 of 1207, 7 of 1290, 5 of 1393, 10 of 1820, none of the 14 of 1223): 39 were right, with their year. One was wrong: Huzhou, see the table. We then compared the year of every number of 1102, 1207 and 1290 with our reading of the books, and found no other.
 
-Made with the code of commit `9590ad06f258f876dc312c0cad1b2cfd0275b8f6`. Private data set: `c96ac85614ea77914e5aeabc1468c27bd1dac9b4`. The tables in `research/china/` were made with `49aa9d50a4ae3871ce8a77e6b7c2d5d5a218a7e8`, `counts.csv` and `ming_counties_1461.csv` there with `51c0018e94b784f88f6e9991e99698537be97cd8`. To repeat it: [china_rows.py](how_it_was_made/china_rows.py).
+Made with the code of commit `4b9a6c9db39162b9d644214863ebfe9763cee0da`. Private data set: `c96ac85614ea77914e5aeabc1468c27bd1dac9b4`. The tables in `research/china/` were made with `1abaeb48851d632cd4d12168fe822e4dd51ad20d`, `counts.csv` and `ming_counties_1461.csv` there with `51c0018e94b784f88f6e9991e99698537be97cd8`. To repeat it: [china_rows.py](how_it_was_made/china_rows.py).
 
 ## How it differs from the full map
 
@@ -150,7 +150,7 @@ These three numbers are from before the older counts for Italy and Austria came 
 - **Between two centuries** the numbers follow steady growth and the [great disasters](disasters.csv). The losses are rough numbers from books, one for a whole area. Where they do not fit the people at the two ends of the century, the map takes a smaller or larger loss; `people` shows both numbers. Smaller plagues, wars and famines are missing, and all of those in East Asia. This brings totals closer to published ones (north and centre of Italy by decade 6.7 % off instead of 8.6 %, Germany 4.1 % instead of 5.4 %, both tested before the older counts for Italy came in), but it does not change where people lived for the better or the worse. [How we tested it](../research/simulation/README.md)
 - **Counts are not the truth.** Hearths, taxpayers and communicants stand for people, and we take the same number of people per hearth everywhere in a country.
 - Old units were placed on today's regions by hand, with rough shares where borders cut through.
-- **China in 1393:** 59 of the 269 prefectures are marked as uncertain (column `doubt` in `china_shares.csv`), because no old book that we have settles their number. Their ranges are about twice as wide as before. The text of the handbook of 1461 that we read is a later edition: about 85 of its counties (4 % of the li) were founded after 1461. It does not say if the number of the county that lost the land was cut at the same time, so a few prefectures may be a little too high.
+- **China in 1393:** 74 of the 269 prefectures have no sure number. 60 are marked as uncertain (column `doubt` in `china_shares.csv`), because no old book that we have settles their number. The other 14 lie outside the count of 1393 (`covered` is 0). The ranges of the 60 are about twice as wide as before. The text of the handbook of 1461 that we read is a later edition: about 85 of its counties (4 % of the li) were founded after 1461. It does not say if the number of the county that lost the land was cut at the same time, so a few prefectures may be a little too high.
 - **China:** the borders of the old prefectures may not be passed on. So there are no coordinates and no cells for China, and `china_shares.csv` gives the result of the counts instead of the overlaps.
 
 More about the method: [research/atlas](../research/atlas/README.md).

@@ -34,7 +34,7 @@ def test_the_numbers_of_1393_follow_from_the_li():
     m = om.table("counts")
     m = m[(m.country == "China") & (m["count"].astype(str) == "1393")]
     m = m.set_index(m.unit.str.extract(r"\((\d+)\)$")[0].astype(int)).number
-    assert len(m) == 201 and (m - ours.reindex(m.index)).abs().max() <= 1
+    assert len(m) == 202 and (m - ours.reindex(m.index)).abs().max() <= 1
 
 
 def test_a_number_keeps_the_year_of_its_book():
@@ -58,7 +58,7 @@ def test_a_number_keeps_the_year_of_its_book():
 def test_a_prefecture_that_no_book_settles_has_a_wider_range():
     s = om.table("china_shares")
     s = s[(s.year == 1393) & (s.doubt > 0)]
-    assert len(s) == 59 and (s.covered == 0).sum() == 54
+    assert len(s) == 60 and (s.covered == 0).sum() == 53
     e = om.table("estimates")
     e = e[(e.country == "China") & (e.year == 1400)].assign(width=lambda d: np.log(d.high / d.low) / 2)
     unsure = e.region_id.isin(s.region_id)
