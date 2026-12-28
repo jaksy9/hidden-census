@@ -32,8 +32,8 @@ def take_over() -> None:
         pd.concat([old.loc[:k[0] - 1], new, old.loc[k[-1] + 1:]]).to_csv(MAP / f"{n}.csv", index=False)
         print(n, len(k), "rows of China before,", len(new), "now")
     old, new = read(MAP / "sources.csv"), read(NEW / "sources.csv").set_index("source_id")
-    for i in set(new.index[new.index.str.startswith("songshi")]) - set(old.source_id):
-        k = old.index[old.source_id == "songshi"].item()
+    for i in sorted(set(new.index[new.index.str.fullmatch(r"(songshi|yuanshi)\d+")]) - set(old.source_id)):   # the numbers of another year in the same book
+        k = old.index[old.source_id == i.rstrip("0123456789")].item()
         old = pd.concat([old.loc[:k], new.loc[[i]].reset_index(), old.loc[k + 1:]], ignore_index=True)
     old.to_csv(MAP / "sources.csv", index=False)
     (MAP / "china_shares.csv").write_bytes((NEW / "china_shares.csv").read_bytes())

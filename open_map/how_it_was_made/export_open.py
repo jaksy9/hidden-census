@@ -76,6 +76,7 @@ S={'hyde':('HYDE 3.5 for 1000, 1300, 1400, 1600, 1700 and 1800, HYDE 3.2 for the
 'jinshi':('金史 地理志, chapters 24 to 26 (History of the Jin), households by prefecture','https://zh.wikisource.org/wiki/金史/卷24',PD_),
 'wenxian':('文獻通考, chapter 11, households by circuit','https://zh.wikisource.org/wiki/文獻通考',PD_),
 'yuanshi':('元史 地理志, chapters 58 to 63 (History of the Yuan), households by prefecture','https://zh.wikisource.org/wiki/元史/卷058',PD_),
+'yuanshi1330':('元史 地理志, chapter 62: the households of 湖州路. The book says that the register of 1290 is missing there and gives the tax list of the years 至順 instead. It is set to 1330, the first of these years, for which chapter 58 gives the sum of that list','https://zh.wikisource.org/wiki/元史/卷062',PD_),
 'ming':('Provinces: Broadberry and Guan 2026, after Cao Shuji; inside a province the county values (li) of the handbook of 1461, 大明一統志','https://doi.org/10.1016/j.eeh.2026.101753','CC BY 4.0 / '+PD_),
 'qing':('嘉慶重修一統志 (handbook of the Qing empire, state of 1820), people by prefecture','https://zh.wikisource.org/wiki/嘉慶重修一統志_(四部叢刊本)',PD_)}
 # (country, count, year or None) -> source, what is counted, kind
@@ -109,12 +110,15 @@ cn=pd.read_csv(SRC+'china_open.csv'); W=X.PA[X.PA.country=='China']; V=X.CO[X.CO
 own={(int(y),int(i)):v for y,i,v in cn[['year','id','counted_in_book']].values}
 # 宋史 dates part of its numbers to the years 1078 to 1085 and the rest to 1102: the true year of every one, from our own reading of the book
 song=pd.read_csv(CHINA+'counts.csv').query("book=='宋史 地理志'"); silent=set(song[song.note.fillna('').str.contains('gives no year')].households); song=song.groupby('households').year; assert (song.nunique()[cn[cn.year==1102].counted_in_book]==1).all(); since={int(i):int(song.first()[v]) for y,i,v in cn[['year','id','counted_in_book']].values if y==1102}; m93=pd.read_csv(CHINA+'china_map_1393.csv').set_index('id')
+# 元史 gives a later tax list where the register of 1290 is missing. The true year of every unit of 1290; the parts of a joined unit must be of one year
+yuan=pd.read_csv(CHINA+'counts.csv').query("book=='元史 地理志'").groupby('unit').year.agg(set); later={u:min(set().union(*(yuan[w] for w in u.split(' ')))) for u in V[V.scheme=='1290'].unit}; assert all(len(set().union(*(yuan[w] for w in u.split(' '))))==1 for u in later) and set(later.values())=={1290,1330}
 for sc,sid,what,kind in (('1102','songshi','households','tax list'),('1207','jinshi','households','tax list'),('1223','wenxian','households','tax list'),('1290','yuanshi','households','tax list'),('1393','ming','households, provinces divided by the county values of 1461','tax list'),('1820','qing','people of all ages with the garrisons','count')):
     v=V[V.scheme==sc]
     for u,x in zip(v.unit,v.value):
         i=u.split(' ')[0]; n=own[int(sc),int(i)] if sc in('1102','1820') else x/per[sc] if sc in per else m93.counted[int(i)]
         if n!=n: continue
         if sc=='1102' and (since[int(i)]==1080 or n in silent): y_=since[int(i)]; cr.append(('China',sc,y_,u.split(' ',1)[1]+f' ({i})',round(float(n),1),'households, dated by the book to 1078 to 1085' if n not in silent else 'households; the book gives no year, the same number stands in 元豐九域志 of 1080' if y_==1080 else 'households; the book gives no year',kind,'songshi1080' if y_==1080 else sid)); used|={'songshi1080',sid}; continue
+        if sc=='1290' and later[u]!=1290: cr.append(('China',sc,later[u],u,round(float(n),1),'households of a tax list; the book says that the register of 1290 is missing here',kind,f'yuanshi{later[u]}')); used.add(f'yuanshi{later[u]}'); continue
         cr.append(('China',sc,int(sc),u if sc in per else u.split(' ',1)[1]+f' ({i})',round(float(n),1),what,kind,sid)); used.add(sid)
     w=W[(W.scheme==sc)].sort_values('weight',ascending=False).drop_duplicates('base'); w=w[w.weight>=.25]
     pr+=[('China',sc,u if sc in per else u.split(' ',1)[1]+f' ({u.split(" ")[0]})',rid(b),None) for u,b in zip(w.unit,w.base)]
@@ -125,7 +129,7 @@ Kc=X.Country('China',sorted(b for b in sz[sz.country=='China'].region)); cs=[]
 for (y,sc,u,v,WW) in Kc.anch:
     cov=np.clip(WW.sum(0),0,1); solo=(WW*(WW@np.ones(len(Kc.b)))[:,None]).max(0); no=[int(b[4:]) for b in Kc.b]
     if y==1393: cov=np.where(m93.source.reindex(no)=='estimated',0,cov)   # without a count of its own in that year
-    yr=[since[int(u[j].split(' ')[0])] for j in WW.argmax(0)] if y==1102 else [y]*len(no); dt=m93.doubt.reindex(no).fillna(0).values if y==1393 else np.zeros(len(no))
+    yr=[since[int(u[j].split(' ')[0])] for j in WW.argmax(0)] if y==1102 else [later.get(u[j].split(' ',1)[1],y) if u[j].startswith('1290 ') else y for j in WW.argmax(0)] if y==1290 else [y]*len(no); dt=m93.doubt.reindex(no).fillna(0).values if y==1393 else np.zeros(len(no))
     cs+=[(y,rid(b),float(f'{s:.6g}'),round(float(c),3),round(float(o),2),a,round(float(d),3)) for b,s,c,o,a,d in zip(Kc.b,Kc.P[y],cov,solo,yr,dt)]
 pd.DataFrame(cs,columns='year region_id share covered regions_in_unit count_year doubt'.split()).to_csv(O/'china_shares.csv',index=False)
 rf=X.RF; held=eval([l for l in open(B+'log_ranges.txt') if l.startswith('{')][0]); json.dump({'held_percent':{INV[k]:int(v) for k,v in held.items()},**{k:dict(time=float(np.exp(p[0])),count=float(np.exp(p[1])),size=float(p[2]),widen=float(w)) for k,p,w in (('other',rf['other'],rf['widen']),('China',rf['china'],1.))}},open(O/'range.json','w'),indent=1)
@@ -174,7 +178,7 @@ regions=('The 1,282 regions',dict(region_id='key',region='name',other_names='oth
 countries=('People by country and century, the totals that are divided among the regions',dict(country='group of countries',year='year',people='best estimate',low='low end',high='high end',hyde_people='HYDE')),
 counts=('Every old count behind the map',dict(country='group of countries',count='name of the count',year='year',unit='old unit (county, province ...); rest = the rest of the country total',number='number as used by the map',counted='what was counted',kind='count | tax list | estimate (by a historian) | rest of the country total',source_id='see sources.csv')),
 places=('Which regions of today lie in an old unit',dict(country='group of countries',count='name of the count',unit='old unit',region_id='region',part='part of the region that lay in the unit, 0 to 1; empty for China, where only the main old unit is named')),
-china_shares=('China: share of every prefecture in every counted year, worked out from the counts',dict(year='year of the count',region_id='region',share='share of the people of China',covered='part of the region that the count covers',regions_in_unit='how many regions share one old unit',count_year='true year of the number behind this region: 45 numbers in the count of 1102 are of about 1080',doubt='how much wider the range gets because no old book settles the number (logarithm of the factor, 0 = settled)')),
+china_shares=('China: share of every prefecture in every counted year, worked out from the counts',dict(year='year of the count',region_id='region',share='share of the people of China',covered='part of the region that the count covers',regions_in_unit='how many regions share one old unit',count_year='true year of the number behind this region: 45 numbers in the count of 1102 are of about 1080, one in the count of 1290 is of about 1330',doubt='how much wider the range gets because no old book settles the number (logarithm of the factor, 0 = settled)')),
 hyde=('HYDE added up by region, the background of the rule',{'region_id':'region',**{str(y):f'people in {y}' for y in YY}}),
 sources=('Sources, with links and licences',dict(source_id='key',source='book, table or website',link='link',licence='licence')),
 tests=('Counts that were hidden and worked out from the others: percent of the people in the wrong old unit',dict(country='group of countries',hidden_year='count that was hidden',also_hidden='counts of about the same time that were hidden too',units='old units',years_to_closest_count='distance to the closest count left',our_rule='percent wrong, our rule',straight_line='percent wrong, straight line between the two counts next to it',closest_count_copied='percent wrong, closest count copied',background_only='percent wrong, no count used',HYDE='percent wrong, HYDE',can_be_repeated='can you repeat it with the files here')),
