@@ -18,13 +18,14 @@ for i,r in d.iterrows():
     if r.prov=='新疆': continue
     rows.append(dict(year=1820,book='嘉慶重修一統志',region=r.prov,unit=(n[:-1]+' (printed total)') if tot else n,households=r.hh or None,people=p or None,counted='people of all ages, garrisons included',status='printed total' if tot else ('corrected' if n in val or n=='南陽府' else ('no count' if not p else 'as printed')),note=note.get(n,''),place=f'volume {r.vol}, page {r.page} of the scan'))
 rows.append(dict(year=1820,book='嘉慶重修一統志',region='貴州',unit='黎平府',households=None,people=272898,counted='people of all ages, garrisons included',status='as printed',note='without the garrison of Guzhou',place='text search'))
-s=song()
+s=song(); yf=yuanfeng_named()
 for i,r in s.iterrows():
     if pd.isna(r.hh) or r['name']=='京城': continue
     c=r['name'].endswith('路'); y={'崇甯':1102,'崇寧':1102,'元豐':1080,'紹興':1162,'淳熙':1175}.get(r.year,1102)
-    rows.append(dict(year=y,book='宋史 地理志',region=r.lu,unit=r['name']+(' (printed total)' if c else ''),households=int(r.hh),people=None,counted='registered households (the persons in the book are mostly men only: '+(f'{int(r.persons):,}' if pd.notna(r.persons) and r.persons>100 else 'none')+')',status='printed total' if c else 'as printed',note='' if r.year else 'year not given',place=f'chapter {r.vol}'))
-y=yuanfeng_named()
-for i,r in y.iterrows(): rows.append(dict(year=1080,book='元豐九域志',region=r.lu,unit=r['name'],households=r.zhu+r.ke,people=None,counted=f'registered households, resident {r.zhu:,} and guest {r.ke:,}',status='as printed',note='',place=f'chapter {r.vol}'))
+    dated=pd.notna(r.year) and r.year; same=not dated and ((yf['name']==r['name'])&(yf.zhu+yf.ke==r.hh)).any()   # no year in the book, but the very number of 1080
+    if same: y=1080
+    rows.append(dict(year=y,book='宋史 地理志',region=r.lu,unit=r['name']+(' (printed total)' if c else ''),households=int(r.hh),people=None,counted='registered households (the persons in the book are mostly men only: '+(f'{int(r.persons):,}' if pd.notna(r.persons) and r.persons>100 else 'none')+')',status='printed total' if c else 'as printed',note='' if dated else 'the book gives no year; the same number stands in 元豐九域志' if same else 'the book gives no year',place=f'chapter {r.vol}'))
+for i,r in yf.iterrows(): rows.append(dict(year=1080,book='元豐九域志',region=r.lu,unit=r['name'],households=r.zhu+r.ke,people=None,counted=f'registered households, resident {r.zhu:,} and guest {r.ke:,}',status='as printed',note='',place=f'chapter {r.vol}'))
 j=jin()
 for i,r in j.iterrows():
     if r['name'].endswith('路') or r.hh<500 and r['name']!='桓州': continue
