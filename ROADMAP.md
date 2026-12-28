@@ -25,7 +25,7 @@ The same grid (5 arc minutes), units, names and file formats as HYDE 3.5, plus o
 
 ### 7. Which theory of states fits best?
 A simulation of how states and their people rise, grow and collapse, with rules and without single people. Each theory becomes a set of rules, all start from the same borders and people, and the years after 1400 stay hidden. [Plan of one page](docs/plan-states.md)
-**Starts after** the [mistakes in the China numbers](open_map/README.md#what-is-weak) are repaired and task 3 is done.
+**Starts after** the [mistakes in the China numbers](open_map/README.md#what-is-weak) are repaired (under way) and task 3 is done.
 **Done when:** one command repeats a table with the miss of every theory and of the simple rule in each hidden century, and one sentence says which theory is closest, or that none beats the simple rule. If the data on old borders turn out too rough for this, a note says so and the task ends.
 
 ### 4. China with borders that everybody may use

@@ -1,8 +1,8 @@
 # Plan: which theory of states fits best?
 
-Draft of 28 December 2026. Nothing is built. It starts when the [mistakes in the China numbers](../open_map/README.md#what-is-weak) are repaired and task 3 of the [roadmap](../ROADMAP.md) is done.
+Draft of 28 December 2026. Nothing is built. It starts when the [mistakes in the China numbers](../open_map/README.md#what-is-weak) are repaired (under way) and task 3 of the [roadmap](../ROADMAP.md) is done.
 
-**Goal.** A simulation in which states and their people rise, grow and collapse, to find out which theory comes closest to what really happened. It runs on rules: no single people, no AI that plays them, no game.
+**Goal.** A simulation in which states and their people rise, grow and collapse, to find out which theory comes closest to what really happened. With rules: no single people, no AI that plays them, no game.
 
 **The test.** Each theory becomes a set of rules in one program. All start from the same real borders and people (our map) and say what the world looks like 100 years later.
 - **To set the values** (at most three per theory): the starts 1000 to 1300. **Hidden, opened once:** the starts 1400 to 1700.
@@ -33,7 +33,7 @@ In all four, people grow steadily, and war and collapse cost lives. Yearly birth
 | Bennett 2022, same area, with people and elites | 73 % over 3,000 years, but its Europe after 500 has too few and too large states |
 | [Klausen 2023](https://arxiv.org/abs/2305.02153), Europe, rivers and mountains | compared with borders of 1200 to 1790, but not meant to predict them |
 
-**What we would do better.** None of the four predicts later years that were kept hidden. We do, with all theories in one program, people from old counts and a simple rule to beat, and we show the misses.
+**What we would do better.** None of the four predicts later years that were kept hidden. We do, with all theories in one program and a simple rule to beat, misses included.
 
 ## Steps, one pull request each
 1. **Data, score and simple rule** for 1000 to 1400, no simulation. If we may use Abramson, compare both sources in 1200, 1300 and 1400. **Stop** if they differ in more pairs than change in a century. If we may not, jaksy9 decides whether one source is enough.
@@ -44,12 +44,12 @@ In all four, people grow steadily, and war and collapse cost lives. Yearly birth
 More than these four needs a new OK. **Done when** is in the [roadmap](../ROADMAP.md).
 
 ## Weak points
-- **Not a blind test.** We and the AI know this history. Claude also counted roughly how many pairs of regions change from 1000 to 1800 before it chose the bar of 10 % and three of four centuries. No theory was run. So no rule may name a state or a place, and everything is fixed before step 4.
-- **The middle of Europe is missing.** Cliopatria draws the Holy Roman Empire as one state until 1259 and in parts from 1260. So pairs inside its borders of 1200 count in no year. Regions without a state do not count either.
-- **China comes later,** because its regions have no place in the public files (task 4). Japan and Korea have few states.
+- **Not a blind test.** We and the AI know this history. Before Claude chose the bar (10 %, three of four centuries), it worked out for each century up to 1800 which share of these pairs changes, weighted by people. That is close to the miss of a rule that says nothing changes. No theory was run. So jaksy9 sets the bar, no rule may name a state or a place, and everything is fixed before step 4.
+- **The middle of Europe is missing,** from the Netherlands to the north of Italy. Cliopatria draws the Holy Roman Empire as one state at first and in parts from 1260. So pairs inside its borders of 1200 count in no year. Regions without a state do not count either. Cliopatria does not say how sure its borders are.
+- **China comes later,** because its regions have no place in the public files (task 4). Cliopatria shows few states in Japan and Korea.
 - **Our early numbers know the future.** They lean on later counts and on HYDE. So every theory also runs with land instead of people. If it wins only with our people, we call it possible hindsight.
 
 ## For jaksy9 to decide
 1. Europe first, China after task 4? I recommend yes.
 2. Do borders decide, with the people shown beside them? I recommend yes: our map has few real counts before 1500.
-3. Are 10 % and three of four centuries the right bar? I recommend yes. It must be fixed before step 1.
+3. Which bar? I propose 10 % and three of four centuries. It must be fixed before step 1.
