@@ -28,6 +28,12 @@ Say what is missing and stop. Never fill a gap with a guess, a typical value or 
 ## Private data
 Tables that we may not pass on lie only in the private project files (`/mnt/project-files`) and in the private data set on Hugging Face that the project instructions name. They never go into this repository, a pull request, a picture or a test, not even as a single value.
 
+## New sources
+- Every paper, book, table or map that you download and use goes to the private data set **at once**, not at the end of the task. So does every file that jaksy9 puts into the project. Use the folder where such files already lie (`papers/`, `tables/`, `datasets/`, `borders/`, `maps/`) and the name `Author year - title`.
+- Then add its line to `sources.csv` there: link, what it is for, licence, how far you read it. Fetch the newest `sources.csv` right before, because another thread may have changed it.
+- Only the link, no file: public data sets over 1 GB, and files whose terms forbid keeping a copy.
+- Not there: test output and copies of this repository. Results that everybody may use go into this repository, in your pull request.
+
 ## Tools
 | Job | Use | If that fails |
 |---|---|---|
@@ -36,7 +42,7 @@ Tables that we may not pass on lie only in the private project files (`/mnt/proj
 | Read a page or PDF | web fetch | download with `curl`; else ask jaksy9 to download it |
 | Copy a table from an old book | sub-agent `source-reader` | read it yourself, twice |
 | Charts and statistics | Claude Science | Python with matplotlib |
-| Papers, data sets, old tables | single files from the private data set (`hf download NAME "folder/file" --repo-type dataset`), save new sources there with `hf upload`, delete nothing | ask jaksy9 |
+| Papers, data sets, old tables | single files from the private data set (`hf download NAME "folder/file" --repo-type dataset`), delete nothing, see "New sources" | ask jaksy9 |
 | Files only on the PC | ask for a task on the PC | - |
 
 Leave out the sites listed in docs/log.md. If a site refuses programs, do not go round it.
