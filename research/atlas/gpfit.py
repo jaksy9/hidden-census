@@ -1,8 +1,9 @@
 """Which memory do regional shares have? Try many rules on the hidden counts: how strongly a region goes back to its long-run place, how long a shock lasts, how much a single count can be off."""
 import numpy as np, pandas as pd, itertools, pickle
 from method import *
+from where import MADE
 import re
-src=open(B+'tests.py',encoding='utf8').read(); exec(src[src.index('NAME='):src.index("sh=lambda")])
+src=open(MADE+'tests.py',encoding='utf8').read(); exec(src[src.index('NAME='):src.index("sh=lambda")])
 sh=lambda x:np.asarray(x,float)/np.sum(x); wrong=lambda t,e:50*np.abs(sh(t)-sh(e)).sum()
 X=[]
 for n,y,more in T:

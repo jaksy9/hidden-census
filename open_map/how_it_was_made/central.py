@@ -3,6 +3,7 @@ import numpy as np, pandas as pd, unicodedata, geonamescache, pickle, sys
 from scipy.spatial import cKDTree
 import central_towns as T
 from method import *
+from where import TXT
 cc_=('SK','HU','RO','RS','HR','UA','AT','SI','CZ','PL','BA'); ac=lambda s:unicodedata.normalize('NFD',s.replace('ş','ș').replace('ţ','ț').replace('đ','d').replace('Đ','D').replace('ł','l').replace('Ł','L')).encode('ascii','ignore').decode().lower(); ix={}
 for x in geonamescache.GeonamesCache(min_city_population=500).get_cities().values():
     if x['countrycode'] in cc_:
@@ -22,7 +23,7 @@ HH={l.rsplit(' ',2)[0]:[float(x) for x in l.rsplit(' ',2)[1:]] for l in DO.HU149
 g_=P95[P95.unit.isin(HH)&(P95.iso=='HUN')]; al_=P95[P95.iso=='HUN']; pu=P95.groupby('unit').h.sum()   # people for every tax household, so that the counted part of today's Hungary has its share of the 1,150,000 people of 1495
 hh_hu=sum(HH[u]*x for u,x in (g_.groupby('unit').h.sum()/pu).dropna().items()); PER=1.15e6*(.5*g_.h.sum()/al_.h.sum()+.5*g_.l.sum()/al_.l.sum())/hh_hu; print('open version: the accounts cover',round(100*(.5*g_.h.sum()/al_.h.sum()+.5*g_.l.sum()/al_.l.sum())),'% of Hungary, people for every tax household',round(PER,1)); V95={u:v*PER for u,v in HH.items()}
 V05={}
-for l in open(A+'open/hungary1805.txt',encoding='utf8').read().strip().split('\n'):
+for l in open(TXT+'hungary1805.txt',encoding='utf8').read().strip().split('\n'):
     u,a,b=[x.strip() for x in l.split(' | ')]; V05[u]=eval(a)+2*float(b)   # everybody but the nobles, and the noble men with as many women
 def country(P,V,iso):
     """the people of the old units shared out over today's regions of a country (inside a unit like the people of 1800, HYDE, and a little by land): region -> (people, [(region, part of it that the count covers)])"""

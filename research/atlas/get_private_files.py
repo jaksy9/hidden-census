@@ -1,0 +1,52 @@
+"""Fetches the files behind the full map that may not be passed on, and puts each where the scripts look for it (where.py).
+
+    python research/atlas/get_private_files.py NAME      # NAME of the private data set on Hugging Face
+
+Only inputs go to the work folder. The results of the last run go to before/, so that same_as_before.py can compare and no script can read them by mistake."""
+import shutil, sys, zipfile
+from pathlib import Path
+from huggingface_hub import hf_hub_download
+from where import WORK
+
+P = 'for the Project/'
+ZIPS = {   # archive: {file or folder inside: place in the work folder}
+    P+'2 full map, list of cells.zip': {'atlas/C.pkl': 'atlas/C.pkl'},
+    P+'5 HYDE 3.5 as arrays, part 1.zip': {'data/hyde35/': 'data/hyde35/'},
+    P+'5 HYDE 3.5 as arrays, part 2.zip': {'data/hyde35/': 'data/hyde35/'},
+    P+'6 China, borders as cells (private).zip': {'bridge/ground.npz': 'bridge/ground.npz'},
+    P+'7 England, Denmark, borders, simulation.zip': {'england/work/': 'england/work/', 'data/': 'data/', 'atlas/src/': 'atlas/src/'},
+    P+'8 private tables (do not pass on).zip': {'data/local/': 'data/local/'},
+    P+'1 full map, small files.zip': {'atlas/build/hungary1495.txt': 'atlas/src/hungary1495.txt', 'atlas/build/hungary1495_km2.txt': 'atlas/src/hungary1495_km2.txt',
+        **{f'atlas/build/{f}': f'before/build/{f}' for f in ('atlas.pkl', 'counts.csv', 'parts.csv', 'totals.csv', 'tests.csv', 'tests_compare.csv', 'range_fit.pkl')}},
+    P+'4 open map, work files.zip': {'atlas/open/china_open.csv': 'atlas/src/china_open.csv',
+        **{f'atlas/open/{f}': f'before/open/{f}' for f in ('atlas.pkl', 'counts.csv', 'parts.csv', 'tests.csv', 'tests_compare.csv', 'range_fit.pkl')}},
+    'tables/Web pages read for the atlas.zip': {f'Austria - {l}.html': f'atlas/src/at_{l}.html' for l in ('steiermark', 'kaernten', 'salzburg', 'tirol', 'vorarlberg', 'burgenland')},
+    'tables/Wikipedia pages read for the atlas.zip': {'wiki/': 'atlas/wiki/'},
+    'archive/past-populations.zip': {'past-populations/data/': 'first_night/data/', 'past-populations/results/tune_england.json': 'first_night/out/tune_england.json'},
+}
+FILES = {f'maps/HYDE 3.2.1/popc_{y}.npz': f'data/hyde32/popc_{y}.npz' for y in (1100, 1200, 1500, 1720, 1750, 1780)}
+
+
+def main(name):
+    get = lambda f: hf_hub_download(name, f, repo_type='dataset')
+    def put(source, place):
+        t = Path(WORK, place); t.parent.mkdir(parents=True, exist_ok=True)
+        with open(t, 'wb') as o: shutil.copyfileobj(source, o)
+    n = 0
+    for z, want in ZIPS.items():
+        with zipfile.ZipFile(get(z)) as a:
+            files = [f for f in a.namelist() if not f.endswith('/')]
+            for inside, place in want.items():
+                hit = [f for f in files if (f.startswith(inside) if inside.endswith('/') else f == inside)]
+                if not hit: raise SystemExit(f'{z}: {inside} is missing')
+                for f in hit:
+                    with a.open(f) as s: put(s, place+f[len(inside):] if inside.endswith('/') else place)
+                n += len(hit)
+    for f, place in FILES.items():
+        with open(get(f), 'rb') as s: put(s, place)
+    print(n+len(FILES), 'files in', WORK)
+
+
+if __name__ == '__main__':
+    if len(sys.argv) != 2: raise SystemExit(__doc__)
+    main(sys.argv[1])

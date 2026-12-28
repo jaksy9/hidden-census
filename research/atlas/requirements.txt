@@ -1,0 +1,10 @@
+# what the scripts of the full map need; worked with numpy 2.5.3, pandas 3.0.5, scipy 1.18.1, Python 3.13
+numpy
+pandas
+scipy
+pyproj
+shapely
+pyshp
+openpyxl
+geonamescache==3.0.2   # the places of the towns; another version may move a county a little
+huggingface_hub

@@ -1,7 +1,7 @@
 """One method for every country. Work backwards from the best-known late count: at each older count, every region is scaled so that the old units have their old numbers;
 regions that no old unit covers change like the units near them. Between two counts the share of a region moves evenly (on the log scale); before the first count it stays."""
 import numpy as np, pandas as pd
-A='/home/claude/night/atlas/'; B=A+'build/'; HY='/home/claude/night/data/'
+from where import A, B, HY
 C=pd.read_pickle(B+'cells2.pkl'); CO=pd.read_csv(B+'counts.csv',dtype={'scheme':str}); PA=pd.read_csv(B+'parts.csv',dtype={'scheme':str})
 def hyde(y):
     f=f'hyde35/popc_{y}.npz' if y in (1000,1300,1400,1600,1700,1800) else f'hyde32/popc_{y}.npz'; v=np.nan_to_num(np.load(HY+f)['g'][C.row.values,C.col.values].astype(float)); v[v<0]=0; return v
