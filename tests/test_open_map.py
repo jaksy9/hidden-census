@@ -1,0 +1,76 @@
+import json
+
+import numpy as np
+import pandas as pd
+import pytest
+
+from hidden_census import openmap as om
+
+
+def test_every_number_can_be_worked_out_again():
+    m = om.rebuild().merge(om.table("estimates"), on=["region_id", "year"], suffixes=("", "_file"))
+    assert len(m) == len(om.table("estimates")) == 9 * len(om.table("regions"))
+    for c in ("people", "low", "high"):
+        assert (np.abs(m[c] - m[c + "_file"]) <= .006 * m[c + "_file"] + 1).all()   # the file has three digits
+    assert (m.evidence == m.evidence_file).all()
+
+
+def test_regions_add_up_to_the_country_and_ranges_hold_the_estimate():
+    e, t = om.table("estimates"), om.table("countries").set_index(["country", "year"])
+    s = e.groupby(["country", "year"]).people.sum()
+    assert np.allclose(s, t.people.reindex(s.index), rtol=.01)
+    assert ((e.low <= e.people) & (e.people <= e.high)).all()
+
+
+def test_every_count_has_a_source_and_a_place():
+    c, p, s = om.table("counts"), om.table("places"), om.table("sources")
+    assert set(c.source_id) <= set(s.source_id) and s.link.str.startswith("http").all() and s.licence.notna().all()
+    assert set(p.region_id) <= set(om.table("regions").region_id)
+    own = c[(c.country != "China") & (c.unit != "rest")]
+    assert set(map(tuple, own[["country", "count", "unit"]].values)) <= set(map(tuple, p[["country", "count", "unit"]].values))
+    assert p[p.country != "China"].part.between(0, 1).all()
+
+
+def test_printed_totals():
+    p = om.table("printed_counts")
+    total = lambda c, y: p[(p.country == c) & (p.year == y)].number.sum()
+    assert total("Netherlands", 1795) == 2078487 and total("Netherlands", 1830) == 2613487 and total("Netherlands", 1849) == 3056879
+    assert [total("Sweden", y) for y in (1751, 1772, 1800, 1830, 1860)] == [1785727, 2025037, 2347303, 2888082, 3859728]
+    assert total("Denmark", 1801) == 929001
+    h = p[p.country == "Kingdom of Hungary"].assign(florins=lambda d: np.where(d.unit == "Slavonia", d.number / 2, d.number))
+    # 1494: the smokes of Slavonia are written as 31,225, their tax as 16,112 1/2, which is 500 more than half of them; the editor's total uses the tax
+    assert h[h.year == 1494].florins.sum() + 500 == pytest.approx(206579.5, abs=1)
+    # 1495: Slavonia paid the half florin twice
+    assert h[h.year == 1495].florins.sum() + 14695 == pytest.approx(219686, abs=4)
+
+
+def test_questions():
+    a = om.people("Florence", 1600)
+    assert a["region_id"] == "ITA:Firenze" and a["low"] < a["people"] < a["high"] and a["counts"]
+    assert om.people("Hangzhou", 1102)["closest_count"] == 1102
+    assert om.people(lat=48.2, lon=16.4, year=1527)["region_id"] == "AUT:Niederösterreich"
+    assert om.people("Yorkshire", 1377)["interpolated"]
+    assert 5e6 < om.country("France", 1350)["people"] < 3e7
+    assert om.people("Beijing", 1800)["region"] == "Shuntian Fu"
+    with pytest.raises(LookupError, match="several regions"):
+        om.people("Suzhou", 1500)   # Suzhou Fu in Jiangsu and Su Zhou in Gansu
+    with pytest.raises(LookupError):
+        om.people("Atlantis", 1500)
+    with pytest.raises(LookupError):
+        om.people(lat=30.3, lon=120.2, year=1500)   # China has no cells
+    with pytest.raises(ValueError):
+        om.people("Florence", 1900)
+
+
+def test_hiding_a_count_really_hides_it():
+    full, less = om.Country("Italy"), om.Country("Italy", hide=(1595,))
+    assert 1595 in full.shares and 1595 not in less.shares
+    r, t = om.hide("Italy", 1595), om.table("tests")
+    t = t[(t.country == "Italy") & (t.hidden_year == 1595)].iloc[0]
+    assert (r["our_rule"], r["HYDE"]) == (t.our_rule, t.HYDE)
+
+
+def test_description_fits_the_files():
+    d = json.loads((om.DATA / "datapackage.json").read_text(encoding="utf-8"))
+    for r in d["resources"]:
+        assert [f["name"] for f in r["schema"]["fields"]] == list(pd.read_csv(om.DATA / r["path"], nrows=1).columns)

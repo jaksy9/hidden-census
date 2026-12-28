@@ -6,6 +6,17 @@ Status: early version, 28 December 2026.
 
 **How it was made.** An AI model, Claude, collected most of the numbers, wrote the code and the texts. jaksy9 directed the work. No historian or demographer has checked it yet. If you find a mistake, please open an issue.
 
+## Ask the map
+**[The open map](open_map/README.md)**: how many people lived in 1,282 regions of Europe and East Asia, every hundred years from 1000 to 1800. Every number comes with a range, the old counts behind it and their sources. It uses only counts that may be passed on, so anyone can check and rebuild it.
+
+```
+pip install -r requirements.txt
+python -m hidden_census people Florence 1600      # add --json for programs
+python -m hidden_census hide Italy 1595           # hide a count, work it out from the others
+```
+
+On 47 hidden counts of 23 countries it puts 9.7 % of the people into the wrong region, HYDE 14.4 %. It is closer than HYDE in 43 of them.
+
 ## Why
 Climate models, historians and ecologists use maps of how many people lived where in the past. We found no common test that shows how good these maps are. This is one.
 
@@ -45,7 +56,7 @@ All scores: [results/README.md](results/README.md).
 
 **How few counts are enough?** One district total per 50 x 50 km halves HYDE's error. Totals of districts are worth far more than single villages: 25 of them do the work of about 250.
 
-**Europe and East Asia from 1000 to 1800.** [A first complete map](research/atlas/README.md): 1,282 regions, every century, each number with a range. On 51 hidden counts of 22 countries it is closer than HYDE in 46. On average it puts 10.0 % of the people into the wrong region, HYDE 14.9 %. Copying the closest other count gives 10.2 %, so the gain comes from the counts themselves and not from our rule. Germany before 1816 is built from 21 series of single territories, so the Thirty Years' War is in the data.
+**Europe and East Asia from 1000 to 1800, the full map.** [This one](research/atlas/README.md) also uses tables that we may not pass on, so parts of it cannot be shared. The [open map](open_map/README.md) places 1 to 4 % of the people in other regions than this one. 1,282 regions, every century, each number with a range. On 51 hidden counts of 22 countries it is closer than HYDE in 46. On average it puts 10.0 % of the people into the wrong region, HYDE 14.9 %. Copying the closest other count gives 10.2 %, so the gain comes from the counts themselves and not from our rule. Germany before 1816 is built from 21 series of single territories, so the Thirty Years' War is in the data.
 
 **England around 1086, 1290 and 1377.** [Maps on squares of 10 km, and a test across the Black Death](research/england/README.md). HYDE's totals are close, but 16 to 25 % of the people are in the wrong county, and Norfolk in 1290 has less than a quarter of its people. Hidden counties can be estimated with 7 to 12 % in the wrong place, HYDE has 16 to 21 %. Inside two counties, checked village by village for 1377, HYDE is worse than spreading the people evenly.
 
@@ -120,7 +131,7 @@ Two more tables are not part of the test: `england_1570_1801_rickman.csv` (Engla
 | Read more | |
 |---|---|
 | [data/datasets.csv](data/datasets.csv) | the source of each table and how it was checked |
-| [docs/sources.md](docs/sources.md) | everything we read for this project, 630 links; as a table in [docs/sources.csv](docs/sources.csv) |
+| [docs/sources.md](docs/sources.md) | everything we read for this project, 642 links; as a table in [docs/sources.csv](docs/sources.csv) |
 | [DATA_LICENCES.md](DATA_LICENCES.md) | what you may do with the numbers, texts and pictures, and what is left out |
 | [docs/number-check.md](docs/number-check.md) | how well AI helpers copy old tables: 827 of 839 numbers right |
 
@@ -129,7 +140,8 @@ Two more tables are not part of the test: `england_1570_1801_rickman.csv` (Engla
 ## What is in here
 | Folder | Content |
 |---|---|
-| `hidden_census/` | the test |
+| `open_map/` | the map of 1000 to 1800 that everybody may use, with every count behind it |
+| `hidden_census/` | the test, and the commands that answer questions about the open map |
 | `data/` | counts, regions, disasters, hidden years |
 | `baselines/` | HYDE 3.5 summed over our regions |
 | `results/` | scores |
@@ -137,6 +149,7 @@ Two more tables are not part of the test: `england_1570_1801_rickman.csv` (Engla
 | `research/` | notes with sources, and the experiments of 25 and 26 December 2026 |
 
 ## Not done yet
+- instructions for AI agents, and a server (MCP) through which they can ask the map directly
 - the list of years that were really counted, province by province, for Italy
 - more years before 1700, outside England, China and the Low Countries
 - China between 1500 and 1800: no counts for the whole empire, and nothing to check an estimate with

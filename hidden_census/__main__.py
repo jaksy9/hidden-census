@@ -1,11 +1,11 @@
-"""python -m hidden_census fetch | check | score [my_file.py:my_method ...]"""
+"""Ask the open map: people, country, regions, counts, compare, hide, rebuild. Test your own method: fetch, check, score."""
 from __future__ import annotations
 
 import argparse
 import importlib.util
 import sys
 
-from . import data, fetch, score
+from . import data, fetch, openmap, score
 from .methods import BASELINES
 
 
@@ -26,11 +26,14 @@ def main() -> int:
     c = s.add_parser("score", help="score the baselines and your own methods")
     c.add_argument("method", nargs="*", help="file.py:function")
     c.add_argument("--save", action="store_true", help="write results/scores.csv and results/README.md")
+    openmap.add_commands(s)
     o = a.parse_args()
     if o.do == "fetch":
         return fetch.main(o.country)
     if o.do == "check":
         return fetch.check()
+    if o.do != "score":
+        return openmap.run(o)
     r = score.run({**BASELINES, **dict(load(m) for m in o.method)})
     h = score.hyde()
     text = score.summary(r, h)

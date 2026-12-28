@@ -1,0 +1,21 @@
+# run inside build.py: takes out every count that may not be passed on and puts the free ones of data_open.py in its place
+import data_open as DO; ev_=lambda b: float(eval(b)); X_=lambda t: [x.split(' | ') for x in t.split('\n')]
+DROP={('England','counties'),('Netherlands','provinces'),('Sweden','counties'),('Sweden','estimates before 1700'),('Denmark','country parishes'),('Ireland','houses'),('Italy','provinces'),('Italy','states'),('Austria','Länder'),('Switzerland','cantons')}
+gone=sum((a,s_) in DROP or (a=='Spain' and s_=='regions' and y in(1705,1752)) for a,y,s_,u,v in counts)
+counts[:]=[r for r in counts if (r[0],r[2]) not in DROP and not (r[0]=='Spain' and r[2]=='regions' and r[1] in(1705,1752))]; parts[:]=[r for r in parts if (r[0],r[1]) not in DROP]; print('open version: taken out',gone,'numbers; left',len(counts))
+one=lambda t:{a:b for a,b in (l.rsplit(' ',1) for l in t.split('\n'))}; E_=lambda u:[('ENG:'+u,1.)]; n0=len(counts)
+add('England','Domesday 1086',[1086],{u:(E_(u),[ev_(v)]) for u,v in one(DO.EN1086).items()},'ENG'); add('England','poll tax 1377',[1377],{u:(E_(u),[ev_(v)]) for u,v in one(DO.EN1377).items()},'ENG')
+rk=rd('england_1570_1801_rickman.csv').set_index('county'); rk=rk.groupby([DO.RICK.get(u,u) for u in rk.index]).sum(); mon=[b for b in ('WAL:Monmouthshire','WAL:Newport','WAL:Torfaen','WAL:Blaenau Gwent') if b in have]; wal=[b for b in BASES.index if b[:4]=='WAL:']
+add('England','Rickman',[1600,1750,1801],{**{u:(E_(u),[float(rk.loc[u,y]) for y in ('1600','1750','1801')]) for u in rk.index if 'ENG:'+u in have},'Wales':([(b,1.) for b in wal],[float(rk.loc['Wales',y]+rk.loc['Monmouth',y]) for y in ('1600','1750')]+[None])},'ENG')
+add('England','Rickman',[1801],{b:([(b,1.)],[v]) for b,v in shared([(v,[(MG.get('WAL:'+b,'WAL:'+b),w) for b,w in p.items()]) for v,p in N.WALES01.values()]).items()},'WAL')
+nl={a:(c_,b) for a,b,c_ in X_(DO.NL1795)}; add('Netherlands','census',[1795,1830,1849],{a:(c_,[float(b),float(DO.NL1830[a]),float(DO.NL1849[a])]) for a,(c_,b) in nl.items()},'NLD')
+al=C.iso.isin(['BEL','LUX','NLD','FRA','DEU']); lc=pd.read_csv('/home/claude/hidden-census/research/map_1470/map_1470.csv'); d_,i_=cKDTree(C.loc[al,['lat','lon']].values).query(lc[['lat','lon']].values); lc=lc[d_<.08].assign(base=C.base[al].values[i_[d_<.08]]); g=lc[lc.base.str[:4]=='NLD:'].groupby('base').people.sum(); ov=g.reindex(['NLD:Overijssel','NLD:Flevoland']).sum()
+add('Netherlands','map of 1470',[1470],{**{b:([(b,1.)],[v]) for b,v in g.items() if b not in('NLD:Overijssel','NLD:Flevoland')},'Overijssel':('Overijssel,Flevoland',[ov])},'NLD'); print('Netherlands 1470',round(g.sum()),g.round(-2).to_dict())
+add('Sweden','census',list(DO.SE_YEARS),{k:(k,[float(sum(DO.SE[u][i] for u in us)) for i in range(5)]) for k,us in DO.SE_REG.items()},'SWE')
+add('Denmark','census of 1801',[1801],{a:(c_,[ev_(b)]) for a,b,c_ in X_(DO.DK1801)},'DNK'); dk_={'Jutland':Z.DK['Jutland'],'Funen':Z.DK['Funen'],'Zealand and Lolland-Falster':tuple(a+b for a,b in zip(Z.DK['Zealand'],Z.DK['Lolland-Falster']))}; add('Denmark','country people by part',[1769,1787],{u:(DO.DK_PARTS[u],[float(x) for x in v]) for u,v in dk_.items()},'DNK')
+ih=rd('ireland_houses_noncommercial.csv').set_index('county'); ih['1790']=pd.Series(DO.IE,dtype=float); assert ih['1790'].notna().all(); ih=ih.rename(index={'Antrim':'Antrim & Down','Down':'Antrim & Down'}); ih=ih.groupby([O.IRS.get(u,u) for u in ih.index]).sum()
+add('Ireland','houses',[1712,1725,1732,1790],{u:([('IRL:Ulster, north-east',1.)] if u[:3]=='Uls' else O.IRU.get(u,u),[float(ih.loc[u,y]) for y in ('1712','1725','1732','1790')]) for u in ih.index},'IRL')
+add('Italy','provinces 1800',[1800],{a:(c_,[ev_(b)*np.exp(.003*(1800-int(y)))]) for a,y,b,c_ in X_(DO.IT1800)},'ITA')
+add('Austria','lands 1816',[1816],{a:(c_,[ev_(b)]) for a,b,c_ in X_(DO.AT1816)},'AUT'); at=[b[4:] for b in BASES.index if b[:4]=='AUT:' and b!='AUT:Niederösterreich']; add('Austria','Lower Austria',list(DO.AT_LOW),{'Niederösterreich':('Niederösterreich',[v[0]*1000. for v in DO.AT_LOW.values()]),'rest':(','.join(at),[(v[1]-v[0])*1000. for v in DO.AT_LOW.values()])},'AUT')
+add('Switzerland','cantons 1822',[1822],{a:(c_,[ev_(b)]) for a,b,c_ in X_(DO.CH1822)},'CHE')
+print('open version: added',len(counts)-n0,'numbers; places not found:',sorted(bad))

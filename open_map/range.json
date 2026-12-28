@@ -1,0 +1,39 @@
+{
+ "held_percent": {
+  "Austria": 100,
+  "Balkans": 100,
+  "Belgium and Luxembourg": 77,
+  "China": 62,
+  "Czech lands and Slovakia": 100,
+  "Denmark": 100,
+  "England and Wales": 84,
+  "Finland": 81,
+  "France": 89,
+  "Hungary": 59,
+  "Ireland": 94,
+  "Italy": 89,
+  "Japan": 88,
+  "Korea": 73,
+  "Netherlands": 77,
+  "Norway": 83,
+  "Poland": 65,
+  "Portugal": 75,
+  "Romania": 68,
+  "Russia, Ukraine, Belarus, Baltic": 58,
+  "Scotland": 88,
+  "Spain": 81,
+  "Sweden": 100
+ },
+ "other": {
+  "time": 0.05785355229784238,
+  "count": 0.0376959039694131,
+  "size": -0.2382745980595597,
+  "widen": 1.0
+ },
+ "China": {
+  "time": 7.283678102035985e-16,
+  "count": 0.21419864516908474,
+  "size": -0.20764464725454324,
+  "widen": 1.0
+ }
+}

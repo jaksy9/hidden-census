@@ -1,16 +1,16 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 28 December 2026: 630 links.
+Every page, paper and data set behind this project, collected from 24 to 28 December 2026: 642 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
-- **209 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
+- **217 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
 - **Everything else was only read online.** Here are the link and what we noted. Such a page can change or disappear.
 - **"Read" says how far a source was read.** Without it, that was not noted. Many papers were read through a tool that returns a summary, so compare a number with the original before you publish it.
 - Titles come from arXiv and Crossref. Where neither knows the source, the short name from the notes is shown.
 
 ## Contents
 
-- [Tables of old counts](#tables-of-old-counts): 150
+- [Tables of old counts](#tables-of-old-counts): 162
 - [Data sets from GitHub](#data-sets-from-github): 24
 - [Evidence and data on past populations](#evidence-and-data-on-past-populations): 67
 - [Methods to fill gaps, and HYDE](#methods-to-fill-gaps-and-hyde): 47
@@ -176,6 +176,18 @@ Every page, paper and data set behind this project, collected from 24 to 28 Dece
 - Mikle, Demeter, 2023: [Regional inequalities in historical Hungary after the Turkish period (1715-1720)](https://real.mtak.hu/159829/1/04_Mikle_Demeter_nzs_REAL.pdf). says how good the tax list of 1720 is; no table by county. (Read: parts read. File: `papers/Mikle Demeter 2023 - Hungary 1715 to 1720.pdf`)
 - Demeter, Gábor, 2024: [Regional development and inequalities in historical Hungary, volume 1: 18th century](https://real.mtak.hu/199502/). this group has the list of 1720 village by village; the book prints no table of people by county. (Read: searched by code)
 - Instituto Nacional de Estadística, 2021: [Vecindarios de 1646](https://www.ine.es/prodyser/pubweb/vecindarios/vecindarios_1646.pdf). households of Castile in 1646; not used, because provinces are missing or incomplete. (Read: summary table read)
+- Engel, Johann Christian von, 1797: [Geschichte des Ungrischen Reichs und seiner Nebenländer, volume 1, pages 20 to 41 and 130 to 153](https://archive.org/details/10899302bsb). tax households of the Kingdom of Hungary by county in 1494 and 1495, from the accounts of the treasurer Sigismund Ernuszt. (Read: from the page pictures; every account and both totals added up. File: `papers/Engel 1797 - Geschichte des Ungrischen Reichs, pages 20 to 41 and 130 to 153 - tax accounts of 1494 and 1495.pdf`)
+- Hassel, Johann Georg Heinrich, 1823: [Statistischer Umriss der sämmtlichen europäischen Staaten, part 1](https://archive.org/details/10326197bsb). Austria, Lombardy and Venetia by province, 1808 to 1822. (Read: tables read from the page pictures, sums checked. File: `papers/Hassel 1823 - Statistischer Umriss, part 1, Austria with Lombardy and Venetia.pdf`)
+- Hassel, Johann Georg Heinrich, 1824: [Statistischer Umriss der sämmtlichen europäischen Staaten, part 2](https://archive.org/details/10326198bsb). the Italian states by province, 1780 to 1817, and Switzerland by canton. (Read: tables read from the page pictures, sums checked. File: `papers/Hassel 1824 - Statistischer Umriss, part 2, Switzerland and Italy.pdf`)
+- Maitland, Frederic William, 1897: [Domesday Book and Beyond, table I](https://www.gutenberg.org/ebooks/43255). people named in Domesday Book 1086 by county, counted by Ellis 1833. (Read: table read by code)
+- Oman, Charles, 1906: [The Great Revolt of 1381, pages 163 to 165](https://archive.org/details/greatrevoltof13800omanuoft). taxpayers of the poll tax of 1377 and 1381 by county and town. (Read: table read from the page pictures; our sum is 0.06 % below the printed one. File: `papers/Oman 1906 - The Great Revolt of 1381 - poll tax of 1377.pdf`)
+- Dobbs, Arthur, and others, 1861: [A Collection of Tracts and Treatises illustrative of Ireland (Thom), volume 2](https://archive.org/details/acollectiontrac02thomgoog). houses in Ireland by county in 1712, 1718, 1725 and 1726, and families in 1732. (Read: tables read, sums checked. File: `papers/Thom 1861 - Collection of Tracts on Ireland, vol 2 - Dobbs and the families of 1732.pdf`)
+- Beaufort, Daniel Augustus, 1792: [Memoir of a Map of Ireland](https://archive.org/details/memoirofmapofire00beau). houses in Ireland by county around 1790. (Read: table read; two misprints corrected with the printed province totals. File: `papers/Beaufort 1792 - Memoir of a Map of Ireland.pdf`)
+- Statistiska centralbyrån, 1969: [Historisk statistik för Sverige, part 1, table 5](https://share.scb.se/). people of Sweden by county from 1749. (Read: table read by code, five years added up to the printed totals. File: `papers/SCB 1969 - Historisk statistik for Sverige 1.pdf`)
+- Danmarks Statistik, 1905: [Befolkningsforholdene i Danmark i det 19. Aarhundrede, table 6](https://dst.dk/pubfile/19256/Befolk1905). people of Denmark by Amt in 1801. (Read: table read through a fetch tool; adds up to the printed total)
+- Landbouwuniversiteit Wageningen: [Report 429176: people of the Netherlands by province 1795 to 1971, table 2](https://edepot.wur.nl/429176). Dutch provinces in 1795, 1830 and 1849. (Read: table read by code; adds up to the printed totals. File: `papers/Wageningen report 429176 - Dutch provinces 1795 to 1971.pdf`)
+- [Wikipedia (German): Niederösterreich, and Demografie Österreichs](https://de.wikipedia.org/wiki/Demografie_%C3%96sterreichs). people of Lower Austria and of all of Austria from 1527. (Read: tables read by code)
+- [Statistics Sweden: terms of use](https://www.scb.se/en/About-us/about-the-website-and-terms-of-use/). the statistics may be passed on under CC BY 4.0. (Read: page read)
 
 ## Data sets from GitHub
 

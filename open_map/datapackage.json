@@ -1,0 +1,608 @@
+{
+ "name": "hidden-census-open-map",
+ "title": "People by region of Europe and East Asia, 1000 to 1800",
+ "description": "Worked out only from counts that may be passed on. Every number has a range, the counts behind it and their sources. Read README.md for the limits.",
+ "homepage": "https://github.com/jaksy9/hidden-census",
+ "version": "1.0.0",
+ "licenses": [
+  {
+   "name": "CC-BY-SA-4.0",
+   "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "sources": [
+  {
+   "title": "HYDE 3.5",
+   "path": "https://public.yoda.uu.nl/geo/UU01/F45D44.html"
+  },
+  {
+   "title": "all old counts: sources.csv",
+   "path": "sources.csv"
+  }
+ ],
+ "resources": [
+  {
+   "name": "estimates",
+   "path": "estimates.csv",
+   "title": "People by region and century: the map itself",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "region_id",
+      "type": "string",
+      "description": "key of the region, see regions.csv"
+     },
+     {
+      "name": "region",
+      "type": "string",
+      "description": "name of the region today; in China the prefecture of 1820"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "group of countries whose total was divided"
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "1000, 1100 ... 1800"
+     },
+     {
+      "name": "people",
+      "type": "integer",
+      "description": "best estimate, three digits"
+     },
+     {
+      "name": "low",
+      "type": "integer",
+      "description": "low end of the range that should hold the true number in 8 of 10 cases"
+     },
+     {
+      "name": "high",
+      "type": "integer",
+      "description": "high end of that range"
+     },
+     {
+      "name": "hyde_people",
+      "type": "integer",
+      "description": "people of HYDE inside the same region"
+     },
+     {
+      "name": "evidence",
+      "type": "string",
+      "description": "count within 60 years | between counts | before the first count | no old count"
+     },
+     {
+      "name": "closest_count",
+      "type": "integer",
+      "description": "year of the closest count that covers more than half of the region"
+     },
+     {
+      "name": "years_to_closest_count",
+      "type": "integer",
+      "description": "distance in years"
+     }
+    ],
+    "primaryKey": [
+     "region_id",
+     "year"
+    ]
+   }
+  },
+  {
+   "name": "regions",
+   "path": "regions.csv",
+   "title": "The 1,282 regions",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "region_id",
+      "type": "string",
+      "description": "key"
+     },
+     {
+      "name": "region",
+      "type": "string",
+      "description": "name"
+     },
+     {
+      "name": "other_names",
+      "type": "string",
+      "description": "other names, divided by semicolons"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "group of countries"
+     },
+     {
+      "name": "state_today",
+      "type": "string",
+      "description": "state or part of a state today"
+     },
+     {
+      "name": "province_1820",
+      "type": "string",
+      "description": "only China: province in 1820"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "centre of the inhabited land; empty for China"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "centre of the inhabited land; empty for China"
+     },
+     {
+      "name": "land_km2",
+      "type": "number",
+      "description": "inhabited land, km2"
+     }
+    ],
+    "primaryKey": "region_id"
+   }
+  },
+  {
+   "name": "countries",
+   "path": "countries.csv",
+   "title": "People by country and century, the totals that are divided among the regions",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "country",
+      "type": "string",
+      "description": "group of countries"
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "year"
+     },
+     {
+      "name": "people",
+      "type": "integer",
+      "description": "best estimate"
+     },
+     {
+      "name": "low",
+      "type": "integer",
+      "description": "low end"
+     },
+     {
+      "name": "high",
+      "type": "integer",
+      "description": "high end"
+     },
+     {
+      "name": "hyde_people",
+      "type": "integer",
+      "description": "HYDE"
+     }
+    ]
+   }
+  },
+  {
+   "name": "counts",
+   "path": "counts.csv",
+   "title": "Every old count behind the map",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "country",
+      "type": "string",
+      "description": "group of countries"
+     },
+     {
+      "name": "count",
+      "type": "string",
+      "description": "name of the count"
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "year"
+     },
+     {
+      "name": "unit",
+      "type": "string",
+      "description": "old unit (county, province ...); rest = the rest of the country total"
+     },
+     {
+      "name": "number",
+      "type": "number",
+      "description": "number as used by the map"
+     },
+     {
+      "name": "counted",
+      "type": "string",
+      "description": "what was counted"
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "count | tax list | estimate (by a historian) | rest of the country total"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "see sources.csv"
+     }
+    ]
+   }
+  },
+  {
+   "name": "places",
+   "path": "places.csv",
+   "title": "Which regions of today lie in an old unit",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "country",
+      "type": "string",
+      "description": "group of countries"
+     },
+     {
+      "name": "count",
+      "type": "string",
+      "description": "name of the count"
+     },
+     {
+      "name": "unit",
+      "type": "string",
+      "description": "old unit"
+     },
+     {
+      "name": "region_id",
+      "type": "string",
+      "description": "region"
+     },
+     {
+      "name": "part",
+      "type": "number",
+      "description": "part of the region that lay in the unit, 0 to 1; empty for China, where only the main old unit is named"
+     }
+    ]
+   }
+  },
+  {
+   "name": "china_shares",
+   "path": "china_shares.csv",
+   "title": "China: share of every prefecture in every counted year, worked out from the counts",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "year of the count"
+     },
+     {
+      "name": "region_id",
+      "type": "string",
+      "description": "region"
+     },
+     {
+      "name": "share",
+      "type": "number",
+      "description": "share of the people of China"
+     },
+     {
+      "name": "covered",
+      "type": "number",
+      "description": "part of the region that the count covers"
+     },
+     {
+      "name": "regions_in_unit",
+      "type": "number",
+      "description": "how many regions share one old unit"
+     }
+    ]
+   }
+  },
+  {
+   "name": "hyde",
+   "path": "hyde.csv",
+   "title": "HYDE added up by region, the background of the rule",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "region_id",
+      "type": "string",
+      "description": "region"
+     },
+     {
+      "name": "1000",
+      "type": "number",
+      "description": "people in 1000"
+     },
+     {
+      "name": "1100",
+      "type": "number",
+      "description": "people in 1100"
+     },
+     {
+      "name": "1200",
+      "type": "number",
+      "description": "people in 1200"
+     },
+     {
+      "name": "1300",
+      "type": "number",
+      "description": "people in 1300"
+     },
+     {
+      "name": "1400",
+      "type": "number",
+      "description": "people in 1400"
+     },
+     {
+      "name": "1500",
+      "type": "number",
+      "description": "people in 1500"
+     },
+     {
+      "name": "1600",
+      "type": "number",
+      "description": "people in 1600"
+     },
+     {
+      "name": "1700",
+      "type": "number",
+      "description": "people in 1700"
+     },
+     {
+      "name": "1720",
+      "type": "number",
+      "description": "people in 1720"
+     },
+     {
+      "name": "1750",
+      "type": "number",
+      "description": "people in 1750"
+     },
+     {
+      "name": "1780",
+      "type": "number",
+      "description": "people in 1780"
+     },
+     {
+      "name": "1800",
+      "type": "number",
+      "description": "people in 1800"
+     }
+    ],
+    "primaryKey": "region_id"
+   }
+  },
+  {
+   "name": "sources",
+   "path": "sources.csv",
+   "title": "Sources, with links and licences",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "key"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "book, table or website"
+     },
+     {
+      "name": "link",
+      "type": "string",
+      "description": "link"
+     },
+     {
+      "name": "licence",
+      "type": "string",
+      "description": "licence"
+     }
+    ]
+   }
+  },
+  {
+   "name": "tests",
+   "path": "tests.csv",
+   "title": "Counts that were hidden and worked out from the others: percent of the people in the wrong old unit",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "country",
+      "type": "string",
+      "description": "group of countries"
+     },
+     {
+      "name": "hidden_year",
+      "type": "integer",
+      "description": "count that was hidden"
+     },
+     {
+      "name": "also_hidden",
+      "type": "string",
+      "description": "counts of about the same time that were hidden too"
+     },
+     {
+      "name": "units",
+      "type": "integer",
+      "description": "old units"
+     },
+     {
+      "name": "years_to_closest_count",
+      "type": "integer",
+      "description": "distance to the closest count left"
+     },
+     {
+      "name": "our_rule",
+      "type": "number",
+      "description": "percent wrong, our rule"
+     },
+     {
+      "name": "straight_line",
+      "type": "number",
+      "description": "percent wrong, straight line between the two counts next to it"
+     },
+     {
+      "name": "closest_count_copied",
+      "type": "number",
+      "description": "percent wrong, closest count copied"
+     },
+     {
+      "name": "background_only",
+      "type": "number",
+      "description": "percent wrong, no count used"
+     },
+     {
+      "name": "HYDE",
+      "type": "number",
+      "description": "percent wrong, HYDE"
+     },
+     {
+      "name": "can_be_repeated",
+      "type": "string",
+      "description": "can you repeat it with the files here"
+     }
+    ]
+   }
+  },
+  {
+   "name": "printed_counts",
+   "path": "printed_counts.csv",
+   "title": "Counts read for this version from old books, as printed",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "country",
+      "type": "string",
+      "description": "country"
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "year"
+     },
+     {
+      "name": "unit",
+      "type": "string",
+      "description": "old unit"
+     },
+     {
+      "name": "as_printed",
+      "type": "string",
+      "description": "the printed number or numbers"
+     },
+     {
+      "name": "number",
+      "type": "number",
+      "description": "their sum"
+     },
+     {
+      "name": "counted",
+      "type": "string",
+      "description": "what was counted"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "see sources.csv"
+     }
+    ]
+   }
+  },
+  {
+   "name": "towns",
+   "path": "towns.csv",
+   "title": "Towns of today and the region they lie in, to find a region by name (GeoNames, CC BY 4.0)",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "town",
+      "type": "string",
+      "description": "name"
+     },
+     {
+      "name": "other_names",
+      "type": "string",
+      "description": "other names"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "latitude"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "longitude"
+     },
+     {
+      "name": "people_today",
+      "type": "integer",
+      "description": "people today"
+     },
+     {
+      "name": "region_id",
+      "type": "string",
+      "description": "region"
+     }
+    ]
+   }
+  },
+  {
+   "name": "cells",
+   "path": "cells.csv.gz",
+   "title": "Map cells of 5 minutes: runs of cells in a row that belong to one region. Without China",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "row",
+      "type": "integer",
+      "description": "row, counted from 90 degrees north"
+     },
+     {
+      "name": "first_col",
+      "type": "integer",
+      "description": "first column, counted from 180 degrees west"
+     },
+     {
+      "name": "last_col",
+      "type": "integer",
+      "description": "last column"
+     },
+     {
+      "name": "region_id",
+      "type": "string",
+      "description": "region"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -2,11 +2,13 @@
 
 A first complete map: 1,282 regions, every century from 1000 to 1800, each number with a range.
 
+**To use the numbers, take the [open map](../../open_map/README.md).** It rests only on counts that may be passed on, covers all countries and can be rebuilt by anyone. This page describes the full map, which also uses tables that we may not share.
+
 ![Maps for five centuries](atlas_maps.png)
 
 | | 1000 | 1100 | 1200 | 1300 | 1400 | 1500 | 1600 | 1700 | 1800 |
 |---|---|---|---|---|---|---|---|---|---|
-| Europe, million | 36 | 44 | 57 | 81 | 61 | 76 | 99 | 113 | 185 |
+| Europe, million | 36 | 44 | 57 | 81 | 61 | 75 | 99 | 113 | 185 |
 | East Asia, million | 71 | 111 | 128 | 98 | 95 | 125 | 177 | 194 | 362 |
 
 ## Is it better than HYDE?
@@ -117,6 +119,7 @@ The table of Castile adds up to its printed total exactly. The one of Spain in 1
 - **Sichuan** fell from about 12 million in 1200 to 1 million in 1300.
 - **HYDE has a jump** in the lands of former Yugoslavia: 1.9 million in 1100, 3.6 in 1200, 2.2 in 1300. We smooth such jumps out.
 - **HYDE puts 22 million people into Manchuria in 1800**, McEvedy and Jones 6 million together with Inner Mongolia. We use the lower number and keep HYDE's as the top of the range.
+- **A mistake of ours, corrected:** Austria had 2.0 million people in 1500 and 1.5 million in 1527. Now it has 1.4 million in 1500, carried back from 1527. The pictures on this page still show the old number.
 - **A slip in Vauban's table:** Limoges is printed as 385,000 in the copy we used. The printed total only fits with 585,000.
 
 ## What is weak

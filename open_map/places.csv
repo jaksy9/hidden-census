@@ -1,0 +1,3857 @@
+country,count,unit,region_id,part
+France,1801,Ain,FRA:Ain,1.0
+France,1801,Aisne,FRA:Aisne,1.0
+France,1801,Allier,FRA:Allier,1.0
+France,1801,Ardeche,FRA:Ardèche,1.0
+France,1801,Ardennes,FRA:Ardennes,1.0
+France,1801,Ariege,FRA:Ariège,1.0
+France,1801,Aube,FRA:Aube,1.0
+France,1801,Aude,FRA:Aude,1.0
+France,1801,Aveyron,FRA:Aveyron,1.0
+France,1801,Bas-Rhin,FRA:Bas-Rhin,1.0
+France,1801,Basses-Alpes,FRA:Alpes-de-Haute-Provence,1.0
+France,1801,Basses-Pyrenees,FRA:Pyrénées-Atlantiques,1.0
+France,1801,Bouches-du-Rhone,FRA:Bouches-du-Rhône,1.0
+France,1801,Calvados,FRA:Calvados,1.0
+France,1801,Cantal,FRA:Cantal,1.0
+France,1801,Charente,FRA:Charente,1.0
+France,1801,Charente-Inferieure,FRA:Charente-Maritime,1.0
+France,1801,Cher,FRA:Cher,1.0
+France,1801,Correze,FRA:Corrèze,1.0
+France,1801,Corse,FRA:Corse-du-Sud,1.0
+France,1801,Corse,FRA:Haute-Corse,1.0
+France,1801,Cote-D'or,FRA:Côte-d'Or,1.0
+France,1801,Cotes-du-Nord,FRA:Côtes-d'Armor,1.0
+France,1801,Creuse,FRA:Creuse,1.0
+France,1801,Deux-Sevres,FRA:Deux-Sèvres,1.0
+France,1801,Dordogne,FRA:Dordogne,1.0
+France,1801,Doubs,FRA:Doubs,1.0
+France,1801,Drome,FRA:Drôme,1.0
+France,1801,Eure,FRA:Eure,1.0
+France,1801,Eure-et-Loir,FRA:Eure-et-Loir,1.0
+France,1801,Finistere,FRA:Finistère,1.0
+France,1801,Gard,FRA:Gard,1.0
+France,1801,Gers,FRA:Gers,1.0
+France,1801,Gironde,FRA:Gironde,1.0
+France,1801,Haut-Rhin,FRA:Haute-Rhin,1.0
+France,1801,Haut-Rhin,FRA:Territoire de Belfort,1.0
+France,1801,Haute-Garonne,FRA:Haute-Garonne,1.0
+France,1801,Haute-Loire,FRA:Haute-Loire,1.0
+France,1801,Haute-Marne,FRA:Haute-Marne,1.0
+France,1801,Haute-Saone,FRA:Haute-Saône,1.0
+France,1801,Haute-Vienne,FRA:Haute-Vienne,1.0
+France,1801,Hautes-Alpes,FRA:Hautes-Alpes,1.0
+France,1801,Hautes-Pyrenees,FRA:Hautes-Pyrénées,1.0
+France,1801,Herault,FRA:Hérault,1.0
+France,1801,Ille-et-Vilaine,FRA:Ille-et-Vilaine,1.0
+France,1801,Indre,FRA:Indre,1.0
+France,1801,Indre-et-Loire,FRA:Indre-et-Loire,1.0
+France,1801,Isere,FRA:Isère,1.0
+France,1801,Jura,FRA:Jura,1.0
+France,1801,Landes,FRA:Landes,1.0
+France,1801,Loir-et-Cher,FRA:Loir-et-Cher,1.0
+France,1801,Loire,FRA:Loire,1.0
+France,1801,Loire-Inferieure,FRA:Loire-Atlantique,1.0
+France,1801,Loiret,FRA:Loiret,1.0
+France,1801,Lot,FRA:Lot,1.0
+France,1801,Lot-et-Garonne,FRA:Lot-et-Garonne,1.0
+France,1801,Lozere,FRA:Lozère,1.0
+France,1801,Maine-et-Loire,FRA:Maine-et-Loire,1.0
+France,1801,Manche,FRA:Manche,1.0
+France,1801,Marne,FRA:Marne,1.0
+France,1801,Mayenne,FRA:Mayenne,1.0
+France,1801,Meurthe,FRA:Meurthe-et-Moselle,1.0
+France,1801,Meuse,FRA:Meuse,1.0
+France,1801,Morbihan,FRA:Morbihan,1.0
+France,1801,Moselle,FRA:Moselle,1.0
+France,1801,Nievre,FRA:Nièvre,1.0
+France,1801,Nord,FRA:Nord,1.0
+France,1801,Oise,FRA:Oise,1.0
+France,1801,Orne,FRA:Orne,1.0
+France,1801,Pas-de-Calais,FRA:Pas-de-Calais,1.0
+France,1801,Puy-de-Dome,FRA:Puy-de-Dôme,1.0
+France,1801,Pyrenees-Orientales,FRA:Pyrénées-Orientales,1.0
+France,1801,Rhone,FRA:Rhône,1.0
+France,1801,Saone-et-Loire,FRA:Saône-et-Loire,1.0
+France,1801,Sarthe,FRA:Sarthe,1.0
+France,1801,Seine,FRA:Paris,1.0
+France,1801,Seine,FRA:Hauts-de-Seine,1.0
+France,1801,Seine,FRA:Seine-Saint-Denis,1.0
+France,1801,Seine,FRA:Val-de-Marne,1.0
+France,1801,Seine-Inferieure,FRA:Seine-Maritime,1.0
+France,1801,Seine-et-Marne,FRA:Seien-et-Marne,1.0
+France,1801,Seine-et-Oise,FRA:Yvelines,1.0
+France,1801,Seine-et-Oise,FRA:Essonne,1.0
+France,1801,Seine-et-Oise,FRA:Val-d'Oise,1.0
+France,1801,Somme,FRA:Somme,1.0
+France,1801,Tarn,FRA:Tarn,1.0
+France,1801,Tarn-et-Garonne,FRA:Tarn-et-Garonne,1.0
+France,1801,Var,FRA:Var,1.0
+France,1801,Vaucluse,FRA:Vaucluse,1.0
+France,1801,Vendee,FRA:Vendée,1.0
+France,1801,Vienne,FRA:Vienne,1.0
+France,1801,Vosges,FRA:Vosges,1.0
+France,1801,Yonne,FRA:Yonne,1.0
+France,1700,Paris (city),FRA:Paris,1.0
+France,1700,Paris (generality),FRA:Hauts-de-Seine,1.0
+France,1700,Paris (generality),FRA:Seine-Saint-Denis,1.0
+France,1700,Paris (generality),FRA:Val-de-Marne,1.0
+France,1700,Paris (generality),FRA:Essonne,0.85
+France,1700,Paris (generality),FRA:Yvelines,0.9
+France,1700,Paris (generality),FRA:Val-d'Oise,0.9
+France,1700,Paris (generality),FRA:Seien-et-Marne,0.95
+France,1700,Paris (generality),FRA:Oise,0.45
+France,1700,Paris (generality),FRA:Yonne,0.4
+France,1700,Paris (generality),FRA:Aube,0.1
+France,1700,Paris (generality),FRA:Eure-et-Loir,0.15
+France,1700,Paris (generality),FRA:Nièvre,0.05
+France,1700,Orleans,FRA:Loiret,1.0
+France,1700,Orleans,FRA:Loir-et-Cher,0.85
+France,1700,Orleans,FRA:Eure-et-Loir,0.75
+France,1700,Orleans,FRA:Cher,0.05
+France,1700,Orleans,FRA:Nièvre,0.15
+France,1700,Tours,FRA:Indre-et-Loire,1.0
+France,1700,Tours,FRA:Maine-et-Loire,0.95
+France,1700,Tours,FRA:Sarthe,1.0
+France,1700,Tours,FRA:Mayenne,1.0
+France,1700,Tours,FRA:Vienne,0.1
+France,1700,Tours,FRA:Indre,0.05
+France,1700,Brittany,FRA:Côtes-d'Armor,1.0
+France,1700,Brittany,FRA:Finistère,1.0
+France,1700,Brittany,FRA:Ille-et-Vilaine,1.0
+France,1700,Brittany,FRA:Morbihan,1.0
+France,1700,Brittany,FRA:Loire-Atlantique,1.0
+France,1700,Normandy,FRA:Calvados,1.0
+France,1700,Normandy,FRA:Manche,1.0
+France,1700,Normandy,FRA:Eure,1.0
+France,1700,Normandy,FRA:Seine-Maritime,1.0
+France,1700,Normandy,FRA:Orne,0.85
+France,1700,Picardy,FRA:Somme,1.0
+France,1700,Picardy,FRA:Pas-de-Calais,0.2
+France,1700,Picardy,FRA:Aisne,0.35
+France,1700,Artois,FRA:Pas-de-Calais,0.8
+France,1700,Flanders and Hainaut,FRA:Nord,1.0
+France,1700,Three Bishoprics,FRA:Moselle,0.4
+France,1700,Three Bishoprics,FRA:Meuse,0.3
+France,1700,Three Bishoprics,FRA:Meurthe-et-Moselle,0.1
+France,1700,Champagne,FRA:Marne,1.0
+France,1700,Champagne,FRA:Aube,0.9
+France,1700,Champagne,FRA:Haute-Marne,0.95
+France,1700,Champagne,FRA:Ardennes,1.0
+France,1700,Champagne,FRA:Meuse,0.15
+France,1700,Champagne,FRA:Aisne,0.05
+France,1700,Soissons,FRA:Aisne,0.6
+France,1700,Soissons,FRA:Oise,0.45
+France,1700,Burgundy with Bresse,FRA:Côte-d'Or,1.0
+France,1700,Burgundy with Bresse,FRA:Saône-et-Loire,1.0
+France,1700,Burgundy with Bresse,FRA:Yonne,0.5
+France,1700,Burgundy with Bresse,FRA:Ain,1.0
+France,1700,Lyonnais,FRA:Rhône,1.0
+France,1700,Lyonnais,FRA:Loire,1.0
+France,1700,Franche-Comte,FRA:Doubs,1.0
+France,1700,Franche-Comte,FRA:Jura,1.0
+France,1700,Franche-Comte,FRA:Haute-Saône,1.0
+France,1700,Franche-Comte,FRA:Territoire de Belfort,0.3
+France,1700,Alsace,FRA:Bas-Rhin,1.0
+France,1700,Alsace,FRA:Haute-Rhin,1.0
+France,1700,Alsace,FRA:Territoire de Belfort,0.7
+France,1700,Dauphine,FRA:Isère,1.0
+France,1700,Dauphine,FRA:Drôme,1.0
+France,1700,Dauphine,FRA:Hautes-Alpes,1.0
+France,1700,Provence,FRA:Bouches-du-Rhône,1.0
+France,1700,Provence,FRA:Var,1.0
+France,1700,Provence,FRA:Alpes-de-Haute-Provence,1.0
+France,1700,Provence,FRA:Alpes-Maritimes,0.4
+France,1700,Provence,FRA:Vaucluse,0.2
+France,1700,Languedoc,FRA:Haute-Garonne,0.7
+France,1700,Languedoc,FRA:Tarn,1.0
+France,1700,Languedoc,FRA:Aude,1.0
+France,1700,Languedoc,FRA:Hérault,1.0
+France,1700,Languedoc,FRA:Gard,1.0
+France,1700,Languedoc,FRA:Ardèche,1.0
+France,1700,Languedoc,FRA:Lozère,1.0
+France,1700,Languedoc,FRA:Haute-Loire,0.7
+France,1700,Languedoc,FRA:Tarn-et-Garonne,0.1
+France,1700,Roussillon,FRA:Pyrénées-Orientales,1.0
+France,1700,Auvergne,FRA:Puy-de-Dôme,1.0
+France,1700,Auvergne,FRA:Cantal,1.0
+France,1700,Auvergne,FRA:Haute-Loire,0.3
+France,1700,Bordeaux,FRA:Gironde,1.0
+France,1700,Bordeaux,FRA:Dordogne,1.0
+France,1700,Bordeaux,FRA:Lot-et-Garonne,1.0
+France,1700,Bordeaux,FRA:Landes,1.0
+France,1700,Bordeaux,FRA:Hautes-Pyrénées,1.0
+France,1700,Bordeaux,FRA:Pyrénées-Atlantiques,0.35
+France,1700,Bearn,FRA:Pyrénées-Atlantiques,0.65
+France,1700,Montauban,FRA:Lot,1.0
+France,1700,Montauban,FRA:Aveyron,1.0
+France,1700,Montauban,FRA:Tarn-et-Garonne,0.9
+France,1700,Montauban,FRA:Gers,1.0
+France,1700,Montauban,FRA:Ariège,1.0
+France,1700,Montauban,FRA:Haute-Garonne,0.3
+France,1700,Limoges,FRA:Haute-Vienne,0.9
+France,1700,Limoges,FRA:Corrèze,1.0
+France,1700,Limoges,FRA:Charente,0.7
+France,1700,Limoges,FRA:Creuse,0.2
+France,1700,La Rochelle,FRA:Charente-Maritime,1.0
+France,1700,La Rochelle,FRA:Charente,0.3
+France,1700,Poitiers,FRA:Vienne,0.9
+France,1700,Poitiers,FRA:Deux-Sèvres,1.0
+France,1700,Poitiers,FRA:Vendée,1.0
+France,1700,Moulins,FRA:Allier,1.0
+France,1700,Moulins,FRA:Nièvre,0.75
+France,1700,Moulins,FRA:Creuse,0.7
+France,1328,"Normandy, Rouen and the Vexin",FRA:Seine-Maritime,1.0
+France,1328,"Normandy, Rouen and the Vexin",FRA:Eure,1.0
+France,1328,"Normandy, Rouen and the Vexin",FRA:Calvados,1.0
+France,1328,"Normandy, Rouen and the Vexin",FRA:Manche,1.0
+France,1328,"Normandy, Rouen and the Vexin",FRA:Orne,0.5
+France,1328,"Normandy, Rouen and the Vexin",FRA:Val-d'Oise,0.4
+France,1328,"Normandy, Rouen and the Vexin",FRA:Oise,0.2
+France,1328,"Normandy, Rouen and the Vexin",FRA:Yvelines,0.15
+France,1328,Paris,FRA:Paris,1.0
+France,1328,Paris,FRA:Hauts-de-Seine,1.0
+France,1328,Paris,FRA:Seine-Saint-Denis,1.0
+France,1328,Paris,FRA:Val-de-Marne,1.0
+France,1328,Paris,FRA:Essonne,0.9
+France,1328,Paris,FRA:Yvelines,0.7
+France,1328,Paris,FRA:Val-d'Oise,0.45
+France,1328,Paris,FRA:Seien-et-Marne,0.1
+France,1328,Senlis and Valois,FRA:Oise,0.75
+France,1328,Senlis and Valois,FRA:Aisne,0.12
+France,1328,Senlis and Valois,FRA:Val-d'Oise,0.15
+France,1328,Meaux,FRA:Seien-et-Marne,0.55
+France,1328,Amiens,FRA:Somme,0.65
+France,1328,Amiens,FRA:Pas-de-Calais,0.7
+France,1328,Vermandois,FRA:Aisne,0.75
+France,1328,Vermandois,FRA:Marne,0.35
+France,1328,Vermandois,FRA:Ardennes,0.6
+France,1328,Vermandois,FRA:Somme,0.35
+France,1328,Vitry,FRA:Marne,0.5
+France,1328,Vitry,FRA:Ardennes,0.1
+France,1328,Vitry,FRA:Aisne,0.08
+France,1328,Troyes and Chaumont,FRA:Aube,0.95
+France,1328,Troyes and Chaumont,FRA:Haute-Marne,0.95
+France,1328,Troyes and Chaumont,FRA:Vosges,0.2
+France,1328,Troyes and Chaumont,FRA:Meuse,0.3
+France,1328,Troyes and Chaumont,FRA:Côte-d'Or,0.1
+France,1328,Troyes and Chaumont,FRA:Marne,0.05
+France,1328,Sens,FRA:Yonne,0.8
+France,1328,Sens,FRA:Loiret,0.9
+France,1328,Sens,FRA:Seien-et-Marne,0.35
+France,1328,Sens,FRA:Nièvre,0.3
+France,1328,Sens,FRA:Essonne,0.1
+France,1328,Bourges,FRA:Cher,1.0
+France,1328,Bourges,FRA:Indre,0.7
+France,1328,Bourges,FRA:Allier,0.3
+France,1328,Bourges,FRA:Nièvre,0.4
+France,1328,Bourges,FRA:Creuse,0.3
+France,1328,Bourges,FRA:Loir-et-Cher,0.2
+France,1328,Touraine,FRA:Indre-et-Loire,1.0
+France,1328,Touraine,FRA:Loir-et-Cher,0.6
+France,1328,Touraine,FRA:Indre,0.2
+France,1328,Touraine,FRA:Maine-et-Loire,0.1
+France,1328,Touraine,FRA:Vienne,0.1
+France,1328,Anjou and Maine,FRA:Maine-et-Loire,0.9
+France,1328,Anjou and Maine,FRA:Sarthe,1.0
+France,1328,Anjou and Maine,FRA:Mayenne,1.0
+France,1328,Anjou and Maine,FRA:Orne,0.2
+France,1328,Anjou and Maine,FRA:Loir-et-Cher,0.1
+France,1328,Anjou and Maine,FRA:Eure-et-Loir,0.1
+France,1328,"Poitou, Saintonge and Limousin",FRA:Vienne,0.9
+France,1328,"Poitou, Saintonge and Limousin",FRA:Deux-Sèvres,1.0
+France,1328,"Poitou, Saintonge and Limousin",FRA:Vendée,1.0
+France,1328,"Poitou, Saintonge and Limousin",FRA:Charente-Maritime,1.0
+France,1328,"Poitou, Saintonge and Limousin",FRA:Charente,0.5
+France,1328,"Poitou, Saintonge and Limousin",FRA:Haute-Vienne,0.9
+France,1328,"Poitou, Saintonge and Limousin",FRA:Corrèze,0.1
+France,1328,"Poitou, Saintonge and Limousin",FRA:Creuse,0.1
+France,1328,Auvergne,FRA:Puy-de-Dôme,1.0
+France,1328,Auvergne,FRA:Cantal,1.0
+France,1328,Auvergne,FRA:Haute-Loire,0.5
+France,1328,Auvergne,FRA:Allier,0.3
+France,1328,Macon and Lyon,FRA:Saône-et-Loire,0.5
+France,1328,Macon and Lyon,FRA:Rhône,1.0
+France,1328,Macon and Lyon,FRA:Loire,1.0
+France,1328,Macon and Lyon,FRA:Haute-Loire,0.2
+France,1328,Rouergue,FRA:Aveyron,1.0
+France,1328,Perigord and Quercy,FRA:Dordogne,1.0
+France,1328,Perigord and Quercy,FRA:Lot,1.0
+France,1328,Perigord and Quercy,FRA:Tarn-et-Garonne,0.5
+France,1328,Perigord and Quercy,FRA:Corrèze,0.4
+France,1328,"Agenais, Gascony and Bigorre",FRA:Lot-et-Garonne,1.0
+France,1328,"Agenais, Gascony and Bigorre",FRA:Gers,0.9
+France,1328,"Agenais, Gascony and Bigorre",FRA:Hautes-Pyrénées,1.0
+France,1328,"Agenais, Gascony and Bigorre",FRA:Landes,0.2
+France,1328,"Agenais, Gascony and Bigorre",FRA:Tarn-et-Garonne,0.15
+France,1328,Toulouse,FRA:Haute-Garonne,1.0
+France,1328,Toulouse,FRA:Ariège,0.5
+France,1328,Toulouse,FRA:Tarn,0.6
+France,1328,Toulouse,FRA:Tarn-et-Garonne,0.35
+France,1328,Toulouse,FRA:Gers,0.1
+France,1328,Toulouse,FRA:Aude,0.15
+France,1328,Carcassonne,FRA:Aude,0.85
+France,1328,Carcassonne,FRA:Hérault,0.4
+France,1328,Carcassonne,FRA:Tarn,0.4
+France,1328,Carcassonne,FRA:Ariège,0.2
+France,1328,Carcassonne,FRA:Pyrénées-Orientales,0.15
+France,1328,Beaucaire and Nimes,FRA:Gard,1.0
+France,1328,Beaucaire and Nimes,FRA:Ardèche,1.0
+France,1328,Beaucaire and Nimes,FRA:Lozère,1.0
+France,1328,Beaucaire and Nimes,FRA:Hérault,0.6
+France,1328,Beaucaire and Nimes,FRA:Haute-Loire,0.3
+Spain,regions,Andalusia,ESP:Sevilla,1.0
+Spain,regions,Andalusia,ESP:Huelva,1.0
+Spain,regions,Andalusia,ESP:Cádiz,1.0
+Spain,regions,Andalusia,ESP:Córdoba,1.0
+Spain,regions,Andalusia,ESP:Jaén,1.0
+Spain,regions,Andalusia,ESP:Granada,1.0
+Spain,regions,Andalusia,ESP:Málaga,1.0
+Spain,regions,Andalusia,ESP:Almería,1.0
+Spain,regions,Aragon,ESP:Huesca,1.0
+Spain,regions,Aragon,ESP:Zaragoza,1.0
+Spain,regions,Aragon,ESP:Teruel,1.0
+Spain,regions,Asturias,ESP:Asturias,1.0
+Spain,regions,Balearic Islands,ESP:Baleares,1.0
+Spain,regions,Basque Country & Navarre,ESP:Álava,1.0
+Spain,regions,Basque Country & Navarre,ESP:Bizkaia,1.0
+Spain,regions,Basque Country & Navarre,ESP:Gipuzkoa,1.0
+Spain,regions,Basque Country & Navarre,ESP:Navarra,1.0
+Spain,regions,Catalonia,ESP:Barcelona,1.0
+Spain,regions,Catalonia,ESP:Gerona,1.0
+Spain,regions,Catalonia,ESP:Lérida,1.0
+Spain,regions,Catalonia,ESP:Tarragona,1.0
+Spain,regions,Extremadura,ESP:Cáceres,1.0
+Spain,regions,Extremadura,ESP:Badajoz,1.0
+Spain,regions,Galicia,ESP:La Coruña,1.0
+Spain,regions,Galicia,ESP:Lugo,1.0
+Spain,regions,Galicia,ESP:Orense,1.0
+Spain,regions,Galicia,ESP:Pontevedra,1.0
+Spain,regions,Murcia,ESP:Murcia,1.0
+Spain,regions,Murcia,ESP:Albacete,0.5
+Spain,regions,New Castile,ESP:Toledo,1.0
+Spain,regions,New Castile,ESP:Madrid,1.0
+Spain,regions,New Castile,ESP:Guadalajara,1.0
+Spain,regions,New Castile,ESP:Cuenca,1.0
+Spain,regions,New Castile,ESP:Ciudad Real,1.0
+Spain,regions,New Castile,ESP:Albacete,0.5
+Spain,regions,Old Castile & Leon,ESP:León,1.0
+Spain,regions,Old Castile & Leon,ESP:Zamora,1.0
+Spain,regions,Old Castile & Leon,ESP:Burgos,1.0
+Spain,regions,Old Castile & Leon,ESP:Soria,1.0
+Spain,regions,Old Castile & Leon,ESP:La Rioja,1.0
+Spain,regions,Old Castile & Leon,ESP:Cantabria,1.0
+Spain,regions,Old Castile & Leon,ESP:Palencia,1.0
+Spain,regions,Old Castile & Leon,ESP:Valladolid,1.0
+Spain,regions,Old Castile & Leon,ESP:Segovia,1.0
+Spain,regions,Old Castile & Leon,ESP:Ávila,1.0
+Spain,regions,Old Castile & Leon,ESP:Salamanca,1.0
+Spain,regions,Valencia,ESP:Valencia,1.0
+Spain,regions,Valencia,ESP:Castellón,1.0
+Spain,regions,Valencia,ESP:Alicante,1.0
+Portugal,provinces,Entre Douro e Minho,PRT:Viana do Castelo,1.0
+Portugal,provinces,Entre Douro e Minho,PRT:Braga,1.0
+Portugal,provinces,Entre Douro e Minho,PRT:Porto,1.0
+Portugal,provinces,Tras-os-Montes,PRT:Vila Real,1.0
+Portugal,provinces,Tras-os-Montes,PRT:Bragança,1.0
+Portugal,provinces,Beira,PRT:Aveiro,1.0
+Portugal,provinces,Beira,PRT:Viseu,1.0
+Portugal,provinces,Beira,PRT:Guarda,1.0
+Portugal,provinces,Beira,PRT:Coimbra,0.8
+Portugal,provinces,Beira,PRT:Castelo Branco,1.0
+Portugal,provinces,Estremadura,PRT:Leiria,1.0
+Portugal,provinces,Estremadura,PRT:Lisboa,1.0
+Portugal,provinces,Estremadura,PRT:Santarém,1.0
+Portugal,provinces,Estremadura,PRT:Setúbal,1.0
+Portugal,provinces,Estremadura,PRT:Coimbra,0.2
+Portugal,provinces,Alentejo,PRT:Portalegre,1.0
+Portugal,provinces,Alentejo,PRT:Évora,1.0
+Portugal,provinces,Alentejo,PRT:Beja,1.0
+Portugal,provinces,Algarve,PRT:Faro,1.0
+Korea,provinces,Seoul,KOR:Seoul,1.0
+Korea,provinces,Gyeonggi,KOR:Gyeonggi,1.0
+Korea,provinces,Chungcheong,KOR:Chungcheong,1.0
+Korea,provinces,Jeolla,KOR:Jeolla,1.0
+Korea,provinces,Gyeongsang,KOR:Gyeongsang,1.0
+Korea,provinces,Gangwon,KOR:Gangwon,1.0
+Korea,provinces,Hwanghae,KOR:Hwanghae,1.0
+Korea,provinces,Pyeongan,KOR:Pyeongan,1.0
+Korea,provinces,Hamgyeong,KOR:Hamgyeong,1.0
+Balkans,sancaks,"Thrace, Macedonia and southern Bulgaria",TUR:Edirne,1.0
+Balkans,sancaks,"Thrace, Macedonia and southern Bulgaria",TUR:Kirklareli,1.0
+Balkans,sancaks,"Thrace, Macedonia and southern Bulgaria",TUR:Tekirdag,1.0
+Balkans,sancaks,"Thrace, Macedonia and southern Bulgaria",TUR:Çanakkale,0.5
+Balkans,sancaks,"Thrace, Macedonia and southern Bulgaria",BGR:Plovdiv,1.0
+Balkans,sancaks,"Thrace, Macedonia and southern Bulgaria",BGR:Pazardzhik,1.0
+Balkans,sancaks,"Thrace, Macedonia and southern Bulgaria",BGR:Haskovo,1.0
+Balkans,sancaks,"Thrace, Macedonia and southern Bulgaria",BGR:Kardzhali,1.0
+Balkans,sancaks,"Thrace, Macedonia and southern Bulgaria",BGR:Smolyan,1.0
+Balkans,sancaks,"Thrace, Macedonia and southern Bulgaria",BGR:Stara Zagora,1.0
+Balkans,sancaks,"Thrace, Macedonia and southern Bulgaria",BGR:Sliven,1.0
+Balkans,sancaks,"Thrace, Macedonia and southern Bulgaria",BGR:Yambol,1.0
+Balkans,sancaks,"Thrace, Macedonia and southern Bulgaria",BGR:Burgas,0.7
+Balkans,sancaks,"Thrace, Macedonia and southern Bulgaria",BGR:Blagoevgrad,1.0
+Balkans,sancaks,"Thrace, Macedonia and southern Bulgaria",BGR:Kyustendil,1.0
+Balkans,sancaks,"Thrace, Macedonia and southern Bulgaria",MKD:all,0.8
+Balkans,sancaks,"Thrace, Macedonia and southern Bulgaria",GRC:Anatoliki Makedonia kai Thraki,1.0
+Balkans,sancaks,"Thrace, Macedonia and southern Bulgaria",GRC:Kentriki Makedonia,1.0
+Balkans,sancaks,"Thrace, Macedonia and southern Bulgaria",GRC:Dytiki Makedonia,1.0
+Balkans,sancaks,"Northern Bulgaria, Sofia and the Dobruja",BGR:Vidin,1.0
+Balkans,sancaks,"Northern Bulgaria, Sofia and the Dobruja",BGR:Montana,1.0
+Balkans,sancaks,"Northern Bulgaria, Sofia and the Dobruja",BGR:Vratsa,1.0
+Balkans,sancaks,"Northern Bulgaria, Sofia and the Dobruja",BGR:Pleven,1.0
+Balkans,sancaks,"Northern Bulgaria, Sofia and the Dobruja",BGR:Lovech,1.0
+Balkans,sancaks,"Northern Bulgaria, Sofia and the Dobruja",BGR:Gabrovo,1.0
+Balkans,sancaks,"Northern Bulgaria, Sofia and the Dobruja",BGR:Veliko Tarnovo,1.0
+Balkans,sancaks,"Northern Bulgaria, Sofia and the Dobruja",BGR:Ruse,1.0
+Balkans,sancaks,"Northern Bulgaria, Sofia and the Dobruja",BGR:Razgrad,1.0
+Balkans,sancaks,"Northern Bulgaria, Sofia and the Dobruja",BGR:Targovishte,1.0
+Balkans,sancaks,"Northern Bulgaria, Sofia and the Dobruja",BGR:Shumen,1.0
+Balkans,sancaks,"Northern Bulgaria, Sofia and the Dobruja",BGR:Silistra,1.0
+Balkans,sancaks,"Northern Bulgaria, Sofia and the Dobruja",BGR:Dobrich,1.0
+Balkans,sancaks,"Northern Bulgaria, Sofia and the Dobruja",BGR:Varna,1.0
+Balkans,sancaks,"Northern Bulgaria, Sofia and the Dobruja",BGR:Sofia,1.0
+Balkans,sancaks,"Northern Bulgaria, Sofia and the Dobruja",BGR:Pernik,1.0
+Balkans,sancaks,"Northern Bulgaria, Sofia and the Dobruja",BGR:Burgas,0.3
+Balkans,sancaks,"Northern Bulgaria, Sofia and the Dobruja",ROU:Constanta,1.0
+Balkans,sancaks,"Northern Bulgaria, Sofia and the Dobruja",ROU:Tulcea,1.0
+Balkans,sancaks,Serbia,SRB:Borski,1.0
+Balkans,sancaks,Serbia,SRB:Branicevski,1.0
+Balkans,sancaks,Serbia,SRB:Grad Beograd,1.0
+Balkans,sancaks,Serbia,SRB:Jablanicki,1.0
+Balkans,sancaks,Serbia,SRB:Kolubarski,1.0
+Balkans,sancaks,Serbia,SRB:Macvanski,1.0
+Balkans,sancaks,Serbia,SRB:Moravicki,1.0
+Balkans,sancaks,Serbia,SRB:Nišavski,1.0
+Balkans,sancaks,Serbia,SRB:Pcinjski,1.0
+Balkans,sancaks,Serbia,SRB:Pirotski,1.0
+Balkans,sancaks,Serbia,SRB:Podunavski,1.0
+Balkans,sancaks,Serbia,SRB:Pomoravski,1.0
+Balkans,sancaks,Serbia,SRB:Raški,1.0
+Balkans,sancaks,Serbia,SRB:Toplicki,1.0
+Balkans,sancaks,Serbia,SRB:Zajecarski,1.0
+Balkans,sancaks,Serbia,SRB:Zlatiborski,1.0
+Balkans,sancaks,Serbia,SRB:Šumadijski,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Dečani,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Dragaš,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Glogovac,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Gnjilane,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Istok,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Kačanik,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Klina,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Kosovo Polje,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Kosovska Kamenica,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Kosovska Mitrovica,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Leposavić,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Lipljan,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Mališevo,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Novo Brdo,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Obilić,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Orahovac,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Peć,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Podujevo,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Prizren,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Priština,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Srbica,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Suva Reka,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Uroševac,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Vitina,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Vučitrn,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Zubin Potok,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Zvečan,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Đakovica,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Štimlje,1.0
+Balkans,sancaks,Kosovo and Prizren,KOS:Štrpce,1.0
+Balkans,sancaks,Kosovo and Prizren,ALB:Kukës,1.0
+Balkans,sancaks,Bosnia and Herzegovina,BIH:Banja Luka,1.0
+Balkans,sancaks,Bosnia and Herzegovina,BIH:Bijeljina,1.0
+Balkans,sancaks,Bosnia and Herzegovina,BIH:Central Bosnia,1.0
+Balkans,sancaks,Bosnia and Herzegovina,BIH:Doboj,1.0
+Balkans,sancaks,Bosnia and Herzegovina,BIH:Foča,1.0
+Balkans,sancaks,Bosnia and Herzegovina,BIH:Herzegovina-Neretva,1.0
+Balkans,sancaks,Bosnia and Herzegovina,BIH:Sarajevo,1.0
+Balkans,sancaks,Bosnia and Herzegovina,BIH:Sarajevo-romanija,1.0
+Balkans,sancaks,Bosnia and Herzegovina,BIH:Trebinje,1.0
+Balkans,sancaks,Bosnia and Herzegovina,BIH:Tuzla,1.0
+Balkans,sancaks,Bosnia and Herzegovina,BIH:Una-Sana,1.0
+Balkans,sancaks,Bosnia and Herzegovina,BIH:Vlasenica,1.0
+Balkans,sancaks,Bosnia and Herzegovina,BIH:West Bosnia,1.0
+Balkans,sancaks,Bosnia and Herzegovina,BIH:West Herzegovina,1.0
+Balkans,sancaks,Bosnia and Herzegovina,BIH:Zenica-Doboj,1.0
+Balkans,sancaks,Albania and Ohrid,ALB:Shkodër,1.0
+Balkans,sancaks,Albania and Ohrid,ALB:Lezhë,1.0
+Balkans,sancaks,Albania and Ohrid,ALB:Dibër,1.0
+Balkans,sancaks,Albania and Ohrid,ALB:Tiranë,1.0
+Balkans,sancaks,Albania and Ohrid,ALB:Elbasan,1.0
+Balkans,sancaks,Albania and Ohrid,ALB:Korçë,1.0
+Balkans,sancaks,Albania and Ohrid,MNE:Cetinje,1.0
+Balkans,sancaks,Albania and Ohrid,MNE:Kolašin,1.0
+Balkans,sancaks,Albania and Ohrid,MNE:Nikšic,1.0
+Balkans,sancaks,Albania and Ohrid,MNE:Pljevlja,1.0
+Balkans,sancaks,Albania and Ohrid,MNE:Plužine,1.0
+Balkans,sancaks,Albania and Ohrid,MNE:Podgorica,1.0
+Balkans,sancaks,Albania and Ohrid,MKD:all,0.2
+Balkans,sancaks,Epirus and Aetolia,GRC:Ipeiros,1.0
+Balkans,sancaks,Epirus and Aetolia,GRC:Dytiki Ellada,0.6
+Balkans,sancaks,Epirus and Aetolia,ALB:Gjirokastër,1.0
+Balkans,sancaks,Thessaly and central Greece,GRC:Thessalia,1.0
+Balkans,sancaks,Thessaly and central Greece,GRC:Stereá Elláda,1.0
+Balkans,sancaks,Morea,GRC:Peloponnisos,1.0
+Balkans,sancaks,Morea,GRC:Dytiki Ellada,0.4
+Japan,kuni,Mutsu,JPN:Mutsu,1.0
+Japan,kuni,Dewa,JPN:Dewa,1.0
+Japan,kuni,Hitachi,JPN:Hitachi,1.0
+Japan,kuni,Shimotsuke,JPN:Shimotsuke,1.0
+Japan,kuni,Kozuke,JPN:Kozuke,1.0
+Japan,kuni,Musashi,JPN:Musashi,1.0
+Japan,kuni,Shimousa,JPN:Shimousa,1.0
+Japan,kuni,Kazusa,JPN:Kazusa,1.0
+Japan,kuni,Awa (Boso),JPN:Awa (Boso),1.0
+Japan,kuni,Sagami,JPN:Sagami,1.0
+Japan,kuni,Echigo,JPN:Echigo,1.0
+Japan,kuni,Sado,JPN:Sado,1.0
+Japan,kuni,Etchu,JPN:Etchu,1.0
+Japan,kuni,Kaga,JPN:Kaga,1.0
+Japan,kuni,Noto,JPN:Noto,1.0
+Japan,kuni,Echizen,JPN:Echizen,1.0
+Japan,kuni,Wakasa,JPN:Wakasa,1.0
+Japan,kuni,Kai,JPN:Kai,1.0
+Japan,kuni,Shinano,JPN:Shinano,1.0
+Japan,kuni,Hida,JPN:Hida,1.0
+Japan,kuni,Mino,JPN:Mino,1.0
+Japan,kuni,Suruga,JPN:Suruga,1.0
+Japan,kuni,Totomi,JPN:Totomi,1.0
+Japan,kuni,Izu,JPN:Izu,1.0
+Japan,kuni,Mikawa,JPN:Mikawa,1.0
+Japan,kuni,Owari,JPN:Owari,1.0
+Japan,kuni,Iga,JPN:Iga,1.0
+Japan,kuni,Ise,JPN:Ise,1.0
+Japan,kuni,Shima,JPN:Shima,1.0
+Japan,kuni,Omi,JPN:Omi,1.0
+Japan,kuni,Yamashiro,JPN:Yamashiro,1.0
+Japan,kuni,Tango,JPN:Tango,1.0
+Japan,kuni,Tanba,JPN:Tanba,1.0
+Japan,kuni,Settsu,JPN:Settsu,1.0
+Japan,kuni,Kawachi,JPN:Kawachi,1.0
+Japan,kuni,Izumi,JPN:Izumi,1.0
+Japan,kuni,Yamato,JPN:Yamato,1.0
+Japan,kuni,Kii,JPN:Kii,1.0
+Japan,kuni,Harima,JPN:Harima,1.0
+Japan,kuni,Tajima,JPN:Tajima,1.0
+Japan,kuni,Awaji,JPN:Awaji,1.0
+Japan,kuni,Inaba,JPN:Inaba,1.0
+Japan,kuni,Hoki,JPN:Hoki,1.0
+Japan,kuni,Izumo,JPN:Izumo,1.0
+Japan,kuni,Iwami,JPN:Iwami,1.0
+Japan,kuni,Oki,JPN:Oki,1.0
+Japan,kuni,Mimasaka,JPN:Mimasaka,1.0
+Japan,kuni,Bizen,JPN:Bizen,1.0
+Japan,kuni,Bitchu,JPN:Bitchu,1.0
+Japan,kuni,Bingo,JPN:Bingo,1.0
+Japan,kuni,Aki,JPN:Aki,1.0
+Japan,kuni,Suo,JPN:Suo,1.0
+Japan,kuni,Nagato,JPN:Nagato,1.0
+Japan,kuni,Awa (Shikoku),JPN:Awa (Shikoku),1.0
+Japan,kuni,Sanuki,JPN:Sanuki,1.0
+Japan,kuni,Iyo,JPN:Iyo,1.0
+Japan,kuni,Tosa,JPN:Tosa,1.0
+Japan,kuni,Chikuzen,JPN:Chikuzen,1.0
+Japan,kuni,Chikugo,JPN:Chikugo,1.0
+Japan,kuni,Buzen,JPN:Buzen,1.0
+Japan,kuni,Bungo,JPN:Bungo,1.0
+Japan,kuni,Hizen,JPN:Hizen,1.0
+Japan,kuni,Higo,JPN:Higo,1.0
+Japan,kuni,Hyuga,JPN:Hyuga,1.0
+Japan,kuni,Osumi,JPN:Osumi,1.0
+Japan,kuni,Satsuma,JPN:Satsuma,1.0
+Japan,kuni,Iki,JPN:Iki,1.0
+Japan,kuni,Tsushima,JPN:Tsushima,1.0
+Japan,kuni,Ezo,JPN:Ezo,1.0
+Ireland,counties,Carlow,IRL:Carlow,1.0
+Ireland,counties,Cavan,IRL:Cavan,1.0
+Ireland,counties,Clare,IRL:Clare,1.0
+Ireland,counties,Cork,IRL:Cork,1.0
+Ireland,counties,Donegal,IRL:Donegal,1.0
+Ireland,counties,Dublin,IRL:Dublin,1.0
+Ireland,counties,Dublin,IRL:Fingal,1.0
+Ireland,counties,Dublin,IRL:South Dublin,1.0
+Ireland,counties,Dublin,IRL:Dún Laoghaire–Rathdown,1.0
+Ireland,counties,Galway,IRL:Galway,1.0
+Ireland,counties,Kerry,IRL:Kerry,1.0
+Ireland,counties,Kildare,IRL:Kildare,1.0
+Ireland,counties,Kilkenny,IRL:Kilkenny,1.0
+Ireland,counties,Laois,IRL:Laois,1.0
+Ireland,counties,Leitrim,IRL:Leitrim,1.0
+Ireland,counties,Limerick,IRL:Limerick,1.0
+Ireland,counties,Longford,IRL:Longford,1.0
+Ireland,counties,Louth,IRL:Louth,1.0
+Ireland,counties,Mayo,IRL:Mayo,1.0
+Ireland,counties,Meath,IRL:Meath,1.0
+Ireland,counties,Monaghan,IRL:Monaghan,1.0
+Ireland,counties,Offaly,IRL:Offaly,1.0
+Ireland,counties,Roscommon,IRL:Roscommon,1.0
+Ireland,counties,Sligo,IRL:Sligo,1.0
+Ireland,counties,Tipperary,IRL:North Tipperary,1.0
+Ireland,counties,Tipperary,IRL:South Tipperary,1.0
+Ireland,counties,"Ulster, north-east","IRL:Ulster, north-east",1.0
+Ireland,counties,Waterford,IRL:Waterford,1.0
+Ireland,counties,Westmeath,IRL:Westmeath,1.0
+Ireland,counties,Wexford,IRL:Wexford,1.0
+Ireland,counties,Wicklow,IRL:Wicklow,1.0
+Scotland,counties,North-east,SCO:Aberdeen,1.0
+Scotland,counties,North-east,SCO:Aberdeenshire,1.0
+Scotland,counties,North-east,SCO:Moray,1.0
+Scotland,counties,Angus,SCO:Angus,1.0
+Scotland,counties,Angus,SCO:Dundee,1.0
+Scotland,counties,Argyll and Bute,SCO:Argyll and Bute,1.0
+Scotland,counties,Argyll and Bute,SCO:Highland,0.05
+Scotland,counties,Argyll and Bute,SCO:North Ayshire,0.05
+Scotland,counties,Ayr,SCO:East Ayrshire,1.0
+Scotland,counties,Ayr,SCO:North Ayshire,0.95
+Scotland,counties,Ayr,SCO:South Ayrshire,1.0
+Scotland,counties,Highlands,SCO:Highland,0.95
+Scotland,counties,Highlands,SCO:Eilean Siar,1.0
+Scotland,counties,Orkney,SCO:Orkney,1.0
+Scotland,counties,Shetland,SCO:Shetland Islands,1.0
+Scotland,counties,Perth and Kinross,SCO:Perthshire and Kinross,1.0
+Scotland,counties,Perth and Kinross,SCO:Stirling,0.3
+Scotland,counties,"Stirling, Clackmannan and Dunbarton",SCO:Stirling,0.7
+Scotland,counties,"Stirling, Clackmannan and Dunbarton",SCO:Falkirk,1.0
+Scotland,counties,"Stirling, Clackmannan and Dunbarton",SCO:Clackmannanshire,1.0
+Scotland,counties,"Stirling, Clackmannan and Dunbarton",SCO:West Dunbartonshire,1.0
+Scotland,counties,"Stirling, Clackmannan and Dunbarton",SCO:East Dunbartonshire,1.0
+Scotland,counties,Fife,SCO:Fife,1.0
+Scotland,counties,Lanark,SCO:Glasgow,1.0
+Scotland,counties,Lanark,SCO:North Lanarkshire,1.0
+Scotland,counties,Lanark,SCO:South Lanarkshire,1.0
+Scotland,counties,Renfrew,SCO:Renfrewshire,1.0
+Scotland,counties,Renfrew,SCO:East Renfrewshire,1.0
+Scotland,counties,Renfrew,SCO:Inverclyde,1.0
+Scotland,counties,East Lothian,SCO:East Lothian,1.0
+Scotland,counties,Midlothian,SCO:Edinburgh,1.0
+Scotland,counties,Midlothian,SCO:Midlothian,1.0
+Scotland,counties,West Lothian,SCO:West Lothian,1.0
+Scotland,counties,Borders,SCO:Scottish Borders,1.0
+Scotland,counties,Dumfries and Galloway,SCO:Dumfries and Galloway,1.0
+Poland,voivodeships,Poznan and Kalisz,POL:Greater Poland,0.95
+Poland,voivodeships,Poznan and Kalisz,POL:Lubusz,0.1
+Poland,voivodeships,Poznan and Kalisz,POL:Kuyavian-Pomeranian,0.1
+Poland,voivodeships,Sieradz and Leczyca,POL:Łódź,0.8
+Poland,voivodeships,Sieradz and Leczyca,POL:Greater Poland,0.05
+Poland,voivodeships,Sieradz and Leczyca,POL:Silesian,0.05
+Poland,voivodeships,Kuyavia and Dobrzyn,POL:Kuyavian-Pomeranian,0.45
+Poland,voivodeships,Krakow,POL:Lesser Poland,0.95
+Poland,voivodeships,Krakow,POL:Silesian,0.35
+Poland,voivodeships,Krakow,POL:Świętokrzyskie,0.15
+Poland,voivodeships,Krakow,POL:Subcarpathian,0.05
+Poland,voivodeships,Sandomierz,POL:Świętokrzyskie,0.85
+Poland,voivodeships,Sandomierz,POL:Masovian,0.15
+Poland,voivodeships,Sandomierz,POL:Subcarpathian,0.3
+Poland,voivodeships,Sandomierz,POL:Lesser Poland,0.05
+Poland,voivodeships,Sandomierz,POL:Łódź,0.08
+Poland,voivodeships,Lublin,POL:Lublin,0.65
+Poland,voivodeships,Mazovia,POL:Masovian,0.8
+Poland,voivodeships,Mazovia,POL:Podlachian,0.25
+Poland,voivodeships,Mazovia,POL:Łódź,0.12
+Poland,voivodeships,Podlasie,POL:Podlachian,0.6
+Poland,voivodeships,Podlasie,POL:Lublin,0.1
+Poland,voivodeships,Podlasie,POL:Masovian,0.05
+Poland,voivodeships,Royal Prussia,POL:Pomeranian,0.8
+Poland,voivodeships,Royal Prussia,POL:Kuyavian-Pomeranian,0.35
+Poland,voivodeships,Royal Prussia,POL:Warmian-Masurian,0.1
+Poland,lands 1000,Greater Poland,POL:Greater Poland,1.0
+Poland,lands 1000,Greater Poland,POL:Lubusz,0.1
+Poland,lands 1000,Greater Poland,POL:Kuyavian-Pomeranian,0.55
+Poland,lands 1000,Greater Poland,POL:Łódź,0.8
+Poland,lands 1000,Greater Poland,POL:Silesian,0.05
+Poland,lands 1000,Lesser Poland,POL:Lesser Poland,1.0
+Poland,lands 1000,Lesser Poland,POL:Silesian,0.35
+Poland,lands 1000,Lesser Poland,POL:Świętokrzyskie,1.0
+Poland,lands 1000,Lesser Poland,POL:Subcarpathian,0.35
+Poland,lands 1000,Lesser Poland,POL:Masovian,0.15
+Poland,lands 1000,Lesser Poland,POL:Łódź,0.08
+Poland,lands 1000,Lesser Poland,POL:Lublin,0.65
+Poland,lands 1000,Mazovia,POL:Masovian,0.8
+Poland,lands 1000,Mazovia,POL:Podlachian,0.25
+Poland,lands 1000,Mazovia,POL:Łódź,0.12
+Poland,lands 1340,Greater Poland,POL:Greater Poland,1.0
+Poland,lands 1340,Greater Poland,POL:Lubusz,0.1
+Poland,lands 1340,Greater Poland,POL:Kuyavian-Pomeranian,0.55
+Poland,lands 1340,Greater Poland,POL:Łódź,0.8
+Poland,lands 1340,Greater Poland,POL:Silesian,0.05
+Poland,lands 1340,Lesser Poland,POL:Lesser Poland,1.0
+Poland,lands 1340,Lesser Poland,POL:Silesian,0.35
+Poland,lands 1340,Lesser Poland,POL:Świętokrzyskie,1.0
+Poland,lands 1340,Lesser Poland,POL:Subcarpathian,0.35
+Poland,lands 1340,Lesser Poland,POL:Masovian,0.15
+Poland,lands 1340,Lesser Poland,POL:Łódź,0.08
+Poland,lands 1340,Lesser Poland,POL:Lublin,0.65
+Poland,lands 1340,Mazovia,POL:Masovian,0.8
+Poland,lands 1340,Mazovia,POL:Podlachian,0.25
+Poland,lands 1340,Mazovia,POL:Łódź,0.12
+Poland,lands 1650,Greater Poland,POL:Greater Poland,1.0
+Poland,lands 1650,Greater Poland,POL:Lubusz,0.1
+Poland,lands 1650,Greater Poland,POL:Kuyavian-Pomeranian,0.55
+Poland,lands 1650,Greater Poland,POL:Łódź,0.8
+Poland,lands 1650,Greater Poland,POL:Silesian,0.05
+Poland,lands 1650,Lesser Poland,POL:Lesser Poland,1.0
+Poland,lands 1650,Lesser Poland,POL:Silesian,0.35
+Poland,lands 1650,Lesser Poland,POL:Świętokrzyskie,1.0
+Poland,lands 1650,Lesser Poland,POL:Subcarpathian,0.35
+Poland,lands 1650,Lesser Poland,POL:Masovian,0.15
+Poland,lands 1650,Lesser Poland,POL:Łódź,0.08
+Poland,lands 1650,Lesser Poland,POL:Lublin,0.65
+Poland,lands 1650,Mazovia,POL:Masovian,0.8
+Poland,lands 1650,Mazovia,POL:Podlachian,0.25
+Poland,lands 1650,Mazovia,POL:Łódź,0.12
+Poland,lands 1790,Greater Poland,POL:Greater Poland,1.0
+Poland,lands 1790,Greater Poland,POL:Lubusz,0.1
+Poland,lands 1790,Greater Poland,POL:Kuyavian-Pomeranian,0.55
+Poland,lands 1790,Greater Poland,POL:Łódź,0.8
+Poland,lands 1790,Greater Poland,POL:Silesian,0.05
+Poland,lands 1790,Lesser Poland,POL:Lesser Poland,1.0
+Poland,lands 1790,Lesser Poland,POL:Silesian,0.35
+Poland,lands 1790,Lesser Poland,POL:Świętokrzyskie,1.0
+Poland,lands 1790,Lesser Poland,POL:Subcarpathian,0.35
+Poland,lands 1790,Lesser Poland,POL:Masovian,0.15
+Poland,lands 1790,Lesser Poland,POL:Łódź,0.08
+Poland,lands 1790,Lesser Poland,POL:Lublin,0.65
+Poland,lands 1790,Mazovia,POL:Masovian,0.8
+Poland,lands 1790,Mazovia,POL:Podlachian,0.25
+Poland,lands 1790,Mazovia,POL:Łódź,0.12
+Germany,states,"Holstein, Schleswig and Hamburg",DEU:Schleswig-Holstein,1.0
+Germany,states,Mecklenburg and Western Pomerania,DEU:Mecklenburg-Vorpommern,1.0
+Germany,states,"Hanover, Oldenburg, Brunswick",DEU:Niedersachsen,1.0
+Germany,states,Thuringia and the Province of Saxony,DEU:Sachsen-Anhalt,1.0
+Germany,states,Thuringia and the Province of Saxony,DEU:Thüringen,1.0
+Germany,states,Brandenburg,DEU:Brandenburg,1.0
+Germany,states,Kingdom of Saxony,DEU:Sachsen,1.0
+Germany,states,Hesse and Nassau,DEU:Hessen,1.0
+Germany,states,Hesse and Nassau,DEU:Rheinland-Pfalz,0.13
+Germany,states,Bavaria with the Palatinate,DEU:Bayern,1.0
+Germany,states,Bavaria with the Palatinate,DEU:Rheinland-Pfalz,0.36
+Germany,states,Bavaria with the Palatinate,DEU:Saarland,0.1
+Germany,states,Baden and Württemberg,DEU:Baden-Württemberg,1.0
+Germany,states,Westphalia and Lippe,DEU:Nordrhein-Westfalen,0.5
+Germany,states,Rhine Province,DEU:Nordrhein-Westfalen,0.5
+Germany,states,Rhine Province,DEU:Rheinland-Pfalz,0.51
+Germany,states,Rhine Province,DEU:Saarland,0.9
+Germany,states,Rhineland-Palatinate in today's borders,DEU:Rheinland-Pfalz,1.0
+Germany,states,Saarland in today's borders,DEU:Saarland,1.0
+Norway,counties,Akershus,NOR:Akershus,1.0
+Norway,counties,Smaalenene,NOR:Østfold,1.0
+Norway,counties,Hedemarken,NOR:Hedmark,1.0
+Norway,counties,Kristians,NOR:Oppland,1.0
+Norway,counties,Buskerud,NOR:Buskerud,1.0
+Norway,counties,Jarlsberg and Larvik,NOR:Vestfold,1.0
+Norway,counties,Bratsberg,NOR:Telemark,1.0
+Norway,counties,Nedenes,NOR:Aust-Agder,1.0
+Norway,counties,Lister and Mandal,NOR:Vest-Agder,1.0
+Norway,counties,Stavanger,NOR:Rogaland,1.0
+Norway,counties,Søndre Bergenhus,NOR:Hordaland,1.0
+Norway,counties,Nordre Bergenhus,NOR:Sogn og Fjordane,1.0
+Norway,counties,Romsdal,NOR:Møre og Romsdal,1.0
+Norway,counties,Søndre Trondhjem,NOR:Sør-Trøndelag,1.0
+Norway,counties,Nordre Trondhjem,NOR:Nord-Trøndelag,1.0
+Norway,counties,Nordland,NOR:Nordland,1.0
+Norway,counties,Tromsø,NOR:Troms,1.0
+Norway,counties,Finmarken,NOR:Finnmark,1.0
+Spain,around 1510,Galicia,ESP:La Coruña,1.0
+Spain,around 1510,Galicia,ESP:Lugo,1.0
+Spain,around 1510,Galicia,ESP:Orense,1.0
+Spain,around 1510,Galicia,ESP:Pontevedra,1.0
+Spain,around 1510,Asturias,ESP:Asturias,1.0
+Spain,around 1510,Leon and Zamora,ESP:León,1.0
+Spain,around 1510,Leon and Zamora,ESP:Zamora,1.0
+Spain,around 1510,Salamanca,ESP:Salamanca,1.0
+Spain,around 1510,Basque lands and Navarre,ESP:Álava,1.0
+Spain,around 1510,Basque lands and Navarre,ESP:Bizkaia,1.0
+Spain,around 1510,Basque lands and Navarre,ESP:Gipuzkoa,1.0
+Spain,around 1510,Basque lands and Navarre,ESP:Navarra,1.0
+Spain,around 1510,Burgos and Soria,ESP:Burgos,1.0
+Spain,around 1510,Burgos and Soria,ESP:Soria,1.0
+Spain,around 1510,Burgos and Soria,ESP:La Rioja,1.0
+Spain,around 1510,Burgos and Soria,ESP:Cantabria,1.0
+Spain,around 1510,Palencia,ESP:Palencia,1.0
+Spain,around 1510,Valladolid,ESP:Valladolid,1.0
+Spain,around 1510,Segovia,ESP:Segovia,1.0
+Spain,around 1510,Avila,ESP:Ávila,1.0
+Spain,around 1510,New Castile,ESP:Toledo,1.0
+Spain,around 1510,New Castile,ESP:Madrid,1.0
+Spain,around 1510,New Castile,ESP:Guadalajara,1.0
+Spain,around 1510,New Castile,ESP:Cuenca,1.0
+Spain,around 1510,New Castile,ESP:Ciudad Real,1.0
+Spain,around 1510,New Castile,ESP:Albacete,0.5
+Spain,around 1510,Extremadura,ESP:Cáceres,1.0
+Spain,around 1510,Extremadura,ESP:Badajoz,1.0
+Spain,around 1510,Jaen,ESP:Jaén,1.0
+Spain,around 1510,Cordoba,ESP:Córdoba,1.0
+Spain,around 1510,Seville,ESP:Sevilla,1.0
+Spain,around 1510,Seville,ESP:Huelva,1.0
+Spain,around 1510,Seville,ESP:Cádiz,1.0
+Spain,around 1510,Granada,ESP:Granada,1.0
+Spain,around 1510,Granada,ESP:Málaga,1.0
+Spain,around 1510,Granada,ESP:Almería,1.0
+Spain,around 1510,Murcia,ESP:Murcia,1.0
+Spain,around 1510,Murcia,ESP:Albacete,0.5
+Spain,around 1510,Catalonia,ESP:Barcelona,1.0
+Spain,around 1510,Catalonia,ESP:Gerona,1.0
+Spain,around 1510,Catalonia,ESP:Lérida,1.0
+Spain,around 1510,Catalonia,ESP:Tarragona,1.0
+Spain,around 1510,Valencia,ESP:Valencia,1.0
+Spain,around 1510,Valencia,ESP:Castellón,1.0
+Spain,around 1510,Valencia,ESP:Alicante,1.0
+Spain,around 1510,Majorca,ESP:Baleares,1.0
+Spain,around 1510,Zaragoza,ESP:Zaragoza,1.0
+Spain,around 1510,Teruel,ESP:Teruel,1.0
+Spain,around 1510,Huesca,ESP:Huesca,1.0
+Finland,provinces,Uusimaa,FIN:Uusimaa,1.0
+Finland,provinces,Kymenlaakso,FIN:Kymenlaakso,1.0
+Finland,provinces,Finland Proper,FIN:Finland Proper,1.0
+Finland,provinces,Satakunta,FIN:Satakunta,1.0
+Finland,provinces,Pirkanmaa,FIN:Pirkanmaa,1.0
+Finland,provinces,Eckerö,ALD:Eckerö,1.0
+Finland,provinces,Föglö,ALD:Föglö,1.0
+Finland,provinces,Jomala,ALD:Jomala,1.0
+Finland,provinces,Kumlinge,ALD:Kumlinge,1.0
+Finland,provinces,Lemland,ALD:Lemland,1.0
+Finland,provinces,Lumparland,ALD:Lumparland,1.0
+Finland,provinces,Tavastia Proper,FIN:Tavastia Proper,1.0
+Finland,provinces,Päijät-Häme,FIN:Päijät-Häme,1.0
+Finland,provinces,Central Finland,FIN:Central Finland,1.0
+Finland,provinces,South Karelia,FIN:South Karelia,1.0
+Finland,provinces,Southern Savonia,FIN:Southern Savonia,1.0
+Finland,provinces,Northern Savonia,FIN:Northern Savonia,1.0
+Finland,provinces,North Karelia,FIN:North Karelia,1.0
+Finland,provinces,Ostrobothnia,FIN:Ostrobothnia,1.0
+Finland,provinces,Southern Ostrobothnia,FIN:Southern Ostrobothnia,1.0
+Finland,provinces,Central Ostrobothnia,FIN:Central Ostrobothnia,1.0
+Finland,provinces,Northern Ostrobothnia,FIN:Northern Ostrobothnia,1.0
+Finland,provinces,Kainuu,FIN:Kainuu,1.0
+Finland,provinces,Lapland,FIN:Lapland,1.0
+Finland,old provinces,Turku and Pori with Aland,ALD:Eckerö,1.0
+Finland,old provinces,Turku and Pori with Aland,ALD:Föglö,1.0
+Finland,old provinces,Turku and Pori with Aland,ALD:Jomala,1.0
+Finland,old provinces,Turku and Pori with Aland,ALD:Kumlinge,1.0
+Finland,old provinces,Turku and Pori with Aland,ALD:Lemland,1.0
+Finland,old provinces,Turku and Pori with Aland,ALD:Lumparland,1.0
+Finland,old provinces,Turku and Pori with Aland,FIN:Finland Proper,1.0
+Finland,old provinces,Turku and Pori with Aland,FIN:Satakunta,1.0
+Finland,old provinces,Turku and Pori with Aland,FIN:Pirkanmaa,0.75
+Finland,old provinces,Turku and Pori with Aland,FIN:Central Finland,0.1
+Finland,old provinces,Uusimaa and Hame,FIN:Uusimaa,1.0
+Finland,old provinces,Uusimaa and Hame,FIN:Tavastia Proper,1.0
+Finland,old provinces,Uusimaa and Hame,FIN:Päijät-Häme,1.0
+Finland,old provinces,Uusimaa and Hame,FIN:Pirkanmaa,0.25
+Finland,old provinces,Uusimaa and Hame,FIN:Central Finland,0.9
+Finland,old provinces,Uusimaa and Hame,FIN:Northern Savonia,0.1
+Finland,old provinces,"Kymmenegard, Savo and Karelia",FIN:Northern Savonia,0.9
+Finland,old provinces,"Kymmenegard, Savo and Karelia",FIN:North Karelia,1.0
+Finland,old provinces,"Kymmenegard, Savo and Karelia",FIN:Southern Savonia,0.75
+Finland,old provinces,"Kymmenegard, Savo and Karelia",FIN:Kymenlaakso,0.4
+Finland,old provinces,Ostrobothnia,FIN:Ostrobothnia,1.0
+Finland,old provinces,Ostrobothnia,FIN:Southern Ostrobothnia,1.0
+Finland,old provinces,Ostrobothnia,FIN:Central Ostrobothnia,1.0
+Finland,old provinces,Ostrobothnia,FIN:Northern Ostrobothnia,1.0
+Finland,old provinces,Ostrobothnia,FIN:Kainuu,1.0
+Finland,old provinces,Ostrobothnia,FIN:Lapland,0.5
+Finland,old provinces,Old Finland,FIN:South Karelia,1.0
+Finland,old provinces,Old Finland,FIN:Kymenlaakso,0.6
+Finland,old provinces,Old Finland,FIN:Southern Savonia,0.25
+Finland,provinces and landscapes,Turku and Pori with Aland,ALD:Eckerö,1.0
+Finland,provinces and landscapes,Turku and Pori with Aland,ALD:Föglö,1.0
+Finland,provinces and landscapes,Turku and Pori with Aland,ALD:Jomala,1.0
+Finland,provinces and landscapes,Turku and Pori with Aland,ALD:Kumlinge,1.0
+Finland,provinces and landscapes,Turku and Pori with Aland,ALD:Lemland,1.0
+Finland,provinces and landscapes,Turku and Pori with Aland,ALD:Lumparland,1.0
+Finland,provinces and landscapes,Turku and Pori with Aland,FIN:Finland Proper,1.0
+Finland,provinces and landscapes,Turku and Pori with Aland,FIN:Satakunta,1.0
+Finland,provinces and landscapes,Turku and Pori with Aland,FIN:Pirkanmaa,0.45
+Finland,provinces and landscapes,Uusimaa and Hame,FIN:Uusimaa,0.65
+Finland,provinces and landscapes,Uusimaa and Hame,FIN:Tavastia Proper,1.0
+Finland,provinces and landscapes,Uusimaa and Hame,FIN:Päijät-Häme,0.6
+Finland,provinces and landscapes,Uusimaa and Hame,FIN:Pirkanmaa,0.55
+Finland,provinces and landscapes,Uusimaa and Hame,FIN:Central Finland,0.1
+Finland,provinces and landscapes,Kymmenegard,FIN:Uusimaa,0.35
+Finland,provinces and landscapes,Kymmenegard,FIN:Kymenlaakso,0.4
+Finland,provinces and landscapes,Kymmenegard,FIN:Päijät-Häme,0.4
+Finland,provinces and landscapes,Kymmenegard,FIN:Southern Savonia,0.35
+Finland,provinces and landscapes,Vaasa,FIN:Ostrobothnia,1.0
+Finland,provinces and landscapes,Vaasa,FIN:Southern Ostrobothnia,1.0
+Finland,provinces and landscapes,Vaasa,FIN:Central Ostrobothnia,1.0
+Finland,provinces and landscapes,Vaasa,FIN:Central Finland,0.75
+Finland,provinces and landscapes,Savo and Karelia,FIN:Northern Savonia,1.0
+Finland,provinces and landscapes,Savo and Karelia,FIN:North Karelia,1.0
+Finland,provinces and landscapes,Savo and Karelia,FIN:Southern Savonia,0.4
+Finland,provinces and landscapes,Savo and Karelia,FIN:Central Finland,0.15
+Finland,provinces and landscapes,Oulu,FIN:Northern Ostrobothnia,1.0
+Finland,provinces and landscapes,Oulu,FIN:Kainuu,1.0
+Finland,provinces and landscapes,Oulu,FIN:Lapland,0.5
+Finland,provinces and landscapes,Old Finland,FIN:South Karelia,1.0
+Finland,provinces and landscapes,Old Finland,FIN:Kymenlaakso,0.6
+Finland,provinces and landscapes,Old Finland,FIN:Southern Savonia,0.25
+Finland,provinces and landscapes,Landscape Ostrobothnia,FIN:Ostrobothnia,1.0
+Finland,provinces and landscapes,Landscape Ostrobothnia,FIN:Southern Ostrobothnia,1.0
+Finland,provinces and landscapes,Landscape Ostrobothnia,FIN:Central Ostrobothnia,1.0
+Finland,provinces and landscapes,Landscape Ostrobothnia,FIN:Northern Ostrobothnia,1.0
+Finland,provinces and landscapes,Landscape Ostrobothnia,FIN:Kainuu,1.0
+Finland,provinces and landscapes,Landscape Ostrobothnia,FIN:Lapland,0.5
+Finland,provinces and landscapes,Landscape Savo,FIN:Northern Savonia,0.9
+Finland,provinces and landscapes,Landscape Savo,FIN:Southern Savonia,0.75
+Finland,provinces and landscapes,Landscape Karelia,FIN:North Karelia,1.0
+Finland,provinces and landscapes,Landscape Häme,FIN:Tavastia Proper,1.0
+Finland,provinces and landscapes,Landscape Häme,FIN:Päijät-Häme,1.0
+Finland,provinces and landscapes,Landscape Häme,FIN:Pirkanmaa,0.25
+Finland,provinces and landscapes,Landscape Häme,FIN:Central Finland,0.9
+Finland,provinces and landscapes,Landscape Häme,FIN:Northern Savonia,0.1
+Finland,provinces and landscapes,Landscape Häme,FIN:Kymenlaakso,0.15
+Finland,provinces and landscapes,Landscape Uusimaa,FIN:Uusimaa,1.0
+Finland,provinces and landscapes,Landscape Uusimaa,FIN:Kymenlaakso,0.25
+Finland,provinces and landscapes,Landscape Finland Proper,FIN:Finland Proper,1.0
+Finland,provinces and landscapes,Landscape Satakunta,FIN:Satakunta,1.0
+Finland,provinces and landscapes,Landscape Satakunta,FIN:Pirkanmaa,0.75
+Finland,provinces and landscapes,Landscape Satakunta,FIN:Central Finland,0.1
+Finland,provinces and landscapes,Landscape Åland,ALD:Eckerö,1.0
+Finland,provinces and landscapes,Landscape Åland,ALD:Föglö,1.0
+Finland,provinces and landscapes,Landscape Åland,ALD:Jomala,1.0
+Finland,provinces and landscapes,Landscape Åland,ALD:Kumlinge,1.0
+Finland,provinces and landscapes,Landscape Åland,ALD:Lemland,1.0
+Finland,provinces and landscapes,Landscape Åland,ALD:Lumparland,1.0
+Finland,provinces and landscapes,Russian Finland,FIN:South Karelia,1.0
+Finland,provinces and landscapes,Russian Finland,FIN:Kymenlaakso,0.6
+Finland,provinces and landscapes,Russian Finland,FIN:Southern Savonia,0.25
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Moskovskaya,0.93
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Ivanovo,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Vladimir,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Ryazan',0.02
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Kaluga,0.94
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Bryansk,0.05
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Kostroma,0.95
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Nizhegorod,0.93
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Mariy-El,0.05
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Mordovia,0.1
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Tver',0.93
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Yaroslavl',1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Lipetsk,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Voronezh,0.97
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Belgorod,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",UKR:Luhans'k,0.1
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Kursk,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",UKR:Sumy,0.15
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Kaluga,0.02
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Tula,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Bryansk,0.65
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Orel,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Moskovskaya,0.07
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Ryazan',0.98
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Nizhegorod,0.04
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Tambov,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Mordovia,0.2
+"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Arkhangel'sk,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Nenets,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Murmansk,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Karelia,0.9
+"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Komi,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Vologda,0.6
+"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Kostroma,0.05
+"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Kirov,0.05
+"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Leningrad,0.05
+"Russia, Ukraine, Belarus, Baltic",regions,Lakes,RUS:Leningrad,0.9
+"Russia, Ukraine, Belarus, Baltic",regions,Lakes,EST:Ida-Viru,0.2
+"Russia, Ukraine, Belarus, Baltic",regions,Lakes,RUS:Vologda,0.4
+"Russia, Ukraine, Belarus, Baltic",regions,Lakes,RUS:Novgorod,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,Lakes,RUS:Pskov,0.75
+"Russia, Ukraine, Belarus, Baltic",regions,Lakes,RUS:Tver',0.07
+"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Chuvash,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Mariy-El,0.7
+"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Tatarstan,0.75
+"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Ul'yanovsk,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Penza,0.85
+"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Mordovia,0.7
+"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Saratov,0.05
+"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Nizhegorod,0.03
+"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Samara,0.4
+"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Penza,0.15
+"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Samara,0.3
+"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Saratov,0.95
+"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Volgograd,0.55
+"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Astrakhan',1.0
+"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Kalmyk,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Stavropol',1.0
+"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Mariy-El,0.25
+"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Tatarstan,0.05
+"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Kirov,0.95
+"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Udmurt,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Perm',1.0
+"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Sverdlovsk,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Chelyabinsk,0.2
+"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Bashkortostan,0.03
+"Russia, Ukraine, Belarus, Baltic",regions,South Urals,RUS:Tatarstan,0.2
+"Russia, Ukraine, Belarus, Baltic",regions,South Urals,RUS:Samara,0.3
+"Russia, Ukraine, Belarus, Baltic",regions,South Urals,RUS:Chelyabinsk,0.8
+"Russia, Ukraine, Belarus, Baltic",regions,South Urals,RUS:Bashkortostan,0.97
+"Russia, Ukraine, Belarus, Baltic",regions,South Urals,RUS:Orenburg,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",RUS:Pskov,0.25
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",BLR:Vitebsk,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",LVA:all,0.23
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",RUS:Smolensk,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",BLR:Minsk,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",BLR:Gomel,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",BLR:Mogilev,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",UKR:Rivne,0.1
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",BLR:Brest,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",BLR:Grodno,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",UKR:Volyn,0.1
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",LTU:Alytaus,0.6
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",LTU:Kauno,0.95
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",LTU:Klaipedos,0.5
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",LTU:Panevezio,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",LTU:Taurages,0.8
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",LTU:Telšiai,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",LTU:Utenos,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",LTU:Vilniaus,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",LTU:Šiauliai,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",RUS:Kaluga,0.04
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,RUS:Bryansk,0.3
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Chernihiv,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Sumy,0.85
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Kiev,0.2
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Poltava,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Kharkiv,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Dnipropetrovs'k,0.05
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Cherkasy,0.2
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Luhans'k,0.35
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Donets'k,0.1
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,RUS:Rostov,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Luhans'k,0.55
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Donets'k,0.9
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Dnipropetrovs'k,0.95
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Zaporizhzhya,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Kherson,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Mykolayiv,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Kirovohrad,0.9
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Odessa,0.5
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,RUS:Crimea,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,RUS:Volgograd,0.45
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,RUS:Voronezh,0.03
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,RUS:Krasnodar,0.7
+"Russia, Ukraine, Belarus, Baltic",governorates,Moskovskaya,RUS:Moskovskaya,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Tula,RUS:Tula,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Ryazan',RUS:Ryazan',1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Lipetsk,RUS:Lipetsk,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Orel,RUS:Orel,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Leningrad,RUS:Leningrad,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Ida-Viru,EST:Ida-Viru,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Vologda,RUS:Vologda,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Novgorod,RUS:Novgorod,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Arkhangel'sk,RUS:Arkhangel'sk,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Karelia,RUS:Karelia,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Nenets,RUS:Nenets,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Murmansk,RUS:Murmansk,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Komi,RUS:Komi,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Kostroma,RUS:Kostroma,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Kirov,RUS:Kirov,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Pskov,RUS:Pskov,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Tver',RUS:Tver',1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Vitebsk,BLR:Vitebsk,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Latvia,LVA:all,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Yaroslavl',RUS:Yaroslavl',1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Ivanovo,RUS:Ivanovo,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Nizhegorod,RUS:Nizhegorod,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Mariy-El,RUS:Mariy-El,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Vladimir,RUS:Vladimir,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Mordovia,RUS:Mordovia,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Tambov,RUS:Tambov,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Voronezh,RUS:Voronezh,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Chuvash,RUS:Chuvash,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Tatarstan,RUS:Tatarstan,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Ul'yanovsk,RUS:Ul'yanovsk,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Samara,RUS:Samara,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Kaluga,RUS:Kaluga,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Bryansk,RUS:Bryansk,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Smolensk,RUS:Smolensk,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Minsk,BLR:Minsk,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Gomel,BLR:Gomel,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Mogilev,BLR:Mogilev,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Chernihiv,UKR:Chernihiv,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Sumy,UKR:Sumy,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Kiev,UKR:Kiev,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Belgorod,RUS:Belgorod,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Luhans'k,UKR:Luhans'k,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Penza,RUS:Penza,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Saratov,RUS:Saratov,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Volgograd,RUS:Volgograd,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Udmurt,RUS:Udmurt,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Chelyabinsk,RUS:Chelyabinsk,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Bashkortostan,RUS:Bashkortostan,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Orenburg,RUS:Orenburg,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Rostov,RUS:Rostov,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Donets'k,UKR:Donets'k,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Astrakhan',RUS:Astrakhan',1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Kalmyk,RUS:Kalmyk,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Stavropol',RUS:Stavropol',1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Krasnodar,RUS:Krasnodar,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Dnipropetrovs'k,UKR:Dnipropetrovs'k,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Zaporizhzhya,UKR:Zaporizhzhya,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Kursk,RUS:Kursk,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Perm',RUS:Perm',1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Sverdlovsk,RUS:Sverdlovsk,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Crimea,RUS:Crimea,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Kherson,UKR:Kherson,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Poltava,UKR:Poltava,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Kharkiv,UKR:Kharkiv,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Cherkasy,UKR:Cherkasy,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Mykolayiv,UKR:Mykolayiv,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Kirovohrad,UKR:Kirovohrad,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Odessa,UKR:Odessa,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Zhytomyr,UKR:Zhytomyr,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Vinnytsya,UKR:Vinnytsya,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Khmel'nyts'kyy,UKR:Khmel'nyts'kyy,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Chernivtsi,UKR:Chernivtsi,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Cahul,MDA:Cahul,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Causeni,MDA:Causeni,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Cimişlia,MDA:Cimişlia,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Comrat,MDA:Comrat,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Edineţ,MDA:Edineţ,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Făleşti,MDA:Făleşti,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Hîncesti,MDA:Hîncesti,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Orhei,MDA:Orhei,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Rezina,MDA:Rezina,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Rîşcani,MDA:Rîşcani,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Sîngerei,MDA:Sîngerei,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Teleneşti,MDA:Teleneşti,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Ungheni,MDA:Ungheni,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Ștefan Vodă,MDA:Ștefan Vodă,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Rivne,UKR:Rivne,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Volyn,UKR:Volyn,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Ternopil',UKR:Ternopil',1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Brest,BLR:Brest,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Grodno,BLR:Grodno,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,L'viv,UKR:L'viv,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Ivano-Frankivs'k,UKR:Ivano-Frankivs'k,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Alytaus,LTU:Alytaus,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Kauno,LTU:Kauno,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Klaipedos,LTU:Klaipedos,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Panevezio,LTU:Panevezio,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Taurages,LTU:Taurages,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Telšiai,LTU:Telšiai,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Utenos,LTU:Utenos,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Vilniaus,LTU:Vilniaus,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Šiauliai,LTU:Šiauliai,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Jõgeva,EST:Jõgeva,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Pärnu,EST:Pärnu,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Põlva,EST:Põlva,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Saare,EST:Saare,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Tartu,EST:Tartu,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Valga,EST:Valga,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Viljandi,EST:Viljandi,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Võru,EST:Võru,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Harju,EST:Harju,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Hiiu,EST:Hiiu,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Järva,EST:Järva,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Lääne,EST:Lääne,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Lääne-Viru,EST:Lääne-Viru,1.0
+"Russia, Ukraine, Belarus, Baltic",governorates,Rapla,EST:Rapla,1.0
+Poland,Prussian provinces,Silesia,POL:Lower Silesian,1.0
+Poland,Prussian provinces,Silesia,POL:Opole,1.0
+Poland,Prussian provinces,Silesia,POL:Silesian,0.35
+Poland,Prussian provinces,Silesia,POL:Lubusz,0.1
+Poland,Prussian provinces,Posen,POL:Greater Poland,0.75
+Poland,Prussian provinces,Posen,POL:Kuyavian-Pomeranian,0.3
+Poland,Prussian provinces,Posen,POL:Lubusz,0.1
+Poland,Prussian provinces,West Prussia,POL:Pomeranian,0.7
+Poland,Prussian provinces,West Prussia,POL:Kuyavian-Pomeranian,0.35
+Poland,Prussian provinces,West Prussia,POL:Warmian-Masurian,0.15
+Poland,Prussian provinces,Subcarpathian,POL:Subcarpathian,1.0
+Poland,Prussian provinces,Lesser Poland,POL:Lesser Poland,1.0
+Romania,districts,Vrancea,ROU:Vrancea,1.0
+Romania,districts,Bacau,ROU:Bacau,1.0
+Romania,districts,Buzau,ROU:Buzau,1.0
+Romania,districts,Braila,ROU:Braila,1.0
+Romania,districts,Prahova,ROU:Prahova,1.0
+Romania,districts,Ialomita,ROU:Ialomita,1.0
+Romania,districts,Calarasi,ROU:Calarasi,1.0
+Romania,districts,Dâmbovita,ROU:Dâmbovita,1.0
+Romania,districts,Ilfov,ROU:Ilfov,1.0
+Romania,districts,Giurgiu,ROU:Giurgiu,1.0
+Romania,districts,Teleorman,ROU:Teleorman,1.0
+Romania,districts,Arges,ROU:Arges,1.0
+Romania,districts,Vâlcea,ROU:Vâlcea,1.0
+Romania,districts,Olt,ROU:Olt,1.0
+Romania,districts,Dolj,ROU:Dolj,1.0
+Romania,districts,Gorj,ROU:Gorj,1.0
+Romania,districts,Mehedinti,ROU:Mehedinti,1.0
+Romania,districts,Iasi,ROU:Iasi,1.0
+Romania,districts,Botosani,ROU:Botosani,1.0
+Romania,districts,Suceava,ROU:Suceava,1.0
+Romania,districts,Neamt,ROU:Neamt,1.0
+Romania,districts,Vaslui,ROU:Vaslui,1.0
+Romania,districts,Galati,ROU:Galati,1.0
+Spain,provinces 1594,Galicia,ESP:La Coruña,1.0
+Spain,provinces 1594,Galicia,ESP:Lugo,1.0
+Spain,provinces 1594,Galicia,ESP:Orense,1.0
+Spain,provinces 1594,Galicia,ESP:Pontevedra,1.0
+Spain,provinces 1594,Asturias,ESP:Asturias,1.0
+Spain,provinces 1594,Leon and Zamora,ESP:León,1.0
+Spain,provinces 1594,Leon and Zamora,ESP:Zamora,1.0
+Spain,provinces 1594,Salamanca,ESP:Salamanca,1.0
+Spain,provinces 1594,Burgos and Soria,ESP:Burgos,1.0
+Spain,provinces 1594,Burgos and Soria,ESP:Soria,1.0
+Spain,provinces 1594,Burgos and Soria,ESP:La Rioja,1.0
+Spain,provinces 1594,Burgos and Soria,ESP:Cantabria,1.0
+Spain,provinces 1594,Palencia,ESP:Palencia,1.0
+Spain,provinces 1594,Valladolid,ESP:Valladolid,1.0
+Spain,provinces 1594,Segovia,ESP:Segovia,1.0
+Spain,provinces 1594,Avila,ESP:Ávila,1.0
+Spain,provinces 1594,Guadalajara,ESP:Guadalajara,1.0
+Spain,provinces 1594,Cuenca,ESP:Cuenca,1.0
+Spain,provinces 1594,Cuenca,ESP:Albacete,0.2
+Spain,provinces 1594,"Madrid, Toledo and La Mancha",ESP:Madrid,1.0
+Spain,provinces 1594,"Madrid, Toledo and La Mancha",ESP:Toledo,1.0
+Spain,provinces 1594,"Madrid, Toledo and La Mancha",ESP:Ciudad Real,1.0
+Spain,provinces 1594,"Madrid, Toledo and La Mancha",ESP:Albacete,0.3
+Spain,provinces 1594,Extremadura,ESP:Cáceres,1.0
+Spain,provinces 1594,Extremadura,ESP:Badajoz,1.0
+Spain,provinces 1594,Jaen,ESP:Jaén,1.0
+Spain,provinces 1594,Cordoba,ESP:Córdoba,1.0
+Spain,provinces 1594,Seville,ESP:Sevilla,1.0
+Spain,provinces 1594,Seville,ESP:Huelva,1.0
+Spain,provinces 1594,Seville,ESP:Cádiz,1.0
+Spain,provinces 1594,Granada,ESP:Granada,1.0
+Spain,provinces 1594,Granada,ESP:Málaga,1.0
+Spain,provinces 1594,Granada,ESP:Almería,1.0
+Spain,provinces 1594,Murcia,ESP:Murcia,1.0
+Spain,provinces 1594,Murcia,ESP:Albacete,0.5
+Spain,provinces 1594,Aragon,ESP:Huesca,1.0
+Spain,provinces 1594,Aragon,ESP:Zaragoza,1.0
+Spain,provinces 1594,Aragon,ESP:Teruel,1.0
+Spain,provinces 1594,Valencia,ESP:Valencia,1.0
+Spain,provinces 1594,Valencia,ESP:Castellón,1.0
+Spain,provinces 1594,Valencia,ESP:Alicante,1.0
+Spain,provinces 1787,Seville,ESP:Sevilla,1.0
+Spain,provinces 1787,Seville,ESP:Huelva,1.0
+Spain,provinces 1787,Seville,ESP:Cádiz,1.0
+Spain,provinces 1787,Avila,ESP:Ávila,1.0
+Spain,provinces 1787,Burgos,ESP:Burgos,1.0
+Spain,provinces 1787,Burgos,ESP:Cantabria,1.0
+Spain,provinces 1787,Burgos,ESP:La Rioja,0.5
+Spain,provinces 1787,Zamora and Toro,ESP:Zamora,1.0
+Spain,provinces 1787,La Mancha,ESP:Ciudad Real,1.0
+Spain,provinces 1787,La Mancha,ESP:Albacete,0.3
+Spain,provinces 1787,Cordoba,ESP:Córdoba,1.0
+Spain,provinces 1787,Cuenca,ESP:Cuenca,1.0
+Spain,provinces 1787,Cuenca,ESP:Albacete,0.2
+Spain,provinces 1787,Extremadura,ESP:Cáceres,1.0
+Spain,provinces 1787,Extremadura,ESP:Badajoz,1.0
+Spain,provinces 1787,Galicia,ESP:La Coruña,1.0
+Spain,provinces 1787,Galicia,ESP:Lugo,1.0
+Spain,provinces 1787,Galicia,ESP:Orense,1.0
+Spain,provinces 1787,Galicia,ESP:Pontevedra,1.0
+Spain,provinces 1787,Granada,ESP:Granada,1.0
+Spain,provinces 1787,Granada,ESP:Málaga,1.0
+Spain,provinces 1787,Granada,ESP:Almería,1.0
+Spain,provinces 1787,Guadalajara,ESP:Guadalajara,1.0
+Spain,provinces 1787,Jaen,ESP:Jaén,1.0
+Spain,provinces 1787,Leon,ESP:León,1.0
+Spain,provinces 1787,Madrid and Toledo,ESP:Madrid,1.0
+Spain,provinces 1787,Madrid and Toledo,ESP:Toledo,1.0
+Spain,provinces 1787,Murcia,ESP:Murcia,1.0
+Spain,provinces 1787,Murcia,ESP:Albacete,0.5
+Spain,provinces 1787,Palencia,ESP:Palencia,1.0
+Spain,provinces 1787,Salamanca,ESP:Salamanca,1.0
+Spain,provinces 1787,Segovia,ESP:Segovia,1.0
+Spain,provinces 1787,Soria,ESP:Soria,1.0
+Spain,provinces 1787,Soria,ESP:La Rioja,0.5
+Spain,provinces 1787,Valladolid,ESP:Valladolid,1.0
+Spain,provinces 1787,Asturias,ESP:Asturias,1.0
+Spain,provinces 1787,Navarre,ESP:Navarra,1.0
+Spain,provinces 1787,Biscay,ESP:Bizkaia,1.0
+Spain,provinces 1787,Gipuzkoa,ESP:Gipuzkoa,1.0
+Spain,provinces 1787,Alava,ESP:Álava,1.0
+Spain,provinces 1787,Aragon,ESP:Huesca,1.0
+Spain,provinces 1787,Aragon,ESP:Zaragoza,1.0
+Spain,provinces 1787,Aragon,ESP:Teruel,1.0
+Spain,provinces 1787,Valencia,ESP:Valencia,1.0
+Spain,provinces 1787,Valencia,ESP:Castellón,1.0
+Spain,provinces 1787,Valencia,ESP:Alicante,1.0
+Spain,provinces 1787,Catalonia,ESP:Barcelona,1.0
+Spain,provinces 1787,Catalonia,ESP:Gerona,1.0
+Spain,provinces 1787,Catalonia,ESP:Lérida,1.0
+Spain,provinces 1787,Catalonia,ESP:Tarragona,1.0
+Italy,provinces of Naples 1595,Principato Citra,ITA:Salerno,1.0
+Italy,provinces of Naples 1595,Principato Ultra,ITA:Avellino,1.0
+Italy,provinces of Naples 1595,Principato Ultra,ITA:Benevento,1.0
+Italy,provinces of Naples 1595,Basilicata,ITA:Potenza,1.0
+Italy,provinces of Naples 1595,Basilicata,ITA:Matera,1.0
+Italy,provinces of Naples 1595,Calabria Citra,ITA:Cosenza,1.0
+Italy,provinces of Naples 1595,Calabria Ultra,ITA:Crotone,1.0
+Italy,provinces of Naples 1595,Calabria Ultra,ITA:Catanzaro,1.0
+Italy,provinces of Naples 1595,Calabria Ultra,ITA:Vibo Valentia,1.0
+Italy,provinces of Naples 1595,Calabria Ultra,ITA:Reggio Calabria,1.0
+Italy,provinces of Naples 1595,Terra d'Otranto,ITA:Lecce,1.0
+Italy,provinces of Naples 1595,Terra d'Otranto,ITA:Brindisi,1.0
+Italy,provinces of Naples 1595,Terra d'Otranto,ITA:Taranto,1.0
+Italy,provinces of Naples 1595,Terra di Bari,ITA:Bari,1.0
+Italy,provinces of Naples 1595,Terra di Bari,ITA:Barletta-Andria-Trani,1.0
+Italy,provinces of Naples 1595,Capitanata,ITA:Foggia,1.0
+Italy,provinces of Naples 1595,Abruzzo Citra,ITA:Chieti,1.0
+Italy,provinces of Naples 1595,Abruzzo Citra,ITA:Pescara,0.4
+Italy,provinces of Naples 1595,Abruzzo Ultra,ITA:L'Aquila,1.0
+Italy,provinces of Naples 1595,Abruzzo Ultra,ITA:Teramo,1.0
+Italy,provinces of Naples 1595,Abruzzo Ultra,ITA:Pescara,0.6
+Italy,provinces of Naples 1595,Molise,ITA:Campobasso,1.0
+Italy,provinces of Naples 1595,Molise,ITA:Isernia,1.0
+Portugal,hearths 1700,Entre Douro e Minho,PRT:Viana do Castelo,1.0
+Portugal,hearths 1700,Entre Douro e Minho,PRT:Braga,1.0
+Portugal,hearths 1700,Entre Douro e Minho,PRT:Porto,1.0
+Portugal,hearths 1700,Tras-os-Montes,PRT:Vila Real,1.0
+Portugal,hearths 1700,Tras-os-Montes,PRT:Bragança,1.0
+Portugal,hearths 1700,Beira,PRT:Aveiro,1.0
+Portugal,hearths 1700,Beira,PRT:Viseu,1.0
+Portugal,hearths 1700,Beira,PRT:Guarda,1.0
+Portugal,hearths 1700,Beira,PRT:Coimbra,0.8
+Portugal,hearths 1700,Beira,PRT:Castelo Branco,1.0
+Portugal,hearths 1700,Estremadura,PRT:Leiria,1.0
+Portugal,hearths 1700,Estremadura,PRT:Lisboa,1.0
+Portugal,hearths 1700,Estremadura,PRT:Santarém,1.0
+Portugal,hearths 1700,Estremadura,PRT:Setúbal,1.0
+Portugal,hearths 1700,Estremadura,PRT:Coimbra,0.2
+Portugal,hearths 1700,Alentejo,PRT:Portalegre,1.0
+Portugal,hearths 1700,Alentejo,PRT:Évora,1.0
+Portugal,hearths 1700,Alentejo,PRT:Beja,1.0
+Portugal,hearths 1700,Algarve,PRT:Faro,1.0
+Romania,Moldavia 1772,"Botosani, Dorohoi and Harlau",ROU:Botosani,1.0
+Romania,Moldavia 1772,"Botosani, Dorohoi and Harlau",ROU:Iasi,0.15
+Romania,Moldavia 1772,Iasi and Carligatura,ROU:Iasi,0.85
+Romania,Moldavia 1772,Neamt and Roman,ROU:Neamt,1.0
+Romania,Moldavia 1772,Suceava,ROU:Suceava,1.0
+Romania,Moldavia 1772,Bacau,ROU:Bacau,1.0
+Romania,Moldavia 1772,Putna and Vrancea,ROU:Vrancea,1.0
+Romania,Moldavia 1772,Covurlui and Tecuci,ROU:Galati,1.0
+Romania,Moldavia 1772,"Falciu, Vaslui and Tutova",ROU:Vaslui,1.0
+Belgium and Luxembourg,departments 1802,Lys,BEL:West Flanders,1.0
+Belgium and Luxembourg,departments 1802,Escaut,BEL:East Flanders,1.0
+Belgium and Luxembourg,departments 1802,Deux-Nèthes,BEL:Antwerp,1.0
+Belgium and Luxembourg,departments 1802,Dyle,BEL:Flemish Brabant,1.0
+Belgium and Luxembourg,departments 1802,Dyle,BEL:Walloon Brabant,1.0
+Belgium and Luxembourg,departments 1802,Jemmapes,BEL:Hainaut,1.0
+Belgium and Luxembourg,departments 1802,Sambre-et-Meuse,BEL:Namur,1.0
+Belgium and Luxembourg,departments 1802,Sambre-et-Meuse,BEL:Luxembourg,0.3
+Belgium and Luxembourg,departments 1802,Ourthe,BEL:Liege,1.0
+Belgium and Luxembourg,departments 1802,Forêts,LUX:Diekirch,1.0
+Belgium and Luxembourg,departments 1802,Forêts,LUX:Grevenmacher,1.0
+Belgium and Luxembourg,departments 1802,Forêts,LUX:Luxembourg,1.0
+Belgium and Luxembourg,departments 1802,Forêts,BEL:Luxembourg,0.7
+Belgium and Luxembourg,map of 1470,Antwerp,BEL:Antwerp,1.0
+Belgium and Luxembourg,map of 1470,East Flanders,BEL:East Flanders,1.0
+Belgium and Luxembourg,map of 1470,Flemish Brabant,BEL:Flemish Brabant,1.0
+Belgium and Luxembourg,map of 1470,Hainaut,BEL:Hainaut,1.0
+Belgium and Luxembourg,map of 1470,Liege,BEL:Liege,1.0
+Belgium and Luxembourg,map of 1470,Limburg,BEL:Limburg,1.0
+Belgium and Luxembourg,map of 1470,Luxembourg (province of Belgium),BEL:Luxembourg,1.0
+Belgium and Luxembourg,map of 1470,Namur,BEL:Namur,1.0
+Belgium and Luxembourg,map of 1470,Walloon Brabant,BEL:Walloon Brabant,1.0
+Belgium and Luxembourg,map of 1470,West Flanders,BEL:West Flanders,1.0
+Belgium and Luxembourg,map of 1470,Diekirch,LUX:Diekirch,1.0
+Belgium and Luxembourg,map of 1470,Grevenmacher,LUX:Grevenmacher,1.0
+Belgium and Luxembourg,map of 1470,Luxembourg (district),LUX:Luxembourg,1.0
+England and Wales,Domesday 1086,Kent,ENG:Kent,1.0
+England and Wales,Domesday 1086,Sussex,ENG:Sussex,1.0
+England and Wales,Domesday 1086,Surrey,ENG:Surrey,1.0
+England and Wales,Domesday 1086,Hampshire,ENG:Hampshire,1.0
+England and Wales,Domesday 1086,Berkshire,ENG:Berkshire,1.0
+England and Wales,Domesday 1086,Wiltshire,ENG:Wiltshire,1.0
+England and Wales,Domesday 1086,Dorset,ENG:Dorset,1.0
+England and Wales,Domesday 1086,Somerset,ENG:Somerset,1.0
+England and Wales,Domesday 1086,Devon,ENG:Devon,1.0
+England and Wales,Domesday 1086,Cornwall,ENG:Cornwall,1.0
+England and Wales,Domesday 1086,Middlesex,ENG:Middlesex,1.0
+England and Wales,Domesday 1086,Hertfordshire,ENG:Hertfordshire,1.0
+England and Wales,Domesday 1086,Buckinghamshire,ENG:Buckinghamshire,1.0
+England and Wales,Domesday 1086,Oxfordshire,ENG:Oxfordshire,1.0
+England and Wales,Domesday 1086,Gloucestershire,ENG:Gloucestershire,1.0
+England and Wales,Domesday 1086,Worcestershire,ENG:Worcestershire,1.0
+England and Wales,Domesday 1086,Herefordshire,ENG:Herefordshire,1.0
+England and Wales,Domesday 1086,Cambridgeshire,ENG:Cambridgeshire,1.0
+England and Wales,Domesday 1086,Huntingdonshire,ENG:Huntingdonshire,1.0
+England and Wales,Domesday 1086,Bedfordshire,ENG:Bedfordshire,1.0
+England and Wales,Domesday 1086,Northamptonshire,ENG:Northamptonshire,1.0
+England and Wales,Domesday 1086,Leicestershire,ENG:Leicestershire,1.0
+England and Wales,Domesday 1086,Warwickshire,ENG:Warwickshire,1.0
+England and Wales,Domesday 1086,Staffordshire,ENG:Staffordshire,1.0
+England and Wales,Domesday 1086,Shropshire,ENG:Shropshire,1.0
+England and Wales,Domesday 1086,Cheshire,ENG:Cheshire,1.0
+England and Wales,Domesday 1086,Derbyshire,ENG:Derbyshire,1.0
+England and Wales,Domesday 1086,Nottinghamshire,ENG:Nottinghamshire,1.0
+England and Wales,Domesday 1086,Rutland,ENG:Rutland,1.0
+England and Wales,Domesday 1086,Yorkshire,ENG:Yorkshire,1.0
+England and Wales,Domesday 1086,Lincolnshire,ENG:Lincolnshire,1.0
+England and Wales,Domesday 1086,Essex,ENG:Essex,1.0
+England and Wales,Domesday 1086,Norfolk,ENG:Norfolk,1.0
+England and Wales,Domesday 1086,Suffolk,ENG:Suffolk,1.0
+England and Wales,poll tax 1377,Bedfordshire,ENG:Bedfordshire,1.0
+England and Wales,poll tax 1377,Berkshire,ENG:Berkshire,1.0
+England and Wales,poll tax 1377,Buckinghamshire,ENG:Buckinghamshire,1.0
+England and Wales,poll tax 1377,Cambridgeshire,ENG:Cambridgeshire,1.0
+England and Wales,poll tax 1377,Cornwall,ENG:Cornwall,1.0
+England and Wales,poll tax 1377,Cumberland,ENG:Cumberland,1.0
+England and Wales,poll tax 1377,Derbyshire,ENG:Derbyshire,1.0
+England and Wales,poll tax 1377,Devon,ENG:Devon,1.0
+England and Wales,poll tax 1377,Dorset,ENG:Dorset,1.0
+England and Wales,poll tax 1377,Essex,ENG:Essex,1.0
+England and Wales,poll tax 1377,Gloucestershire,ENG:Gloucestershire,1.0
+England and Wales,poll tax 1377,Herefordshire,ENG:Herefordshire,1.0
+England and Wales,poll tax 1377,Hertfordshire,ENG:Hertfordshire,1.0
+England and Wales,poll tax 1377,Huntingdonshire,ENG:Huntingdonshire,1.0
+England and Wales,poll tax 1377,Kent,ENG:Kent,1.0
+England and Wales,poll tax 1377,Lancashire,ENG:Lancashire,1.0
+England and Wales,poll tax 1377,Leicestershire,ENG:Leicestershire,1.0
+England and Wales,poll tax 1377,Lincolnshire,ENG:Lincolnshire,1.0
+England and Wales,poll tax 1377,Middlesex,ENG:Middlesex,1.0
+England and Wales,poll tax 1377,Norfolk,ENG:Norfolk,1.0
+England and Wales,poll tax 1377,Northamptonshire,ENG:Northamptonshire,1.0
+England and Wales,poll tax 1377,Northumberland,ENG:Northumberland,1.0
+England and Wales,poll tax 1377,Nottinghamshire,ENG:Nottinghamshire,1.0
+England and Wales,poll tax 1377,Oxfordshire,ENG:Oxfordshire,1.0
+England and Wales,poll tax 1377,Rutland,ENG:Rutland,1.0
+England and Wales,poll tax 1377,Shropshire,ENG:Shropshire,1.0
+England and Wales,poll tax 1377,Somerset,ENG:Somerset,1.0
+England and Wales,poll tax 1377,Staffordshire,ENG:Staffordshire,1.0
+England and Wales,poll tax 1377,Suffolk,ENG:Suffolk,1.0
+England and Wales,poll tax 1377,Surrey,ENG:Surrey,1.0
+England and Wales,poll tax 1377,Sussex,ENG:Sussex,1.0
+England and Wales,poll tax 1377,Hampshire,ENG:Hampshire,1.0
+England and Wales,poll tax 1377,Warwickshire,ENG:Warwickshire,1.0
+England and Wales,poll tax 1377,Westmorland,ENG:Westmorland,1.0
+England and Wales,poll tax 1377,Worcestershire,ENG:Worcestershire,1.0
+England and Wales,poll tax 1377,Wiltshire,ENG:Wiltshire,1.0
+England and Wales,poll tax 1377,Yorkshire,ENG:Yorkshire,1.0
+England and Wales,Rickman,Bedfordshire,ENG:Bedfordshire,1.0
+England and Wales,Rickman,Berkshire,ENG:Berkshire,1.0
+England and Wales,Rickman,Buckinghamshire,ENG:Buckinghamshire,1.0
+England and Wales,Rickman,Cambridgeshire,ENG:Cambridgeshire,1.0
+England and Wales,Rickman,Cheshire,ENG:Cheshire,1.0
+England and Wales,Rickman,Cornwall,ENG:Cornwall,1.0
+England and Wales,Rickman,Cumberland,ENG:Cumberland,1.0
+England and Wales,Rickman,Derbyshire,ENG:Derbyshire,1.0
+England and Wales,Rickman,Devon,ENG:Devon,1.0
+England and Wales,Rickman,Dorset,ENG:Dorset,1.0
+England and Wales,Rickman,Durham,ENG:Durham,1.0
+England and Wales,Rickman,Essex,ENG:Essex,1.0
+England and Wales,Rickman,Gloucestershire,ENG:Gloucestershire,1.0
+England and Wales,Rickman,Hampshire,ENG:Hampshire,1.0
+England and Wales,Rickman,Herefordshire,ENG:Herefordshire,1.0
+England and Wales,Rickman,Hertfordshire,ENG:Hertfordshire,1.0
+England and Wales,Rickman,Huntingdonshire,ENG:Huntingdonshire,1.0
+England and Wales,Rickman,Kent,ENG:Kent,1.0
+England and Wales,Rickman,Lancashire,ENG:Lancashire,1.0
+England and Wales,Rickman,Leicestershire,ENG:Leicestershire,1.0
+England and Wales,Rickman,Lincolnshire,ENG:Lincolnshire,1.0
+England and Wales,Rickman,Middlesex,ENG:Middlesex,1.0
+England and Wales,Rickman,Norfolk,ENG:Norfolk,1.0
+England and Wales,Rickman,Northamptonshire,ENG:Northamptonshire,1.0
+England and Wales,Rickman,Northumberland,ENG:Northumberland,1.0
+England and Wales,Rickman,Nottinghamshire,ENG:Nottinghamshire,1.0
+England and Wales,Rickman,Oxfordshire,ENG:Oxfordshire,1.0
+England and Wales,Rickman,Rutland,ENG:Rutland,1.0
+England and Wales,Rickman,Shropshire,ENG:Shropshire,1.0
+England and Wales,Rickman,Somerset,ENG:Somerset,1.0
+England and Wales,Rickman,Staffordshire,ENG:Staffordshire,1.0
+England and Wales,Rickman,Suffolk,ENG:Suffolk,1.0
+England and Wales,Rickman,Surrey,ENG:Surrey,1.0
+England and Wales,Rickman,Sussex,ENG:Sussex,1.0
+England and Wales,Rickman,Warwickshire,ENG:Warwickshire,1.0
+England and Wales,Rickman,Westmorland,ENG:Westmorland,1.0
+England and Wales,Rickman,Wiltshire,ENG:Wiltshire,1.0
+England and Wales,Rickman,Worcestershire,ENG:Worcestershire,1.0
+England and Wales,Rickman,Yorkshire,ENG:Yorkshire,1.0
+England and Wales,Rickman,Wales,WAL:Anglesey,1.0
+England and Wales,Rickman,Wales,WAL:Blaenau Gwent,1.0
+England and Wales,Rickman,Wales,WAL:Bridgend,1.0
+England and Wales,Rickman,Wales,WAL:Caerphilly,1.0
+England and Wales,Rickman,Wales,WAL:Cardiff,1.0
+England and Wales,Rickman,Wales,WAL:Carmarthenshire,1.0
+England and Wales,Rickman,Wales,WAL:Ceredigion,1.0
+England and Wales,Rickman,Wales,WAL:Conwy,1.0
+England and Wales,Rickman,Wales,WAL:Denbighshire,1.0
+England and Wales,Rickman,Wales,WAL:Flintshire,1.0
+England and Wales,Rickman,Wales,WAL:Gwynedd,1.0
+England and Wales,Rickman,Wales,WAL:Merthyr Tydfil,1.0
+England and Wales,Rickman,Wales,WAL:Monmouthshire,1.0
+England and Wales,Rickman,Wales,WAL:Neath Port Talbot,1.0
+England and Wales,Rickman,Wales,WAL:Newport,1.0
+England and Wales,Rickman,Wales,WAL:Pembrokeshire,1.0
+England and Wales,Rickman,Wales,WAL:Powys,1.0
+England and Wales,Rickman,Wales,"WAL:Rhondda, Cynon, Taff",1.0
+England and Wales,Rickman,Wales,WAL:Swansea,1.0
+England and Wales,Rickman,Wales,WAL:Torfaen,1.0
+England and Wales,Rickman,Wales,WAL:Vale of Glamorgan,1.0
+England and Wales,Rickman,Wales,WAL:Wrexham,1.0
+England and Wales,Rickman,Anglesey,WAL:Anglesey,1.0
+England and Wales,Rickman,Powys,WAL:Powys,1.0
+England and Wales,Rickman,Ceredigion,WAL:Ceredigion,1.0
+England and Wales,Rickman,Carmarthenshire,WAL:Carmarthenshire,1.0
+England and Wales,Rickman,Gwynedd,WAL:Gwynedd,1.0
+England and Wales,Rickman,Conwy,WAL:Conwy,1.0
+England and Wales,Rickman,Denbighshire,WAL:Denbighshire,1.0
+England and Wales,Rickman,Wrexham,WAL:Wrexham,1.0
+England and Wales,Rickman,Flintshire,WAL:Flintshire,1.0
+England and Wales,Rickman,Swansea,WAL:Swansea,1.0
+England and Wales,Rickman,Neath Port Talbot,WAL:Neath Port Talbot,1.0
+England and Wales,Rickman,Bridgend,WAL:Bridgend,1.0
+England and Wales,Rickman,Vale of Glamorgan,WAL:Vale of Glamorgan,1.0
+England and Wales,Rickman,Cardiff,WAL:Cardiff,1.0
+England and Wales,Rickman,"Rhondda, Cynon, Taff","WAL:Rhondda, Cynon, Taff",1.0
+England and Wales,Rickman,Merthyr Tydfil,WAL:Merthyr Tydfil,1.0
+England and Wales,Rickman,Caerphilly,WAL:Caerphilly,1.0
+England and Wales,Rickman,Pembrokeshire,WAL:Pembrokeshire,1.0
+England and Wales,Rickman,Monmouthshire,WAL:Monmouthshire,1.0
+England and Wales,Rickman,Newport,WAL:Newport,1.0
+England and Wales,Rickman,Torfaen,WAL:Torfaen,1.0
+England and Wales,Rickman,Blaenau Gwent,WAL:Blaenau Gwent,1.0
+Netherlands,census,Groningen,NLD:Groningen,1.0
+Netherlands,census,Friesland,NLD:Friesland,1.0
+Netherlands,census,Drenthe,NLD:Drenthe,1.0
+Netherlands,census,Overijssel,NLD:Overijssel,1.0
+Netherlands,census,Overijssel,NLD:Flevoland,1.0
+Netherlands,census,Gelderland,NLD:Gelderland,1.0
+Netherlands,census,Utrecht,NLD:Utrecht,1.0
+Netherlands,census,Noord-Holland,NLD:Noord-Holland,1.0
+Netherlands,census,Zuid-Holland,NLD:Zuid-Holland,1.0
+Netherlands,census,Zeeland,NLD:Zeeland,1.0
+Netherlands,census,Noord-Brabant,NLD:Noord-Brabant,1.0
+Netherlands,census,Limburg,NLD:Limburg,1.0
+Netherlands,map of 1470,Drenthe,NLD:Drenthe,1.0
+Netherlands,map of 1470,Friesland,NLD:Friesland,1.0
+Netherlands,map of 1470,Gelderland,NLD:Gelderland,1.0
+Netherlands,map of 1470,Groningen,NLD:Groningen,1.0
+Netherlands,map of 1470,Limburg,NLD:Limburg,1.0
+Netherlands,map of 1470,Noord-Brabant,NLD:Noord-Brabant,1.0
+Netherlands,map of 1470,Noord-Holland,NLD:Noord-Holland,1.0
+Netherlands,map of 1470,Utrecht,NLD:Utrecht,1.0
+Netherlands,map of 1470,Zeeland,NLD:Zeeland,1.0
+Netherlands,map of 1470,Zuid-Holland,NLD:Zuid-Holland,1.0
+Netherlands,map of 1470,Overijssel,NLD:Overijssel,1.0
+Netherlands,map of 1470,Overijssel,NLD:Flevoland,1.0
+Sweden,census,Stockholm,SWE:Stockholm,1.0
+Sweden,census,Uppsala,SWE:Uppsala,1.0
+Sweden,census,Södermanland,SWE:Södermanland,1.0
+Sweden,census,Östergötland,SWE:Östergötland,1.0
+Sweden,census,Jönköping,SWE:Jönköping,1.0
+Sweden,census,Kronoberg,SWE:Kronoberg,1.0
+Sweden,census,Kalmar,SWE:Kalmar,1.0
+Sweden,census,Gotland,SWE:Gotland,1.0
+Sweden,census,Blekinge,SWE:Blekinge,1.0
+Sweden,census,Skåne,SWE:Skåne,1.0
+Sweden,census,Halland,SWE:Halland,1.0
+Sweden,census,Västra Götaland,SWE:Västra Götaland,1.0
+Sweden,census,"Värmland,Orebro",SWE:Värmland,1.0
+Sweden,census,"Värmland,Orebro",SWE:Örebro,1.0
+Sweden,census,Västmanland,SWE:Västmanland,1.0
+Sweden,census,Dalarna,SWE:Dalarna,1.0
+Sweden,census,"Gävleborg,Västernorrland,Jämtland",SWE:Gävleborg,1.0
+Sweden,census,"Gävleborg,Västernorrland,Jämtland",SWE:Västernorrland,1.0
+Sweden,census,"Gävleborg,Västernorrland,Jämtland",SWE:Jämtland,1.0
+Sweden,census,"Norrbotten,Västerbotten",SWE:Norrbotten,1.0
+Sweden,census,"Norrbotten,Västerbotten",SWE:Västerbotten,1.0
+Denmark,census of 1801,Hovedstaden,DNK:Hovedstaden,1.0
+Denmark,census of 1801,Sjælland,DNK:Sjælland,1.0
+Denmark,census of 1801,Midtjylland,DNK:Midtjylland,1.0
+Denmark,census of 1801,Nordjylland,DNK:Nordjylland,1.0
+Denmark,census of 1801,Fyn and southern Jutland without Slesvig,DNK:Syddanmark,0.75
+Denmark,country people by part,Jutland,DNK:Midtjylland,1.0
+Denmark,country people by part,Jutland,DNK:Nordjylland,1.0
+Denmark,country people by part,Jutland,DNK:Syddanmark,0.3
+Denmark,country people by part,Funen,DNK:Syddanmark,0.45
+Denmark,country people by part,Zealand and Lolland-Falster,DNK:Sjælland,1.0
+Denmark,country people by part,Zealand and Lolland-Falster,DNK:Hovedstaden,0.45
+Ireland,houses,Carlow,IRL:Carlow,1.0
+Ireland,houses,Cavan,IRL:Cavan,1.0
+Ireland,houses,Clare,IRL:Clare,1.0
+Ireland,houses,Cork,IRL:Cork,1.0
+Ireland,houses,Donegal,IRL:Donegal,1.0
+Ireland,houses,Dublin,IRL:Dublin,1.0
+Ireland,houses,Dublin,IRL:Fingal,1.0
+Ireland,houses,Dublin,IRL:South Dublin,1.0
+Ireland,houses,Dublin,IRL:Dún Laoghaire–Rathdown,1.0
+Ireland,houses,Galway,IRL:Galway,1.0
+Ireland,houses,Kerry,IRL:Kerry,1.0
+Ireland,houses,Kildare,IRL:Kildare,1.0
+Ireland,houses,Kilkenny,IRL:Kilkenny,1.0
+Ireland,houses,Laois,IRL:Laois,1.0
+Ireland,houses,Leitrim,IRL:Leitrim,1.0
+Ireland,houses,Limerick,IRL:Limerick,1.0
+Ireland,houses,Longford,IRL:Longford,1.0
+Ireland,houses,Louth,IRL:Louth,1.0
+Ireland,houses,Mayo,IRL:Mayo,1.0
+Ireland,houses,Meath,IRL:Meath,1.0
+Ireland,houses,Monaghan,IRL:Monaghan,1.0
+Ireland,houses,Offaly,IRL:Offaly,1.0
+Ireland,houses,Roscommon,IRL:Roscommon,1.0
+Ireland,houses,Sligo,IRL:Sligo,1.0
+Ireland,houses,Tipperary,IRL:North Tipperary,1.0
+Ireland,houses,Tipperary,IRL:South Tipperary,1.0
+Ireland,houses,"Ulster, north-east","IRL:Ulster, north-east",1.0
+Ireland,houses,Waterford,IRL:Waterford,1.0
+Ireland,houses,Westmeath,IRL:Westmeath,1.0
+Ireland,houses,Wexford,IRL:Wexford,1.0
+Ireland,houses,Wicklow,IRL:Wicklow,1.0
+Italy,provinces 1800,"Turin with Ivrea, Susa and Pinerolo",ITA:Torino,1.0
+Italy,provinces 1800,"Cuneo with Saluzzo, Mondovì and Alba",ITA:Cuneo,1.0
+Italy,provinces 1800,Asti,ITA:Asti,1.0
+Italy,provinces 1800,"Alessandria with Acqui, Tortona, Casale and Novi",ITA:Alessandria,1.0
+Italy,provinces 1800,"Voghera, Mortara and Vigevano",ITA:Pavia,0.55
+Italy,provinces 1800,Biella,ITA:Biella,1.0
+Italy,provinces 1800,Vercelli and Varallo,ITA:Vercelli,1.0
+Italy,provinces 1800,Novara,ITA:Novara,0.8
+Italy,provinces 1800,Pallanza and Ossola,ITA:Verbano-Cusio-Ossola,1.0
+Italy,provinces 1800,Pallanza and Ossola,ITA:Novara,0.2
+Italy,provinces 1800,Aosta,ITA:Aosta,1.0
+Italy,provinces 1800,Western Liguria with Oneglia,ITA:Savona,1.0
+Italy,provinces 1800,Western Liguria with Oneglia,ITA:Imperia,1.0
+Italy,provinces 1800,Genoa and Chiavari,ITA:Genova,1.0
+Italy,provinces 1800,Sarzana,ITA:La Spezia,1.0
+Italy,provinces 1800,Milan,ITA:Milano,1.0
+Italy,provinces 1800,Milan,ITA:Monza e Brianza,1.0
+Italy,provinces 1800,Milan,ITA:Varese,0.3
+Italy,provinces 1800,Pavia,ITA:Pavia,0.45
+Italy,provinces 1800,Lodi and Crema,ITA:Lodi,1.0
+Italy,provinces 1800,Lodi and Crema,ITA:Cremona,0.2
+Italy,provinces 1800,Cremona,ITA:Cremona,0.8
+Italy,provinces 1800,Como,ITA:Como,1.0
+Italy,provinces 1800,Como,ITA:Lecco,1.0
+Italy,provinces 1800,Como,ITA:Varese,0.7
+Italy,provinces 1800,Sondrio,ITA:Sondrio,1.0
+Italy,provinces 1800,Bergamo,ITA:Bergamo,1.0
+Italy,provinces 1800,Brescia,ITA:Brescia,1.0
+Italy,provinces 1800,Mantua,ITA:Mantova,1.0
+Italy,provinces 1800,Venice,ITA:Venezia,1.0
+Italy,provinces 1800,Padua,ITA:Padova,1.0
+Italy,provinces 1800,Polesine,ITA:Rovigo,1.0
+Italy,provinces 1800,Verona,ITA:Verona,1.0
+Italy,provinces 1800,Vicenza,ITA:Vicenza,1.0
+Italy,provinces 1800,Treviso,ITA:Treviso,1.0
+Italy,provinces 1800,Belluno,ITA:Belluno,1.0
+Italy,provinces 1800,Udine,ITA:Udine,1.0
+Italy,provinces 1800,Udine,ITA:Pordenone,1.0
+Italy,provinces 1800,Trent and Rovereto,ITA:Trento,1.0
+Italy,provinces 1800,Etsch and three quarters of the Pustertal,ITA:Bolzano,1.0
+Italy,provinces 1800,"Parma, Borgo San Donnino and Piacenza",ITA:Parma,1.0
+Italy,provinces 1800,"Parma, Borgo San Donnino and Piacenza",ITA:Piacenza,1.0
+Italy,provinces 1800,Modena,ITA:Modena,1.0
+Italy,provinces 1800,Reggio and Guastalla,ITA:Reggio Emilia,1.0
+Italy,provinces 1800,Massa,ITA:Massa-Carrara,0.35
+Italy,provinces 1800,"Florence with Arezzo, Pistoia and Lunigiana",ITA:Firenze,1.0
+Italy,provinces 1800,"Florence with Arezzo, Pistoia and Lunigiana",ITA:Prato,1.0
+Italy,provinces 1800,"Florence with Arezzo, Pistoia and Lunigiana",ITA:Pistoia,1.0
+Italy,provinces 1800,"Florence with Arezzo, Pistoia and Lunigiana",ITA:Arezzo,1.0
+Italy,provinces 1800,"Florence with Arezzo, Pistoia and Lunigiana",ITA:Massa-Carrara,0.5
+Italy,provinces 1800,Pisa with Livorno and Elba,ITA:Pisa,1.0
+Italy,provinces 1800,Pisa with Livorno and Elba,ITA:Livorno,1.0
+Italy,provinces 1800,Siena,ITA:Siena,1.0
+Italy,provinces 1800,Grosseto,ITA:Grosseto,1.0
+Italy,provinces 1800,Lucca and Garfagnana,ITA:Lucca,1.0
+Italy,provinces 1800,Bologna,ITA:Bologna,1.0
+Italy,provinces 1800,Ferrara,ITA:Ferrara,1.0
+Italy,provinces 1800,Ferrara,ITA:Ravenna,0.15
+Italy,provinces 1800,Ravenna,ITA:Ravenna,0.85
+Italy,provinces 1800,Forlì,ITA:Forlì-Cesena,1.0
+Italy,provinces 1800,Forlì,ITA:Rimini,1.0
+Italy,provinces 1800,Urbino and Pesaro,ITA:Pesaro e Urbino,1.0
+Italy,provinces 1800,Urbino and Pesaro,ITA:Ancona,0.1
+Italy,provinces 1800,Urbino and Pesaro,ITA:Perugia,0.05
+Italy,provinces 1800,Ancona,ITA:Ancona,0.9
+Italy,provinces 1800,Macerata and Camerino,ITA:Macerata,1.0
+Italy,provinces 1800,Fermo,ITA:Fermo,1.0
+Italy,provinces 1800,Ascoli,ITA:Ascoli Piceno,1.0
+Italy,provinces 1800,Perugia and Spoleto,ITA:Perugia,0.95
+Italy,provinces 1800,Perugia and Spoleto,ITA:Terni,1.0
+Italy,provinces 1800,Rieti,ITA:Rieti,0.6
+Italy,provinces 1800,Viterbo,ITA:Viterbo,1.0
+Italy,provinces 1800,"Rome with Tivoli, Subiaco and Civitavecchia",ITA:Roma,1.0
+Italy,provinces 1800,Frosinone,ITA:Frosinone,0.6
+Italy,provinces 1800,Frosinone,ITA:Latina,0.65
+Italy,provinces 1800,Naples,ITA:Napoli,0.85
+Italy,provinces 1800,Terra di Lavoro,ITA:Caserta,1.0
+Italy,provinces 1800,Terra di Lavoro,ITA:Napoli,0.15
+Italy,provinces 1800,Terra di Lavoro,ITA:Latina,0.35
+Italy,provinces 1800,Terra di Lavoro,ITA:Frosinone,0.4
+Italy,provinces 1800,Principato Citra,ITA:Salerno,1.0
+Italy,provinces 1800,Principato Ultra and Benevento,ITA:Avellino,1.0
+Italy,provinces 1800,Principato Ultra and Benevento,ITA:Benevento,0.7
+Italy,provinces 1800,Molise,ITA:Campobasso,1.0
+Italy,provinces 1800,Molise,ITA:Isernia,1.0
+Italy,provinces 1800,Molise,ITA:Benevento,0.2
+Italy,provinces 1800,L'Aquila,ITA:L'Aquila,1.0
+Italy,provinces 1800,L'Aquila,ITA:Rieti,0.4
+Italy,provinces 1800,Teramo,ITA:Teramo,1.0
+Italy,provinces 1800,Teramo,ITA:Pescara,0.6
+Italy,provinces 1800,Chieti,ITA:Chieti,1.0
+Italy,provinces 1800,Chieti,ITA:Pescara,0.4
+Italy,provinces 1800,Capitanata,ITA:Foggia,1.0
+Italy,provinces 1800,Capitanata,ITA:Benevento,0.1
+Italy,provinces 1800,Terra di Bari,ITA:Bari,1.0
+Italy,provinces 1800,Terra di Bari,ITA:Barletta-Andria-Trani,1.0
+Italy,provinces 1800,Terra d'Otranto,ITA:Lecce,1.0
+Italy,provinces 1800,Terra d'Otranto,ITA:Brindisi,1.0
+Italy,provinces 1800,Terra d'Otranto,ITA:Taranto,1.0
+Italy,provinces 1800,Basilicata,ITA:Potenza,1.0
+Italy,provinces 1800,Basilicata,ITA:Matera,1.0
+Italy,provinces 1800,Calabria Citra,ITA:Cosenza,1.0
+Italy,provinces 1800,Catanzaro,ITA:Catanzaro,1.0
+Italy,provinces 1800,Catanzaro,ITA:Crotone,1.0
+Italy,provinces 1800,Catanzaro,ITA:Vibo Valentia,1.0
+Italy,provinces 1800,Reggio Calabria,ITA:Reggio Calabria,1.0
+Italy,provinces 1800,Palermo,ITA:Palermo,1.0
+Italy,provinces 1800,Messina,ITA:Messina,1.0
+Italy,provinces 1800,Catania,ITA:Catania,1.0
+Italy,provinces 1800,Catania,ITA:Enna,0.3
+Italy,provinces 1800,Siracusa,ITA:Siracusa,1.0
+Italy,provinces 1800,Siracusa,ITA:Ragusa,1.0
+Italy,provinces 1800,Caltanissetta,ITA:Caltanissetta,1.0
+Italy,provinces 1800,Caltanissetta,ITA:Enna,0.7
+Italy,provinces 1800,Girgenti,ITA:Agrigento,1.0
+Italy,provinces 1800,Trapani,ITA:Trapani,1.0
+Italy,provinces 1800,Cagliari,ITA:Cagliari,1.0
+Italy,provinces 1800,Cagliari,ITA:Carbonia-Iglesias,1.0
+Italy,provinces 1800,Cagliari,ITA:Medio Campidano,1.0
+Italy,provinces 1800,Cagliari,ITA:Ogliastra,1.0
+Italy,provinces 1800,Cagliari,ITA:Oristrano,1.0
+Italy,provinces 1800,Cagliari,ITA:Nuoro,0.5
+Italy,provinces 1800,Sassari,ITA:Sassari,1.0
+Italy,provinces 1800,Sassari,ITA:Olbia-Tempio,1.0
+Italy,provinces 1800,Sassari,ITA:Nuoro,0.5
+Austria,lands 1816,Niederösterreich,AUT:Niederösterreich,1.0
+Austria,lands 1816,Oberösterreich,AUT:Oberösterreich,1.0
+Austria,lands 1816,Salzburg,AUT:Salzburg,1.0
+Austria,lands 1816,Steiermark,AUT:Steiermark,1.0
+Austria,lands 1816,Kärnten,AUT:Kärnten,1.0
+Austria,lands 1816,Tirol,AUT:Tirol,1.0
+Austria,lands 1816,Vorarlberg,AUT:Vorarlberg,1.0
+Austria,Lower Austria,Niederösterreich,AUT:Niederösterreich,1.0
+Austria,Lower Austria,rest,AUT:Burgenland,1.0
+Austria,Lower Austria,rest,AUT:Kärnten,1.0
+Austria,Lower Austria,rest,AUT:Oberösterreich,1.0
+Austria,Lower Austria,rest,AUT:Salzburg,1.0
+Austria,Lower Austria,rest,AUT:Steiermark,1.0
+Austria,Lower Austria,rest,AUT:Tirol,1.0
+Austria,Lower Austria,rest,AUT:Vorarlberg,1.0
+Switzerland,cantons 1822,Zürich,CHE:Zürich,1.0
+Switzerland,cantons 1822,Bern with Jura,CHE:Bern,1.0
+Switzerland,cantons 1822,Bern with Jura,CHE:Jura,1.0
+Switzerland,cantons 1822,Luzern,CHE:Luzern,1.0
+Switzerland,cantons 1822,Uri,CHE:Uri,1.0
+Switzerland,cantons 1822,Schwyz,CHE:Schwyz,1.0
+Switzerland,cantons 1822,Unterwalden,CHE:Obwalden,1.0
+Switzerland,cantons 1822,Unterwalden,CHE:Nidwalden,1.0
+Switzerland,cantons 1822,Glarus,CHE:Glarus,1.0
+Switzerland,cantons 1822,Zug,CHE:Zug,1.0
+Switzerland,cantons 1822,Freiburg,CHE:Fribourg,1.0
+Switzerland,cantons 1822,Solothurn,CHE:Solothurn,1.0
+Switzerland,cantons 1822,Basel,CHE:Basel-Stadt,1.0
+Switzerland,cantons 1822,Basel,CHE:Basel-Landschaft,1.0
+Switzerland,cantons 1822,Schaffhausen,CHE:Schaffhausen,1.0
+Switzerland,cantons 1822,Appenzell,CHE:Appenzell Ausserrhoden,1.0
+Switzerland,cantons 1822,Appenzell,CHE:Appenzell Innerrhoden,1.0
+Switzerland,cantons 1822,St. Gallen,CHE:St. Gallen,1.0
+Switzerland,cantons 1822,Graubünden,CHE:Graubünden,1.0
+Switzerland,cantons 1822,Aargau,CHE:Aargau,1.0
+Switzerland,cantons 1822,Thurgau,CHE:Thurgau,1.0
+Switzerland,cantons 1822,Ticino,CHE:Ticino,1.0
+Switzerland,cantons 1822,Vaud,CHE:Vaud,1.0
+Switzerland,cantons 1822,Valais,CHE:Valais,1.0
+Switzerland,cantons 1822,Neuchâtel,CHE:Neuchâtel,1.0
+Switzerland,cantons 1822,Geneva,CHE:Genève,1.0
+Germany,territories 1480,Baden-Württemberg,DEU:Baden-Württemberg,1.0
+Germany,territories 1480,Brandenburg,DEU:Brandenburg,1.0
+Germany,territories 1480,Mecklenburg-Vorpommern,DEU:Mecklenburg-Vorpommern,1.0
+Germany,territories 1480,Nordrhein-Westfalen,DEU:Nordrhein-Westfalen,1.0
+Germany,territories 1480,Schleswig-Holstein,DEU:Schleswig-Holstein,1.0
+Germany,territories 1560,Baden-Württemberg,DEU:Baden-Württemberg,1.0
+Germany,territories 1560,Bayern,DEU:Bayern,1.0
+Germany,territories 1560,Brandenburg,DEU:Brandenburg,1.0
+Germany,territories 1560,Schleswig-Holstein,DEU:Schleswig-Holstein,1.0
+Germany,territories 1620,Baden-Württemberg,DEU:Baden-Württemberg,1.0
+Germany,territories 1620,Bayern,DEU:Bayern,1.0
+Germany,territories 1620,Brandenburg,DEU:Brandenburg,1.0
+Germany,territories 1620,Hessen,DEU:Hessen,1.0
+Germany,territories 1620,Niedersachsen,DEU:Niedersachsen,1.0
+Germany,territories 1620,Nordrhein-Westfalen,DEU:Nordrhein-Westfalen,1.0
+Germany,territories 1620,Rheinland-Pfalz,DEU:Rheinland-Pfalz,1.0
+Germany,territories 1620,Saarland,DEU:Saarland,1.0
+Germany,territories 1620,Sachsen,DEU:Sachsen,1.0
+Germany,territories 1620,Sachsen-Anhalt,DEU:Sachsen-Anhalt,1.0
+Germany,territories 1620,Schleswig-Holstein,DEU:Schleswig-Holstein,1.0
+Germany,territories 1655,Baden-Württemberg,DEU:Baden-Württemberg,1.0
+Germany,territories 1655,Bayern,DEU:Bayern,1.0
+Germany,territories 1655,Brandenburg,DEU:Brandenburg,1.0
+Germany,territories 1655,Hessen,DEU:Hessen,1.0
+Germany,territories 1655,Niedersachsen,DEU:Niedersachsen,1.0
+Germany,territories 1655,Nordrhein-Westfalen,DEU:Nordrhein-Westfalen,1.0
+Germany,territories 1655,Rheinland-Pfalz,DEU:Rheinland-Pfalz,1.0
+Germany,territories 1655,Saarland,DEU:Saarland,1.0
+Germany,territories 1655,Sachsen,DEU:Sachsen,1.0
+Germany,territories 1655,Sachsen-Anhalt,DEU:Sachsen-Anhalt,1.0
+Germany,territories 1655,Schleswig-Holstein,DEU:Schleswig-Holstein,1.0
+Germany,territories 1700,Baden-Württemberg,DEU:Baden-Württemberg,1.0
+Germany,territories 1700,Bayern,DEU:Bayern,1.0
+Germany,territories 1700,Brandenburg,DEU:Brandenburg,1.0
+Germany,territories 1700,Mecklenburg-Vorpommern,DEU:Mecklenburg-Vorpommern,1.0
+Germany,territories 1700,Niedersachsen,DEU:Niedersachsen,1.0
+Germany,territories 1700,Nordrhein-Westfalen,DEU:Nordrhein-Westfalen,1.0
+Germany,territories 1700,Rheinland-Pfalz,DEU:Rheinland-Pfalz,1.0
+Germany,territories 1700,Saarland,DEU:Saarland,1.0
+Germany,territories 1700,Sachsen,DEU:Sachsen,1.0
+Germany,territories 1700,Sachsen-Anhalt,DEU:Sachsen-Anhalt,1.0
+Germany,territories 1700,Schleswig-Holstein,DEU:Schleswig-Holstein,1.0
+Germany,territories 1750,Baden-Württemberg,DEU:Baden-Württemberg,1.0
+Germany,territories 1750,Bayern,DEU:Bayern,1.0
+Germany,territories 1750,Brandenburg,DEU:Brandenburg,1.0
+Germany,territories 1750,Mecklenburg-Vorpommern,DEU:Mecklenburg-Vorpommern,1.0
+Germany,territories 1750,Niedersachsen,DEU:Niedersachsen,1.0
+Germany,territories 1750,Nordrhein-Westfalen,DEU:Nordrhein-Westfalen,1.0
+Germany,territories 1750,Rheinland-Pfalz,DEU:Rheinland-Pfalz,1.0
+Germany,territories 1750,Saarland,DEU:Saarland,1.0
+Germany,territories 1750,Sachsen,DEU:Sachsen,1.0
+Germany,territories 1750,Sachsen-Anhalt,DEU:Sachsen-Anhalt,1.0
+Germany,territories 1750,Schleswig-Holstein,DEU:Schleswig-Holstein,1.0
+Hungary,counties 1495,Baranya,HUN:Baranya,1.0
+Hungary,counties 1495,Borsod-Abaúj-Zemplén,HUN:Borsod-Abaúj-Zemplén,1.0
+Hungary,counties 1495,Bács-Kiskun,HUN:Bács-Kiskun,0.428
+Hungary,counties 1495,Fejér,HUN:Fejér,1.0
+Hungary,counties 1495,Gyor-Moson-Sopron,HUN:Gyor-Moson-Sopron,1.0
+Hungary,counties 1495,Hajdú-Bihar,HUN:Hajdú-Bihar,0.564
+Hungary,counties 1495,Heves,HUN:Heves,0.897
+Hungary,counties 1495,Jász-Nagykun-Szolnok,HUN:Jász-Nagykun-Szolnok,0.426
+Hungary,counties 1495,Komárom-Esztergom,HUN:Komárom-Esztergom,1.0
+Hungary,counties 1495,Nógrád,HUN:Nógrád,1.0
+Hungary,counties 1495,Pest,HUN:Pest,0.989
+Hungary,counties 1495,Somogy,HUN:Somogy,1.0
+Hungary,counties 1495,Szabolcs-Szatmár-Bereg,HUN:Szabolcs-Szatmár-Bereg,0.99
+Hungary,counties 1495,Tolna,HUN:Tolna,0.962
+Hungary,counties 1495,Vas,HUN:Vas,1.0
+Hungary,counties 1495,Veszprém,HUN:Veszprém,1.0
+Hungary,counties 1495,Zala,HUN:Zala,1.0
+Hungary,counties 1805,Baranya,HUN:Baranya,1.0
+Hungary,counties 1805,Borsod-Abaúj-Zemplén,HUN:Borsod-Abaúj-Zemplén,1.0
+Hungary,counties 1805,Bács-Kiskun,HUN:Bács-Kiskun,1.0
+Hungary,counties 1805,Békés,HUN:Békés,1.0
+Hungary,counties 1805,Csongrád,HUN:Csongrád,1.0
+Hungary,counties 1805,Fejér,HUN:Fejér,1.0
+Hungary,counties 1805,Gyor-Moson-Sopron,HUN:Gyor-Moson-Sopron,1.0
+Hungary,counties 1805,Hajdú-Bihar,HUN:Hajdú-Bihar,1.0
+Hungary,counties 1805,Heves,HUN:Heves,1.0
+Hungary,counties 1805,Jász-Nagykun-Szolnok,HUN:Jász-Nagykun-Szolnok,1.0
+Hungary,counties 1805,Komárom-Esztergom,HUN:Komárom-Esztergom,1.0
+Hungary,counties 1805,Nógrád,HUN:Nógrád,1.0
+Hungary,counties 1805,Pest,HUN:Pest,1.0
+Hungary,counties 1805,Somogy,HUN:Somogy,1.0
+Hungary,counties 1805,Szabolcs-Szatmár-Bereg,HUN:Szabolcs-Szatmár-Bereg,1.0
+Hungary,counties 1805,Tolna,HUN:Tolna,1.0
+Hungary,counties 1805,Vas,HUN:Vas,1.0
+Hungary,counties 1805,Veszprém,HUN:Veszprém,1.0
+Hungary,counties 1805,Zala,HUN:Zala,1.0
+Czech lands and Slovakia,districts 1800,Jihomoravský,CZE:Jihomoravský,1.0
+Czech lands and Slovakia,districts 1800,Jihočeský,CZE:Jihočeský,1.0
+Czech lands and Slovakia,districts 1800,Karlovarský,CZE:Karlovarský,1.0
+Czech lands and Slovakia,districts 1800,Královéhradecký,CZE:Královéhradecký,0.941
+Czech lands and Slovakia,districts 1800,Liberecký,CZE:Liberecký,0.973
+Czech lands and Slovakia,districts 1800,Moravskoslezský,CZE:Moravskoslezský,0.903
+Czech lands and Slovakia,districts 1800,Olomoucký,CZE:Olomoucký,0.949
+Czech lands and Slovakia,districts 1800,Pardubický,CZE:Pardubický,1.0
+Czech lands and Slovakia,districts 1800,Plzeňský,CZE:Plzeňský,1.0
+Czech lands and Slovakia,districts 1800,Středočeský,CZE:Středočeský,1.0
+Czech lands and Slovakia,districts 1800,Vysočina,CZE:Vysočina,1.0
+Czech lands and Slovakia,districts 1800,Zlínský,CZE:Zlínský,1.0
+Czech lands and Slovakia,districts 1800,Ústecký,CZE:Ústecký,1.0
+Czech lands and Slovakia,districts 1800,Banskobystrický,SVK:Banskobystrický,1.0
+Czech lands and Slovakia,districts 1800,Bratislavský,SVK:Bratislavský,0.923
+Czech lands and Slovakia,districts 1800,Košický,SVK:Košický,1.0
+Czech lands and Slovakia,districts 1800,Nitriansky,SVK:Nitriansky,1.0
+Czech lands and Slovakia,districts 1800,Prešov,SVK:Prešov,1.0
+Czech lands and Slovakia,districts 1800,Trenciansky,SVK:Trenciansky,1.0
+Czech lands and Slovakia,districts 1800,Trnavský,SVK:Trnavský,0.982
+Czech lands and Slovakia,districts 1800,Žilinský,SVK:Žilinský,1.0
+Czech lands and Slovakia,salt 1702,Jihočeský,CZE:Jihočeský,0.594
+Czech lands and Slovakia,salt 1702,Karlovarský,CZE:Karlovarský,1.0
+Czech lands and Slovakia,salt 1702,Královéhradecký,CZE:Královéhradecký,0.941
+Czech lands and Slovakia,salt 1702,Liberecký,CZE:Liberecký,0.973
+Czech lands and Slovakia,salt 1702,Pardubický,CZE:Pardubický,0.882
+Czech lands and Slovakia,salt 1702,Plzeňský,CZE:Plzeňský,0.832
+Czech lands and Slovakia,salt 1702,Středočeský,CZE:Středočeský,0.631
+Czech lands and Slovakia,salt 1702,Vysočina,CZE:Vysočina,0.448
+Czech lands and Slovakia,salt 1702,Ústecký,CZE:Ústecký,1.0
+Austria,lands 1816,Burgenland,AUT:Burgenland,0.887
+Czech lands and Slovakia,part 1495,Banskobystrický,SVK:Banskobystrický,1.0
+Czech lands and Slovakia,part 1495,Bratislavský,SVK:Bratislavský,0.923
+Czech lands and Slovakia,part 1495,Košický,SVK:Košický,1.0
+Czech lands and Slovakia,part 1495,Nitriansky,SVK:Nitriansky,1.0
+Czech lands and Slovakia,part 1495,Prešov,SVK:Prešov,1.0
+Czech lands and Slovakia,part 1495,Trenciansky,SVK:Trenciansky,1.0
+Czech lands and Slovakia,part 1495,Trnavský,SVK:Trnavský,0.982
+Czech lands and Slovakia,part 1495,Žilinský,SVK:Žilinský,1.0
+Czech lands and Slovakia,part 1495,rest,CZE:Jihomoravský,1.0
+Czech lands and Slovakia,part 1495,rest,CZE:Jihočeský,1.0
+Czech lands and Slovakia,part 1495,rest,CZE:Karlovarský,1.0
+Czech lands and Slovakia,part 1495,rest,CZE:Královéhradecký,1.0
+Czech lands and Slovakia,part 1495,rest,CZE:Liberecký,1.0
+Czech lands and Slovakia,part 1495,rest,CZE:Moravskoslezský,1.0
+Czech lands and Slovakia,part 1495,rest,CZE:Olomoucký,1.0
+Czech lands and Slovakia,part 1495,rest,CZE:Pardubický,1.0
+Czech lands and Slovakia,part 1495,rest,CZE:Plzeňský,1.0
+Czech lands and Slovakia,part 1495,rest,CZE:Středočeský,1.0
+Czech lands and Slovakia,part 1495,rest,CZE:Vysočina,1.0
+Czech lands and Slovakia,part 1495,rest,CZE:Zlínský,1.0
+Czech lands and Slovakia,part 1495,rest,CZE:Ústecký,1.0
+Czech lands and Slovakia,part 1495,rest,SVK:Bratislavský,0.077
+Romania,part 1495,Alba,ROU:Alba,0.782
+Romania,part 1495,Bistrita-Nasaud,ROU:Bistrita-Nasaud,0.405
+Romania,part 1495,Brasov,ROU:Brasov,0.289
+Romania,part 1495,Cluj,ROU:Cluj,0.993
+Romania,part 1495,Gorj,ROU:Gorj,0.087
+Romania,part 1495,Hunedoara,ROU:Hunedoara,0.647
+Romania,part 1495,Maramures,ROU:Maramures,1.0
+Romania,part 1495,Mures,ROU:Mures,0.507
+Romania,part 1495,Salaj,ROU:Salaj,0.967
+Romania,part 1495,Satu Mare,ROU:Satu Mare,0.958
+Romania,part 1495,Sibiu,ROU:Sibiu,0.094
+Romania,part 1495,rest,ROU:Alba,0.218
+Romania,part 1495,rest,ROU:Arad,1.0
+Romania,part 1495,rest,ROU:Arges,1.0
+Romania,part 1495,rest,ROU:Bacau,1.0
+Romania,part 1495,rest,ROU:Bihor,1.0
+Romania,part 1495,rest,ROU:Bistrita-Nasaud,0.595
+Romania,part 1495,rest,ROU:Botosani,1.0
+Romania,part 1495,rest,ROU:Braila,1.0
+Romania,part 1495,rest,ROU:Brasov,0.711
+Romania,part 1495,rest,ROU:Buzau,1.0
+Romania,part 1495,rest,ROU:Calarasi,1.0
+Romania,part 1495,rest,ROU:Caras-Severin,1.0
+Romania,part 1495,rest,ROU:Constanta,1.0
+Romania,part 1495,rest,ROU:Covasna,1.0
+Romania,part 1495,rest,ROU:Dolj,1.0
+Romania,part 1495,rest,ROU:Dâmbovita,1.0
+Romania,part 1495,rest,ROU:Galati,1.0
+Romania,part 1495,rest,ROU:Giurgiu,1.0
+Romania,part 1495,rest,ROU:Gorj,0.913
+Romania,part 1495,rest,ROU:Harghita,1.0
+Romania,part 1495,rest,ROU:Hunedoara,0.353
+Romania,part 1495,rest,ROU:Ialomita,1.0
+Romania,part 1495,rest,ROU:Iasi,1.0
+Romania,part 1495,rest,ROU:Ilfov,1.0
+Romania,part 1495,rest,ROU:Mehedinti,1.0
+Romania,part 1495,rest,ROU:Mures,0.493
+Romania,part 1495,rest,ROU:Neamt,1.0
+Romania,part 1495,rest,ROU:Olt,1.0
+Romania,part 1495,rest,ROU:Prahova,1.0
+Romania,part 1495,rest,ROU:Salaj,0.033
+Romania,part 1495,rest,ROU:Satu Mare,0.042
+Romania,part 1495,rest,ROU:Sibiu,0.906
+Romania,part 1495,rest,ROU:Suceava,1.0
+Romania,part 1495,rest,ROU:Teleorman,1.0
+Romania,part 1495,rest,ROU:Timis,1.0
+Romania,part 1495,rest,ROU:Tulcea,1.0
+Romania,part 1495,rest,ROU:Vaslui,1.0
+Romania,part 1495,rest,ROU:Vrancea,1.0
+Romania,part 1495,rest,ROU:Vâlcea,1.0
+Romania,part 1800,Arad,ROU:Arad,0.954
+Romania,part 1800,Bihor,ROU:Bihor,0.989
+Romania,part 1800,Bistrita-Nasaud,ROU:Bistrita-Nasaud,0.102
+Romania,part 1800,Caras-Severin,ROU:Caras-Severin,0.398
+Romania,part 1800,Maramures,ROU:Maramures,0.732
+Romania,part 1800,Satu Mare,ROU:Satu Mare,0.705
+Romania,part 1800,Timis,ROU:Timis,0.991
+Romania,part 1800,Transylvania,ROU:Alba,1.0
+Romania,part 1800,Transylvania,ROU:Bistrita-Nasaud,1.0
+Romania,part 1800,Transylvania,ROU:Brasov,1.0
+Romania,part 1800,Transylvania,ROU:Cluj,1.0
+Romania,part 1800,Transylvania,ROU:Covasna,1.0
+Romania,part 1800,Transylvania,ROU:Harghita,1.0
+Romania,part 1800,Transylvania,ROU:Hunedoara,1.0
+Romania,part 1800,Transylvania,ROU:Mures,1.0
+Romania,part 1800,Transylvania,ROU:Sibiu,1.0
+Romania,part 1800,Transylvania,ROU:Salaj,0.5
+Romania,part 1800,rest,ROU:Arad,0.046
+Romania,part 1800,rest,ROU:Arges,1.0
+Romania,part 1800,rest,ROU:Bacau,1.0
+Romania,part 1800,rest,ROU:Botosani,1.0
+Romania,part 1800,rest,ROU:Braila,1.0
+Romania,part 1800,rest,ROU:Buzau,1.0
+Romania,part 1800,rest,ROU:Calarasi,1.0
+Romania,part 1800,rest,ROU:Caras-Severin,0.602
+Romania,part 1800,rest,ROU:Constanta,1.0
+Romania,part 1800,rest,ROU:Dolj,1.0
+Romania,part 1800,rest,ROU:Dâmbovita,1.0
+Romania,part 1800,rest,ROU:Galati,1.0
+Romania,part 1800,rest,ROU:Giurgiu,1.0
+Romania,part 1800,rest,ROU:Gorj,1.0
+Romania,part 1800,rest,ROU:Ialomita,1.0
+Romania,part 1800,rest,ROU:Iasi,1.0
+Romania,part 1800,rest,ROU:Ilfov,1.0
+Romania,part 1800,rest,ROU:Maramures,0.268
+Romania,part 1800,rest,ROU:Mehedinti,1.0
+Romania,part 1800,rest,ROU:Neamt,1.0
+Romania,part 1800,rest,ROU:Olt,1.0
+Romania,part 1800,rest,ROU:Prahova,1.0
+Romania,part 1800,rest,ROU:Salaj,0.5
+Romania,part 1800,rest,ROU:Satu Mare,0.295
+Romania,part 1800,rest,ROU:Suceava,1.0
+Romania,part 1800,rest,ROU:Teleorman,1.0
+Romania,part 1800,rest,ROU:Tulcea,1.0
+Romania,part 1800,rest,ROU:Vaslui,1.0
+Romania,part 1800,rest,ROU:Vrancea,1.0
+Romania,part 1800,rest,ROU:Vâlcea,1.0
+Balkans,part 1495,Bjelovarsko-bilogorska,HRV:Bjelovarsko-bilogorska,1.0
+Balkans,part 1495,Brodsko-Posavska,HRV:Brodsko-Posavska,0.787
+Balkans,part 1495,Karlovacka,HRV:Karlovacka,0.143
+Balkans,part 1495,Koprivničko-Križevačka,HRV:Koprivničko-Križevačka,1.0
+Balkans,part 1495,Krapinsko-Zagorska,HRV:Krapinsko-Zagorska,0.464
+Balkans,part 1495,Osjecko-Baranjska,HRV:Osjecko-Baranjska,0.442
+Balkans,part 1495,Sisacko-Moslavacka,HRV:Sisacko-Moslavacka,0.78
+Balkans,part 1495,Varaždinska,HRV:Varaždinska,0.943
+Balkans,part 1495,Viroviticko-Podravska,HRV:Viroviticko-Podravska,0.974
+Balkans,part 1495,Zagrebacka,HRV:Zagrebacka,0.904
+Balkans,part 1495,rest,ALB:Berat,1.0
+Balkans,part 1495,rest,ALB:Dibër,1.0
+Balkans,part 1495,rest,ALB:Elbasan,1.0
+Balkans,part 1495,rest,ALB:Fier,1.0
+Balkans,part 1495,rest,ALB:Gjirokastër,1.0
+Balkans,part 1495,rest,ALB:Korçë,1.0
+Balkans,part 1495,rest,ALB:Kukës,1.0
+Balkans,part 1495,rest,ALB:Lezhë,1.0
+Balkans,part 1495,rest,ALB:Shkodër,1.0
+Balkans,part 1495,rest,ALB:Tiranë,1.0
+Balkans,part 1495,rest,ALB:Vlorë,1.0
+Balkans,part 1495,rest,BGR:Blagoevgrad,1.0
+Balkans,part 1495,rest,BGR:Burgas,1.0
+Balkans,part 1495,rest,BGR:Dobrich,1.0
+Balkans,part 1495,rest,BGR:Gabrovo,1.0
+Balkans,part 1495,rest,BGR:Haskovo,1.0
+Balkans,part 1495,rest,BGR:Kardzhali,1.0
+Balkans,part 1495,rest,BGR:Kyustendil,1.0
+Balkans,part 1495,rest,BGR:Lovech,1.0
+Balkans,part 1495,rest,BGR:Montana,1.0
+Balkans,part 1495,rest,BGR:Pazardzhik,1.0
+Balkans,part 1495,rest,BGR:Pernik,1.0
+Balkans,part 1495,rest,BGR:Pleven,1.0
+Balkans,part 1495,rest,BGR:Plovdiv,1.0
+Balkans,part 1495,rest,BGR:Razgrad,1.0
+Balkans,part 1495,rest,BGR:Ruse,1.0
+Balkans,part 1495,rest,BGR:Shumen,1.0
+Balkans,part 1495,rest,BGR:Silistra,1.0
+Balkans,part 1495,rest,BGR:Sliven,1.0
+Balkans,part 1495,rest,BGR:Smolyan,1.0
+Balkans,part 1495,rest,BGR:Sofia,1.0
+Balkans,part 1495,rest,BGR:Stara Zagora,1.0
+Balkans,part 1495,rest,BGR:Targovishte,1.0
+Balkans,part 1495,rest,BGR:Varna,1.0
+Balkans,part 1495,rest,BGR:Veliko Tarnovo,1.0
+Balkans,part 1495,rest,BGR:Vidin,1.0
+Balkans,part 1495,rest,BGR:Vratsa,1.0
+Balkans,part 1495,rest,BGR:Yambol,1.0
+Balkans,part 1495,rest,BIH:Banja Luka,1.0
+Balkans,part 1495,rest,BIH:Bijeljina,1.0
+Balkans,part 1495,rest,BIH:Central Bosnia,1.0
+Balkans,part 1495,rest,BIH:Doboj,1.0
+Balkans,part 1495,rest,BIH:Foča,1.0
+Balkans,part 1495,rest,BIH:Herzegovina-Neretva,1.0
+Balkans,part 1495,rest,BIH:Sarajevo,1.0
+Balkans,part 1495,rest,BIH:Sarajevo-romanija,1.0
+Balkans,part 1495,rest,BIH:Trebinje,1.0
+Balkans,part 1495,rest,BIH:Tuzla,1.0
+Balkans,part 1495,rest,BIH:Una-Sana,1.0
+Balkans,part 1495,rest,BIH:Vlasenica,1.0
+Balkans,part 1495,rest,BIH:West Bosnia,1.0
+Balkans,part 1495,rest,BIH:West Herzegovina,1.0
+Balkans,part 1495,rest,BIH:Zenica-Doboj,1.0
+Balkans,part 1495,rest,GRC:Anatoliki Makedonia kai Thraki,1.0
+Balkans,part 1495,rest,GRC:Dytiki Ellada,1.0
+Balkans,part 1495,rest,GRC:Dytiki Makedonia,1.0
+Balkans,part 1495,rest,GRC:Ionioi Nisoi,1.0
+Balkans,part 1495,rest,GRC:Ipeiros,1.0
+Balkans,part 1495,rest,GRC:Kentriki Makedonia,1.0
+Balkans,part 1495,rest,GRC:Kriti,1.0
+Balkans,part 1495,rest,GRC:Notio Aigaio,1.0
+Balkans,part 1495,rest,GRC:Peloponnisos,1.0
+Balkans,part 1495,rest,GRC:Stereá Elláda,1.0
+Balkans,part 1495,rest,GRC:Thessalia,1.0
+Balkans,part 1495,rest,GRC:Voreio Aigaio,1.0
+Balkans,part 1495,rest,HRV:Brodsko-Posavska,0.213
+Balkans,part 1495,rest,HRV:Dubrovacko-Neretvanska,1.0
+Balkans,part 1495,rest,HRV:Istarska,1.0
+Balkans,part 1495,rest,HRV:Karlovacka,0.857
+Balkans,part 1495,rest,HRV:Krapinsko-Zagorska,0.536
+Balkans,part 1495,rest,HRV:Licko-Senjska,1.0
+Balkans,part 1495,rest,HRV:Osjecko-Baranjska,0.558
+Balkans,part 1495,rest,HRV:Primorsko-Goranska,1.0
+Balkans,part 1495,rest,HRV:Sisacko-Moslavacka,0.22
+Balkans,part 1495,rest,HRV:Splitsko-Dalmatinska,1.0
+Balkans,part 1495,rest,HRV:Varaždinska,0.057
+Balkans,part 1495,rest,HRV:Viroviticko-Podravska,0.026
+Balkans,part 1495,rest,HRV:Vukovarsko-Srijemska,1.0
+Balkans,part 1495,rest,HRV:Zadarska,1.0
+Balkans,part 1495,rest,HRV:Zagrebacka,0.096
+Balkans,part 1495,rest,HRV:Šibensko-Kninska,1.0
+Balkans,part 1495,rest,KOS:Dečani,1.0
+Balkans,part 1495,rest,KOS:Dragaš,1.0
+Balkans,part 1495,rest,KOS:Glogovac,1.0
+Balkans,part 1495,rest,KOS:Gnjilane,1.0
+Balkans,part 1495,rest,KOS:Istok,1.0
+Balkans,part 1495,rest,KOS:Kačanik,1.0
+Balkans,part 1495,rest,KOS:Klina,1.0
+Balkans,part 1495,rest,KOS:Kosovo Polje,1.0
+Balkans,part 1495,rest,KOS:Kosovska Kamenica,1.0
+Balkans,part 1495,rest,KOS:Kosovska Mitrovica,1.0
+Balkans,part 1495,rest,KOS:Leposavić,1.0
+Balkans,part 1495,rest,KOS:Lipljan,1.0
+Balkans,part 1495,rest,KOS:Mališevo,1.0
+Balkans,part 1495,rest,KOS:Novo Brdo,1.0
+Balkans,part 1495,rest,KOS:Obilić,1.0
+Balkans,part 1495,rest,KOS:Orahovac,1.0
+Balkans,part 1495,rest,KOS:Peć,1.0
+Balkans,part 1495,rest,KOS:Podujevo,1.0
+Balkans,part 1495,rest,KOS:Prizren,1.0
+Balkans,part 1495,rest,KOS:Priština,1.0
+Balkans,part 1495,rest,KOS:Srbica,1.0
+Balkans,part 1495,rest,KOS:Suva Reka,1.0
+Balkans,part 1495,rest,KOS:Uroševac,1.0
+Balkans,part 1495,rest,KOS:Vitina,1.0
+Balkans,part 1495,rest,KOS:Vučitrn,1.0
+Balkans,part 1495,rest,KOS:Zubin Potok,1.0
+Balkans,part 1495,rest,KOS:Zvečan,1.0
+Balkans,part 1495,rest,KOS:Đakovica,1.0
+Balkans,part 1495,rest,KOS:Štimlje,1.0
+Balkans,part 1495,rest,KOS:Štrpce,1.0
+Balkans,part 1495,rest,MKD:all,1.0
+Balkans,part 1495,rest,MNE:Cetinje,1.0
+Balkans,part 1495,rest,MNE:Kolašin,1.0
+Balkans,part 1495,rest,MNE:Nikšic,1.0
+Balkans,part 1495,rest,MNE:Pljevlja,1.0
+Balkans,part 1495,rest,MNE:Plužine,1.0
+Balkans,part 1495,rest,MNE:Podgorica,1.0
+Balkans,part 1495,rest,SRB:Borski,1.0
+Balkans,part 1495,rest,SRB:Branicevski,1.0
+Balkans,part 1495,rest,SRB:Grad Beograd,1.0
+Balkans,part 1495,rest,SRB:Jablanicki,1.0
+Balkans,part 1495,rest,SRB:Južno-Bački,1.0
+Balkans,part 1495,rest,SRB:Južno-Banatski,1.0
+Balkans,part 1495,rest,SRB:Kolubarski,1.0
+Balkans,part 1495,rest,SRB:Macvanski,1.0
+Balkans,part 1495,rest,SRB:Moravicki,1.0
+Balkans,part 1495,rest,SRB:Nišavski,1.0
+Balkans,part 1495,rest,SRB:Pcinjski,1.0
+Balkans,part 1495,rest,SRB:Pirotski,1.0
+Balkans,part 1495,rest,SRB:Podunavski,1.0
+Balkans,part 1495,rest,SRB:Pomoravski,1.0
+Balkans,part 1495,rest,SRB:Raški,1.0
+Balkans,part 1495,rest,SRB:Severno-Bački,1.0
+Balkans,part 1495,rest,SRB:Severno-Banatski,1.0
+Balkans,part 1495,rest,SRB:Srednje-Banatski,1.0
+Balkans,part 1495,rest,SRB:Sremski,1.0
+Balkans,part 1495,rest,SRB:Toplicki,1.0
+Balkans,part 1495,rest,SRB:Zajecarski,1.0
+Balkans,part 1495,rest,SRB:Zapadno-Bački,1.0
+Balkans,part 1495,rest,SRB:Zlatiborski,1.0
+Balkans,part 1495,rest,SRB:Šumadijski,1.0
+Balkans,part 1495,rest,SVN:all,1.0
+Balkans,part 1495,rest,TUR:Balikesir,1.0
+Balkans,part 1495,rest,TUR:Bursa,1.0
+Balkans,part 1495,rest,TUR:Edirne,1.0
+Balkans,part 1495,rest,TUR:Istanbul,1.0
+Balkans,part 1495,rest,TUR:Kirklareli,1.0
+Balkans,part 1495,rest,TUR:Tekirdag,1.0
+Balkans,part 1495,rest,TUR:Yalova,1.0
+Balkans,part 1495,rest,TUR:Çanakkale,1.0
+Balkans,part 1805,Bjelovarsko-bilogorska,HRV:Bjelovarsko-bilogorska,0.083
+Balkans,part 1805,Brodsko-Posavska,HRV:Brodsko-Posavska,0.54
+Balkans,part 1805,Koprivničko-Križevačka,HRV:Koprivničko-Križevačka,0.106
+Balkans,part 1805,Osjecko-Baranjska,HRV:Osjecko-Baranjska,0.977
+Balkans,part 1805,Varaždinska,HRV:Varaždinska,0.338
+Balkans,part 1805,Viroviticko-Podravska,HRV:Viroviticko-Podravska,0.979
+Balkans,part 1805,Vukovarsko-Srijemska,HRV:Vukovarsko-Srijemska,0.411
+Balkans,part 1805,Južno-Backi,SRB:Južno-Bački,0.843
+Balkans,part 1805,Južno-Banatski,SRB:Južno-Banatski,0.177
+Balkans,part 1805,Severno-Backi,SRB:Severno-Bački,1.0
+Balkans,part 1805,Severno-Banatski,SRB:Severno-Banatski,1.0
+Balkans,part 1805,Srednje-Banatski,SRB:Srednje-Banatski,0.912
+Balkans,part 1805,Sremski,SRB:Sremski,0.436
+Balkans,part 1805,Zapadno-Backi,SRB:Zapadno-Bački,1.0
+Balkans,part 1805,rest,ALB:Berat,1.0
+Balkans,part 1805,rest,ALB:Dibër,1.0
+Balkans,part 1805,rest,ALB:Elbasan,1.0
+Balkans,part 1805,rest,ALB:Fier,1.0
+Balkans,part 1805,rest,ALB:Gjirokastër,1.0
+Balkans,part 1805,rest,ALB:Korçë,1.0
+Balkans,part 1805,rest,ALB:Kukës,1.0
+Balkans,part 1805,rest,ALB:Lezhë,1.0
+Balkans,part 1805,rest,ALB:Shkodër,1.0
+Balkans,part 1805,rest,ALB:Tiranë,1.0
+Balkans,part 1805,rest,ALB:Vlorë,1.0
+Balkans,part 1805,rest,BGR:Blagoevgrad,1.0
+Balkans,part 1805,rest,BGR:Burgas,1.0
+Balkans,part 1805,rest,BGR:Dobrich,1.0
+Balkans,part 1805,rest,BGR:Gabrovo,1.0
+Balkans,part 1805,rest,BGR:Haskovo,1.0
+Balkans,part 1805,rest,BGR:Kardzhali,1.0
+Balkans,part 1805,rest,BGR:Kyustendil,1.0
+Balkans,part 1805,rest,BGR:Lovech,1.0
+Balkans,part 1805,rest,BGR:Montana,1.0
+Balkans,part 1805,rest,BGR:Pazardzhik,1.0
+Balkans,part 1805,rest,BGR:Pernik,1.0
+Balkans,part 1805,rest,BGR:Pleven,1.0
+Balkans,part 1805,rest,BGR:Plovdiv,1.0
+Balkans,part 1805,rest,BGR:Razgrad,1.0
+Balkans,part 1805,rest,BGR:Ruse,1.0
+Balkans,part 1805,rest,BGR:Shumen,1.0
+Balkans,part 1805,rest,BGR:Silistra,1.0
+Balkans,part 1805,rest,BGR:Sliven,1.0
+Balkans,part 1805,rest,BGR:Smolyan,1.0
+Balkans,part 1805,rest,BGR:Sofia,1.0
+Balkans,part 1805,rest,BGR:Stara Zagora,1.0
+Balkans,part 1805,rest,BGR:Targovishte,1.0
+Balkans,part 1805,rest,BGR:Varna,1.0
+Balkans,part 1805,rest,BGR:Veliko Tarnovo,1.0
+Balkans,part 1805,rest,BGR:Vidin,1.0
+Balkans,part 1805,rest,BGR:Vratsa,1.0
+Balkans,part 1805,rest,BGR:Yambol,1.0
+Balkans,part 1805,rest,BIH:Banja Luka,1.0
+Balkans,part 1805,rest,BIH:Bijeljina,1.0
+Balkans,part 1805,rest,BIH:Central Bosnia,1.0
+Balkans,part 1805,rest,BIH:Doboj,1.0
+Balkans,part 1805,rest,BIH:Foča,1.0
+Balkans,part 1805,rest,BIH:Herzegovina-Neretva,1.0
+Balkans,part 1805,rest,BIH:Sarajevo,1.0
+Balkans,part 1805,rest,BIH:Sarajevo-romanija,1.0
+Balkans,part 1805,rest,BIH:Trebinje,1.0
+Balkans,part 1805,rest,BIH:Tuzla,1.0
+Balkans,part 1805,rest,BIH:Una-Sana,1.0
+Balkans,part 1805,rest,BIH:Vlasenica,1.0
+Balkans,part 1805,rest,BIH:West Bosnia,1.0
+Balkans,part 1805,rest,BIH:West Herzegovina,1.0
+Balkans,part 1805,rest,BIH:Zenica-Doboj,1.0
+Balkans,part 1805,rest,GRC:Anatoliki Makedonia kai Thraki,1.0
+Balkans,part 1805,rest,GRC:Dytiki Ellada,1.0
+Balkans,part 1805,rest,GRC:Dytiki Makedonia,1.0
+Balkans,part 1805,rest,GRC:Ionioi Nisoi,1.0
+Balkans,part 1805,rest,GRC:Ipeiros,1.0
+Balkans,part 1805,rest,GRC:Kentriki Makedonia,1.0
+Balkans,part 1805,rest,GRC:Kriti,1.0
+Balkans,part 1805,rest,GRC:Notio Aigaio,1.0
+Balkans,part 1805,rest,GRC:Peloponnisos,1.0
+Balkans,part 1805,rest,GRC:Stereá Elláda,1.0
+Balkans,part 1805,rest,GRC:Thessalia,1.0
+Balkans,part 1805,rest,GRC:Voreio Aigaio,1.0
+Balkans,part 1805,rest,HRV:Bjelovarsko-bilogorska,0.917
+Balkans,part 1805,rest,HRV:Brodsko-Posavska,0.46
+Balkans,part 1805,rest,HRV:Dubrovacko-Neretvanska,1.0
+Balkans,part 1805,rest,HRV:Istarska,1.0
+Balkans,part 1805,rest,HRV:Karlovacka,1.0
+Balkans,part 1805,rest,HRV:Koprivničko-Križevačka,0.894
+Balkans,part 1805,rest,HRV:Krapinsko-Zagorska,1.0
+Balkans,part 1805,rest,HRV:Licko-Senjska,1.0
+Balkans,part 1805,rest,HRV:Osjecko-Baranjska,0.023
+Balkans,part 1805,rest,HRV:Primorsko-Goranska,1.0
+Balkans,part 1805,rest,HRV:Sisacko-Moslavacka,1.0
+Balkans,part 1805,rest,HRV:Splitsko-Dalmatinska,1.0
+Balkans,part 1805,rest,HRV:Varaždinska,0.662
+Balkans,part 1805,rest,HRV:Viroviticko-Podravska,0.021
+Balkans,part 1805,rest,HRV:Vukovarsko-Srijemska,0.589
+Balkans,part 1805,rest,HRV:Zadarska,1.0
+Balkans,part 1805,rest,HRV:Zagrebacka,1.0
+Balkans,part 1805,rest,HRV:Šibensko-Kninska,1.0
+Balkans,part 1805,rest,KOS:Dečani,1.0
+Balkans,part 1805,rest,KOS:Dragaš,1.0
+Balkans,part 1805,rest,KOS:Glogovac,1.0
+Balkans,part 1805,rest,KOS:Gnjilane,1.0
+Balkans,part 1805,rest,KOS:Istok,1.0
+Balkans,part 1805,rest,KOS:Kačanik,1.0
+Balkans,part 1805,rest,KOS:Klina,1.0
+Balkans,part 1805,rest,KOS:Kosovo Polje,1.0
+Balkans,part 1805,rest,KOS:Kosovska Kamenica,1.0
+Balkans,part 1805,rest,KOS:Kosovska Mitrovica,1.0
+Balkans,part 1805,rest,KOS:Leposavić,1.0
+Balkans,part 1805,rest,KOS:Lipljan,1.0
+Balkans,part 1805,rest,KOS:Mališevo,1.0
+Balkans,part 1805,rest,KOS:Novo Brdo,1.0
+Balkans,part 1805,rest,KOS:Obilić,1.0
+Balkans,part 1805,rest,KOS:Orahovac,1.0
+Balkans,part 1805,rest,KOS:Peć,1.0
+Balkans,part 1805,rest,KOS:Podujevo,1.0
+Balkans,part 1805,rest,KOS:Prizren,1.0
+Balkans,part 1805,rest,KOS:Priština,1.0
+Balkans,part 1805,rest,KOS:Srbica,1.0
+Balkans,part 1805,rest,KOS:Suva Reka,1.0
+Balkans,part 1805,rest,KOS:Uroševac,1.0
+Balkans,part 1805,rest,KOS:Vitina,1.0
+Balkans,part 1805,rest,KOS:Vučitrn,1.0
+Balkans,part 1805,rest,KOS:Zubin Potok,1.0
+Balkans,part 1805,rest,KOS:Zvečan,1.0
+Balkans,part 1805,rest,KOS:Đakovica,1.0
+Balkans,part 1805,rest,KOS:Štimlje,1.0
+Balkans,part 1805,rest,KOS:Štrpce,1.0
+Balkans,part 1805,rest,MKD:all,1.0
+Balkans,part 1805,rest,MNE:Cetinje,1.0
+Balkans,part 1805,rest,MNE:Kolašin,1.0
+Balkans,part 1805,rest,MNE:Nikšic,1.0
+Balkans,part 1805,rest,MNE:Pljevlja,1.0
+Balkans,part 1805,rest,MNE:Plužine,1.0
+Balkans,part 1805,rest,MNE:Podgorica,1.0
+Balkans,part 1805,rest,SRB:Borski,1.0
+Balkans,part 1805,rest,SRB:Branicevski,1.0
+Balkans,part 1805,rest,SRB:Grad Beograd,1.0
+Balkans,part 1805,rest,SRB:Jablanicki,1.0
+Balkans,part 1805,rest,SRB:Južno-Bački,0.157
+Balkans,part 1805,rest,SRB:Južno-Banatski,0.823
+Balkans,part 1805,rest,SRB:Kolubarski,1.0
+Balkans,part 1805,rest,SRB:Macvanski,1.0
+Balkans,part 1805,rest,SRB:Moravicki,1.0
+Balkans,part 1805,rest,SRB:Nišavski,1.0
+Balkans,part 1805,rest,SRB:Pcinjski,1.0
+Balkans,part 1805,rest,SRB:Pirotski,1.0
+Balkans,part 1805,rest,SRB:Podunavski,1.0
+Balkans,part 1805,rest,SRB:Pomoravski,1.0
+Balkans,part 1805,rest,SRB:Raški,1.0
+Balkans,part 1805,rest,SRB:Srednje-Banatski,0.088
+Balkans,part 1805,rest,SRB:Sremski,0.564
+Balkans,part 1805,rest,SRB:Toplicki,1.0
+Balkans,part 1805,rest,SRB:Zajecarski,1.0
+Balkans,part 1805,rest,SRB:Zlatiborski,1.0
+Balkans,part 1805,rest,SRB:Šumadijski,1.0
+Balkans,part 1805,rest,SVN:all,1.0
+Balkans,part 1805,rest,TUR:Balikesir,1.0
+Balkans,part 1805,rest,TUR:Bursa,1.0
+Balkans,part 1805,rest,TUR:Edirne,1.0
+Balkans,part 1805,rest,TUR:Istanbul,1.0
+Balkans,part 1805,rest,TUR:Kirklareli,1.0
+Balkans,part 1805,rest,TUR:Tekirdag,1.0
+Balkans,part 1805,rest,TUR:Yalova,1.0
+Balkans,part 1805,rest,TUR:Çanakkale,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,Transcarpathia,UKR:Transcarpathia,0.968
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,BLR:Brest,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,BLR:Gomel,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,BLR:Grodno,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,BLR:Minsk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,BLR:Mogilev,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,BLR:Vitebsk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,EST:Harju,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,EST:Hiiu,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,EST:Ida-Viru,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,EST:Järva,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,EST:Jõgeva,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,EST:Lääne,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,EST:Lääne-Viru,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,EST:Pärnu,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,EST:Põlva,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,EST:Rapla,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,EST:Saare,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,EST:Tartu,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,EST:Valga,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,EST:Viljandi,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,EST:Võru,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,LTU:Alytaus,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,LTU:Kauno,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,LTU:Klaipedos,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,LTU:Marijampoles,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,LTU:Panevezio,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,LTU:Taurages,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,LTU:Telšiai,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,LTU:Utenos,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,LTU:Vilniaus,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,LTU:Šiauliai,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,LVA:all,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,MDA:Cahul,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,MDA:Causeni,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,MDA:Cimişlia,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,MDA:Comrat,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,MDA:Edineţ,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,MDA:Făleşti,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,MDA:Hîncesti,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,MDA:Orhei,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,MDA:Rezina,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,MDA:Rîşcani,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,MDA:Sîngerei,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,MDA:Teleneşti,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,MDA:Ungheni,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,MDA:Ștefan Vodă,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Arkhangel'sk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Astrakhan',1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Bashkortostan,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Belgorod,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Bryansk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Chelyabinsk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Chuvash,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Crimea,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Ivanovo,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Kaliningrad,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Kalmyk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Kaluga,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Karelia,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Khanty-Mansiy,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Kirov,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Komi,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Kostroma,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Krasnodar,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Kursk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Leningrad,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Lipetsk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Mariy-El,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Mordovia,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Moskovskaya,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Murmansk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Nenets,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Nizhegorod,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Novgorod,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Orel,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Orenburg,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Penza,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Perm',1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Pskov,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Rostov,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Ryazan',1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Samara,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Saratov,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Smolensk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Stavropol',1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Sverdlovsk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Tambov,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Tatarstan,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Tula,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Tver',1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Udmurt,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Ul'yanovsk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Vladimir,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Volgograd,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Vologda,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Voronezh,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,RUS:Yaroslavl',1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Cherkasy,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Chernihiv,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Chernivtsi,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Dnipropetrovs'k,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Donets'k,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Ivano-Frankivs'k,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Kharkiv,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Kherson,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Khmel'nyts'kyy,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Kiev,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Kirovohrad,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:L'viv,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Luhans'k,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Mykolayiv,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Odessa,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Poltava,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Rivne,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Sumy,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Ternopil',1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Transcarpathia,0.032
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Vinnytsya,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Volyn,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Zaporizhzhya,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1495,rest,UKR:Zhytomyr,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,Transcarpathia,UKR:Transcarpathia,0.968
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,BLR:Brest,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,BLR:Gomel,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,BLR:Grodno,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,BLR:Minsk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,BLR:Mogilev,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,BLR:Vitebsk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,EST:Harju,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,EST:Hiiu,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,EST:Ida-Viru,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,EST:Järva,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,EST:Jõgeva,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,EST:Lääne,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,EST:Lääne-Viru,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,EST:Pärnu,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,EST:Põlva,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,EST:Rapla,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,EST:Saare,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,EST:Tartu,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,EST:Valga,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,EST:Viljandi,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,EST:Võru,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,LTU:Alytaus,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,LTU:Kauno,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,LTU:Klaipedos,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,LTU:Marijampoles,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,LTU:Panevezio,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,LTU:Taurages,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,LTU:Telšiai,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,LTU:Utenos,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,LTU:Vilniaus,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,LTU:Šiauliai,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,LVA:all,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,MDA:Cahul,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,MDA:Causeni,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,MDA:Cimişlia,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,MDA:Comrat,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,MDA:Edineţ,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,MDA:Făleşti,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,MDA:Hîncesti,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,MDA:Orhei,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,MDA:Rezina,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,MDA:Rîşcani,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,MDA:Sîngerei,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,MDA:Teleneşti,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,MDA:Ungheni,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,MDA:Ștefan Vodă,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Arkhangel'sk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Astrakhan',1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Bashkortostan,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Belgorod,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Bryansk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Chelyabinsk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Chuvash,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Crimea,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Ivanovo,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Kaliningrad,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Kalmyk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Kaluga,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Karelia,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Khanty-Mansiy,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Kirov,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Komi,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Kostroma,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Krasnodar,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Kursk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Leningrad,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Lipetsk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Mariy-El,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Mordovia,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Moskovskaya,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Murmansk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Nenets,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Nizhegorod,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Novgorod,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Orel,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Orenburg,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Penza,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Perm',1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Pskov,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Rostov,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Ryazan',1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Samara,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Saratov,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Smolensk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Stavropol',1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Sverdlovsk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Tambov,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Tatarstan,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Tula,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Tver',1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Udmurt,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Ul'yanovsk,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Vladimir,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Volgograd,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Vologda,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Voronezh,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,RUS:Yaroslavl',1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Cherkasy,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Chernihiv,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Chernivtsi,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Dnipropetrovs'k,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Donets'k,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Ivano-Frankivs'k,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Kharkiv,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Kherson,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Khmel'nyts'kyy,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Kiev,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Kirovohrad,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:L'viv,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Luhans'k,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Mykolayiv,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Odessa,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Poltava,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Rivne,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Sumy,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Ternopil',1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Transcarpathia,0.032
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Vinnytsya,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Volyn,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Zaporizhzhya,1.0
+"Russia, Ukraine, Belarus, Baltic",part 1805,rest,UKR:Zhytomyr,1.0
+Germany,part 1283,Schleswig-Holstein,DEU:Schleswig-Holstein,1.0
+Germany,part 1283,rest,DEU:Baden-Württemberg,1.0
+Germany,part 1283,rest,DEU:Bayern,1.0
+Germany,part 1283,rest,DEU:Brandenburg,1.0
+Germany,part 1283,rest,DEU:Hessen,1.0
+Germany,part 1283,rest,DEU:Mecklenburg-Vorpommern,1.0
+Germany,part 1283,rest,DEU:Niedersachsen,1.0
+Germany,part 1283,rest,DEU:Nordrhein-Westfalen,1.0
+Germany,part 1283,rest,DEU:Rheinland-Pfalz,1.0
+Germany,part 1283,rest,DEU:Saarland,1.0
+Germany,part 1283,rest,DEU:Sachsen,1.0
+Germany,part 1283,rest,DEU:Sachsen-Anhalt,1.0
+Germany,part 1283,rest,DEU:Thüringen,1.0
+Germany,part 1353,Schleswig-Holstein,DEU:Schleswig-Holstein,1.0
+Germany,part 1353,rest,DEU:Baden-Württemberg,1.0
+Germany,part 1353,rest,DEU:Bayern,1.0
+Germany,part 1353,rest,DEU:Brandenburg,1.0
+Germany,part 1353,rest,DEU:Hessen,1.0
+Germany,part 1353,rest,DEU:Mecklenburg-Vorpommern,1.0
+Germany,part 1353,rest,DEU:Niedersachsen,1.0
+Germany,part 1353,rest,DEU:Nordrhein-Westfalen,1.0
+Germany,part 1353,rest,DEU:Rheinland-Pfalz,1.0
+Germany,part 1353,rest,DEU:Saarland,1.0
+Germany,part 1353,rest,DEU:Sachsen,1.0
+Germany,part 1353,rest,DEU:Sachsen-Anhalt,1.0
+Germany,part 1353,rest,DEU:Thüringen,1.0
+Hungary,part 1720,Fejér,HUN:Fejér,1.0
+Hungary,part 1720,Tolna,HUN:Tolna,1.0
+Hungary,part 1720,Békés and Csongrád,HUN:Békés,1.0
+Hungary,part 1720,Békés and Csongrád,HUN:Csongrád,1.0
+Hungary,part 1720,rest,HUN:Baranya,1.0
+Hungary,part 1720,rest,HUN:Borsod-Abaúj-Zemplén,1.0
+Hungary,part 1720,rest,HUN:Bács-Kiskun,1.0
+Hungary,part 1720,rest,HUN:Gyor-Moson-Sopron,1.0
+Hungary,part 1720,rest,HUN:Hajdú-Bihar,1.0
+Hungary,part 1720,rest,HUN:Heves,1.0
+Hungary,part 1720,rest,HUN:Jász-Nagykun-Szolnok,1.0
+Hungary,part 1720,rest,HUN:Komárom-Esztergom,1.0
+Hungary,part 1720,rest,HUN:Nógrád,1.0
+Hungary,part 1720,rest,HUN:Pest,1.0
+Hungary,part 1720,rest,HUN:Somogy,1.0
+Hungary,part 1720,rest,HUN:Szabolcs-Szatmár-Bereg,1.0
+Hungary,part 1720,rest,HUN:Vas,1.0
+Hungary,part 1720,rest,HUN:Veszprém,1.0
+Hungary,part 1720,rest,HUN:Zala,1.0
+Romania,part 1720,Banat,ROU:Timis,1.0
+Romania,part 1720,Banat,ROU:Caras-Severin,1.0
+Romania,part 1720,rest,ROU:Alba,1.0
+Romania,part 1720,rest,ROU:Arad,1.0
+Romania,part 1720,rest,ROU:Arges,1.0
+Romania,part 1720,rest,ROU:Bacau,1.0
+Romania,part 1720,rest,ROU:Bihor,1.0
+Romania,part 1720,rest,ROU:Bistrita-Nasaud,1.0
+Romania,part 1720,rest,ROU:Botosani,1.0
+Romania,part 1720,rest,ROU:Braila,1.0
+Romania,part 1720,rest,ROU:Brasov,1.0
+Romania,part 1720,rest,ROU:Buzau,1.0
+Romania,part 1720,rest,ROU:Calarasi,1.0
+Romania,part 1720,rest,ROU:Cluj,1.0
+Romania,part 1720,rest,ROU:Constanta,1.0
+Romania,part 1720,rest,ROU:Covasna,1.0
+Romania,part 1720,rest,ROU:Dolj,1.0
+Romania,part 1720,rest,ROU:Dâmbovita,1.0
+Romania,part 1720,rest,ROU:Galati,1.0
+Romania,part 1720,rest,ROU:Giurgiu,1.0
+Romania,part 1720,rest,ROU:Gorj,1.0
+Romania,part 1720,rest,ROU:Harghita,1.0
+Romania,part 1720,rest,ROU:Hunedoara,1.0
+Romania,part 1720,rest,ROU:Ialomita,1.0
+Romania,part 1720,rest,ROU:Iasi,1.0
+Romania,part 1720,rest,ROU:Ilfov,1.0
+Romania,part 1720,rest,ROU:Maramures,1.0
+Romania,part 1720,rest,ROU:Mehedinti,1.0
+Romania,part 1720,rest,ROU:Mures,1.0
+Romania,part 1720,rest,ROU:Neamt,1.0
+Romania,part 1720,rest,ROU:Olt,1.0
+Romania,part 1720,rest,ROU:Prahova,1.0
+Romania,part 1720,rest,ROU:Salaj,1.0
+Romania,part 1720,rest,ROU:Satu Mare,1.0
+Romania,part 1720,rest,ROU:Sibiu,1.0
+Romania,part 1720,rest,ROU:Suceava,1.0
+Romania,part 1720,rest,ROU:Teleorman,1.0
+Romania,part 1720,rest,ROU:Tulcea,1.0
+Romania,part 1720,rest,ROU:Vaslui,1.0
+Romania,part 1720,rest,ROU:Vrancea,1.0
+Romania,part 1720,rest,ROU:Vâlcea,1.0
+Balkans,part 1720,Bačka,SRB:Južno-Bački,1.0
+Balkans,part 1720,Bačka,SRB:Severno-Bački,1.0
+Balkans,part 1720,Bačka,SRB:Zapadno-Bački,1.0
+Balkans,part 1720,Serbian Banat,SRB:Južno-Banatski,1.0
+Balkans,part 1720,Serbian Banat,SRB:Severno-Banatski,1.0
+Balkans,part 1720,Serbian Banat,SRB:Srednje-Banatski,1.0
+Balkans,part 1720,rest,ALB:Berat,1.0
+Balkans,part 1720,rest,ALB:Dibër,1.0
+Balkans,part 1720,rest,ALB:Elbasan,1.0
+Balkans,part 1720,rest,ALB:Fier,1.0
+Balkans,part 1720,rest,ALB:Gjirokastër,1.0
+Balkans,part 1720,rest,ALB:Korçë,1.0
+Balkans,part 1720,rest,ALB:Kukës,1.0
+Balkans,part 1720,rest,ALB:Lezhë,1.0
+Balkans,part 1720,rest,ALB:Shkodër,1.0
+Balkans,part 1720,rest,ALB:Tiranë,1.0
+Balkans,part 1720,rest,ALB:Vlorë,1.0
+Balkans,part 1720,rest,BGR:Blagoevgrad,1.0
+Balkans,part 1720,rest,BGR:Burgas,1.0
+Balkans,part 1720,rest,BGR:Dobrich,1.0
+Balkans,part 1720,rest,BGR:Gabrovo,1.0
+Balkans,part 1720,rest,BGR:Haskovo,1.0
+Balkans,part 1720,rest,BGR:Kardzhali,1.0
+Balkans,part 1720,rest,BGR:Kyustendil,1.0
+Balkans,part 1720,rest,BGR:Lovech,1.0
+Balkans,part 1720,rest,BGR:Montana,1.0
+Balkans,part 1720,rest,BGR:Pazardzhik,1.0
+Balkans,part 1720,rest,BGR:Pernik,1.0
+Balkans,part 1720,rest,BGR:Pleven,1.0
+Balkans,part 1720,rest,BGR:Plovdiv,1.0
+Balkans,part 1720,rest,BGR:Razgrad,1.0
+Balkans,part 1720,rest,BGR:Ruse,1.0
+Balkans,part 1720,rest,BGR:Shumen,1.0
+Balkans,part 1720,rest,BGR:Silistra,1.0
+Balkans,part 1720,rest,BGR:Sliven,1.0
+Balkans,part 1720,rest,BGR:Smolyan,1.0
+Balkans,part 1720,rest,BGR:Sofia,1.0
+Balkans,part 1720,rest,BGR:Stara Zagora,1.0
+Balkans,part 1720,rest,BGR:Targovishte,1.0
+Balkans,part 1720,rest,BGR:Varna,1.0
+Balkans,part 1720,rest,BGR:Veliko Tarnovo,1.0
+Balkans,part 1720,rest,BGR:Vidin,1.0
+Balkans,part 1720,rest,BGR:Vratsa,1.0
+Balkans,part 1720,rest,BGR:Yambol,1.0
+Balkans,part 1720,rest,BIH:Banja Luka,1.0
+Balkans,part 1720,rest,BIH:Bijeljina,1.0
+Balkans,part 1720,rest,BIH:Central Bosnia,1.0
+Balkans,part 1720,rest,BIH:Doboj,1.0
+Balkans,part 1720,rest,BIH:Foča,1.0
+Balkans,part 1720,rest,BIH:Herzegovina-Neretva,1.0
+Balkans,part 1720,rest,BIH:Sarajevo,1.0
+Balkans,part 1720,rest,BIH:Sarajevo-romanija,1.0
+Balkans,part 1720,rest,BIH:Trebinje,1.0
+Balkans,part 1720,rest,BIH:Tuzla,1.0
+Balkans,part 1720,rest,BIH:Una-Sana,1.0
+Balkans,part 1720,rest,BIH:Vlasenica,1.0
+Balkans,part 1720,rest,BIH:West Bosnia,1.0
+Balkans,part 1720,rest,BIH:West Herzegovina,1.0
+Balkans,part 1720,rest,BIH:Zenica-Doboj,1.0
+Balkans,part 1720,rest,GRC:Anatoliki Makedonia kai Thraki,1.0
+Balkans,part 1720,rest,GRC:Dytiki Ellada,1.0
+Balkans,part 1720,rest,GRC:Dytiki Makedonia,1.0
+Balkans,part 1720,rest,GRC:Ionioi Nisoi,1.0
+Balkans,part 1720,rest,GRC:Ipeiros,1.0
+Balkans,part 1720,rest,GRC:Kentriki Makedonia,1.0
+Balkans,part 1720,rest,GRC:Kriti,1.0
+Balkans,part 1720,rest,GRC:Notio Aigaio,1.0
+Balkans,part 1720,rest,GRC:Peloponnisos,1.0
+Balkans,part 1720,rest,GRC:Stereá Elláda,1.0
+Balkans,part 1720,rest,GRC:Thessalia,1.0
+Balkans,part 1720,rest,GRC:Voreio Aigaio,1.0
+Balkans,part 1720,rest,HRV:Bjelovarsko-bilogorska,1.0
+Balkans,part 1720,rest,HRV:Brodsko-Posavska,1.0
+Balkans,part 1720,rest,HRV:Dubrovacko-Neretvanska,1.0
+Balkans,part 1720,rest,HRV:Istarska,1.0
+Balkans,part 1720,rest,HRV:Karlovacka,1.0
+Balkans,part 1720,rest,HRV:Koprivničko-Križevačka,1.0
+Balkans,part 1720,rest,HRV:Krapinsko-Zagorska,1.0
+Balkans,part 1720,rest,HRV:Licko-Senjska,1.0
+Balkans,part 1720,rest,HRV:Osjecko-Baranjska,1.0
+Balkans,part 1720,rest,HRV:Primorsko-Goranska,1.0
+Balkans,part 1720,rest,HRV:Sisacko-Moslavacka,1.0
+Balkans,part 1720,rest,HRV:Splitsko-Dalmatinska,1.0
+Balkans,part 1720,rest,HRV:Varaždinska,1.0
+Balkans,part 1720,rest,HRV:Viroviticko-Podravska,1.0
+Balkans,part 1720,rest,HRV:Vukovarsko-Srijemska,1.0
+Balkans,part 1720,rest,HRV:Zadarska,1.0
+Balkans,part 1720,rest,HRV:Zagrebacka,1.0
+Balkans,part 1720,rest,HRV:Šibensko-Kninska,1.0
+Balkans,part 1720,rest,KOS:Dečani,1.0
+Balkans,part 1720,rest,KOS:Dragaš,1.0
+Balkans,part 1720,rest,KOS:Glogovac,1.0
+Balkans,part 1720,rest,KOS:Gnjilane,1.0
+Balkans,part 1720,rest,KOS:Istok,1.0
+Balkans,part 1720,rest,KOS:Kačanik,1.0
+Balkans,part 1720,rest,KOS:Klina,1.0
+Balkans,part 1720,rest,KOS:Kosovo Polje,1.0
+Balkans,part 1720,rest,KOS:Kosovska Kamenica,1.0
+Balkans,part 1720,rest,KOS:Kosovska Mitrovica,1.0
+Balkans,part 1720,rest,KOS:Leposavić,1.0
+Balkans,part 1720,rest,KOS:Lipljan,1.0
+Balkans,part 1720,rest,KOS:Mališevo,1.0
+Balkans,part 1720,rest,KOS:Novo Brdo,1.0
+Balkans,part 1720,rest,KOS:Obilić,1.0
+Balkans,part 1720,rest,KOS:Orahovac,1.0
+Balkans,part 1720,rest,KOS:Peć,1.0
+Balkans,part 1720,rest,KOS:Podujevo,1.0
+Balkans,part 1720,rest,KOS:Prizren,1.0
+Balkans,part 1720,rest,KOS:Priština,1.0
+Balkans,part 1720,rest,KOS:Srbica,1.0
+Balkans,part 1720,rest,KOS:Suva Reka,1.0
+Balkans,part 1720,rest,KOS:Uroševac,1.0
+Balkans,part 1720,rest,KOS:Vitina,1.0
+Balkans,part 1720,rest,KOS:Vučitrn,1.0
+Balkans,part 1720,rest,KOS:Zubin Potok,1.0
+Balkans,part 1720,rest,KOS:Zvečan,1.0
+Balkans,part 1720,rest,KOS:Đakovica,1.0
+Balkans,part 1720,rest,KOS:Štimlje,1.0
+Balkans,part 1720,rest,KOS:Štrpce,1.0
+Balkans,part 1720,rest,MKD:all,1.0
+Balkans,part 1720,rest,MNE:Cetinje,1.0
+Balkans,part 1720,rest,MNE:Kolašin,1.0
+Balkans,part 1720,rest,MNE:Nikšic,1.0
+Balkans,part 1720,rest,MNE:Pljevlja,1.0
+Balkans,part 1720,rest,MNE:Plužine,1.0
+Balkans,part 1720,rest,MNE:Podgorica,1.0
+Balkans,part 1720,rest,SRB:Borski,1.0
+Balkans,part 1720,rest,SRB:Branicevski,1.0
+Balkans,part 1720,rest,SRB:Grad Beograd,1.0
+Balkans,part 1720,rest,SRB:Jablanicki,1.0
+Balkans,part 1720,rest,SRB:Kolubarski,1.0
+Balkans,part 1720,rest,SRB:Macvanski,1.0
+Balkans,part 1720,rest,SRB:Moravicki,1.0
+Balkans,part 1720,rest,SRB:Nišavski,1.0
+Balkans,part 1720,rest,SRB:Pcinjski,1.0
+Balkans,part 1720,rest,SRB:Pirotski,1.0
+Balkans,part 1720,rest,SRB:Podunavski,1.0
+Balkans,part 1720,rest,SRB:Pomoravski,1.0
+Balkans,part 1720,rest,SRB:Raški,1.0
+Balkans,part 1720,rest,SRB:Sremski,1.0
+Balkans,part 1720,rest,SRB:Toplicki,1.0
+Balkans,part 1720,rest,SRB:Zajecarski,1.0
+Balkans,part 1720,rest,SRB:Zlatiborski,1.0
+Balkans,part 1720,rest,SRB:Šumadijski,1.0
+Balkans,part 1720,rest,SVN:all,1.0
+Balkans,part 1720,rest,TUR:Balikesir,1.0
+Balkans,part 1720,rest,TUR:Bursa,1.0
+Balkans,part 1720,rest,TUR:Edirne,1.0
+Balkans,part 1720,rest,TUR:Istanbul,1.0
+Balkans,part 1720,rest,TUR:Kirklareli,1.0
+Balkans,part 1720,rest,TUR:Tekirdag,1.0
+Balkans,part 1720,rest,TUR:Yalova,1.0
+Balkans,part 1720,rest,TUR:Çanakkale,1.0
+China,1102,Chen Zhou (92),CHN:177,
+China,1102,Chen Zhou (92),CHN:285,
+China,1102,Yong Zhou (32),CHN:318,
+China,1102,Yong Zhou (32),CHN:213,
+China,1102,Yong Zhou (32),CHN:307,
+China,1102,Fu Zhou (62),CHN:54,
+China,1102,Guangde Jun (154),CHN:62,
+China,1102,Xin Zhou (87),CHN:66,
+China,1102,Longde Fu (265),CHN:145,
+China,1102,Linjiang Jun (66),CHN:137,
+China,1102,Qian Zhou (54),CHN:160,
+China,1102,Ji Zhou (58),CHN:94,
+China,1102,Nanjian Zhou (57),CHN:268,
+China,1102,She Zhou (123),CHN:91,
+China,1102,Ze Zhou (246),CHN:297,
+China,1102,Yuan Zhou (71),CHN:292,
+China,1102,Henan Fu (215),CHN:82,
+China,1102,Nan’an Jun (46),CHN:153,
+China,1102,Zhang Zhou (41),CHN:300,
+China,1102,Wu Zhou (108),CHN:108,
+China,1102,Qian Zhou (54),CHN:57,
+China,1102,Su Zhou (170),CHN:218,
+China,1102,Kang Zhou (13),CHN:146,
+China,1102,Chao Zhou (27),CHN:19,
+China,1102,Lei Zhou (2),CHN:127,
+China,1102,Fu Zhou (74),CHN:55,
+China,1102,Nanxiong Zhou (35),CHN:157,
+China,1102,Hong Zhou (93),CHN:154,
+China,1102,Da Zhou (160),CHN:227,
+China,1102,Tai Zhou (113),CHN:224,
+China,1102,Jianchang Jun (64),CHN:102,
+China,1102,Hezhong Fu (235),CHN:171,
+China,1102,Zhang Zhou (41),CHN:142,
+China,1102,Chen Zhou (92),CHN:47,
+China,1102,Mu Zhou (116),CHN:269,
+China,1102,Qu Zhou (100),CHN:187,
+China,1102,Quan Zhou (48),CHN:188,
+China,1102,Lian Zhou (29),CHN:132,
+China,1102,Rao Zhou (107),CHN:189,
+China,1102,Dai Zhou (326),CHN:37,
+China,1102,Xi Zhou (274),CHN:254,
+China,1102,He Zhou (169),CHN:80,
+China,1102,Jin Zhou (182),CHN:257,
+China,1102,Zhong Zhou (111),CHN:204,
+China,1102,Chen Zhou (92),CHN:22,
+China,1102,Lian Zhou (29),CHN:131,
+China,1102,Hang Zhou (138),CHN:78,
+China,1102,Xinghua Jun (45),CHN:258,
+China,1102,Xuan Zhou (153),CHN:162,
+China,1102,Chu Zhou (181),CHN:28,
+China,1102,Li Zhou (101),CHN:129,
+China,1102,Hu Zhou (152),CHN:86,
+China,1102,Ting Zhou (50),CHN:233,
+China,1102,Wen Zhou (86),CHN:242,
+China,1102,Chi Zhou (147),CHN:27,
+China,1102,Xiu Zhou (159),CHN:100,
+China,1102,Shu Zhou (148),CHN:6,
+China,1102,Chen Zhou (47),CHN:21,
+China,1102,Liao Zhou (279),CHN:135,
+China,1102,Chu Zhou (94),CHN:30,
+China,1102,Yun Zhou (75),CHN:193,
+China,1102,Yuan Zhou (59),CHN:291,
+China,1102,Jian Zhou (76),CHN:103,
+China,1102,Yuan Zhou (59),CHN:90,
+China,1102,Lu Zhou (79),CHN:144,
+China,1102,Tan Zhou (81),CHN:301,
+China,1102,Yue Zhou (96),CHN:293,
+China,1102,Nankang Jun (98),CHN:155,
+China,1102,Shaowu Jun (65),CHN:199,
+China,1102,Weisheng Jun (272),CHN:179,
+China,1102,Shen Zhou (301),CHN:201,
+China,1102,Jiang Zhou (330),CHN:115,
+China,1102,Chang Zhou (173),CHN:18,
+China,1102,Zhao Zhou (289),CHN:304,
+China,1102,Guiyang Jian (40),CHN:72,
+China,1102,Taiping Zhou (161),CHN:319,
+China,1102,Mei Zhou (103),CHN:149,
+China,1102,Qiong Zhou (109),CHN:184,
+China,1102,Chen Zhou (92),CHN:284,
+China,1102,Hai Zhou (238),CHN:75,
+China,1102,Ru Zhou (202),CHN:192,
+China,1102,Ding Zhou (85),CHN:17,
+China,1102,Ding Zhou (314),CHN:40,
+China,1102,Tong Zhou (183),CHN:74,
+China,1102,Shou Zhou (184),CHN:140,
+China,1102,Fu Zhou (62),CHN:53,
+China,1102,Ming Zhou (129),CHN:159,
+China,1102,Yue Zhou (130),CHN:200,
+China,1102,Shang Zhou (201),CHN:197,
+China,1102,Xing Zhou (281),CHN:205,
+China,1102,Jiangling Fu (115),CHN:112,
+China,1102,Guang Zhou (22),CHN:67,
+China,1102,Xiu Zhou (159),CHN:215,
+China,1102,Heng Zhou (53),CHN:84,
+China,1102,Ji Zhou (295),CHN:98,
+China,1102,Su Zhou (170),CHN:225,
+China,1102,Hui Zhou (23),CHN:92,
+China,1102,Cai Zhou (191),CHN:191,
+China,1102,Bin Zhou (217),CHN:15,
+China,1102,Deng Zhou (299),CHN:39,
+China,1102,Zhending Fu (312),CHN:311,
+China,1102,Fengxiang Fu (211),CHN:48,
+China,1102,Yingchang Fu (203),CHN:261,
+China,1102,Qin Zhou (231),CHN:178,
+China,1102,Shi Zhou (121),CHN:202,
+China,1102,Chen Zhou (199),CHN:23,
+China,1102,Yong Zhou (32),CHN:210,
+China,1102,Taiyuan Fu (300),CHN:228,
+China,1102,Xiang Zhou (163),CHN:255,
+China,1102,Ying Zhou (24),CHN:52,
+China,1102,Yi Zhou (260),CHN:276,
+China,1102,Cang Zhou (322),CHN:232,
+China,1102,Zhong Zhou (111),CHN:313,
+China,1102,Yong Zhou (32),CHN:156,
+China,1102,Xiang Zhou (256),CHN:299,
+China,1102,Tong Zhou (239),CHN:235,
+China,1102,Shao Zhou (37),CHN:198,
+China,1102,Da Zhou (160),CHN:221,
+China,1102,Ji Zhou (245),CHN:97,
+China,1102,E Zhou (122),CHN:247,
+China,1102,Run Zhou (176),CHN:308,
+China,1102,Jiangning Fu (175),CHN:104,
+China,1102,Gui Zhou (39),CHN:71,
+China,1102,Daming Fu (277),CHN:138,
+China,1102,Fu Zhou (247),CHN:51,
+China,1102,Qi Zhou (280),CHN:96,
+China,1102,Quan Zhou (48),CHN:282,
+China,1102,Jin Zhou (259),CHN:169,
+China,1102,Jin Zhou (259),CHN:93,
+China,1102,Shan Zhou (221),CHN:107,
+China,1102,Zi Zhou (102),CHN:315,
+China,1102,Jia Zhou (95),CHN:99,
+China,1102,Jiang Zhou (243),CHN:105,
+China,1102,Yi Zhou (36),CHN:183,
+China,1102,Pingding Jun (292),CHN:166,
+China,1102,Mian Zhou (156),CHN:151,
+China,1102,Yong Zhou (51),CHN:286,
+China,1102,Jing Zhou (49),CHN:114,
+China,1102,Shao Zhou (68),CHN:11,
+China,1102,Si Zhou (200),CHN:214,
+China,1102,Jie Zhou (189),CHN:106,
+China,1102,Yun Zhou (261),CHN:229,
+China,1102,Xun Zhou (19),CHN:265,
+China,1102,Ying Zhou (195),CHN:279,
+China,1102,Qin Zhou (5),CHN:133,
+China,1102,Xun Zhou (26),CHN:101,
+China,1102,An Zhou (158),CHN:38,
+China,1102,Qian Zhou (91),CHN:287,
+China,1102,Huai Zhou (228),CHN:87,
+China,1102,Gao Zhou (4),CHN:58,
+China,1102,Shan Zhou (221),CHN:196,
+China,1102,Kaifeng Fu (225),CHN:119,
+China,1102,Huang Zhou (151),CHN:89,
+China,1102,Fang Zhou (166),CHN:295,
+China,1102,Tai Zhou (196),CHN:234,
+China,1102,Lu Zhou (171),CHN:143,
+China,1102,Lai Zhou (293),CHN:125,
+China,1102,Huaiyang Jun (216),CHN:260,
+China,1102,Jing Zhou (223),CHN:110,
+China,1102,Yingtian Fu (218),CHN:68,
+China,1102,Su Zhou (204),CHN:49,
+China,1102,Ying Zhou (146),CHN:5,
+China,1102,Yan'an Fu (282),CHN:267,
+China,1102,Xia Zhou (139),CHN:277,
+China,1102,Long Zhou (164),CHN:141,
+China,1102,Qing Zhou (288),CHN:181,
+China,1102,Xingyuanfu (187),CHN:77,
+China,1102,Daming Fu (277),CHN:41,
+China,1102,Baode Jun (309),CHN:12,
+China,1102,Zi Zhou (134),CHN:237,
+China,1102,Qing Zhou (268),CHN:182,
+China,1102,Hejian Fu (307),CHN:81,
+China,1102,Guo Zhou (128),CHN:207,
+China,1102,Ba Zhou (167),CHN:14,
+China,1102,Tai Zhou (196),CHN:271,
+China,1102,Zhao Zhou (30),CHN:167,
+China,1102,Rong Zhou (11),CHN:289,
+China,1102,Rong Zhou (38),CHN:139,
+China,1102,Teng Zhou (14),CHN:246,
+China,1102,Min Zhou (276),CHN:64,
+China,1102,Nanen Zhou (7),CHN:305,
+China,1102,Chu Zhou (207),CHN:88,
+China,1102,Rong Zhou (38),CHN:128,
+China,1102,Gong Zhou (226),CHN:59,
+China,1102,Mao Zhou (150),CHN:147,
+China,1102,Yan Zhou (267),CHN:270,
+China,1102,Gong Zhou (97),CHN:314,
+China,1102,Wei Zhou (144),CHN:296,
+China,1102,Bin Zhou (294),CHN:248,
+China,1102,Tang Zhou (186),CHN:158,
+China,1102,Chengdufu (328),CHN:24,
+China,1102,Kui Zhou (137),CHN:124,
+China,1102,Deshun Jun (241),CHN:168,
+China,1102,Shi Zhou (290),CHN:46,
+China,1102,Pu Zhou (249),CHN:16,
+China,1102,Daming Fu (277),CHN:35,
+China,1102,Bin Zhou (217),CHN:176,
+China,1207,澤州,CHN:297,
+China,1207,河南府 嵩州,CHN:82,
+China,1207,沂州 莒州 密州,CHN:276,
+China,1207,河中府,CHN:171,
+China,1207,代州,CHN:37,
+China,1207,隰州 吉州,CHN:254,
+China,1207,遼州,CHN:135,
+China,1207,沁州,CHN:179,
+China,1207,深州,CHN:201,
+China,1207,徐州 邳州 滕州,CHN:260,
+China,1207,沃州,CHN:304,
+China,1207,海州,CHN:75,
+China,1207,汝州,CHN:192,
+China,1207,中山府,CHN:40,
+China,1207,商州,CHN:197,
+China,1207,邢州,CHN:205,
+China,1207,冀州,CHN:98,
+China,1207,蔡州 息州,CHN:191,
+China,1207,邠州,CHN:15,
+China,1207,登州 甯海州,CHN:39,
+China,1207,真定府 威州,CHN:311,
+China,1207,鳳翔府,CHN:48,
+China,1207,許州 鈞州,CHN:261,
+China,1207,秦州,CHN:178,
+China,1207,陳州,CHN:23,
+China,1207,太原府,CHN:228,
+China,1207,滄州,CHN:232,
+China,1207,彰德府,CHN:299,
+China,1207,同州,CHN:235,
+China,1207,京兆府 乾州,CHN:176,
+China,1207,濟州,CHN:97,
+China,1207,京兆府 乾州,CHN:250,
+China,1207,大名府,CHN:138,
+China,1207,鄜州,CHN:51,
+China,1207,濟南府,CHN:96,
+China,1207,平陽府,CHN:169,
+China,1207,平陽府,CHN:93,
+China,1207,陝州,CHN:107,
+China,1207,絳州,CHN:105,
+China,1207,平定州,CHN:166,
+China,1207,忻州,CHN:256,
+China,1207,東平府,CHN:229,
+China,1207,潁州,CHN:279,
+China,1207,懷州,CHN:87,
+China,1207,陝州,CHN:196,
+China,1207,萊州,CHN:125,
+China,1207,涇州,CHN:110,
+China,1207,鄧州,CHN:158,
+China,1207,歸德府,CHN:68,
+China,1207,宿州,CHN:49,
+China,1207,延安府,CHN:267,
+China,1207,益都府,CHN:181,
+China,1207,大名府,CHN:41,
+China,1207,保德州,CHN:12,
+China,1207,慶陽府,CHN:182,
+China,1207,河間府 獻州,CHN:81,
+China,1207,洺州,CHN:64,
+China,1207,鞏州,CHN:59,
+China,1207,兗州 泰安州,CHN:270,
+China,1207,濱州,CHN:248,
+China,1207,鄭州,CHN:119,
+China,1207,衛州,CHN:241,
+China,1207,德順州,CHN:168,
+China,1207,石州,CHN:46,
+China,1207,濮州,CHN:16,
+China,1207,大名府,CHN:35,
+China,1223,JiangnanW,CHN:137,
+China,1223,Fujian,CHN:142,
+China,1223,GuangnanW,CHN:289,
+China,1223,GuangnanE,CHN:52,
+China,1223,JinghuN,CHN:291,
+China,1223,Huainan,CHN:28,
+China,1223,JinghuN,CHN:177,
+China,1223,Liangzhe,CHN:100,
+China,1223,JinghuN,CHN:285,
+China,1223,Fujian,CHN:282,
+China,1223,GuangnanW,CHN:265,
+China,1223,Fujian,CHN:268,
+China,1223,Huainan,CHN:140,
+China,1223,Chengdu,CHN:149,
+China,1223,Liangzhe,CHN:108,
+China,1223,Kuizhou,CHN:204,
+China,1223,JiangnanW,CHN:193,
+China,1223,GuangnanW,CHN:156,
+China,1223,JiangnanE,CHN:91,
+China,1223,JinghuS,CHN:84,
+China,1223,JiangnanW,CHN:94,
+China,1223,JiangnanE,CHN:162,
+China,1223,Fujian,CHN:103,
+China,1223,Kuizhou,CHN:124,
+China,1223,GuangnanW,CHN:139,
+China,1223,GuangnanE,CHN:157,
+China,1223,Liangzhe,CHN:269,
+China,1223,JinghuN,CHN:22,
+China,1223,GuangnanW,CHN:185,
+China,1223,JiangnanW,CHN:292,
+China,1223,GuangnanW,CHN:318,
+China,1223,Liangzhe,CHN:30,
+China,1223,JinghuS,CHN:286,
+China,1223,Chengdu,CHN:184,
+China,1223,JinghuS,CHN:72,
+China,1223,JiangnanE,CHN:62,
+China,1223,JinghuN,CHN:129,
+China,1223,GuangnanE,CHN:92,
+China,1223,GuangnanE,CHN:305,
+China,1223,Huainan,CHN:80,
+China,1223,GuangnanE,CHN:132,
+China,1223,Huainan,CHN:89,
+China,1223,GuangnanE,CHN:198,
+China,1223,Liangzhe,CHN:218,
+China,1223,JiangnanW,CHN:153,
+China,1223,JinghuN,CHN:284,
+China,1223,JiangnanW,CHN:55,
+China,1223,GuangnanE,CHN:146,
+China,1223,Huainan,CHN:143,
+China,1223,Fujian,CHN:54,
+China,1223,Zizhou,CHN:144,
+China,1223,JinghuN,CHN:47,
+China,1223,GuangnanE,CHN:101,
+China,1223,JiangnanW,CHN:160,
+China,1223,GuangnanW,CHN:213,
+China,1223,GuangnanW,CHN:210,
+China,1223,JiangnanW,CHN:102,
+China,1223,Fujian,CHN:53,
+China,1223,JiangnanW,CHN:154,
+China,1223,JiangnanE,CHN:189,
+China,1223,JinghuS,CHN:301,
+China,1223,Fujian,CHN:258,
+China,1223,Jingxi,CHN:255,
+China,1223,JiangnanE,CHN:66,
+China,1223,GuangnanW,CHN:167,
+China,1223,GuangnanW,CHN:307,
+China,1223,Fujian,CHN:300,
+China,1223,JiangnanE,CHN:27,
+China,1223,Fujian,CHN:188,
+China,1223,GuangnanW,CHN:133,
+China,1223,Kuizhou,CHN:227,
+China,1223,Fujian,CHN:233,
+China,1223,JiangnanW,CHN:57,
+China,1223,Liangzhe,CHN:187,
+China,1223,Lizhou,CHN:14,
+China,1223,Liangzhe,CHN:224,
+China,1223,Liangzhe,CHN:242,
+China,1223,GuangnanE,CHN:19,
+China,1223,Liangzhe,CHN:78,
+China,1223,Liangzhe,CHN:86,
+China,1223,GuangnanW,CHN:127,
+China,1223,JinghuS,CHN:21,
+China,1223,GuangnanE,CHN:131,
+China,1223,Jingxi,CHN:257,
+China,1223,Zizhou,CHN:237,
+China,1223,JiangnanE,CHN:155,
+China,1223,JinghuN,CHN:111,
+China,1223,Huainan,CHN:6,
+China,1223,JinghuN,CHN:112,
+China,1223,JinghuN,CHN:90,
+China,1223,Fujian,CHN:199,
+China,1223,GuangnanW,CHN:58,
+China,1223,Kuizhou,CHN:313,
+China,1223,JiangnanE,CHN:319,
+China,1223,Liangzhe,CHN:159,
+China,1223,JinghuN,CHN:293,
+China,1223,JiangnanE,CHN:115,
+China,1223,Jingxi,CHN:295,
+China,1223,Liangzhe,CHN:18,
+China,1223,Lizhou,CHN:77,
+China,1223,JinghuN,CHN:277,
+China,1223,Huainan,CHN:234,
+China,1223,Zizhou,CHN:190,
+China,1223,JinghuN,CHN:17,
+China,1223,Huainan,CHN:271,
+China,1223,Liangzhe,CHN:200,
+China,1223,GuangnanE,CHN:67,
+China,1223,Huainan,CHN:74,
+China,1223,Chengdu,CHN:24,
+China,1223,Liangzhe,CHN:215,
+China,1223,JinghuN,CHN:76,
+China,1223,Chengdu,CHN:151,
+China,1223,GuangnanW,CHN:246,
+China,1223,Liangzhe,CHN:225,
+China,1223,Kuizhou,CHN:202,
+China,1223,Huainan,CHN:61,
+China,1223,Huainan,CHN:214,
+China,1223,Zizhou,CHN:207,
+China,1223,Zizhou,CHN:263,
+China,1223,Zizhou,CHN:315,
+China,1223,Liangzhe,CHN:308,
+China,1223,Kuizhou,CHN:221,
+China,1223,Kuizhou,CHN:317,
+China,1223,Kuizhou,CHN:314,
+China,1223,JinghuN,CHN:247,
+China,1223,GuangnanW,CHN:183,
+China,1223,GuangnanW,CHN:71,
+China,1223,JiangnanE,CHN:104,
+China,1223,Chengdu,CHN:99,
+China,1223,JinghuN,CHN:114,
+China,1223,Lizhou,CHN:141,
+China,1223,JinghuS,CHN:11,
+China,1223,Kuizhou,CHN:287,
+China,1223,JinghuN,CHN:38,
+China,1223,JinghuN,CHN:5,
+China,1223,Huainan,CHN:49,
+China,1223,Huainan,CHN:88,
+China,1223,Chengdu,CHN:147,
+China,1223,Kuizhou,CHN:203,
+China,1223,Kuizhou,CHN:170,
+China,1223,GuangnanW,CHN:128,
+China,1223,Chengdu,CHN:296,
+China,1290,辰州路,CHN:177,
+China,1290,辰州路,CHN:285,
+China,1290,乾寧軍民安撫司 南寧軍 萬安軍 吉陽軍,CHN:185,
+China,1290,南寧路,CHN:318,
+China,1290,廬州路,CHN:80,
+China,1290,南寧路,CHN:213,
+China,1290,南寧路,CHN:307,
+China,1290,福州路,CHN:54,
+China,1290,夔路,CHN:227,
+China,1290,德安府 隨州,CHN:38,
+China,1290,廣德路,CHN:62,
+China,1290,信州路,CHN:66,
+China,1290,興元路,CHN:257,
+China,1290,臨江路,CHN:137,
+China,1290,贛州路,CHN:160,
+China,1290,吉安路,CHN:94,
+China,1290,延平路,CHN:268,
+China,1290,徽州路,CHN:91,
+China,1290,袁州路,CHN:292,
+China,1290,南安路,CHN:153,
+China,1290,漳州路,CHN:300,
+China,1290,婺州路,CHN:108,
+China,1290,贛州路,CHN:57,
+China,1290,平江路,CHN:218,
+China,1290,撫州路,CHN:55,
+China,1290,潮州路,CHN:19,
+China,1290,德慶路,CHN:146,
+China,1290,雷州路,CHN:127,
+China,1290,南雄路,CHN:157,
+China,1290,龍興路,CHN:154,
+China,1290,台州路,CHN:224,
+China,1290,建昌路 南豐州,CHN:102,
+China,1290,廣元路,CHN:14,
+China,1290,揚州路,CHN:28,
+China,1290,漳州路,CHN:142,
+China,1290,辰州路,CHN:47,
+China,1290,建德路,CHN:269,
+China,1290,衢州路,CHN:187,
+China,1290,泉州路,CHN:188,
+China,1290,桂陽州 連州,CHN:132,
+China,1290,饒州路,CHN:189,
+China,1290,寶慶路 武岡路,CHN:11,
+China,1290,重慶路,CHN:204,
+China,1290,辰州路,CHN:22,
+China,1290,桂陽州 連州,CHN:131,
+China,1290,杭州路,CHN:78,
+China,1290,興化路,CHN:258,
+China,1290,寧國路,CHN:162,
+China,1290,澧州路,CHN:129,
+China,1290,湖州路,CHN:86,
+China,1290,汀州路,CHN:233,
+China,1290,溫州路,CHN:242,
+China,1290,夔路,CHN:124,
+China,1290,池州路,CHN:27,
+China,1290,嘉興路,CHN:100,
+China,1290,安慶路,CHN:6,
+China,1290,郴州路,CHN:21,
+China,1290,處州路,CHN:30,
+China,1290,瑞州路,CHN:193,
+China,1290,沅州路,CHN:291,
+China,1290,建寧路,CHN:103,
+China,1290,沅州路,CHN:90,
+China,1290,重慶路,CHN:144,
+China,1290,順慶路,CHN:207,
+China,1290,天臨路,CHN:301,
+China,1290,岳州路,CHN:293,
+China,1290,南康路,CHN:155,
+China,1290,邵武路,CHN:199,
+China,1290,廬州路,CHN:143,
+China,1290,江州路,CHN:115,
+China,1290,常州路 江陰州,CHN:18,
+China,1290,揚州路,CHN:234,
+China,1290,桂陽路,CHN:72,
+China,1290,太平路,CHN:319,
+China,1290,辰州路,CHN:284,
+China,1290,淮安路,CHN:75,
+China,1290,重慶路,CHN:314,
+China,1290,常德路,CHN:17,
+China,1290,揚州路,CHN:74,
+China,1290,安豐路,CHN:140,
+China,1290,成都路,CHN:24,
+China,1290,福州路,CHN:53,
+China,1290,興元路,CHN:77,
+China,1290,慶元路,CHN:159,
+China,1290,紹興路,CHN:200,
+China,1290,中興路,CHN:112,
+China,1290,廣州路,CHN:67,
+China,1290,嘉興路,CHN:215,
+China,1290,衡州路 茶陵州 耒陽州 常寧州,CHN:84,
+China,1290,平江路,CHN:225,
+China,1290,惠州路,CHN:92,
+China,1290,夔路,CHN:202,
+China,1290,重慶路,CHN:313,
+China,1290,南寧路,CHN:210,
+China,1290,夔路,CHN:221,
+China,1290,南寧路,CHN:156,
+China,1290,韶州路,CHN:198,
+China,1290,武昌路,CHN:247,
+China,1290,鎮江路,CHN:308,
+China,1290,揚州路,CHN:271,
+China,1290,集慶路,CHN:104,
+China,1290,靜江路,CHN:71,
+China,1290,泉州路,CHN:282,
+China,1290,永州路,CHN:286,
+China,1290,靖州路,CHN:114,
+China,1290,鬱林州,CHN:289,
+China,1290,淮安路,CHN:214,
+China,1290,潯州路,CHN:265,
+China,1290,欽州路,CHN:133,
+China,1290,廣元路,CHN:141,
+China,1290,循州,CHN:101,
+China,1290,紹慶府,CHN:287,
+China,1290,安豐路,CHN:49,
+China,1290,高州路,CHN:58,
+China,1290,淮安路,CHN:88,
+China,1290,黃州路,CHN:89,
+China,1290,安陸府,CHN:5,
+China,1290,峽州路,CHN:277,
+China,1290,平樂府,CHN:167,
+China,1290,融州,CHN:139,
+China,1290,藤州,CHN:246,
+China,1290,南恩州,CHN:305,
+China,1290,融州,CHN:128,
+China,1290,成都路,CHN:296,
+China,1290,廣州路,CHN:52,
+China,1290,成都路,CHN:315,
+China,1393,Anlu Fu (5),CHN:5,
+China,1393,Songjiang Fu (215),CHN:215,
+China,1393,Shinan Fu (202),CHN:202,
+China,1393,Shiqian Fu (203),CHN:203,
+China,1393,Shizhu Ting (204),CHN:204,
+China,1393,Shunde Fu (205),CHN:205,
+China,1393,Shunning Fu (206),CHN:206,
+China,1393,Shunqing Fu (207),CHN:207,
+China,1393,Suntian Fu (208),CHN:208,
+China,1393,Shuoping Fu (209),CHN:209,
+China,1393,Si'en Fu (210),CHN:210,
+China,1393,Sinan Fu (211),CHN:211,
+China,1393,Sizhou Fu (212),CHN:212,
+China,1393,Cheng Fu (213),CHN:213,
+China,1393,Si Zhou (214),CHN:214,
+China,1393,Songtao Ting (217),CHN:217,
+China,1393,Shaoxing Fu (200),CHN:200,
+China,1393,Suzhou Fu (218),CHN:218,
+China,1393,Suide Zhou (220),CHN:220,
+China,1393,Suiding Fu (221),CHN:221,
+China,1393,Taizhou Fu (224),CHN:224,
+China,1393,Taicang Zhou (225),CHN:225,
+China,1393,Taiping Ting (227),CHN:227,
+China,1393,Taiyuan Fu (228),CHN:228,
+China,1393,Taian Fu (229),CHN:229,
+China,1393,Tengyue Ting (231),CHN:231,
+China,1393,Tianjin Fu (232),CHN:232,
+China,1393,Tingzhou Fu (233),CHN:233,
+China,1393,Tong Zhou (234),CHN:234,
+China,1393,Tong Zhou Fu (235),CHN:235,
+China,1393,Shen Zhou (201),CHN:201,
+China,1393,Shaowu Fu (199),CHN:199,
+China,1393,Tongchuan Fu (237),CHN:237,
+China,1393,Qingzhou Fu (181),CHN:181,
+China,1393,Ningyuan Fu (165),CHN:165,
+China,1393,Pingding Zhou (166),CHN:166,
+China,1393,Pingle Fu (167),CHN:167,
+China,1393,Pingliang Fu (168),CHN:168,
+China,1393,Pingyang Fu (169),CHN:169,
+China,1393,Pingyue ZhiliZhou (170),CHN:170,
+China,1393,Puzhou Fu (171),CHN:171,
+China,1393,Pu'an Ting (172),CHN:172,
+China,1393,Pu'er Fu (173),CHN:173,
+China,1393,Gan Zhou (176),CHN:176,
+China,1393,Qianzhou Ting (177),CHN:177,
+China,1393,Qin Zhou (178),CHN:178,
+China,1393,Qin Zhou (179),CHN:179,
+China,1393,Qingyang Fu (182),CHN:182,
+China,1393,Shaozhou Fu (198),CHN:198,
+China,1393,Qingyuan Fu (183),CHN:183,
+China,1393,Qiong Zhou (184),CHN:184,
+China,1393,Qiongzhou Fu (185),CHN:185,
+China,1393,Qujing Fu (186),CHN:186,
+China,1393,Quzhou Fu (187),CHN:187,
+China,1393,Quanzhou Fu (188),CHN:188,
+China,1393,Raozhou Fu (189),CHN:189,
+China,1393,Renhuai Ting (190),CHN:190,
+China,1393,Runing Fu (191),CHN:191,
+China,1393,Ru Zhou (192),CHN:192,
+China,1393,Ruizhou Fu (193),CHN:193,
+China,1393,Shan Zhou (196),CHN:196,
+China,1393,Shang Zhou (197),CHN:197,
+China,1393,Tongren Fu (236),CHN:236,
+China,1393,Weihui Fu (241),CHN:241,
+China,1393,Ningguo Fu (162),CHN:162,
+China,1393,Changsha Fu (301),CHN:301,
+China,1393,Yongzhou Fu (286),CHN:286,
+China,1393,Youyang Zhou (287),CHN:287,
+China,1393,Yulin Fu (288),CHN:288,
+China,1393,Yulin Zhou (289),CHN:289,
+China,1393,Yuanjiang Zhou (290),CHN:290,
+China,1393,Yuanzhou Fu (291),CHN:291,
+China,1393,Yuanzhou Fu (292),CHN:292,
+China,1393,Yuezhou Fu (293),CHN:293,
+China,1393,Yunnan Fu (294),CHN:294,
+China,1393,Yunyang Fu (295),CHN:295,
+China,1393,Ze Zhou (297),CHN:297,
+China,1393,Zhangde Fu (299),CHN:299,
+China,1393,Zhangzhou Fu (300),CHN:300,
+China,1393,Zhaotong Fu (302),CHN:302,
+China,1393,Yongshun Fu (284),CHN:284,
+China,1393,Zhao Zhou (304),CHN:304,
+China,1393,Zhaoqing Fu (305),CHN:305,
+China,1393,Zhen'an Fu (307),CHN:307,
+China,1393,Zhenjiang Fu (308),CHN:308,
+China,1393,Zhenyuan Zhou (309),CHN:309,
+China,1393,Zhenyuan Fu (310),CHN:310,
+China,1393,Zhengding Fu (311),CHN:311,
+China,1393,Zhong Zhou (313),CHN:313,
+China,1393,Chongqing Fu (314),CHN:314,
+China,1393,Zi Zhou (315),CHN:315,
+China,1393,Zunhua Zhou (316),CHN:316,
+China,1393,Zunyi Fu (317),CHN:317,
+China,1393,Taipingfu (Guangxi) (318),CHN:318,
+China,1393,Yongsui Ting (285),CHN:285,
+China,1393,Yongping Fu (283),CHN:283,
+China,1393,Wenzhou Fu (242),CHN:242,
+China,1393,Xuyong Ting (262),CHN:262,
+China,1393,Wuzhou Fu (246),CHN:246,
+China,1393,Wuchang Fu (247),CHN:247,
+China,1393,Wuding Fu (248),CHN:248,
+China,1393,Wuding Zhou (249),CHN:249,
+China,1393,Xi'an Fu (250),CHN:250,
+China,1393,Xi Zhou (254),CHN:254,
+China,1393,Xiangyang Fu (255),CHN:255,
+China,1393,Xin Zhou (256),CHN:256,
+China,1393,Xing'an Fu (257),CHN:257,
+China,1393,Xinghua Fu (258),CHN:258,
+China,1393,Xingyi Fu (259),CHN:259,
+China,1393,Xuzhou Fu (260),CHN:260,
+China,1393,Xu Zhou (261),CHN:261,
+China,1393,Xuzhou Fu (263),CHN:263,
+China,1393,Yongchun Zhou (282),CHN:282,
+China,1393,Xunzhou Fu (265),CHN:265,
+China,1393,Yazhou Fu (266),CHN:266,
+China,1393,Yan'an Fu (267),CHN:267,
+China,1393,Yanping Fu (268),CHN:268,
+China,1393,Yanzhou Fu (269),CHN:269,
+China,1393,Yanzhou Fu (270),CHN:270,
+China,1393,Yangzhou Fu (271),CHN:271,
+China,1393,Yizhou Fu (276),CHN:276,
+China,1393,Yichang Fu (277),CHN:277,
+China,1393,Yi Zhou (278),CHN:278,
+China,1393,Yingzhou Fu (279),CHN:279,
+China,1393,Yongbei Ting (280),CHN:280,
+China,1393,Yongchang Fu (281),CHN:281,
+China,1393,Ningwu Fu (163),CHN:163,
+China,1393,Ningdu Zhou (160),CHN:160,
+China,1393,Anqing Fu (6),CHN:6,
+China,1393,Guangping Fu (64),CHN:64,
+China,1393,Fengxiang Fu (48),CHN:48,
+China,1393,Fengyang Fu (49),CHN:49,
+China,1393,Fu Zhou (51),CHN:51,
+China,1393,Fogang Ting (52),CHN:52,
+China,1393,Funing Fu (53),CHN:53,
+China,1393,Fuzhou Fu (54),CHN:54,
+China,1393,Fuzhou Fu (55),CHN:55,
+China,1393,Ganzhou Fu (57),CHN:57,
+China,1393,Gaozhou Fu (58),CHN:58,
+China,1393,Gongchang Fu (59),CHN:59,
+China,1393,Guang Zhou (61),CHN:61,
+China,1393,Guangde Zhou (62),CHN:62,
+China,1393,Guangnan Fu (63),CHN:63,
+China,1393,Guangxi Zhou (65),CHN:65,
+China,1393,Fenzhou Fu (46),CHN:46,
+China,1393,Guangxin Fu (66),CHN:66,
+China,1393,Guangzhou Fu (67),CHN:67,
+China,1393,Guide Fu (68),CHN:68,
+China,1393,Guiyang Fu (70),CHN:70,
+China,1393,Guilin Fu (71),CHN:71,
+China,1393,Guiyang Zhou (72),CHN:72,
+China,1393,Haimen Ting (74),CHN:74,
+China,1393,Hai Zhou (75),CHN:75,
+China,1393,Hanyang Fu (76),CHN:76,
+China,1393,Hanzhong Fu (77),CHN:77,
+China,1393,Hangzhou Fu (78),CHN:78,
+China,1393,He Zhou (80),CHN:80,
+China,1393,Hejian Fu (81),CHN:81,
+China,1393,Fenghuang Ting (47),CHN:47,
+China,1393,Duyun Fu (44),CHN:44,
+China,1393,Hengzhou Fu (84),CHN:84,
+China,1393,Chengdufu (24),CHN:24,
+China,1393,Anshun Fu (7),CHN:7,
+China,1393,Baoqing Fu (11),CHN:11,
+China,1393,Baode Zhou (12),CHN:12,
+China,1393,Baoding Fu (13),CHN:13,
+China,1393,Baoning Fu (14),CHN:14,
+China,1393,Bin Zhou (15),CHN:15,
+China,1393,Caozhou Fu (16),CHN:16,
+China,1393,Changde Fu (17),CHN:17,
+China,1393,Changzhou Fu (18),CHN:18,
+China,1393,Chaozhou Fu (19),CHN:19,
+China,1393,Chen Zhou (21),CHN:21,
+China,1393,Chenzhou Fu (22),CHN:22,
+China,1393,Chenzhou Fu (23),CHN:23,
+China,1393,Chengjiang Fu (26),CHN:26,
+China,1393,Dongchuan Fu (42),CHN:42,
+China,1393,Chizhou Fu (27),CHN:27,
+China,1393,Chu Zhou (28),CHN:28,
+China,1393,Chuxiong Fu (29),CHN:29,
+China,1393,Chuzhou Fu (30),CHN:30,
+China,1393,Dading Fu (32),CHN:32,
+China,1393,Dali Fu (33),CHN:33,
+China,1393,Daming Fu (35),CHN:35,
+China,1393,Datong Fu (36),CHN:36,
+China,1393,Dai Zhou (37),CHN:37,
+China,1393,De'an Fu (38),CHN:38,
+China,1393,Dengzhou Fu (39),CHN:39,
+China,1393,Ding Zhou (40),CHN:40,
+China,1393,Dongchang Fu (41),CHN:41,
+China,1393,Henan Fu (82),CHN:82,
+China,1393,Huzhou Fu (86),CHN:86,
+China,1393,Ningpo Fu (159),CHN:159,
+China,1393,Longyan Zhou (142),CHN:142,
+China,1393,Liping Fu (128),CHN:128,
+China,1393,Li Zhou (129),CHN:129,
+China,1393,Lijiang Fu (130),CHN:130,
+China,1393,Lianshan Ting (131),CHN:131,
+China,1393,Lian Zhou (132),CHN:132,
+China,1393,Lianzhou Fu (133),CHN:133,
+China,1393,Liao Zhou (135),CHN:135,
+China,1393,Linan Fu (136),CHN:136,
+China,1393,Linjiang Fu (137),CHN:137,
+China,1393,Linqing Zhou (138),CHN:138,
+China,1393,Liuzhou Fu (139),CHN:139,
+China,1393,Liu'an Zhou (140),CHN:140,
+China,1393,Long'an Fu (141),CHN:141,
+China,1393,Luzhou Fu (143),CHN:143,
+China,1393,Lan Zhoufu (126),CHN:126,
+China,1393,Lu Zhou (144),CHN:144,
+China,1393,Lu'an Fu (145),CHN:145,
+China,1393,Luoding Zhou (146),CHN:146,
+China,1393,Mao Zhou (147),CHN:147,
+China,1393,Mei Zhou (149),CHN:149,
+China,1393,Menghua Ting (150),CHN:150,
+China,1393,Mian Zhou (151),CHN:151,
+China,1393,Nan’an Fu (153),CHN:153,
+China,1393,Nanchang Fu (154),CHN:154,
+China,1393,Nankang Fu (155),CHN:155,
+China,1393,Nanning Fu (156),CHN:156,
+China,1393,Nanxiong Zhou (157),CHN:157,
+China,1393,Nanyang Fu (158),CHN:158,
+China,1393,Leizhou Fu (127),CHN:127,
+China,1393,Laizhou Fu (125),CHN:125,
+China,1393,Huaiqing Fu (87),CHN:87,
+China,1393,Jianchang Fu (102),CHN:102,
+China,1393,Huaian Fu (88),CHN:88,
+China,1393,Huangzhou Fu (89),CHN:89,
+China,1393,Huangzhou Ting (90),CHN:90,
+China,1393,Huizhou Fu (91),CHN:91,
+China,1393,Huizhou Fu (92),CHN:92,
+China,1393,Huo Zhou (93),CHN:93,
+China,1393,Ji’an Fu (94),CHN:94,
+China,1393,Jinan Fu (96),CHN:96,
+China,1393,Jining Zhou (97),CHN:97,
+China,1393,Ji Zhou (98),CHN:98,
+China,1393,Jiading Fu (99),CHN:99,
+China,1393,Jiaxing Fu (100),CHN:100,
+China,1393,Jiaying Zhou (101),CHN:101,
+China,1393,Jianning Fu (103),CHN:103,
+China,1393,Kuizhou Fu (124),CHN:124,
+China,1393,Jiangning Fu (104),CHN:104,
+China,1393,Jiang Zhou (105),CHN:105,
+China,1393,Jie Zhou (106),CHN:106,
+China,1393,Jie Zhou (107),CHN:107,
+China,1393,Jinhua Fu (108),CHN:108,
+China,1393,Jing Zhou (110),CHN:110,
+China,1393,Jingmen Zhou (111),CHN:111,
+China,1393,Jingzhou Fu (112),CHN:112,
+China,1393,Jingdong Ting (113),CHN:113,
+China,1393,Jing Zhou (114),CHN:114,
+China,1393,Jiujiang Fu (115),CHN:115,
+China,1393,Kaifeng Fu (119),CHN:119,
+China,1393,Kaihua Fu (120),CHN:120,
+China,1393,Taiping Fu (319),CHN:319,
+China,1820,Anlu Fu (5),CHN:5,
+China,1820,Shinan Fu (202),CHN:202,
+China,1820,Shizhu Ting (204),CHN:204,
+China,1820,Shunde Fu (205),CHN:205,
+China,1820,Shunning Fu (206),CHN:206,
+China,1820,Shunqing Fu (207),CHN:207,
+China,1820,Suntian Fu (208),CHN:208,
+China,1820,Shuoping Fu (209),CHN:209,
+China,1820,Si'en Fu (210),CHN:210,
+China,1820,Sinan Fu (211),CHN:211,
+China,1820,Sizhou Fu (212),CHN:212,
+China,1820,Cheng Fu (213),CHN:213,
+China,1820,Si Zhou (214),CHN:214,
+China,1820,Songjiang Fu (215),CHN:215,
+China,1820,Songpan Ting (216),CHN:216,
+China,1820,Songtao Ting (217),CHN:217,
+China,1820,Suzhou Fu (218),CHN:218,
+China,1820,Su Zhou (219),CHN:219,
+China,1820,Suide Zhou (220),CHN:220,
+China,1820,Suiding Fu (221),CHN:221,
+China,1820,Taiwan Fu (223),CHN:223,
+China,1820,Taizhou Fu (224),CHN:224,
+China,1820,Taicang Zhou (225),CHN:225,
+China,1820,Taiping Ting (227),CHN:227,
+China,1820,Taiyuan Fu (228),CHN:228,
+China,1820,Taian Fu (229),CHN:229,
+China,1820,Tengyue Ting (231),CHN:231,
+China,1820,Tianjin Fu (232),CHN:232,
+China,1820,Tingzhou Fu (233),CHN:233,
+China,1820,Tong Zhou (234),CHN:234,
+China,1820,Tong Zhou Fu (235),CHN:235,
+China,1820,Shiqian Fu (203),CHN:203,
+China,1820,Shen Zhou (201),CHN:201,
+China,1820,Anqing Fu (6),CHN:6,
+China,1820,Shaoxing Fu (200),CHN:200,
+China,1820,Ningyuan Fu (165),CHN:165,
+China,1820,Pingding Zhou (166),CHN:166,
+China,1820,Pingle Fu (167),CHN:167,
+China,1820,Pingliang Fu (168),CHN:168,
+China,1820,Pingyang Fu (169),CHN:169,
+China,1820,Pingyue ZhiliZhou (170),CHN:170,
+China,1820,Puzhou Fu (171),CHN:171,
+China,1820,Pu'an Ting (172),CHN:172,
+China,1820,Gan Zhou (176),CHN:176,
+China,1820,Qianzhou Ting (177),CHN:177,
+China,1820,Qin Zhou (178),CHN:178,
+China,1820,Qin Zhou (179),CHN:179,
+China,1820,Qingzhou Fu (181),CHN:181,
+China,1820,Qingyang Fu (182),CHN:182,
+China,1820,Qingyuan Fu (183),CHN:183,
+China,1820,Qiong Zhou (184),CHN:184,
+China,1820,Qiongzhou Fu (185),CHN:185,
+China,1820,Qujing Fu (186),CHN:186,
+China,1820,Quzhou Fu (187),CHN:187,
+China,1820,Quanzhou Fu (188),CHN:188,
+China,1820,Raozhou Fu (189),CHN:189,
+China,1820,Renhuai Ting (190),CHN:190,
+China,1820,Runing Fu (191),CHN:191,
+China,1820,Ru Zhou (192),CHN:192,
+China,1820,Ruizhou Fu (193),CHN:193,
+China,1820,Shan Zhou (196),CHN:196,
+China,1820,Shang Zhou (197),CHN:197,
+China,1820,Shaozhou Fu (198),CHN:198,
+China,1820,Shaowu Fu (199),CHN:199,
+China,1820,Tongren Fu (236),CHN:236,
+China,1820,Tongchuan Fu (237),CHN:237,
+China,1820,Weihui Fu (241),CHN:241,
+China,1820,Wenzhou Fu (242),CHN:242,
+China,1820,Yongshun Fu (284),CHN:284,
+China,1820,Yongsui Ting (285),CHN:285,
+China,1820,Yongzhou Fu (286),CHN:286,
+China,1820,Youyang Zhou (287),CHN:287,
+China,1820,Yulin Fu (288),CHN:288,
+China,1820,Yulin Zhou (289),CHN:289,
+China,1820,Yuanzhou Fu (291),CHN:291,
+China,1820,Yuanzhou Fu (292),CHN:292,
+China,1820,Yuezhou Fu (293),CHN:293,
+China,1820,Yunnan Fu (294),CHN:294,
+China,1820,Yunyang Fu (295),CHN:295,
+China,1820,Zagu Ting (296),CHN:296,
+China,1820,Ze Zhou (297),CHN:297,
+China,1820,Zhangde Fu (299),CHN:299,
+China,1820,Zhangzhou Fu (300),CHN:300,
+China,1820,Changsha Fu (301),CHN:301,
+China,1820,Zhao Zhou (304),CHN:304,
+China,1820,Zhaoqing Fu (305),CHN:305,
+China,1820,Zhen'an Fu (307),CHN:307,
+China,1820,Zhenjiang Fu (308),CHN:308,
+China,1820,Zhenyuan Fu (310),CHN:310,
+China,1820,Zhengding Fu (311),CHN:311,
+China,1820,Zhong Zhou (313),CHN:313,
+China,1820,Chongqing Fu (314),CHN:314,
+China,1820,Zi Zhou (315),CHN:315,
+China,1820,Zunhua Zhou (316),CHN:316,
+China,1820,Zunyi Fu (317),CHN:317,
+China,1820,Taipingfu (Guangxi) (318),CHN:318,
+China,1820,Taiping Fu (319),CHN:319,
+China,1820,Yongping Fu (283),CHN:283,
+China,1820,Yongchun Zhou (282),CHN:282,
+China,1820,Yongchang Fu (281),CHN:281,
+China,1820,Xu Zhou (261),CHN:261,
+China,1820,Wuzhou Fu (246),CHN:246,
+China,1820,Wuchang Fu (247),CHN:247,
+China,1820,Wuding Fu (248),CHN:248,
+China,1820,Wuding Zhou (249),CHN:249,
+China,1820,Xi'an Fu (250),CHN:250,
+China,1820,Xining Fu (252),CHN:252,
+China,1820,Xi Zhou (254),CHN:254,
+China,1820,Xiangyang Fu (255),CHN:255,
+China,1820,Xin Zhou (256),CHN:256,
+China,1820,Xing'an Fu (257),CHN:257,
+China,1820,Xinghua Fu (258),CHN:258,
+China,1820,Xingyi Fu (259),CHN:259,
+China,1820,Xuzhou Fu (260),CHN:260,
+China,1820,Xuyong Ting (262),CHN:262,
+China,1820,Yongbei Ting (280),CHN:280,
+China,1820,Xuzhou Fu (263),CHN:263,
+China,1820,Xuanhua Fu (264),CHN:264,
+China,1820,Xunzhou Fu (265),CHN:265,
+China,1820,Yazhou Fu (266),CHN:266,
+China,1820,Yan'an Fu (267),CHN:267,
+China,1820,Yanping Fu (268),CHN:268,
+China,1820,Yanzhou Fu (269),CHN:269,
+China,1820,Yanzhou Fu (270),CHN:270,
+China,1820,Yangzhou Fu (271),CHN:271,
+China,1820,Yizhou Fu (276),CHN:276,
+China,1820,Yichang Fu (277),CHN:277,
+China,1820,Yi Zhou (278),CHN:278,
+China,1820,Yingzhou Fu (279),CHN:279,
+China,1820,Ningxia Fu (164),CHN:164,
+China,1820,Ningwu Fu (163),CHN:163,
+China,1820,Ningguo Fu (162),CHN:162,
+China,1820,Huzhou Fu (86),CHN:86,
+China,1820,Fengxiang Fu (48),CHN:48,
+China,1820,Fengyang Fu (49),CHN:49,
+China,1820,Fu Zhou (51),CHN:51,
+China,1820,Fogang Ting (52),CHN:52,
+China,1820,Funing Fu (53),CHN:53,
+China,1820,Fuzhou Fu (54),CHN:54,
+China,1820,Fuzhou Fu (55),CHN:55,
+China,1820,Ganzhou Fu (56),CHN:56,
+China,1820,Ganzhou Fu (57),CHN:57,
+China,1820,Gaozhou Fu (58),CHN:58,
+China,1820,Gongchang Fu (59),CHN:59,
+China,1820,Guang Zhou (61),CHN:61,
+China,1820,Guangde Zhou (62),CHN:62,
+China,1820,Guangping Fu (64),CHN:64,
+China,1820,Guangxi Zhou (65),CHN:65,
+China,1820,Guangxin Fu (66),CHN:66,
+China,1820,Guangzhou Fu (67),CHN:67,
+China,1820,Guide Fu (68),CHN:68,
+China,1820,Guiyang Fu (70),CHN:70,
+China,1820,Guilin Fu (71),CHN:71,
+China,1820,Guiyang Zhou (72),CHN:72,
+China,1820,Haimen Ting (74),CHN:74,
+China,1820,Hai Zhou (75),CHN:75,
+China,1820,Hanyang Fu (76),CHN:76,
+China,1820,Hanzhong Fu (77),CHN:77,
+China,1820,Hangzhou Fu (78),CHN:78,
+China,1820,He Zhou (80),CHN:80,
+China,1820,Hejian Fu (81),CHN:81,
+China,1820,Henan Fu (82),CHN:82,
+China,1820,Fenghuang Ting (47),CHN:47,
+China,1820,Fenzhou Fu (46),CHN:46,
+China,1820,Duyun Fu (44),CHN:44,
+China,1820,Chenzhou Fu (23),CHN:23,
+China,1820,Anshun Fu (7),CHN:7,
+China,1820,Anxi Zhou (8),CHN:8,
+China,1820,Baoqing Fu (11),CHN:11,
+China,1820,Baode Zhou (12),CHN:12,
+China,1820,Baoding Fu (13),CHN:13,
+China,1820,Baoning Fu (14),CHN:14,
+China,1820,Bin Zhou (15),CHN:15,
+China,1820,Caozhou Fu (16),CHN:16,
+China,1820,Changde Fu (17),CHN:17,
+China,1820,Changzhou Fu (18),CHN:18,
+China,1820,Chaozhou Fu (19),CHN:19,
+China,1820,Chen Zhou (21),CHN:21,
+China,1820,Chenzhou Fu (22),CHN:22,
+China,1820,Chengdufu (24),CHN:24,
+China,1820,Dongchang Fu (41),CHN:41,
+China,1820,Chengjiang Fu (26),CHN:26,
+China,1820,Chizhou Fu (27),CHN:27,
+China,1820,Chu Zhou (28),CHN:28,
+China,1820,Chuxiong Fu (29),CHN:29,
+China,1820,Chuzhou Fu (30),CHN:30,
+China,1820,Dading Fu (32),CHN:32,
+China,1820,Dali Fu (33),CHN:33,
+China,1820,Daming Fu (35),CHN:35,
+China,1820,Datong Fu (36),CHN:36,
+China,1820,Dai Zhou (37),CHN:37,
+China,1820,De'an Fu (38),CHN:38,
+China,1820,Dengzhou Fu (39),CHN:39,
+China,1820,Ding Zhou (40),CHN:40,
+China,1820,Hengzhou Fu (84),CHN:84,
+China,1820,Huaiqing Fu (87),CHN:87,
+China,1820,Ningdu Zhou (160),CHN:160,
+China,1820,Huaian Fu (88),CHN:88,
+China,1820,Li Zhou (129),CHN:129,
+China,1820,Lijiang Fu (130),CHN:130,
+China,1820,Lianshan Ting (131),CHN:131,
+China,1820,Lian Zhou (132),CHN:132,
+China,1820,Lianzhou Fu (133),CHN:133,
+China,1820,Liangzhou Fu (134),CHN:134,
+China,1820,Liao Zhou (135),CHN:135,
+China,1820,Linan Fu (136),CHN:136,
+China,1820,Linjiang Fu (137),CHN:137,
+China,1820,Linqing Zhou (138),CHN:138,
+China,1820,Liuzhou Fu (139),CHN:139,
+China,1820,Liu'an Zhou (140),CHN:140,
+China,1820,Long'an Fu (141),CHN:141,
+China,1820,Longyan Zhou (142),CHN:142,
+China,1820,Luzhou Fu (143),CHN:143,
+China,1820,Lu Zhou (144),CHN:144,
+China,1820,Lu'an Fu (145),CHN:145,
+China,1820,Luoding Zhou (146),CHN:146,
+China,1820,Mao Zhou (147),CHN:147,
+China,1820,Mei Zhou (149),CHN:149,
+China,1820,Menghua Ting (150),CHN:150,
+China,1820,Mian Zhou (151),CHN:151,
+China,1820,Nan’an Fu (153),CHN:153,
+China,1820,Nanchang Fu (154),CHN:154,
+China,1820,Nankang Fu (155),CHN:155,
+China,1820,Nanning Fu (156),CHN:156,
+China,1820,Nanxiong Zhou (157),CHN:157,
+China,1820,Nanyang Fu (158),CHN:158,
+China,1820,Ningpo Fu (159),CHN:159,
+China,1820,Liping Fu (128),CHN:128,
+China,1820,Leizhou Fu (127),CHN:127,
+China,1820,Lan Zhoufu (126),CHN:126,
+China,1820,Jianning Fu (103),CHN:103,
+China,1820,Huangzhou Fu (89),CHN:89,
+China,1820,Huangzhou Ting (90),CHN:90,
+China,1820,Huizhou Fu (91),CHN:91,
+China,1820,Huizhou Fu (92),CHN:92,
+China,1820,Huo Zhou (93),CHN:93,
+China,1820,Ji’an Fu (94),CHN:94,
+China,1820,Jinan Fu (96),CHN:96,
+China,1820,Jining Zhou (97),CHN:97,
+China,1820,Ji Zhou (98),CHN:98,
+China,1820,Jiading Fu (99),CHN:99,
+China,1820,Jiaxing Fu (100),CHN:100,
+China,1820,Jiaying Zhou (101),CHN:101,
+China,1820,Jianchang Fu (102),CHN:102,
+China,1820,Jiangning Fu (104),CHN:104,
+China,1820,Laizhou Fu (125),CHN:125,
+China,1820,Jiang Zhou (105),CHN:105,
+China,1820,Jie Zhou (106),CHN:106,
+China,1820,Jie Zhou (107),CHN:107,
+China,1820,Jinhua Fu (108),CHN:108,
+China,1820,Jing Zhou (110),CHN:110,
+China,1820,Jingmen Zhou (111),CHN:111,
+China,1820,Jingzhou Fu (112),CHN:112,
+China,1820,Jingdong Ting (113),CHN:113,
+China,1820,Jing Zhou (114),CHN:114,
+China,1820,Jiujiang Fu (115),CHN:115,
+China,1820,Kaifeng Fu (119),CHN:119,
+China,1820,Kaihua Fu (120),CHN:120,
+China,1820,Kuizhou Fu (124),CHN:124,
+China,1820,Chengde Fu (321),CHN:321,

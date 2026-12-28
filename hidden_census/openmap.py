@@ -1,0 +1,449 @@
+"""The open map: people by region of Europe and East Asia, 1000 to 1800, worked out only from counts that may be passed on.
+
+Everything is read from the tables in open_map/. Two ways to use it:
+
+    from hidden_census import openmap
+    openmap.people("Florence", 1600)        # number, range, the counts behind it, their sources
+    openmap.people(lat=48.2, lon=16.4, year=1527)
+    openmap.regions("Italy"), openmap.country("Italy", 1600), openmap.counts("Florence")
+    openmap.compare_with_hyde("France", 1600)
+    openmap.hide("Italy", 1595)             # take a count away, work it out from the others, score it
+    openmap.rebuild()                       # work out every number again from the counts
+
+or the same on the command line: python -m hidden_census people Florence 1600 [--json]
+"""
+from __future__ import annotations
+
+import difflib
+import json
+import unicodedata
+from functools import lru_cache
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+DATA = Path(__file__).resolve().parent.parent / "open_map"
+CENTURIES = [1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700, 1800]
+HYDE_YEARS = [1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700, 1720, 1750, 1780, 1800]
+
+
+@lru_cache
+def table(name: str) -> pd.DataFrame:
+    """One of the tables in open_map/ (without .csv)."""
+    f = DATA / f"{name}.csv"
+    return pd.read_csv(f if f.exists() else f"{f}.gz", keep_default_na=False, na_values=[""], dtype={"count": str})
+
+
+# ------------------------------------------------------------------ find a region
+
+def _key(s: str) -> str:
+    s = unicodedata.normalize("NFD", str(s).replace("ł", "l").replace("ø", "o").replace("đ", "d").replace("ß", "ss"))
+    return "".join(c for c in s.lower() if c.isalnum() and ord(c) < 128)
+
+
+def find(place: str) -> pd.DataFrame:
+    """Regions for a name: a region id, a region, or a town of today. Empty when nothing fits."""
+    r, k = table("regions"), _key(place)
+    hit = r[r.region_id == place]
+    if hit.empty:   # Hangzhou means Hangzhou Fu
+        hit = r[r.region.map(_key).isin([k, k + "fu", k + "zhou", k + "ting"])]
+    if hit.empty:
+        hit = r[r.other_names.fillna("").map(lambda s: k in {_key(x) for x in s.split(";")})]
+    if hit.empty:
+        t = table("towns")
+        t = t[t.town.map(_key) == k]
+        if t.empty:
+            t = table("towns")
+            t = t[t.other_names.fillna("").map(lambda s: k in {_key(x) for x in s.split(";")})]
+        if len(t):   # several towns with one name: the largest
+            hit = r[r.region_id == t.sort_values("people_today").region_id.iloc[-1]]
+    if hit.empty and len(k) > 3:
+        hit = r[r.region.map(_key).str.contains(k, regex=False)]
+    return hit
+
+
+def region_at(lat: float, lon: float) -> str | None:
+    """Region id for a place on the map, or None. China is left out, because its old borders may not be passed on."""
+    c = table("cells")
+    row, col = int((90 - lat) * 12), int((lon + 180) * 12)
+    c = c[(c.row == row) & (c.first_col <= col) & (c.last_col >= col)]
+    return None if c.empty else c.region_id.iloc[0]
+
+
+def _one(place, lat, lon) -> pd.Series:
+    if place is None:
+        rid = region_at(lat, lon)
+        if rid is None:
+            raise LookupError("No region at this place. The map covers Europe, Japan and Korea by coordinates; for China use a name such as 'Hangzhou Fu'.")
+        return table("regions").set_index("region_id", drop=False).loc[rid]
+    hit = find(place)
+    if len(hit) == 1:
+        return hit.iloc[0]
+    if hit.empty:
+        names = {_key(n): n for n in list(table("regions").region) + list(table("towns").town)}
+        near = [names[k] for k in difflib.get_close_matches(_key(place), names, 5, .75)]
+        raise LookupError(f"No region called {place!r}." + (f" Do you mean {', '.join(near)}?" if near else ""))
+    raise LookupError(f"{place!r} fits several regions, give the region_id: " + ", ".join(f"{a} ({b}, {p if isinstance(p, str) else c})" for a, b, c, p in hit[["region_id", "region", "country", "province_1820"]].values[:12]))
+
+
+# ------------------------------------------------------------------ questions
+
+def _centuries(year: int) -> tuple[int, int, float]:
+    if not 1000 <= year <= 1800:
+        raise ValueError("The map covers the years 1000 to 1800.")
+    a = min(year // 100 * 100, 1700)
+    return a, a + 100, (year - a) / 100
+
+
+def _at(d: pd.DataFrame, year: int) -> dict:
+    """Between two centuries: a straight line on the log scale, with a range that holds both of them."""
+    a, b, w = _centuries(year)
+    d = d.set_index("year")
+    if w in (0, 1):
+        r = d.loc[b if w else a]
+        return dict(people=int(r.people), low=int(r.low), high=int(r.high), hyde_people=int(r.hyde_people), interpolated=False)
+    f = lambda c: int(round(np.exp((1 - w) * np.log(max(d[c][a], 1)) + w * np.log(max(d[c][b], 1))), -2))
+    return dict(people=f("people"), low=int(min(d.low[a], d.low[b])), high=int(max(d.high[a], d.high[b])), hyde_people=f("hyde_people"), interpolated=True)
+
+
+def counts(place: str | None = None, lat: float | None = None, lon: float | None = None) -> pd.DataFrame:
+    """The old counts that cover a region: year, old unit, number, what was counted, source."""
+    rid = _one(place, lat, lon).region_id
+    p = table("places")
+    p = p[p.region_id == rid].merge(table("counts"), on=["country", "count", "unit"]).merge(table("sources")[["source_id", "source", "link", "licence"]], on="source_id")
+    return p.sort_values("year")[["year", "unit", "part", "number", "counted", "kind", "source", "link", "licence"]].reset_index(drop=True)
+
+
+def people(place: str | None = None, year: int = 1500, lat: float | None = None, lon: float | None = None) -> dict:
+    """How many people lived in a region, how sure this is, and what it rests on."""
+    r = _one(place, lat, lon)
+    a, b, w = _centuries(year)
+    e = table("estimates")
+    e = e[e.region_id == r.region_id]
+    out = dict(region_id=r.region_id, region=r.region, country=r.country, year=int(year), **_at(e, year))
+    out["evidence"] = e.set_index("year").loc[b if w == 1 else a].evidence
+    if out["interpolated"]:   # the share of the region comes from the rule for this very year, only the total of the country is a straight line
+        t, s = country(r.country, year), _country(r.country).at(year).set_index("region_id").loc[r.region_id]
+        n, x = t["people"] * s.share, np.exp(np.hypot(s.width, np.log(t["high"] / t["low"]) / 2))
+        out.update({k: _three(v) for k, v in dict(people=n, low=n / x, high=n * x).items()}, evidence=s.evidence)
+    c = counts(r.region_id)
+    c = c[c.unit != "rest"]
+    if len(c):
+        own = c[(c.part.isna()) | (c.part >= .5)]
+        own = own if len(own) else c
+        out["closest_count"] = int(own.year.iloc[(own.year - year).abs().argmin()])
+        out["years_to_closest_count"] = int(abs(out["closest_count"] - year))
+        q = own[own.year == out["closest_count"]].iloc[0]
+        t = table("places")
+        t = t[(t.country == r.country) & (t.unit == q.unit) & t["count"].isin(table("counts")[(table("counts").year == q.year) & (table("counts").country == r.country)]["count"])]
+        out["regions_in_that_unit"] = int(t.region_id.nunique())
+        out["counts"] = [dict(year=int(x.year), unit=x.unit, number=float(x.number), counted=x.counted, kind=x.kind, source=x.source, link=x.link if isinstance(x.link, str) else None) for x in c.itertuples()]
+    else:
+        out["counts"] = []
+    held = _range()["held_percent"].get(r.country)
+    notes = ["The range is meant to hold the true number in 8 of 10 cases. " + (f"On hidden counts of this country it held {held} %." if held else "It was not tested in this country.")]
+    if out["interpolated"]:
+        notes.append(f"The total of the country is a straight line between {a} and {b}. It does not know what happened in between (for example the plague of 1348).")
+    if out.get("regions_in_that_unit", 1) > 1:
+        notes.append(f"The closest count covers {out['regions_in_that_unit']} regions together. How its people divide among them rests on other counts, HYDE and the land.")
+    if out["evidence"] in ("before the first count", "no old count"):
+        notes.append("There is no count of this region from this time or before. The number carries a later pattern back: treat it as a rough guess.")
+    out["notes"] = notes
+    return out
+
+
+def country(name: str, year: int) -> dict:
+    """People of a whole country (in the map's groups of countries) in a year."""
+    t = table("countries")
+    c = [x for x in t.country.unique() if _key(name) in _key(x)]
+    if len(c) != 1:
+        raise LookupError(f"Give one of: {', '.join(t.country.unique())}")
+    return dict(country=c[0], year=int(year), **_at(t[t.country == c[0]], year))
+
+
+def regions(name: str | None = None) -> pd.DataFrame:
+    """All regions, or those of one country or state."""
+    r = table("regions")
+    return r if name is None else r[[_key(name) in _key(f"{a}") or _key(name) == _key(b) for a, b in r[["country", "state_today"]].values]]
+
+
+def compare_with_hyde(name: str | None = None, year: int = 1500) -> pd.DataFrame:
+    """Our number and HYDE's for every region, with the shares of the whole. attrs['percent_elsewhere']: people that the two put in different regions."""
+    a, b, w = _centuries(year)
+    e = table("estimates")
+    e = e[(e.year == (a if w < .5 else b)) & e.region_id.isin(regions(name).region_id)]
+    s, h = e.people / e.people.sum(), e.hyde_people / e.hyde_people.sum()
+    d = e.assign(percent_of_all=(100 * s).round(2), percent_of_all_hyde=(100 * h).round(2))
+    d["difference"] = (d.percent_of_all - d.percent_of_all_hyde).round(2)
+    d = d.sort_values("difference", key=np.abs, ascending=False)[["region_id", "region", "year", "people", "low", "high", "hyde_people", "percent_of_all", "percent_of_all_hyde", "difference"]]
+    d.attrs["percent_elsewhere"] = round(float(50 * np.abs(s - h).sum()), 1)
+    return d.reset_index(drop=True)
+
+
+# ------------------------------------------------------------------ the rule itself
+
+A, TAU, Q80 = 2., 400., 1.4758840488244815   # long-run weight, years of memory, 80 % point of a t distribution with 5 degrees
+
+
+@lru_cache
+def _ground() -> tuple[pd.DataFrame, dict]:
+    r = table("regions").set_index("region_id")
+    h = table("hyde").set_index("region_id").reindex(r.index)
+    return r, {y: h[str(y)].astype(float) for y in HYDE_YEARS}
+
+
+@lru_cache
+def _range() -> dict:
+    return json.loads((DATA / "range.json").read_text(encoding="utf-8"))
+
+
+def _nearest(y, years=HYDE_YEARS):
+    return min(years, key=lambda a: abs(a - y))
+
+
+def _background(y: int, ids) -> np.ndarray:
+    """What to expect without any count: four fifths HYDE (the middle one of three centuries), one fifth even over the inhabited land; log of the shares."""
+    r, H = _ground()
+    s = pd.DataFrame({i: H[_nearest(t)] / H[_nearest(t)].sum() for i, t in enumerate((max(1000, y - 100), y, min(1800, y + 100)))}).median(axis=1)
+    h, l = s.reindex(ids).fillna(0).values, r.land_km2.reindex(ids).fillna(0).values
+    l = l / max(l.sum(), 1e-9)
+    return np.log(.8 * h / max(h.sum(), 1e-9) + .2 * l + 1e-9) if h.sum() > 0 else np.log(l + 1e-9)
+
+
+class Country:
+    """Shares of the regions in every counted year. Starts at the count closest to 1800 and works back: at each older count the regions of an old unit
+    are raised or lowered together until the unit has its old number; regions without a count move like those near them."""
+
+    def __init__(self, name: str, hide=()):
+        r, H = _ground()
+        r = r[r.country == name]
+        self.name, self.ids = name, sorted(r.index)
+        r = r.loc[self.ids]
+        self.counts, self.shares = [], {}
+        ix = {b: k for k, b in enumerate(self.ids)}
+        if name == "China":   # which old unit lay where follows from borders that may not be passed on, so the shares are given
+            g = table("china_shares")
+            for y, d in g[~g.year.isin(hide)].groupby("year"):
+                d = d.set_index("region_id").reindex(self.ids)
+                self.shares[int(y)] = d.share.values
+                self.counts.append((int(y), None, None, d[["covered", "regions_in_unit"]].fillna(0).values))
+            return
+        C, P = table("counts"), table("places")
+        C, P = C[(C.country == name) & ~C.year.isin(hide)], P[(P.country == name) & P.region_id.isin(ix)]
+        for y in sorted(C.year.unique()):
+            for sc in C[C.year == y]["count"].unique():
+                e = C[(C.year == y) & (C["count"] == sc)].set_index("unit").number
+                p = P[(P["count"] == sc) & P.unit.isin(e.index)]
+                un = [u for u in e.index if u in set(p.unit)]
+                W = np.zeros((len(un), len(self.ids)))
+                W[p.unit.map({u: k for k, u in enumerate(un)}).values, p.region_id.map(ix).values] = p.part.values
+                self.counts.append((int(y), un, e.reindex(un).values.astype(float), W))
+        h, l = H[1800].reindex(self.ids).fillna(0).values, r.land_km2.fillna(0).values
+        p = np.where(h > 0, .8 * h / max(h.sum(), 1e-9) + .2 * l / max(l.sum(), 1e-9), 1e-9)
+        la, lo = r.lat.values, r.lon.values
+        self.km = 111.2 * np.hypot(la[:, None] - la[None], (lo[:, None] - lo[None]) * np.cos(np.radians(la.mean())))
+        if not self.counts:
+            return
+        c = self.counts
+        k = min(range(len(c)), key=lambda j: (abs(c[j][0] - 1800), -len(c[j][1])))
+        fine = [a for a in c if c[k][0] < a[0] <= 1860 and len(a[1]) > len(c[k][1])]   # a finer count soon after 1800 gives the pattern inside big units
+        if fine:
+            p = self._fit(min(fine, key=lambda a: a[0]), p)
+        for a in [a for a in c if a[0] <= c[k][0]][::-1]:
+            p = self._fit(a, p)
+            self.shares[a[0]] = p
+        p = self.shares[c[k][0]]
+        for a in c:
+            if a[0] > c[k][0]:
+                p = self._fit(a, p)
+                self.shares[a[0]] = p
+
+    def _fit(self, count, p):
+        _, _, v, W = count
+        r, all_ = v / np.maximum(W @ p, 1e-15), W.sum(0)
+        cov = np.clip(all_, 0, 1)
+        up = np.where(cov > 0, (W * r[:, None]).sum(0) / np.maximum(all_, 1e-9), 1.)
+        if (cov < .999).any():
+            own = W * p
+            own /= np.maximum(own.sum(1, keepdims=True), 1e-15)
+            K, lr = np.exp(-self.km / 250.) @ own.T, np.log(r)
+            up = cov * up + (1 - cov) * np.exp((K @ lr + .15 * np.average(lr, weights=v)) / (K.sum(1) + .15))
+        q = p * up
+        for _ in range(30):
+            f = v / np.maximum(W @ q, 1e-15)
+            q = q * np.where(cov > 0, np.exp((W * np.log(f)[:, None]).sum(0) / np.maximum(all_, 1)), 1.)
+        return q / q.sum()
+
+    def _coverage(self):
+        """For every count: which part of a region it covers, and how many regions share the old unit. The rest of a country, or a unit with most of its people, says nothing about one region."""
+        cov, many = [], []
+        for y, un, v, W in self.counts:
+            if un is None:
+                cov.append(W[:, 0])
+                many.append(W[:, 1])
+                continue
+            known = np.array([u != "rest" and x < .6 * v.sum() for u, x in zip(un, v)])[:, None]
+            cov.append(np.clip((W * known).sum(0), 0, 1))
+            many.append((W * W.sum(1)[:, None]).max(0))
+        return cov, many
+
+    def log_shares(self, y: int) -> np.ndarray:
+        """The rule: a region has a long-run place in its country; what the counts say beyond it fades with the years between."""
+        m, ys = _background(y, self.ids), sorted(self.shares)
+        if ys:
+            t = np.array(ys, float)
+            k = lambda d: A + np.exp(-np.abs(d) / TAU)
+            w = np.linalg.solve(k(t[:, None] - t[None]) + 1e-9 * np.eye(len(t)), k(t - y))
+            m = m + w @ (np.array([np.log(np.maximum(self.shares[a], 1e-9)) for a in ys]) - np.array([_background(a, self.ids) for a in ys]))
+        return m
+
+    def at(self, y: int) -> pd.DataFrame:
+        """Shares and the width of their ranges (on the log scale, 80 %)."""
+        rg = _range()["China" if self.name == "China" else "other"]
+        q = np.exp(self.log_shares(y))
+        q /= q.sum()
+        k = lambda d: A + np.exp(-np.abs(d) / TAU)
+        cov, many = self._coverage()
+        yr = [c[0] for c in self.counts]
+        V, ev, near_year = np.empty(len(q)), [], []
+        for j in range(len(q)):
+            c = [i for i in range(len(yr)) if cov[i][j] > .5]
+            if c:
+                t = np.array(sorted({yr[i] for i in c}), float)
+                g = A + 1 - k(t - y) @ np.linalg.solve(k(t[:, None] - t[None]) + 1e-9 * np.eye(len(t)), k(t - y))
+                near = min(c, key=lambda i: abs(yr[i] - y))
+                V[j] = rg["time"] * g + rg["count"] * (.5 + .5 * min(1, g)) + (.06 if many[near][j] > 2.5 else .03 if many[near][j] > 1.5 else 0)
+                d = abs(yr[near] - y)
+                ev.append("count within 60 years" if d <= 60 else "between counts" if min(yr[i] for i in c) - 25 <= y <= max(yr[i] for i in c) + 25 else "before the first count")
+                near_year.append(yr[near])
+            else:
+                V[j] = rg["time"] * (A + 1) + rg["count"]
+                ev.append("no old count")
+                near_year.append(np.nan)
+        s = rg["widen"] * np.exp(np.clip(rg["size"] * np.log(np.clip(q, 1e-4, 1) / .02), -1.2, 1.2)) * np.sqrt(V) * (1 - q)
+        return pd.DataFrame(dict(region_id=self.ids, share=q, width=Q80 * s, evidence=ev, closest_count=near_year))
+
+
+@lru_cache
+def _country(name: str) -> Country:
+    return Country(name)
+
+
+def _three(v: float) -> int:
+    """Three digits are more than enough."""
+    return int(float(f"{v:.3g}"))
+
+
+def rebuild(years=CENTURIES) -> pd.DataFrame:
+    """Every number of the map again, from the counts, the places, HYDE and the country totals."""
+    T, out = table("countries"), []
+    for name in T.country.unique():
+        c, t = _country(name), T[T.country == name].set_index("year")
+        for y in years:
+            d, r = c.at(y), t.loc[y]
+            e = np.sqrt(d.width ** 2 + (np.log(r.high / r.low) / 2) ** 2)
+            out.append(pd.DataFrame(dict(region_id=d.region_id, country=name, year=y, people=r.people * d.share, low=r.people * d.share / np.exp(e), high=r.people * d.share * np.exp(e), evidence=d.evidence, closest_count=d.closest_count)))
+    return pd.concat(out, ignore_index=True)
+
+
+def hide(name: str, year: int, also=()) -> dict:
+    """Take a count away (and others of about the same time), work out its shares from the rest, and compare: percent of the people in the wrong old unit."""
+    names = [x for x in table("countries").country.unique() if _key(name) in _key(x)]
+    if len(names) != 1:
+        raise LookupError(f"Give one of: {', '.join(table('countries').country.unique())}")
+    if names[0] == "China":
+        raise LookupError("The counts of China cannot be hidden here, because the borders of the old units may not be passed on. The results are in open_map/tests.csv.")
+    full = Country(names[0])
+    c = [a for a in full.counts if a[0] == year]
+    if not c:
+        raise LookupError(f"No count in {year}. Years: {sorted({a[0] for a in full.counts})}")
+    un, v, W = sum((a[1] for a in c), []), np.concatenate([a[2] for a in c]), np.vstack([a[3] for a in c])
+    less = Country(names[0], hide=(year, *also))
+    _, H = _ground()
+    wrong = lambda e: round(float(50 * np.abs(v / v.sum() - e / e.sum()).sum()), 1)
+    out = dict(country=names[0], hidden=int(year), also_hidden=[int(a) for a in also], units=len(un), our_rule=wrong(W @ np.exp(less.log_shares(year))))
+    if less.shares:
+        ys = sorted(less.shares)
+        near, before, after = _nearest(year, ys), [y for y in ys if y < year], [y for y in ys if y > year]
+        line = less.shares[near]
+        if before and after:   # a straight line on the log scale between the counts on both sides
+            t = (year - before[-1]) / (after[0] - before[-1])
+            line = np.exp((1 - t) * np.log(np.maximum(less.shares[before[-1]], 1e-9)) + t * np.log(np.maximum(less.shares[after[0]], 1e-9)))
+        out.update(straight_line=wrong(W @ line), closest_count_copied=wrong(W @ less.shares[near]), years_to_closest_count=int(abs(near - year)))
+    out["background_only"] = wrong(W @ np.exp(_background(year, less.ids)))
+    h = W @ H[_nearest(year)].reindex(full.ids).fillna(0).values
+    out["HYDE"] = wrong(h)
+    s = np.exp(less.log_shares(year))
+    e = W @ s
+    out["by_unit"] = pd.DataFrame(dict(unit=un, counted=(100 * v / v.sum()).round(2), our_rule=(100 * e / e.sum()).round(2), HYDE=(100 * h / h.sum()).round(2)))
+    return out
+
+
+# ------------------------------------------------------------------ command line
+
+def add_commands(sub) -> None:
+    def cmd(name, text):
+        p = sub.add_parser(name, help=text)
+        p.add_argument("--json", action="store_true", help="answer as JSON")
+        return p
+    p = cmd("people", "open map: people of a region in a year, with range and sources")
+    p.add_argument("place", nargs="?", help="region, region_id or town; or use --lat and --lon")
+    p.add_argument("year", type=int)
+    p.add_argument("--lat", type=float)
+    p.add_argument("--lon", type=float)
+    p = cmd("country", "open map: people of a country in a year")
+    p.add_argument("name")
+    p.add_argument("year", type=int)
+    p = cmd("regions", "open map: list the regions, all or of one country")
+    p.add_argument("name", nargs="?")
+    p = cmd("counts", "open map: the old counts behind a region")
+    p.add_argument("place")
+    p = cmd("compare", "open map: our numbers beside HYDE's")
+    p.add_argument("name")
+    p.add_argument("year", type=int)
+    p = cmd("hide", "open map: hide a count and work it out from the others")
+    p.add_argument("name")
+    p.add_argument("year", type=int)
+    p.add_argument("--also", type=int, nargs="*", default=[], help="hide these years too")
+    cmd("rebuild", "open map: work out every number again and compare with estimates.csv")
+
+
+def _show(x, as_json: bool) -> str:
+    if as_json:
+        d = {k: v.to_dict("records") if isinstance(v, pd.DataFrame) else v for k, v in x.items()} if isinstance(x, dict) else x.to_dict("records")
+        return json.dumps(json.loads(pd.Series([d]).to_json(orient="values", force_ascii=False))[0], ensure_ascii=False, indent=1)
+    if isinstance(x, pd.DataFrame):
+        return x.fillna("").to_string(index=False)
+    return "\n".join(f"{k}:\n{v.to_string(index=False)}" if isinstance(v, pd.DataFrame) else f"{k}: {v}" for k, v in x.items())
+
+
+def _text(x: dict) -> str:
+    n = lambda v: f"{v:,}"
+    t = [f"{x['region']} ({x['country']}) in {x['year']}: about {n(x['people'])} people, range {n(x['low'])} to {n(x['high'])}. HYDE: {n(x['hyde_people'])}.", f"Evidence: {x['evidence']}" + (f", closest count {x['closest_count']}" if x.get("closest_count") else "") + "."]
+    if x["counts"]:
+        t += ["Counts that cover this region:"] + [f"  {c['year']}  {c['unit']}: {c['number']:,.0f} {c['counted']} [{c['kind']}] ({c['source']})" for c in x["counts"]]
+    return "\n".join(t + x["notes"])
+
+
+def run(o) -> int:
+    try:
+        if o.do == "people":
+            x = people(o.place, o.year, o.lat, o.lon)
+            print(_show(x, True) if o.json else _text(x))
+        elif o.do == "compare":
+            x = compare_with_hyde(o.name, o.year)
+            if not o.json:
+                print(f"{x.attrs['percent_elsewhere']} % of the people live in another region than in HYDE. Largest differences first, in percent of all people:")
+            print(_show(x, o.json))
+        elif o.do == "rebuild":
+            x = rebuild().merge(table("estimates")[["region_id", "year", "people", "low", "high"]], on=["region_id", "year"], suffixes=("", "_file"))
+            d = max(float((np.abs(x[c] - x[c + "_file"]) / np.maximum(x[c + "_file"], 1000)).max()) for c in ("people", "low", "high"))
+            print(json.dumps(dict(numbers=len(x), largest_difference_percent=round(100 * d, 2))) if o.json else f"{len(x)} numbers worked out again. Largest difference from estimates.csv: {100 * d:.2f} %")
+        else:
+            x = country(o.name, o.year) if o.do == "country" else regions(o.name) if o.do == "regions" else counts(o.place) if o.do == "counts" else hide(o.name, o.year, o.also)
+            print(_show(x, o.json))
+        return 0
+    except (LookupError, ValueError) as e:
+        print(json.dumps({"error": str(e)}, ensure_ascii=False) if o.json else str(e))
+        return 1

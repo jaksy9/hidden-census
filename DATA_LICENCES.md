@@ -7,6 +7,7 @@ The [MIT licence](LICENSE) covers the code only (`.py`, `.sh`, `.c`), not the ol
 | `data/` | one licence per file, see [data/datasets.csv](data/datasets.csv) | the tables come from different places. **`sweden_noncommercial.csv` (CC BY-NC-SA 4.0) and `ireland_houses_noncommercial.csv` (CC BY-NC-SA 1.0) may not be used commercially** |
 | `data/hainaut.csv`, `data/holland.csv`, `data/brabant.csv`, `data/low_countries_places.csv`, `research/map_1470/` | CC BY-SA 4.0 | made from (Re)counting the Uncounted and the Historical Atlas of the Low Countries, Stapel and others |
 | `data/japan.csv`, and the Japanese rows in `research/atlas/` | CC BY-SA 4.0 | after tables in Japanese Wikipedia |
+| `open_map/` | CC BY-SA 4.0 | made only from counts that may be passed on; the licence of every source stands in [open_map/sources.csv](open_map/sources.csv). `towns.csv` is from GeoNames, CC BY 4.0 |
 | `baselines/`, `results/hyde.csv` | CC BY 4.0 | sums of HYDE 3.5, Klein Goldewijk and others, CC BY 3.0 |
 | `research/china/` | CC BY-SA 4.0 | read from old books in Chinese Wikisource. Names, numbers and areas of the prefectures follow Zheng and Wu 2026, see below |
 | `research/atlas/`: tables, and the old counts inside the code | CC BY-SA 4.0 | made from HYDE, from tables in Wikipedia and from old books |
@@ -25,9 +26,11 @@ These numbers are not in this repository, because their source forbids passing t
 - the Italian states from 1550 to 1790 (Felloni, after Beloch), and Sweden by county in 1571, 1620 and 1699 (Palm)
 - Danish parishes in 1787, and the parish births and deaths of Finland (finpop)
 
+The [open map](open_map/README.md) replaces them with free counts, mostly from old books.
+
 On 28 December 2026 a program compared every version of every file in this repository with these tables and found none of them. The villages of 1377 were checked by reading the files.
 
 ## One open point: China
-[Zheng and Wu 2026](https://doi.org/10.6084/m9.figshare.30518417) state no licence for their data. Their files are not here. But our tables in `research/china/` use their list of prefectures (names and ID numbers), `research/atlas/` uses the names, and we added up land and HYDE inside their borders. The code takes the counts of 1102 and 1820 from their table. The counts themselves are from old books: 533 of the 554 values also stand in our own reading of these books, the other 21 are only in theirs. If you are one of the authors and object, please open an issue.
+[Zheng and Wu 2026](https://doi.org/10.6084/m9.figshare.30518417) state no licence for their data. Their files are not here. But our tables in `research/china/` use their list of prefectures (names and ID numbers), `research/atlas/` uses the names, and we added up land and HYDE inside their borders. The code of the full map takes the counts of 1102 and 1820 from their table. The counts themselves are from old books: 533 of the 554 values also stand in our own reading of these books, the other 21 are only in theirs. The open map uses only our own reading. If you are one of the authors and object, please open an issue.
 
 This page is not legal advice.
