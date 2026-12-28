@@ -100,9 +100,9 @@ def list_regions(country: Annotated[str, Field(description="A country, state, la
     d = d[["region_id", "region", *(["part_of"] if d.part_of.notna().any() else []), "people", "low", "high", "hyde_people", "evidence", "closest_count"]]
     if d.closest_count.notna().any():
         d["closest_count"] = d.closest_count.astype("Int64")
-    open_ = r.region[r.region_id.isin(openmap.unsettled(r, century, one_by_one=True))]
+    open_ = [f"{n} ({i})" for i, n in zip(r.region_id, r.region) if i in set(openmap.unsettled(r, century, one_by_one=True))]
     return _csv(d, f"{country}: {len(d)} regions in {century}", ["Each number is for a whole region, town and country together. For the sum of several regions ask people with all of them, so that the range is right.",
-        *([f"No old book settles the number of 1393 for these, so their ranges are wider: {', '.join(open_)}."] if len(open_) else [])])
+        *([f"No old book settles the number of 1393 for these, so their ranges are wider: {', '.join(open_)}."] if open_ else [])])
 
 
 @server.tool(title="Old counts behind a region", annotations=READ, structured_output=False)
