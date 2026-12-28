@@ -322,7 +322,7 @@
      {
       "name": "doubt",
       "type": "number",
-      "description": "how much wider the range gets because no old book settles the number (logarithm of the factor, 0 = settled)"
+      "description": "how much wider the range gets because no old book settles the number (logarithm of the factor; 0 = settled, or outside the map of 1393 if covered is 0 too)"
      }
     ]
    }
