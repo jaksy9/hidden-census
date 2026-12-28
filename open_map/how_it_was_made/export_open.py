@@ -108,7 +108,7 @@ for r in PA.itertuples(index=False):
 cn=pd.read_csv(SRC+'china_open.csv'); W=X.PA[X.PA.country=='China']; V=X.CO[X.CO.country=='China']; per={'1207':6.36,'1290':4.46,'1223':5.4}
 own={(int(y),int(i)):v for y,i,v in cn[['year','id','counted_in_book']].values}
 # 宋史 dates part of its numbers to the years 1078 to 1085 and the rest to 1102: the true year of every one, from our own reading of the book
-song=pd.read_csv(CHINA+'counts.csv').query("book=='宋史 地理志'").drop_duplicates(['unit','households']).set_index(['unit','households']).year; since={int(i):int(song[u,v]) for y,i,u,v in cn[['year','id','unit_in_book','counted_in_book']].values if y==1102}; m93=pd.read_csv(CHINA+'china_map_1393.csv').set_index('id')
+song=pd.read_csv(CHINA+'counts.csv').query("book=='宋史 地理志'").groupby('households').year; assert (song.nunique()[cn[cn.year==1102].counted_in_book]==1).all(); since={int(i):int(song.first()[v]) for y,i,v in cn[['year','id','counted_in_book']].values if y==1102}; m93=pd.read_csv(CHINA+'china_map_1393.csv').set_index('id')
 for sc,sid,what,kind in (('1102','songshi','households','tax list'),('1207','jinshi','households','tax list'),('1223','wenxian','households','tax list'),('1290','yuanshi','households','tax list'),('1393','ming','households, provinces divided by the county values of 1461','tax list'),('1820','qing','people of all ages with the garrisons','count')):
     v=V[V.scheme==sc]
     for u,x in zip(v.unit,v.value):
