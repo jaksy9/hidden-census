@@ -12,7 +12,8 @@ from auto_merge import LOW_RISK, missing  # noqa: E402
 
 SHA = "5848087" + "a" * 33
 ME, OTHER = {"login": "jaksy9"}, {"login": "somebody"}
-VERDICT = {"user": ME, "created_at": "2026-12-28T12:00:00Z", "body": "`MERGE (low risk)`, round 1, commit 5848087\n\nNo Important finding."}
+CLAUDE = {"slug": "claude"}
+VERDICT = {"user": ME, "performed_via_github_app": CLAUDE, "created_at": "2026-12-28T12:00:00Z", "body": "`MERGE (low risk)`, round 1, commit 5848087\n\nNo Important finding."}
 GOOD = {
     "pr": {"draft": False, "base": {"ref": "main"}, "head": {"sha": SHA, "repo": {"full_name": "jaksy9/hidden-census"}},
            "user": ME, "mergeable": True, "changed_files": 2},
@@ -22,8 +23,12 @@ GOOD = {
 }
 
 
-def says(text, user=ME, when="2026-12-28T13:00:00Z"):
-    return {"user": user, "created_at": when, "body": text}
+def says(text, user=ME, when="2026-12-28T13:00:00Z", app=CLAUDE):
+    return {"user": user, "performed_via_github_app": app, "created_at": when, "body": text}
+
+
+BEFORE, AFTER = "2026-12-28T11:59:00Z", "2026-12-28T12:01:00Z"
+WAIT = says("Please wait.", app=None, when=BEFORE)      # jaksy9 in person, one minute before the verdict
 
 
 def test_all_conditions_met():
@@ -56,13 +61,14 @@ def test_pull_request(change, reason):
 
 
 @pytest.mark.parametrize("name, status, reason", [
-    ("README.md", "modified", "outside"),
-    ("AGENTS.md", "modified", "outside"),
-    ("tools/auto_merge.py", "modified", "outside"),
-    (".github/workflows/auto-merge.yml", "added", "outside"),
-    ("research/docs/x.md", "added", "outside"),
-    ("docs.py", "added", "outside"),
-    ("research/ROADMAP.md", "added", "outside"),
+    ("README.md", "modified", "need jaksy9"),
+    ("AGENTS.md", "modified", "need jaksy9"),
+    ("tools/auto_merge.py", "modified", "need jaksy9"),
+    (".github/workflows/auto-merge.yml", "added", "need jaksy9"),
+    ("research/docs/x.md", "added", "need jaksy9"),
+    ("docs.py", "added", "need jaksy9"),
+    ("docs/release.md", "modified", "need jaksy9"),
+    ("research/ROADMAP.md", "added", "need jaksy9"),
     ("docs/number-check.md", "removed", "deleted or moved"),
     ("docs/counts.csv", "renamed", "deleted or moved"),   # moved from open_map/ into docs/
 ])
@@ -91,8 +97,7 @@ def test_check_not_green(checks):
 @pytest.mark.parametrize("comments", [
     [],
     [VERDICT, says("HOLD (low risk), round 2, commit 5848087")],
-    [VERDICT, says("Please wait.")],
-    [VERDICT, {"user": ME, "submitted_at": "2026-12-28T13:00:00Z", "body": "Not yet."}],   # written in "Review changes"
+    [VERDICT, says("Fixed.")],
     [says("HOLD (low risk), round 2, commit 5848087"), VERDICT],                             # the order of the list does not matter
     [says("MERGE (normal risk), round 1, commit 5848087")],
     [says("MERGE (high risk), round 1, commit 5848087")],
@@ -106,10 +111,12 @@ def test_verdict_missing(comments):
     assert len(why) == 1 and "newest comment" in why[0]
 
 
-def run(monkeypatch, dry_run=False, refused=False, **other):
-    """Lets the program run with invented answers of GitHub. Returns its result and the merges it asked for."""
-    lists = {"pulls": [{"number": 7}], "pulls/7/files": GOOD["files"], f"commits/{SHA}/check-runs": GOOD["checks"],
-             "issues/7/comments": GOOD["comments"], "pulls/7/reviews": [], "pulls/7/comments": []} | other
+def run(monkeypatch, on_github="true", refused=False, **other):
+    """Lets the program run with invented answers of GitHub. Returns its result and the merges it asked for.
+    Number 6 is always a pull request that has to stay open, 7 meets all conditions unless the test changes that."""
+    lists = {"pulls": [{"number": 6}, {"number": 7}], f"commits/{SHA}/check-runs": GOOD["checks"],
+             "pulls/6/files": GOOD["files"], "issues/6/comments": [], "pulls/6/reviews": [], "pulls/6/comments": [],
+             "pulls/7/files": GOOD["files"], "issues/7/comments": GOOD["comments"], "pulls/7/reviews": [], "pulls/7/comments": []} | other
     merges = []
 
     def api(path, *more):
@@ -118,23 +125,33 @@ def run(monkeypatch, dry_run=False, refused=False, **other):
             if refused:
                 raise subprocess.CalledProcessError(1, "gh")
             return {"merged": True}
-        if path == "pulls/7":
-            return GOOD["pr"] | {"changed_files": len(lists["pulls/7/files"])}
+        if path in ("pulls/6", "pulls/7"):
+            return GOOD["pr"] | {"changed_files": len(lists[path + "/files"])}
         page = int(re.search(r"per_page=100&page=(\d+)$", path)[1])
         part = lists[path.split("?")[0]][100 * page - 100:100 * page]
         return {"check_runs": part} if "check-runs" in path else part
 
     monkeypatch.setattr(auto_merge, "api", api)
-    return auto_merge.main(dry_run), merges
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+    if on_github is not None:
+        monkeypatch.setenv("GITHUB_ACTIONS", on_github)
+    return auto_merge.main(), merges
 
 
 MERGE_CALL = ("pulls/7/merge", "-X", "PUT", "-f", "merge_method=squash", "-f", f"sha={SHA}")
 
 
-def test_merges_once_and_only_the_checked_commit(monkeypatch):
+def test_merges_once_and_only_the_checked_commit(monkeypatch, capsys):
     assert run(monkeypatch) == (True, [MERGE_CALL])
+    assert re.fullmatch(r"#6 stays open: .+\n#7 merged at \w+\n", capsys.readouterr().out)
     assert run(monkeypatch, refused=True) == (False, [MERGE_CALL])
-    assert run(monkeypatch, dry_run=True) == (True, [])
+    assert "GitHub refused" in capsys.readouterr().out
+
+
+@pytest.mark.parametrize("value", [None, "", "false"])
+def test_merges_nothing_outside_github(monkeypatch, capsys, value):
+    assert run(monkeypatch, on_github=value) == (True, [])
+    assert "#7 would be merged" in capsys.readouterr().out
 
 
 OTHERS = [says("hello", OTHER)] * 100
@@ -142,10 +159,10 @@ DOCS = [{"filename": f"docs/{i}.md", "status": "added"} for i in range(100)]
 
 
 @pytest.mark.parametrize("other", [
-    {"issues/7/comments": [VERDICT, says("Please wait.")]},
-    {"pulls/7/reviews": [{"user": ME, "submitted_at": "2026-12-28T13:00:00Z", "body": "Please wait."}]},
-    {"pulls/7/comments": [says("Please wait.")]},
-    {"issues/7/comments": [VERDICT] + OTHERS + [says("Please wait.")]},              # on the second page
+    {"issues/7/comments": [WAIT, VERDICT]},
+    {"pulls/7/reviews": [{"user": ME, "submitted_at": BEFORE, "body": "Please wait."}]},
+    {"pulls/7/comments": [WAIT]},
+    {"issues/7/comments": [VERDICT] + OTHERS + [WAIT]},              # on the second page
     {"pulls/7/files": DOCS + [{"filename": "README.md", "status": "modified"}]},     # on the second page
 ])
 def test_does_not_merge(monkeypatch, other):
@@ -156,14 +173,53 @@ def test_long_lists_are_read_to_the_end(monkeypatch):
     assert run(monkeypatch, **{"pulls/7/files": DOCS * 2, "issues/7/comments": OTHERS + [VERDICT]}) == (True, [MERGE_CALL])
 
 
+@pytest.mark.parametrize("own", [
+    WAIT,
+    WAIT | {"created_at": AFTER},
+    WAIT | {"performed_via_github_app": {"slug": "another-app"}},
+    WAIT | {"body": VERDICT["body"]},
+    {"user": ME, "submitted_at": BEFORE, "body": "Please wait."},     # "Review changes": GitHub does not say who wrote it
+    {"user": ME, "created_at": BEFORE, "body": "Please wait."},       # a comment on a line
+])
+def test_jaksy9_stops_it_with_any_comment(own):
+    for comments in ([VERDICT, own], [own, VERDICT]):
+        assert missing(**GOOD | {"comments": comments}) == ["jaksy9 commented in person and decides"]
+
+
 def test_rules_and_program_agree_on_the_form():
     lines = [line.strip() for line in (ROOT / "REVIEW.md").read_text(encoding="utf-8").splitlines()]
     assert [line for line in lines if LOW_RISK.fullmatch(line)] == ["MERGE (low risk), round 1, commit 5848087"]
 
 
-def test_workflow_runs_only_code_from_main():
+def test_workflow_has_not_changed():
+    """This workflow may write to main. Whoever changes a line of it has to change it here too, on purpose."""
     text = (ROOT / ".github" / "workflows" / "auto-merge.yml").read_text(encoding="utf-8")
-    code = re.sub(r"#.*", "", text)
-    assert re.findall(r"uses: (.*)", code) == ["actions/checkout@v6"]
-    assert re.findall(r"ref: (.*)", code) == ["main"]
-    assert re.findall(r"- run: (.*)", code) == ["python3 tools/auto_merge.py"]
+    code = [line for line in (re.sub(r"(^|\s+)#.*", "", line) for line in text.splitlines()) if line.strip()]
+    assert code == """\
+name: auto-merge
+on:
+  issue_comment:
+    types: [created, edited]
+  workflow_run:
+    workflows: [check]
+    types: [completed]
+  pull_request_target:
+    types: [ready_for_review]
+permissions:
+  contents: write
+  pull-requests: read
+  checks: read
+jobs:
+  merge:
+    if: github.event_name != 'issue_comment' || (github.event.issue.pull_request && github.event.comment.user.login == 'jaksy9')
+    concurrency: auto-merge
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - run: python3 tools/auto_merge.py
+        env:
+          GH_TOKEN: ${{ github.token }}""".splitlines()

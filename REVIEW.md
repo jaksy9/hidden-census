@@ -44,10 +44,11 @@ Then at most ten lines: what changes for users of the map, what was checked and 
 GitHub merges a pull request without jaksy9 if **all** of this is true (`tools/auto_merge.py`, always as it stands on `main`):
 - it is not a draft, goes into `main` and has no conflict with it
 - jaksy9 opened it, from a branch in this repository
-- it adds or changes only files in `docs/` and `ROADMAP.md`. A deleted or moved file is high risk
+- it adds or changes only files in `docs/`, except `docs/release.md`, and `ROADMAP.md`. A deleted or moved file is high risk
 - the check `check` is green on the newest commit
-- the newest comment under the account jaksy9 is the verdict `MERGE (low risk)` for the newest commit. Claude writes under this account too
+- the newest comment that Claude wrote under the account jaksy9 is the verdict `MERGE (low risk)` for the newest commit
+- jaksy9 wrote no comment in person. GitHub marks what Claude writes, so the program can tell
 
 So on such a pull request the verdict is the last look. If you doubt the risk, take the higher one.
 
-If something is missing, nothing happens and jaksy9 merges by hand. **To stop it** before the last condition is met: write a new comment, or make it a draft again. **To undo it:** press "Revert" in the pull request, each is one commit. GitHub then opens a second pull request that jaksy9 merges.
+If something is missing, nothing happens and jaksy9 merges by hand. **To stop it:** jaksy9 writes any comment before the merge, also before the verdict. From then on only jaksy9 merges this pull request. **To undo it:** press "Revert" in the pull request, each is one commit. GitHub then opens a second pull request that jaksy9 merges.

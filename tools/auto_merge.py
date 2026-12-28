@@ -3,15 +3,20 @@
 GitHub runs this file as it stands on main (.github/workflows/auto-merge.yml), so a pull request cannot change
 the rules for itself. It only asks GitHub about the pull requests and never opens their files.
 
-    python tools/auto_merge.py --dry-run     # says what it would do and merges nothing
+    python tools/auto_merge.py     # anywhere else: says what it would do and merges nothing
 """
 import json
+import os
 import re
 import subprocess
 import sys
 
 REPO, OWNER = "jaksy9/hidden-census", "jaksy9"
 LOW_RISK = re.compile(r"MERGE \(low risk\), round [1-3], commit ([0-9a-f]{7,40})")
+
+
+def may_merge_itself(name: str) -> bool:
+    return name == "ROADMAP.md" or name.startswith("docs/") and name != "docs/release.md"
 
 
 def missing(pr: dict, files: list, checks: list, comments: list) -> list[str]:
@@ -30,9 +35,9 @@ def missing(pr: dict, files: list, checks: list, comments: list) -> list[str]:
 
     if not files or len(files) != pr["changed_files"]:
         out.append("the list of its files is empty or not complete")
-    other = [f["filename"] for f in files if f["filename"] != "ROADMAP.md" and not f["filename"].startswith("docs/")]
+    other = [f["filename"] for f in files if not may_merge_itself(f["filename"])]
     if other:
-        out.append(f"files outside docs/ and ROADMAP.md: {len(other)}, such as {other[0]!r}")
+        out.append(f"files that need jaksy9: {len(other)}, such as {other[0]!r}")
     gone = [f["filename"] for f in files if f["status"] not in ("added", "modified")]   # a moved file counts as deleted
     if gone:
         out.append(f"deleted or moved files: {len(gone)}, such as {gone[0]!r}")
@@ -41,13 +46,19 @@ def missing(pr: dict, files: list, checks: list, comments: list) -> list[str]:
     if not runs or any(c["conclusion"] != "success" for c in runs):
         out.append("the check is not green on the newest commit")
 
-    # The verdict has to be the last word of jaksy9, so that any comment after it stops the merge. The commit in it
-    # proves that it was written after that commit. Dates do not: a commit can be made early and pushed late.
+    # Claude writes under the account of jaksy9 too, and GitHub marks these comments with the app "claude". Reviews and
+    # line comments have no such mark, so they never count as Claude's. Whatever jaksy9 writes in person stops the merge.
     said = [c for c in comments if (c["user"] or {}).get("login") == OWNER and (c["body"] or "").strip()]
-    newest = max(said, key=lambda c: c.get("created_at") or c.get("submitted_at") or "", default={"body": "-"})
+    by_claude = [c for c in said if (c.get("performed_via_github_app") or {}).get("slug") == "claude"]
+    if len(by_claude) < len(said):
+        out.append(f"{OWNER} commented in person and decides")
+
+    # The commit in the verdict proves that it was written after that commit. Dates do not: a commit can be made early
+    # and pushed late.
+    newest = max(by_claude, key=lambda c: c["created_at"], default={"body": "-"})
     low = LOW_RISK.fullmatch(re.sub(r"[`*]", "", newest["body"].strip().splitlines()[0]).strip())
     if not low:
-        out.append(f"the newest comment of {OWNER} does not begin with 'MERGE (low risk), round N, commit SHA'")
+        out.append("the newest comment by Claude does not begin with 'MERGE (low risk), round N, commit SHA'")
     elif not pr["head"]["sha"].startswith(low[1]):
         out.append("the newest verdict is about an older commit")
     return out
@@ -68,9 +79,9 @@ def pages(path: str, key: str = "") -> list:
         n += 1
 
 
-def main(dry_run: bool) -> bool:
+def main() -> bool:
     """Looks at every open pull request. False if GitHub refused a merge although all conditions are met."""
-    fine = True
+    on_github, fine = os.environ.get("GITHUB_ACTIONS") == "true", True
     for n in [p["number"] for p in pages("pulls?state=open")]:
         pr = api(f"pulls/{n}")
         head = pr["head"]["sha"]
@@ -78,7 +89,7 @@ def main(dry_run: bool) -> bool:
                       pages(f"issues/{n}/comments") + pages(f"pulls/{n}/reviews") + pages(f"pulls/{n}/comments"))
         if why:
             print(f"#{n} stays open: {'; '.join(why)}")
-        elif dry_run:
+        elif not on_github:
             print(f"#{n} would be merged at {head}")
         else:
             try:
@@ -91,4 +102,4 @@ def main(dry_run: bool) -> bool:
 
 
 if __name__ == "__main__":
-    sys.exit(not main("--dry-run" in sys.argv))
+    sys.exit(not main())
