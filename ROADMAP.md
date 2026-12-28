@@ -17,6 +17,10 @@ Only one task is "now". Order and content are decided by jaksy9.
 30 scripts in `research/` and `open_map/how_it_was_made/` still point to folders of the machine they were written on.
 **Done when:** the full map can be rebuilt in a fresh cloud session from this repository and the private files, less than 1 % different from today, and `tools/check_repo.py --strict` passes.
 
+### 2b. Older counts for Italy, Austria and Switzerland
+Printed counts by region from before 1800 that we may pass on. Rights are checked before anything is copied.
+**Done when:** every new table adds up to its printed total, the checker has compared the numbers, and the hidden counts are shown before and after for all countries, misses too. If there is nothing that we can use, a note says so.
+
 ### 3. A version that can replace HYDE in a program (Europe first)
 The same grid (5 arc minutes), units, names and file formats as HYDE 3.5, plus one file each for the low and the high end of the range.
 **Done when:** the cells of every region add up to the open map (0.1 %), a script that reads HYDE's people per cell reads our files without a change, and a side-by-side check with HYDE is in the repository.
