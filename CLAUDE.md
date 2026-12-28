@@ -1,1 +1,44 @@
 @AGENTS.md
+
+# Rules for working on this repository
+
+Start with [ROADMAP.md](ROADMAP.md), then read what [docs/log.md](docs/log.md) says about your topic. It lists what we tried and what failed. Do not try it again without a new reason.
+
+## One task at a time
+- Take one task from ROADMAP.md. "Done when" decides if it is finished, not your impression.
+- Work on your own branch and open one draft pull request. Never push to `main`. jaksy9 merges.
+- Commit and push after every finished step. The cloud machine can disappear, unpushed work with it.
+- No side work. Put ideas under "Ideas" in ROADMAP.md.
+
+## Before you say that you are done
+1. `python -m pytest -q` and `python tools/check_repo.py`. Paste their last lines.
+2. New or changed numbers: let the sub-agent `checker` open the source and compare. Do not tell it what you expect.
+3. Changed rule of the map: hidden counts before and after, all countries, misses too. Never choose a setting on the count you test it on.
+4. Update ROADMAP.md, and add one line to docs/log.md if you learned something, above all if it failed.
+
+## Stop and ask jaksy9
+- a source with unclear rights, a licence, or anything that costs money
+- a site that wants a login, a payment or a form
+- deleting data, rewriting the history, changing who can see something
+- a result that contradicts the README or an earlier result
+- the same step failed three times
+
+Say what is missing and stop. Never fill a gap with a guess, a typical value or a number from memory.
+
+## Private data
+Tables that we may not pass on lie only in the private project files (`/mnt/project-files`). They never go into this repository, a pull request, a picture or a test, not even as a single value.
+
+## Tools
+| Job | Use | If that fails |
+|---|---|---|
+| Numbers of the map | `python -m hidden_census ...` | - |
+| Find papers | OpenAlex, Consensus | web search |
+| Read a page or PDF | web fetch | download with `curl`; else ask jaksy9 to download it |
+| Copy a table from an old book | sub-agent `source-reader` | read it yourself, twice |
+| Charts and statistics | Claude Science | Python with matplotlib |
+| Files only on the PC | ask for a task on the PC | - |
+
+Leave out the sites listed in docs/log.md. If a site refuses programs, do not go round it.
+
+## Report
+At most 10 lines: what changed, the numbers that prove it, what did not work, what jaksy9 has to decide.

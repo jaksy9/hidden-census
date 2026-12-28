@@ -1,0 +1,22 @@
+# What we tried and learned
+
+One or two lines each. Newest first. Numbers and details are behind the links.
+
+## Did not help, do not repeat without a new reason
+- **28 Dec 2026: births, deaths and moves** as a yearly simulation. No better than steady growth with a list of great disasters. [Test](../research/simulation/README.md)
+- **28 Dec 2026: lists of plague outbreaks and battles, summer weather, wages** as clues for the years between two counts. No gain. The lists say where something was written down, not how many died. [Test](../research/simulation/README.md)
+- **28 Dec 2026: carrying disasters on into where people lived.** Makes hidden counts a little worse the longer it lasts.
+- **26 Dec 2026: a statistical map model, formulas invented by an AI, a neural network.** The first two tie with the simple rule, the third fails at the plague. [Experiments](../research/README.md)
+- **26 Dec 2026: one AI per person.** AI peasants react wrongly to several things, and it is far too expensive. [Experiments](../research/README.md)
+- **26 Dec 2026: soil and towns as clues for villages without a count**, Low Countries around 1470. No gain. [Map of 1470](../research/map_1470/README.md)
+
+## Learned
+- **Old counts bring almost all of the gain, our rule little.** Copying the closest count gives 10.3 % in the wrong region, our rule 9.7 %, HYDE 14.4 %. So a new source is worth more than a better formula.
+- **AI models know many of these tables by heart.** They cannot be tested on public counts.
+- **AI helpers copy old tables well, but not perfectly:** 827 of 839 numbers right, 11 of the 12 mistakes came from empty cells. So every table needs its printed total. [Check](number-check.md)
+- **Compare totals before you trust a new rule.** The first version with disasters gave Italy 15.9 million people in 1347, although its test scores were fine.
+
+## Sites that we do not fetch with a program
+They refuse it, or their terms do not allow it. Ask jaksy9 to download by hand.
+
+DANS and DataverseNL, public.yoda.uu.nl, books.openedition.org, persee.fr, gallica.bnf.fr, pure.rug.nl, the Leiden repository, dhi.ac.uk, d-scholarship.pitt.edu, library.hungaricana.hu, arcanum.com, gistahungarorum.abtk.hu, doria.fi, hiski.genealogia.fi, journals.library.wales, hls-dhs-dss.ch, localpopulationstudies.org.uk, tandfonline.com, nature.com, hathitrust.org, populstat.info, pub.epsilon.slu.se. Never use dokumen.pub, it hosts unauthorised copies.

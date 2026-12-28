@@ -1,0 +1,42 @@
+# Roadmap
+
+**Goal.** The best open map of how many people lived where before 1800, with honest ranges, that researchers and their AI use instead of HYDE.
+
+**What we have.** 1,282 regions of Europe and East Asia, 1000 to 1800, every number with a range and its sources. On 47 hidden counts it puts 9.7 % of the people into the wrong region, HYDE 14.4 %.
+
+**What we do not build**
+- a game, or a simulation of single people
+- a new model where a simple rule does as well ([what we tried](docs/log.md))
+- numbers without a source, or ranges that we did not test
+- a website or an app, until researchers ask for one
+
+## Tasks
+Only one task is "now". Order and content are decided by jaksy9.
+
+### 1. Check the workplace (now)
+Every tool in the table of CLAUDE.md is tried once, tests and checks run, the private files open.
+**Done when:** a short table says for each tool whether it works, and `pytest` passes in the cloud.
+
+### 2. Free the full map from the old machine
+30 scripts in `research/` and `open_map/how_it_was_made/` still point to folders of the machine they were written on.
+**Done when:** the full map can be rebuilt in a fresh cloud session from this repository and the private files, less than 1 % different from today, and `tools/check_repo.py --strict` passes.
+
+### 3. A version that can replace HYDE in a program (Europe first)
+The same grid (5 arc minutes), units, names and file formats as HYDE 3.5, plus one file each for the low and the high end of the range.
+**Done when:** the cells of every region add up to the open map (0.1 %), a script that reads HYDE's people per cell reads our files without a change, and a side-by-side check with HYDE is in the repository.
+**To decide:** what stands outside Europe, HYDE's numbers or nothing.
+
+### 4. China with borders that everybody may use
+**Done when:** the cells of China can be published, or a note says why not.
+
+### 5. Trust (needs jaksy9)
+A fixed version with a permanent link, the write-up as a preprint, a historian who reads the method.
+
+### Later
+More of the world. Farmland last.
+
+## Ideas
+Not decided. Add one line each.
+
+## Done
+- 28 December 2026: open map, commands and server for AI, test of a simulation, great disasters between the centuries
