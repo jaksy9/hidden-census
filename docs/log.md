@@ -21,3 +21,5 @@ One or two lines each. Newest first. Numbers and details are behind the links.
 They refuse it, or their terms do not allow it. Ask jaksy9 to download by hand.
 
 DANS and DataverseNL, public.yoda.uu.nl, books.openedition.org, persee.fr, gallica.bnf.fr, pure.rug.nl, the Leiden repository, dhi.ac.uk, d-scholarship.pitt.edu, library.hungaricana.hu, arcanum.com, gistahungarorum.abtk.hu, doria.fi, hiski.genealogia.fi, journals.library.wales, hls-dhs-dss.ch, localpopulationstudies.org.uk, tandfonline.com, nature.com, hathitrust.org, populstat.info, pub.epsilon.slu.se. Never use dokumen.pub, it hosts unauthorised copies.
+
+Also without success: geo.public.data.uu.nl and skanderupsognshistorie.dk refuse programs, zenodo.org refuses the cloud machine, webshop.it.nrw.de and opus.bibliothek.uni-augsburg.de break the connection, and the pages of figshare.com do not open (its programming interface does). Harvard Dataverse was closed until the week of 4 January 2027.
