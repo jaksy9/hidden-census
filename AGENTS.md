@@ -32,7 +32,7 @@ For many numbers at once, read the tables in `open_map/`. `estimates.csv` is the
 5. **One number per century, and great disasters in between.** Between two centuries the number follows steady growth and the list `open_map/disasters.csv` (Europe only). We put the size of these losses in from books, so never present a loss as something the map found out. Smaller plagues, wars and famines are missing, and all of those in East Asia. A difference between two years is a finding only if there are counts near both, or if the ranges do not overlap.
 6. **HYDE is a comparison, not the truth.** Neither are the old counts: hearths and taxpayers stand for people.
 7. **Say where the map ends.** Nothing outside Europe and East Asia, before 1000 or after 1800. Of Turkey only the north-west is there, of Russia only the part up to the Urals. If you fill a gap from memory, say that it comes from memory.
-8. **Look at the record of a country** (`how_reliable`, or `open_map/tests.csv` and `open_map/range.json`) before you call its numbers reliable. The ranges are too narrow for Russia, Hungary, China and Poland. Italy has counts only of 1595 (south) and around 1800. Austria and Switzerland have none before 1800.
+8. **Look at the record of a country** (`how_reliable`, or `open_map/tests.csv` and `open_map/range.json`) before you call its numbers reliable. The ranges are too narrow for Russia, Hungary, China and Poland. Italy has counts only of 1561 and 1595 (south) and around 1800. Austria and Switzerland have none before 1800.
 
 The map was made with an AI, and no historian has checked it. Say this when someone wants to build on it.
 

@@ -2,7 +2,7 @@
 
 **Goal.** The best open map of how many people lived where before 1800, with honest ranges, that researchers and their AI use instead of HYDE.
 
-**What we have.** 1,282 regions of Europe and East Asia, 1000 to 1800, every number with a range and its sources. On 47 hidden counts it puts 9.7 % of the people into the wrong region, HYDE 14.4 %.
+**What we have.** 1,282 regions of Europe and East Asia, 1000 to 1800, every number with a range and its sources. On 48 hidden counts it puts 9.6 % of the people into the wrong region, HYDE 14.3 %.
 
 **What we do not build**
 - a game, or a simulation of single people

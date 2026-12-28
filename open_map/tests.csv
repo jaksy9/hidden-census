@@ -30,8 +30,7 @@ China,1290,1207,110,103,22.6,22.7,26.4,46.1,45.7,no: the borders of the old unit
 China,1393,,255,103,27.8,28.0,30.7,41.1,40.4,no: the borders of the old units may not be passed on
 China,1102,1207 1290 1393,284,718,22.7,22.0,22.0,28.6,29.3,no: the borders of the old units may not be passed on
 China,1393,1102 1207 1290,255,427,31.5,29.4,29.4,41.1,40.4,no: the borders of the old units may not be passed on
-Italy,1595,,11,205,8.9,9.7,9.7,10.4,13.2,yes: python -m hidden_census hide
-Italy,1800,,79,205,14.6,14.2,14.2,14.8,17.3,yes: python -m hidden_census hide
+Italy,1800,,79,205,14.8,14.3,14.3,14.8,17.3,yes: python -m hidden_census hide
 Sweden,1751,,17,21,2.5,1.8,1.8,15.7,10.8,yes: python -m hidden_census hide
 Sweden,1751,1772,17,49,4.0,3.8,3.8,15.7,10.8,yes: python -m hidden_census hide
 Ireland,1712,1725 1732,27,78,4.8,4.7,4.7,15.5,18.5,yes: python -m hidden_census hide
@@ -53,3 +52,7 @@ Czech lands and Slovakia,1702,,9,98,4.6,4.6,4.6,4.7,5.8,yes: python -m hidden_ce
 Romania,1844,1772,23,44,11.1,11.1,11.1,11.1,12.0,yes: python -m hidden_census hide
 Finland,1754,1769,5,46,6.5,6.0,6.0,20.8,20.9,yes: python -m hidden_census hide
 Finland,1800,1754 1769,16,50,7.1,7.2,7.2,14.6,15.2,yes: python -m hidden_census hide
+Italy,1561,,11,34,4.2,4.3,4.3,10.4,13.2,yes: python -m hidden_census hide
+Italy,1561,1595,11,239,8.7,9.7,9.7,10.4,13.2,yes: python -m hidden_census hide
+Italy,1595,,11,34,4.7,4.8,4.3,6.8,10.0,yes: python -m hidden_census hide
+Italy,1595,1561,11,205,9.0,10.2,10.2,6.8,10.0,yes: python -m hidden_census hide

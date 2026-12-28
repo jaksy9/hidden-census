@@ -42,7 +42,7 @@ python -m hidden_census rebuild            # works out all 11,538 numbers again 
 python -m hidden_census hide Italy 1595    # takes a count away, works it out from the others, scores it
 ```
 
-We hid 47 counts of 23 countries like this ([tests.csv](tests.csv)). **On average the open map puts 9.7 % of the people into the wrong region, HYDE 14.4 %.** It is closer than HYDE in 43 of 47. HYDE is as good or better for France in 1700, the Netherlands in 1795, Korea in 1432 and Poland in 1662. Copying the closest other count gives 10.3 %, so most of the gain comes from the counts and not from our rule. The rule was fixed before the old books of this version were read, but it was shaped on similar counts, so this is not a blind test. You can repeat all tests except the seven of China.
+We hid 48 counts of 23 countries like this ([tests.csv](tests.csv)). **On average the open map puts 9.6 % of the people into the wrong region, HYDE 14.3 %.** It is closer than HYDE in 44 of 48. HYDE is as good or better for France in 1700, the Netherlands in 1795, Korea in 1432 and Poland in 1662. Copying the closest other count gives 10.2 %, so most of the gain comes from the counts and not from our rule. The rule was fixed before the old books of this version were read, but it was shaped on similar counts, so this is not a blind test. You can repeat all tests except the seven of China.
 
 ## Files
 
@@ -51,10 +51,10 @@ We hid 47 counts of 23 countries like this ([tests.csv](tests.csv)). **On averag
 | `estimates.csv` | **the map**: people by region and century, low, high, HYDE's number, evidence, distance to the closest count |
 | `regions.csv` | the regions: name, country, larger region, centre, inhabited land |
 | `countries.csv` | the country totals that are divided among the regions |
-| `counts.csv` | the 4,110 old numbers that the map uses, with what was counted and the source (and 17 rests of country totals) |
+| `counts.csv` | the 4,121 old numbers that the map uses, with what was counted and the source (and 17 rests of country totals) |
 | `places.csv` | which regions of today lie in which old unit |
 | `disasters.csv` | 50 rows: the great disasters of Europe from 1315 to 1741, with the share of people lost, low, high and source |
-| `sources.csv` | 53 sources with links and licences |
+| `sources.csv` | 54 sources with links and licences |
 | `tests.csv` | the hidden counts and how far each method was off |
 | `printed_counts.csv` | 468 numbers read from old books for this version, as printed, among them the tax households of the Kingdom of Hungary by county in 1494 and 1495 |
 | `hyde.csv`, `china_shares.csv`, `range.json`, `cells.csv.gz`, `towns.csv` | what the code needs: HYDE by region, the shares of China's prefectures, the width of the ranges, a map of cells, towns to find a region by name |
@@ -81,7 +81,7 @@ The [full map](../research/atlas/README.md) also uses tables that we may not pas
 
 ## What is weak
 
-- **Italy has only two counts:** the south in 1595 and all of it around 1800. The plagues of 1630 and 1656 come from the list of disasters, not from counts.
+- **Italy has only three counts:** the south in 1561 and 1595, and all of it around 1800. The plagues of 1630 and 1656 come from the list of disasters, not from counts.
 - **Austria and Switzerland** have no real count before 1800. For Austria, only Lower Austria has older numbers, estimates by historians.
 - **Hungary in 1495** lacks the south and the lands of the Saxons and Székelys. They kept their tax and are not in the accounts.
 - **The ranges are too narrow** for Russia, Hungary, China and Poland. There they held only 58 to 65 % of the hidden numbers instead of 80 %.

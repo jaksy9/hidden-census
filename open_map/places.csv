@@ -1278,29 +1278,6 @@ Spain,provinces 1787,Catalonia,ESP:Barcelona,1.0
 Spain,provinces 1787,Catalonia,ESP:Gerona,1.0
 Spain,provinces 1787,Catalonia,ESP:Lérida,1.0
 Spain,provinces 1787,Catalonia,ESP:Tarragona,1.0
-Italy,provinces of Naples 1595,Principato Citra,ITA:Salerno,1.0
-Italy,provinces of Naples 1595,Principato Ultra,ITA:Avellino,1.0
-Italy,provinces of Naples 1595,Principato Ultra,ITA:Benevento,1.0
-Italy,provinces of Naples 1595,Basilicata,ITA:Potenza,1.0
-Italy,provinces of Naples 1595,Basilicata,ITA:Matera,1.0
-Italy,provinces of Naples 1595,Calabria Citra,ITA:Cosenza,1.0
-Italy,provinces of Naples 1595,Calabria Ultra,ITA:Crotone,1.0
-Italy,provinces of Naples 1595,Calabria Ultra,ITA:Catanzaro,1.0
-Italy,provinces of Naples 1595,Calabria Ultra,ITA:Vibo Valentia,1.0
-Italy,provinces of Naples 1595,Calabria Ultra,ITA:Reggio Calabria,1.0
-Italy,provinces of Naples 1595,Terra d'Otranto,ITA:Lecce,1.0
-Italy,provinces of Naples 1595,Terra d'Otranto,ITA:Brindisi,1.0
-Italy,provinces of Naples 1595,Terra d'Otranto,ITA:Taranto,1.0
-Italy,provinces of Naples 1595,Terra di Bari,ITA:Bari,1.0
-Italy,provinces of Naples 1595,Terra di Bari,ITA:Barletta-Andria-Trani,1.0
-Italy,provinces of Naples 1595,Capitanata,ITA:Foggia,1.0
-Italy,provinces of Naples 1595,Abruzzo Citra,ITA:Chieti,1.0
-Italy,provinces of Naples 1595,Abruzzo Citra,ITA:Pescara,0.4
-Italy,provinces of Naples 1595,Abruzzo Ultra,ITA:L'Aquila,1.0
-Italy,provinces of Naples 1595,Abruzzo Ultra,ITA:Teramo,1.0
-Italy,provinces of Naples 1595,Abruzzo Ultra,ITA:Pescara,0.6
-Italy,provinces of Naples 1595,Molise,ITA:Campobasso,1.0
-Italy,provinces of Naples 1595,Molise,ITA:Isernia,1.0
 Portugal,hearths 1700,Entre Douro e Minho,PRT:Viana do Castelo,1.0
 Portugal,hearths 1700,Entre Douro e Minho,PRT:Braga,1.0
 Portugal,hearths 1700,Entre Douro e Minho,PRT:Porto,1.0
@@ -3855,3 +3832,49 @@ China,1820,Kaifeng Fu (119),CHN:119,
 China,1820,Kaihua Fu (120),CHN:120,
 China,1820,Kuizhou Fu (124),CHN:124,
 China,1820,Chengde Fu (321),CHN:321,
+Italy,provinces of Naples 1561,Principato Citra,ITA:Salerno,1.0
+Italy,provinces of Naples 1561,Principato Ultra,ITA:Avellino,1.0
+Italy,provinces of Naples 1561,Principato Ultra,ITA:Benevento,1.0
+Italy,provinces of Naples 1561,Abruzzo Citra,ITA:Chieti,1.0
+Italy,provinces of Naples 1561,Abruzzo Citra,ITA:Pescara,0.4
+Italy,provinces of Naples 1561,Abruzzo Ultra,ITA:L'Aquila,1.0
+Italy,provinces of Naples 1561,Abruzzo Ultra,ITA:Teramo,1.0
+Italy,provinces of Naples 1561,Abruzzo Ultra,ITA:Pescara,0.6
+Italy,provinces of Naples 1561,Molise,ITA:Campobasso,1.0
+Italy,provinces of Naples 1561,Molise,ITA:Isernia,1.0
+Italy,provinces of Naples 1561,Capitanata,ITA:Foggia,1.0
+Italy,provinces of Naples 1561,Terra di Bari,ITA:Bari,1.0
+Italy,provinces of Naples 1561,Terra di Bari,ITA:Barletta-Andria-Trani,1.0
+Italy,provinces of Naples 1561,Terra d'Otranto,ITA:Lecce,1.0
+Italy,provinces of Naples 1561,Terra d'Otranto,ITA:Brindisi,1.0
+Italy,provinces of Naples 1561,Terra d'Otranto,ITA:Taranto,1.0
+Italy,provinces of Naples 1561,Basilicata,ITA:Potenza,1.0
+Italy,provinces of Naples 1561,Basilicata,ITA:Matera,1.0
+Italy,provinces of Naples 1561,Calabria Citra,ITA:Cosenza,1.0
+Italy,provinces of Naples 1561,Calabria Ultra,ITA:Crotone,1.0
+Italy,provinces of Naples 1561,Calabria Ultra,ITA:Catanzaro,1.0
+Italy,provinces of Naples 1561,Calabria Ultra,ITA:Vibo Valentia,1.0
+Italy,provinces of Naples 1561,Calabria Ultra,ITA:Reggio Calabria,1.0
+Italy,provinces of Naples 1595,Principato Citra,ITA:Salerno,1.0
+Italy,provinces of Naples 1595,Principato Ultra,ITA:Avellino,1.0
+Italy,provinces of Naples 1595,Principato Ultra,ITA:Benevento,1.0
+Italy,provinces of Naples 1595,Abruzzo Citra,ITA:Chieti,1.0
+Italy,provinces of Naples 1595,Abruzzo Citra,ITA:Pescara,0.4
+Italy,provinces of Naples 1595,Abruzzo Ultra,ITA:L'Aquila,1.0
+Italy,provinces of Naples 1595,Abruzzo Ultra,ITA:Teramo,1.0
+Italy,provinces of Naples 1595,Abruzzo Ultra,ITA:Pescara,0.6
+Italy,provinces of Naples 1595,Molise,ITA:Campobasso,1.0
+Italy,provinces of Naples 1595,Molise,ITA:Isernia,1.0
+Italy,provinces of Naples 1595,Capitanata,ITA:Foggia,1.0
+Italy,provinces of Naples 1595,Terra di Bari,ITA:Bari,1.0
+Italy,provinces of Naples 1595,Terra di Bari,ITA:Barletta-Andria-Trani,1.0
+Italy,provinces of Naples 1595,Terra d'Otranto,ITA:Lecce,1.0
+Italy,provinces of Naples 1595,Terra d'Otranto,ITA:Brindisi,1.0
+Italy,provinces of Naples 1595,Terra d'Otranto,ITA:Taranto,1.0
+Italy,provinces of Naples 1595,Basilicata,ITA:Potenza,1.0
+Italy,provinces of Naples 1595,Basilicata,ITA:Matera,1.0
+Italy,provinces of Naples 1595,Calabria Citra,ITA:Cosenza,1.0
+Italy,provinces of Naples 1595,Calabria Ultra,ITA:Crotone,1.0
+Italy,provinces of Naples 1595,Calabria Ultra,ITA:Catanzaro,1.0
+Italy,provinces of Naples 1595,Calabria Ultra,ITA:Vibo Valentia,1.0
+Italy,provinces of Naples 1595,Calabria Ultra,ITA:Reggio Calabria,1.0

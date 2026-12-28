@@ -64,7 +64,7 @@ def test_sources_and_record():
     assert "gutenberg.org" in ask("old_counts", place="Yorkshire")[1]
     text = ask("how_reliable")[1]
     assert all(c in text for c in om.table("countries").country.unique()) and "No historian" in text
-    assert "HYDE 13.2" in ask("hide_a_count", country="Italy", year=1595)[1]
+    assert "HYDE 13.2" in ask("hide_a_count", country="Italy", year=1561)[1]
     assert "1595" in ask("people_over_time", places=["Calabria"])[1]
     t = ask("people_over_time", places=["Tuscany"], years=[1340, 1351])[1]
     assert "1351," in t and "put in from books" in t and "put in from books" not in ask("people_over_time", places=["Tuscany"])[1]

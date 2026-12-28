@@ -2331,17 +2331,6 @@ Spain,provinces 1787,1787,Alava,71399.0,people,count,gonzalez
 Spain,provinces 1787,1787,Aragon,623308.0,people,count,gonzalez
 Spain,provinces 1787,1787,Valencia,783084.0,people,count,gonzalez
 Spain,provinces 1787,1787,Catalonia,814412.0,people,count,gonzalez
-Italy,provinces of Naples 1595,1595,Principato Citra,47562.0,hearths,tax list,mazzella
-Italy,provinces of Naples 1595,1595,Principato Ultra,30535.0,hearths,tax list,mazzella
-Italy,provinces of Naples 1595,1595,Basilicata,38747.0,hearths,tax list,mazzella
-Italy,provinces of Naples 1595,1595,Calabria Citra,50878.0,hearths,tax list,mazzella
-Italy,provinces of Naples 1595,1595,Calabria Ultra,55457.0,hearths,tax list,mazzella
-Italy,provinces of Naples 1595,1595,Terra d'Otranto,50874.0,hearths,tax list,mazzella
-Italy,provinces of Naples 1595,1595,Terra di Bari,39141.0,hearths,tax list,mazzella
-Italy,provinces of Naples 1595,1595,Capitanata,20804.0,hearths,tax list,mazzella
-Italy,provinces of Naples 1595,1595,Abruzzo Citra,27046.0,hearths,tax list,mazzella
-Italy,provinces of Naples 1595,1595,Abruzzo Ultra,48689.0,hearths,tax list,mazzella
-Italy,provinces of Naples 1595,1595,Molise,15693.0,hearths,tax list,mazzella
 Portugal,hearths 1700,1700,Entre Douro e Minho,131183.0,hearths,tax list,rodrigues
 Portugal,hearths 1700,1700,Tras-os-Montes,59438.0,hearths,tax list,rodrigues
 Portugal,hearths 1700,1700,Beira,120586.0,hearths,tax list,rodrigues
@@ -4126,3 +4115,25 @@ China,1820,1820,Zunyi Fu (317),591598.0,people of all ages with the garrisons,co
 China,1820,1820,Taipingfu (Guangxi) (318),301544.0,people of all ages with the garrisons,count,qing
 China,1820,1820,Taiping Fu (319),1479440.0,people of all ages with the garrisons,count,qing
 China,1820,1820,Chengde Fu (321),783867.0,people of all ages with the garrisons,count,qing
+Italy,provinces of Naples 1561,1561,Principato Citra,47562.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1561,1561,Principato Ultra,30535.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1561,1561,Abruzzo Citra,27046.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1561,1561,Abruzzo Ultra,48689.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1561,1561,Molise,15693.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1561,1561,Capitanata,20804.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1561,1561,Terra di Bari,39141.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1561,1561,Terra d'Otranto,50874.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1561,1561,Basilicata,38747.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1561,1561,Calabria Citra,50878.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1561,1561,Calabria Ultra,55457.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1595,1595,Principato Citra,51560.0,hearths,tax list,beloch
+Italy,provinces of Naples 1595,1595,Principato Ultra,35206.0,hearths,tax list,beloch
+Italy,provinces of Naples 1595,1595,Abruzzo Citra,29515.0,hearths,tax list,beloch
+Italy,provinces of Naples 1595,1595,Abruzzo Ultra,48534.0,hearths,tax list,beloch
+Italy,provinces of Naples 1595,1595,Molise,17119.0,hearths,tax list,beloch
+Italy,provinces of Naples 1595,1595,Capitanata,23405.0,hearths,tax list,beloch
+Italy,provinces of Naples 1595,1595,Terra di Bari,53513.0,hearths,tax list,beloch
+Italy,provinces of Naples 1595,1595,Terra d'Otranto,66737.0,hearths,tax list,beloch
+Italy,provinces of Naples 1595,1595,Basilicata,45881.0,hearths,tax list,beloch
+Italy,provinces of Naples 1595,1595,Calabria Citra,50222.0,hearths,tax list,beloch
+Italy,provinces of Naples 1595,1595,Calabria Ultra,61079.0,hearths,tax list,beloch

@@ -11,6 +11,7 @@ One or two lines each. Newest first. Numbers and details are behind the links.
 - **26 Dec 2026: soil and towns as clues for villages without a count**, Low Countries around 1470. No gain. [Map of 1470](../research/map_1470/README.md)
 
 ## Learned
+- **28 Dec 2026: our hearths of Naples "around 1595" are those of 1561.** Mazzella (1601, page 324) prints them without a year. Beloch (1888, pages 9 and 12) prints the same twelve numbers and the same total, 483,468, for 1561, and other numbers for 1595 (total 550,090). The Handwörterbuch der Staatswissenschaften (1909, page 893) also has 483,468 for 1561. The open map now has both years. The full map (`research/atlas/data_new.py`) still says 1595.
 - **28 Dec 2026: every tool that we tried works in the cloud, except Consensus** (free searches used up; OpenAlex works). Work on the PC was not tried. `check_repo.py --strict` finds only 13 of the 30 scripts tied to the old machine. [Table](workplace.md)
 - **Old counts bring almost all of the gain, our rule little.** Copying the closest count gives 10.3 % in the wrong region, our rule 9.7 %, HYDE 14.4 %. So a new source is worth more than a better formula.
 - **AI models know many of these tables by heart.** They cannot be tested on public counts.

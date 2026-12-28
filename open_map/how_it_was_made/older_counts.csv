@@ -1,0 +1,27 @@
+source_id,page,table,year_printed,unit,as_printed,counted,role,count,year,unit_on_map,remark
+mazzella,324,"Kingdom of Naples, provinces",1561,Terra di Lavoro,58152,hearths,part,,,,not on the map: the city of Naples and its villages are missing in it
+mazzella,324,"Kingdom of Naples, provinces",1561,Principato Citra,47562,hearths,part,provinces of Naples 1561,1561,Principato Citra,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
+mazzella,324,"Kingdom of Naples, provinces",1561,Principato Ultra,30535,hearths,part,provinces of Naples 1561,1561,Principato Ultra,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
+mazzella,324,"Kingdom of Naples, provinces",1561,Abruzzo Citra,27046,hearths,part,provinces of Naples 1561,1561,Abruzzo Citra,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
+mazzella,324,"Kingdom of Naples, provinces",1561,Abruzzo Ultra,48689,hearths,part,provinces of Naples 1561,1561,Abruzzo Ultra,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
+mazzella,324,"Kingdom of Naples, provinces",1561,Molise,15693,hearths,part,provinces of Naples 1561,1561,Molise,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
+mazzella,324,"Kingdom of Naples, provinces",1561,Capitanata,20804,hearths,part,provinces of Naples 1561,1561,Capitanata,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
+mazzella,324,"Kingdom of Naples, provinces",1561,Terra di Bari,39141,hearths,part,provinces of Naples 1561,1561,Terra di Bari,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
+mazzella,324,"Kingdom of Naples, provinces",1561,Terra d'Otranto,50874,hearths,part,provinces of Naples 1561,1561,Terra d'Otranto,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
+mazzella,324,"Kingdom of Naples, provinces",1561,Basilicata,38747,hearths,part,provinces of Naples 1561,1561,Basilicata,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
+mazzella,324,"Kingdom of Naples, provinces",1561,Calabria Citra,50878,hearths,part,provinces of Naples 1561,1561,Calabria Citra,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
+mazzella,324,"Kingdom of Naples, provinces",1561,Calabria Ultra,55457,hearths,part,provinces of Naples 1561,1561,Calabria Ultra,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
+mazzella,324,"Kingdom of Naples, provinces",1561,Total,483468,hearths,total,,,,"the parts add up to 110 more; Beloch 1888, page 12, says the same and takes it for a printing error in one of the parts"
+beloch,12,"Kingdom of Naples, provinces",1595,Terra di Lavoro,67319,hearths,part,,,,not on the map: the city of Naples and its villages are missing in it
+beloch,12,"Kingdom of Naples, provinces",1595,Principato Citra,51560,hearths,part,provinces of Naples 1595,1595,Principato Citra,
+beloch,12,"Kingdom of Naples, provinces",1595,Principato Ultra,35206,hearths,part,provinces of Naples 1595,1595,Principato Ultra,
+beloch,12,"Kingdom of Naples, provinces",1595,Abruzzo Citra,29515,hearths,part,provinces of Naples 1595,1595,Abruzzo Citra,
+beloch,12,"Kingdom of Naples, provinces",1595,Abruzzo Ultra,48534,hearths,part,provinces of Naples 1595,1595,Abruzzo Ultra,
+beloch,12,"Kingdom of Naples, provinces",1595,Molise,17119,hearths,part,provinces of Naples 1595,1595,Molise,
+beloch,13,"Kingdom of Naples, provinces",1595,Capitanata,23405,hearths,part,provinces of Naples 1595,1595,Capitanata,
+beloch,13,"Kingdom of Naples, provinces",1595,Terra di Bari,53513,hearths,part,provinces of Naples 1595,1595,Terra di Bari,
+beloch,13,"Kingdom of Naples, provinces",1595,Terra d'Otranto,66737,hearths,part,provinces of Naples 1595,1595,Terra d'Otranto,"Beloch, page 13: probably 10,000 too high"
+beloch,13,"Kingdom of Naples, provinces",1595,Basilicata,45881,hearths,part,provinces of Naples 1595,1595,Basilicata,
+beloch,13,"Kingdom of Naples, provinces",1595,Calabria Citra,50222,hearths,part,provinces of Naples 1595,1595,Calabria Citra,
+beloch,13,"Kingdom of Naples, provinces",1595,Calabria Ultra,61079,hearths,part,provinces of Naples 1595,1595,Calabria Ultra,
+beloch,9,"Kingdom of Naples, provinces",1595,Total,550090,hearths,total,,,,
