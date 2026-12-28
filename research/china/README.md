@@ -133,7 +133,7 @@ The picture and the interactive map are drawn with the borders of Zheng and Wu, 
 | Source | Rights | What we do |
 |---|---|---|
 | the seven old books | out of copyright; Wikisource text is CC BY-SA | numbers are in this repo |
-| [Zheng and Wu 2026](https://doi.org/10.6084/m9.figshare.30518417): prefecture shapes and county tables | no licence stated | used for checks only, not in the repo |
+| [Zheng and Wu 2026](https://doi.org/10.6084/m9.figshare.30518417): prefecture shapes and county tables | no licence stated | the files are not in the repo. Our tables use their list of prefectures (names, ID numbers) and add up land and HYDE inside their borders. `china_maps.py` takes the counts of 1102 and 1820 from their table; 533 of the 554 values also stand in our own reading, 21 only in theirs |
 | [CHGIS V6](https://chgis.fas.harvard.edu/data/chgis/v6/): official old borders | free for research, may not be passed on | not downloaded: Harvard's archive is closed until about 4 January 2027 |
 | [Song gazetteer](https://d-scholarship.pitt.edu/44108/): 980 and 1085 | two different licences are named (CC BY-ND, CC BY-NC-SA) | the site keeps programs out; download by hand |
 | Cao Shuji's estimates | under copyright | not used |

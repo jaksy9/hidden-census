@@ -73,7 +73,7 @@ Every page, paper and data set behind this project, collected from 24 to 27 Dece
 - 李賢 and others, 1461: [明一統志 (handbook of the Ming empire)](https://zh.wikisource.org/wiki/明一統志_(四庫全書本)). China 1461: li of 1,362 counties. (Read: all chapters, by program)
 - 樂史, 983: [太平寰宇記 (Song geography)](https://zh.wikisource.org/wiki/太平寰宇記). China 980: households by prefecture; mostly not typed yet. (Read: parts)
 - Wikimedia, 2026: [Chinese Wikisource, bulk file of 1 December 2026](https://dumps.wikimedia.org/zhwikisource/20261201/). the text of all these books; CC BY-SA. (Read: the parts with the books)
-- Zheng and Wu, 2026: [Data of: County-level population dataset of ancient China](https://doi.org/10.6084/m9.figshare.30518417). prefecture shapes of 1102 and 1820, 674 county counts; no licence stated. (Read: tables and shapes)
+- Zheng and Wu, 2026: [Data of: County-level population dataset of ancient China](https://doi.org/10.6084/m9.figshare.30518417). prefecture shapes of 1102 and 1820, list of prefectures with their counts, 674 county counts; no licence stated. (Read: tables and shapes)
 - Mostern and Meeks, 2022: [The Digital Gazetteer of the Song Dynasty](https://d-scholarship.pitt.edu/44108/). households of 980 and 1085 with coordinates; site keeps programs out. (Read: landing page and release notes)
 - Harvard and Fudan, 2016: [China Historical GIS, version 6](https://chgis.fas.harvard.edu/data/chgis/v6/). old borders of China; may not be passed on. (Read: search result only)
 - Hartwell, 2015: [Hartwell China Historical GIS](https://chgis.fas.harvard.edu/data/hartwell). approximate borders for 742, 1080, 1200, 1290, 1391. (Read: landing page)

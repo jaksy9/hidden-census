@@ -119,7 +119,7 @@ The tables of Hassel, Becher and Moldavia add up to their printed totals exactly
 | `atlas_regions_free.csv` | the same by region, for the countries whose sources may be shared. England, the Netherlands, Italy, Spain, Sweden and Denmark are left out because of the rights |
 | `atlas_tests.csv` | the hidden counts, with the share of people in the wrong region |
 | `atlas_tests_compare.csv`, `compare.py` | the same with the simpler rules, and the uncertainty of the averages |
-| `atlas_test_regions.csv`, `recompute.py` | every hidden region with its share in the count, in our rule, in the closest count and in HYDE (1,890 rows, 13 countries), and a script that works out the errors again. The numbers of England, the Netherlands, Italy, Spain, Austria and Hungary may not be passed on. The table for Japan is CC BY-SA 4.0 |
+| `atlas_test_regions.csv`, `recompute.py` | every hidden region with its share in the count, in our rule, in the closest count and in HYDE (1,890 rows, 13 countries), and a script that works out the errors again. The hidden counts of England, the Netherlands, Italy, Spain, Austria and Hungary are left out, because their sources do not allow it or say nothing about it. The table for Japan is CC BY-SA 4.0 |
 | `data_west.py`, `data_east.py`, `data_more.py`, `data_gov.py`, `scotland.txt`, `kuni.txt`, `hungary1805.txt` | the old counts and where their regions lie today |
 | `build.py`, `china_add.py` | put all counts into one form |
 | `central.py`, `central_towns.py` | Hungary and the Czech lands: the counts, and the towns that place the old counties. The table of 1495 is not in the repo, because the article is under copyright |

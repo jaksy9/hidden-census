@@ -2,7 +2,9 @@
 
 **An open test for reconstructing past populations.** We hide real historical counts, let methods guess them, and score the guesses.
 
-Status: early version, 26 December 2026. Private for now.
+Status: early version, 28 December 2026.
+
+**How it was made.** An AI model, Claude, collected most of the numbers, wrote the code and the texts. jaksy9 directed the work. No historian or demographer has checked it yet. If you find a mistake, please open an issue.
 
 ## Why
 Climate models, historians and ecologists use maps of how many people lived where in the past. We found no common test that shows how good these maps are. This is one.
@@ -102,7 +104,7 @@ python -m hidden_census score my_method.py:nearest_year
 | China 1776-1851 | 18 provinces | 1776, 1820, 1851 | no, `fetch` | none stated |
 | Japan | 68 provinces | 1721 to 1846 | yes | CC BY-SA 4.0 |
 | Sweden | 21 counties | 1749 to 1860 | yes | CC BY-NC-SA 4.0, **not for commercial use** |
-| Ireland | 31 counties | 1821 to 1871 | yes | to be confirmed |
+| Ireland | 31 counties | 1821 to 1871 | yes | CC BY 4.0 for the numbers of the Central Statistics Office; for the six northern counties to be confirmed |
 | France | 86 departments | 1801 to 1836 | yes | Licence Ouverte 2.0 |
 | Spain | 12 regions | 1705, 1752, 1787, 1797 | 1787 and 1797 | none stated for 1705 and 1752 |
 | Italy | 69 provinces | 1774 to 1861 | no, by hand | none stated |
@@ -117,6 +119,7 @@ python -m hidden_census score my_method.py:nearest_year
 |---|---|
 | [data/datasets.csv](data/datasets.csv) | the source of each table and how it was checked |
 | [docs/sources.md](docs/sources.md) | everything we read for this project, 616 links; as a table in [docs/sources.csv](docs/sources.csv) |
+| [DATA_LICENCES.md](DATA_LICENCES.md) | what you may do with the numbers, texts and pictures, and what is left out |
 | [docs/number-check.md](docs/number-check.md) | how well AI helpers copy old tables: 827 of 839 numbers right |
 
 **The counts are not the truth.** Before 1800 most of them are estimates by historians. A perfect method would still seem to miss by several percent.
@@ -138,6 +141,8 @@ python -m hidden_census score my_method.py:nearest_year
 - borders of the old Chinese prefectures that we may pass on
 - an estimate of how uncertain the counts themselves are
 - sealed countries for the final test
-- a licence for the code
+
+## Licence
+Code: [MIT](LICENSE). Data, texts and pictures: [DATA_LICENCES.md](DATA_LICENCES.md). **The Swedish table is not for commercial use.**
 
 HYDE: Klein Goldewijk and others, [version 3.5](https://public.yoda.uu.nl/geo/UU01/F45D44.html), CC BY 3.0. Region borders: Natural Earth and others.
