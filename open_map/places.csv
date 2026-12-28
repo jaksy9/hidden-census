@@ -4060,19 +4060,11 @@ Italy,Venetian provinces 1766,Rovigo,ITA:Rovigo,0.5
 Italy,Venetian provinces 1766,Brescia,ITA:Brescia,1.0
 Italy,Venetian provinces 1766,Bergamo,ITA:Bergamo,0.85
 Italy,Venetian provinces 1766,Crema,ITA:Cremona,0.2
-Italy,State of Milan 1542,Milan and Como,ITA:Milano,1.0
-Italy,State of Milan 1542,Milan and Como,ITA:Monza e Brianza,1.0
-Italy,State of Milan 1542,Milan and Como,ITA:Varese,1.0
-Italy,State of Milan 1542,Milan and Como,ITA:Como,1.0
-Italy,State of Milan 1542,Milan and Como,ITA:Lecco,1.0
-Italy,State of Milan 1542,Milan and Como,ITA:Bergamo,0.15
-Italy,State of Milan 1542,Milan and Como,ITA:Verbano-Cusio-Ossola,0.5
-Italy,State of Milan 1542,Milan and Como,ITA:Novara,0.1
 Italy,State of Milan 1542,Pavia,ITA:Pavia,1.0
 Italy,State of Milan 1542,Cremona,ITA:Cremona,0.8
 Italy,State of Milan 1542,Lodi,ITA:Lodi,1.0
 Italy,State of Milan 1542,Novara,ITA:Novara,0.8
-Italy,State of Milan 1542,Tortona and Alessandria,ITA:Alessandria,0.36
+Italy,State of Milan 1542,Tortona and Alessandria,ITA:Alessandria,0.3
 Italy,State of Milan 1725,Milan and Como,ITA:Milano,0.8
 Italy,State of Milan 1725,Milan and Como,ITA:Monza e Brianza,0.8
 Italy,State of Milan 1725,Milan and Como,ITA:Varese,0.8
@@ -4189,14 +4181,14 @@ Italy,Italian states 1550,State of Milan,ITA:Novara,1.0
 Italy,Italian states 1550,State of Milan,ITA:Verbano-Cusio-Ossola,1.0
 Italy,Italian states 1550,State of Milan,ITA:Cremona,0.8
 Italy,Italian states 1550,State of Milan,ITA:Bergamo,0.15
-Italy,Italian states 1550,State of Milan,ITA:Alessandria,0.36
+Italy,Italian states 1550,State of Milan,ITA:Alessandria,0.3
 Italy,Italian states 1550,Piedmont,ITA:Torino,1.0
 Italy,Italian states 1550,Piedmont,ITA:Cuneo,1.0
 Italy,Italian states 1550,Piedmont,ITA:Asti,1.0
 Italy,Italian states 1550,Piedmont,ITA:Aosta,1.0
 Italy,Italian states 1550,Piedmont,ITA:Biella,1.0
 Italy,Italian states 1550,Piedmont,ITA:Vercelli,1.0
-Italy,Italian states 1550,Piedmont,ITA:Alessandria,0.64
+Italy,Italian states 1550,Piedmont,ITA:Alessandria,0.7
 Italy,Italian states 1550,Mantua,ITA:Mantova,1.0
 Italy,Italian states 1550,"Modena, Parma and Piacenza",ITA:Modena,1.0
 Italy,Italian states 1550,"Modena, Parma and Piacenza",ITA:Reggio Emilia,1.0
@@ -4291,14 +4283,14 @@ Italy,Italian states 1715,State of Milan,ITA:Novara,1.0
 Italy,Italian states 1715,State of Milan,ITA:Verbano-Cusio-Ossola,1.0
 Italy,Italian states 1715,State of Milan,ITA:Cremona,0.8
 Italy,Italian states 1715,State of Milan,ITA:Bergamo,0.15
-Italy,Italian states 1715,State of Milan,ITA:Alessandria,0.36
+Italy,Italian states 1715,State of Milan,ITA:Alessandria,0.11
 Italy,Italian states 1715,Piedmont,ITA:Torino,1.0
 Italy,Italian states 1715,Piedmont,ITA:Cuneo,1.0
 Italy,Italian states 1715,Piedmont,ITA:Asti,1.0
 Italy,Italian states 1715,Piedmont,ITA:Aosta,1.0
 Italy,Italian states 1715,Piedmont,ITA:Biella,1.0
 Italy,Italian states 1715,Piedmont,ITA:Vercelli,1.0
-Italy,Italian states 1715,Piedmont,ITA:Alessandria,0.64
+Italy,Italian states 1715,Piedmont,ITA:Alessandria,0.89
 Italy,Italian states 1715,Sardinia,ITA:Cagliari,1.0
 Italy,Italian states 1715,Sardinia,ITA:Carbonia-Iglesias,1.0
 Italy,Italian states 1715,Sardinia,ITA:Medio Campidano,1.0
@@ -4330,7 +4322,6 @@ Italy,Tuscany and Lucca 1766,Tuscany,ITA:Lucca,0.07
 Italy,Tuscany and Lucca 1766,Tuscany,ITA:Massa-Carrara,0.5
 Italy,Tuscany and Lucca 1766,Lucca,ITA:Lucca,0.93
 Austria,lands 1754,Niederösterreich,AUT:Niederösterreich,1.0
-Austria,lands 1754,Oberösterreich,AUT:Oberösterreich,0.7
 Austria,lands 1754,Steiermark,AUT:Steiermark,1.0
 Austria,lands 1754,Kärnten,AUT:Kärnten,1.0
 Austria,lands 1786,Niederösterreich,AUT:Niederösterreich,1.0

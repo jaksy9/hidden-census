@@ -11,19 +11,19 @@ beloch,13,"Kingdom of Naples, provinces",1505,Terra d'Otranto,17084,hearths,part
 beloch,13,"Kingdom of Naples, provinces",1505,Basilicata,22295,hearths,part,provinces of Naples 1505,1505,Basilicata,"second digit filled with ink; read with the text of Giustiniani 1797, page CXXXIX, and the printed total"
 beloch,13,"Kingdom of Naples, provinces",1505,Calabria Citra,26535,hearths,part,provinces of Naples 1505,1505,Calabria Citra,
 beloch,13,"Kingdom of Naples, provinces",1505,Calabria Ultra,26569,hearths,part,provinces of Naples 1505,1505,Calabria Ultra,
-beloch,9,"Kingdom of Naples, provinces",1505,Total,254823,hearths,total,,,,
+beloch,9,"Kingdom of Naples, provinces",1505,Total,254823,hearths,total,,,,"Beloch, pages 9 and 10: he cannot judge the counts up to 1518, and only a part of the rise from 1518 to 1595 is a rise of the people, because the tax became stricter"
 mazzella,324,"Kingdom of Naples, provinces",1561,Terra di Lavoro,58152,hearths,part,,,,not on the map: the city of Naples and its villages are missing in it
 mazzella,324,"Kingdom of Naples, provinces",1561,Principato Citra,47562,hearths,part,provinces of Naples 1561,1561,Principato Citra,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
 mazzella,324,"Kingdom of Naples, provinces",1561,Principato Ultra,30535,hearths,part,provinces of Naples 1561,1561,Principato Ultra,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
 mazzella,324,"Kingdom of Naples, provinces",1561,Abruzzo Citra,27046,hearths,part,provinces of Naples 1561,1561,Abruzzo Citra,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
 mazzella,324,"Kingdom of Naples, provinces",1561,Abruzzo Ultra,48689,hearths,part,provinces of Naples 1561,1561,Abruzzo Ultra,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
 mazzella,324,"Kingdom of Naples, provinces",1561,Molise,15693,hearths,part,provinces of Naples 1561,1561,Molise,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
-mazzella,324,"Kingdom of Naples, provinces",1561,Capitanata,20804,hearths,part,provinces of Naples 1561,1561,Capitanata,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
-mazzella,324,"Kingdom of Naples, provinces",1561,Terra di Bari,39141,hearths,part,provinces of Naples 1561,1561,Terra di Bari,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
-mazzella,324,"Kingdom of Naples, provinces",1561,Terra d'Otranto,50874,hearths,part,provinces of Naples 1561,1561,Terra d'Otranto,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
-mazzella,324,"Kingdom of Naples, provinces",1561,Basilicata,38747,hearths,part,provinces of Naples 1561,1561,Basilicata,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
-mazzella,324,"Kingdom of Naples, provinces",1561,Calabria Citra,50878,hearths,part,provinces of Naples 1561,1561,Calabria Citra,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
-mazzella,324,"Kingdom of Naples, provinces",1561,Calabria Ultra,55457,hearths,part,provinces of Naples 1561,1561,Calabria Ultra,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
+mazzella,324,"Kingdom of Naples, provinces",1561,Capitanata,20804,hearths,part,provinces of Naples 1561,1561,Capitanata,"Mazzella gives no year; Beloch 1888, page 13, prints the same number for 1561"
+mazzella,324,"Kingdom of Naples, provinces",1561,Terra di Bari,39141,hearths,part,provinces of Naples 1561,1561,Terra di Bari,"Mazzella gives no year; Beloch 1888, page 13, prints the same number for 1561"
+mazzella,324,"Kingdom of Naples, provinces",1561,Terra d'Otranto,50874,hearths,part,provinces of Naples 1561,1561,Terra d'Otranto,"Mazzella gives no year; Beloch 1888, page 13, prints the same number for 1561"
+mazzella,324,"Kingdom of Naples, provinces",1561,Basilicata,38747,hearths,part,provinces of Naples 1561,1561,Basilicata,"Mazzella gives no year; Beloch 1888, page 13, prints the same number for 1561"
+mazzella,324,"Kingdom of Naples, provinces",1561,Calabria Citra,50878,hearths,part,provinces of Naples 1561,1561,Calabria Citra,"Mazzella gives no year; Beloch 1888, page 13, prints the same number for 1561"
+mazzella,324,"Kingdom of Naples, provinces",1561,Calabria Ultra,55457,hearths,part,provinces of Naples 1561,1561,Calabria Ultra,"Mazzella gives no year; Beloch 1888, page 13, prints the same number for 1561"
 mazzella,324,"Kingdom of Naples, provinces",1561,Total,483468,hearths,total,,,,"the parts add up to 110 more; Beloch 1888, page 12, says the same and takes it for a printing error in one of the parts"
 beloch,12,"Kingdom of Naples, provinces",1595,Terra di Lavoro,67319,hearths,part,,,,not on the map: the city of Naples and its villages are missing in it
 beloch,12,"Kingdom of Naples, provinces",1595,Principato Citra,51560,hearths,part,provinces of Naples 1595,1595,Principato Citra,
@@ -73,8 +73,8 @@ beloch,16,Papal States without Rome,1656,Stato d'Urbino,113201,people from the a
 beloch,16,Papal States without Rome,1656,Romagna,252027,people from the age of 3,part,Papal provinces 1656,1656,Romagna and Ferrara,borders of the dioceses
 beloch,16,Papal States without Rome,1656,Ducato di Ferrara,86342,people from the age of 3,part,Papal provinces 1656,1656,Romagna and Ferrara,borders of the dioceses
 beloch,16,Papal States without Rome,1656,Bologna,203462,people from the age of 3,part,Papal provinces 1656,1656,Bologna,borders of the dioceses
-beloch,16,Papal States without Rome,1656,Total,1565338,people from the age of 3,total,,,,
-beloch,17,Rome,1656,Rome (city),120596,people,single,Papal provinces 1656,1656,Rome and Lazio,"printed beside the table, not in its total"
+beloch,16,Papal States without Rome,1656,Total,1565338,people from the age of 3,total,,,,"Beloch, page 16: about 30,000 people of dioceses that sent no numbers are missing"
+beloch,17,Rome,1656,Rome (city),120596,"people of the city of Rome, ages not stated",single,Papal provinces 1656,1656,Rome and Lazio,"printed beside the table, not in its total"
 beloch,16,Papal States without Rome,1701,"Campagna, Marittima, Sabina",241115,people,part,Papal provinces 1701,1701,Rome and Lazio,borders of the dioceses
 beloch,16,Papal States without Rome,1701,Patrimonio e Stato di Castro,136726,people,part,Papal provinces 1701,1701,Rome and Lazio,borders of the dioceses
 beloch,16,Papal States without Rome,1701,Umbria e Camerino,360493,people,part,Papal provinces 1701,1701,"Umbria, the Marches and Urbino",borders of the dioceses
@@ -91,16 +91,16 @@ beloch,16,Papal States without Rome,1736,Umbria e Camerino,283881,people,part,Pa
 beloch,16,Papal States without Rome,1736,Marca,373107,people,part,Papal provinces 1736,1736,Marca,
 beloch,16,Papal States without Rome,1736,Stato d'Urbino,140830,people,part,Papal provinces 1736,1736,Stato d'Urbino,
 beloch,16,Papal States without Rome,1736,Romagna,231436,people,part,Papal provinces 1736,1736,Romagna,
-beloch,16,Papal States without Rome,1736,Ducato di Ferrara,223485,people,part,Papal provinces 1736,1736,Ducato di Ferrara,
+beloch,16,Papal States without Rome,1736,Ducato di Ferrara,223485,people,part,Papal provinces 1736,1736,Ducato di Ferrara,"Beloch, page 15: the year of this number is not certain"
 beloch,16,Papal States without Rome,1736,Total,1656585,people,total,,,,
 beloch,17,Rome,1736,Rome (city),150649,people,single,Papal provinces 1736,1736,Rome and Lazio,"printed beside the table, not in its total"
 beloch,16,Papal States without Rome,1769,"Campagna, Marittima, Sabina",277985,people,part,Papal provinces 1769,1769,Rome and Lazio,
 beloch,16,Papal States without Rome,1769,Patrimonio e Stato di Castro,146629,people,part,Papal provinces 1769,1769,Rome and Lazio,
-beloch,16,Papal States without Rome,1769,Umbria e Camerino,304703,people,part,Papal provinces 1769,1769,Umbria e Camerino,
+beloch,16,Papal States without Rome,1769,Umbria e Camerino,304703,people,part,Papal provinces 1769,1769,Umbria e Camerino,"with Collalto, 3,022 people (Beloch, page 16, note 2)"
 beloch,16,Papal States without Rome,1769,Marca,426222,people,part,Papal provinces 1769,1769,Marca,
 beloch,16,Papal States without Rome,1769,Stato d'Urbino,153006,people,part,Papal provinces 1769,1769,Stato d'Urbino,
 beloch,16,Papal States without Rome,1769,Romagna,240682,people,part,Papal provinces 1769,1769,Romagna,
-beloch,16,Papal States without Rome,1769,Ducato di Ferrara,216482,people,part,Papal provinces 1769,1769,Ducato di Ferrara,
+beloch,16,Papal States without Rome,1769,Ducato di Ferrara,216482,people,part,Papal provinces 1769,1769,Ducato di Ferrara,"of 1768 (Beloch, page 16, note 3)"
 beloch,16,Papal States without Rome,1769,Total,1765709,people,total,,,,
 beloch,17,Rome,1769,Rome (city),158906,people,single,Papal provinces 1769,1769,Rome and Lazio,"printed beside the table, not in its total"
 beloch,26,"Republic of Venice, mainland",1548,Patria del Friuli,179150,people,part,Venetian provinces 1548,1548,Friuli,
@@ -128,7 +128,7 @@ beloch,26,"Republic of Venice, mainland",about 1620,Cividale del Friuli,15000,pe
 beloch,26,"Republic of Venice, mainland",about 1620,Treviso e territorio,81777,people,part,,,,not on the map: a part of the land around Treviso and Venice is missing in this year
 beloch,26,"Republic of Venice, mainland",about 1620,Conegliano,11005,people,part,,,,not on the map: a part of the land around Treviso and Venice is missing in this year
 beloch,26,"Republic of Venice, mainland",about 1620,Ceneda,9000,people,part,,,,not on the map: a part of the land around Treviso and Venice is missing in this year
-beloch,26,"Republic of Venice, mainland",about 1620,Padova e territorio,180000,people,part,Venetian provinces 1620,1620,Padua,
+beloch,26,"Republic of Venice, mainland",about 1620,Padova e territorio,180000,people,part,Venetian provinces 1620,1620,Padua,"partly counted from the age of 3, Beloch added 9 % for the children (page 25)"
 beloch,26,"Republic of Venice, mainland",about 1620,Vicenza e territorio,196183,people,part,Venetian provinces 1620,1620,Vicenza,
 beloch,26,"Republic of Venice, mainland",about 1620,Verona e territorio,175169,people,part,Venetian provinces 1620,1620,Verona,
 beloch,26,"Republic of Venice, mainland",about 1620,Legnago e Porto,6000,people,part,Venetian provinces 1620,1620,Verona,
@@ -165,11 +165,11 @@ beloch,26,"Republic of Venice, mainland",1766,Bergamo e territorio,196799,people
 beloch,26,"Republic of Venice, mainland",1766,Crema,39441,people,part,Venetian provinces 1766,1766,Crema,
 beloch,26,"Republic of Venice, mainland",1766,Total,2024126,people,total,,,,
 beloch,"26, 27","Republic of Venice, whole state",1766,Mainland,2024126,people,part,,,,the total of the table of the mainland
-beloch,27,"Republic of Venice, whole state",1766,Venezia (città),140256,people,part,Venetian provinces 1766,1766,"Treviso, Venice and the Dogado",
+beloch,26,"Republic of Venice, whole state",1766,Venezia (città),140256,people,part,Venetian provinces 1766,1766,"Treviso, Venice and the Dogado",
 beloch,27,"Republic of Venice, whole state",1766,Dogado,84822,people,part,Venetian provinces 1766,1766,"Treviso, Venice and the Dogado",
 beloch,27,"Republic of Venice, whole state",1766,Total,2249204,people,total,,,,
-beloch,29,"State of Milan, provinces kept in 1748",1542,Milano città,11415,hearths,part,State of Milan 1542,1542,Milan and Como,
-beloch,29,"State of Milan, provinces kept in 1748",1542,[Milano] Ducato,35974,hearths,part,State of Milan 1542,1542,Milan and Como,
+beloch,29,"State of Milan, provinces kept in 1748",1542,Milano città,11415,hearths,part,,,,"not on the map: Beloch, page 30, says that this list is incomplete or wrong, at least for the duchy of Milan"
+beloch,29,"State of Milan, provinces kept in 1748",1542,[Milano] Ducato,35974,hearths,part,,,,"not on the map: Beloch, page 30, says that this list is incomplete or wrong, at least for the duchy of Milan"
 beloch,29,"State of Milan, provinces kept in 1748",1542,Pavia città,2670,hearths,part,State of Milan 1542,1542,Pavia,
 beloch,29,"State of Milan, provinces kept in 1748",1542,[Pavia] Principato,10661,hearths,part,State of Milan 1542,1542,Pavia,
 beloch,29,"State of Milan, provinces kept in 1748",1542,Cremona città,6463,hearths,part,State of Milan 1542,1542,Cremona,
@@ -177,9 +177,9 @@ beloch,29,"State of Milan, provinces kept in 1748",1542,[Cremona] Contado e terr
 beloch,29,"State of Milan, provinces kept in 1748",1542,Lodi città,1462,hearths,part,State of Milan 1542,1542,Lodi,
 beloch,29,"State of Milan, provinces kept in 1748",1542,[Lodi] Contado,7590,hearths,part,State of Milan 1542,1542,Lodi,
 beloch,29,"State of Milan, provinces kept in 1748",1542,Casalmaggiore e provincia,1994,hearths,part,State of Milan 1542,1542,Cremona,
-beloch,29,"State of Milan, provinces kept in 1748",1542,Como città,1661,hearths,part,State of Milan 1542,1542,Milan and Como,
-beloch,29,"State of Milan, provinces kept in 1748",1542,[Como] Contado,8895,hearths,part,State of Milan 1542,1542,Milan and Como,
-beloch,29,"State of Milan, provinces kept in 1748",1542,Total,104429,hearths,total,,,,
+beloch,29,"State of Milan, provinces kept in 1748",1542,Como città,1661,hearths,part,,,,"not on the map: one unit together with the duchy of Milan, and Beloch, page 30, says that this list is incomplete or wrong, at least for the duchy of Milan"
+beloch,29,"State of Milan, provinces kept in 1748",1542,[Como] Contado,8895,hearths,part,,,,"not on the map: one unit together with the duchy of Milan, and Beloch, page 30, says that this list is incomplete or wrong, at least for the duchy of Milan"
+beloch,29,"State of Milan, provinces kept in 1748",1542,Total,104429,hearths,total,,,,"the year is ""probably 1542"" (Beloch, page 28)"
 beloch,29,"State of Milan, provinces ceded to Piedmont",1542,Pavese oltre Po (Lomellina),3893,hearths,part,State of Milan 1542,1542,Pavia,may hold hearths that are also in the first table (footnote 1)
 beloch,29,"State of Milan, provinces ceded to Piedmont",1542,Novarese,8343,hearths,part,State of Milan 1542,1542,Novara,
 beloch,29,"State of Milan, provinces ceded to Piedmont",1542,Tortonese,3477,hearths,part,State of Milan 1542,1542,Tortona and Alessandria,
@@ -232,7 +232,7 @@ beloch,39,Italian states,middle of the 16th century,Stato della Chiesa,1600000,"
 beloch,39,Italian states,middle of the 16th century,Toscana + Lucca,800000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Tuscany and Lucca,of 1562
 beloch,39,Italian states,middle of the 16th century,Venezia,1600000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Republic of Venice,of 1548
 beloch,39,Italian states,middle of the 16th century,Milano,1000000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,State of Milan,of 1542
-beloch,39,Italian states,middle of the 16th century,Piemonte,1050000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Piedmont,
+beloch,39,Italian states,middle of the 16th century,Piemonte,1050000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Piedmont,"of about 1580, with Monferrato and Saluzzo, without Nice (Beloch, page 34); the year in the table cannot be read"
 beloch,39,Italian states,middle of the 16th century,Mantova,120000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Mantua,of 1581
 beloch,39,Italian states,middle of the 16th century,Modena + Parma + Piacenza,525000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,"Modena, Parma and Piacenza",
 beloch,39,Italian states,middle of the 16th century,Valtellina,50000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Valtellina,
@@ -245,9 +245,9 @@ beloch,39,Italian states,beginning of the 18th century,Stato della Chiesa,198372
 beloch,39,Italian states,beginning of the 18th century,Toscana,890605,"people, estimated by Beloch from counts",part,Italian states 1715,1715,Tuscany,of 1738
 beloch,39,Italian states,beginning of the 18th century,Lucca,113190,"people, estimated by Beloch from counts",part,Italian states 1715,1715,Lucca,of 1733
 beloch,39,Italian states,beginning of the 18th century,Milano,1110000,"people, estimated by Beloch from counts",part,Italian states 1715,1715,State of Milan,of 1724
-beloch,39,Italian states,beginning of the 18th century,Piemonte,1550000,"people, estimated by Beloch from counts",part,Italian states 1715,1715,Piedmont,of 1723
+beloch,39,Italian states,beginning of the 18th century,Piemonte,1550000,"people, estimated by Beloch from counts",part,Italian states 1715,1715,Piedmont,"of 1723; with Alessandria and all of Monferrato, without Savoy and Nice (Beloch, page 33)"
 beloch,39,Italian states,beginning of the 18th century,Sardegna,309994,"people, estimated by Beloch from counts",part,Italian states 1715,1715,Sardinia,of 1728
-beloch,39,Italian states,beginning of the 18th century,Total,10080675,"people, estimated by Beloch from counts",total,,,,
+beloch,39,Italian states,beginning of the 18th century,Total,10080675,"people, estimated by Beloch from counts",total,,,,"no numbers for Venice, Mantua, Modena, Parma, Piacenza, Valtellina and Genoa"
 beloch,39,Italian states,about 1770,Sicilia,1480000,"people, estimated by Beloch from counts",part,,,,not on the map: the table does not add up; of 1770
 beloch,39,Italian states,about 1770,Napoletano,4093661,"people, estimated by Beloch from counts",part,,,,not on the map: the table does not add up; of 1770
 beloch,39,Italian states,about 1770,Stato della Chiesa,2173000,"people, estimated by Beloch from counts",part,,,,not on the map: the table does not add up; of 1769
@@ -268,13 +268,13 @@ beloch,21,Tuscany and Lucca,1744-45,Granducato,884377,people,part,Tuscany and Lu
 beloch,21,Tuscany and Lucca,1744-45,Lucca,114693,people,part,Tuscany and Lucca 1745,1745,Lucca,
 beloch,21,Tuscany and Lucca,1744-45,Total,999070,people,total,,,,
 beloch,21,Tuscany and Lucca,1766,Granducato,945043,people,part,Tuscany and Lucca 1766,1766,Tuscany,
-beloch,21,Tuscany and Lucca,1766,Lucca,118128,people,part,Tuscany and Lucca 1766,1766,Lucca,
+beloch,21,Tuscany and Lucca,1766,Lucca,118128,people,part,Tuscany and Lucca 1766,1766,Lucca,"the count of 1758 (Beloch, pages 20 and 39)"
 beloch,21,Tuscany and Lucca,1766,Total,1063171,people,total,,,,
 goehlert,66-67,Lands of the Austrian monarchy,1754,Böheim,1941284,people,part,,,,not on the map: outside today's Austria
 goehlert,66-67,Lands of the Austrian monarchy,1754,Mähren,867222,people,part,,,,not on the map: outside today's Austria
 goehlert,66-67,Lands of the Austrian monarchy,1754,Schlesien,154207,people,part,,,,not on the map: outside today's Austria
 goehlert,66-67,Lands of the Austrian monarchy,1754,Nieder-Österreich,929576,people,part,lands 1754,1754,Niederösterreich,
-goehlert,66-67,Lands of the Austrian monarchy,1754,Österreich ob der Enns,430339,people,part,lands 1754,1754,Oberösterreich,
+goehlert,66-67,Lands of the Austrian monarchy,1754,Österreich ob der Enns,430339,people,part,,,,"not on the map: without the Innviertel, Bavarian until 1779, and we found no count of the people who lived there"
 goehlert,66-67,Lands of the Austrian monarchy,1754,Steiermarkt,696606,people,part,lands 1754,1754,Steiermark,only the part in today's Austria is on the map
 goehlert,66-67,Lands of the Austrian monarchy,1754,Kärnten,271924,people,part,lands 1754,1754,Kärnten,
 goehlert,66-67,Lands of the Austrian monarchy,1754,Krayn mit Görz und Gradisca,446901,people,part,,,,not on the map: outside today's Austria

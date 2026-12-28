@@ -522,7 +522,7 @@ Italy,1788,Terra d'Otranto,292171,292171.0,people,beloch
 Italy,1788,Basilicata,361418,361418.0,people,beloch
 Italy,1788,Calabria Citra,344713,344713.0,people,beloch
 Italy,1788,Calabria Ultra,403712,403712.0,people,beloch
-Italy,1656,Rome and Lazio,170762 + 114045 + 120596,405403.0,people from the age of 3,beloch
+Italy,1656,Rome and Lazio,170762 + 114045 + 120596,405403.0,"people from the age of 3 + people of the city of Rome, ages not stated",beloch
 Italy,1656,"Umbria, the Marches and Urbino",343239 + 282260 + 113201,738700.0,people from the age of 3,beloch
 Italy,1656,Romagna and Ferrara,252027 + 86342,338369.0,people from the age of 3,beloch
 Italy,1656,Bologna,203462,203462.0,people from the age of 3,beloch
@@ -570,7 +570,6 @@ Italy,1766,Rovigo,64167,64167.0,people,beloch
 Italy,1766,Brescia,273888 + 41273,315161.0,people,beloch
 Italy,1766,Bergamo,196799,196799.0,people,beloch
 Italy,1766,Crema,39441,39441.0,people,beloch
-Italy,1542,Milan and Como,11415 + 35974 + 1661 + 8895,57945.0,hearths,beloch
 Italy,1542,Pavia,2670 + 10661 + 3893 + 2296,19520.0,hearths,beloch
 Italy,1542,Cremona,6463 + 15644 + 1994,24101.0,hearths,beloch
 Italy,1542,Lodi,1462 + 7590,9052.0,hearths,beloch
@@ -615,7 +614,6 @@ Italy,1745,Lucca,114693,114693.0,people,beloch
 Italy,1766,Tuscany,945043,945043.0,people,beloch
 Italy,1766,Lucca,118128,118128.0,people,beloch
 Austria,1754,Niederösterreich,929576,929576.0,people,goehlert
-Austria,1754,Oberösterreich,430339,430339.0,people,goehlert
 Austria,1754,Steiermark,696606 * (286442 + 62538 + 87388) / 766261,396701.1,"people, today's Austrian part after the districts of 1816",goehlert
 Austria,1754,Kärnten,271924,271924.0,people,goehlert
 Austria,1786,Niederösterreich,1001788,1001788.0,people,goehlert

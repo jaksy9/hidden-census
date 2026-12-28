@@ -4170,7 +4170,7 @@ Italy,provinces of Naples 1788,1788,Terra d'Otranto,292171.0,people,count,beloch
 Italy,provinces of Naples 1788,1788,Basilicata,361418.0,people,count,beloch
 Italy,provinces of Naples 1788,1788,Calabria Citra,344713.0,people,count,beloch
 Italy,provinces of Naples 1788,1788,Calabria Ultra,403712.0,people,count,beloch
-Italy,Papal provinces 1656,1656,Rome and Lazio,405403.0,people from the age of 3,count,beloch
+Italy,Papal provinces 1656,1656,Rome and Lazio,405403.0,"people from the age of 3 + people of the city of Rome, ages not stated",count,beloch
 Italy,Papal provinces 1656,1656,"Umbria, the Marches and Urbino",738700.0,people from the age of 3,count,beloch
 Italy,Papal provinces 1656,1656,Romagna and Ferrara,338369.0,people from the age of 3,count,beloch
 Italy,Papal provinces 1656,1656,Bologna,203462.0,people from the age of 3,count,beloch
@@ -4218,7 +4218,6 @@ Italy,Venetian provinces 1766,1766,Rovigo,64167.0,people,count,beloch
 Italy,Venetian provinces 1766,1766,Brescia,315161.0,people,count,beloch
 Italy,Venetian provinces 1766,1766,Bergamo,196799.0,people,count,beloch
 Italy,Venetian provinces 1766,1766,Crema,39441.0,people,count,beloch
-Italy,State of Milan 1542,1542,Milan and Como,57945.0,hearths,tax list,beloch
 Italy,State of Milan 1542,1542,Pavia,19520.0,hearths,tax list,beloch
 Italy,State of Milan 1542,1542,Cremona,24101.0,hearths,tax list,beloch
 Italy,State of Milan 1542,1542,Lodi,9052.0,hearths,tax list,beloch
@@ -4263,7 +4262,6 @@ Italy,Tuscany and Lucca 1745,1745,Lucca,114693.0,people,count,beloch
 Italy,Tuscany and Lucca 1766,1766,Tuscany,945043.0,people,count,beloch
 Italy,Tuscany and Lucca 1766,1766,Lucca,118128.0,people,count,beloch
 Austria,lands 1754,1754,Niederösterreich,929576.0,people,count,goehlert
-Austria,lands 1754,1754,Oberösterreich,430339.0,people,count,goehlert
 Austria,lands 1754,1754,Steiermark,396701.1,"people, today's Austrian part after the districts of 1816",count,goehlert
 Austria,lands 1754,1754,Kärnten,271924.0,people,count,goehlert
 Austria,lands 1786,1786,Niederösterreich,1001788.0,people,count,goehlert
