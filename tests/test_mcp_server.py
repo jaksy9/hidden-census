@@ -37,7 +37,7 @@ def test_same_numbers_as_the_table():
 
 
 def test_a_town_stands_for_its_region_and_the_answer_says_so():
-    _, text, x = ask("people", places=["Florence"], year=1600)
+    _, text, x = ask("people", places=["Florence"], year=1400)   # before the first count of Tuscany
     assert x["region_id"] == "ITA:Firenze" and "not the number of Florence itself" in text and "rough guess" in text and x["cite"]
 
 
@@ -64,7 +64,7 @@ def test_sources_and_record():
     assert "gutenberg.org" in ask("old_counts", place="Yorkshire")[1]
     text = ask("how_reliable")[1]
     assert all(c in text for c in om.table("countries").country.unique()) and "No historian" in text
-    assert "HYDE 13.2" in ask("hide_a_count", country="Italy", year=1595)[1]
+    assert "HYDE 13.4" in ask("hide_a_count", country="Italy", year=1561)[1]
     assert "1595" in ask("people_over_time", places=["Calabria"])[1]
     t = ask("people_over_time", places=["Tuscany"], years=[1340, 1351])[1]
     assert "1351," in t and "put in from books" in t and "put in from books" not in ask("people_over_time", places=["Tuscany"])[1]

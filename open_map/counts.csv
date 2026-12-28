@@ -2331,17 +2331,6 @@ Spain,provinces 1787,1787,Alava,71399.0,people,count,gonzalez
 Spain,provinces 1787,1787,Aragon,623308.0,people,count,gonzalez
 Spain,provinces 1787,1787,Valencia,783084.0,people,count,gonzalez
 Spain,provinces 1787,1787,Catalonia,814412.0,people,count,gonzalez
-Italy,provinces of Naples 1595,1595,Principato Citra,47562.0,hearths,tax list,mazzella
-Italy,provinces of Naples 1595,1595,Principato Ultra,30535.0,hearths,tax list,mazzella
-Italy,provinces of Naples 1595,1595,Basilicata,38747.0,hearths,tax list,mazzella
-Italy,provinces of Naples 1595,1595,Calabria Citra,50878.0,hearths,tax list,mazzella
-Italy,provinces of Naples 1595,1595,Calabria Ultra,55457.0,hearths,tax list,mazzella
-Italy,provinces of Naples 1595,1595,Terra d'Otranto,50874.0,hearths,tax list,mazzella
-Italy,provinces of Naples 1595,1595,Terra di Bari,39141.0,hearths,tax list,mazzella
-Italy,provinces of Naples 1595,1595,Capitanata,20804.0,hearths,tax list,mazzella
-Italy,provinces of Naples 1595,1595,Abruzzo Citra,27046.0,hearths,tax list,mazzella
-Italy,provinces of Naples 1595,1595,Abruzzo Ultra,48689.0,hearths,tax list,mazzella
-Italy,provinces of Naples 1595,1595,Molise,15693.0,hearths,tax list,mazzella
 Portugal,hearths 1700,1700,Entre Douro e Minho,131183.0,hearths,tax list,rodrigues
 Portugal,hearths 1700,1700,Tras-os-Montes,59438.0,hearths,tax list,rodrigues
 Portugal,hearths 1700,1700,Beira,120586.0,hearths,tax list,rodrigues
@@ -4126,3 +4115,154 @@ China,1820,1820,Zunyi Fu (317),591598.0,people of all ages with the garrisons,co
 China,1820,1820,Taipingfu (Guangxi) (318),301544.0,people of all ages with the garrisons,count,qing
 China,1820,1820,Taiping Fu (319),1479440.0,people of all ages with the garrisons,count,qing
 China,1820,1820,Chengde Fu (321),783867.0,people of all ages with the garrisons,count,qing
+Italy,provinces of Naples 1505,1505,Principato Citra,32360.0,hearths,tax list,beloch
+Italy,provinces of Naples 1505,1505,Principato Ultra,14454.0,hearths,tax list,beloch
+Italy,provinces of Naples 1505,1505,Abruzzo Citra,15291.0,hearths,tax list,beloch
+Italy,provinces of Naples 1505,1505,Abruzzo Ultra,25931.0,hearths,tax list,beloch
+Italy,provinces of Naples 1505,1505,Molise,7586.0,hearths,tax list,beloch
+Italy,provinces of Naples 1505,1505,Capitanata,12211.0,hearths,tax list,beloch
+Italy,provinces of Naples 1505,1505,Terra di Bari,18965.0,hearths,tax list,beloch
+Italy,provinces of Naples 1505,1505,Terra d'Otranto,17084.0,hearths,tax list,beloch
+Italy,provinces of Naples 1505,1505,Basilicata,22295.0,hearths,tax list,beloch
+Italy,provinces of Naples 1505,1505,Calabria Citra,26535.0,hearths,tax list,beloch
+Italy,provinces of Naples 1505,1505,Calabria Ultra,26569.0,hearths,tax list,beloch
+Italy,provinces of Naples 1561,1561,Principato Citra,47562.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1561,1561,Principato Ultra,30535.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1561,1561,Abruzzo Citra,27046.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1561,1561,Abruzzo Ultra,48689.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1561,1561,Molise,15693.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1561,1561,Capitanata,20804.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1561,1561,Terra di Bari,39141.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1561,1561,Terra d'Otranto,50874.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1561,1561,Basilicata,38747.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1561,1561,Calabria Citra,50878.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1561,1561,Calabria Ultra,55457.0,hearths,tax list,mazzella
+Italy,provinces of Naples 1595,1595,Principato Citra,51560.0,hearths,tax list,beloch
+Italy,provinces of Naples 1595,1595,Principato Ultra,35206.0,hearths,tax list,beloch
+Italy,provinces of Naples 1595,1595,Abruzzo Citra,29515.0,hearths,tax list,beloch
+Italy,provinces of Naples 1595,1595,Abruzzo Ultra,48534.0,hearths,tax list,beloch
+Italy,provinces of Naples 1595,1595,Molise,17119.0,hearths,tax list,beloch
+Italy,provinces of Naples 1595,1595,Capitanata,23405.0,hearths,tax list,beloch
+Italy,provinces of Naples 1595,1595,Terra di Bari,53513.0,hearths,tax list,beloch
+Italy,provinces of Naples 1595,1595,Terra d'Otranto,66737.0,hearths,tax list,beloch
+Italy,provinces of Naples 1595,1595,Basilicata,45881.0,hearths,tax list,beloch
+Italy,provinces of Naples 1595,1595,Calabria Citra,50222.0,hearths,tax list,beloch
+Italy,provinces of Naples 1595,1595,Calabria Ultra,61079.0,hearths,tax list,beloch
+Italy,provinces of Naples 1669,1669,Principato Citra,30130.0,hearths,tax list,beloch
+Italy,provinces of Naples 1669,1669,Principato Ultra,19118.0,hearths,tax list,beloch
+Italy,provinces of Naples 1669,1669,Abruzzo Citra,23256.0,hearths,tax list,beloch
+Italy,provinces of Naples 1669,1669,Abruzzo Ultra,39196.0,hearths,tax list,beloch
+Italy,provinces of Naples 1669,1669,Molise,12876.0,hearths,tax list,beloch
+Italy,provinces of Naples 1669,1669,Capitanata,17090.0,hearths,tax list,beloch
+Italy,provinces of Naples 1669,1669,Terra di Bari,41950.0,hearths,tax list,beloch
+Italy,provinces of Naples 1669,1669,Terra d'Otranto,44678.0,hearths,tax list,beloch
+Italy,provinces of Naples 1669,1669,Basilicata,27795.0,hearths,tax list,beloch
+Italy,provinces of Naples 1669,1669,Calabria Citra,34791.0,hearths,tax list,beloch
+Italy,provinces of Naples 1669,1669,Calabria Ultra,46851.0,hearths,tax list,beloch
+Italy,provinces of Naples 1788,1788,Terra di Lavoro with Naples and its villages,1239423.0,people,count,beloch
+Italy,provinces of Naples 1788,1788,Principato Citra,485899.0,people,count,beloch
+Italy,provinces of Naples 1788,1788,Principato Ultra,335915.0,people,count,beloch
+Italy,provinces of Naples 1788,1788,Abruzzo,587719.0,people,count,beloch
+Italy,provinces of Naples 1788,1788,Molise,178457.0,people,count,beloch
+Italy,provinces of Naples 1788,1788,Capitanata,266270.0,people,count,beloch
+Italy,provinces of Naples 1788,1788,Terra di Bari,289675.0,people,count,beloch
+Italy,provinces of Naples 1788,1788,Terra d'Otranto,292171.0,people,count,beloch
+Italy,provinces of Naples 1788,1788,Basilicata,361418.0,people,count,beloch
+Italy,provinces of Naples 1788,1788,Calabria Citra,344713.0,people,count,beloch
+Italy,provinces of Naples 1788,1788,Calabria Ultra,403712.0,people,count,beloch
+Italy,Papal provinces 1656,1656,Rome and Lazio,405403.0,"people from the age of 3 + people of the city of Rome, ages not stated",count,beloch
+Italy,Papal provinces 1656,1656,"Umbria, the Marches and Urbino",738700.0,people from the age of 3,count,beloch
+Italy,Papal provinces 1656,1656,Romagna and Ferrara,338369.0,people from the age of 3,count,beloch
+Italy,Papal provinces 1656,1656,Bologna,203462.0,people from the age of 3,count,beloch
+Italy,Papal provinces 1701,1701,Rome and Lazio,519625.0,people,count,beloch
+Italy,Papal provinces 1701,1701,"Umbria, the Marches and Urbino",814027.0,people,count,beloch
+Italy,Papal provinces 1701,1701,Romagna and Ferrara,412688.0,people,count,beloch
+Italy,Papal provinces 1701,1701,Bologna,237381.0,people,count,beloch
+Italy,Papal provinces 1736,1736,Rome and Lazio,554495.0,people,count,beloch
+Italy,Papal provinces 1736,1736,Umbria e Camerino,283881.0,people,count,beloch
+Italy,Papal provinces 1736,1736,Marca,373107.0,people,count,beloch
+Italy,Papal provinces 1736,1736,Stato d'Urbino,140830.0,people,count,beloch
+Italy,Papal provinces 1736,1736,Romagna,231436.0,people,count,beloch
+Italy,Papal provinces 1736,1736,Ducato di Ferrara,223485.0,people,count,beloch
+Italy,Papal provinces 1769,1769,Rome and Lazio,583520.0,people,count,beloch
+Italy,Papal provinces 1769,1769,Umbria e Camerino,304703.0,people,count,beloch
+Italy,Papal provinces 1769,1769,Marca,426222.0,people,count,beloch
+Italy,Papal provinces 1769,1769,Stato d'Urbino,153006.0,people,count,beloch
+Italy,Papal provinces 1769,1769,Romagna,240682.0,people,count,beloch
+Italy,Papal provinces 1769,1769,Ducato di Ferrara,216482.0,people,count,beloch
+Italy,Venetian provinces 1548,1548,Friuli,194965.0,people,count,beloch
+Italy,Venetian provinces 1548,1548,Padua,147150.0,people,count,beloch
+Italy,Venetian provinces 1548,1548,Vicenza,156203.0,people,count,beloch
+Italy,Venetian provinces 1548,1548,Verona,170837.0,people,count,beloch
+Italy,Venetian provinces 1548,1548,"Belluno, Feltre and Cadore",45650.0,people,count,beloch
+Italy,Venetian provinces 1548,1548,Rovigo,25451.0,people,count,beloch
+Italy,Venetian provinces 1548,1548,Brescia,341823.0,people,count,beloch
+Italy,Venetian provinces 1548,1548,Bergamo,122511.0,people,count,beloch
+Italy,Venetian provinces 1548,1548,Crema,29132.0,people,count,beloch
+Italy,Venetian provinces 1620,1620,Friuli,202500.0,people,count,beloch
+Italy,Venetian provinces 1620,1620,Padua,180000.0,people,count,beloch
+Italy,Venetian provinces 1620,1620,Vicenza,196183.0,people,count,beloch
+Italy,Venetian provinces 1620,1620,Verona,181169.0,people,count,beloch
+Italy,Venetian provinces 1620,1620,"Belluno, Feltre and Cadore",61540.0,people,count,beloch
+Italy,Venetian provinces 1620,1620,Rovigo,45000.0,people,count,beloch
+Italy,Venetian provinces 1620,1620,Brescia,350000.0,people,count,beloch
+Italy,Venetian provinces 1620,1620,Bergamo,147775.0,people,count,beloch
+Italy,Venetian provinces 1620,1620,Crema,33000.0,people,count,beloch
+Italy,Venetian provinces 1766,1766,Friuli,317338.0,people,count,beloch
+Italy,Venetian provinces 1766,1766,"Treviso, Venice and the Dogado",480912.0,people,count,beloch
+Italy,Venetian provinces 1766,1766,Padua,271843.0,people,count,beloch
+Italy,Venetian provinces 1766,1766,Vicenza,236635.0,people,count,beloch
+Italy,Venetian provinces 1766,1766,Verona,233493.0,people,count,beloch
+Italy,Venetian provinces 1766,1766,"Belluno, Feltre and Cadore",93415.0,people,count,beloch
+Italy,Venetian provinces 1766,1766,Rovigo,64167.0,people,count,beloch
+Italy,Venetian provinces 1766,1766,Brescia,315161.0,people,count,beloch
+Italy,Venetian provinces 1766,1766,Bergamo,196799.0,people,count,beloch
+Italy,Venetian provinces 1766,1766,Crema,39441.0,people,count,beloch
+Italy,State of Milan 1542,1542,Pavia,19520.0,hearths,tax list,beloch
+Italy,State of Milan 1542,1542,Cremona,24101.0,hearths,tax list,beloch
+Italy,State of Milan 1542,1542,Lodi,9052.0,hearths,tax list,beloch
+Italy,State of Milan 1542,1542,Novara,8343.0,hearths,tax list,beloch
+Italy,State of Milan 1542,1542,Tortona and Alessandria,7268.0,hearths,tax list,beloch
+Italy,State of Milan 1725,1725,Milan and Como,466450.0,people,count,beloch
+Italy,State of Milan 1725,1725,Pavia,48229.0,people,count,beloch
+Italy,State of Milan 1725,1725,Cremona,101889.0,people,count,beloch
+Italy,State of Milan 1725,1725,Lodi,88404.0,people,count,beloch
+Italy,State of Milan 1725,1725,Novara,73847.0,people,count,beloch
+Italy,State of Milan 1725,1725,Tortona,28074.0,people,count,beloch
+Italy,State of Milan 1763,1763,Milan and Como,644434.0,people,count,beloch
+Italy,State of Milan 1763,1763,Pavia,74567.0,people,count,beloch
+Italy,State of Milan 1763,1763,Cremona,145769.0,people,count,beloch
+Italy,State of Milan 1763,1763,Lodi,99412.0,people,count,beloch
+Italy,State of Milan 1773,1773,Milan and Como,735463.0,people,count,beloch
+Italy,State of Milan 1773,1773,Pavia,85763.0,people,count,beloch
+Italy,State of Milan 1773,1773,Cremona,162758.0,people,count,beloch
+Italy,State of Milan 1773,1773,Lodi,121612.0,people,count,beloch
+Italy,Italian states 1550,1550,Sicily,1070000.0,"people, estimated by Beloch from counts",estimate,beloch
+Italy,Italian states 1550,1550,Kingdom of Naples,2700000.0,"people, estimated by Beloch from counts",estimate,beloch
+Italy,Italian states 1550,1550,Papal States,1600000.0,"people, estimated by Beloch from counts",estimate,beloch
+Italy,Italian states 1550,1550,Tuscany and Lucca,800000.0,"people, estimated by Beloch from counts",estimate,beloch
+Italy,Italian states 1550,1550,Republic of Venice,1600000.0,"people, estimated by Beloch from counts",estimate,beloch
+Italy,Italian states 1550,1550,State of Milan,1000000.0,"people, estimated by Beloch from counts",estimate,beloch
+Italy,Italian states 1550,1550,Piedmont,1050000.0,"people, estimated by Beloch from counts",estimate,beloch
+Italy,Italian states 1550,1550,Mantua,120000.0,"people, estimated by Beloch from counts",estimate,beloch
+Italy,Italian states 1550,1550,Genoa,400000.0,"people, estimated by Beloch from counts",estimate,beloch
+Italy,Italian states 1550,1550,Sardinia,250000.0,"people, estimated by Beloch from counts",estimate,beloch
+Italy,Italian states 1715,1715,Sicily,1123163.0,"people, estimated by Beloch from counts",estimate,beloch
+Italy,Italian states 1715,1715,Kingdom of Naples,3000000.0,"people, estimated by Beloch from counts",estimate,beloch
+Italy,Italian states 1715,1715,Papal States,1983723.0,"people, estimated by Beloch from counts",estimate,beloch
+Italy,Italian states 1715,1715,Tuscany,890605.0,"people, estimated by Beloch from counts",estimate,beloch
+Italy,Italian states 1715,1715,Lucca,113190.0,"people, estimated by Beloch from counts",estimate,beloch
+Italy,Italian states 1715,1715,State of Milan,1110000.0,"people, estimated by Beloch from counts",estimate,beloch
+Italy,Italian states 1715,1715,Piedmont,1550000.0,"people, estimated by Beloch from counts",estimate,beloch
+Italy,Italian states 1715,1715,Sardinia,309994.0,"people, estimated by Beloch from counts",estimate,beloch
+Italy,Tuscany and Lucca 1745,1745,Tuscany,884377.0,people,count,beloch
+Italy,Tuscany and Lucca 1745,1745,Lucca,114693.0,people,count,beloch
+Italy,Tuscany and Lucca 1766,1766,Tuscany,945043.0,people,count,beloch
+Italy,Tuscany and Lucca 1766,1766,Lucca,118128.0,people,count,beloch
+Austria,lands 1754,1754,Niederösterreich,929576.0,people,count,goehlert
+Austria,lands 1754,1754,Steiermark,396701.1,"people, today's Austrian part after the districts of 1816",count,goehlert
+Austria,lands 1754,1754,Kärnten,271924.0,people,count,goehlert
+Austria,lands 1786,1786,Niederösterreich,1001788.0,people,count,goehlert
+Austria,lands 1786,1786,Oberösterreich,619220.0,people,count,goehlert
+Austria,lands 1786,1786,Steiermark,466657.3,"people, today's Austrian part after the districts of 1816",count,goehlert
+Austria,lands 1786,1786,Kärnten,294104.0,people,count,goehlert

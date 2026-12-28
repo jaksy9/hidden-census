@@ -32,11 +32,11 @@ For many numbers at once, read the tables in `open_map/`. `estimates.csv` is the
 5. **One number per century, and great disasters in between.** Between two centuries the number follows steady growth and the list `open_map/disasters.csv` (Europe only). We put the size of these losses in from books, so never present a loss as something the map found out. Smaller plagues, wars and famines are missing, and all of those in East Asia. A difference between two years is a finding only if there are counts near both, or if the ranges do not overlap.
 6. **HYDE is a comparison, not the truth.** Neither are the old counts: hearths and taxpayers stand for people.
 7. **Say where the map ends.** Nothing outside Europe and East Asia, before 1000 or after 1800. Of Turkey only the north-west is there, of Russia only the part up to the Urals. If you fill a gap from memory, say that it comes from memory.
-8. **Look at the record of a country** (`how_reliable`, or `open_map/tests.csv` and `open_map/range.json`) before you call its numbers reliable. The ranges are too narrow for Russia, Hungary, China and Poland. Italy has counts only of 1595 (south) and around 1800. Austria and Switzerland have none before 1800.
+8. **Look at the record of a country** (`how_reliable`, or `open_map/tests.csv` and `open_map/range.json`) before you call its numbers reliable. The ranges are too narrow for Russia, Hungary, China and Poland. Italy has counts from 1505 on, but most cover only one of its old states; Sicily, Sardinia, Piedmont, Genoa and Tuscany have only totals, so "count within 60 years" can mean one number for ten regions there (field `regions_in_that_unit`). Modena, Reggio Emilia, Parma, Piacenza and Sondrio have none before 1800. Austria has none before 1754 (Upper Austria before 1786) except estimates for Lower Austria, and none before 1816 for Tyrol, Vorarlberg, Salzburg and Burgenland. Switzerland has none before 1822.
 
 The map was made with an AI, and no historian has checked it. Say this when someone wants to build on it.
 
-**Cite** "hidden-census, open map, version 2026.12.28.1, https://github.com/jaksy9/hidden-census", CC BY-SA 4.0, and the sources of the counts that matter (`counts`).
+**Cite** "hidden-census, open map, version 2026.12.28.2, https://github.com/jaksy9/hidden-census", CC BY-SA 4.0, and the sources of the counts that matter (`counts`).
 
 ## Add a count of your own
 

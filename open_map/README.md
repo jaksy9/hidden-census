@@ -42,7 +42,7 @@ python -m hidden_census rebuild            # works out all 11,538 numbers again 
 python -m hidden_census hide Italy 1595    # takes a count away, works it out from the others, scores it
 ```
 
-We hid 47 counts of 23 countries like this ([tests.csv](tests.csv)). **On average the open map puts 9.7 % of the people into the wrong region, HYDE 14.4 %.** It is closer than HYDE in 43 of 47. HYDE is as good or better for France in 1700, the Netherlands in 1795, Korea in 1432 and Poland in 1662. Copying the closest other count gives 10.3 %, so most of the gain comes from the counts and not from our rule. The rule was fixed before the old books of this version were read, but it was shaped on similar counts, so this is not a blind test. You can repeat all tests except the seven of China.
+We hid 66 counts of 23 countries like this ([tests.csv](tests.csv)). **On average the open map puts 9.5 % of the people into the wrong region, HYDE 14.4 %.** It is closer than HYDE in 60 of 66. HYDE is as good or better for France in 1700, the Netherlands in 1795, Korea in 1432, Poland in 1662, the Venetian lands around 1620 and the Kingdom of Naples in 1669. Copying the closest other count gives 10.1 %, so most of the gain comes from the counts and not from our rule. The rule was fixed before the old books of this version were read, but it was shaped on similar counts, so this is not a blind test. You can repeat all tests except the seven of China.
 
 ## Files
 
@@ -51,12 +51,12 @@ We hid 47 counts of 23 countries like this ([tests.csv](tests.csv)). **On averag
 | `estimates.csv` | **the map**: people by region and century, low, high, HYDE's number, evidence, distance to the closest count |
 | `regions.csv` | the regions: name, country, larger region, centre, inhabited land |
 | `countries.csv` | the country totals that are divided among the regions |
-| `counts.csv` | the 4,110 old numbers that the map uses, with what was counted and the source (and 17 rests of country totals) |
+| `counts.csv` | the 4,250 old numbers that the map uses, with what was counted and the source (and 17 rests of country totals) |
 | `places.csv` | which regions of today lie in which old unit |
 | `disasters.csv` | 50 rows: the great disasters of Europe from 1315 to 1741, with the share of people lost, low, high and source |
-| `sources.csv` | 53 sources with links and licences |
+| `sources.csv` | 55 sources with links and licences |
 | `tests.csv` | the hidden counts and how far each method was off |
-| `printed_counts.csv` | 468 numbers read from old books for this version, as printed, among them the tax households of the Kingdom of Hungary by county in 1494 and 1495 |
+| `printed_counts.csv` | 621 numbers read from old books for this version, as printed, among them the tax households of the Kingdom of Hungary by county in 1494 and 1495 |
 | `hyde.csv`, `china_shares.csv`, `range.json`, `cells.csv.gz`, `towns.csv` | what the code needs: HYDE by region, the shares of China's prefectures, the width of the ranges, a map of cells, towns to find a region by name |
 | `datapackage.json` | describes every column for programs ([Data Package](https://datapackage.org)) |
 
@@ -71,9 +71,37 @@ We hid 47 counts of 23 countries like this ([tests.csv](tests.csv)). **On averag
 
 87 % of the people in 1000 live in regions of the third kind. In 1800, 95 % live in regions of the first.
 
+## Older counts for Italy and Austria
+
+Added on 28 December 2026 from three old books: Beloch 1888 for Italy (Kingdom of Naples 1505 to 1788, Papal States 1656 to 1769, Venice 1548 to 1766, Milan 1542 to 1773, Tuscany 1745 and 1766, the states around 1550 and eight of them around 1715), Mazzella 1601 for Naples in 1561, and Goehlert 1854 for Austria (1754 and 1786). [older_counts.csv](how_it_was_made/older_counts.csv) holds the tables as printed, also the rows that we do not use, and says why. Not copied: Milan in 1800, because the map already has a count of that time, and Tuscany by province around 1562, because it is rough and has no printed total. Every table on the map adds up to its printed total. The one exception is Naples in 1561, where the parts give 110 hearths more, as Beloch himself says.
+
+How well did the map do before it knew them, and how well now? People in the wrong region:
+
+| Hidden counts | Map before | Map now | HYDE |
+|---|---:|---:|---:|
+| the 47 counts that the map had before, mean of 23 countries | 9.7 % | 9.6 % | 14.4 % |
+| Italy, mean of 17 new counts | 5.5 % | 4.8 % | 15.5 % |
+| Austria 1754 (new) | 1.4 % | 1.2 % | 3.4 % |
+| Austria 1786 (new) | 0.9 % | 1.0 % | 2.1 % |
+
+- The rows with new counts are a real test of the old map: it did not know them. Two are less strict. For Naples in 1595 it held the hearths of 1561 under that year (4.3 % wrong, without them 9.3 %, HYDE 10.3 %), and for Austria in 1754 an estimate of Lower Austria (without it 1.1 %). It was closer than HYDE in 17 of 19, with a tie for Venice in 1548 and a miss for Venice around 1620. Its ranges held 78 to 100 % of the numbers of each count. Many of the old units are large, which makes them easier to hit.
+- "Map now" knows other counts of nearby years, so it has an easier task. For Austria in 1754 only the three lands of the new count are scored here; `tests.csv` scores all five numbers of that year, so its percentages are lower. Both maps are scored on the same borders.
+- **Better:** Venice 1548 (12.3 to 5.0 %), Naples 1561 (8.0 to 4.3 %), Milan 1542 (16.6 to 12.8 %), the Papal States 1736 (4.4 to 1.8 %), the states around 1550 (5.1 to 3.2 %), all of Italy around 1800 (14.6 to 13.1 %).
+- **Worse:** Naples 1669 (8.3 to 14.0 %, HYDE 11.0 %), 1505 (6.7 to 6.8 %) and 1788 (2.5 to 2.7 %), the Papal States 1656 (2.1 to 2.8 %), 1701 (0.9 to 1.6 %) and 1769 (3.1 to 3.2 %), the states around 1715 (7.4 to 7.6 %), Austria 1527 (2.1 to 3.0 %) and 1786 (0.9 to 1.0 %). For Venice around 1620, HYDE is better than both (8.3 against 9.7 and 9.1 %).
+- The other 44 of the 47 counts do not change, because each country is worked out on its own.
+- **Milan in 1725 is on the map, but not among the tests.** We first placed three districts that Piedmont got later as if they were whole, saw a bad result, compared them with the count of 1789, and left them out. A test that we have used like this is no test any more.
+- **Changed after the first test, because of what the books say, not because of the score.** Left out: Milan and Como in 1542 (Beloch calls the list incomplete or wrong, at least for the duchy of Milan; this test got worse, from 8.1 to 12.8 %) and Upper Austria in 1754 (the Innviertel was still Bavarian; from 1.6 to 1.1 % in `tests.csv`), and Modena, Parma, Piacenza and the Valtellina around 1550 (Beloch had no count and guessed; from 3.3 to 3.2 %, HYDE from 8.3 to 7.6 %). Moved: border lands of the old states and provinces, namely Alessandria, Novi and the Valsesia (Milan, Piedmont, Genoa), the Garfagnana and Massa (Tuscany, Lucca), Rovigo (Venice, the Pope), Benevento and Rieti (Naples). The script names the book for each. These moves changed no score of our map by more than half a point, but in Naples in 1669 HYDE went from 12.2 to 11.0 %, so it is now the better one there.
+- **Take Naples in 1505 with care.** Beloch says that he cannot judge the counts up to 1518. The hearths double from there to 1561, and he puts a part of that down to a stricter tax. The map takes only from it how the hearths were divided among the provinces, but that alone lowers the Terra d'Otranto in Apulia around 1500 by more than a third.
+
+All tests: [older_counts_tests.csv](how_it_was_made/older_counts_tests.csv). To repeat them: `python open_map/how_it_was_made/older_counts.py before`.
+
+Made with the code of commit `6776c7cbbb5741966c173648da1c9cf427d13ae7`. Private data set: `ebdddb89b889152a96023d754250c0dbf0b35833` (the scanned books, compared with the table; the script itself reads only files of this repository).
+
 ## How it differs from the full map
 
-The [full map](../research/atlas/README.md) also uses tables that we may not pass on. In the open map these are replaced by old books: England 1086 and 1377, the Netherlands 1795, Sweden from 1751, Denmark 1801, Ireland 1712 to 1790, Italy, Austria and Switzerland around 1800, Hungary 1494 and 1495.
+The [full map](../research/atlas/README.md) also uses tables that we may not pass on. In the open map these are replaced by old books: England 1086 and 1377, the Netherlands 1795, Sweden from 1751, Denmark 1801, Ireland 1712 to 1790, Italy from 1505, Austria from 1754, Switzerland in 1822, Hungary 1494 and 1495.
+
+These three numbers are from before the older counts for Italy and Austria came in:
 
 - The two maps place 1 to 4 % of the people in different regions, depending on the century.
 - 98 % of the open numbers lie inside the range of the full map. The ranges are about as wide.
@@ -81,13 +109,17 @@ The [full map](../research/atlas/README.md) also uses tables that we may not pas
 
 ## What is weak
 
-- **Italy has only two counts:** the south in 1595 and all of it around 1800. The plagues of 1630 and 1656 come from the list of disasters, not from counts.
-- **Austria and Switzerland** have no real count before 1800. For Austria, only Lower Austria has older numbers, estimates by historians.
+- **Italy:** most counts before 1800 cover one old state. "Count within 60 years" can there mean one number for a whole state, such as Tuscany: how its people divide inside still comes from 1800. `people` says how many regions share the count. Sicily, Sardinia, Piedmont, Genoa and Tuscany have only totals, for the most part estimated by Beloch from counts. Modena, Reggio Emilia, Parma, Piacenza and Sondrio have no count before 1800, so everything earlier is a rough guess there, and Trentino, South Tyrol, Trieste and Gorizia have nothing. The plagues of 1630 and 1656 come from the list of disasters. After the plague of 1656 the map does badly: hide the hearths of Naples of 1669, and 14.0 % are in the wrong place, HYDE 11.0 %.
+- **Austria:** the first real count is that of 1754, for Upper Austria that of 1786. Tyrol, Vorarlberg, Salzburg and Burgenland have none before 1816. For Lower Austria there are older estimates by historians.
+- **Switzerland** has no count before 1822. We found a good source, but its terms are not clear.
 - **Hungary in 1495** lacks the south and the lands of the Saxons and Székelys. They kept their tax and are not in the accounts.
-- **The ranges are too narrow** for Russia, Hungary, China and Poland. There they held only 58 to 65 % of the hidden numbers instead of 80 %.
-- **Between two centuries** the numbers follow steady growth and the [great disasters](disasters.csv). The losses are rough numbers from books, one for a whole area. Where they do not fit the people at the two ends of the century, the map takes a smaller or larger loss; `people` shows both numbers. Smaller plagues, wars and famines are missing, and all of those in East Asia. This brings totals closer to published ones (north and centre of Italy by decade 6.7 % off instead of 8.6 %, Germany 4.1 % instead of 5.4 %), but it does not change where people lived for the better or the worse. [How we tested it](../research/simulation/README.md)
+- **The ranges are too narrow** for Russia, Hungary, China and Poland. There they held only 58 to 65 % of the hidden numbers instead of 80 %. The numbers for Italy (89 %) and Austria (100 %) in `range.json` are from before the older counts came in.
+- **Between two centuries** the numbers follow steady growth and the [great disasters](disasters.csv). The losses are rough numbers from books, one for a whole area. Where they do not fit the people at the two ends of the century, the map takes a smaller or larger loss; `people` shows both numbers. Smaller plagues, wars and famines are missing, and all of those in East Asia. This brings totals closer to published ones (north and centre of Italy by decade 6.7 % off instead of 8.6 %, Germany 4.1 % instead of 5.4 %, both tested before the older counts for Italy came in), but it does not change where people lived for the better or the worse. [How we tested it](../research/simulation/README.md)
 - **Counts are not the truth.** Hearths, taxpayers and communicants stand for people, and we take the same number of people per hearth everywhere in a country.
 - Old units were placed on today's regions by hand, with rough shares where borders cut through.
+- **China, two known mistakes, not repaired yet:**
+  - **1102:** 44 of the 284 rows with this year are of the years 1078 to 1085. The numbers are right, the year is not. Example: Heng Zhou (橫州), 3,451 households, which [the book](https://zh.wikisource.org/wiki/宋史/卷090) dates to that time.
+  - **1393:** 147 of 1,362 counties were placed by a guess, beside the next county in the book. So Zi Zhou in Sichuan has 3,628 households and should have about 7,400: two of its five counties went to Chengdu, which is too high. Other prefectures may be wrong too.
 - **China:** the borders of the old prefectures may not be passed on. So there are no coordinates and no cells for China, and `china_shares.csv` gives the result of the counts instead of the overlaps.
 
 More about the method: [research/atlas](../research/atlas/README.md).

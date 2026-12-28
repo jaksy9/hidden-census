@@ -2,7 +2,7 @@
 
 **Goal.** The best open map of how many people lived where before 1800, with honest ranges, that researchers and their AI use instead of HYDE.
 
-**What we have.** 1,282 regions of Europe and East Asia, 1000 to 1800, every number with a range and its sources. On 47 hidden counts it puts 9.7 % of the people into the wrong region, HYDE 14.4 %.
+**What we have.** 1,282 regions of Europe and East Asia, 1000 to 1800, every number with a range and its sources. On 66 hidden counts it puts 9.5 % of the people into the wrong region, HYDE 14.4 %.
 
 **What we do not build**
 - a game, or a simulation of single people
@@ -12,6 +12,11 @@
 
 ## Tasks
 Only one task is "now". Order and content are decided by jaksy9.
+
+### 2b. Older counts for Italy, Austria and Switzerland
+Printed counts by region from before 1800 that we may pass on. Rights are checked before anything is copied.
+**Done when:** every new table adds up to its printed total, the checker has compared the numbers, and the hidden counts are shown before and after for all countries, misses too. If there is nothing that we can use, a note says so.
+**Italy and Austria are on the map. Switzerland waits:** the only usable source (Schuler 2023, Bundesamt für Statistik) names two different terms. jaksy9 has asked the office. After a yes its cantons can follow.
 
 ### 3. A version that can replace HYDE in a program (Europe first)
 The same grid (5 arc minutes), units, names and file formats as HYDE 3.5, plus one file each for the low and the high end of the range.
@@ -31,11 +36,15 @@ More of the world. Farmland last.
 
 ## Ideas
 Not decided. Add one line each.
+- Hearths of the Kingdom of Naples town by town, 1532 to 1669: Giustiniani, Dizionario geografico-ragionato, 1797 to 1805 (free of rights). Much finer than the twelve provinces.
+- The Papal States by diocese from 1656: Corridore 1906. First find out when the author died, and so whether the book is free of rights.
+- The Val Camonica belonged to the province of Bergamo in 1817 (Hassel), but the map puts the whole count into today's borders of Bergamo and Brescia. This was so before task 2b.
 - A script for the list of map cells with their regions of today, and for the pictures of the full map. We have only the results.
 - Three names of Chinese regions are misspelt in `research/atlas/atlas_regions_free.csv` (Chengdufu, Lan Zhoufu, Suntian Fu). `open_map/regions.csv` has them right.
 
 ## Done
 - 28 December 2026: GitHub merges pull requests of low risk by itself (task 6). [#10](https://github.com/jaksy9/hidden-census/pull/10) was merged, [#9](https://github.com/jaksy9/hidden-census/pull/9) with a changed code file stayed open. [The conditions](REVIEW.md#low-risk-merges-itself)
+- 28 December 2026: older counts for Italy (1505 to 1788) and Austria (1754, 1786), version 2026.12.28.2. [What was read and how it did](open_map/README.md#older-counts-for-italy-and-austria)
 - 28 December 2026: the full map can be rebuilt in a fresh cloud session, less than 0.001 % different (task 2). [How](research/atlas/README.md#work-it-out-again)
 - 28 December 2026: the workplace in the cloud was checked (task 1). [What works](docs/workplace.md)
 - 28 December 2026: open map, commands and server for AI, test of a simulation, great disasters between the centuries
