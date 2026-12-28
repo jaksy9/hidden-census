@@ -34,7 +34,7 @@ def test_the_numbers_of_1393_follow_from_the_li():
     m = om.table("counts")
     m = m[(m.country == "China") & (m["count"].astype(str) == "1393")]
     m = m.set_index(m.unit.str.extract(r"\((\d+)\)$")[0].astype(int)).number
-    assert len(m) == 200 and (m - ours.reindex(m.index)).abs().max() <= 1
+    assert len(m) == 201 and (m - ours.reindex(m.index)).abs().max() <= 1
 
 
 def test_a_number_keeps_the_year_of_its_book():
@@ -58,7 +58,7 @@ def test_a_number_keeps_the_year_of_its_book():
 def test_a_prefecture_that_no_book_settles_has_a_wider_range():
     s = om.table("china_shares")
     s = s[(s.year == 1393) & (s.doubt > 0)]
-    assert len(s) == 72 and (s.covered == 0).sum() == 55
+    assert len(s) == 73 and (s.covered == 0).sum() == 54
     e = om.table("estimates")
     e = e[(e.country == "China") & (e.year == 1400)].assign(width=lambda d: np.log(d.high / d.low) / 2)
     unsure = e.region_id.isin(s.region_id)
@@ -82,4 +82,4 @@ def test_every_answer_says_that_a_prefecture_is_uncertain():
     assert set(d.region_id[d.note == "1393 uncertain"]) == set(s.index[s > 0]) and "note" not in om.compare_with_hyde("China", 1100) and "note" not in om.compare_with_hyde("Italy", 1400)
     c = om.table("counts")
     c = c[(c.country == "China") & (c["count"].astype(str) == "1393") & c.counted.str.contains("uncertain")]
-    assert set("CHN:" + c.unit.str.extract(r"\((\d+)\)$")[0]) == {f"CHN:{i}" for i in (36, 49, 54, 59, 74, 126, 141, 144, 146, 147, 156, 210, 234, 263, 266, 267, 277)}
+    assert set("CHN:" + c.unit.str.extract(r"\((\d+)\)$")[0]) == {f"CHN:{i}" for i in (36, 49, 54, 59, 74, 106, 126, 141, 144, 146, 147, 156, 210, 234, 263, 266, 267, 277, 288)}

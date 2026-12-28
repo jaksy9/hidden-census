@@ -1,5 +1,6 @@
 """Which county lay in which prefecture in 1820: every county that the handbook (嘉慶重修一統志) describes, with volume and page of the scan, so that anybody can look it up.
 Needs yi1820.pkl (from handbook_1820_text.py). Writes handbook_1820_counties.csv.
+Checked against every heading that gives the size of its land (東西距): in the prefectures of the map of 1393, without Yunnan and Guizhou, only 遷隆峒 is not here, a native post of 南寧府 (volume 176, page 101).
 A sign that the scan lost is □. prefectures_1820.csv gives every prefecture the number that it has in the list of Zheng and Wu."""
 import re, pickle, bisect, pandas as pd
 # signs that the two old books write in more than one way
@@ -8,7 +9,7 @@ norm = lambda s: ''.join(SAME.get(c, c) for c in str(s))
 # headings that the text on Wikisource has lost or that stand under the name of the province: volume: prefecture
 HEAD = {4:'順天府',6:'保定府',12:'大名府',24:'江寧府',26:'蘇州府',36:'安慶府',46:'太原府',57:'濟南府',68:'開封府',82:'西安府',100:'杭州府',113:'南昌府',123:'武昌府',131:'長沙府',141:'成都府',154:'福州府',164:'廣州府',172:'桂林府',178:'雲南府',185:'貴陽府'}
 # names that begin with a number, which looks like the count of counties before it
-LOST = {('潼川府','臺縣'):'三臺縣', ('代州','臺縣'):'五臺縣', ('邠州直隸州','水縣'):'三水縣'}
+LOST = {('潼川府','臺縣'):'三臺縣', ('代州','臺縣'):'五臺縣', ('邠州直隸州','水縣'):'三水縣', ('鎮安府','小鎮安'):'小鎮安廳'}   # the last one is an office without the sign 廳, volume 177, page 74
 # provinces whose heading is lost: first and last volume
 PROVINCE = {'江蘇':(24,35), '陝西':(82,91), '湖南':(131,139)}
 def entries():
@@ -28,7 +29,7 @@ def entries():
         if name is None or (first and not near and body.count('<在') < 3): continue
         name = norm(re.sub('32隸', '直隸', name.replace('㕔', '廳'))); keep = [(k, c) for k, c in enumerate(body) if c not in ' \n\u3000\r\t']; text = ''.join(c for _, c in keep).replace('><', '\0\0')
         seen = []
-        for m in re.finditer(r'(?:^|>|\0\0|[^<>\0])*?([^<>\0，]{1,9}?[縣州廳㕔司])<((?:在|附郭|附府|倚郭|府治|舊[爲為][^<>]{2,5}在)[^>]*)', text):
+        for m in re.finditer(r'(?:^|>|\0\0|[^<>\0])*?([^<>\0，]{1,9}?[縣州廳㕔司]|小鎮安)<((?:在|府東|附郭|附府|倚郭|府治|舊[爲為][^<>]{2,5}在)[^>]*)', text):
             n = re.sub(r'^.*(?:總督|隸焉|雁門郡治|屬西寧府|[縣州廳司][一二三四五六七八九十]+)(?=.{2,})', '', norm(m[1]).replace('㕔', '廳').replace('廰', '廳')); n = LOST.get((name, n), n)
             if n == '善無縣': continue   # the seat of a commandery of the Han, named in the history of 代州
             v, q = page(a+keep[m.start(1)][0]); seen.append(n)
