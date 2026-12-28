@@ -7,7 +7,7 @@
 
 It takes its own rows out first, so it can run again at any time, also after a merge.
 older_counts.csv holds every number as printed. "count", "year" and "unit_on_map" say where it goes; empty means that it is not used, and "remark" says why.
-PLACES says which regions of today lie in an old unit, and which part of their people (1 if nothing is said). The parts follow the counts of 1763 to 1817, never a test."""
+PLACES says which regions of today lie in an old unit, and which part of their people (1 if nothing is said). The parts follow the counts of 1763 to 1817, never a test. Where no book gives a number, they are set by hand, the same as in the count of 1800 (such as Rieti .4)."""
 import re
 import sys
 from pathlib import Path
@@ -36,7 +36,7 @@ Abruzzo Citra: Chieti, Pescara .4
 Abruzzo Ultra: L'Aquila, Teramo, Pescara .6, Rieti .4
 Abruzzo: Chieti, Pescara, L'Aquila, Teramo, Rieti .4
 Molise: Campobasso, Isernia, Benevento .2
-Terra di Lavoro with Naples and its villages: Caserta, Napoli, Latina .35, Frosinone .4"""   # the parts of the count of 1800, but without the town of Benevento, which was the Pope's: 20,184 people in 1816 (Hassel 1824, page 199), 13 % of the province
+Terra di Lavoro with Naples and its villages: Caserta, Napoli, Latina .35, Frosinone .4"""   # the parts of the count of 1800, but without the town of Benevento, which was the Pope's: 20,184 people in 1816 (Hassel 1824, page 197), 13 % of the province
 
 LAZIO = "Roma, Viterbo, Frosinone .6, Latina .65, Rieti .6"
 PAPAL = f"""Rome and Lazio: {LAZIO}
@@ -45,20 +45,20 @@ Marca: Ancona .9, Macerata .86, Fermo, Ascoli Piceno
 Stato d'Urbino: Pesaro e Urbino, Ancona .1, Perugia .05
 Umbria, the Marches and Urbino: Perugia, Terni, Ancona, Macerata, Fermo, Ascoli Piceno, Pesaro e Urbino
 Romagna: Ravenna .85, Forlì-Cesena, Rimini
-Ducato di Ferrara: Ferrara, Ravenna .15, Rovigo .3
-Romagna and Ferrara: Ravenna, Forlì-Cesena, Rimini, Ferrara, Rovigo .3
+Ducato di Ferrara: Ferrara, Ravenna .15, Rovigo .37
+Romagna and Ferrara: Ravenna, Forlì-Cesena, Rimini, Ferrara, Rovigo .37
 Bologna: Bologna"""   # Ferrara north of the Po is in the province of Rovigo today; Camerino held 14 % of Macerata in 1816
 
 VENICE = """Friuli: Udine, Pordenone
-Treviso, Venice and the Dogado: Treviso, Venezia
+Treviso, Venice and the Dogado: Treviso, Venezia, Rovigo .08
 Padua: Padova
 Vicenza: Vicenza
 Verona: Verona
 Belluno, Feltre and Cadore: Belluno
-Rovigo: Rovigo .5
+Rovigo: Rovigo .55
 Brescia: Brescia
 Bergamo: Bergamo .85
-Crema: Cremona .2"""   # the Gera d'Adda, a part of today's Bergamo, was Milanese
+Crema: Cremona .2"""   # the Gera d'Adda, a part of today's Bergamo, was Milanese (.15 is set by hand). Of the province of Rovigo, Venice had 64,167 people in 1766 and the Dogado Adria with 9,504 (Beloch, pages 26 and 27), 55 and 8 % after the count of 1800; the rest was the Pope's
 
 MILAN = """Milan and Como: Milano, Monza e Brianza, Varese, Como, Lecco, Bergamo .15
 Pavia: Pavia
@@ -72,11 +72,11 @@ SOUTH = ", ".join(x.split(": ")[1] for x in NAPLES.splitlines() if not x.startsw
 SOUTH = SOUTH.replace("Benevento .57", "Benevento .87").replace(", Benevento .1", "").replace(", Benevento .2", "")   # one unit, so its three parts are one
 STATES = f"""Sicily: Agrigento, Caltanissetta, Catania, Enna, Messina, Palermo, Ragusa, Siracusa, Trapani
 Kingdom of Naples: {SOUTH}
-Papal States: {LAZIO}, Perugia, Terni, Ancona, Macerata, Fermo, Ascoli Piceno, Pesaro e Urbino, Ravenna, Forlì-Cesena, Rimini, Ferrara, Bologna, Rovigo .3
+Papal States: {LAZIO}, Perugia, Terni, Ancona, Macerata, Fermo, Ascoli Piceno, Pesaro e Urbino, Ravenna, Forlì-Cesena, Rimini, Ferrara, Bologna, Rovigo .37
 Tuscany and Lucca: Firenze, Prato, Pistoia, Arezzo, Pisa, Livorno, Siena, Grosseto, Lucca, Massa-Carrara
 Tuscany: Firenze, Prato, Pistoia, Arezzo, Pisa, Livorno, Siena, Grosseto, Massa-Carrara .5
 Lucca: Lucca .93
-Republic of Venice: Udine, Pordenone, Treviso, Venezia, Padova, Vicenza, Verona, Belluno, Rovigo .57, Brescia, Bergamo .85, Cremona .2
+Republic of Venice: Udine, Pordenone, Treviso, Venezia, Padova, Vicenza, Verona, Belluno, Rovigo .63, Brescia, Bergamo .85, Cremona .2
 State of Milan: Milano, Monza e Brianza, Varese, Como, Lecco, Lodi, Pavia, Novara, Verbano-Cusio-Ossola, Cremona .8, Bergamo .15, Alessandria .305, Vercelli .27
 Piedmont: Torino, Cuneo, Asti, Aosta, Biella, Vercelli .73, Alessandria .512
 Mantua: Mantova
@@ -84,8 +84,9 @@ Modena, Parma and Piacenza: Modena, Reggio Emilia, Parma, Piacenza
 Valtellina: Sondrio
 Genoa: Genova, Savona, Imperia, La Spezia, Alessandria .183
 Sardinia: Cagliari, Carbonia-Iglesias, Medio Campidano, Nuoro, Ogliastra, Olbia-Tempio, Oristrano, Sassari"""
-# "Tuscany and Lucca" is the whole region of today (Beloch, page 21). The Grand Duchy alone had no land in the province of Lucca, but the Lunigiana; the Garfagnana, 7 % of the province of Lucca, belonged to Modena (Hassel 1824, pages 200 to 202)
-# The Valsesia (Varallo, 27 % of the province of Vercelli in 1789) was Milanese until 1707 (Hassel 1823, page 6; 1824, page 190)
+# "Tuscany and Lucca" is the whole region of today (Beloch, page 21). The Grand Duchy alone had the Lunigiana, but not Massa. The Garfagnana, 7 % of the province of Lucca, belonged to Modena (Hassel 1824, pages 200 to 202). Pietrasanta and Barga, also in the province of Lucca, were Tuscan (pages 198 and 201), but we found no number for them, so they stay with Lucca, as in the count of 1800
+# The Valsesia (Varallo, 27 % of the province of Vercelli in 1789) was Milanese until 1707 (Hassel 1823, page 6; 1824, page 190). Beloch does not say if his "Novarese" of 1542 holds it, so it is in no unit of that year
+# Savoy got the Lomellina in 1707 too, but Beloch counts it to the State of Milan in 1715 (53,874 people, page 29), so Pavia stays whole there
 
 AUSTRIA = """Niederösterreich: Niederösterreich
 Oberösterreich: Oberösterreich
