@@ -3678,10 +3678,10 @@ China,1393,1393,Ding Zhou (40),7936.0,"households, provinces divided by the coun
 China,1393,1393,Dongchang Fu (41),32217.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Fenzhou Fu (46),42184.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Fengxiang Fu (48),27183.0,"households, provinces divided by the county values of 1461",tax list,ming
-China,1393,1393,Fengyang Fu (49),41579.0,"households, provinces divided by the county values of 1461",tax list,ming
+China,1393,1393,Fengyang Fu (49),41579.0,"households, provinces divided by the county values of 1461; uncertain, 靈璧縣: its number is missing in the text",tax list,ming
 China,1393,1393,Fu Zhou (51),21480.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Funing Fu (53),36173.0,"households, provinces divided by the county values of 1461",tax list,ming
-China,1393,1393,Fuzhou Fu (54),128248.0,"households, provinces divided by the county values of 1461",tax list,ming
+China,1393,1393,Fuzhou Fu (54),128248.0,"households, provinces divided by the county values of 1461; uncertain, 懷安縣: it has no number, because it was given up before the text that we read was printed",tax list,ming
 China,1393,1393,Fuzhou Fu (55),210071.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Ganzhou Fu (57),32893.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Gaozhou Fu (58),20817.0,"households, provinces divided by the county values of 1461",tax list,ming
@@ -3694,7 +3694,7 @@ China,1393,1393,Guangzhou Fu (67),251525.0,"households, provinces divided by the
 China,1393,1393,Guide Fu (68),15809.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Guilin Fu (71),69127.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Guiyang Zhou (72),25323.0,"households, provinces divided by the county values of 1461",tax list,ming
-China,1393,1393,Haimen Ting (74),5360.0,"households, provinces divided by the county values of 1461",tax list,ming
+China,1393,1393,Haimen Ting (74),5360.0,"households, provinces divided by the county values of 1461; uncertain, 海門縣: the sea took its land, and the ground of 1820 rose from the sea at a time that the book does not tell",tax list,ming
 China,1393,1393,Hai Zhou (75),28540.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Hanyang Fu (76),34492.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Hanzhong Fu (77),15048.0,"households, provinces divided by the county values of 1461",tax list,ming
@@ -3743,19 +3743,19 @@ China,1393,1393,Linjiang Fu (137),133956.0,"households, provinces divided by the
 China,1393,1393,Linqing Zhou (138),15086.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Liuzhou Fu (139),26061.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Liu'an Zhou (140),12169.0,"households, provinces divided by the county values of 1461",tax list,ming
-China,1393,1393,Long'an Fu (141),1057.0,"households, provinces divided by the county values of 1461",tax list,ming
+China,1393,1393,Long'an Fu (141),1057.0,"households, provinces divided by the county values of 1461; uncertain, 龍州: this state, later 平武縣, has no number, only three counties beside it",tax list,ming
 China,1393,1393,Longyan Zhou (142),14328.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Luzhou Fu (143),27526.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Lu Zhou (144),14643.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Lu'an Fu (145),87709.0,"households, provinces divided by the county values of 1461",tax list,ming
-China,1393,1393,Luoding Zhou (146),5365.0,"households, provinces divided by the county values of 1461",tax list,ming
+China,1393,1393,Luoding Zhou (146),5365.0,"households, provinces divided by the county values of 1461; uncertain, 羅定州: it has no number, and the two counties that have one were founded in 1577",tax list,ming
 China,1393,1393,Mao Zhou (147),1208.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Mei Zhou (149),5284.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Mian Zhou (151),4529.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Nan’an Fu (153),9534.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Nanchang Fu (154),248844.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Nankang Fu (155),36389.0,"households, provinces divided by the county values of 1461",tax list,ming
-China,1393,1393,Nanning Fu (156),14047.0,"households, provinces divided by the county values of 1461",tax list,ming
+China,1393,1393,Nanning Fu (156),14047.0,"households, provinces divided by the county values of 1461; uncertain, 上思州: its number cannot be read",tax list,ming
 China,1393,1393,Nanxiong Zhou (157),10945.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Nanyang Fu (158),32559.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Ningpo Fu (159),187618.0,"households, provinces divided by the county values of 1461",tax list,ming
@@ -3802,7 +3802,7 @@ China,1393,1393,Taiyuan Fu (228),71977.0,"households, provinces divided by the c
 China,1393,1393,Taian Fu (229),34134.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Tianjin Fu (232),14739.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Tingzhou Fu (233),74929.0,"households, provinces divided by the county values of 1461",tax list,ming
-China,1393,1393,Tong Zhou (234),37812.0,"households, provinces divided by the county values of 1461",tax list,ming
+China,1393,1393,Tong Zhou (234),37812.0,"households, provinces divided by the county values of 1461; uncertain, 海門縣: its last land was joined to it in 1672, so a part of its people may have lived here",tax list,ming
 China,1393,1393,Tong Zhou Fu (235),45750.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Tongchuan Fu (237),11020.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Weihui Fu (241),34008.0,"households, provinces divided by the county values of 1461",tax list,ming
