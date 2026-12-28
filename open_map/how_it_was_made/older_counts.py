@@ -65,8 +65,8 @@ Pavia: Pavia
 Cremona: Cremona .8
 Lodi: Lodi
 Novara: Novara .8
-Tortona and Alessandria: Alessandria .3
-Tortona: Alessandria .11"""   # in 1789 the provinces of Alessandria (70,728 people) and Tortona (39,993) held 30 % of today's province (Hassel 1824, page 190)
+Tortona and Alessandria: Alessandria .305
+Tortona: Alessandria .11"""   # today's province of Alessandria: Alessandria 70,728, Tortona 39,993, Acqui 91,535 and Casale 94,370 people in 1789, and Novi in the duchy of Genoa 66,479 in 1802 (Hassel 1824, pages 190 and 193; Beloch, pages 36 and 37)
 
 SOUTH = ", ".join(x.split(": ")[1] for x in NAPLES.splitlines() if not x.startswith(("Abruzzo Citra", "Abruzzo Ultra")))
 STATES = f"""Sicily: Agrigento, Caltanissetta, Catania, Enna, Messina, Palermo, Ragusa, Siracusa, Trapani
@@ -76,12 +76,12 @@ Tuscany and Lucca: Firenze, Prato, Pistoia, Arezzo, Pisa, Livorno, Siena, Grosse
 Tuscany: Firenze, Prato, Pistoia, Arezzo, Pisa, Livorno, Siena, Grosseto, Lucca .07, Massa-Carrara .5
 Lucca: Lucca .93
 Republic of Venice: Udine, Pordenone, Treviso, Venezia, Padova, Vicenza, Verona, Belluno, Rovigo .57, Brescia, Bergamo .85, Cremona .2
-State of Milan: Milano, Monza e Brianza, Varese, Como, Lecco, Lodi, Pavia, Novara, Verbano-Cusio-Ossola, Cremona .8, Bergamo .15, Alessandria .3
-Piedmont: Torino, Cuneo, Asti, Aosta, Biella, Vercelli, Alessandria .7
+State of Milan: Milano, Monza e Brianza, Varese, Como, Lecco, Lodi, Pavia, Novara, Verbano-Cusio-Ossola, Cremona .8, Bergamo .15, Alessandria .305
+Piedmont: Torino, Cuneo, Asti, Aosta, Biella, Vercelli, Alessandria .512
 Mantua: Mantova
 Modena, Parma and Piacenza: Modena, Reggio Emilia, Parma, Piacenza
 Valtellina: Sondrio
-Genoa: Genova, Savona, Imperia, La Spezia
+Genoa: Genova, Savona, Imperia, La Spezia, Alessandria .183
 Sardinia: Cagliari, Carbonia-Iglesias, Medio Campidano, Nuoro, Ogliastra, Olbia-Tempio, Oristrano, Sassari"""
 
 AUSTRIA = """Niederösterreich: Niederösterreich
@@ -102,7 +102,7 @@ PLACES = {
 # parts that differ in one year, because something is missing in the count: (count, unit, region): part
 OTHER_PARTS = {
     ("Italian states 1715", "State of Milan", "Alessandria"): .11,   # Alessandria was in Piedmont by then, Tortona not yet (Beloch, page 33)
-    ("Italian states 1715", "Piedmont", "Alessandria"): .89,
+    ("Italian states 1715", "Piedmont", "Alessandria"): .707,   # all but Tortona and Novi
     ("Venetian provinces 1548", "Belluno, Feltre and Cadore", "Belluno"): .77,   # no Cadore; these four after the numbers of 1766
     ("Venetian provinces 1620", "Friuli", "Udine"): .99,   # no Palma
     ("Venetian provinces 1620", "Vicenza", "Vicenza"): .90,   # no Bassano

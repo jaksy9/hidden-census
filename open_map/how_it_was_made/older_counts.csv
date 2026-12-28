@@ -73,7 +73,7 @@ beloch,16,Papal States without Rome,1656,Stato d'Urbino,113201,people from the a
 beloch,16,Papal States without Rome,1656,Romagna,252027,people from the age of 3,part,Papal provinces 1656,1656,Romagna and Ferrara,borders of the dioceses
 beloch,16,Papal States without Rome,1656,Ducato di Ferrara,86342,people from the age of 3,part,Papal provinces 1656,1656,Romagna and Ferrara,borders of the dioceses
 beloch,16,Papal States without Rome,1656,Bologna,203462,people from the age of 3,part,Papal provinces 1656,1656,Bologna,borders of the dioceses
-beloch,16,Papal States without Rome,1656,Total,1565338,people from the age of 3,total,,,,"Beloch, page 16: about 30,000 people of dioceses that sent no numbers are missing"
+beloch,16,Papal States without Rome,1656,Total,1565338,people from the age of 3,total,,,,"Beloch, page 16: about 30,000 people are missing in this list, in parts of dioceses"
 beloch,17,Rome,1656,Rome (city),120596,"people of the city of Rome, ages not stated",single,Papal provinces 1656,1656,Rome and Lazio,"printed beside the table, not in its total"
 beloch,16,Papal States without Rome,1701,"Campagna, Marittima, Sabina",241115,people,part,Papal provinces 1701,1701,Rome and Lazio,borders of the dioceses
 beloch,16,Papal States without Rome,1701,Patrimonio e Stato di Castro,136726,people,part,Papal provinces 1701,1701,Rome and Lazio,borders of the dioceses
@@ -232,7 +232,7 @@ beloch,39,Italian states,middle of the 16th century,Stato della Chiesa,1600000,"
 beloch,39,Italian states,middle of the 16th century,Toscana + Lucca,800000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Tuscany and Lucca,of 1562
 beloch,39,Italian states,middle of the 16th century,Venezia,1600000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Republic of Venice,of 1548
 beloch,39,Italian states,middle of the 16th century,Milano,1000000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,State of Milan,of 1542
-beloch,39,Italian states,middle of the 16th century,Piemonte,1050000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Piedmont,"of about 1580, with Monferrato and Saluzzo, without Nice (Beloch, page 34); the year in the table cannot be read"
+beloch,39,Italian states,middle of the 16th century,Piemonte,1050000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Piedmont,"of about 1580, with Monferrato and Saluzzo, without Nice (Beloch, page 34); in the year of the table only 15?9 can be read"
 beloch,39,Italian states,middle of the 16th century,Mantova,120000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Mantua,of 1581
 beloch,39,Italian states,middle of the 16th century,Modena + Parma + Piacenza,525000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,"Modena, Parma and Piacenza",
 beloch,39,Italian states,middle of the 16th century,Valtellina,50000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Valtellina,
@@ -274,7 +274,7 @@ goehlert,66-67,Lands of the Austrian monarchy,1754,Böheim,1941284,people,part,,
 goehlert,66-67,Lands of the Austrian monarchy,1754,Mähren,867222,people,part,,,,not on the map: outside today's Austria
 goehlert,66-67,Lands of the Austrian monarchy,1754,Schlesien,154207,people,part,,,,not on the map: outside today's Austria
 goehlert,66-67,Lands of the Austrian monarchy,1754,Nieder-Österreich,929576,people,part,lands 1754,1754,Niederösterreich,
-goehlert,66-67,Lands of the Austrian monarchy,1754,Österreich ob der Enns,430339,people,part,,,,"not on the map: without the Innviertel, Bavarian until 1779, and we found no count of the people who lived there"
+goehlert,66-67,Lands of the Austrian monarchy,1754,Österreich ob der Enns,430339,people,part,,,,"not on the map: without the Innviertel, Bavarian until 1779 (Hassel 1823, page 6), and we found no count of the people who lived there"
 goehlert,66-67,Lands of the Austrian monarchy,1754,Steiermarkt,696606,people,part,lands 1754,1754,Steiermark,only the part in today's Austria is on the map
 goehlert,66-67,Lands of the Austrian monarchy,1754,Kärnten,271924,people,part,lands 1754,1754,Kärnten,
 goehlert,66-67,Lands of the Austrian monarchy,1754,Krayn mit Görz und Gradisca,446901,people,part,,,,not on the map: outside today's Austria
