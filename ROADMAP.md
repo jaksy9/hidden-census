@@ -30,6 +30,10 @@ From 8 January 2027: look in Harvard Dataverse for counts by prefecture between 
 ### 5. Trust (needs jaksy9)
 A fixed version with a permanent link, the write-up as a preprint, a historian who reads the method. Before that: somebody tries the one-click file in Claude Desktop with real questions, nobody has done it yet.
 
+### 6. Low risk merges itself
+GitHub merges a pull request of low risk without jaksy9. The conditions are in [REVIEW.md](REVIEW.md).
+**Done when:** after the merge, one real pull request that meets all conditions was merged by GitHub as one commit, and one with a changed code file and the same verdict stayed open.
+
 ### Later
 More of the world. Farmland last.
 

@@ -1,0 +1,94 @@
+"""Merges the pull requests of low risk, one commit each. The conditions are explained in REVIEW.md.
+
+GitHub runs this file as it stands on main (.github/workflows/auto-merge.yml), so a pull request cannot change
+the rules for itself. It only asks GitHub about the pull requests and never opens their files.
+
+    python tools/auto_merge.py --dry-run     # says what it would do and merges nothing
+"""
+import json
+import re
+import subprocess
+import sys
+
+REPO, OWNER = "jaksy9/hidden-census", "jaksy9"
+LOW_RISK = re.compile(r"MERGE \(low risk\), round [1-3], commit ([0-9a-f]{7,40})")
+
+
+def missing(pr: dict, files: list, checks: list, comments: list) -> list[str]:
+    """The conditions that are not met. Only a pull request without any is merged."""
+    out = []
+    if pr["draft"]:
+        out.append("it is a draft")
+    if pr["base"]["ref"] != "main":
+        out.append("it does not go into main")
+    if (pr["head"]["repo"] or {}).get("full_name") != REPO:
+        out.append("its branch is not in this repository")
+    if pr["user"]["login"] != OWNER:
+        out.append(f"it was not opened by {OWNER}")
+    if pr["mergeable"] is False:
+        out.append("it conflicts with main")
+
+    if not files or len(files) != pr["changed_files"]:
+        out.append("the list of its files is empty or not complete")
+    other = [f["filename"] for f in files if f["filename"] != "ROADMAP.md" and not f["filename"].startswith("docs/")]
+    if other:
+        out.append(f"files outside docs/ and ROADMAP.md: {len(other)}, such as {other[0]!r}")
+    gone = [f["filename"] for f in files if f["status"] not in ("added", "modified")]   # a moved file counts as deleted
+    if gone:
+        out.append(f"deleted or moved files: {len(gone)}, such as {gone[0]!r}")
+
+    runs = [c for c in checks if c["name"] == "check" and c["app"]["slug"] == "github-actions"]
+    if not runs or any(c["conclusion"] != "success" for c in runs):
+        out.append("the check is not green on the newest commit")
+
+    # The verdict has to be the last word of jaksy9, so that any comment after it stops the merge. The commit in it
+    # proves that it was written after that commit. Dates do not: a commit can be made early and pushed late.
+    said = [c for c in comments if (c["user"] or {}).get("login") == OWNER and (c["body"] or "").strip()]
+    newest = max(said, key=lambda c: c.get("created_at") or c.get("submitted_at") or "", default={"body": "-"})
+    low = LOW_RISK.fullmatch(re.sub(r"[`*]", "", newest["body"].strip().splitlines()[0]).strip())
+    if not low:
+        out.append(f"the newest comment of {OWNER} does not begin with 'MERGE (low risk), round N, commit SHA'")
+    elif not pr["head"]["sha"].startswith(low[1]):
+        out.append("the newest verdict is about an older commit")
+    return out
+
+
+def api(path: str, *more: str):
+    return json.loads(subprocess.run(["gh", "api", f"repos/{REPO}/{path}", *more], stdout=subprocess.PIPE, text=True, check=True).stdout)
+
+
+def pages(path: str, key: str = "") -> list:
+    out, n = [], 1
+    while True:
+        part = api(f"{path}{'&' if '?' in path else '?'}per_page=100&page={n}")
+        part = part[key] if key else part
+        out += part
+        if len(part) < 100:
+            return out
+        n += 1
+
+
+def main(dry_run: bool) -> bool:
+    """Looks at every open pull request. False if GitHub refused a merge although all conditions are met."""
+    fine = True
+    for n in [p["number"] for p in pages("pulls?state=open")]:
+        pr = api(f"pulls/{n}")
+        head = pr["head"]["sha"]
+        why = missing(pr, pages(f"pulls/{n}/files"), pages(f"commits/{head}/check-runs", "check_runs"),
+                      pages(f"issues/{n}/comments") + pages(f"pulls/{n}/reviews") + pages(f"pulls/{n}/comments"))
+        if why:
+            print(f"#{n} stays open: {'; '.join(why)}")
+        elif dry_run:
+            print(f"#{n} would be merged at {head}")
+        else:
+            try:
+                api(f"pulls/{n}/merge", "-X", "PUT", "-f", "merge_method=squash", "-f", f"sha={head}")
+                print(f"#{n} merged at {head}")
+            except subprocess.CalledProcessError:
+                print(f"#{n} meets all conditions, but GitHub refused the merge. The reason stands above.")
+                fine = False
+    return fine
+
+
+if __name__ == "__main__":
+    sys.exit(not main("--dry-run" in sys.argv))
