@@ -29,6 +29,7 @@ def finish(D,W,year,name):
     print(f'   HYDE: {50*np.abs(sh(D.est.values)-hs).sum():.0f} % of the people in the wrong prefecture (80 % range {np.quantile(w,.1):.0f} to {np.quantile(w,.9):.0f}); outside our range in {out.sum()} of {len(D)}, with the same total in {out2.sum()}; median range x{np.exp((np.log(D.high/D.low)/2).median()):.2f}')
     g=D.groupby('region')[['est','hyde']].sum(); f=pd.factorize(D.region); print('   regions, million, low-high, HYDE:',' | '.join(f"{r} {D.est[D.region==r].sum()/1e6:.1f} ({np.quantile(W[:,D.region==r].sum(1),.1)/1e6:.1f}-{np.quantile(W[:,D.region==r].sum(1),.9)/1e6:.1f}) {D.hyde[D.region==r].sum()/1e6:.1f}" for r in f[1]))
     q=D[['id','region','name','source','counted','what','people','low','high','hyde','land']].copy(); q=q.rename(columns={'land':'land_km2','hyde':'hyde_people'}); q['year']=year
+    if 'doubt' in D: q['doubt']=D.doubt.round(3)   # how much wider the 80 % range of this prefecture is because no count or no book settles it (logarithm)
     for c in('people','low','high','hyde_people','land_km2'): q[c]=q[c].round(-2 if c!='land_km2' else 0).astype(int)
     q.to_csv(f'china_map_{year}.csv',index=False); np.save(f'worlds_{year}.npy',W.astype('float32')); return q
 q80=lambda r: np.quantile(np.abs(r-np.median(r)),.8)/Z
@@ -54,7 +55,7 @@ if __name__=='__main__':
     li=pd.concat([pd.read_csv('li_check.csv')]); own=q80(np.concatenate([np.log(x.count_/x.li).values-np.log(x.count_.sum()/x.li.sum()) for _,x in li.groupby('where')])); print('  county values against real counts,',len(li),'prefectures: spread',round(own,2))
     kou={'北直隸':1926595,'南直隸':10755938,'山東':5255876,'山西':4072127,'河南':1912542,'陝西':2316569,'四川':1466778,'江西':8982482,'湖廣':4702660,'浙江':10487567,'福建':3916806,'廣東':3007932,'廣西':1482671}; two={'北直隸':3.1,'南直隸':13.0,'山東':6.4,'山西':4.4,'河南':3.4,'陝西':3.1,'四川':1.6,'江西':8.4,'湖廣':5.1,'浙江':11.6,'福建':4.1,'廣東':4.0,'廣西':1.6}; r=np.log(pd.Series(two)*1e6/pd.Series(kou)); print('  historians against the count of 1393:',round(sum(two.values()),1),'against',round(sum(kou.values())/1e6,1),'million; spread between provinces',round(r.std(),2)); ps=r.std()
     # china_doubt.csv: wider where the books do not settle the number
-    D['est']=D.raw/D.groupby('region').raw.transform('sum')*D.region.map(bg)*1e6; D['sd']=np.hypot(own,D.id.map(U).fillna(0)/Z); D['source']='counted'; D.loc[no,'sd']=sd; D.loc[no,'source']='estimated'; D['counted']=D.li.round(); D['what']='households, provinces of 1393 split by the county values of 1461'; D['name']=D.PrefNAM; D.loc[D.region.isin(['Yunnan','Guizhou']),'sd']=np.maximum(D.sd,.5)
+    D['est']=D.raw/D.groupby('region').raw.transform('sum')*D.region.map(bg)*1e6; D['doubt']=D.id.map(U).fillna(0); D['sd']=np.hypot(own,D.doubt/Z); D['source']='counted'; D.loc[no,'sd']=sd; D.loc[no,'doubt']=sd*Z; D.loc[no,'source']='estimated'; D['counted']=D.li.round(); D['what']='households, provinces of 1393 split by the county values of 1461'; D['name']=D.PrefNAM; D.loc[D.region.isin(['Yunnan','Guizhou']),'sd']=np.maximum(D.sd,.5)
     WD=worlds(D,.10,ps); QD=finish(D,WD,1393,'around 1393')
     # ---------- 1820: province totals after Cao (between 1770 and 1850), inside them the handbook
     if not os.path.exists(ground.F+'hyde32/popc_1820.npz'): sys.exit('1820 left out: HYDE 3.2.1 for 1820 is not here')

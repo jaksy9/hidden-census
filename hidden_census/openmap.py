@@ -262,6 +262,8 @@ def area(places, year: int) -> dict:
     if out["percent_with_a_close_count"] < 50:
         n = out["percent_with_a_close_count"]
         notes.append((f"Only {n} % of these people live" if n else "None of these people live") + " in regions with a count within 60 years. How they divide among the regions rests on counts of other times.")
+    if any((_country(n)._doubted(year)[[_country(n).ids.index(i) for i in g.region_id]] > .1).any() and len(g) < len(_country(n).ids) for n, g in r.groupby("country")):
+        notes.append("For some or all of these prefectures no old book settles the number of 1393, so the range is wider." if len(r) > 1 else "No old book settles the number of this prefecture in 1393, so the range is wider.")
     notes += [v for k, v in PARTLY.items() if k in {str(p) for p in places}]
     notes.append("Places are cut along today's borders" + (", China along those of 1820." if "China" in set(r.country) else "."))
     out["notes"] = notes
@@ -399,6 +401,7 @@ class Country:
         self.name, self.ids = name, sorted(r.index)
         r = r.loc[self.ids]
         self.counts, self.shares = [], {}
+        self.dated, self.doubt = {}, {}   # only China: the true year of the number behind a region, and how unsure the old books leave its share
         ix = {b: k for k, b in enumerate(self.ids)}
         if name == "China":   # which old unit lay where follows from borders that may not be passed on, so the shares are given
             g = table("china_shares")
@@ -406,6 +409,7 @@ class Country:
                 d = d.set_index("region_id").reindex(self.ids)
                 self.shares[int(y)] = d.share.values
                 self.counts.append((int(y), None, None, d[["covered", "regions_in_unit"]].fillna(0).values))
+                self.dated[int(y)], self.doubt[int(y)] = d.count_year.fillna(y).values, d.doubt.fillna(0).values
             return
         C, P = table("counts"), table("places")
         C, P = C[(C.country == name) & ~C.year.isin(hide)], P[(P.country == name) & P.region_id.isin(ix)]
@@ -466,14 +470,17 @@ class Country:
             many.append((W * W.sum(1)[:, None]).max(0))
         return cov, many
 
+    def _weights(self, y: int) -> np.ndarray:
+        """How much every counted year says about the year y."""
+        t = np.array(sorted(self.shares), float)
+        k = lambda d: A + np.exp(-np.abs(d) / TAU)
+        return np.linalg.solve(k(t[:, None] - t[None]) + 1e-9 * np.eye(len(t)), k(t - y))
+
     def log_shares(self, y: int) -> np.ndarray:
         """The rule: a region has a long-run place in its country; what the counts say beyond it fades with the years between."""
         m, ys = _background(y, self.ids), sorted(self.shares)
         if ys:
-            t = np.array(ys, float)
-            k = lambda d: A + np.exp(-np.abs(d) / TAU)
-            w = np.linalg.solve(k(t[:, None] - t[None]) + 1e-9 * np.eye(len(t)), k(t - y))
-            m = m + w @ (np.array([np.log(np.maximum(self.shares[a], 1e-9)) for a in ys]) - np.array([_background(a, self.ids) for a in ys]))
+            m = m + self._weights(y) @ (np.array([np.log(np.maximum(self.shares[a], 1e-9)) for a in ys]) - np.array([_background(a, self.ids) for a in ys]))
         return m
 
     def _bend(self, y: int, of: str) -> tuple[float, np.ndarray]:
@@ -502,6 +509,12 @@ class Country:
         """How much wider the share of a region gets, because nobody knows exactly how many died there."""
         return np.abs(self._bend(y, "high")[1] - self._bend(y, "low")[1]) / 2
 
+    def _doubted(self, y: int) -> np.ndarray:
+        """How much wider the share of a region gets, because no old book settles its number in one of the counts (only China)."""
+        if not self.doubt:
+            return np.zeros(len(self.ids))
+        return np.sqrt(((self._weights(y)[:, None] * np.array([self.doubt[a] for a in sorted(self.shares)])) ** 2).sum(0))
+
     def total(self, y: int, a, b) -> tuple[float, float] | None:
         """People of the whole country between two centuries a and b (rows of countries.csv), and the width of the range (log scale, 80 %). None for East Asia, where no disasters are listed: there the range holds those of both centuries.
         The width comes from the two centuries, from the low and high estimates of the losses, and from UNLISTED for all that is not in the list."""
@@ -519,9 +532,9 @@ class Country:
         d = d[(d.end > a) & (d.start <= b)]
         return d[np.array([any(ids & set(_where()[p]) for p in w.split(";")) for w in d["where"]], bool)]
 
-    def _spread(self, y: int, covered: list, regions: list, share: float) -> tuple[float, str, float]:
+    def _spread(self, y: int, covered: list, regions: list, share: float, dated: list) -> tuple[float, str, float]:
         """Width of the range of a share (log scale, 80 %), the kind of evidence and the year of the closest count.
-        covered: for every count, which part of the place it covers; regions: how many regions, or places of this size, share the old unit."""
+        covered: for every count, which part of the place it covers; regions: how many regions, or places of this size, share the old unit; dated: the true year of the number behind the place."""
         rg = _range()["China" if self.name == "China" else "other"]
         k = lambda d: A + np.exp(-np.abs(d) / TAU)
         yr = [c[0] for c in self.counts]
@@ -531,8 +544,8 @@ class Country:
             g = A + 1 - k(t - y) @ np.linalg.solve(k(t[:, None] - t[None]) + 1e-9 * np.eye(len(t)), k(t - y))
             near = min(c, key=lambda i: abs(yr[i] - y))
             v = rg["time"] * g + rg["count"] * (.5 + .5 * min(1, g)) + (.06 if regions[near] > 2.5 else .03 if regions[near] > 1.5 else 0)
-            d, closest = abs(yr[near] - y), yr[near]
-            ev = "count within 60 years" if d <= 60 else "between counts" if min(yr[i] for i in c) - 25 <= y <= max(yr[i] for i in c) + 25 else "before the first count"
+            closest = dated[near]
+            ev = "count within 60 years" if abs(closest - y) <= 60 else "between counts" if min(dated[i] for i in c) - 25 <= y <= max(dated[i] for i in c) + 25 else "before the first count"
         else:
             v, ev, closest = rg["time"] * (A + 1) + rg["count"], "no old count", np.nan
         s = rg["widen"] * np.exp(np.clip(rg["size"] * np.log(np.clip(share, 1e-4, 1) / .02), -1.2, 1.2)) * np.sqrt(v) * (1 - share)
@@ -542,8 +555,8 @@ class Country:
         """Shares and the width of their ranges (on the log scale, 80 %)."""
         q = self.divide(y)
         cov, many = self._coverage()
-        w, ev, near = zip(*(self._spread(y, [c[j] for c in cov], [m[j] for m in many], q[j]) for j in range(len(q))))
-        return pd.DataFrame(dict(region_id=self.ids, share=q, width=np.hypot(w, self._unsure(y)), evidence=ev, closest_count=near))
+        w, ev, near = zip(*(self._spread(y, [c[j] for c in cov], [m[j] for m in many], q[j], [self.dated[c[0]][j] if self.dated else c[0] for c in self.counts]) for j in range(len(q))))
+        return pd.DataFrame(dict(region_id=self.ids, share=q, width=np.sqrt(np.square(w) + self._unsure(y) ** 2 + self._doubted(y) ** 2), evidence=ev, closest_count=near))
 
     def together(self, y: int, ids) -> tuple[float, float, str, float]:
         """Share of several regions as one place, the width of its range, the evidence and the closest count. The same rule as for one region, 1.2 times as wide."""
@@ -551,8 +564,9 @@ class Country:
         q = self.divide(y)
         cov, many = self._coverage()
         p = q[j] / q[j].sum()
-        w, ev, near = self._spread(y, [c[j] @ p for c in cov], [m[j] @ p / len(j) for m in many], float(q[j].sum()))
-        return float(q[j].sum()), float(np.hypot(w * (WIDER if len(j) > 1 else 1), self._unsure(y)[j] @ p)), ev, near
+        dated = [pd.Series(p).groupby(self.dated[c[0]][j]).sum().idxmax() if self.dated else c[0] for c in self.counts]   # the year of most of the people
+        w, ev, near = self._spread(y, [c[j] @ p for c in cov], [m[j] @ p / len(j) for m in many], float(q[j].sum()), dated)
+        return float(q[j].sum()), float(np.sqrt((w * (WIDER if len(j) > 1 else 1)) ** 2 + (self._unsure(y)[j] @ p) ** 2 + ((self._doubted(y)[j] * p) ** 2).sum())), ev, near
 
 
 @lru_cache
