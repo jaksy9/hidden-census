@@ -13,10 +13,6 @@
 ## Tasks
 Only one task is "now". Order and content are decided by jaksy9.
 
-### 1. Check the workplace (now)
-Every tool in the table of CLAUDE.md is tried once, tests and checks run, the private files open, one file is fetched from the private data set and a small test file is saved there.
-**Done when:** a short table says for each tool whether it works, and `pytest` passes in the cloud.
-
 ### 2. Free the full map from the old machine
 30 scripts in `research/` and `open_map/how_it_was_made/` still point to folders of the machine they were written on.
 **Done when:** the full map can be rebuilt in a fresh cloud session from this repository and the private files, less than 1 % different from today, and `tools/check_repo.py --strict` passes.
@@ -39,4 +35,5 @@ More of the world. Farmland last.
 Not decided. Add one line each.
 
 ## Done
+- 28 December 2026: the workplace in the cloud was checked (task 1). [What works](docs/workplace.md)
 - 28 December 2026: open map, commands and server for AI, test of a simulation, great disasters between the centuries
