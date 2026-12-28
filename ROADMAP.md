@@ -25,8 +25,10 @@ The same grid (5 arc minutes), units, names and file formats as HYDE 3.5, plus o
 ### 4. China with borders that everybody may use
 **Done when:** the cells of China can be published, or a note says why not.
 
+From 8 January 2027: look in Harvard Dataverse for counts by prefecture between 1393 and 1820 (CHGIS, Skinner, Cao Shuji). Read the licence before any download.
+
 ### 5. Trust (needs jaksy9)
-A fixed version with a permanent link, the write-up as a preprint, a historian who reads the method.
+A fixed version with a permanent link, the write-up as a preprint, a historian who reads the method. Before that: somebody tries the one-click file in Claude Desktop with real questions, nobody has done it yet.
 
 ### Later
 More of the world. Farmland last.
