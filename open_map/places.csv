@@ -3981,7 +3981,7 @@ Italy,Papal provinces 1656,Romagna and Ferrara,ITA:Ravenna,1.0
 Italy,Papal provinces 1656,Romagna and Ferrara,ITA:Forlì-Cesena,1.0
 Italy,Papal provinces 1656,Romagna and Ferrara,ITA:Rimini,1.0
 Italy,Papal provinces 1656,Romagna and Ferrara,ITA:Ferrara,1.0
-Italy,Papal provinces 1656,Romagna and Ferrara,ITA:Rovigo,0.3
+Italy,Papal provinces 1656,Romagna and Ferrara,ITA:Rovigo,0.37
 Italy,Papal provinces 1656,Bologna,ITA:Bologna,1.0
 Italy,Papal provinces 1701,Rome and Lazio,ITA:Roma,1.0
 Italy,Papal provinces 1701,Rome and Lazio,ITA:Viterbo,1.0
@@ -3999,7 +3999,7 @@ Italy,Papal provinces 1701,Romagna and Ferrara,ITA:Ravenna,1.0
 Italy,Papal provinces 1701,Romagna and Ferrara,ITA:Forlì-Cesena,1.0
 Italy,Papal provinces 1701,Romagna and Ferrara,ITA:Rimini,1.0
 Italy,Papal provinces 1701,Romagna and Ferrara,ITA:Ferrara,1.0
-Italy,Papal provinces 1701,Romagna and Ferrara,ITA:Rovigo,0.3
+Italy,Papal provinces 1701,Romagna and Ferrara,ITA:Rovigo,0.37
 Italy,Papal provinces 1701,Bologna,ITA:Bologna,1.0
 Italy,Papal provinces 1736,Rome and Lazio,ITA:Roma,1.0
 Italy,Papal provinces 1736,Rome and Lazio,ITA:Viterbo,1.0
@@ -4021,7 +4021,7 @@ Italy,Papal provinces 1736,Romagna,ITA:Forlì-Cesena,1.0
 Italy,Papal provinces 1736,Romagna,ITA:Rimini,1.0
 Italy,Papal provinces 1736,Ducato di Ferrara,ITA:Ferrara,1.0
 Italy,Papal provinces 1736,Ducato di Ferrara,ITA:Ravenna,0.15
-Italy,Papal provinces 1736,Ducato di Ferrara,ITA:Rovigo,0.3
+Italy,Papal provinces 1736,Ducato di Ferrara,ITA:Rovigo,0.37
 Italy,Papal provinces 1769,Rome and Lazio,ITA:Roma,1.0
 Italy,Papal provinces 1769,Rome and Lazio,ITA:Viterbo,1.0
 Italy,Papal provinces 1769,Rome and Lazio,ITA:Frosinone,0.6
@@ -4042,14 +4042,14 @@ Italy,Papal provinces 1769,Romagna,ITA:Forlì-Cesena,1.0
 Italy,Papal provinces 1769,Romagna,ITA:Rimini,1.0
 Italy,Papal provinces 1769,Ducato di Ferrara,ITA:Ferrara,1.0
 Italy,Papal provinces 1769,Ducato di Ferrara,ITA:Ravenna,0.15
-Italy,Papal provinces 1769,Ducato di Ferrara,ITA:Rovigo,0.3
+Italy,Papal provinces 1769,Ducato di Ferrara,ITA:Rovigo,0.37
 Italy,Venetian provinces 1548,Friuli,ITA:Udine,1.0
 Italy,Venetian provinces 1548,Friuli,ITA:Pordenone,1.0
 Italy,Venetian provinces 1548,Padua,ITA:Padova,1.0
 Italy,Venetian provinces 1548,Vicenza,ITA:Vicenza,1.0
 Italy,Venetian provinces 1548,Verona,ITA:Verona,1.0
 Italy,Venetian provinces 1548,"Belluno, Feltre and Cadore",ITA:Belluno,0.77
-Italy,Venetian provinces 1548,Rovigo,ITA:Rovigo,0.5
+Italy,Venetian provinces 1548,Rovigo,ITA:Rovigo,0.55
 Italy,Venetian provinces 1548,Brescia,ITA:Brescia,1.0
 Italy,Venetian provinces 1548,Bergamo,ITA:Bergamo,0.85
 Italy,Venetian provinces 1548,Crema,ITA:Cremona,0.2
@@ -4059,7 +4059,7 @@ Italy,Venetian provinces 1620,Padua,ITA:Padova,1.0
 Italy,Venetian provinces 1620,Vicenza,ITA:Vicenza,0.9
 Italy,Venetian provinces 1620,Verona,ITA:Verona,0.94
 Italy,Venetian provinces 1620,"Belluno, Feltre and Cadore",ITA:Belluno,1.0
-Italy,Venetian provinces 1620,Rovigo,ITA:Rovigo,0.5
+Italy,Venetian provinces 1620,Rovigo,ITA:Rovigo,0.55
 Italy,Venetian provinces 1620,Brescia,ITA:Brescia,1.0
 Italy,Venetian provinces 1620,Bergamo,ITA:Bergamo,0.85
 Italy,Venetian provinces 1620,Crema,ITA:Cremona,0.2
@@ -4067,11 +4067,12 @@ Italy,Venetian provinces 1766,Friuli,ITA:Udine,1.0
 Italy,Venetian provinces 1766,Friuli,ITA:Pordenone,1.0
 Italy,Venetian provinces 1766,"Treviso, Venice and the Dogado",ITA:Treviso,1.0
 Italy,Venetian provinces 1766,"Treviso, Venice and the Dogado",ITA:Venezia,1.0
+Italy,Venetian provinces 1766,"Treviso, Venice and the Dogado",ITA:Rovigo,0.08
 Italy,Venetian provinces 1766,Padua,ITA:Padova,1.0
 Italy,Venetian provinces 1766,Vicenza,ITA:Vicenza,1.0
 Italy,Venetian provinces 1766,Verona,ITA:Verona,1.0
 Italy,Venetian provinces 1766,"Belluno, Feltre and Cadore",ITA:Belluno,1.0
-Italy,Venetian provinces 1766,Rovigo,ITA:Rovigo,0.5
+Italy,Venetian provinces 1766,Rovigo,ITA:Rovigo,0.55
 Italy,Venetian provinces 1766,Brescia,ITA:Brescia,1.0
 Italy,Venetian provinces 1766,Bergamo,ITA:Bergamo,0.85
 Italy,Venetian provinces 1766,Crema,ITA:Cremona,0.2
@@ -4162,7 +4163,7 @@ Italy,Italian states 1550,Papal States,ITA:Forlì-Cesena,1.0
 Italy,Italian states 1550,Papal States,ITA:Rimini,1.0
 Italy,Italian states 1550,Papal States,ITA:Ferrara,1.0
 Italy,Italian states 1550,Papal States,ITA:Bologna,1.0
-Italy,Italian states 1550,Papal States,ITA:Rovigo,0.3
+Italy,Italian states 1550,Papal States,ITA:Rovigo,0.37
 Italy,Italian states 1550,Tuscany and Lucca,ITA:Firenze,1.0
 Italy,Italian states 1550,Tuscany and Lucca,ITA:Prato,1.0
 Italy,Italian states 1550,Tuscany and Lucca,ITA:Pistoia,1.0
@@ -4181,7 +4182,7 @@ Italy,Italian states 1550,Republic of Venice,ITA:Padova,1.0
 Italy,Italian states 1550,Republic of Venice,ITA:Vicenza,1.0
 Italy,Italian states 1550,Republic of Venice,ITA:Verona,1.0
 Italy,Italian states 1550,Republic of Venice,ITA:Belluno,1.0
-Italy,Italian states 1550,Republic of Venice,ITA:Rovigo,0.57
+Italy,Italian states 1550,Republic of Venice,ITA:Rovigo,0.63
 Italy,Italian states 1550,Republic of Venice,ITA:Brescia,1.0
 Italy,Italian states 1550,Republic of Venice,ITA:Bergamo,0.85
 Italy,Italian states 1550,Republic of Venice,ITA:Cremona,0.2
@@ -4277,7 +4278,7 @@ Italy,Italian states 1715,Papal States,ITA:Forlì-Cesena,1.0
 Italy,Italian states 1715,Papal States,ITA:Rimini,1.0
 Italy,Italian states 1715,Papal States,ITA:Ferrara,1.0
 Italy,Italian states 1715,Papal States,ITA:Bologna,1.0
-Italy,Italian states 1715,Papal States,ITA:Rovigo,0.3
+Italy,Italian states 1715,Papal States,ITA:Rovigo,0.37
 Italy,Italian states 1715,Tuscany,ITA:Firenze,1.0
 Italy,Italian states 1715,Tuscany,ITA:Prato,1.0
 Italy,Italian states 1715,Tuscany,ITA:Pistoia,1.0
