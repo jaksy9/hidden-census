@@ -1,5 +1,5 @@
 """Where the seats of the Ming counties of 1461 lie: by name (pinyin) among the 1,948 county seats of 1820, using the neighbours in the book to decide between equal names.
-Only bridge_test.py uses this, to find the prefecture of 1102 of a county. It is too rough for the map: 88 of 1,362 counties (2.2 % of the li) came into the wrong prefecture of 1820, so the map takes that from ming_place.py.
+Only bridge_test.py uses this, to find the prefecture of 1102 of a county. It is too rough for the map: 58 of 1,362 counties (1.5 % of the li) came into the wrong prefecture of 1820, so the map takes that from ming_place.py.
 Needs the shapes of Zheng and Wu, which may not be passed on. Writes ming_placed.pkl."""
 import pandas as pd, numpy as np, re
 from pypinyin import lazy_pinyin
