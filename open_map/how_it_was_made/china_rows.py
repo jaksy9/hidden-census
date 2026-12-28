@@ -48,9 +48,15 @@ def take_over() -> None:
 
 
 def tests() -> pd.DataFrame:
-    rows, less = [], openmap.Country("China")
-    ids = less.ids
-    bases = [i.replace("CHN:", "CNP:") for i in ids]
+    rows = []
+    bases = [i.replace("CHN:", "CNP:") for i in openmap.Country("China").ids]
+    hyde = lambda y: method.hb(y).reindex(bases).fillna(0).values
+    land = method.BS.reindex(bases).l.fillna(0).values
+
+    def background(y):   # the same as in the public code, from the cells themselves
+        h = method.hs(y).reindex(bases).fillna(0).values
+        return np.log(.8 * h / h.sum() + .2 * land / land.sum() + 1e-9)
+
     for year, also in TESTS:
         c = method.CO[(method.CO.country == "China") & (method.CO.year == year) & ~method.CO.scheme.str.startswith("joined")].set_index(["scheme", "unit"]).value
         p = method.PA[(method.PA.country == "China") & method.PA.scheme.isin({s for s, _ in c.index}) & method.PA.base.isin(bases)]
@@ -58,16 +64,18 @@ def tests() -> pd.DataFrame:
         W = np.zeros((len(un), len(bases)))
         W[p.unit.map({u: k for k, u in enumerate(un)}).values, p.base.map({b: k for k, b in enumerate(bases)}).values] = p.weight.values
         v = c.droplevel(0).reindex(un).values.astype(float)
-        less.shares = method.Country("China", bases, hide=(year, *also)).P
+        shares = method.Country("China", bases, hide=(year, *also)).P
         wrong = lambda e: round(float(50 * np.abs(v / v.sum() - e / e.sum()).sum()), 1)
-        ys = sorted(less.shares)
+        ys = sorted(shares)
+        t, k = np.array(ys, float), lambda d: openmap.A + np.exp(-np.abs(d) / openmap.TAU)
+        w = np.linalg.solve(k(t[:, None] - t[None]) + 1e-9 * np.eye(len(t)), k(t - year))
+        rule = np.exp(background(year) + w @ (np.log(np.maximum([shares[a] for a in ys], 1e-9)) - np.array([background(a) for a in ys])))
         near, before, after = min(ys, key=lambda a: abs(a - year)), [y for y in ys if y < year], [y for y in ys if y > year]
-        line = less.shares[near]
+        line = shares[near]
         if before and after:
-            t = (year - before[-1]) / (after[0] - before[-1])
-            line = np.exp((1 - t) * np.log(np.maximum(less.shares[before[-1]], 1e-9)) + t * np.log(np.maximum(less.shares[after[0]], 1e-9)))
-        H = openmap._ground()[1]
-        rows.append(("China", year, " ".join(map(str, also)), len(un), abs(near - year), wrong(W @ np.exp(less.log_shares(year))), wrong(W @ line), wrong(W @ less.shares[near]), wrong(W @ np.exp(openmap._background(year, ids))), wrong(W @ H[openmap._nearest(year)].reindex(ids).fillna(0).values)))
+            f = (year - before[-1]) / (after[0] - before[-1])
+            line = np.exp((1 - f) * np.log(np.maximum(shares[before[-1]], 1e-9)) + f * np.log(np.maximum(shares[after[0]], 1e-9)))
+        rows.append(("China", year, " ".join(map(str, also)), len(un), abs(near - year), wrong(W @ rule), wrong(W @ line), wrong(W @ shares[near]), wrong(W @ np.exp(background(year))), wrong(W @ hyde(year))))
     return pd.DataFrame(rows, columns="country hidden_year also_hidden units years_to_closest_count our_rule straight_line closest_count_copied background_only HYDE".split())
 
 
