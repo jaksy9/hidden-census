@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "hidden-census"
+description = "How many people lived where in Europe and East Asia, 1000 to 1800: an open map with ranges and sources, an MCP server for AI, and a test for methods"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT AND CC-BY-SA-4.0"
+license-files = ["LICENSE", "DATA_LICENCES.md"]
+dependencies = ["numpy>=1.26", "pandas>=2.2", "mcp>=2,<3"]
+dynamic = ["version"]
+keywords = ["historical demography", "population", "mcp", "HYDE"]
+
+[project.scripts]
+hidden-census = "hidden_census.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/jaksy9/hidden-census"
+
+[tool.hatch.version]
+path = "hidden_census/__init__.py"
+
+# the installed package carries the open map; the test of methods needs the whole repository
+[tool.hatch.build.targets.sdist]
+include = ["hidden_census", "open_map", "README.md", "LICENSE", "DATA_LICENCES.md"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["hidden_census"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"open_map/README.md" = "hidden_census/open_map/README.md"
+"open_map/cells.csv.gz" = "hidden_census/open_map/cells.csv.gz"
+"open_map/china_shares.csv" = "hidden_census/open_map/china_shares.csv"
+"open_map/countries.csv" = "hidden_census/open_map/countries.csv"
+"open_map/counts.csv" = "hidden_census/open_map/counts.csv"
+"open_map/datapackage.json" = "hidden_census/open_map/datapackage.json"
+"open_map/estimates.csv" = "hidden_census/open_map/estimates.csv"
+"open_map/hyde.csv" = "hidden_census/open_map/hyde.csv"
+"open_map/places.csv" = "hidden_census/open_map/places.csv"
+"open_map/printed_counts.csv" = "hidden_census/open_map/printed_counts.csv"
+"open_map/range.json" = "hidden_census/open_map/range.json"
+"open_map/regions.csv" = "hidden_census/open_map/regions.csv"
+"open_map/sources.csv" = "hidden_census/open_map/sources.csv"
+"open_map/tests.csv" = "hidden_census/open_map/tests.csv"
+"open_map/towns.csv" = "hidden_census/open_map/towns.csv"

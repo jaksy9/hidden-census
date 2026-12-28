@@ -1,4 +1,4 @@
-"""Ask the open map: people, country, regions, counts, compare, hide, rebuild. Test your own method: fetch, check, score."""
+"""Ask the open map: people, area, time, country, regions, counts, compare, hide, rebuild. Let an AI ask it: mcp. Test your own method: fetch, check, score."""
 from __future__ import annotations
 
 import argparse
@@ -27,7 +27,17 @@ def main() -> int:
     c.add_argument("method", nargs="*", help="file.py:function")
     c.add_argument("--save", action="store_true", help="write results/scores.csv and results/README.md")
     openmap.add_commands(s)
+    s.add_parser("mcp", help="start the server through which Claude or another AI can ask the open map")
     o = a.parse_args()
+    if o.do != "mcp" and hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")   # names such as Győr stop a Windows console that is set to another alphabet
+    if o.do == "mcp":
+        from . import mcp_server
+        mcp_server.main()
+        return 0
+    if o.do in ("fetch", "check", "score") and not (data.ROOT / "data" / "datasets.csv").exists():
+        print("This needs the whole repository: git clone https://github.com/jaksy9/hidden-census")
+        return 1
     if o.do == "fetch":
         return fetch.main(o.country)
     if o.do == "check":

@@ -17,6 +17,16 @@ python -m hidden_census hide Italy 1595           # hide a count, work it out fr
 
 On 47 hidden counts of 23 countries it puts 9.7 % of the people into the wrong region, HYDE 14.4 %. It is closer than HYDE in 43 of them.
 
+### Let your AI ask it
+Connect the map to Claude or another AI, and ask in your own words. It answers with the range, the old counts and their sources:
+
+```
+uv tool install git+https://github.com/jaksy9/hidden-census        # or: pip install git+https://...
+claude mcp add --scope user hidden-census -- hidden-census mcp     # for Claude Code
+```
+
+Other programs, and questions to try: [docs/use-with-ai.md](docs/use-with-ai.md). Agents that work in this repository read [AGENTS.md](AGENTS.md).
+
 ## Why
 Climate models, historians and ecologists use maps of how many people lived where in the past. We found no common test that shows how good these maps are. This is one.
 
@@ -69,7 +79,7 @@ All scores: [results/README.md](results/README.md).
 ![Our map, HYDE, and how sure ours is](research/map_1470/map_1470.png)
 
 ## Run it
-Needs Python 3.10 or newer.
+Needs Python 3.11 or newer.
 
 ```
 pip install -r requirements.txt
@@ -141,7 +151,7 @@ Two more tables are not part of the test: `england_1570_1801_rickman.csv` (Engla
 | Folder | Content |
 |---|---|
 | `open_map/` | the map of 1000 to 1800 that everybody may use, with every count behind it |
-| `hidden_census/` | the test, and the commands that answer questions about the open map |
+| `hidden_census/` | the test, the commands that answer questions about the open map, and the server for AI |
 | `data/` | counts, regions, disasters, hidden years |
 | `baselines/` | HYDE 3.5 summed over our regions |
 | `results/` | scores |
@@ -149,7 +159,6 @@ Two more tables are not part of the test: `england_1570_1801_rickman.csv` (Engla
 | `research/` | notes with sources, and the experiments of 25 and 26 December 2026 |
 
 ## Not done yet
-- instructions for AI agents, and a server (MCP) through which they can ask the map directly
 - the list of years that were really counted, province by province, for Italy
 - more years before 1700, outside England, China and the Low Countries
 - China between 1500 and 1800: no counts for the whole empire, and nothing to check an estimate with

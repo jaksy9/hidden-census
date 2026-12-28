@@ -125,6 +125,11 @@
       "description": "state or part of a state today"
      },
      {
+      "name": "larger_region",
+      "type": "string",
+      "description": "only Italy, France and Spain: region or autonomous community of today, such as Tuscany"
+     },
+     {
       "name": "province_1820",
       "type": "string",
       "description": "only China: province in 1820"

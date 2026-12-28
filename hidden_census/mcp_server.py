@@ -1,0 +1,169 @@
+"""The open map as an MCP server, so that Claude or another AI can ask it directly.
+
+    python -m hidden_census mcp
+
+It speaks over standard input and output, needs no key and no internet, and only reads the tables in open_map/.
+Every answer carries its range, what it rests on, and the notes that a reader needs. The numbers are the same as on the command line.
+"""
+from __future__ import annotations
+
+import json
+from typing import Annotated, Any
+
+import pandas as pd
+
+from . import __version__, openmap
+
+try:
+    from mcp.server import MCPServer
+    from mcp.server.mcpserver.exceptions import ToolError
+    from mcp.types import ToolAnnotations
+    from pydantic import Field
+except ImportError as e:   # the map itself needs only numpy and pandas
+    raise SystemExit("The server needs the package mcp, version 2 or newer: pip install 'mcp>=2' (Python 3.11 or newer).") from e
+
+CITE = f"hidden-census, open map, version {__version__}, https://github.com/jaksy9/hidden-census (CC BY-SA 4.0)"
+
+INSTRUCTIONS = f"""How many people lived where in Europe, China, Japan and Korea from 1000 to 1800: 1,282 regions, worked out from 4,110 old counts, each number with an 80 % range and its sources. Use it for any question about past population by region in this area and time, instead of numbers from memory.
+
+Rules for your answers:
+1. These are estimates, not counts. Always give the range with the number, and say what it rests on (field "evidence").
+2. "before the first count" and "no old count" mean a rough guess. Say so.
+3. A number is for a whole region, town and country together, never for a town alone. There are no town populations here.
+4. For a larger place (Tuscany, Bavaria, Flanders, a country, several regions) give all its parts to one call of people. Never add up ranges yourself.
+5. The map has one number per century. Do not read a plague, war or famine out of it, and do not call a difference between two years a change when the ranges overlap and there is no count in both.
+6. hyde_people is the number of HYDE 3.5, the world map used in climate models. It is a comparison, not the truth.
+7. If a place or year is not covered, say so. Do not fill the gap from memory without saying that it comes from memory.
+8. Cite the map ({CITE}) and the sources of the counts that matter (tool old_counts).
+It was made with an AI and has not been checked by a historian. Before you call it reliable for a country, look at how_reliable."""
+
+READ = ToolAnnotations(read_only_hint=True, open_world_hint=False, idempotent_hint=True, destructive_hint=False)
+server = MCPServer("hidden-census", title="hidden-census: people by region, 1000 to 1800", instructions=INSTRUCTIONS, version=__version__, website_url="https://github.com/jaksy9/hidden-census", log_level="ERROR")
+
+Places = Annotated[list[str], Field(min_length=1, max_length=60, description="One or more places that are answered together as one: a region ('Yorkshire', 'ITA:Firenze'), a town of today (stands for its region), a larger region of Italy, France or Spain ('Tuscany'), a Chinese province of 1820 ('Sichuan'), a state of today ('Scotland', 'Greece'), 'Europe', 'East Asia', 'Scandinavia', 'Low Countries', 'Iberia', 'Great Britain', or coordinates ('48.2, 16.4', not in China).")]
+Year = Annotated[int, Field(ge=1000, le=1800, description="A year from 1000 to 1800.")]
+CountryName = Annotated[str, Field(description="One of the map's 30 countries or groups of countries, such as 'Italy', 'England and Wales', 'Balkans', 'China'. how_reliable lists them.")]
+
+
+def _ask(f, *a, **k):
+    """A question that cannot be answered goes back to the AI as plain words."""
+    try:
+        return f(*a, **k)
+    except (LookupError, ValueError) as e:
+        raise ToolError(str(e.args[0]) if e.args else str(e)) from e
+
+
+def _csv(d: pd.DataFrame, head: str, notes=()) -> str:
+    """A table costs an AI far fewer tokens as CSV than as JSON."""
+    return "\n".join([head, "", d.to_csv(index=False).strip(), "", *notes]).strip()
+
+
+@server.tool(title="People of a place in a year", annotations=READ)
+def people(places: Places, year: Year) -> dict[str, Any]:
+    """How many people lived in a region, a larger region, a country, or several places together, in a year from 1000 to 1800. Returns the estimate, its 80 % range, HYDE's number, the evidence, and for a single region the old counts behind it with their sources."""
+    if len(places) == 1:
+        hit = _ask(openmap.resolve, places[0])
+        if len(hit) == 1:   # a single region: everything we know
+            p = places[0]
+            out = _ask(openmap.people, p if len(openmap.find(p)) == 1 else hit.region_id.iloc[0], year)
+            return json.loads(json.dumps(out)) | {"cite": CITE}
+    return json.loads(json.dumps(_ask(openmap.area, places, year))) | {"cite": CITE}
+
+
+@server.tool(title="People of a place through the centuries", annotations=READ, structured_output=False)
+def people_over_time(places: Places) -> str:
+    """The same for all nine centuries from 1000 to 1800, as a table with ranges, and the years for which there is an old count."""
+    d = _ask(openmap.over_time, places)
+    years = d.attrs["counts"]
+    return _csv(d, f"{' + '.join(places)}: people in each century, with 80 % range", [
+        "Years with an old count that covers at least a part of it: " + (", ".join(map(str, years)) if years else "none") + ".",
+        "percent_with_a_close_count: share of these people who live in regions with a count within 60 years. Where it is low, the number is a rough guess.",
+        "The ranges of two centuries move together. A difference is a finding only if there are counts near both, or if the ranges do not overlap.",
+        *[v for k, v in openmap.PARTLY.items() if k in places]])
+
+
+@server.tool(title="All regions of a country in a year", annotations=READ, structured_output=False)
+def list_regions(country: Annotated[str, Field(description="A country, state, larger region or Chinese province, such as 'Italy', 'Scotland', 'Tuscany', 'Sichuan'.")],
+                 century: Annotated[int, Field(description="1000, 1100, 1200 ... 1800")] = 1500) -> str:
+    """The regions of a country, with their numbers for one century. Use it to find the names and ids of regions, or to compare regions with each other."""
+    if century not in openmap.CENTURIES:
+        raise ToolError("Give a full century: 1000, 1100, 1200 ... 1800. For other years use people.")
+    r = _ask(openmap.regions, country)
+    if r.empty:
+        raise ToolError(f"No country or larger region called {country!r}. Countries: {', '.join(openmap.table('countries').country.unique())}.")
+    e = openmap.table("estimates")
+    e = e[(e.year == century) & e.region_id.isin(r.region_id)].sort_values("people", ascending=False)
+    d = e.merge(r[["region_id", "larger_region", "province_1820"]], on="region_id")
+    d["part_of"] = d.larger_region.fillna(d.province_1820)
+    d = d[["region_id", "region", *(["part_of"] if d.part_of.notna().any() else []), "people", "low", "high", "hyde_people", "evidence", "closest_count"]]
+    if d.closest_count.notna().any():
+        d["closest_count"] = d.closest_count.astype("Int64")
+    return _csv(d, f"{country}: {len(d)} regions in {century}", ["Each number is for a whole region, town and country together. For the sum of several regions ask people with all of them, so that the range is right."])
+
+
+@server.tool(title="Old counts behind a region", annotations=READ, structured_output=False)
+def old_counts(place: Annotated[str, Field(description="A region, region_id or town.")]) -> str:
+    """The old counts that cover a region: year, the old unit, the number, what was counted (hearths, taxpayers, people ...), the source, its link and licence. Use it to cite, or to judge a number yourself."""
+    r = _ask(openmap._one, place, None, None)
+    d = openmap.counts(r.region_id)
+    d = d[d.unit != "rest"]
+    if d.empty:
+        return f"{r.region} ({r.country}): there is no old count of this region in the map."
+    src = d[["source", "link", "licence"]].drop_duplicates().reset_index(drop=True)
+    d = d.assign(source=[int(src[src.source == x].index[0]) + 1 for x in d.source], part=d.part.fillna("not given")).drop(columns=["link", "licence"])
+    return _csv(d, f"{r.region} ({r.region_id}, {r.country}): old counts", ["part: which part of the region lies in the old unit.", "Sources:", *[f"{i + 1}. {a} {b if isinstance(b, str) else ''} ({c})" for i, (a, b, c) in enumerate(src.values)]])
+
+
+@server.tool(title="Compare with HYDE", annotations=READ, structured_output=False)
+def compare_with_hyde(country: Annotated[str, Field(description="A country, state, larger region or Chinese province.")], year: Year,
+                      rows: Annotated[int, Field(ge=1, le=300, description="How many regions to show, largest differences first.")] = 20) -> str:
+    """Our map beside HYDE 3.5, region by region: how many percent of the people the two put in different regions, and where they differ most. For the closest century."""
+    d = _ask(openmap.compare_with_hyde, country, year)
+    if d.empty:
+        raise ToolError(f"No country or larger region called {country!r}.")
+    return _csv(d.head(rows), f"{country}, {d.year.iloc[0]}: {d.attrs['percent_elsewhere']} % of the people live in another region than in HYDE. {min(rows, len(d))} of {len(d)} regions, largest differences first", [
+        "percent_of_all: share of the people of this area; difference in percentage points. A difference does not say who is right; hide_a_count and how_reliable do."])
+
+
+@server.tool(title="Test the map on a count", annotations=READ, structured_output=False)
+def hide_a_count(country: CountryName, year: Annotated[int, Field(description="The year of an old count of this country.")],
+                 also_hide: Annotated[list[int], Field(description="Other counts to hide too, for example of about the same time.")] = []) -> str:
+    """Tests the map: takes one old count away, works it out from the others, and shows how many percent of the people land in the wrong region, for our rule and for HYDE. Not for China, whose old borders may not be passed on. With a wrong year it answers with the years that exist."""
+    x = _ask(openmap.hide, country, year, also_hide)
+    d = x.pop("by_unit")
+    d["miss"] = (d.our_rule - d.counted).round(2)
+    d = d.sort_values("miss", key=abs, ascending=False)
+    x = {k: v for k, v in x.items() if v not in ([], None)}
+    return _csv(d.head(25), "Percent of the people in the wrong old unit: " + ", ".join(f"{k} {v}" for k, v in x.items()), [f"The {min(25, len(d))} largest misses of {len(d)} units, in percent of all people. A count is not the truth either."])
+
+
+@server.tool(title="How reliable the map is", annotations=READ, structured_output=False)
+def how_reliable(country: Annotated[str | None, Field(description="Leave out for all countries.")] = None) -> str:
+    """The map's own record: for every country how it did on hidden counts, HYDE beside it, how often its ranges held, which years have counts, and the known weak points. Look here before you rely on the map for a country."""
+    T, C, held = openmap.table("tests"), openmap.table("counts"), openmap._range()["held_percent"]
+    names = list(openmap.table("countries").country.unique())
+    if country is not None:
+        names = [_ask(openmap.country, country, 1500)["country"]]
+    C = C[C.unit != "rest"]
+    rows = []
+    for n in names:
+        t = T[T.country == n]
+        years = sorted(int(y) for y in C[C.country == n].year.unique())
+        rows.append(dict(country=n, regions=int((openmap.table("regions").country == n).sum()), hidden_counts=len(t), wrong_region_percent=round(t.our_rule.mean(), 1) if len(t) else None, HYDE_percent=round(t.HYDE.mean(), 1) if len(t) else None,
+                         ranges_held_percent=held.get(n), years_with_counts=" ".join(map(str, years)) or "none"))
+    d = pd.DataFrame(rows)
+    for c in ("ranges_held_percent",):
+        d[c] = d[c].astype("Int64")
+    return _csv(d, "Record on hidden counts" + (f": {names[0]}" if country else ""), [
+        "wrong_region_percent: people put into the wrong old unit when a count was hidden and worked out from the others (mean of its tests). ranges_held_percent should be 80; well below means the ranges are too narrow there. Empty: not tested.",
+        "All countries: 9.7 % against 14.4 % for HYDE, closer than HYDE in 43 of 47 hidden counts. This was not a blind test. Copying the closest other count gives 10.3 %, so the gain comes from the counts, not from our rule.",
+        "Weak points: before 1100 almost everything is a rough guess. Italy has counts only of 1595 (south) and about 1800. Austria and Switzerland have none before 1800. Hungary 1495 lacks the south and the Saxon and Székely lands. Totals of countries are historians' estimates. Hearths and taxpayers stand for people, with one number of people per hearth for a whole country.",
+        "Made with an AI. No historian or demographer has checked it.", "Cite: " + CITE])
+
+
+def main() -> None:
+    server.run("stdio")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hidden-census": {
+      "command": "uv",
+      "args": ["run", "--project", "${CLAUDE_PROJECT_DIR:-.}", "hidden-census", "mcp"]
+    }
+  }
+}

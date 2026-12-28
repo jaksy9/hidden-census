@@ -1,4 +1,8 @@
 import json
+import re
+import shlex
+import subprocess
+import sys
 
 import numpy as np
 import pandas as pd
@@ -74,3 +78,29 @@ def test_description_fits_the_files():
     d = json.loads((om.DATA / "datapackage.json").read_text(encoding="utf-8"))
     for r in d["resources"]:
         assert [f["name"] for f in r["schema"]["fields"]] == list(pd.read_csv(om.DATA / r["path"], nrows=1).columns)
+
+
+def test_places_together():
+    a = om.area(["West Flanders", "East Flanders"], 1500)
+    assert a["low"] < a["people"] < a["high"] and a["percent_with_a_close_count"] == 100
+    one = om.area(["ITA:Firenze"], 1600), om.people("ITA:Firenze", 1600)
+    assert all(abs(one[0][k] / one[1][k] - 1) < .006 for k in ("people", "low", "high"))
+    assert om.area(["England", "Wales"], 1700)["people"] == om.area(["England and Wales"], 1700)["people"]
+    t = om.over_time("Scotland")
+    assert list(t.year) == om.CENTURIES and t.attrs["counts"] == [1755, 1801]
+    e = om.table("countries")
+    e = e[(e.year == 1500) & ~e.country.isin(om.EAST_ASIA)]
+    assert om.area("Europe", 1500)["people"] == pytest.approx(e.people.sum(), rel=.01) and om.area("Europe", 1500)["low"] == pytest.approx(e.low.sum(), rel=.01)
+    assert any("north-west" in n for n in om.area("Turkey", 1500)["notes"])
+    assert set(sum(om.GROUPS.values(), [])) <= set(om.table("countries").country)
+    assert len(om.resolve("Sichuan")) == 26 and len(om.resolve("48.2, 16.4")) == 1
+
+
+def test_the_instructions_name_commands_that_exist():
+    text = "".join((om.DATA.parent / f).read_text(encoding="utf-8") for f in ("AGENTS.md", "open_map/README.md"))
+    commands = {re.sub(r"\s+#.*", "", c).strip() for c in re.findall(r"python -m hidden_census [^`\n|]+", text)}
+    commands = {c for c in commands if "<" not in c and "rebuild" not in c}
+    assert len(commands) >= 10
+    for c in commands:
+        p = subprocess.run([sys.executable, *shlex.split(c)[1:]], cwd=om.DATA.parent, capture_output=True, text=True, encoding="utf-8")
+        assert p.returncode == 0 and p.stdout, c

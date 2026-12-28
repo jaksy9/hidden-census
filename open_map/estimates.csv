@@ -881,7 +881,7 @@ KOS:Klina,Klina,Balkans,1500,3000,1110,8130,2640,count within 60 years,1525,25
 KOS:Klina,Klina,Balkans,1600,3770,1260,11300,3220,before the first count,1525,75
 KOS:Klina,Klina,Balkans,1700,3330,935,11800,3220,before the first count,1525,175
 KOS:Klina,Klina,Balkans,1800,5050,1280,19800,4940,before the first count,1525,275
-KOS:Kosovo Polje,Kosovo Polje,Balkans,1000,622,87,4470,528,before the first count,1525,525
+KOS:Kosovo Polje,Kosovo Polje,Balkans,1000,622,86,4470,528,before the first count,1525,525
 KOS:Kosovo Polje,Kosovo Polje,Balkans,1100,960,165,5590,578,before the first count,1525,425
 KOS:Kosovo Polje,Kosovo Polje,Balkans,1200,799,128,4970,1680,before the first count,1525,325
 KOS:Kosovo Polje,Kosovo Polje,Balkans,1300,888,160,4910,679,before the first count,1525,225
@@ -1052,14 +1052,14 @@ KOS:Zubin Potok,Zubin Potok,Balkans,1500,2190,748,6410,2660,count within 60 year
 KOS:Zubin Potok,Zubin Potok,Balkans,1600,2850,878,9220,3250,before the first count,1525,75
 KOS:Zubin Potok,Zubin Potok,Balkans,1700,2600,678,9990,3250,before the first count,1525,175
 KOS:Zubin Potok,Zubin Potok,Balkans,1800,3620,823,15900,3060,before the first count,1525,275
-KOS:Zvečan,Zvečan,Balkans,1000,419,55,3230,446,before the first count,1525,525
-KOS:Zvečan,Zvečan,Balkans,1100,628,90,4410,488,before the first count,1525,425
+KOS:Zvečan,Zvečan,Balkans,1000,419,54,3230,446,before the first count,1525,525
+KOS:Zvečan,Zvečan,Balkans,1100,628,89,4410,488,before the first count,1525,425
 KOS:Zvečan,Zvečan,Balkans,1200,512,73,3590,1420,before the first count,1525,325
 KOS:Zvečan,Zvečan,Balkans,1300,550,87,3460,574,before the first count,1525,225
-KOS:Zvečan,Zvečan,Balkans,1400,486,90,2640,446,before the first count,1525,125
+KOS:Zvečan,Zvečan,Balkans,1400,486,89,2640,446,before the first count,1525,125
 KOS:Zvečan,Zvečan,Balkans,1500,494,115,2120,574,count within 60 years,1525,25
 KOS:Zvečan,Zvečan,Balkans,1600,638,130,3120,701,before the first count,1525,75
-KOS:Zvečan,Zvečan,Balkans,1700,579,99,3400,701,before the first count,1525,175
+KOS:Zvečan,Zvečan,Balkans,1700,579,98,3400,701,before the first count,1525,175
 KOS:Zvečan,Zvečan,Balkans,1800,818,123,5440,724,before the first count,1525,275
 KOS:Đakovica,Đakovica,Balkans,1000,3370,896,12700,2640,before the first count,1525,525
 KOS:Đakovica,Đakovica,Balkans,1100,5030,1520,16600,2890,before the first count,1525,425
@@ -1385,15 +1385,15 @@ TUR:Balikesir,Balikesir,Balkans,1500,2860,603,13500,3400,no old count,,
 TUR:Balikesir,Balikesir,Balkans,1600,3740,783,17900,4350,no old count,,
 TUR:Balikesir,Balikesir,Balkans,1700,3910,826,18500,4620,no old count,,
 TUR:Balikesir,Balikesir,Balkans,1800,5670,1160,27600,5440,no old count,,
-TUR:Bursa,Bursa,Balkans,1000,497,52,4760,763,no old count,,
-TUR:Bursa,Bursa,Balkans,1100,350,37,3350,558,no old count,,
-TUR:Bursa,Bursa,Balkans,1200,411,43,3940,658,no old count,,
-TUR:Bursa,Bursa,Balkans,1300,466,49,4450,758,no old count,,
+TUR:Bursa,Bursa,Balkans,1000,497,51,4760,763,no old count,,
+TUR:Bursa,Bursa,Balkans,1100,350,36,3350,558,no old count,,
+TUR:Bursa,Bursa,Balkans,1200,411,42,3940,658,no old count,,
+TUR:Bursa,Bursa,Balkans,1300,466,48,4450,758,no old count,,
 TUR:Bursa,Bursa,Balkans,1400,414,43,3950,610,no old count,,
 TUR:Bursa,Bursa,Balkans,1500,363,38,3460,658,no old count,,
-TUR:Bursa,Bursa,Balkans,1600,495,52,4720,842,no old count,,
-TUR:Bursa,Bursa,Balkans,1700,541,57,5160,894,no old count,,
-TUR:Bursa,Bursa,Balkans,1800,713,75,6800,600,no old count,,
+TUR:Bursa,Bursa,Balkans,1600,495,51,4720,842,no old count,,
+TUR:Bursa,Bursa,Balkans,1700,541,56,5160,894,no old count,,
+TUR:Bursa,Bursa,Balkans,1800,713,74,6800,600,no old count,,
 TUR:Edirne,Edirne,Balkans,1000,64300,33000,125000,73800,before the first count,1525,525
 TUR:Edirne,Edirne,Balkans,1100,46300,22700,94300,54200,before the first count,1525,425
 TUR:Edirne,Edirne,Balkans,1200,56400,28500,112000,63800,before the first count,1525,325
@@ -1781,8 +1781,8 @@ CHN:127,Leizhou Fu,China,1500,210000,81200,545000,270000,between counts,1393,107
 CHN:127,Leizhou Fu,China,1600,306000,111000,846000,290000,between counts,1393,207
 CHN:127,Leizhou Fu,China,1700,289000,108000,776000,294000,between counts,1820,120
 CHN:127,Leizhou Fu,China,1800,556000,241000,1280000,890000,count within 60 years,1820,20
-CHN:128,Liping Fu,China,1000,128,21,784,66600,before the first count,1102,102
-CHN:128,Liping Fu,China,1100,59,14,257,164000,count within 60 years,1102,2
+CHN:128,Liping Fu,China,1000,128,20,784,66600,before the first count,1102,102
+CHN:128,Liping Fu,China,1100,59,13,257,164000,count within 60 years,1102,2
 CHN:128,Liping Fu,China,1200,6120,933,40200,188000,count within 60 years,1207,7
 CHN:128,Liping Fu,China,1300,8730,1930,39500,146000,count within 60 years,1290,10
 CHN:128,Liping Fu,China,1400,59500,22700,156000,130000,count within 60 years,1393,7
@@ -1909,8 +1909,8 @@ CHN:14,Baoning Fu,China,1700,280000,104000,755000,953000,between counts,1820,120
 CHN:14,Baoning Fu,China,1800,628000,278000,1420000,2800000,count within 60 years,1820,20
 CHN:140,Liu'an Zhou,China,1000,10100,1990,51400,68100,before the first count,1102,102
 CHN:140,Liu'an Zhou,China,1100,12300,3060,49200,168000,count within 60 years,1102,2
-CHN:140,Liu'an Zhou,China,1200,6,1,37,192000,count within 60 years,1207,7
-CHN:140,Liu'an Zhou,China,1300,17,4,78,149000,count within 60 years,1290,10
+CHN:140,Liu'an Zhou,China,1200,5,0,37,192000,count within 60 years,1207,7
+CHN:140,Liu'an Zhou,China,1300,16,3,77,149000,count within 60 years,1290,10
 CHN:140,Liu'an Zhou,China,1400,111000,47400,259000,133000,count within 60 years,1393,7
 CHN:140,Liu'an Zhou,China,1500,165000,61000,447000,170000,between counts,1393,107
 CHN:140,Liu'an Zhou,China,1600,293000,105000,816000,183000,between counts,1393,207
@@ -1970,8 +1970,8 @@ CHN:146,Luoding Zhou,China,1500,63700,19300,210000,160000,between counts,1393,10
 CHN:146,Luoding Zhou,China,1600,136000,42000,442000,171000,between counts,1393,207
 CHN:146,Luoding Zhou,China,1700,189000,65200,551000,174000,between counts,1820,120
 CHN:146,Luoding Zhou,China,1800,508000,217000,1190000,476000,count within 60 years,1820,20
-CHN:147,Mao Zhou,China,1000,1,0,5,45300,before the first count,1393,393
-CHN:147,Mao Zhou,China,1100,0,0,1,112000,before the first count,1393,293
+CHN:147,Mao Zhou,China,1000,0,0,5,45300,before the first count,1393,393
+CHN:147,Mao Zhou,China,1100,0,0,0,112000,before the first count,1393,293
 CHN:147,Mao Zhou,China,1200,105000,29800,367000,127000,before the first count,1393,193
 CHN:147,Mao Zhou,China,1300,21700,5120,92300,98900,before the first count,1393,93
 CHN:147,Mao Zhou,China,1400,21600,6610,70700,88100,count within 60 years,1393,7
@@ -2231,7 +2231,7 @@ CHN:176,Gan Zhou,China,1500,55900,16400,190000,51600,between counts,1393,107
 CHN:176,Gan Zhou,China,1600,103000,29700,355000,55400,between counts,1393,207
 CHN:176,Gan Zhou,China,1700,119000,37200,381000,56200,between counts,1820,120
 CHN:176,Gan Zhou,China,1800,329000,129000,835000,208000,count within 60 years,1820,20
-CHN:177,Qianzhou Ting,China,1000,277,34,2290,9270,before the first count,1102,102
+CHN:177,Qianzhou Ting,China,1000,277,33,2290,9270,before the first count,1102,102
 CHN:177,Qianzhou Ting,China,1100,236,38,1460,22800,count within 60 years,1102,2
 CHN:177,Qianzhou Ting,China,1200,1820,277,11900,26100,count within 60 years,1207,7
 CHN:177,Qianzhou Ting,China,1300,5900,901,38600,20300,count within 60 years,1290,10
@@ -2555,10 +2555,10 @@ CHN:212,Sizhou Fu,China,1500,26100,6310,108000,33500,between counts,1393,107
 CHN:212,Sizhou Fu,China,1600,49300,11800,205000,36000,between counts,1393,207
 CHN:212,Sizhou Fu,China,1700,59300,15700,224000,36500,between counts,1820,120
 CHN:212,Sizhou Fu,China,1800,135000,44100,414000,101000,count within 60 years,1820,20
-CHN:213,Cheng Fu,China,1000,1,0,4,88300,before the first count,1102,102
-CHN:213,Cheng Fu,China,1100,0,0,1,218000,count within 60 years,1102,2
+CHN:213,Cheng Fu,China,1000,0,0,4,88300,before the first count,1102,102
+CHN:213,Cheng Fu,China,1100,0,0,0,218000,count within 60 years,1102,2
 CHN:213,Cheng Fu,China,1200,0,0,3,249000,count within 60 years,1207,7
-CHN:213,Cheng Fu,China,1300,1,0,9,193000,count within 60 years,1290,10
+CHN:213,Cheng Fu,China,1300,1,0,8,193000,count within 60 years,1290,10
 CHN:213,Cheng Fu,China,1400,51400,19100,139000,172000,count within 60 years,1393,7
 CHN:213,Cheng Fu,China,1500,57500,17000,194000,220000,between counts,1393,107
 CHN:213,Cheng Fu,China,1600,88600,24800,317000,237000,between counts,1393,207
@@ -2879,10 +2879,10 @@ CHN:256,Xin Zhou,China,1500,150000,54600,414000,86900,between counts,1393,107
 CHN:256,Xin Zhou,China,1600,196000,65200,589000,93400,between counts,1393,207
 CHN:256,Xin Zhou,China,1700,167000,56200,499000,94700,between counts,1820,120
 CHN:256,Xin Zhou,China,1800,293000,113000,761000,287000,count within 60 years,1820,20
-CHN:257,Xing'an Fu,China,1000,15,2,89,67900,before the first count,1102,102
+CHN:257,Xing'an Fu,China,1000,14,2,89,67900,before the first count,1102,102
 CHN:257,Xing'an Fu,China,1100,5,1,22,167000,count within 60 years,1102,2
-CHN:257,Xing'an Fu,China,1200,0,0,1,191000,count within 60 years,1207,7
-CHN:257,Xing'an Fu,China,1300,0,0,2,148000,count within 60 years,1290,10
+CHN:257,Xing'an Fu,China,1200,0,0,0,191000,count within 60 years,1207,7
+CHN:257,Xing'an Fu,China,1300,0,0,1,148000,count within 60 years,1290,10
 CHN:257,Xing'an Fu,China,1400,94300,39200,227000,132000,count within 60 years,1393,7
 CHN:257,Xing'an Fu,China,1500,122000,42500,350000,169000,between counts,1393,107
 CHN:257,Xing'an Fu,China,1600,212000,71600,627000,182000,between counts,1393,207
@@ -2898,7 +2898,7 @@ CHN:258,Xinghua Fu,China,1600,297000,107000,824000,69700,between counts,1393,207
 CHN:258,Xinghua Fu,China,1700,220000,77800,621000,70600,between counts,1820,120
 CHN:258,Xinghua Fu,China,1800,408000,167000,995000,282000,count within 60 years,1820,20
 CHN:259,Xingyi Fu,China,1000,350,42,2920,99700,before the first count,1393,393
-CHN:259,Xingyi Fu,China,1100,198,27,1480,246000,before the first count,1393,293
+CHN:259,Xingyi Fu,China,1100,198,26,1480,246000,before the first count,1393,293
 CHN:259,Xingyi Fu,China,1200,6020,869,41800,281000,before the first count,1393,193
 CHN:259,Xingyi Fu,China,1300,4510,779,26100,218000,before the first count,1393,93
 CHN:259,Xingyi Fu,China,1400,45100,16300,125000,194000,count within 60 years,1393,7
@@ -3034,7 +3034,7 @@ CHN:271,Yangzhou Fu,China,1700,1690000,815000,3490000,1300000,between counts,182
 CHN:271,Yangzhou Fu,China,1800,3730000,2120000,6560000,3580000,count within 60 years,1820,20
 CHN:276,Yizhou Fu,China,1000,222000,84400,584000,587000,before the first count,1102,102
 CHN:276,Yizhou Fu,China,1100,410000,208000,809000,1450000,count within 60 years,1102,2
-CHN:276,Yizhou Fu,China,1200,0,0,2,1650000,count within 60 years,1207,7
+CHN:276,Yizhou Fu,China,1200,0,0,1,1650000,count within 60 years,1207,7
 CHN:276,Yizhou Fu,China,1300,46,8,257,1280000,count within 60 years,1290,10
 CHN:276,Yizhou Fu,China,1400,794000,449000,1400000,1140000,count within 60 years,1393,7
 CHN:276,Yizhou Fu,China,1500,878000,420000,1830000,1460000,between counts,1393,107
@@ -3122,7 +3122,7 @@ CHN:284,Yongshun Fu,China,1500,89000,29100,272000,266000,between counts,1393,107
 CHN:284,Yongshun Fu,China,1600,172000,55600,530000,286000,between counts,1393,207
 CHN:284,Yongshun Fu,China,1700,218000,77000,616000,290000,between counts,1820,120
 CHN:284,Yongshun Fu,China,1800,492000,209000,1160000,709000,count within 60 years,1820,20
-CHN:285,Yongsui Ting,China,1000,187,23,1550,9420,before the first count,1102,102
+CHN:285,Yongsui Ting,China,1000,187,22,1550,9420,before the first count,1102,102
 CHN:285,Yongsui Ting,China,1100,155,25,961,23200,count within 60 years,1102,2
 CHN:285,Yongsui Ting,China,1200,1200,182,7850,26500,count within 60 years,1207,7
 CHN:285,Yongsui Ting,China,1300,3880,592,25400,20600,count within 60 years,1290,10
@@ -3311,10 +3311,10 @@ CHN:305,Zhaoqing Fu,China,1500,687000,318000,1480000,756000,between counts,1393,
 CHN:305,Zhaoqing Fu,China,1600,1070000,474000,2430000,812000,between counts,1393,207
 CHN:305,Zhaoqing Fu,China,1700,1090000,500000,2390000,823000,between counts,1820,120
 CHN:305,Zhaoqing Fu,China,1800,2040000,1070000,3870000,2180000,count within 60 years,1820,20
-CHN:307,Zhen'an Fu,China,1000,0,0,4,29800,before the first count,1102,102
-CHN:307,Zhen'an Fu,China,1100,0,0,1,73100,count within 60 years,1102,2
+CHN:307,Zhen'an Fu,China,1000,0,0,3,29800,before the first count,1102,102
+CHN:307,Zhen'an Fu,China,1100,0,0,0,73100,count within 60 years,1102,2
 CHN:307,Zhen'an Fu,China,1200,0,0,2,83600,count within 60 years,1207,7
-CHN:307,Zhen'an Fu,China,1300,1,0,6,65000,count within 60 years,1290,10
+CHN:307,Zhen'an Fu,China,1300,0,0,6,65000,count within 60 years,1290,10
 CHN:307,Zhen'an Fu,China,1400,35600,12200,104000,58000,count within 60 years,1393,7
 CHN:307,Zhen'an Fu,China,1500,40100,10900,148000,74200,between counts,1393,107
 CHN:307,Zhen'an Fu,China,1600,62200,15900,243000,79800,between counts,1393,207
@@ -3401,10 +3401,10 @@ CHN:317,Zunyi Fu,China,1500,120000,41500,345000,336000,between counts,1393,107
 CHN:317,Zunyi Fu,China,1600,230000,78800,669000,361000,between counts,1393,207
 CHN:317,Zunyi Fu,China,1700,273000,101000,740000,366000,between counts,1820,120
 CHN:317,Zunyi Fu,China,1800,641000,284000,1440000,1110000,count within 60 years,1820,20
-CHN:318,Taipingfu (Guangxi),China,1000,0,0,4,40900,before the first count,1102,102
-CHN:318,Taipingfu (Guangxi),China,1100,0,0,1,99700,count within 60 years,1102,2
-CHN:318,Taipingfu (Guangxi),China,1200,0,0,2,114000,count within 60 years,1207,7
-CHN:318,Taipingfu (Guangxi),China,1300,1,0,5,89100,count within 60 years,1290,10
+CHN:318,Taipingfu (Guangxi),China,1000,0,0,3,40900,before the first count,1102,102
+CHN:318,Taipingfu (Guangxi),China,1100,0,0,0,99700,count within 60 years,1102,2
+CHN:318,Taipingfu (Guangxi),China,1200,0,0,1,114000,count within 60 years,1207,7
+CHN:318,Taipingfu (Guangxi),China,1300,0,0,4,89100,count within 60 years,1290,10
 CHN:318,Taipingfu (Guangxi),China,1400,31500,10500,94400,79900,count within 60 years,1393,7
 CHN:318,Taipingfu (Guangxi),China,1500,37400,9980,140000,102000,between counts,1393,107
 CHN:318,Taipingfu (Guangxi),China,1600,61100,15600,240000,110000,between counts,1393,207
@@ -3537,7 +3537,7 @@ CHN:46,Fenzhou Fu,China,1600,633000,259000,1550000,274000,between counts,1393,20
 CHN:46,Fenzhou Fu,China,1700,666000,284000,1560000,278000,between counts,1820,120
 CHN:46,Fenzhou Fu,China,1800,1380000,692000,2770000,804000,count within 60 years,1820,20
 CHN:47,Fenghuang Ting,China,1000,673,81,5560,14200,before the first count,1102,102
-CHN:47,Fenghuang Ting,China,1100,594,96,3680,35100,count within 60 years,1102,2
+CHN:47,Fenghuang Ting,China,1100,594,95,3680,35100,count within 60 years,1102,2
 CHN:47,Fenghuang Ting,China,1200,4200,640,27600,40100,count within 60 years,1207,7
 CHN:47,Fenghuang Ting,China,1300,13200,2390,72300,31100,count within 60 years,1290,10
 CHN:47,Fenghuang Ting,China,1400,7820,1810,33700,27700,count within 60 years,1393,7
@@ -3581,7 +3581,7 @@ CHN:51,Fu Zhou,China,1500,250000,99300,628000,128000,between counts,1393,107
 CHN:51,Fu Zhou,China,1600,312000,113000,857000,137000,between counts,1393,207
 CHN:51,Fu Zhou,China,1700,244000,87900,675000,139000,between counts,1820,120
 CHN:51,Fu Zhou,China,1800,326000,128000,829000,312000,count within 60 years,1820,20
-CHN:52,Fogang Ting,China,1000,0,0,3,10600,before the first count,1102,102
+CHN:52,Fogang Ting,China,1000,0,0,2,10600,before the first count,1102,102
 CHN:52,Fogang Ting,China,1100,0,0,0,26000,count within 60 years,1102,2
 CHN:52,Fogang Ting,China,1200,3390,517,22300,29700,count within 60 years,1207,7
 CHN:52,Fogang Ting,China,1300,5070,701,36700,23100,between counts,1207,93
@@ -3809,7 +3809,7 @@ CHN:76,Hanyang Fu,China,1800,1970000,1030000,3760000,1570000,count within 60 yea
 CHN:77,Hanzhong Fu,China,1000,273000,107000,697000,88800,before the first count,1102,102
 CHN:77,Hanzhong Fu,China,1100,665000,359000,1230000,219000,count within 60 years,1102,2
 CHN:77,Hanzhong Fu,China,1200,0,0,2,250000,count within 60 years,1207,7
-CHN:77,Hanzhong Fu,China,1300,0,0,2,194000,count within 60 years,1290,10
+CHN:77,Hanzhong Fu,China,1300,0,0,1,194000,count within 60 years,1290,10
 CHN:77,Hanzhong Fu,China,1400,159000,72000,350000,173000,count within 60 years,1393,7
 CHN:77,Hanzhong Fu,China,1500,244000,96500,615000,222000,between counts,1393,107
 CHN:77,Hanzhong Fu,China,1600,434000,167000,1130000,238000,between counts,1393,207
@@ -3968,10 +3968,10 @@ CHN:97,Jining Zhou,China,1500,213000,82300,550000,199000,between counts,1393,107
 CHN:97,Jining Zhou,China,1600,345000,128000,932000,214000,between counts,1393,207
 CHN:97,Jining Zhou,China,1700,358000,138000,925000,217000,between counts,1820,120
 CHN:97,Jining Zhou,China,1800,794000,365000,1730000,700000,count within 60 years,1820,20
-CHN:98,Ji Zhou,China,1000,1,0,3,71000,before the first count,1102,102
+CHN:98,Ji Zhou,China,1000,0,0,3,71000,before the first count,1102,102
 CHN:98,Ji Zhou,China,1100,0,0,0,175000,count within 60 years,1102,2
-CHN:98,Ji Zhou,China,1200,0,0,1,200000,count within 60 years,1207,7
-CHN:98,Ji Zhou,China,1300,0,0,2,155000,count within 60 years,1290,10
+CHN:98,Ji Zhou,China,1200,0,0,0,200000,count within 60 years,1207,7
+CHN:98,Ji Zhou,China,1300,0,0,1,155000,count within 60 years,1290,10
 CHN:98,Ji Zhou,China,1400,126000,55000,288000,138000,count within 60 years,1393,7
 CHN:98,Ji Zhou,China,1500,135000,48200,380000,177000,between counts,1393,107
 CHN:98,Ji Zhou,China,1600,209000,70600,621000,190000,between counts,1393,207
@@ -4781,40 +4781,40 @@ WAL:Wrexham,Wrexham,England and Wales,1800,30100,21800,41600,28200,count within 
 ALD:Eckerö,Eckerö,Finland,1000,78,23,266,27,before the first count,1754,754
 ALD:Eckerö,Eckerö,Finland,1100,106,32,351,32,before the first count,1754,654
 ALD:Eckerö,Eckerö,Finland,1200,145,45,461,36,before the first count,1754,554
-ALD:Eckerö,Eckerö,Finland,1300,195,64,598,41,before the first count,1754,454
-ALD:Eckerö,Eckerö,Finland,1400,173,55,546,37,before the first count,1754,354
+ALD:Eckerö,Eckerö,Finland,1300,195,63,598,41,before the first count,1754,454
+ALD:Eckerö,Eckerö,Finland,1400,173,54,546,37,before the first count,1754,354
 ALD:Eckerö,Eckerö,Finland,1500,322,104,996,37,before the first count,1754,254
 ALD:Eckerö,Eckerö,Finland,1600,609,242,1530,74,before the first count,1754,154
 ALD:Eckerö,Eckerö,Finland,1700,807,367,1780,148,count within 60 years,1754,54
 ALD:Eckerö,Eckerö,Finland,1800,1980,983,4010,352,count within 60 years,1800,0
-ALD:Föglö,Föglö,Finland,1000,2,0,15,0,before the first count,1754,754
-ALD:Föglö,Föglö,Finland,1100,3,0,23,0,before the first count,1754,654
-ALD:Föglö,Föglö,Finland,1200,5,1,38,0,before the first count,1754,554
-ALD:Föglö,Föglö,Finland,1300,9,1,64,0,before the first count,1754,454
-ALD:Föglö,Föglö,Finland,1400,11,1,80,0,before the first count,1754,354
+ALD:Föglö,Föglö,Finland,1000,1,0,14,0,before the first count,1754,754
+ALD:Föglö,Föglö,Finland,1100,2,0,23,0,before the first count,1754,654
+ALD:Föglö,Föglö,Finland,1200,4,0,37,0,before the first count,1754,554
+ALD:Föglö,Föglö,Finland,1300,8,1,64,0,before the first count,1754,454
+ALD:Föglö,Föglö,Finland,1400,10,1,79,0,before the first count,1754,354
 ALD:Föglö,Föglö,Finland,1500,31,5,191,0,before the first count,1754,254
 ALD:Föglö,Föglö,Finland,1600,105,26,417,0,before the first count,1754,154
 ALD:Föglö,Föglö,Finland,1700,285,105,777,0,count within 60 years,1754,54
 ALD:Föglö,Föglö,Finland,1800,1140,512,2550,0,count within 60 years,1800,0
-ALD:Jomala,Jomala,Finland,1000,92,28,298,37,before the first count,1754,754
+ALD:Jomala,Jomala,Finland,1000,91,28,298,37,before the first count,1754,754
 ALD:Jomala,Jomala,Finland,1100,125,39,395,43,before the first count,1754,654
-ALD:Jomala,Jomala,Finland,1200,170,56,521,49,before the first count,1754,554
+ALD:Jomala,Jomala,Finland,1200,170,55,521,49,before the first count,1754,554
 ALD:Jomala,Jomala,Finland,1300,232,79,681,55,before the first count,1754,454
 ALD:Jomala,Jomala,Finland,1400,207,68,629,50,before the first count,1754,354
 ALD:Jomala,Jomala,Finland,1500,392,132,1170,50,before the first count,1754,254
 ALD:Jomala,Jomala,Finland,1600,752,312,1810,100,before the first count,1754,154
 ALD:Jomala,Jomala,Finland,1700,1020,482,2160,200,count within 60 years,1754,54
 ALD:Jomala,Jomala,Finland,1800,3320,1780,6170,901,count within 60 years,1800,0
-ALD:Kumlinge,Kumlinge,Finland,1000,1,0,9,0,before the first count,1754,754
-ALD:Kumlinge,Kumlinge,Finland,1100,2,0,14,0,before the first count,1754,654
-ALD:Kumlinge,Kumlinge,Finland,1200,3,0,22,0,before the first count,1754,554
-ALD:Kumlinge,Kumlinge,Finland,1300,5,1,37,0,before the first count,1754,454
-ALD:Kumlinge,Kumlinge,Finland,1400,6,1,45,0,before the first count,1754,354
+ALD:Kumlinge,Kumlinge,Finland,1000,1,0,8,0,before the first count,1754,754
+ALD:Kumlinge,Kumlinge,Finland,1100,1,0,13,0,before the first count,1754,654
+ALD:Kumlinge,Kumlinge,Finland,1200,2,0,22,0,before the first count,1754,554
+ALD:Kumlinge,Kumlinge,Finland,1300,4,0,37,0,before the first count,1754,454
+ALD:Kumlinge,Kumlinge,Finland,1400,6,0,45,0,before the first count,1754,354
 ALD:Kumlinge,Kumlinge,Finland,1500,17,2,120,0,before the first count,1754,254
-ALD:Kumlinge,Kumlinge,Finland,1600,56,11,276,0,before the first count,1754,154
+ALD:Kumlinge,Kumlinge,Finland,1600,55,11,276,0,before the first count,1754,154
 ALD:Kumlinge,Kumlinge,Finland,1700,146,45,470,0,count within 60 years,1754,54
 ALD:Kumlinge,Kumlinge,Finland,1800,567,220,1460,0,count within 60 years,1800,0
-ALD:Lemland,Lemland,Finland,1000,90,27,293,25,before the first count,1754,754
+ALD:Lemland,Lemland,Finland,1000,89,27,293,25,before the first count,1754,754
 ALD:Lemland,Lemland,Finland,1100,122,38,389,29,before the first count,1754,654
 ALD:Lemland,Lemland,Finland,1200,167,54,512,33,before the first count,1754,554
 ALD:Lemland,Lemland,Finland,1300,227,77,669,37,before the first count,1754,454
@@ -4823,12 +4823,12 @@ ALD:Lemland,Lemland,Finland,1500,383,128,1140,34,before the first count,1754,254
 ALD:Lemland,Lemland,Finland,1600,733,303,1780,68,before the first count,1754,154
 ALD:Lemland,Lemland,Finland,1700,992,467,2110,135,count within 60 years,1754,54
 ALD:Lemland,Lemland,Finland,1800,2560,1320,4950,350,count within 60 years,1800,0
-ALD:Lumparland,Lumparland,Finland,1000,57,15,210,13,before the first count,1754,754
-ALD:Lumparland,Lumparland,Finland,1100,77,21,277,15,before the first count,1754,654
+ALD:Lumparland,Lumparland,Finland,1000,56,15,210,13,before the first count,1754,754
+ALD:Lumparland,Lumparland,Finland,1100,76,21,277,15,before the first count,1754,654
 ALD:Lumparland,Lumparland,Finland,1200,105,30,364,17,before the first count,1754,554
-ALD:Lumparland,Lumparland,Finland,1300,142,43,474,19,before the first count,1754,454
+ALD:Lumparland,Lumparland,Finland,1300,142,42,474,19,before the first count,1754,454
 ALD:Lumparland,Lumparland,Finland,1400,127,37,432,17,before the first count,1754,354
-ALD:Lumparland,Lumparland,Finland,1500,240,73,790,17,before the first count,1754,254
+ALD:Lumparland,Lumparland,Finland,1500,240,72,790,17,before the first count,1754,254
 ALD:Lumparland,Lumparland,Finland,1600,459,172,1230,34,before the first count,1754,154
 ALD:Lumparland,Lumparland,Finland,1700,619,267,1430,68,count within 60 years,1754,54
 ALD:Lumparland,Lumparland,Finland,1800,1500,708,3180,151,count within 60 years,1800,0
@@ -9746,11 +9746,11 @@ RUS:Karelia,Karelia,"Russia, Ukraine, Belarus, Baltic",1500,127000,67600,237000,
 RUS:Karelia,Karelia,"Russia, Ukraine, Belarus, Baltic",1600,155000,88700,271000,37700,before the first count,1678,78
 RUS:Karelia,Karelia,"Russia, Ukraine, Belarus, Baltic",1700,163000,94300,282000,42900,count within 60 years,1719,19
 RUS:Karelia,Karelia,"Russia, Ukraine, Belarus, Baltic",1800,299000,225000,397000,113000,count within 60 years,1795,5
-RUS:Khanty-Mansiy,Khanty-Mansiy,"Russia, Ukraine, Belarus, Baltic",1000,259,27,2540,8,no old count,,
+RUS:Khanty-Mansiy,Khanty-Mansiy,"Russia, Ukraine, Belarus, Baltic",1000,259,26,2540,8,no old count,,
 RUS:Khanty-Mansiy,Khanty-Mansiy,"Russia, Ukraine, Belarus, Baltic",1100,381,39,3710,14,no old count,,
-RUS:Khanty-Mansiy,Khanty-Mansiy,"Russia, Ukraine, Belarus, Baltic",1200,559,58,5410,21,no old count,,
-RUS:Khanty-Mansiy,Khanty-Mansiy,"Russia, Ukraine, Belarus, Baltic",1300,556,58,5360,19,no old count,,
-RUS:Khanty-Mansiy,Khanty-Mansiy,"Russia, Ukraine, Belarus, Baltic",1400,538,56,5190,19,no old count,,
+RUS:Khanty-Mansiy,Khanty-Mansiy,"Russia, Ukraine, Belarus, Baltic",1200,559,57,5410,21,no old count,,
+RUS:Khanty-Mansiy,Khanty-Mansiy,"Russia, Ukraine, Belarus, Baltic",1300,556,57,5360,19,no old count,,
+RUS:Khanty-Mansiy,Khanty-Mansiy,"Russia, Ukraine, Belarus, Baltic",1400,538,55,5190,19,no old count,,
 RUS:Khanty-Mansiy,Khanty-Mansiy,"Russia, Ukraine, Belarus, Baltic",1500,693,72,6650,28,no old count,,
 RUS:Khanty-Mansiy,Khanty-Mansiy,"Russia, Ukraine, Belarus, Baltic",1600,856,89,8180,30,no old count,,
 RUS:Khanty-Mansiy,Khanty-Mansiy,"Russia, Ukraine, Belarus, Baltic",1700,1240,129,11900,34,no old count,,
@@ -10592,17 +10592,17 @@ SCO:West Lothian,West Lothian,Scotland,1500,5160,2990,8910,5310,before the first
 SCO:West Lothian,West Lothian,Scotland,1600,6850,4270,11000,6330,before the first count,1755,155
 SCO:West Lothian,West Lothian,Scotland,1700,11100,7820,15700,8550,count within 60 years,1755,55
 SCO:West Lothian,West Lothian,Scotland,1800,16800,13100,21500,25900,count within 60 years,1801,1
-AND:Encamp,Encamp,Spain,1000,504,52,4920,295,no old count,,
-AND:Encamp,Encamp,Spain,1100,533,55,5180,301,no old count,,
+AND:Encamp,Encamp,Spain,1000,504,51,4920,295,no old count,,
+AND:Encamp,Encamp,Spain,1100,533,54,5180,301,no old count,,
 AND:Encamp,Encamp,Spain,1200,595,61,5760,308,no old count,,
 AND:Encamp,Encamp,Spain,1300,744,77,7180,314,no old count,,
-AND:Encamp,Encamp,Spain,1400,565,59,5450,320,no old count,,
-AND:Encamp,Encamp,Spain,1500,659,69,6320,327,no old count,,
+AND:Encamp,Encamp,Spain,1400,565,58,5450,320,no old count,,
+AND:Encamp,Encamp,Spain,1500,659,68,6320,327,no old count,,
 AND:Encamp,Encamp,Spain,1600,870,91,8320,333,no old count,,
 AND:Encamp,Encamp,Spain,1700,778,81,7420,340,no old count,,
 AND:Encamp,Encamp,Spain,1800,1160,122,11100,654,no old count,,
-AND:La Massana,La Massana,Spain,1000,598,66,5440,323,no old count,,
-AND:La Massana,La Massana,Spain,1100,638,69,5900,330,no old count,,
+AND:La Massana,La Massana,Spain,1000,598,65,5440,323,no old count,,
+AND:La Massana,La Massana,Spain,1100,638,68,5900,330,no old count,,
 AND:La Massana,La Massana,Spain,1200,720,76,6820,336,no old count,,
 AND:La Massana,La Massana,Spain,1300,910,94,8780,343,no old count,,
 AND:La Massana,La Massana,Spain,1400,706,73,6810,350,no old count,,
@@ -10611,20 +10611,20 @@ AND:La Massana,La Massana,Spain,1600,1110,118,10400,364,no old count,,
 AND:La Massana,La Massana,Spain,1700,962,101,9170,372,no old count,,
 AND:La Massana,La Massana,Spain,1800,1480,156,14100,1030,no old count,,
 AND:Ordino,Ordino,Spain,1000,197,20,1920,92,no old count,,
-AND:Ordino,Ordino,Spain,1100,210,22,2050,94,no old count,,
-AND:Ordino,Ordino,Spain,1200,238,25,2310,96,no old count,,
+AND:Ordino,Ordino,Spain,1100,210,21,2050,94,no old count,,
+AND:Ordino,Ordino,Spain,1200,238,24,2310,96,no old count,,
 AND:Ordino,Ordino,Spain,1300,304,31,2930,98,no old count,,
-AND:Ordino,Ordino,Spain,1400,230,24,2220,100,no old count,,
+AND:Ordino,Ordino,Spain,1400,230,23,2220,100,no old count,,
 AND:Ordino,Ordino,Spain,1500,269,28,2580,102,no old count,,
-AND:Ordino,Ordino,Spain,1600,352,37,3370,104,no old count,,
-AND:Ordino,Ordino,Spain,1700,322,34,3080,106,no old count,,
+AND:Ordino,Ordino,Spain,1600,352,36,3370,104,no old count,,
+AND:Ordino,Ordino,Spain,1700,322,33,3080,106,no old count,,
 AND:Ordino,Ordino,Spain,1800,468,49,4460,195,no old count,,
-AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1000,740,91,6050,676,no old count,,
-AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1100,758,90,6420,690,no old count,,
+AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1000,740,90,6050,676,no old count,,
+AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1100,758,89,6420,690,no old count,,
 AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1200,811,91,7220,704,no old count,,
 AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1300,954,99,9140,718,no old count,,
 AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1400,706,73,6810,733,no old count,,
-AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1500,792,83,7590,748,no old count,,
+AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1500,792,82,7590,748,no old count,,
 AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1600,1040,109,9980,763,no old count,,
 AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1700,1040,109,9930,779,no old count,,
 AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1800,1380,145,13200,915,no old count,,
@@ -10891,12 +10891,12 @@ ESP:Madrid,Madrid,Spain,1700,254000,167000,386000,208000,between counts,1787,87
 ESP:Madrid,Madrid,Spain,1800,276000,185000,412000,310000,count within 60 years,1797,3
 ESP:Melilla,Melilla,Spain,1000,454,46,4440,216,no old count,,
 ESP:Melilla,Melilla,Spain,1100,471,48,4590,205,no old count,,
-ESP:Melilla,Melilla,Spain,1200,548,57,5300,194,no old count,,
-ESP:Melilla,Melilla,Spain,1300,710,74,6850,217,no old count,,
-ESP:Melilla,Melilla,Spain,1400,574,60,5540,194,no old count,,
+ESP:Melilla,Melilla,Spain,1200,548,56,5300,194,no old count,,
+ESP:Melilla,Melilla,Spain,1300,710,73,6850,217,no old count,,
+ESP:Melilla,Melilla,Spain,1400,574,59,5540,194,no old count,,
 ESP:Melilla,Melilla,Spain,1500,692,72,6630,162,no old count,,
-ESP:Melilla,Melilla,Spain,1600,831,87,7950,243,no old count,,
-ESP:Melilla,Melilla,Spain,1700,686,72,6550,189,no old count,,
+ESP:Melilla,Melilla,Spain,1600,831,86,7950,243,no old count,,
+ESP:Melilla,Melilla,Spain,1700,686,71,6550,189,no old count,,
 ESP:Melilla,Melilla,Spain,1800,1240,131,11900,1120,no old count,,
 ESP:Murcia,Murcia,Spain,1000,62800,33900,116000,99500,before the first count,1510,510
 ESP:Murcia,Murcia,Spain,1100,66600,36800,121000,112000,before the first count,1510,410

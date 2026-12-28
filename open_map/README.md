@@ -13,6 +13,8 @@ python -m hidden_census people Hangzhou 1102 --json # the same for programs
 python -m hidden_census people --lat 48.2 --lon 16.4 1527
 python -m hidden_census counts Yorkshire            # the counts behind a region
 python -m hidden_census country France 1350
+python -m hidden_census area Tuscany 1600           # several regions together, with the range of the sum
+python -m hidden_census time Tuscany                # every century
 python -m hidden_census regions Italy
 python -m hidden_census compare Spain 1700          # our numbers beside HYDE's
 ```
@@ -28,12 +30,14 @@ Counts that cover this region:
   ...
 ```
 
-In Python: `from hidden_census import openmap; openmap.people("Florence", 1600)`.
+In Python: `from hidden_census import openmap; openmap.people("Florence", 1600)`. With Claude or another AI: [docs/use-with-ai.md](../docs/use-with-ai.md).
+
+**A number is for a whole region, town and country together.** Do not add up ranges: `area` works out the range of a sum. On hidden counts of 2 to 8 neighbouring old units it held the true number in 80 % of the cases.
 
 ## Check it
 
 ```
-python -m hidden_census rebuild            # works out all 11,538 numbers again from the counts
+python -m hidden_census rebuild            # works out all 11,538 numbers again from the counts (--save writes them, after you added a count)
 python -m hidden_census hide Italy 1595    # takes a count away, works it out from the others, scores it
 ```
 
@@ -44,7 +48,7 @@ We hid 47 counts of 23 countries like this ([tests.csv](tests.csv)). **On averag
 | File | Content |
 |---|---|
 | `estimates.csv` | **the map**: people by region and century, low, high, HYDE's number, evidence, distance to the closest count |
-| `regions.csv` | the regions: name, country, centre, inhabited land |
+| `regions.csv` | the regions: name, country, larger region, centre, inhabited land |
 | `countries.csv` | the country totals that are divided among the regions |
 | `counts.csv` | the 4,110 old numbers that the map uses, with what was counted and the source (and 17 rests of country totals) |
 | `places.csv` | which regions of today lie in which old unit |

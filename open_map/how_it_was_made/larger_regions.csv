@@ -1,0 +1,256 @@
+region_id,larger_region
+FRA:Ain,Auvergne-Rhône-Alpes
+FRA:Aisne,Hauts-de-France
+FRA:Allier,Auvergne-Rhône-Alpes
+FRA:Alpes-Maritimes,Provence-Alpes-Côte d'Azur
+FRA:Alpes-de-Haute-Provence,Provence-Alpes-Côte d'Azur
+FRA:Ardennes,Grand Est
+FRA:Ardèche,Auvergne-Rhône-Alpes
+FRA:Ariège,Occitania
+FRA:Aube,Grand Est
+FRA:Aude,Occitania
+FRA:Aveyron,Occitania
+FRA:Bas-Rhin,Grand Est
+FRA:Bouches-du-Rhône,Provence-Alpes-Côte d'Azur
+FRA:Calvados,Normandy
+FRA:Cantal,Auvergne-Rhône-Alpes
+FRA:Charente,Nouvelle-Aquitaine
+FRA:Charente-Maritime,Nouvelle-Aquitaine
+FRA:Cher,Centre-Val de Loire
+FRA:Corrèze,Nouvelle-Aquitaine
+FRA:Corse-du-Sud,Corsica
+FRA:Creuse,Nouvelle-Aquitaine
+FRA:Côte-d'Or,Bourgogne-Franche-Comté
+FRA:Côtes-d'Armor,Brittany
+FRA:Deux-Sèvres,Nouvelle-Aquitaine
+FRA:Dordogne,Nouvelle-Aquitaine
+FRA:Doubs,Bourgogne-Franche-Comté
+FRA:Drôme,Auvergne-Rhône-Alpes
+FRA:Essonne,Île-de-France
+FRA:Eure,Normandy
+FRA:Eure-et-Loir,Centre-Val de Loire
+FRA:Finistère,Brittany
+FRA:Gard,Occitania
+FRA:Gers,Occitania
+FRA:Gironde,Nouvelle-Aquitaine
+FRA:Haute-Corse,Corsica
+FRA:Haute-Garonne,Occitania
+FRA:Haute-Loire,Auvergne-Rhône-Alpes
+FRA:Haute-Marne,Grand Est
+FRA:Haute-Rhin,Grand Est
+FRA:Haute-Savoie,Auvergne-Rhône-Alpes
+FRA:Haute-Saône,Bourgogne-Franche-Comté
+FRA:Haute-Vienne,Nouvelle-Aquitaine
+FRA:Hautes-Alpes,Provence-Alpes-Côte d'Azur
+FRA:Hautes-Pyrénées,Occitania
+FRA:Hauts-de-Seine,Île-de-France
+FRA:Hérault,Occitania
+FRA:Ille-et-Vilaine,Brittany
+FRA:Indre,Centre-Val de Loire
+FRA:Indre-et-Loire,Centre-Val de Loire
+FRA:Isère,Auvergne-Rhône-Alpes
+FRA:Jura,Bourgogne-Franche-Comté
+FRA:Landes,Nouvelle-Aquitaine
+FRA:Loir-et-Cher,Centre-Val de Loire
+FRA:Loire,Auvergne-Rhône-Alpes
+FRA:Loire-Atlantique,Pays de la Loire
+FRA:Loiret,Centre-Val de Loire
+FRA:Lot,Occitania
+FRA:Lot-et-Garonne,Nouvelle-Aquitaine
+FRA:Lozère,Occitania
+FRA:Maine-et-Loire,Pays de la Loire
+FRA:Manche,Normandy
+FRA:Marne,Grand Est
+FRA:Mayenne,Pays de la Loire
+FRA:Meurthe-et-Moselle,Grand Est
+FRA:Meuse,Grand Est
+FRA:Morbihan,Brittany
+FRA:Moselle,Grand Est
+FRA:Nièvre,Bourgogne-Franche-Comté
+FRA:Nord,Hauts-de-France
+FRA:Oise,Hauts-de-France
+FRA:Orne,Normandy
+FRA:Paris,Île-de-France
+FRA:Pas-de-Calais,Hauts-de-France
+FRA:Puy-de-Dôme,Auvergne-Rhône-Alpes
+FRA:Pyrénées-Atlantiques,Nouvelle-Aquitaine
+FRA:Pyrénées-Orientales,Occitania
+FRA:Rhône,Auvergne-Rhône-Alpes
+FRA:Sarthe,Pays de la Loire
+FRA:Savoie,Auvergne-Rhône-Alpes
+FRA:Saône-et-Loire,Bourgogne-Franche-Comté
+FRA:Seien-et-Marne,Île-de-France
+FRA:Seine-Maritime,Normandy
+FRA:Seine-Saint-Denis,Île-de-France
+FRA:Somme,Hauts-de-France
+FRA:Tarn,Occitania
+FRA:Tarn-et-Garonne,Occitania
+FRA:Territoire de Belfort,Bourgogne-Franche-Comté
+FRA:Val-d'Oise,Île-de-France
+FRA:Val-de-Marne,Île-de-France
+FRA:Var,Provence-Alpes-Côte d'Azur
+FRA:Vaucluse,Provence-Alpes-Côte d'Azur
+FRA:Vendée,Pays de la Loire
+FRA:Vienne,Nouvelle-Aquitaine
+FRA:Vosges,Grand Est
+FRA:Yonne,Bourgogne-Franche-Comté
+FRA:Yvelines,Île-de-France
+ITA:Agrigento,Sicily
+ITA:Alessandria,Piedmont
+ITA:Ancona,Marche
+ITA:Aosta,Aosta Valley
+ITA:Arezzo,Tuscany
+ITA:Ascoli Piceno,Marche
+ITA:Asti,Piedmont
+ITA:Avellino,Campania
+ITA:Bari,Apulia
+ITA:Barletta-Andria-Trani,Apulia
+ITA:Belluno,Veneto
+ITA:Benevento,Campania
+ITA:Bergamo,Lombardy
+ITA:Biella,Piedmont
+ITA:Bologna,Emilia-Romagna
+ITA:Bolzano,Trentino-Alto Adige
+ITA:Brescia,Lombardy
+ITA:Brindisi,Apulia
+ITA:Cagliari,Sardinia
+ITA:Caltanissetta,Sicily
+ITA:Campobasso,Molise
+ITA:Carbonia-Iglesias,Sardinia
+ITA:Caserta,Campania
+ITA:Catania,Sicily
+ITA:Catanzaro,Calabria
+ITA:Chieti,Abruzzo
+ITA:Como,Lombardy
+ITA:Cosenza,Calabria
+ITA:Cremona,Lombardy
+ITA:Crotone,Calabria
+ITA:Cuneo,Piedmont
+ITA:Enna,Sicily
+ITA:Fermo,Marche
+ITA:Ferrara,Emilia-Romagna
+ITA:Firenze,Tuscany
+ITA:Foggia,Apulia
+ITA:Forlì-Cesena,Emilia-Romagna
+ITA:Frosinone,Lazio
+ITA:Genova,Liguria
+ITA:Gorizia,Friuli-Venezia Giulia
+ITA:Grosseto,Tuscany
+ITA:Imperia,Liguria
+ITA:Isernia,Molise
+ITA:L'Aquila,Abruzzo
+ITA:La Spezia,Liguria
+ITA:Latina,Lazio
+ITA:Lecce,Apulia
+ITA:Lecco,Lombardy
+ITA:Livorno,Tuscany
+ITA:Lodi,Lombardy
+ITA:Lucca,Tuscany
+ITA:Macerata,Marche
+ITA:Mantova,Lombardy
+ITA:Massa-Carrara,Tuscany
+ITA:Matera,Basilicata
+ITA:Medio Campidano,Sardinia
+ITA:Messina,Sicily
+ITA:Milano,Lombardy
+ITA:Modena,Emilia-Romagna
+ITA:Monza e Brianza,Lombardy
+ITA:Napoli,Campania
+ITA:Novara,Piedmont
+ITA:Nuoro,Sardinia
+ITA:Ogliastra,Sardinia
+ITA:Olbia-Tempio,Sardinia
+ITA:Oristrano,Sardinia
+ITA:Padova,Veneto
+ITA:Palermo,Sicily
+ITA:Parma,Emilia-Romagna
+ITA:Pavia,Lombardy
+ITA:Perugia,Umbria
+ITA:Pesaro e Urbino,Marche
+ITA:Pescara,Abruzzo
+ITA:Piacenza,Emilia-Romagna
+ITA:Pisa,Tuscany
+ITA:Pistoia,Tuscany
+ITA:Pordenone,Friuli-Venezia Giulia
+ITA:Potenza,Basilicata
+ITA:Prato,Tuscany
+ITA:Ragusa,Sicily
+ITA:Ravenna,Emilia-Romagna
+ITA:Reggio Calabria,Calabria
+ITA:Reggio Emilia,Emilia-Romagna
+ITA:Rieti,Lazio
+ITA:Rimini,Emilia-Romagna
+ITA:Roma,Lazio
+ITA:Rovigo,Veneto
+ITA:Salerno,Campania
+ITA:Sassari,Sardinia
+ITA:Savona,Liguria
+ITA:Siena,Tuscany
+ITA:Siracusa,Sicily
+ITA:Sondrio,Lombardy
+ITA:Taranto,Apulia
+ITA:Teramo,Abruzzo
+ITA:Terni,Umbria
+ITA:Torino,Piedmont
+ITA:Trapani,Sicily
+ITA:Trento,Trentino-Alto Adige
+ITA:Treviso,Veneto
+ITA:Trieste,Friuli-Venezia Giulia
+ITA:Udine,Friuli-Venezia Giulia
+ITA:Varese,Lombardy
+ITA:Venezia,Veneto
+ITA:Verbano-Cusio-Ossola,Piedmont
+ITA:Vercelli,Piedmont
+ITA:Verona,Veneto
+ITA:Vibo Valentia,Calabria
+ITA:Vicenza,Veneto
+ITA:Viterbo,Lazio
+ESP:Albacete,Castile-La Mancha
+ESP:Alicante,Valencian Community
+ESP:Almería,Andalusia
+ESP:Asturias,Asturias
+ESP:Badajoz,Extremadura
+ESP:Baleares,Balearic Islands
+ESP:Barcelona,Catalonia
+ESP:Bizkaia,Basque Country
+ESP:Burgos,Castile and León
+ESP:Cantabria,Cantabria
+ESP:Castellón,Valencian Community
+ESP:Ciudad Real,Castile-La Mancha
+ESP:Cuenca,Castile-La Mancha
+ESP:Cáceres,Extremadura
+ESP:Cádiz,Andalusia
+ESP:Córdoba,Andalusia
+ESP:Gerona,Catalonia
+ESP:Gipuzkoa,Basque Country
+ESP:Granada,Andalusia
+ESP:Guadalajara,Castile-La Mancha
+ESP:Huelva,Andalusia
+ESP:Huesca,Aragon
+ESP:Jaén,Andalusia
+ESP:La Coruña,Galicia
+ESP:La Rioja,La Rioja
+ESP:León,Castile and León
+ESP:Lugo,Galicia
+ESP:Lérida,Catalonia
+ESP:Madrid,Madrid
+ESP:Melilla,Melilla
+ESP:Murcia,Murcia
+ESP:Málaga,Andalusia
+ESP:Navarra,Navarre
+ESP:Orense,Galicia
+ESP:Palencia,Castile and León
+ESP:Pontevedra,Galicia
+ESP:Salamanca,Castile and León
+ESP:Segovia,Castile and León
+ESP:Sevilla,Andalusia
+ESP:Soria,Castile and León
+ESP:Tarragona,Catalonia
+ESP:Teruel,Aragon
+ESP:Toledo,Castile-La Mancha
+ESP:Valencia,Valencian Community
+ESP:Valladolid,Castile and León
+ESP:Zamora,Castile and León
+ESP:Zaragoza,Aragon
+ESP:Álava,Basque Country
+ESP:Ávila,Castile and León
