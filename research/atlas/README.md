@@ -15,6 +15,14 @@ A first complete map: 1,282 regions, every century from 1000 to 1800, each numbe
 
 We hid 40 old counts of 19 countries, one after the other, and worked them out from the other counts. The settings were chosen on the other countries only. Our rule was closer to the hidden count than HYDE in 36 of 40. Averaged over the countries, it puts 10.4 % of the people into the wrong region, HYDE 14.9 %. HYDE is as good as we are for Austria and France, for Korea in 1432 and for Poland in 1662.
 
+![Our rule, the closest count copied, and HYDE, by country](test_by_country.png)
+
+**Most of the gain comes from the old counts, not from our rule.** Copying the closest other count of the country, with no rule at all, gives 10.9 %. A straight line between the two nearest counts gives 10.8 %. Our rule helps where the closest count is 150 years away or more: 11.4 % against 13.1 % for the copy (12 counts). Below that they are the same: 9.3 and 9.4 % (27 counts). Drawing the countries again 20,000 times, HYDE is 2.7 to 6.5 points worse than our rule in 95 % of the draws, and the copied count 0.1 to 1.0 points.
+
+**This was not a blind test.** The settings were chosen on other countries, but we shaped the rule while looking at these counts.
+
+You can work out the errors of 27 of the 40 counts yourself: `python research/atlas/recompute.py` needs only pandas and [atlas_test_regions.csv](atlas_test_regions.csv).
+
 HYDE and our map disagree on where 20 to 32 % of all people lived, depending on the century.
 
 ## How it works
@@ -110,6 +118,8 @@ The tables of Hassel, Becher and Moldavia add up to their printed totals exactly
 | `atlas_countries.csv` | people by country and century with range, beside HYDE |
 | `atlas_regions_free.csv` | the same by region, for the countries whose sources may be shared. England, the Netherlands, Italy, Spain, Sweden and Denmark are left out because of the rights |
 | `atlas_tests.csv` | the hidden counts, with the share of people in the wrong region |
+| `atlas_tests_compare.csv`, `compare.py` | the same with the simpler rules, and the uncertainty of the averages |
+| `atlas_test_regions.csv`, `recompute.py` | every hidden region with its share in the count, in our rule, in the closest count and in HYDE (1,890 rows, 13 countries), and a script that works out the errors again. The numbers of England, the Netherlands, Italy, Spain, Austria and Hungary may not be passed on. The table for Japan is CC BY-SA 4.0 |
 | `data_west.py`, `data_east.py`, `data_more.py`, `data_gov.py`, `scotland.txt`, `kuni.txt`, `hungary1805.txt` | the old counts and where their regions lie today |
 | `build.py`, `china_add.py` | put all counts into one form |
 | `central.py`, `central_towns.py` | Hungary and the Czech lands: the counts, and the towns that place the old counties. The table of 1495 is not in the repo, because the article is under copyright |
