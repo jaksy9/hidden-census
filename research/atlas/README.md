@@ -19,7 +19,7 @@ We hid 51 old counts of 22 countries, one after the other, and worked them out f
 
 **Most of the gain comes from the old counts, not from our rule.** Copying the closest other count of the country, with no rule at all, gives 10.2 %. A straight line between the two nearest counts gives 10.0 %, the same as our rule. Drawing the countries again 20,000 times, HYDE is 3.3 to 6.7 points worse than our rule in 95 % of the draws. For the copied count the range is 0.2 points better to 0.5 points worse, so **we cannot show that our rule beats a plain copy**. With 40 hidden counts it still looked a little better (0.1 to 1.0 points). It may help where the closest count is 150 years away or more: 10.2 % against 11.0 % for the copy (14 counts). Below that they are the same: 9.2 and 9.3 % (36 counts).
 
-**This was not a blind test.** The settings were chosen on other countries, but we shaped the rule while looking at these counts.
+**This was not a blind test.** The settings were chosen on other countries, but we shaped the rule while looking at the first 40 of these counts. The other 11 came after the rule was fixed. There our rule is closer than HYDE every time (8.3 against 13.7 % on average), and a plain copy of the closest count does as well (8.1 %).
 
 You can work out the errors of 32 of the 51 counts yourself: `python research/atlas/recompute.py` needs only pandas and [atlas_test_regions.csv](atlas_test_regions.csv).
 
