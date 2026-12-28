@@ -4,13 +4,14 @@ The [MIT licence](LICENSE) covers the code only (`.py`, `.sh`, `.c`), not the ol
 
 | What | Licence | Because |
 |---|---|---|
-| `data/` | one licence per file, see [data/datasets.csv](data/datasets.csv) | the tables come from different places. **`sweden_noncommercial.csv` may not be used commercially** (CC BY-NC-SA 4.0) |
+| `data/` | one licence per file, see [data/datasets.csv](data/datasets.csv) | the tables come from different places. **`sweden_noncommercial.csv` (CC BY-NC-SA 4.0) and `ireland_houses_noncommercial.csv` (CC BY-NC-SA 1.0) may not be used commercially** |
 | `data/hainaut.csv`, `data/holland.csv`, `data/brabant.csv`, `data/low_countries_places.csv`, `research/map_1470/` | CC BY-SA 4.0 | made from (Re)counting the Uncounted and the Historical Atlas of the Low Countries, Stapel and others |
 | `data/japan.csv`, and the Japanese rows in `research/atlas/` | CC BY-SA 4.0 | after tables in Japanese Wikipedia |
 | `baselines/`, `results/hyde.csv` | CC BY 4.0 | sums of HYDE 3.5, Klein Goldewijk and others, CC BY 3.0 |
 | `research/china/` | CC BY-SA 4.0 | read from old books in Chinese Wikisource. Names, numbers and areas of the prefectures follow Zheng and Wu 2026, see below |
 | `research/atlas/`: tables, and the old counts inside the code | CC BY-SA 4.0 | made from HYDE, from tables in Wikipedia and from old books |
-| `research/atlas/atlas_maps.png`, `atlas_countries.csv`, `research/england/*.png` | free to show with the name of this project, not for commercial use | they also use Swedish numbers with a non-commercial licence, or English numbers whose source states no terms |
+| `research/atlas/atlas_regions_ireland_noncommercial.csv` | CC BY-NC-SA 1.0, **not for commercial use** | rests on the houses by county of Dickson, Ó Gráda and Daultrey 1982 |
+| `research/atlas/atlas_maps.png`, `atlas_countries.csv`, `research/england/*.png` | free to show with the name of this project, not for commercial use | they also use Swedish and Irish numbers with a non-commercial licence, or English numbers whose source states no terms |
 | `README.md` files, `docs/`, `research/notes/`, all other result tables | CC BY 4.0 | our own texts and scores |
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
@@ -21,6 +22,7 @@ These numbers are not in this repository, because their source forbids passing t
 - England by county, 1086 to 1801 (Broadberry, Campbell and van Leeuwen 2010; Wrigley 2007), and the villages of the poll tax of 1377 (Victoria County History)
 - China by province, 1776 to 1851 (Cao Shuji, printed by Ni Yuping), and the borders of old prefectures (Zheng and Wu 2026, CHGIS)
 - Italy by province (Mariella, Postigliola and Rota 2020), the Netherlands (Paping 2014), Spain in 1705 and 1752 (Pérez García), Hungary in 1495 (Kubinyi 1996)
+- the Italian states from 1550 to 1790 (Felloni, after Beloch), and Sweden by county in 1571, 1620 and 1699 (Palm)
 - Danish parishes in 1787, and the parish births and deaths of Finland (finpop)
 
 On 28 December 2026 a program compared every version of every file in this repository with these tables and found none of them. The villages of 1377 were checked by reading the files.

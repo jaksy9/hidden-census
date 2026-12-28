@@ -45,7 +45,7 @@ All scores: [results/README.md](results/README.md).
 
 **How few counts are enough?** One district total per 50 x 50 km halves HYDE's error. Totals of districts are worth far more than single villages: 25 of them do the work of about 250.
 
-**Europe and East Asia from 1000 to 1800.** [A first complete map](research/atlas/README.md): 1,282 regions, every century, each number with a range. On 40 hidden counts of 19 countries it is closer than HYDE in 36. On average it puts 10.4 % of the people into the wrong region, HYDE 14.9 %. Copying the closest other count gives 10.9 %, so most of the gain comes from the counts themselves. Germany before 1816 is built from 21 series of single territories, so the Thirty Years' War is in the data.
+**Europe and East Asia from 1000 to 1800.** [A first complete map](research/atlas/README.md): 1,282 regions, every century, each number with a range. On 51 hidden counts of 22 countries it is closer than HYDE in 46. On average it puts 10.0 % of the people into the wrong region, HYDE 14.9 %. Copying the closest other count gives 10.2 %, so the gain comes from the counts themselves and not from our rule. Germany before 1816 is built from 21 series of single territories, so the Thirty Years' War is in the data.
 
 **England around 1086, 1290 and 1377.** [Maps on squares of 10 km, and a test across the Black Death](research/england/README.md). HYDE's totals are close, but 16 to 25 % of the people are in the wrong county, and Norfolk in 1290 has less than a quarter of its people. Hidden counties can be estimated with 7 to 12 % in the wrong place, HYDE has 16 to 21 %. Inside two counties, checked village by village for 1377, HYDE is worse than spreading the people evenly.
 
@@ -113,12 +113,14 @@ python -m hidden_census score my_method.py:nearest_year
 | Hainaut | 483 places, households | 1444 to 1540 | yes | CC BY-SA 4.0 |
 | Holland | 145 areas, hearths and houses | 1494 to 1732 | yes | CC BY-SA 4.0 |
 
+Two more tables are not part of the test: `england_1570_1801_rickman.csv` (England by county from 1570 to 1801 after Rickman, public domain) and `ireland_houses_noncommercial.csv` (houses in Ireland by county from 1706 to 1821, **not for commercial use**).
+
 **Italy and the Netherlands need one step by hand.** Their papers sit on sites that keep programs out. `fetch` says where to download the PDF and where to put it. Without it, the country is skipped.
 
 | Read more | |
 |---|---|
 | [data/datasets.csv](data/datasets.csv) | the source of each table and how it was checked |
-| [docs/sources.md](docs/sources.md) | everything we read for this project, 616 links; as a table in [docs/sources.csv](docs/sources.csv) |
+| [docs/sources.md](docs/sources.md) | everything we read for this project, 630 links; as a table in [docs/sources.csv](docs/sources.csv) |
 | [DATA_LICENCES.md](DATA_LICENCES.md) | what you may do with the numbers, texts and pictures, and what is left out |
 | [docs/number-check.md](docs/number-check.md) | how well AI helpers copy old tables: 827 of 839 numbers right |
 

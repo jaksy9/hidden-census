@@ -1,16 +1,16 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 27 December 2026: 616 links.
+Every page, paper and data set behind this project, collected from 24 to 28 December 2026: 630 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
-- **201 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
+- **209 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
 - **Everything else was only read online.** Here are the link and what we noted. Such a page can change or disappear.
 - **"Read" says how far a source was read.** Without it, that was not noted. Many papers were read through a tool that returns a summary, so compare a number with the original before you publish it.
 - Titles come from arXiv and Crossref. Where neither knows the source, the short name from the notes is shown.
 
 ## Contents
 
-- [Tables of old counts](#tables-of-old-counts): 136
+- [Tables of old counts](#tables-of-old-counts): 150
 - [Data sets from GitHub](#data-sets-from-github): 24
 - [Evidence and data on past populations](#evidence-and-data-on-past-populations): 67
 - [Methods to fill gaps, and HYDE](#methods-to-fill-gaps-and-hyde): 47
@@ -88,7 +88,6 @@ Every page, paper and data set behind this project, collected from 24 to 27 Dece
 - Vauban, 1707: [La dixme royale, chapter 7: people of France by generality around 1700](http://echo.auxerre.free.fr/dossier_telechargement/Vauban/La%20dixme%20royale.pdf). 28 regions of France around 1700; Limoges is printed as 385,000 there, the printed total needs 585,000. (Read: table read in full. File: `papers/Vauban 1707 - La dixme royale - France around 1700.pdf`)
 - Instituto Nacional de Estadística: [Censo de Pecheros 1528](https://www.ine.es/prodyser/pubweb/censo_pecheros/tomo1.pdf). tax households of Castile by district. (Read: summary table read in full. File: `papers/Spanish census 1528 - Censo de pecheros tomo 1.pdf`)
 - Palma, Reis, Zhang, 2019: [Reconstruction of regional and national population: Portugal 1527-1864](https://pure.manchester.ac.uk/ws/files/131903948/PalmaReisZhang2019.pdf). what the Portuguese counts of 1527 to 1864 are. (Read: parts read. File: `papers/Palma Reis Zhang 2019 - Regional and national population of Portugal 1527-1864.pdf`)
-- [Portuguese households by province 1527 (student notes, rounded shares)](https://www.studocu.com/pt/document/universidade-nova-de-lisboa/history-of-modern-portugal-15th-17th-century/apontamentos-historia-portugal-moderno/2094971). shares of six provinces in 1527; a better source should replace it. (Read: search result only)
 - [A população portuguesa nos inícios de século XIX](https://www.cepese.pt/). people of Portugal by province in 1801. (Read: search result only)
 - Klein; Statistik Austria, 1973: [Population of the Austrian provinces since 1527, at bevoelkerung.at](http://bevoelkerung.at/). the nine provinces in 1527, 1600, 1700, 1754, 1800; adds up to the printed totals. (Read: tables read by code. File: `tables/Web pages read for the atlas.zip`)
 - Bruk, Kabuzan: [Numbers and settlement of the Russian people 1678-1917](https://www.politpros.com/journal/read/?ID=431). people of 16 regions of Russia in 1678, 1719, 1782, 1795. (Read: tables read through a fetch tool)
@@ -162,6 +161,21 @@ Every page, paper and data set behind this project, collected from 24 to 27 Dece
 - Rühs, Friedrich, 1809: [Finland und seine Bewohner](https://archive.org/details/10452453bsb). people of Finland in 1749 and 1800, by province (page 291) and by landscape (pages 371 to 403). (Read: the pages read from the pictures, sum checked. File: `tables/Finland 1754, 1769 and 1800 by province.csv`)
 - Büsching, Anton Friedrich; Rühs, Friedrich, 1807: [Schweden (new edition of Büsching’s Erdbeschreibung)](https://archive.org/details/10714417bsb). people of the Finnish provinces in 1795 (pages 101 and 102) and of the landscapes in 1800. (Read: the pages read from the pictures; one number of 1795 is blurred, so 1795 is not used. File: `tables/Finland 1754, 1769 and 1800 by province.csv`)
 - Helske, Jouni and others, 2020: [finpop: births and deaths of 197 Finnish parish units, 1648 to 1850](https://github.com/helske/finpop). births by parish; not used, because the units have numbers and no names. (Read: data read by code; no licence, so not copied here)
+- González, Tomás, 1829: [Censo de población de las provincias y partidos de la Corona de Castilla en el siglo XVI, pages 387 to 390](https://ine.es/dyngs/PUB/en/index.htm?cid=1442). Spain by province: Castile 1591 to 1594, Aragon and Valencia 1609, all of Spain 1787. The link leads to the page of the Spanish statistics office; our scan is another copy of the same book. (Read: the tables read from the page pictures, sums checked. File: `papers/Gonzalez 1829 - Censo de Castilla en el siglo XVI.pdf`)
+- [Wikipedia (Spanish): Fogaje de 1495](https://es.wikipedia.org/wiki/Fogaje_de_1495). hearths of Aragon by district in 1495. (Read: table read by code)
+- Mazzella, Scipione, 1601: [Descrittione del Regno di Napoli, page 324](https://archive.org/details/bub_gb_GeNosdvCoM0C). hearths of the Kingdom of Naples by province around 1595. (Read: the table read from the page picture, sum checked. File: `tables/Page pictures of old counts - Naples Belgium.zip`)
+- Felloni, Giuseppe, 1998: [Italy, in: Scritti di storia economica, table 1.1 (after Beloch)](https://memoriedigitaliliguri.it/Docs/Biblioteca_Digitale/SB/396b22c37e8bbc6c44c30828fc127900/Estratti/a07fe46bfae36a02f66e1e581724591f.pdf). people of the Italian states from 1550 to 1790; not passed on in this repo. (Read: table read from the PDF. File: `papers/Felloni 1998 - Italy - population of the old states.pdf`)
+- Dickson, Ó Gráda, Daultrey, 1982: [Hearth tax, household size and Irish population change 1672-1821](http://hdl.handle.net/10197/369). houses in Ireland by county from 1706 to 1821 (appendix); CC BY-NC-SA 1.0. (Read: the tables read from the page pictures, sums checked. File: `papers/Dickson OGrada Daultrey 1982 - Irish population 1672-1821.pdf`)
+- Rickman, John, 1843: [Estimated population of England by county 1570 to 1750, in the census report of 1841](https://pastplace.org/census/GB1841ABS_1/6). a free replacement for the restricted English table; not used in the map. (Read: table read, sums checked)
+- Peuchet, Jacques, 1805: [Statistique élémentaire de la France, pages 78, 79, 254 and 255](https://archive.org/details/statistiquelmen00peucgoog). people of the Belgian departments around 1802. (Read: the tables read from the page pictures. File: `tables/Page pictures of old counts - Naples Belgium.zip`)
+- Palm, Lennart: [Swedish population by county, in the Digital Atlas Tacitus](https://tacitus.nu/historical-atlas/population/counties.htm). estimates for Sweden by county in 1571, 1620 and 1699; not passed on in this repo. (Read: table read)
+- Rodrigues, Teresa Ferreira (ed.), 2008: [História da População Portuguesa, page 177](https://www.cepese.pt/). hearths of Portugal by province in 1527 and around 1700. (Read: table read from the PDF. File: `papers/Rodrigues 2008 - Historia da Populacao Portuguesa.pdf`)
+- [Wikipedia (Romanian): census of Moldavia 1772 and 1773](https://ro.wikipedia.org/wiki/Recens%C4%83m%C3%A2ntul_Moldovei_din_1772-1773). households of Moldavia by district. (Read: table read by code, sum checked)
+- Kovács, Alajos: [Growth of the people of Hungary since the end of Turkish rule](https://real.mtak.hu/239869/1/Kovacs_Alajos_002_BMEKonyvek_.pdf). people of six areas in the south of Hungary in 1720, after Acsády 1896. (Read: the page read. File: `papers/Kovacs Alajos - people of Hungary since the Turks.pdf`)
+- Wellmann, Imre: [Hungarian population in the 18th century, in Demográfia](https://demografia.hu/). about 4.3 million people in Hungary in 1720, more than Acsády found. (Read: search result only)
+- Mikle, Demeter, 2023: [Regional inequalities in historical Hungary after the Turkish period (1715-1720)](https://real.mtak.hu/159829/1/04_Mikle_Demeter_nzs_REAL.pdf). says how good the tax list of 1720 is; no table by county. (Read: parts read. File: `papers/Mikle Demeter 2023 - Hungary 1715 to 1720.pdf`)
+- Demeter, Gábor, 2024: [Regional development and inequalities in historical Hungary, volume 1: 18th century](https://real.mtak.hu/199502/). this group has the list of 1720 village by village; the book prints no table of people by county. (Read: searched by code)
+- Instituto Nacional de Estadística, 2021: [Vecindarios de 1646](https://www.ine.es/prodyser/pubweb/vecindarios/vecindarios_1646.pdf). households of Castile in 1646; not used, because provinces are missing or incomplete. (Read: summary table read)
 
 ## Data sets from GitHub
 

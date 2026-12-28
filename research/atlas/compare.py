@@ -31,17 +31,17 @@ d=(G.HYDE-G.closest).values; b=d[I].mean(1); print(f'HYDE minus closest: {d.mean
 def part(name,m): q=Q[m]; g=q.groupby('country')[N].mean(); print(f'{name}: {len(q)} counts, {len(g)} countries',g.mean().round(1).to_dict(),'closer than HYDE in',int((q.our_rule<q.HYDE).sum()),'; than closest in',int((q.our_rule<q.closest).sum()))
 part('hidden before 1500',Q.hidden_count<1500); part('hidden 1500 to 1699',(Q.hidden_count>=1500)&(Q.hidden_count<1700)); part('hidden from 1700',Q.hidden_count>=1700)
 # the regional numbers of these countries were worked out by historians
-est={'Austria','Netherlands','Poland','England'}; part('without estimates by researchers',~(Q.country.isin(est)|((Q.country=='Japan')&(Q.hidden_count<1721))))
+est={'Austria','Netherlands','Poland','England'}; part('without estimates by researchers',~(Q.country.isin(est)|((Q.country=='Japan')&(Q.hidden_count<1721))|((Q.country=='Italy')&(Q.hidden_count!=1595))|((Q.country=='Sweden')&(Q.hidden_count<1749))|(Q.country=='Belgium')))
 gp=T.groupby(['country','hidden_count'],sort=False).years_to_closest_count.min().values; part('closest count 150 years away or more',gp>=150); part('closest count less than 150 years away',gp<150)
 
 # every hidden region with its share in the count, in our rule, in the closest other count and in HYDE, for the countries whose numbers may be passed on
 import re
-SET={n:tuple(float(x) for x in s.split(',')) for n,s in re.findall(r'([A-Z]\w+) \(([^)]*)\)',open(B+'log_gpfit.txt').read())}; NOT={'Austria','England','Netherlands','Spain','Italy','Hungary'}; U=[]; many={}
+SET={n:tuple(float(x) for x in s.split(',')) for n,s in re.findall(r'([A-Z]\w+) \(([^)]*)\)',open(B+'log_gpfit.txt').read())}; NOT={'Austria','England','Netherlands','Italy','Hungary','Sweden','Ireland',('Spain',1705)}; U=[]; many={}
 def pred(c,a,tau,e,mode):
     if not c['ys']: return c['mt'] if mode else c['m0']
     t=np.array(c['ys'],float); k=lambda d:a+np.exp(-np.abs(d)/tau); w=np.linalg.solve(k(t[:,None]-t[None])+e*np.eye(len(t)),k(t-c['y'])); return (c['mt'] if mode else c['m0'])+w@(c['lp']-(c['mk'] if mode else c['m0']))
 for c,r in zip(X,rule):
     q=c['W']@np.exp(pred(c,*SET[c['n']])); q/=q.sum(); v=c['v']/c['v'].sum(); h=c['h']/c['h'].sum(); assert abs(50*np.abs(q-v).sum()-r[2])<.06,(r,50*np.abs(q-v).sum())
     ys=np.array(c['ys'],float); cl=c['W']@np.exp(c['lp'][int(np.argmin(np.abs(ys-c['y'])))] if len(ys) else c['mt']); cl/=cl.sum(); n=c['n'].replace('Czechoslovakia','Bohemia'); many[n,c['y']]=many.get((n,c['y']),0)+1
-    if n not in NOT: U+=[(n,c['y'],many[n,c['y']],u,*[round(100*float(x),3) for x in z]) for u,*z in zip(c['units'],v,q,cl,h)]
+    if n not in NOT and (n,c['y']) not in NOT: U+=[(n,c['y'],many[n,c['y']],u,*[round(100*float(x),3) for x in z]) for u,*z in zip(c['units'],v,q,cl,h)]
 U=pd.DataFrame(U,columns='country hidden_count version region counted_percent our_rule_percent closest_count_percent HYDE_percent'.split()); U.to_csv(B+'tests_regions.csv',index=False); print(len(U),'regions,',U.groupby(['country','hidden_count']).ngroups,'hidden counts,',U.country.nunique(),'countries in the open file')

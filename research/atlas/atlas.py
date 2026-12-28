@@ -20,7 +20,7 @@ T=pd.concat(rows).reset_index(drop=True)
 # two more old counts: the Low Countries of 1470 from our map, added up by today's provinces; Slovakia and Transylvania as parts of their country's total
 L=pd.read_csv('/home/claude/hidden-census/research/map_1470/map_1470.csv'); la=[c for c in L.columns if c.lower() in('lat','latitude')]; lo=[c for c in L.columns if c.lower() in('lon','lng','longitude')]; pc=[c for c in L.columns if 'people' in c.lower()][0]
 be=C.iso.isin(['BEL','LUX','NLD']); d,i=cKDTree(C.loc[be,['lat','lon']].values).query(L[[la[0],lo[0]]].values); L=L[d<.08].assign(base=C.base[be].values[i[d<.08]]); v=L.groupby('base')[pc].sum(); v=v[v.index.str[:3]!='NLD']; print('1470 by province of today:',v.round(-2).to_dict())
-co=[(('Belgium',1470,'1470',k,x)) for k,x in v.items()]; pa=[('Belgium','1470',k,k,1.) for k in v.index]
+co,pa=[],[]   # already in the table of counts
 CO=pd.concat([M.CO[M.CO.scheme!='abs'],pd.DataFrame(co,columns='country year scheme unit value'.split())]); PA=pd.concat([M.PA[M.PA.scheme!='abs'],pd.DataFrame(pa,columns='country scheme unit base weight'.split())])
 def addpart(name,g_,y,units,by='part'):
     "units with a known number of people, and the rest of the country = total minus what is known"
@@ -37,6 +37,9 @@ addpart('Czechoslovakia','Czech lands and Slovakia',1495,CP['Czechoslovakia',149
 addpart('Romania','Romania',1800,{**{u:(v*np.exp(-.03),q) for u,(v,q) in CP['Romania',1805].items()},'Transylvania':(1440986*np.exp(.006*13),tr)})   # counts of 1805 and 1787 moved to 1800
 addpart('Balkans','Balkans',1495,CP['Balkans',1495]); addpart('Balkans','Balkans',1805,CP['Balkans',1805]); addpart('Russia','Russia, Ukraine, Belarus, Baltic',1495,CP['Russia',1495]); addpart('Russia','Russia, Ukraine, Belarus, Baltic',1805,CP['Russia',1805])
 for y,v0 in {1283:420/618.1*.0400*16.7e6,1353:230/618.1*.0400*16.7e6}.items(): addpart('Germany','Germany',y,{'Schleswig-Holstein':(v0,[('DEU:Schleswig-Holstein',1.)])})
+import data_new as W2; h_=W2.HU1720; f_=h_['factor']   # the empty south after the Turkish wars
+addpart('Hungary','Hungary',1720,{'Fejér':(h_['Fejer']*f_,[('HUN:Fejér',1.)]),'Tolna':(h_['Tolna']*f_,[('HUN:Tolna',1.)]),'Békés and Csongrád':(h_['Bekes_Csanad_Csongrad']*f_,[('HUN:Békés',1.),('HUN:Csongrád',1.)])})
+addpart('Romania','Romania',1720,{'Banat':(h_['Banat']*f_*.65,[('ROU:Timis',1.),('ROU:Caras-Severin',1.)])}); addpart('Balkans','Balkans',1720,{'Bačka':(h_['Bacs_Bodrog']*f_*.8,[('SRB:Južno-Backi',1.),('SRB:Severno-Backi',1.),('SRB:Zapadno-Backi',1.)]),'Serbian Banat':(h_['Banat']*f_*.35,[('SRB:Južno-Banatski',1.),('SRB:Severno-Banatski',1.),('SRB:Srednje-Banatski',1.)])})
 # Balkans, Russia and others: the places of the old units must lie inside the group
 M.CO,M.PA=CO,PA; NAME={'Scotland':'Scotland','Poland':'Poland','Germany':'Germany','Norway':'Norway','Denmark':'Denmark','Switzerland':'Switzerland','France':'France','Spain':'Spain','Portugal':'Portugal','Austria':'Austria','Netherlands':'Netherlands','England and Wales':'England','Korea':'Korea','Japan':'Japan','China':'China','Italy':'Italy','Sweden':'Sweden','Ireland':'Ireland','Balkans':'Balkans','Russia, Ukraine, Belarus, Baltic':'Russia','Czech lands and Slovakia':'Czechoslovakia','Hungary':'Hungary','Finland':'Finland','Romania':'Romania','Belgium and Luxembourg':'Belgium'}
 x_=T.groupby('group').year.nunique(); print('incomplete',x_[x_<9].to_dict(),T.columns.tolist()); print('groups without a total:',sorted(set(C.group)-set(T.group)),'sizes',C[~C.group.isin(T.group)].iso.value_counts().to_dict(),C[~C.group.isin(T.group)].prov.value_counts().head(5).to_dict()); C=C[C.group.isin(T.group)]

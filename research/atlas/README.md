@@ -13,23 +13,23 @@ A first complete map: 1,282 regions, every century from 1000 to 1800, each numbe
 
 ![Our rule and HYDE on hidden counts](atlas_tests.png)
 
-We hid 40 old counts of 19 countries, one after the other, and worked them out from the other counts. The settings were chosen on the other countries only. Our rule was closer to the hidden count than HYDE in 36 of 40. Averaged over the countries, it puts 10.4 % of the people into the wrong region, HYDE 14.9 %. HYDE is as good as we are for Austria and France, for Korea in 1432 and for Poland in 1662.
+We hid 51 old counts of 22 countries, one after the other, and worked them out from the other counts. The settings were chosen on the other countries only. Our rule was closer to the hidden count than HYDE in 46 of 51. Averaged over the countries, it puts 10.0 % of the people into the wrong region, HYDE 14.9 %. HYDE is as good as we are, or better, for France and Austria in 1700, the Netherlands in 1500, Korea in 1432 and Poland in 1662.
 
 ![Our rule, the closest count copied, and HYDE, by country](test_by_country.png)
 
-**Most of the gain comes from the old counts, not from our rule.** Copying the closest other count of the country, with no rule at all, gives 10.9 %. A straight line between the two nearest counts gives 10.8 %. Our rule helps where the closest count is 150 years away or more: 11.4 % against 13.1 % for the copy (12 counts). Below that they are the same: 9.3 and 9.4 % (27 counts). Drawing the countries again 20,000 times, HYDE is 2.7 to 6.5 points worse than our rule in 95 % of the draws, and the copied count 0.1 to 1.0 points.
+**Most of the gain comes from the old counts, not from our rule.** Copying the closest other count of the country, with no rule at all, gives 10.2 %. A straight line between the two nearest counts gives 10.0 %, the same as our rule. Drawing the countries again 20,000 times, HYDE is 3.3 to 6.7 points worse than our rule in 95 % of the draws. For the copied count the range is 0.2 points better to 0.5 points worse, so **we cannot show that our rule beats a plain copy**. With 40 hidden counts it still looked a little better (0.1 to 1.0 points). It may help where the closest count is 150 years away or more: 10.2 % against 11.0 % for the copy (14 counts). Below that they are the same: 9.2 and 9.3 % (36 counts).
 
 **This was not a blind test.** The settings were chosen on other countries, but we shaped the rule while looking at these counts.
 
-You can work out the errors of 27 of the 40 counts yourself: `python research/atlas/recompute.py` needs only pandas and [atlas_test_regions.csv](atlas_test_regions.csv).
+You can work out the errors of 32 of the 51 counts yourself: `python research/atlas/recompute.py` needs only pandas and [atlas_test_regions.csv](atlas_test_regions.csv).
 
 HYDE and our map disagree on where 20 to 32 % of all people lived, depending on the century.
 
 ## How it works
 
 1. **Country totals.** Published estimates (McEvedy and Jones, Maddison, HYDE). Where there are counts, the counts.
-2. **Regions.** About 4,250 old numbers from 24 countries, and 21 series of single German territories. Every region has a long-run place in its country. A war or an epidemic moves it away, and it comes back slowly, over about 400 years. On the hidden counts of the first round this rule was a little better than a straight line between two counts (10.7 % against 11.4 % in the wrong region). How long the memory is, the counts do not say clearly: 400 and 800 years do equally well. HYDE's pattern is the background where nothing is known.
-3. **Ranges.** The misses on the hidden counts set the width. For a typical region the range goes from half to double. With the countries left out, ranges of 80 % held the hidden number in 82 % of the cases (China 68 %). China needs its own, wider ranges, because its regions rose and fell much more.
+2. **Regions.** About 5,000 old numbers from 25 countries, and 21 series of single German territories. Every region has a long-run place in its country. A war or an epidemic moves it away, and it comes back slowly, over about 400 years. On the hidden counts of the first round this rule was a little better than a straight line between two counts (10.7 % against 11.4 % in the wrong region). How long the memory is, the counts do not say clearly: 400 and 800 years do equally well. HYDE's pattern is the background where nothing is known.
+3. **Ranges.** The misses on the hidden counts set the width. For a typical region the range goes from half to double. With the countries left out, ranges of 80 % held the hidden number in 81 % of the cases when every country counts the same (China 60 %, Russia 58 %), and in 70 % of all 2,442 hidden regions. So **the ranges are too narrow for China, Russia, Hungary and Poland**. China already has its own, wider ranges, because its regions rose and fell much more.
 4. **Inside a region** people are spread mostly evenly. In England this was better than HYDE's pattern.
 
 ## Germany
@@ -86,6 +86,31 @@ The tables of Hassel, Becher and Moldavia add up to their printed totals exactly
 - **The total was too low.** Russia and its neighbours had about 41 million people in 1800, not 34 million. The counts add up to 38.6 million around 1795. HYDE has 33 million. The total of 1700 went up from 16.6 to 19.1 million for the same reason.
 - **Hidden counts:** with the list of governorates hidden, our map puts 14 % of the people into the wrong governorate or district, HYDE 27 %. For Wallachia and Moldavia the numbers are 13.0 and 13.7 %. There we knew nothing before, so both are HYDE's pattern.
 
+## Spain, Italy, Ireland, Sweden, Portugal, Belgium and Moldavia
+
+These had gaps of 100 to 250 years. The counts below fill some of them.
+
+| Lands | Count | Source |
+|---|---|---|
+| Spain | 1591 to 1594 by province, taxed households (Castile); 1609 Aragon and Valencia; 1787 by province | González 1829, pages 387 to 389 |
+| Aragon | 1495 by district, hearths | Spanish Wikipedia, Fogaje de 1495 |
+| Kingdom of Naples | about 1595 by province, hearths | Mazzella 1601, page 324 |
+| Italy by state | 1550 to 1750, estimates | Felloni, after Beloch (numbers not in this repo) |
+| Ireland | houses by county, 1706, 1725, 1753 and 1791 | Dickson, Ó Gráda and Daultrey 1982 |
+| Sweden by county | 1571, 1620 and 1699, estimates | Palm (numbers not in this repo) |
+| Portugal | 1527 and about 1700 by province, hearths | História da População Portuguesa 2008, page 177 |
+| Belgium and Luxembourg | about 1802 by department, and our own map of 1470 | Peuchet 1805; [map of 1470](../map_1470/README.md) |
+| Moldavia | 1772 and 1773 by district, households | Romanian Wikipedia |
+| The south of old Hungary (four counties, the Banat, the Bačka) | 1720 | Acsády 1896, quoted by Kovács; raised to 4.3 million people in all, after Wellmann |
+
+The table of Castile adds up to its printed total exactly. The one of Spain in 1787 is 100 people off, Naples 110 hearths, Moldavia 196 households. The Irish houses add up to the published totals.
+
+- **The new counts as a test.** We hid them too. In the wrong region, our rule against HYDE: Spain 1594 7.5 against 20.7 %, Ireland 1753 3.9 against 15.9 %, Sweden 1699 4.9 against 13.3 %, Portugal 1700 8.9 against 13.7 %, Naples 1595 10.7 against 13.2 %, Belgium 1470 10.2 against 12.5 %, Moldavia 1772 12.2 against 13.0 %.
+- **They also help older years.** With the count of 1594, the miss for Spain in 1510 falls from 20 to 11 % (HYDE 23 %).
+- **The empty south of Hungary now shows.** After the Turkish wars Fejér, Tolna, Békés and Csongrád had about 90,000 people around 1700. The old version of the map said 263,000. The Romanian Banat goes down from 214,000 to 48,000.
+- **Parma and Piacenza** had about 440,000 people around 1700. HYDE has 166,000.
+- **Looked at and not used:** the household lists of Castile in 1646 (published by the Spanish statistics office): Guadalajara is missing and other provinces are only partly there. England by county from 1570 to 1801 after Rickman ([data/england_1570_1801_rickman.csv](../../data/england_1570_1801_rickman.csv)): close to our English counts for 1600 and 1750, but with far too many people in Middlesex in 1700.
+
 ## What we found on the way
 
 - **China in 1200.** The belt between the Jin and the Song, along the Huai and the Han, was almost empty. The counts of 1207 and 1223 show it, HYDE does not.
@@ -97,18 +122,17 @@ The tables of Hassel, Becher and Moldavia add up to their printed totals exactly
 ## What is weak
 
 - **Before 1100 most of the map is a guess.** 87 % of the people in 1000 live in regions whose first count is later, and 7 % in regions without any old count.
-- **Between 1495 and 1800 Hungary has no count.** The Turkish time is missing: the empty years around 1700 in the Banat and the Batschka do not show. A tax list of 1720 exists (Acsády 1896), but we have not found it online.
+- **Between 1495 and 1800 Hungary has numbers only for its south, in 1720.** The full table by county (Acsády 1896) is not openly online. A group in Budapest has the list of 1720 village by village ([Demeter 2024](https://real.mtak.hu/199502/)), but we found no table to download and no terms of use. So the Turkish time does not show in the middle of the country.
 - **Finland has nothing by region before 1754.** The parish births of 1648 to 1850 behind the study of Voutilainen and others (2020) are public, but their 197 units carry only numbers, no names, and we found no key. So the famine of 1696 and 1697 and the Russian occupation after 1713 do not show by region.
-- **Wales has no count by county before 1801.** Owen (1959) worked out 1550 and 1670, but the site of the journal keeps programs out.
-- **Western Ukraine, Galicia, the Baltic lands and Moldova have nothing before 1795,** and Wallachia and Moldavia nothing before 1838. Earlier centuries only carry that pattern back. The wars and raids of the 17th century do not show.
+- **Wales has no count by county before 1801.** Owen (1959) worked out 1550 and 1670. We found only his totals, because the site of the journal keeps programs out.
+- **Western Ukraine, Galicia, the Baltic lands and Moldova have nothing before 1795,** Moldavia nothing before 1772, and Wallachia nothing before 1838. Earlier centuries only carry that pattern back. The wars and raids of the 17th century do not show.
 - **The lists of Moldavia and Wallachia count families for the tax,** 40 years after 1800. The author himself doubts them. We use only how they divide the country.
 - **Only late counts** for Denmark (1787, with the change since 1769 in the country) and Switzerland (1798). They fix the late centuries and say little about the early ones.
-- **Still without any old count:** Slovenia, the Croatian coast, the Dobruja, and four regions of today's Poland, among them Upper Silesia and West Pomerania. There the pattern is HYDE's, with wide ranges (typically 3 times up or down).
+- **Still without any old count:** Slovenia, the Croatian coast, the Dobruja, and four regions of today's Poland, among them Upper Silesia and West Pomerania. There the pattern is HYDE's, with wide ranges (typically 2.4 times up or down).
 - **The total of the Czech lands and Slovakia in 1700** (3.6 million) is our own estimate from the salt census. McEvedy and Jones have 4.5 million.
 - **Germany before 1816** rests on single territories, not on a count of the whole country. See below.
 - Old regions were placed on today's provinces by hand, with rough shares where borders cut through.
-- The numbers for Austria, Poland, the Netherlands before 1795, and Japan before 1721 are estimates by researchers, not counts. HYDE may use some of the same ones.
-- The Portuguese shares of 1527 come from rounded student notes and need a better source.
+- The numbers for Austria, Poland, the Netherlands before 1795, Japan before 1721, Sweden before 1749, and the Italian states before 1770 are estimates by researchers, not counts. HYDE may use some of the same ones. Without them our rule misses 10.3 % and HYDE 15.7 % (30 counts, 15 countries).
 - The north of China has no usable count in 1290. Its level is taken between 1207 and 1393.
 
 ## Files
@@ -117,10 +141,11 @@ The tables of Hassel, Becher and Moldavia add up to their printed totals exactly
 |---|---|
 | `atlas_countries.csv` | people by country and century with range, beside HYDE |
 | `atlas_regions_free.csv` | the same by region, for the countries whose sources may be shared. England, the Netherlands, Italy, Spain, Sweden and Denmark are left out because of the rights |
+| `atlas_regions_ireland_noncommercial.csv` | the same for Ireland. **Not for commercial use** (CC BY-NC-SA), because of the houses by county |
 | `atlas_tests.csv` | the hidden counts, with the share of people in the wrong region |
 | `atlas_tests_compare.csv`, `compare.py` | the same with the simpler rules, and the uncertainty of the averages |
-| `atlas_test_regions.csv`, `recompute.py` | every hidden region with its share in the count, in our rule, in the closest count and in HYDE (1,890 rows, 13 countries), and a script that works out the errors again. The hidden counts of England, the Netherlands, Italy, Spain, Austria and Hungary are left out, because their sources do not allow it or say nothing about it. The table for Japan is CC BY-SA 4.0 |
-| `data_west.py`, `data_east.py`, `data_more.py`, `data_gov.py`, `scotland.txt`, `kuni.txt`, `hungary1805.txt` | the old counts and where their regions lie today |
+| `atlas_test_regions.csv`, `recompute.py` | every hidden region with its share in the count, in our rule, in the closest count and in HYDE (1,960 rows, 15 countries), and a script that works out the errors again. The hidden counts of England, the Netherlands, Italy, Ireland, Sweden, Austria and Hungary, and Spain in 1705, are left out, because their sources do not allow it or say nothing about it. The table for Japan is CC BY-SA 4.0 |
+| `data_west.py`, `data_east.py`, `data_more.py`, `data_gov.py`, `data_new.py`, `scotland.txt`, `kuni.txt`, `hungary1805.txt` | the old counts and where their regions lie today |
 | `build.py`, `china_add.py` | put all counts into one form |
 | `central.py`, `central_towns.py` | Hungary and the Czech lands: the counts, and the towns that place the old counties. The table of 1495 is not in the repo, because the article is under copyright |
 | `germany.py`, `germany_territories.csv`, `germany_test.py` | the 21 German series, how they become regions, and the comparison with HYDE |
