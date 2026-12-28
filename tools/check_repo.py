@@ -8,7 +8,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent   # test of automatic merging, never merge this line
 MAY_BE_PASSED_ON = re.compile(r"public domain|CC BY(-SA)?\b(?!-N)|Licence Ouverte|free reuse|a few numbers quoted", re.I)
 NOT_ALLOWED = re.compile(r"NC\b|ND\b|none stated|unclear|personal use|all rights", re.I)
 KINDS = {".py", ".csv", ".md", ".png", ".txt", ".json", ".c", ".toml", ".sh", ".ini", ".gz", ".yml", ".cff", ""}   # no PDFs, spreadsheets, archives, borders or pickles
