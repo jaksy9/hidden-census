@@ -1,12 +1,14 @@
 """Fetches the files behind the full map that may not be passed on, and puts each where the scripts look for it (where.py).
 
-    python research/atlas/get_private_files.py NAME      # NAME of the private data set on Hugging Face
+    python research/atlas/get_private_files.py NAME [COMMIT]      # NAME of the private data set on Hugging Face; without COMMIT the newest
+
+All files are of the same commit of the data set. It is written to commit.txt in the work folder, and all.sh prints it beside the result.
 
 The results of the last run of the map go to before/, apart from the inputs, so that same_as_before.py can compare and no script of the map can read them by mistake.
 Two old results go to first_night/out/, because scripts in research/experiments start from them: tune_england.json and england_total.csv."""
 import shutil, sys, zipfile
 from pathlib import Path
-from huggingface_hub import hf_hub_download
+from huggingface_hub import HfApi, hf_hub_download
 from where import WORK
 
 P = 'for the Project/'
@@ -28,8 +30,10 @@ ZIPS = {   # archive: {file or folder inside: place in the work folder}
 FILES = {f'maps/HYDE 3.2.1/popc_{y}.npz': f'data/hyde32/popc_{y}.npz' for y in (1100, 1200, 1500, 1720, 1750, 1780)}
 
 
-def main(name):
-    get = lambda f: hf_hub_download(name, f, repo_type='dataset')
+def main(name, commit=None):
+    commit = HfApi().dataset_info(name, revision=commit).sha   # before the first download, because other work may save there at the same time
+    Path(WORK, 'commit.txt').unlink(missing_ok=True)
+    get = lambda f: hf_hub_download(name, f, repo_type='dataset', revision=commit)
     def put(source, place):
         t = Path(WORK, place); t.parent.mkdir(parents=True, exist_ok=True)
         with open(t, 'wb') as o: shutil.copyfileobj(source, o)
@@ -45,9 +49,10 @@ def main(name):
                 n += len(hit)
     for f, place in FILES.items():
         with open(get(f), 'rb') as s: put(s, place)
-    print(n+len(FILES), 'files in', WORK)
+    Path(WORK, 'commit.txt').write_text(commit+'\n')
+    print(n+len(FILES), 'files in', WORK, 'from commit', commit)
 
 
 if __name__ == '__main__':
-    if len(sys.argv) != 2: raise SystemExit(__doc__)
-    main(sys.argv[1])
+    if len(sys.argv) not in (2, 3): raise SystemExit(__doc__)
+    main(*sys.argv[1:])

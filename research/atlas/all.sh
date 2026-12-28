@@ -15,4 +15,6 @@ done
 # a few lines of the logs to look at; that one of them is missing is no error
 grep -E "not found|merged" "$out/log_build.txt" || true; grep -E "rule chosen|^HYDE" "$out/log_gpfit.txt" || true; grep -E "hold|widen|own" "$out/log_ranges.txt" || true
 sed -n '/^year  /,/regions/p' "$out/log_atlas.txt"
+echo "code: $(git -C "$here" describe --always --dirty --abbrev=40 --exclude="*")"
+echo "private data set: $(cat "$(python3 -c 'import where; print(where.WORK)')commit.txt")"
 python3 "$here/same_as_before.py"
