@@ -10,6 +10,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 
 REPO, OWNER = "jaksy9/hidden-census", "jaksy9"
 LOW_RISK = re.compile(r"MERGE \(low risk\), round [1-3], commit ([0-9a-f]{7,40})")
@@ -22,6 +23,8 @@ def may_merge_itself(name: str) -> bool:
 def missing(pr: dict, files: list, checks: list, comments: list) -> list[str]:
     """The conditions that are not met. Only a pull request without any is merged."""
     out = []
+    if pr["state"] != "open":
+        out.append("it is closed")
     if pr["draft"]:
         out.append("it is a draft")
     if pr["base"]["ref"] != "main":
@@ -79,14 +82,19 @@ def pages(path: str, key: str = "") -> list:
         n += 1
 
 
+def look(n: int) -> tuple[str, list[str]]:
+    """The newest commit of a pull request and the conditions that it does not meet."""
+    pr = api(f"pulls/{n}")
+    head = pr["head"]["sha"]
+    return head, missing(pr, pages(f"pulls/{n}/files"), pages(f"commits/{head}/check-runs", "check_runs"),
+                         pages(f"issues/{n}/comments") + pages(f"pulls/{n}/reviews") + pages(f"pulls/{n}/comments"))
+
+
 def main() -> bool:
     """Looks at every open pull request. False if GitHub refused a merge although all conditions are met."""
     on_github, fine = os.environ.get("GITHUB_ACTIONS") == "true", True
     for n in [p["number"] for p in pages("pulls?state=open")]:
-        pr = api(f"pulls/{n}")
-        head = pr["head"]["sha"]
-        why = missing(pr, pages(f"pulls/{n}/files"), pages(f"commits/{head}/check-runs", "check_runs"),
-                      pages(f"issues/{n}/comments") + pages(f"pulls/{n}/reviews") + pages(f"pulls/{n}/comments"))
+        head, why = look(n)
         if why:
             print(f"#{n} stays open: {'; '.join(why)}")
         elif not on_github:
@@ -96,8 +104,15 @@ def main() -> bool:
                 api(f"pulls/{n}/merge", "-X", "PUT", "-f", "merge_method=squash", "-f", f"sha={head}")
                 print(f"#{n} merged at {head}")
             except subprocess.CalledProcessError:
-                print(f"#{n} meets all conditions, but GitHub refused the merge. The reason stands above.")
-                fine = False
+                # "Ready for review" starts the check again. In the first seconds GitHub already refuses the merge, but the
+                # old check still looks green. That is no fault: the end of the check starts the next run.
+                time.sleep(10)
+                why = look(n)[1]
+                if why:
+                    print(f"#{n} stays open, GitHub refused the merge: {'; '.join(why)}")
+                else:
+                    print(f"#{n} meets all conditions, but GitHub refused the merge. The reason stands above.")
+                    fine = False
     return fine
 
 

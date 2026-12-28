@@ -31,10 +31,6 @@ From 8 January 2027: look in Harvard Dataverse for counts by prefecture between 
 ### 5. Trust (needs jaksy9)
 A fixed version with a permanent link, the write-up as a preprint, a historian who reads the method. Before that: somebody tries the one-click file in Claude Desktop with real questions, nobody has done it yet.
 
-### 6. Low risk merges itself
-GitHub merges a pull request of low risk without jaksy9 if it only changes `docs/` or this file. The conditions are in [REVIEW.md](REVIEW.md).
-**Done when:** after the merge, one real pull request that meets all conditions was merged by GitHub as one commit, and one with a changed code file and the same verdict stayed open.
-
 ### Later
 More of the world. Farmland last.
 
@@ -47,6 +43,7 @@ Not decided. Add one line each.
 - Three names of Chinese regions are misspelt in `research/atlas/atlas_regions_free.csv` (Chengdufu, Lan Zhoufu, Suntian Fu). `open_map/regions.csv` has them right.
 
 ## Done
+- 28 December 2026: GitHub merges pull requests of low risk by itself (task 6). [#10](https://github.com/jaksy9/hidden-census/pull/10) was merged, [#9](https://github.com/jaksy9/hidden-census/pull/9) with a changed code file stayed open. [The conditions](REVIEW.md#low-risk-merges-itself)
 - 28 December 2026: older counts for Italy (1505 to 1788) and Austria (1754, 1786), version 2026.12.28.2. [What was read and how it did](open_map/README.md#older-counts-for-italy-and-austria)
 - 28 December 2026: the full map can be rebuilt in a fresh cloud session, less than 0.001 % different (task 2). [How](research/atlas/README.md#work-it-out-again)
 - 28 December 2026: the workplace in the cloud was checked (task 1). [What works](docs/workplace.md)

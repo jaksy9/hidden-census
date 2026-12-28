@@ -1,15 +1,13 @@
 # Merges pull requests of low risk. The conditions stand in REVIEW.md and tools/auto_merge.py.
-# All three events use this file as it stands on main. The only code that is fetched and run is that of main:
+# Both events use this file as it stands on main. The only code that is fetched and run is that of main:
 # never check out a pull request here, because this job may write to main.
 name: auto-merge
 on:
   issue_comment:            # a verdict was written
     types: [created, edited]
-  workflow_run:             # the check is through
+  workflow_run:             # the check is through. It also runs when a draft is marked as ready
     workflows: [check]
     types: [completed]
-  pull_request_target:      # a draft was marked as ready
-    types: [ready_for_review]
 permissions:
   contents: write
   pull-requests: read

@@ -15,7 +15,7 @@ ME, OTHER = {"login": "jaksy9"}, {"login": "somebody"}
 CLAUDE = {"slug": "claude"}
 VERDICT = {"user": ME, "performed_via_github_app": CLAUDE, "created_at": "2026-12-28T12:00:00Z", "body": "`MERGE (low risk)`, round 1, commit 5848087\n\nNo Important finding."}
 GOOD = {
-    "pr": {"draft": False, "base": {"ref": "main"}, "head": {"sha": SHA, "repo": {"full_name": "jaksy9/hidden-census"}},
+    "pr": {"state": "open", "draft": False, "base": {"ref": "main"}, "head": {"sha": SHA, "repo": {"full_name": "jaksy9/hidden-census"}},
            "user": ME, "mergeable": True, "changed_files": 2},
     "files": [{"filename": "docs/log.md", "status": "modified"}, {"filename": "ROADMAP.md", "status": "modified"}],
     "checks": [{"name": "check", "app": {"slug": "github-actions"}, "conclusion": "success"}],
@@ -46,6 +46,7 @@ def test_comments_of_others_do_not_count():
 
 
 @pytest.mark.parametrize("change, reason", [
+    ({"state": "closed"}, "closed"),
     ({"draft": True}, "draft"),
     ({"base": {"ref": "other"}}, "into main"),
     ({"head": {"sha": SHA, "repo": {"full_name": "somebody/hidden-census"}}}, "not in this repository"),
@@ -111,7 +112,7 @@ def test_verdict_missing(comments):
     assert len(why) == 1 and "newest comment" in why[0]
 
 
-def run(monkeypatch, on_github="true", refused=False, **other):
+def run(monkeypatch, on_github="true", refused=None, **other):
     """Lets the program run with invented answers of GitHub. Returns its result and the merges it asked for.
     Number 6 is always a pull request that has to stay open, 7 meets all conditions unless the test changes that."""
     lists = {"pulls": [{"number": 6}, {"number": 7}], f"commits/{SHA}/check-runs": GOOD["checks"],
@@ -123,6 +124,7 @@ def run(monkeypatch, on_github="true", refused=False, **other):
         if more:
             merges.append((path, *more))
             if refused:
+                lists.update(refused)          # what GitHub shows a few seconds later
                 raise subprocess.CalledProcessError(1, "gh")
             return {"merged": True}
         if path in ("pulls/6", "pulls/7"):
@@ -132,6 +134,7 @@ def run(monkeypatch, on_github="true", refused=False, **other):
         return {"check_runs": part} if "check-runs" in path else part
 
     monkeypatch.setattr(auto_merge, "api", api)
+    monkeypatch.setattr(auto_merge.time, "sleep", lambda seconds: None)
     monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
     if on_github is not None:
         monkeypatch.setenv("GITHUB_ACTIONS", on_github)
@@ -144,8 +147,14 @@ MERGE_CALL = ("pulls/7/merge", "-X", "PUT", "-f", "merge_method=squash", "-f", f
 def test_merges_once_and_only_the_checked_commit(monkeypatch, capsys):
     assert run(monkeypatch) == (True, [MERGE_CALL])
     assert re.fullmatch(r"#6 stays open: .+\n#7 merged at \w+\n", capsys.readouterr().out)
-    assert run(monkeypatch, refused=True) == (False, [MERGE_CALL])
-    assert "GitHub refused" in capsys.readouterr().out
+
+
+def test_a_refused_merge_is_a_fault_only_if_all_conditions_are_still_met(monkeypatch, capsys):
+    assert run(monkeypatch, refused={"pulls": []}) == (False, [MERGE_CALL])
+    assert "#7 meets all conditions, but GitHub refused" in capsys.readouterr().out
+    running = GOOD["checks"] + [{"name": "check", "app": {"slug": "github-actions"}, "conclusion": None}]
+    assert run(monkeypatch, refused={f"commits/{SHA}/check-runs": running}) == (True, [MERGE_CALL])
+    assert "#7 stays open, GitHub refused the merge: the check is not green" in capsys.readouterr().out
 
 
 @pytest.mark.parametrize("value", [None, "", "false"])
@@ -203,8 +212,6 @@ on:
   workflow_run:
     workflows: [check]
     types: [completed]
-  pull_request_target:
-    types: [ready_for_review]
 permissions:
   contents: write
   pull-requests: read
@@ -223,3 +230,11 @@ jobs:
       - run: python3 tools/auto_merge.py
         env:
           GH_TOKEN: ${{ github.token }}""".splitlines()
+
+
+def test_ready_starts_the_check_and_the_check_starts_the_merge():
+    """GitHub blocks pull_request_target in public repositories, so "ready for review" has to go through the check."""
+    check = (ROOT / ".github" / "workflows" / "check.yml").read_text(encoding="utf-8")
+    assert check.startswith("name: check\n") and re.search(r"  pull_request:\n    types: \[.*\bready_for_review\b.*\]", check)
+    for file in (ROOT / ".github" / "workflows").glob("*.yml"):
+        assert "pull_request_target" not in file.read_text(encoding="utf-8")
