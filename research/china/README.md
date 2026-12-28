@@ -87,8 +87,8 @@ So we can draw China around 1393: every province as counted in 1393, inside it t
 
 **Limits:**
 - Soldiers' families are not in the counts of 1393. That makes the north and the borders too low.
-- **Every county is placed by the handbook of 1820**, which tells the history of each of its counties: 1,229 by their name and 172 by hand (7 % of the li), with volume, page and the words of the book in [ming_counties_1820.csv](ming_counties_1820.csv). Only for 霍丘縣 does the book say nothing about the Ming. Before the repair 147 were placed by a guess, beside the next county in the book, and 57 stood in a wrong prefecture.
-- **Where the books do not settle it**, [china_doubt.csv](china_doubt.csv) says why, and the range is wider: a county or state without a number that can be read (靈璧縣, 上思州, 懷安縣, 羅定州, 龍州 in Sichuan), 海門縣, whose land the sea took before the rest was joined to 通州 in 1672 (its li stay with Haimen Ting, and both prefectures are marked), and five prefectures that were mostly native or garrison land without li. For those five we use no li at all.
+- **Every county is placed by the handbook of 1820**, which tells the history of each of its counties: 1,227 by their name and 174 by hand (7 % of the li), with volume, page and the words of the book in [ming_counties_1820.csv](ming_counties_1820.csv). Only for 霍丘縣 does the book say nothing about the Ming. Before the repair 147 were placed by a guess, beside the next county in the book, and 57 stood in a wrong prefecture.
+- **Where the books do not settle it**, [china_doubt.csv](china_doubt.csv) says why, and the range is wider: a county or state without a number that can be read (靈璧縣, 上思州, 懷安縣, 羅定州, 龍州 in Sichuan, 田州), 海門縣, whose land the sea took before the rest was joined to 通州 in 1672 (its li stay with Haimen Ting, and both prefectures are marked), and the prefectures with native or garrison land, which the book lists without li. If that was half or more of the counties of 1820 (seven prefectures), we use no li at all. If it was less (nine), we keep the li and make the range wider, as if the missing counties had been as large as the others; for 茂州 the book of 1820 gives the households. Every county and native office of 1820 without li was looked up for this.
 - About 85 counties were founded after 1461, some of them for the second time (太倉州 in 1497, 青浦縣 in 1573). The book does not say if the number of the old county was cut then. If not, a part of the li counts twice there.
 - Corrected on 26 December: about 10 prefectures had the wrong counties, because places share a name (Datong and Yongping were missing). It moved 0.8 % of the households. No result changed.
 - Between 1500 and 1800 nothing could be checked. From the tests we expect about a quarter of the people in the wrong place there, a fifth with the right totals for every province.
@@ -100,14 +100,14 @@ Every prefecture has a number of people and an 80 % range: [1102](china_map_1102
 | | Prefectures | People, millions | HYDE, millions | HYDE: people in the wrong prefecture | HYDE outside our range |
 |---|---:|---:|---:|---:|---:|
 | around 1102, Song empire | 319 | 95 (82 to 110) | 66 | 30 % | 237 prefectures |
-| around 1393, Ming empire | 255 | 72 (63 to 84) | 60 | 40 % | 161 prefectures |
+| around 1393, Ming empire | 255 | 72 (63 to 84) | 60 | 40 % | 158 prefectures |
 | around 1820, 18 provinces | 269 | 353 (328 to 392) | 309 | 22 % | 135 prefectures |
 
 **How the numbers are made**
 - **1102:** households times 5.4 people. The totals that historians give (Wu Songdi, in [Broadberry and Guan 2026](https://doi.org/10.1016/j.eeh.2026.101753)) come to 5.45 people for each counted household, the handbook of 1820 to 5.5, and Song relief lists to 5.3 to 5.5 ([Deng 2013](https://www.lse.ac.uk/asset-library/information/wp178.pdf)).
 - **1393:** the total of every province is from Broadberry and Guan, after Cao Shuji, for about 1400. Inside a province the li of 1461 decide.
 - **1820:** the total of every province is from Broadberry and Guan, between their 1770 and 1850. Inside a province the handbook decides.
-- **No count (26, 53 and 8 prefectures, 1 to 4 % of the people):** filled in from the neighbours and, for 1102 and 1393, from 1820. In a test with hidden prefectures the typical miss was a factor of 1.3 to 1.5, and 80 to 85 % fell into the 80 % range.
+- **No count (26, 55 and 8 prefectures, 1 to 4 % of the people):** filled in from the neighbours and, for 1102 and 1393, from 1820. In a test with hidden prefectures the typical miss was a factor of 1.3 to 1.5, and 80 to 85 % fell into the 80 % range.
 - **HYDE:** version 3.2.1 for 1100 and 1820, 3.5 for 1400. It was not used for our numbers.
 
 **How the ranges are made.** 4,000 versions of every map, each with three kinds of error:
