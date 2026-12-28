@@ -11,6 +11,7 @@ One or two lines each. Newest first. Numbers and details are behind the links.
 - **26 Dec 2026: soil and towns as clues for villages without a count**, Low Countries around 1470. No gain. [Map of 1470](../research/map_1470/README.md)
 
 ## Learned
+- **28 Dec 2026: GitHub blocks the trigger `pull_request_target` in public repositories** [since 2 December 2026](https://blog.github.com/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2/). Such a run ends at once as "startup_failure" and says no reason. `actionlint` does not notice it.
 - **28 Dec 2026: the full map can be rebuilt from this repository and the private data set,** with the same 11,538 numbers. Three things were missing in the pack of files: six years of HYDE 3.2 and six web pages on Austria (both lay elsewhere in the data set), and three pages of Wikipedia (saved there now, from the public dump of 1 December 2026). One score table of the first night, `nn_scores.csv`, cannot be repeated: nobody wrote down how many invented worlds the network learned from. [How](../research/atlas/README.md#work-it-out-again)
 - **28 Dec 2026: every tool that we tried works in the cloud, except Consensus** (free searches used up; OpenAlex works). Work on the PC was not tried. [Table](workplace.md)
 - **Old counts bring almost all of the gain, our rule little.** Copying the closest count gives 10.3 % in the wrong region, our rule 9.7 %, HYDE 14.4 %. So a new source is worth more than a better formula.
