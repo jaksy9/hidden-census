@@ -35,7 +35,7 @@ M.loc[found,'p11'],M.loc[found,'s20']=at('p11'),at('p20'); M.loc[M.s20!=M.p20,'p
 P={'北直隸':(1,5),'南直隸':(6,18),'山西':(19,21),'山東':(22,25),'河南':(26,31),'陝西':(32,37),'浙江':(38,48),'江西':(49,58),'湖廣':(59,66),'四川':(67,73),'福建':(74,78),'廣東':(79,82),'廣西':(83,85),'雲南':(86,87),'貴州':(88,88)}
 M['prov']=M.chapter.map({c:p for p,(a,b) in P.items() for c in range(a,b+1)}); li=M.groupby('prov').li.sum()
 # --- 1393: real counts, southern capital region by prefecture, the rest by province
-Lf=M.groupby('ming_prefecture').li.sum(); m93=C[(C.book=='明史 地理志')&(C.year==1393)].set_index('unit').households; s=S.set_index('unit')
+Lf=M[M.chapter<=18].groupby('ming_prefecture').li.sum(); m93=C[(C.book=='明史 地理志')&(C.year==1393)].set_index('unit').households; s=S.set_index('unit')
 U={'應天府':'集慶路','鳳陽府':'安豐路','蘇州府':'平江路','常州府':'常州路 江陰州','鎮江府':'鎮江路','揚州府':'揚州路','淮安府':'淮安路','廬州府':'廬州路','安慶府':'安慶路','太平府':'太平路','寧國府':'寧國路','池州府':'池州路','徽州府':'徽州路','廣德州':'廣德路'}
 A=pd.DataFrame([dict(unit=u,count=m93[u],c1290=s['count'][w],c1820=s.c1820[w],h1400=s.h1400[w],land=s.land[w],li=Lf[u]) for u,w in U.items()]); m=G['p20']==int(R20[R20.PrefNAM=='Songjiang Fu'].PrefID.iloc[0]); A.loc[len(A)]=['松江府',m93['松江府'],163931,G['c1820'][m].sum(),G['h1400'][m].sum(),km[m].sum(),Lf['松江府']]
 w=103/530; score('1393, southern capital region',A['count'],{'bridge':bridge(A.c1290,A.c1820,w),'first count, nothing changes':A.c1290,'only 1820':A.c1820,'HYDE':A.h1400,'spread evenly':A.land,'county values of 1461':A.li})

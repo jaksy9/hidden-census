@@ -29,7 +29,9 @@ def entries():
         name = norm(re.sub('32隸', '直隸', name.replace('㕔', '廳'))); keep = [(k, c) for k, c in enumerate(body) if c not in ' \n\u3000\r\t']; text = ''.join(c for _, c in keep).replace('><', '\0\0')
         seen = []
         for m in re.finditer(r'(?:^|>|\0\0|[^<>\0])*?([^<>\0，]{1,9}?[縣州廳㕔司])<((?:在|附郭|附府|倚郭|府治)[^>]*)', text):
-            n = norm(re.sub(r'^.*(?:總督|隸焉|雁門郡治善無縣|屬西寧府|[縣州廳司][一二三四五六七八九十]+)(?=.{2,})', '', m[1])).replace('㕔', '廳'); n = LOST.get((name, n), n); v, q = page(a+keep[m.start(1)][0]); seen.append(n)
+            n = re.sub(r'^.*(?:總督|隸焉|雁門郡治|屬西寧府|[縣州廳司][一二三四五六七八九十]+)(?=.{2,})', '', norm(m[1]).replace('㕔', '廳').replace('廰', '廳')); n = LOST.get((name, n), n)
+            if n == '善無縣': continue   # the seat of a commandery of the Han, named in the history of 代州
+            v, q = page(a+keep[m.start(1)][0]); seen.append(n)
             out.append((v, q, p[0][1], name, n, m[2].replace('\0\0', '')))
         if not name.endswith('府'): out.append((vol, pg, p[0][1], name, re.sub('州直隸州$', '州', name).replace('直隸', ''), text))   # a prefecture of the lower kind is a county too
     d = pd.DataFrame(out, columns='volume page province prefecture county text'.split())
