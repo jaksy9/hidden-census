@@ -35,6 +35,7 @@ packages = ["hidden_census"]
 "open_map/china_shares.csv" = "hidden_census/open_map/china_shares.csv"
 "open_map/countries.csv" = "hidden_census/open_map/countries.csv"
 "open_map/counts.csv" = "hidden_census/open_map/counts.csv"
+"open_map/disasters.csv" = "hidden_census/open_map/disasters.csv"
 "open_map/datapackage.json" = "hidden_census/open_map/datapackage.json"
 "open_map/estimates.csv" = "hidden_census/open_map/estimates.csv"
 "open_map/hyde.csv" = "hidden_census/open_map/hyde.csv"

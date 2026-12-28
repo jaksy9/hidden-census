@@ -25,7 +25,7 @@ def test_tools_have_descriptions_and_only_read():
         async with Client(mcp_server.server) as c:
             return (await c.list_tools()).tools
     tools = asyncio.run(go())
-    assert {t.name for t in tools} == {"people", "people_over_time", "list_regions", "old_counts", "compare_with_hyde", "hide_a_count", "how_reliable"}
+    assert {t.name for t in tools} == {"people", "people_over_time", "list_regions", "old_counts", "great_disasters", "compare_with_hyde", "hide_a_count", "how_reliable"}
     assert all(t.description and t.annotations.read_only_hint for t in tools)
 
 
@@ -66,4 +66,7 @@ def test_sources_and_record():
     assert all(c in text for c in om.table("countries").country.unique()) and "No historian" in text
     assert "HYDE 13.2" in ask("hide_a_count", country="Italy", year=1595)[1]
     assert "1595" in ask("people_over_time", places=["Calabria"])[1]
+    t = ask("people_over_time", places=["Tuscany"], years=[1340, 1351])[1]
+    assert "1351," in t and "put in from books" in t and "put in from books" not in ask("people_over_time", places=["Tuscany"])[1]
+    assert "Black Death" in ask("great_disasters", place="Tuscany")[1] and "no great disaster" in ask("great_disasters", place="Japan")[1]
     assert "% of the people live in another region" in ask("compare_with_hyde", country="Sichuan", year=1400)[1]

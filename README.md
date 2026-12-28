@@ -17,6 +17,8 @@ python -m hidden_census hide Italy 1595           # hide a count, work it out fr
 
 On 47 hidden counts of 23 countries it puts 9.7 % of the people into the wrong region, HYDE 14.4 %. It is closer than HYDE in 43 of them.
 
+You can ask for any year. Between two centuries the numbers follow steady growth and a short list of great disasters, such as the Black Death ([how we tested this](research/simulation/README.md)).
+
 ### Let your AI ask it
 Connect the map to Claude or another AI, and ask in your own words. It answers with the range, the old counts and their sources:
 
@@ -141,7 +143,7 @@ Two more tables are not part of the test: `england_1570_1801_rickman.csv` (Engla
 | Read more | |
 |---|---|
 | [data/datasets.csv](data/datasets.csv) | the source of each table and how it was checked |
-| [docs/sources.md](docs/sources.md) | everything we read for this project, 642 links; as a table in [docs/sources.csv](docs/sources.csv) |
+| [docs/sources.md](docs/sources.md) | everything we read for this project, 653 links; as a table in [docs/sources.csv](docs/sources.csv) |
 | [DATA_LICENCES.md](DATA_LICENCES.md) | what you may do with the numbers, texts and pictures, and what is left out |
 | [docs/number-check.md](docs/number-check.md) | how well AI helpers copy old tables: 827 of 839 numbers right |
 
@@ -156,7 +158,7 @@ Two more tables are not part of the test: `england_1570_1801_rickman.csv` (Engla
 | `baselines/` | HYDE 3.5 summed over our regions |
 | `results/` | scores |
 | `tools/` | rebuilds the HYDE files and the Brabant, Hainaut and Holland tables |
-| `research/` | notes with sources, and the experiments of 25 and 26 December 2026 |
+| `research/` | notes with sources, and the experiments of 25 to 28 December 2026 |
 
 ## Not done yet
 - the list of years that were really counted, province by province, for Italy

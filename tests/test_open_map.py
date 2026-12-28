@@ -66,6 +66,23 @@ def test_questions():
         om.people("Florence", 1900)
 
 
+def test_great_disasters_between_the_centuries():
+    d = om.table("disasters")
+    assert ((0 <= d.low) & (d.low <= d.share_lost) & (d.share_lost <= d.high) & (d.high < 1)).all() and (d.start <= d.end).all() and d.source.notna().all()
+    assert all(len(v) for v in om._where().values())   # every place is on the map
+    n = lambda y: om.area("Tuscany", y)
+    assert n(1351)["people"] < .8 * n(1347)["people"] and any(x["disaster"] == "Black Death" for x in n(1351)["disasters"])
+    assert om.area("Germany", 1650)["people"] < .8 * om.area("Germany", 1630)["people"]
+    for y in (1300, 1400, 1600):   # nothing changes at the centuries
+        assert om.people("Firenze", y)["people"] == om.table("estimates").set_index(["region_id", "year"]).people[("ITA:Firenze", y)]
+    assert n(1399)["people"] == pytest.approx(n(1400)["people"], rel=.08)
+    c = om._country("Italy").at(1650).share.sum()
+    assert c == pytest.approx(1)
+    assert om.people("Hangzhou", 1650)["disasters"] == [] and "East Asia" in " ".join(om.people("Hangzhou", 1650)["notes"])
+    assert list(om.over_time("Tuscany", [1340, 1351]).year) == [1340, 1351]
+    assert om.people("Wien", 1700)["region_id"] == "AUT:Niederösterreich"
+
+
 def test_hiding_a_count_really_hides_it():
     full, less = om.Country("Italy"), om.Country("Italy", hide=(1595,))
     assert 1595 in full.shares and 1595 not in less.shares

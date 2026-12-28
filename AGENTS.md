@@ -14,6 +14,8 @@ If you have the tools of the server `hidden-census` (MCP), use them. Otherwise u
 | The same by coordinates (not in China) | `python -m hidden_census people --lat 48.2 --lon 16.4 1527` | `people` with "48.2, 16.4" |
 | Several regions, a larger region or a country together | `python -m hidden_census area Tuscany 1600`, `area "West Flanders" "East Flanders" 1500` | `people` |
 | Change over the centuries | `python -m hidden_census time Tuscany` | `people_over_time` |
+| Any years, such as before and after a plague | `python -m hidden_census time Tuscany --years 1340 1351 1377` | `people_over_time` with `years` |
+| Which great disasters does the map know? | `python -m hidden_census disasters Tuscany` | `great_disasters` |
 | Which regions exist | `python -m hidden_census regions Italy` | `list_regions` |
 | The old counts and their sources | `python -m hidden_census counts Yorkshire` | `old_counts` |
 | Our map beside HYDE's | `python -m hidden_census compare Spain 1700` | `compare_with_hyde` |
@@ -27,14 +29,14 @@ For many numbers at once, read the tables in `open_map/`. `estimates.csv` is the
 2. **`evidence` says what a number rests on.** "count within 60 years" is the best kind. "before the first count" and "no old count" mean a rough guess: say so in your answer.
 3. **A region is not a town.** Florence stands for the province around it. There are no town populations here.
 4. **Never add up ranges.** Give all regions to one call of `area` (or `people` on the server). It works out the range of the sum.
-5. **One number per century.** Between two centuries the total of a country is a straight line. The map does not show the plague of 1348, a war or a famine. A difference between two years is a finding only if there are counts near both, or if the ranges do not overlap.
+5. **One number per century, and great disasters in between.** Between two centuries the number follows steady growth and the list `open_map/disasters.csv` (Europe only). We put the size of these losses in from books, so never present a loss as something the map found out. Smaller plagues, wars and famines are missing, and all of those in East Asia. A difference between two years is a finding only if there are counts near both, or if the ranges do not overlap.
 6. **HYDE is a comparison, not the truth.** Neither are the old counts: hearths and taxpayers stand for people.
 7. **Say where the map ends.** Nothing outside Europe and East Asia, before 1000 or after 1800. Of Turkey only the north-west is there, of Russia only the part up to the Urals. If you fill a gap from memory, say that it comes from memory.
 8. **Look at the record of a country** (`how_reliable`, or `open_map/tests.csv` and `open_map/range.json`) before you call its numbers reliable. The ranges are too narrow for Russia, Hungary, China and Poland. Italy has counts only of 1595 (south) and around 1800. Austria and Switzerland have none before 1800.
 
 The map was made with an AI, and no historian has checked it. Say this when someone wants to build on it.
 
-**Cite** "hidden-census, open map, version 2026.12.28, https://github.com/jaksy9/hidden-census", CC BY-SA 4.0, and the sources of the counts that matter (`counts`).
+**Cite** "hidden-census, open map, version 2026.12.28.1, https://github.com/jaksy9/hidden-census", CC BY-SA 4.0, and the sources of the counts that matter (`counts`).
 
 ## Add a count of your own
 

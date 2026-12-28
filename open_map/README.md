@@ -14,7 +14,8 @@ python -m hidden_census people --lat 48.2 --lon 16.4 1527
 python -m hidden_census counts Yorkshire            # the counts behind a region
 python -m hidden_census country France 1350
 python -m hidden_census area Tuscany 1600           # several regions together, with the range of the sum
-python -m hidden_census time Tuscany                # every century
+python -m hidden_census time Tuscany                # every century, or --years 1340 1351 1377
+python -m hidden_census disasters Tuscany           # the great disasters that the map knows
 python -m hidden_census regions Italy
 python -m hidden_census compare Spain 1700          # our numbers beside HYDE's
 ```
@@ -22,7 +23,7 @@ python -m hidden_census compare Spain 1700          # our numbers beside HYDE's
 An answer looks like this:
 
 ```
-Yorkshire (England and Wales) in 1377: about 240,000 people, range 139,000 to 415,000. HYDE: 266,800.
+Yorkshire (England and Wales) in 1377: about 219,000 people, range 165,000 to 290,000. HYDE: 266,800.
 Evidence: count within 60 years, closest count 1377.
 Counts that cover this region:
   1086  Yorkshire: 8,055 heads of household named in the book [tax list] (Domesday Book 1086 ...)
@@ -52,6 +53,7 @@ We hid 47 counts of 23 countries like this ([tests.csv](tests.csv)). **On averag
 | `countries.csv` | the country totals that are divided among the regions |
 | `counts.csv` | the 4,110 old numbers that the map uses, with what was counted and the source (and 17 rests of country totals) |
 | `places.csv` | which regions of today lie in which old unit |
+| `disasters.csv` | 50 rows: the great disasters of Europe from 1315 to 1741, with the share of people lost, low, high and source |
 | `sources.csv` | 53 sources with links and licences |
 | `tests.csv` | the hidden counts and how far each method was off |
 | `printed_counts.csv` | 468 numbers read from old books for this version, as printed, among them the tax households of the Kingdom of Hungary by county in 1494 and 1495 |
@@ -79,11 +81,11 @@ The [full map](../research/atlas/README.md) also uses tables that we may not pas
 
 ## What is weak
 
-- **Italy has only two counts:** the south in 1595 and all of it around 1800. The plagues of 1630 and 1656 do not show.
+- **Italy has only two counts:** the south in 1595 and all of it around 1800. The plagues of 1630 and 1656 come from the list of disasters, not from counts.
 - **Austria and Switzerland** have no real count before 1800. For Austria, only Lower Austria has older numbers, estimates by historians.
 - **Hungary in 1495** lacks the south and the lands of the Saxons and Székelys. They kept their tax and are not in the accounts.
 - **The ranges are too narrow** for Russia, Hungary, China and Poland. There they held only 58 to 65 % of the hidden numbers instead of 80 %.
-- **Between two centuries** the total of a country is a straight line. The plague of 1348 is spread evenly over 1300 to 1400.
+- **Between two centuries** the numbers follow steady growth and the [great disasters](disasters.csv). The losses are rough numbers from books, one for a whole area. Where they do not fit the people at the two ends of the century, the map takes a smaller or larger loss; `people` shows both numbers. Smaller plagues, wars and famines are missing, and all of those in East Asia. This brings totals closer to published ones (north and centre of Italy by decade 6.7 % off instead of 8.6 %, Germany 4.1 % instead of 5.4 %), but it does not change where people lived for the better or the worse. [How we tested it](../research/simulation/README.md)
 - **Counts are not the truth.** Hearths, taxpayers and communicants stand for people, and we take the same number of people per hearth everywhere in a country.
 - Old units were placed on today's regions by hand, with rough shares where borders cut through.
 - **China:** the borders of the old prefectures may not be passed on. So there are no coordinates and no cells for China, and `china_shares.csv` gives the result of the counts instead of the overlaps.

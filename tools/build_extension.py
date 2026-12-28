@@ -14,7 +14,7 @@ sys.path.insert(0, str(ROOT))
 from hidden_census import __version__  # noqa: E402
 
 TOOLS = dict(people="People of one or several places in a year, with range and evidence", people_over_time="The same for every century", list_regions="The regions of a country with their numbers",
-             old_counts="The old counts behind a region, with sources", compare_with_hyde="Where the map and HYDE differ", hide_a_count="Hide a count and work it out from the others", how_reliable="The record of the map on hidden counts")
+             old_counts="The old counts behind a region, with sources", great_disasters="The plagues, wars and famines that the map knows", compare_with_hyde="Where the map and HYDE differ", hide_a_count="Hide a count and work it out from the others", how_reliable="The record of the map on hidden counts")
 MANIFEST = dict(
     manifest_version="0.4", name="hidden-census", display_name="hidden-census: people by region, 1000 to 1800", version=__version__,
     description="How many people lived where in Europe, China, Japan and Korea from 1000 to 1800, with ranges and sources.",

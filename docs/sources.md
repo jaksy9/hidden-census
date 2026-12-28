@@ -1,9 +1,9 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 28 December 2026: 642 links.
+Every page, paper and data set behind this project, collected from 24 to 28 December 2026: 653 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
-- **217 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
+- **222 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
 - **Everything else was only read online.** Here are the link and what we noted. Such a page can change or disappear.
 - **"Read" says how far a source was read.** Without it, that was not noted. Many papers were read through a tool that returns a summary, so compare a number with the original before you publish it.
 - Titles come from arXiv and Crossref. Where neither knows the source, the short name from the notes is shown.
@@ -13,6 +13,7 @@ Every page, paper and data set behind this project, collected from 24 to 28 Dece
 - [Tables of old counts](#tables-of-old-counts): 162
 - [Data sets from GitHub](#data-sets-from-github): 24
 - [Evidence and data on past populations](#evidence-and-data-on-past-populations): 67
+- [Clues and great disasters, 1300 to 1800](#clues-and-great-disasters-1300-to-1800): 11
 - [Methods to fill gaps, and HYDE](#methods-to-fill-gaps-and-hyde): 47
 - [How real people reacted to famine, prices and disease](#how-real-people-reacted-to-famine-prices-and-disease): 46
 - [Groups and society](#groups-and-society): 41
@@ -285,6 +286,20 @@ Every page, paper and data set behind this project, collected from 24 to 28 Dece
 - [Historic County Borders Project](https://county-borders.co.uk). borders of the 39 old counties; free for all uses. (Read: file used by code. File: `borders/Historic counties UK definition A.zip`)
 - Ordnance Survey, 2026: [OS Open Names](https://www.ordnancesurvey.co.uk/products/os-open-names). (Read: file used by code)
 - 2014: [Taxatio database: church tax of 1291](https://www.dhi.ac.uk/taxatio/). a value for every parish, could improve 1290; the site keeps programs out, a copy is at the UK Data Service (study 3897). (Read: description only)
+
+## Clues and great disasters, 1300 to 1800
+
+- Büntgen and Ginzler: [Plague outbreaks in Europe, 1347 to 1900 (EnviDat)](https://doi.org/10.16904/envidat.181). 6,929 outbreaks with coordinates; tested as a clue, no gain. Open Database Licence. The columns for latitude and longitude are swapped in the file. (Read: file used. File: `datasets/Simulation clues 1300 to 1800/plague outbreaks EnviDat 181.zip`)
+- Cook and others, 2015: [Old World megadroughts and pluvials during the Common Era (Old World Drought Atlas)](https://doi.org/10.1126/sciadv.1500561). dry and wet summers by place and year; tested as a clue, no gain. (Read: file used)
+- Luterbacher and others, 2016: [European summer temperatures since Roman times](https://doi.org/10.1088/1748-9326/11/2/024001). summer temperature by place and year; tested as a clue, no gain. (Read: file used. File: `datasets/Simulation clues 1300 to 1800/BHM_Eu2k2_Recon.nc`)
+- Allen: [Wages of labourers and craftsmen in European cities, 1264 to 1913 (Global Price and Income History Group)](https://gpih.ucdavis.edu/). real wages by city; tested as a clue, no gain. (Read: file used; rights not stated. File: `datasets/Simulation clues 1300 to 1800/Allen_European_labourers_1264-1913.xlsx`)
+- [Battles and sieges 1290 to 1809 (Wikidata)](https://query.wikidata.org/). 4,528 battles and sieges with place and year, CC0; tested as a clue, no gain. (Read: file used. File: `datasets/Simulation clues 1300 to 1800/battles_wikidata.csv`)
+- Franz, 1979: [Estimated casualties during the Thirty Years' War (map, German History in Documents and Images)](https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/estimated-casualties-during-the-thirty-years-war). losses by region in five classes. (Read: map read by eye. File: `papers/Thirty Years War losses after Franz 1979 (GHDI).pdf`)
+- [Great Northern War plague outbreak (Wikipedia)](https://en.wikipedia.org/wiki/Great_Northern_War_plague_outbreak). losses in Estonia, Livonia, Lithuania, East Prussia, 1648 to 1711. (Read: page read)
+- [Expulsion of the Moriscos (Wikipedia)](https://en.wikipedia.org/wiki/Expulsion_of_the_Moriscos). people driven out of Valencia and Aragon 1609 and 1610, after Lynch 1969. (Read: page read)
+- [Irish Famine (1740-1741) (Wikipedia)](https://en.wikipedia.org/wiki/Irish_Famine_(1740%E2%80%931741)). 13 to 20 % lost, after Dickson 1997. (Read: page read)
+- [Interview with the historian Lenihan on the war of 1641 to 1653 (The Irish Story)](https://www.theirishstory.com/?p=10274). about 20 % lost, Petty thought 40 %. (Read: page read)
+- Ó Gráda and Chevet, 2002: [Famine and Market in Ancien Régime France](https://doi.org/10.1017/S0022050702001055). losses of 1693 and 1709 in France. (Read: abstract or landing page)
 
 ## Methods to fill gaps, and HYDE
 

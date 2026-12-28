@@ -56,9 +56,10 @@ claude mcp add --scope user hidden-census -- hidden-census mcp
 | Tool | Answer |
 |---|---|
 | `people` | people of a region, a larger region, a country or several places together in a year, with range, evidence and sources |
-| `people_over_time` | the same for every century |
+| `people_over_time` | the same for every century, or for the years you want |
 | `list_regions` | the regions of a country with their numbers |
 | `old_counts` | the old counts behind a region, with source, link and licence |
+| `great_disasters` | the plagues, wars and famines of Europe that the map knows, with losses and sources |
 | `compare_with_hyde` | where the map and HYDE differ |
 | `hide_a_count` | takes a count away, works it out from the others, and shows how far the map is off |
 | `how_reliable` | the map's record on hidden counts, by country, and its weak points |
@@ -67,6 +68,7 @@ claude mcp add --scope user hidden-census -- hidden-census mcp
 
 - How many people lived in Tuscany in 1600? How sure is that, and what does it rest on?
 - Which regions of Spain lost the most people between 1600 and 1700, and is that a finding or noise?
+- How many people lived in Tuscany in 1340, 1351 and 1377?
 - Where do HYDE and this map differ most in China around 1400? Which counts speak for one or the other?
 - I study Yorkshire. Which old counts are there, and what exactly did they count?
 

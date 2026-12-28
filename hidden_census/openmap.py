@@ -10,6 +10,7 @@ Everything is read from the tables in open_map/. Two ways to use it:
     openmap.regions("Italy"), openmap.country("Italy", 1600), openmap.counts("Florence")
     openmap.compare_with_hyde("France", 1600)
     openmap.hide("Italy", 1595)             # take a count away, work it out from the others, score it
+    openmap.disasters("Tuscany")            # the great disasters that the map knows
     openmap.rebuild()                       # work out every number again from the counts
 
 or the same on the command line: python -m hidden_census people Florence 1600 [--json]
@@ -163,7 +164,7 @@ def people(place: str | None = None, year: int = 1500, lat: float | None = None,
     e = e[e.region_id == r.region_id]
     out = dict(region_id=r.region_id, region=r.region, country=r.country, year=int(year), **_at(e, year))
     out["evidence"] = e.set_index("year").loc[b if w == 1 else a].evidence
-    if out["interpolated"]:   # the share of the region comes from the rule for this very year, only the total of the country is a straight line
+    if out["interpolated"]:   # the share of the region comes from the rule for this very year
         t, s = country(r.country, year), _country(r.country).at(year).set_index("region_id").loc[r.region_id]
         n, x = t["people"] * s.share, np.exp(np.hypot(s.width, np.log(t["high"] / t["low"]) / 2))
         out.update({k: _three(v) for k, v in dict(people=n, low=n / x, high=n * x).items()}, evidence=s.evidence)
@@ -184,7 +185,9 @@ def people(place: str | None = None, year: int = 1500, lat: float | None = None,
     held = _range()["held_percent"].get(r.country)
     notes = [_whole(r, town), "The range is meant to hold the true number in 8 of 10 cases. " + (f"On hidden counts of this country it held {held} %." if held else "It was not tested in this country.")]
     if out["interpolated"]:
-        notes.append(f"The total of the country is a straight line between {a} and {b}. It does not know what happened in between (for example the plague of 1348).")
+        d = _country(r.country).struck(year, [r.region_id])
+        out["disasters"] = _said(d, r.region_id)
+        notes.append(_between(r.country, a, b, d))
     if out.get("regions_in_that_unit", 1) > 1:
         notes.append(f"The closest count covers {out['regions_in_that_unit']} regions together. How its people divide among them rests on other counts, HYDE and the land.")
     if out["evidence"] in ("before the first count", "no old count"):
@@ -193,13 +196,36 @@ def people(place: str | None = None, year: int = 1500, lat: float | None = None,
     return out
 
 
+def _said(d: pd.DataFrame, here: str | None = None) -> list[dict]:
+    """Great disasters for an answer. For a single region also the loss that the map uses there. A long list, as for all of Europe, comes without places and sources."""
+    if len(d) > 12:
+        return [dict(disaster=n, years=f"{g.start.min()}-{g.end.max()}", percent_lost_where_it_struck=f"{100 * g.share_lost.min():.0f} to {100 * g.share_lost.max():.0f}") for n, g in d.groupby("disaster", sort=False)]
+    return [dict(disaster=x.disaster, years=f"{x.start}-{x.end}" if x.end > x.start else str(x.start), percent_lost=round(100 * x.share_lost), low=round(100 * x.low), high=round(100 * x.high), where=x[3], source=x.source, link=x.link if isinstance(x.link, str) else None) | (dict(percent_lost_on_the_map=round(100 * float(_losses()["loss"].attrs["part"].loc[here, i]))) if here else {}) for i, x in zip(d.sort_values("start").index, d.sort_values("start").itertuples(index=False))]
+
+
+def _between(who: str, a: int, b: int, d: pd.DataFrame, asia: bool | None = None) -> str:
+    """What a number between two centuries rests on."""
+    if (who in EAST_ASIA if asia is None else asia):
+        return f"Between {a} and {b} the total is a straight line. The list of great disasters holds only Europe, so wars, plagues and famines of East Asia in between are missing."
+    if d.empty:
+        return f"Between {a} and {b} the number follows steady growth. No great disaster is listed here for this time, which does not mean that there was none."
+    return f"Between {a} and {b} the number follows steady growth and the listed great disasters. How many died in them is a rough number from books, made to fit the people at the two ends of the century. Smaller plagues, wars and bad years are missing."
+
+
 def country(name: str, year: int) -> dict:
     """People of a whole country (in the map's groups of countries) in a year."""
     t = table("countries")
     c = [x for x in t.country.unique() if _key(name) == _key(x)] or [x for x in t.country.unique() if _key(name) and _key(name) in _key(x)]
     if len(c) != 1:
         raise LookupError(f"Give one of: {', '.join(t.country.unique())}")
-    return dict(country=c[0], year=int(year), **_at(t[t.country == c[0]], year))
+    t = t[t.country == c[0]]
+    out = dict(country=c[0], year=int(year), **_at(t, year))
+    if year % 100:
+        a, b, _ = _centuries(year)
+        n = _country(c[0]).total(year, *(next(t[t.year == y].itertuples()) for y in (a, b)))
+        if n:
+            out.update(people=int(round(n[0], -2)), low=int(round(n[0] / np.exp(n[1]), -2)), high=int(round(n[0] * np.exp(n[1]), -2)))
+    return out
 
 
 def area(places, year: int) -> dict:
@@ -230,7 +256,9 @@ def area(places, year: int) -> dict:
         notes.append("Taken as whole regions, town and country together: " + ", ".join(towns) + ".")
     if year % 100:
         a, b, _ = _centuries(year)
-        notes.append(f"The totals of the countries are straight lines between {a} and {b}. They do not know what happened in between (for example the plague of 1348).")
+        d = pd.concat([_country(n).struck(year, list(g.region_id)) for n, g in r.groupby("country")]).drop_duplicates()
+        out["disasters"] = _said(d)
+        notes.append(_between(" and ".join(sorted(set(r.country))[:3]), a, b, d, bool(set(r.country) & set(EAST_ASIA))))
     if out["percent_with_a_close_count"] < 50:
         n = out["percent_with_a_close_count"]
         notes.append((f"Only {n} % of these people live" if n else "None of these people live") + " in regions with a count within 60 years. How they divide among the regions rests on counts of other times.")
@@ -249,16 +277,25 @@ def _hyde_share(name: str, year: int, ids) -> float:
     return (1 - w) * s(a) + w * s(b)
 
 
-def over_time(places) -> pd.DataFrame:
-    """One or several places together, in every century, with ranges. attrs['counts']: the years with an old count."""
+def over_time(places, years=CENTURIES) -> pd.DataFrame:
+    """One or several places together, in every century or in the years you give, with ranges. attrs['counts']: the years with an old count."""
     places = [places] if isinstance(places, str) else list(places)
-    x = [area(places, y) for y in CENTURIES]
+    x = [area(places, int(y)) for y in years]
     d = pd.DataFrame([{k: a[k] for k in ("year", "people", "low", "high", "hyde_people", "percent_with_a_close_count")} for a in x])
     ids = set(pd.concat([resolve(p) for p in places]).region_id)
     p = table("places")
     p = p[p.region_id.isin(ids) & (p.unit != "rest")].merge(table("counts")[["country", "count", "unit", "year"]], on=["country", "count", "unit"])
     d.attrs["counts"] = sorted(int(y) for y in p.year.unique())
     return d
+
+
+def disasters(place: str | None = None) -> pd.DataFrame:
+    """The great disasters that the map knows (Europe, 1315 to 1741): years, share of the people lost with low and high, source. All, or those that hit a place."""
+    d = table("disasters")
+    if place is None:
+        return d
+    ids = set(resolve(place).region_id)
+    return d[[any(ids & set(_where()[p]) for p in w.split(";")) for w in d["where"]]].sort_values("start").reset_index(drop=True)
 
 
 def regions(name: str | None = None) -> pd.DataFrame:
@@ -287,6 +324,8 @@ def compare_with_hyde(name: str | None = None, year: int = 1500) -> pd.DataFrame
 # ------------------------------------------------------------------ the rule itself
 
 A, TAU, Q80 = 2., 400., 1.4758840488244815   # long-run weight, years of memory, 80 % point of a t distribution with 5 degrees
+GROWTH, WOBBLE, Z80 = .001, .02, 1.2816   # between two centuries: usual growth a year, how far it strays (20 % in a century), 80 % point of the normal distribution
+UNLISTED = .12   # wars, plagues and bad years that disasters.csv does not hold, at the middle of a century: with this the range held 80 % of published totals by decade (Italy, Tuscany, Germany)
 WIDER = 1.2   # for several regions together: with this the range held the true number of 2 to 8 neighbouring old units in 80 % of the hidden cases (countries left out one by one)
 
 
@@ -300,6 +339,41 @@ def _ground() -> tuple[pd.DataFrame, dict]:
 @lru_cache
 def _range() -> dict:
     return json.loads((DATA / "range.json").read_text(encoding="utf-8"))
+
+
+@lru_cache
+def _where() -> dict[str, list[str]]:
+    """The regions behind every name in disasters.csv."""
+    return {p: list(resolve(p).region_id) for w in table("disasters")["where"] for p in w.split(";")}
+
+
+@lru_cache
+def _losses() -> dict[str, pd.DataFrame]:
+    """The great disasters of disasters.csv, added up: what every region had lost since 1000 by the end of each year, on the log scale; with a low and a high estimate. attrs of "loss": the part of each disaster in each region.
+    The books give a rough loss, and the map knows how many people there were at the two ends of the century. Where both do not fit together, the loss gives way, and so does the growth in between, each by as much as it is uncertain
+    (GROWTH and WOBBLE for the growth, the low and high estimate for the loss). Without this, a region with a heavy loss and no lasting decline would have to be far too full just before the disaster."""
+    ids, D = table("regions").region_id, table("disasters")
+    n = np.log(table("estimates").pivot(index="region_id", columns="year", values="people").reindex(ids).clip(lower=1))
+    hit = np.array([ids.isin([i for p in w.split(";") for i in _where()[p]]) for w in D["where"]]).T
+    book, low, high = (-np.log(1 - D[k].values) for k in ("share_lost", "low", "high"))
+    out, part = {k: np.zeros((len(ids), 801)) for k in ("loss", "low", "high")}, np.zeros(hit.shape)
+    for a in CENTURIES[:-1]:
+        years = [[y for y in range(d.start, d.end + 1) if a < y <= a + 100] for d in D.itertuples()]
+        inside = np.array([len(y) / (d.end - d.start + 1) for y, d in zip(years, D.itertuples())])
+        if not inside.any():
+            continue
+        m, v = hit * inside * book, (hit * inside * (high - low) / 2 / Z80) ** 2
+        V = 100 * WOBBLE ** 2 + v.sum(1, keepdims=True)
+        too_much = (n[a + 100] - n[a]).values[:, None] + m.sum(1, keepdims=True) - 100 * GROWTH
+        x, w = np.clip(m - v / V * too_much, hit * inside * low, hit * inside * high), Z80 * np.sqrt(v * (1 - v / V))
+        part += x
+        for k, z in (("loss", x), ("low", np.maximum(x - w, 0)), ("high", x + w)):
+            for d, y in enumerate(years):
+                if y:
+                    out[k][:, np.array(y) - 1000] += z[:, [d]] / len(y)
+    out = {k: pd.DataFrame(z.cumsum(1), index=ids, columns=range(1000, 1801)) for k, z in out.items()}
+    out["loss"].attrs["part"] = pd.DataFrame(1 - np.exp(-part), index=ids, columns=D.index)
+    return out
 
 
 def _nearest(y, years=HYDE_YEARS):
@@ -402,6 +476,49 @@ class Country:
             m = m + w @ (np.array([np.log(np.maximum(self.shares[a], 1e-9)) for a in ys]) - np.array([_background(a, self.ids) for a in ys]))
         return m
 
+    def _bend(self, y: int, of: str) -> tuple[float, np.ndarray]:
+        """What the great disasters change between two fixed years: how far the country, and every region, lies below a straight line (log scale).
+        Growth is steady, the losses are steps, and both ends stay as they are: the two centuries, and for the shares also every count in between."""
+        L, (a, b, w) = _losses()[of].loc[self.ids], _centuries(y)
+        if w in (0, 1) or not (L[b] - L[a]).any():
+            return 0., np.zeros(len(self.ids))
+        s = np.exp(self.log_shares(a))
+        whole = lambda t: -np.log(np.average(np.exp(L[a] - L[t]), weights=s))
+        cov, _ = self._coverage()
+        part = np.zeros(len(self.ids))
+        for j in range(len(part)):
+            t = [a] + sorted({c[0] for c, v in zip(self.counts, cov) if a < c[0] < b and v[j] > .5}) + [b]
+            i, k = max(x for x in t if x <= y), min(x for x in t if x >= y)
+            f = L.iloc[j]
+            part[j] = f[y] - f[i] - ((y - i) / (k - i) * (f[k] - f[i]) if k > i else 0)
+        return whole(y) - w * whole(b), part
+
+    def divide(self, y: int) -> np.ndarray:
+        """The rule, and between two centuries the great disasters."""
+        q = np.exp(self.log_shares(y) - self._bend(y, "loss")[1])
+        return q / q.sum()
+
+    def _unsure(self, y: int) -> np.ndarray:
+        """How much wider the share of a region gets, because nobody knows exactly how many died there."""
+        return np.abs(self._bend(y, "high")[1] - self._bend(y, "low")[1]) / 2
+
+    def total(self, y: int, a, b) -> tuple[float, float] | None:
+        """People of the whole country between two centuries a and b (rows of countries.csv), and the width of the range (log scale, 80 %). None for East Asia, where no disasters are listed: there the range holds those of both centuries.
+        The width comes from the two centuries, from the low and high estimates of the losses, and from UNLISTED for all that is not in the list."""
+        w = (y - a.year) / (b.year - a.year)
+        d, lo, hi = (self._bend(y, k)[0] for k in ("loss", "low", "high"))
+        if self.name in EAST_ASIA:
+            return None
+        half = lambda c: np.log(c.high / c.low) / 2
+        return float(np.exp((1 - w) * np.log(a.people) + w * np.log(b.people) - d)), float(np.sqrt(((1 - w) * half(a) + w * half(b)) ** 2 + ((hi - lo) / 2) ** 2 + UNLISTED ** 2 * 4 * w * (1 - w)))
+
+    def struck(self, y: int, ids=None) -> pd.DataFrame:
+        """The great disasters of the century around a year that hit this country, or some of its regions."""
+        a, b, _ = _centuries(y)
+        d, ids = table("disasters"), set(ids if ids is not None else self.ids)
+        d = d[(d.end > a) & (d.start <= b)]
+        return d[np.array([any(ids & set(_where()[p]) for p in w.split(";")) for w in d["where"]], bool)]
+
     def _spread(self, y: int, covered: list, regions: list, share: float) -> tuple[float, str, float]:
         """Width of the range of a share (log scale, 80 %), the kind of evidence and the year of the closest count.
         covered: for every count, which part of the place it covers; regions: how many regions, or places of this size, share the old unit."""
@@ -423,21 +540,19 @@ class Country:
 
     def at(self, y: int) -> pd.DataFrame:
         """Shares and the width of their ranges (on the log scale, 80 %)."""
-        q = np.exp(self.log_shares(y))
-        q /= q.sum()
+        q = self.divide(y)
         cov, many = self._coverage()
         w, ev, near = zip(*(self._spread(y, [c[j] for c in cov], [m[j] for m in many], q[j]) for j in range(len(q))))
-        return pd.DataFrame(dict(region_id=self.ids, share=q, width=w, evidence=ev, closest_count=near))
+        return pd.DataFrame(dict(region_id=self.ids, share=q, width=np.hypot(w, self._unsure(y)), evidence=ev, closest_count=near))
 
     def together(self, y: int, ids) -> tuple[float, float, str, float]:
         """Share of several regions as one place, the width of its range, the evidence and the closest count. The same rule as for one region, 1.2 times as wide."""
         j = [self.ids.index(i) for i in ids]
-        q = np.exp(self.log_shares(y))
-        q /= q.sum()
+        q = self.divide(y)
         cov, many = self._coverage()
         p = q[j] / q[j].sum()
         w, ev, near = self._spread(y, [c[j] @ p for c in cov], [m[j] @ p / len(j) for m in many], float(q[j].sum()))
-        return float(q[j].sum()), w * (WIDER if len(j) > 1 else 1), ev, near
+        return float(q[j].sum()), float(np.hypot(w * (WIDER if len(j) > 1 else 1), self._unsure(y)[j] @ p)), ev, near
 
 
 @lru_cache
@@ -484,7 +599,7 @@ def hide(name: str, year: int, also=()) -> dict:
     if not c:
         raise LookupError(f"No count in {year}. Years: {sorted({a[0] for a in full.counts})}")
     un, v, W = sum((a[1] for a in c), []), np.concatenate([a[2] for a in c]), np.vstack([a[3] for a in c])
-    less = Country(names[0], hide=(year, *also))
+    less = Country(names[0], hide=(year, *also))   # log_shares leaves the great disasters out: some of them rest on the same sources as the hidden counts
     _, H = _ground()
     wrong = lambda e: round(float(50 * np.abs(v / v.sum() - e / e.sum()).sum()), 1)
     out = dict(country=names[0], hidden=int(year), also_hidden=[int(a) for a in also], units=len(un), our_rule=wrong(W @ np.exp(less.log_shares(year))))
@@ -522,6 +637,7 @@ def add_commands(sub) -> None:
     p.add_argument("year", type=int)
     p = cmd("time", "open map: a region, a larger region, a country, or several together, in every century")
     p.add_argument("place", nargs="+")
+    p.add_argument("--years", type=int, nargs="+", default=CENTURIES, help="these years instead, such as --years 1340 1351 1377")
     p = cmd("country", "open map: people of a country in a year")
     p.add_argument("name")
     p.add_argument("year", type=int)
@@ -529,6 +645,8 @@ def add_commands(sub) -> None:
     p.add_argument("name", nargs="?")
     p = cmd("counts", "open map: the old counts behind a region")
     p.add_argument("place")
+    p = cmd("disasters", "open map: the great disasters that the map knows, all or those that hit a place")
+    p.add_argument("place", nargs="?")
     p = cmd("compare", "open map: our numbers beside HYDE's")
     p.add_argument("name")
     p.add_argument("year", type=int)
@@ -566,7 +684,7 @@ def run(o) -> int:
             x = area(o.place, o.year)
             print(_show(x, True) if o.json else "\n".join([f"{' + '.join(o.place)} in {x['year']}: about {x['people']:,} people, range {x['low']:,} to {x['high']:,}. HYDE: {x['hyde_people']:,}. {x['regions']} regions."] + x["notes"]))
         elif o.do == "time":
-            x = over_time(o.place)
+            x = over_time(o.place, o.years)
             print(_show(x, True) if o.json else _show(x, False) + "\nYears with an old count: " + (", ".join(map(str, x.attrs["counts"])) or "none"))
         elif o.do == "compare":
             x = compare_with_hyde(o.name, o.year)
@@ -582,7 +700,7 @@ def run(o) -> int:
                 save(new)
                 print("estimates.csv is written.")
         else:
-            x = country(o.name, o.year) if o.do == "country" else regions(o.name) if o.do == "regions" else counts(o.place) if o.do == "counts" else hide(o.name, o.year, o.also)
+            x = country(o.name, o.year) if o.do == "country" else regions(o.name) if o.do == "regions" else counts(o.place) if o.do == "counts" else disasters(o.place) if o.do == "disasters" else hide(o.name, o.year, o.also)
             print(_show(x, o.json))
         return 0
     except (LookupError, ValueError) as e:

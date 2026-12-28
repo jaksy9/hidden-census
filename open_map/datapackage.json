@@ -318,6 +318,67 @@
    }
   },
   {
+   "name": "disasters",
+   "path": "disasters.csv",
+   "title": "Great disasters of Europe, 1315 to 1741, used for the years between two centuries",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "disaster",
+      "type": "string",
+      "description": "name"
+     },
+     {
+      "name": "start",
+      "type": "integer",
+      "description": "first year"
+     },
+     {
+      "name": "end",
+      "type": "integer",
+      "description": "last year; the loss is spread evenly over the years"
+     },
+     {
+      "name": "where",
+      "type": "string",
+      "description": "places, separated by semicolons, as names or region_id that the code understands"
+     },
+     {
+      "name": "share_lost",
+      "type": "number",
+      "description": "share of the people lost by death or flight, 0 to 1"
+     },
+     {
+      "name": "low",
+      "type": "number",
+      "description": "low estimate"
+     },
+     {
+      "name": "high",
+      "type": "number",
+      "description": "high estimate"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "where the number comes from"
+     },
+     {
+      "name": "link",
+      "type": "string",
+      "description": "link, where there is one"
+     },
+     {
+      "name": "how_we_got_the_number",
+      "type": "string",
+      "description": "what the source says and what we made of it"
+     }
+    ]
+   }
+  },
+  {
    "name": "hyde",
    "path": "hyde.csv",
    "title": "HYDE added up by region, the background of the rule",

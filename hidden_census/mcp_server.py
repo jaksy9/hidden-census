@@ -31,7 +31,7 @@ Rules for your answers:
 2. "before the first count" and "no old count" mean a rough guess. Say so.
 3. A number is for a whole region, town and country together, never for a town alone. There are no town populations here.
 4. For a larger place (Tuscany, Bavaria, Flanders, a country, several regions) give all its parts to one call of people. Never add up ranges yourself.
-5. The map has one number per century. Do not read a plague, war or famine out of it, and do not call a difference between two years a change when the ranges overlap and there is no count in both.
+5. The map has one number per century. In between, the number follows steady growth and a list of great disasters of Europe (tool great_disasters: Black Death, Thirty Years' War, plagues of 1630 and 1656 and others). The size of these losses was put in by us from books: never present it as something the map found out. Smaller plagues, wars and famines are missing, and all of those in East Asia. Do not call a difference between two years a change when the ranges overlap and there is no count in both.
 6. hyde_people is the number of HYDE 3.5, the world map used in climate models. It is a comparison, not the truth.
 7. If a place or year is not covered, say so. Do not fill the gap from memory without saying that it comes from memory.
 8. Cite the map ({CITE}) and the sources of the counts that matter (tool old_counts).
@@ -71,13 +71,14 @@ def people(places: Places, year: Year) -> dict[str, Any]:
 
 
 @server.tool(title="People of a place through the centuries", annotations=READ, structured_output=False)
-def people_over_time(places: Places) -> str:
-    """The same for all nine centuries from 1000 to 1800, as a table with ranges, and the years for which there is an old count."""
-    d = _ask(openmap.over_time, places)
-    years = d.attrs["counts"]
-    return _csv(d, f"{' + '.join(places)}: people in each century, with 80 % range", [
-        "Years with an old count that covers at least a part of it: " + (", ".join(map(str, years)) if years else "none") + ".",
+def people_over_time(places: Places, years: Annotated[list[Year], Field(max_length=40, description="Leave out for the nine centuries, or give years, such as 1300, 1340, 1351, 1377, 1400.")] = openmap.CENTURIES) -> str:
+    """The same for all nine centuries from 1000 to 1800, or for the years you give, as a table with ranges, and the years for which there is an old count."""
+    d = _ask(openmap.over_time, places, years)
+    counted = d.attrs["counts"]
+    return _csv(d, f"{' + '.join(places)}: people through time, with 80 % range", [
+        "Years with an old count that covers at least a part of it: " + (", ".join(map(str, counted)) if counted else "none") + ".",
         "percent_with_a_close_count: share of these people who live in regions with a count within 60 years. Where it is low, the number is a rough guess.",
+        *(["Between the centuries the numbers follow steady growth and the great disasters of Europe that the map knows (great_disasters). Their size was put in from books, it is not a finding of the map."] if any(y % 100 for y in years) else []),
         "The ranges of two centuries move together. A difference is a finding only if there are counts near both, or if the ranges do not overlap.",
         *[v for k, v in openmap.PARTLY.items() if k in places]])
 
@@ -112,6 +113,15 @@ def old_counts(place: Annotated[str, Field(description="A region, region_id or t
     src = d[["source", "link", "licence"]].drop_duplicates().reset_index(drop=True)
     d = d.assign(source=[int(src[src.source == x].index[0]) + 1 for x in d.source], part=d.part.fillna("not given")).drop(columns=["link", "licence"])
     return _csv(d, f"{r.region} ({r.region_id}, {r.country}): old counts", ["part: which part of the region lies in the old unit.", "Sources:", *[f"{i + 1}. {a} {b if isinstance(b, str) else ''} ({c})" for i, (a, b, c) in enumerate(src.values)]])
+
+
+@server.tool(title="Great disasters the map knows", annotations=READ, structured_output=False)
+def great_disasters(place: Annotated[str | None, Field(description="A region, town, larger region or country. Leave out for all of Europe.")] = None) -> str:
+    """The plagues, wars, famines and expulsions of Europe from 1315 to 1741 that the map uses between two centuries: years, share of the people lost with a low and a high estimate, and the source."""
+    d = _ask(openmap.disasters, place)
+    if d.empty:
+        return f"{place}: the map knows no great disaster here. That does not mean that there was none. Its list holds only Europe."
+    return _csv(d, f"{place or 'Europe'}: great disasters that the map knows", ["share_lost, low, high: 0.4 means that 40 % of the people were lost, by death or flight.", "Rough numbers from books, one for a whole area. The map takes a smaller or larger loss where the book does not fit the people at the two ends of the century; people shows it for a single region (percent_lost_on_the_map). The list is not complete: no usable number was found for Denmark 1657 to 1660, Russia around 1600, Ukraine, Hungary under the Ottomans, Sardinia and Genoa."])
 
 
 @server.tool(title="Compare with HYDE", annotations=READ, structured_output=False)
@@ -157,6 +167,7 @@ def how_reliable(country: Annotated[str | None, Field(description="Leave out for
     return _csv(d, "Record on hidden counts" + (f": {names[0]}" if country else ""), [
         "wrong_region_percent: people put into the wrong old unit when a count was hidden and worked out from the others (mean of its tests). ranges_held_percent should be 80; well below means the ranges are too narrow there. Empty: not tested.",
         "All countries: 9.7 % against 14.4 % for HYDE, closer than HYDE in 43 of 47 hidden counts. This was not a blind test. Copying the closest other count gives 10.3 %, so the gain comes from the counts, not from our rule.",
+        "This tests where the people of a country lived. In the years between two centuries, the list of great disasters brings the totals closer to published ones: the north and centre of Italy by decade 6.7 % off instead of 8.6 %, Germany 4.1 % instead of 5.4 %. It does not change where people lived for the better or the worse (9.3 % on 34 hidden counts, with and without).",
         "Weak points: before 1100 almost everything is a rough guess. Italy has counts only of 1595 (south) and about 1800. Austria and Switzerland have none before 1800. Hungary 1495 lacks the south and the Saxon and Székely lands. Totals of countries are historians' estimates. Hearths and taxpayers stand for people, with one number of people per hearth for a whole country.",
         "Made with an AI. No historian or demographer has checked it.", "Cite: " + CITE])
 

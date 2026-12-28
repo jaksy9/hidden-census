@@ -1,6 +1,6 @@
 town,other_names,lat,lon,people_today,region_id
 Istanbul,Bizanc;Bizánc;Byuzandion;Byzance;Byzantion;Byzantium;Byzanz;Carigrad;Constantinoble;Constantinopla;Constantinople;Constantinopolen;Constantinopoli;Constantinopolis,41.014,28.95,15701602,TUR:Istanbul
-Moscow,MOW;Maeskuy;Maskav;Maskava;Maskva;Mat-xco-va;Matxcova;Mosca;Moscfa;Moscha;Mosco;Moscou;Moscova;Moscovo,55.752,37.618,10381222,RUS:Moskovskaya
+Moscow,Moskva;MOW;Maeskuy;Maskav;Maskava;Maskva;Mat-xco-va;Matxcova;Mosca;Moscfa;Moscha;Mosco;Moscou;Moscova;Moscovo,55.752,37.618,10381222,RUS:Moskovskaya
 Seoul,Hanyang;SEL;Seoel;Seol;Seoul-si;Seuel;Seul;Seula;Seulas;Seulo;Seulum;Seúl;Seül;Siul,37.566,126.978,10349312,KOR:Seoul
 Tokyo,Edo;TYO;Tochiu;Tocio;Tokija;Tokijas;Tokio;Tokió;Toquio;Tòquio;Tókýó;Tóquio;Tōkyō;dokyo,35.69,139.692,9733276,JPN:Musashi
 London,ILondon;LON;Lakana;Landan;Landen;Ljondan;Llundain;Lodoni;Londain;Londan;Londar;Londe;Londen;Londin,51.509,-0.126,8961989,ENG:Middlesex
@@ -22,14 +22,14 @@ Sapporo,SPK;Sapara;Saporas;Saporo;Sapporo-chhi;Sapporo-chhī;Sapporo-shi;Sapporo
 Bucharest,BUH;Boekarest;Boukouresti;Bucarest;Bucaresta;Bucareste;Bucarèst;Bucuresti;Bucureşti;Buekres;Bukarest;Bukaresta;Bukarestas;Bukareste,44.432,26.106,1877155,ROU:Ilfov
 Minsk,MSQ;Minsc;Minscum;Minsk osh;Minska;Minskaj;Minskas;Minsko;Minszk;Mińsk;Myensk;Myenyesk;Mînsk;ming si ke,53.9,27.567,1742124,BLR:Minsk
 Budapest,BUD;Boedapes;Boedapest;Boudapes;Boudapeste;Boudapès;Budaipeist;Budapescht;Budapeshha;Budapesht;Budapesht osh;Budapesta;Budapestas;Budapeste,47.498,19.04,1741041,HUN:Pest
-Warsaw,Barsobia;Paris of the North;Phoenix City;Varsa;Varsava;Varsavia;Varsavja;Varsawa;Varshava;Varshavae;Varsja;Varsjá;Varso;Varsova,52.23,21.012,1702139,POL:Masovian
-Vienna,Bec;Bech;Becs;Beç;Beč;Bienne;Bécs;Dunaj;Fiena;VIE;Veen;Vena;Viden;Vieden,48.208,16.372,1691468,AUT:Niederösterreich
+Warsaw,Warszawa;Barsobia;Paris of the North;Phoenix City;Varsa;Varsava;Varsavia;Varsavja;Varsawa;Varshava;Varshavae;Varsja;Varsjá;Varso;Varsova,52.23,21.012,1702139,POL:Masovian
+Vienna,Wien;Bec;Bech;Becs;Beç;Beč;Bienne;Bécs;Dunaj;Fiena;VIE;Veen;Vena;Viden;Vieden,48.208,16.372,1691468,AUT:Niederösterreich
 Barcelona,BCN;Barcellona;Barcellonn-a;Barcelone;Barcelono;Barceluna;Barcelůna;Barcełona;Barcillona;Barcino;Barkelone;Barseloana;Barselon;Barselona,41.389,2.159,1686208,ESP:Barcelona
 Fukuoka,FUK;Fucuoca;Fukuoka-shi;Fukuokashi;Fukuoko;Hukuoka;fu gang;fu gang shi;fukuokashi;fwkwka;hukuoka si,33.6,130.417,1612392,JPN:Chikuzen
 Kawasaki,Cita de Kawasaki;Cità de Kawasaki;Kauasaki;Kavasaki;Kavasakis;Kavaszaki;Kawasaki City;Kawasaki Si;Kawasaki-chhi;Kawasaki-chhī;Kaŭasaki;chuan qi;chuan qi shi;gawasaki si,35.521,139.717,1538262,JPN:Musashi
 Kobe,Kobe-chhi;Kobe-shi;Kobeh;Kobeo;Kobė;Kompe;Kóbe;Kôbe-chhī;Kōbe;Kōbe-shi;Lungsod ng Kobe;gobe si;kaube;kho bea,34.691,135.183,1525152,JPN:Settsu
 Stockholm,Estocolm;Estocolme;Estocolmo;Estocolmu;Estocòlme;Estokolma;Estokolmo;Holmia;STO;Stjokolna;Stoccholm;Stoccolma;Stockholbma;Stockolm,59.329,18.069,1515017,SWE:Stockholm
-Munich,Lungsod ng Muenchen;Lungsod ng München;MUC;Minca;Minche;Minga;Minhen;Minhene;Minkhen;Miunchenas;Miwnix;Mjunkhen;Mnichov;Mnichow,48.137,11.575,1505005,DEU:Bayern
+Munich,München;Lungsod ng Muenchen;Lungsod ng München;MUC;Minca;Minche;Minga;Minhen;Minhene;Minkhen;Miunchenas;Miwnix;Mjunkhen;Mnichov;Mnichow,48.137,11.575,1505005,DEU:Bayern
 Kyoto,Kejuots;Kijota;Kiotas;Kioto;Kiotó;Kjoto;Kjóto;Kyoto-shi;Kyotu;Kyotum;Kyōto;Kyōto-shi;Kėjuots;Lungsod ng Kyoto,35.021,135.754,1463723,JPN:Yamashiro
 Daejeon,Daejeon-si;Daejon;Daiden;Daigono;Daiĝono;QTW;Taejon;Taejŏn;Taiden;Tehdzhon;Tetyan;Thai-tyen;Thāi-tyen;Tētyan,36.349,127.385,1441203,KOR:Chungcheong
 Kharkiv,Carcovia;Carcóvia;Charcovia;Charkiv;Charkiw;Charkov;Charkovas;Charkow;Charków;HRK;Harkiv;Harkiva;Harkivo;Harkov,49.982,36.255,1421125,UKR:Kharkiv
@@ -44,7 +44,7 @@ Hiroshima,Chirosima;HIJ;Hiroshima-shi;Hiroshimashi;Hirosima;Hirosimo;Hiroszima;H
 Prague,PRG;Praag;Prag;Praga;Pragae;Prago;Praha;Pràg;Prág;Prága;Prâg;Prāga;bragh;bu la ge,50.088,14.421,1165581,CZE:Středočeský
 Samara,KUF;Kuibyschew;Kuibyshev;Kujbyshev;Kuybyshev;Samar;Samar khot;Samar osh;Samarae;Samare;Samarga;Samaro;Samāra;Szamara,53.208,50.136,1163399,RUS:Samara
 Birmingham,BHX;Birmingam;Birmingamas;Birmingem;Birmingema;Birminghamia;Birminghamo;Birminghem;Brum;Mpermincham;bamingamu;barmingahama;barmingahema;barmingham,52.481,-1.9,1157603,ENG:Warwickshire
-Copenhagen,CPH;Cobanhavan;Copenaga;Copenaghen;Copenaguen;Copenhaga;Copenhague;Copenhaguen;Cóbanhávan;Hafnia;Kapehngagen;Kaupmannahoefn;Kaupmannahöfn;Keypmannahavn,55.676,12.566,1153615,DNK:Hovedstaden
+Copenhagen,København;CPH;Cobanhavan;Copenaga;Copenaghen;Copenaguen;Copenhaga;Copenhague;Copenhaguen;Cóbanhávan;Hafnia;Kapehngagen;Kaupmannahoefn;Kaupmannahöfn;Keypmannahavn,55.676,12.566,1153615,DNK:Hovedstaden
 Sofia,SOF;Safija;Serdica;Sofi;Sofiae;Sofie;Sofii;Sofij;Sofija;Sofija osh;Sofijo;Sofio;Sofiya;Sofiä,42.698,23.324,1152556,BGR:Sofia
 Rostov-on-Don,Don umbalne Rostov;Dondaguy Rostov;Dondagy Rostov;Dondokhi Rostov;Doni Rostov;Donyn Rostov;ROV;Rastou-na-Done;Rostof aan die Don;Rostof epi tou Nton;Rostov;Rostov Don;Rostov Donal;Rostov Doni aeaeres,47.22,39.708,1130305,RUS:Rostov
 Ufa,Ephu;Oefa;Oufa;Ouffa;Owfa;Uffa;Ufà;Ufá;Upo;awfa;upa;wu fa,54.743,55.968,1120547,RUS:Bashkortostan
@@ -56,7 +56,7 @@ Voronezh,VOZ;Voronej;Voronejo;Voronez;Voroneza;Voronezas;Voronezj;Voroneĵo;Voro
 Changwon,Cangvonas;Cangvono;Cchangwon;Changuon;Chanvon;Chkhangvon;Chkhanvon;Cshangvon;Sangwon;Shogen;Shōgen;camoyana;canga vona;cangvona,35.228,128.681,1025702,KOR:Gyeongsang
 Köln,Augusta Ubiorum;CGN;Cologna;Cologne;Colonha;Colonia;Colonia Agrippina;Colonia Agrippinensis;Colònia;Colônia;Cołogna;Culonia;Cwlen;Keln,50.933,6.95,1024621,DEU:Nordrhein-Westfalen
 Dublin,Baile Atha Cliath;Baile Átha Cliath;Ciuda de Dublin;Ciudá de Dublín;DUB;Dablin;Diblin;Difelin;Divlyn;Doublino;Dublin city;Dublina;Dublinas;Dublini,53.333,-6.249,1024027,IRL:Dún Laoghaire–Rathdown
-Brussels,An Bhruiseil;An Bhruiséil;BRU;Brasels;Breissel;Brisel;Brisele;Briuselis;Brjuksel;Brueksel;Bruessel;Bruesszel;Bruiseal;Bruksel,50.85,4.349,1019022,BEL:Flemish Brabant
+Brussels,Bruxelles;Brussel;An Bhruiseil;An Bhruiséil;BRU;Brasels;Breissel;Brisel;Brisele;Briuselis;Brjuksel;Brueksel;Bruessel;Bruesszel;Bruiseal;Bruksel,50.85,4.349,1019022,BEL:Flemish Brabant
 Volgograd,Caricin;Caricyn;Estalingrado;Stalingrad;Stalingrado;Staljingrad;Tsaritsyn;VOG;Valgagrad;Volgograda;Volgogradas;Volgogrado;Volgogradum;Volgográd,48.714,44.498,1013533,RUS:Volgograd
 Odesa,Adehsa;Ades;Juzhnaja stolica;Khadjibey;Khadzhibej;Kocjubiiv;ODS;Odesa-mama;Odess;Odessa;Odessa osh;Odessae;Odesse;Odessos,46.486,30.744,1010537,UKR:Odessa
 Pest,Peshha;Pesht;Peshta;Pest i Ungarn;Pesta;Peste;Pesth;Pestinum;Pestj;Pesto;Peszt;Peŝto;Peşte;Pešta,47.5,19.083,1001748,HUN:Pest
@@ -99,7 +99,7 @@ Shizuoka,FSZ;Lungsod ng Shizuoka;Shidzuoka;Shizuoka-shi;Shizuokashi;Siduoka;Sidz
 Zaragoza,Caesaraugusta;Caesarea Augusta;Caragoca;Salduba;Salduie;Saragoca;Saragosa;Saragosae;Saragoso;Saragossa;Saragosse;Saragoza;Saragozza;Saragoça,41.656,-0.877,686986,ESP:Zaragoza
 Sevilla,Hispalis;Lungsod ng Sevilla;SVQ;Sebilla;Sebille;Sevidzheh;Sevila;Sevileje;Sevilha;Sevilia;Sevilija;Sevilja;Seville;Sevilo,37.383,-5.973,686741,ESP:Sevilla
 Wrocław,Boroszlo;Boroszló;Brasloi;Brassel;Breslau;Breslava;Breslavia;Breslu;Breslávia;Breslū;Bresslau;Breßlau;Prezlaw;Vratislav,51.103,17.03,672545,POL:Lower Silesian
-Athens,ATH;Afina;Afini;Afiny;An Aithin;Ateena;Atehny;Aten;Atena;Atenai;Atenas;Atene;Atenes;Ateni,37.984,23.728,664046,GRC:Stereá Elláda
+Athens,Athina;ATH;Afina;Afini;Afiny;An Aithin;Ateena;Atehny;Aten;Atena;Atenai;Atenas;Atene;Atenes;Ateni,37.984,23.728,664046,GRC:Stereá Elláda
 Zagreb,Agram;Andautonia;Lungsod ng Zagreb;Sagrab;Sagreb;Sagwzlwgbouh;Sakreb;Ságrab;ZAG;Zabrag;Zabreg;Zagabbria;Zagabria;Zagavria,45.814,15.978,663592,HRV:Zagrebacka
 Helsinki,Elsinki;Elzinki;HEL;Heilsinci;Heilsincí;Helsenkis;Helsingfors;Helsingi;Helsingia;Helsinkis;Helsinkium;Helsinko;Helsinky;Helsinqui,60.17,24.935,658864,FIN:Uusimaa
 Cheonan,Cchonan;Chkhonan;Tenan;Thien-on-su;Thyen-an;Thyen-ān;cheon-an;cheon-ansi;chywnan;tian an shi;tshwnan;Čchonan,36.806,127.152,658831,KOR:Chungcheong
@@ -147,14 +147,14 @@ Poznań,POZ;Po-tsu-nam;Posen;Posnania;Possen;Poznan;Poznana;Poznane;Poznanj;Pozn
 Astrakhan,ASF;Actarkhan;Ashhtehrkhuan;Ashttarkhan;Astarkhaan;Astiraxan;Astraca;Astracan;Astrachan;Astrachane;Astrachanum;Astrachanė;Astrachań;Astrachaň,46.35,48.041,533925,RUS:Astrakhan'
 Kimhae,Gimhae;Gimhae-si;Kimkheh;Kinkai;Kumhae;Kŭmhae;gimhaesi,35.234,128.881,531966,KOR:Gyeongsang
 Himeji,Hime;Himeci;Himedi;Himegi;Himezi;Himezi-chhi;Himezi-chhī;Himeĝi;Khimedzhi;Khimedzi;Khimehdzi;Khimeđi;hi mea ci;himeji si,34.817,134.7,530495,JPN:Harima
-Antwerp,ANR;Amberes;Amberis;Amversa;Anberes;Antuairp;Antuerpen;Antuerpia;Antuérpia;Antverpen;Antverpenas;Antverpene;Antverpeno;Antverpens,51.22,4.4,529247,BEL:Antwerp
+Antwerp,Antwerpen;ANR;Amberes;Amberis;Amversa;Anberes;Antuairp;Antuerpen;Antuerpia;Antuérpia;Antverpen;Antverpenas;Antverpene;Antverpeno;Antverpens,51.22,4.4,529247,BEL:Antwerp
 Üsküdar,Chrysopolis;Scutari;Skutari;UEskuedar;Uskjudar;Uskudar;askdar,41.023,29.014,524452,TUR:Istanbul
 Penza,PEZ;Pensa;Penz;Penza osh;Penzae;Penze;ben sa;bynza;penaja;penaza;penja;pnza;pnzh;pynza,53.196,45.011,523553,RUS:Penza
 Lyon,LYS;Leon do Roine;León do Roine;Lijon;Lio;Lion;Liona;Lionas;Lione;Lioni;Liono;Liun;Liyon;Lió,45.749,4.848,520774,FRA:Rhône
 Esenler,Litros,41.044,28.876,520235,TUR:Istanbul
 Utsunomiya,Ucunomija;Utsunomiya-shi;Utsunomiyashi;usseunomiya si;utsunomiyashi;yu dou gong;yu dou gong shi,36.567,139.883,518757,JPN:Shimotsuke
 Lisbon,Felicitas Julia;Felicitas Julia Olissipo;LIS;Liospoin;Liospóin;Lisabon;Lisabona;Lisboa;Lisbona;Lisbonne;Lisbono;Lisbonum;Lisimba;Lisimbã,38.725,-9.15,517802,PRT:Lisboa
-Nuremberg,NUE;Neurenberch;Neurenberg;Niamberg;Nirnberg;Nirnberga;Niurnbergas;Njurnberg;Norimberg;Norimberga;Norimberk;Norimbèrga;Norymberga;Nuernbarg,49.454,11.078,515543,DEU:Bayern
+Nuremberg,Nürnberg;NUE;Neurenberch;Neurenberg;Niamberg;Nirnberg;Nirnberga;Niurnbergas;Njurnberg;Norimberg;Norimberga;Norimberk;Norimbèrga;Norymberga;Nuernbarg,49.454,11.078,515543,DEU:Bayern
 Hannover,Annobero;Gannovehr;Gannover;Ganover;HAJ;Hannauver;Hannober;Hannova;Hannovera;Hannovere;Hannower;Hannóver;Hanobhar;Hanofer,52.371,9.733,515140,DEU:Niedersachsen
 Edinburgh,Aebura;Caeredin;Dinedin;Doon Edin;Dun Eideann;Dùn Èideann;Dún Éideann;EDI;Ebora;Edimborg;Edimborgh;Edimbourg;Edimbourgo;Edimburg,55.952,-3.196,514990,SCO:Edinburgh
 Toulouse,Lapangan Terbang Blagnac;TLS;Tolosa;Tolosa Okzitania;Tolosa de Francia;Tolosa de Llenguadoc;Toloxa;Toloza;Toulouz;Toulouzi;Tołoxa;Tuluz;Tuluza;Tuluzae,43.604,1.444,511684,FRA:Haute-Garonne

@@ -1,5 +1,6 @@
-# Research of 25 and 26 December 2026
+# Research of 25 to 28 December 2026
 
+- `simulation/`: does a simulation of births, deaths and moves help between two counts? No, but a list of great disasters does.
 - `notes/`: what the literature says, with links. Each source is marked with how far it was read. All links in one list: [docs/sources.md](../docs/sources.md).
 - `experiments/`: the code of the night and its score tables. It is a record, not a finished program: the paths (`work/...`) and some input files are not in this repo. The methods that proved useful are in `hidden_census/`.
 
