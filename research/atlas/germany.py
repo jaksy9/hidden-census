@@ -2,7 +2,7 @@
 a region gets the weighted mean of the territories that lie in it. People of a region in an old year = its people of 1816 x that share. Runs after china_add.py and adds the years to counts.csv and parts.csv.
 All people in thousands. ref = people (or density, households ...) of the same area around 1800; where the last year is earlier, it is carried on to 1800 with the growth of all Germany."""
 import numpy as np, pandas as pd, sys
-A='/home/claude/night/atlas/'; B=A+'build/'
+from where import B
 # Pfister and Fertig 2010, table 1, columns 2 and 3: millions in their Germany (without the three provinces in the north-east, Schleswig and Alsace-Lorraine)
 PF={1500:7.2,1520:8.3,1550:10.1,1600:12.8,1618:13.5,1650:7.9,1700:11.4,1740:14.6,1750:15.6,1755:16.1,1765:16.0,1770:16.6,1780:17.4,1790:18.4,1800:19.4,1805:20.2,1815:21.1}
 nat=lambda y:float(np.exp(np.interp(y,list(PF),np.log(list(PF.values())))))

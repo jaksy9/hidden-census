@@ -1,6 +1,6 @@
 
 import os; os.environ['OPENBLAS_NUM_THREADS']='1'
-import sys; sys.path.insert(0,'work/exp'); from run_regions import *; import smoother2
+import sys; from run_regions import *; import smoother2
 B={1190:3.10,1220:3.97,1250:4.23,1279:4.43,1315:4.69,1325:4.12,1348:4.81,1351:2.60,1400:2.08,1430:2.02,1450:1.90,1522:2.35,1541:2.83}
 reg=regions.england(); D=reg['data']; ys=sorted(set(list(D.columns)+list(B)))
 def assim(model,extra,M=1000,steps=4,seed=0,tsd=.10,shared=.05):
@@ -22,4 +22,4 @@ if __name__=='__main__':
     for k,e in enumerate(sets):
         T=np.concatenate(R[4*k:4*k+4]); q=np.percentile(T,[10,50,90],axis=0)
         for j,y in enumerate(B): rows.append(dict(extra='+'.join(map(str,e)) or 'none',year=y,low=q[0,j],middle=q[1,j],high=q[2,j],published=B[y],miss=100*(q[1,j]/B[y]-1),inside=q[0,j]<=B[y]<=q[2,j]))
-    r=pd.DataFrame(rows); r.to_csv('work/exp/england_total_extra.csv',index=False); print(r.pivot(index='year',columns='extra',values='miss').round(1).to_string()); print(r.pivot(index='year',columns='extra',values='inside').to_string())
+    r=pd.DataFrame(rows); r.to_csv(OUT+'england_total_extra.csv',index=False); print(r.pivot(index='year',columns='extra',values='miss').round(1).to_string()); print(r.pivot(index='year',columns='extra',values='inside').to_string())

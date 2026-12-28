@@ -4,7 +4,7 @@ line      a straight line (on the log scale) between the counts on both sides; t
 background  HYDE's shares without its jumps, mixed with a fifth of even spreading over the land; knows no count at all
 Run gpfit.py first: it writes gp_cases.pkl and prints the table of our rule, whose settings are chosen without the country itself."""
 import numpy as np, pandas as pd, pickle
-B='/home/claude/night/atlas/build/'
+from where import B
 X=pickle.load(open(B+'gp_cases.pkl','rb')); rule=[]; go=False
 for l in open(B+'log_gpfit.txt'):
     w=l.split()

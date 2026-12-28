@@ -2,7 +2,7 @@
 """Statistical map model (Gaussian process on log population) as a rival. Known disasters are taken out first, as in the simple rule.
 Settings are fitted per case on the known counts only, with weak priors. Nothing is taken from the hidden year (task A)."""
 import os; os.environ['OPENBLAS_NUM_THREADS']='2'
-import sys; sys.path.insert(0,'work/exp')
+import sys; from where import DATA, OUT
 from run_regions import *; from scipy.optimize import minimize; from scipy.linalg import cho_factor,cho_solve
 MU=np.log([.002,120,.10,120,.10,.002]); SG=np.array([1,.7,.7,.7,.7,1.])   # regional trend sd per year, distance scale km, regional wiggle, time scale years, country wiggle, trend of single regions
 def mat32(d,T): u=np.sqrt(3)*d/T; return (1+u)*np.exp(-u)
@@ -30,5 +30,5 @@ for reg in (regions.england(),regions.japan(),regions.ireland(),regions.sweden()
         for s in range(SEEDS if n<400 else 2):
             k,u=patch(n,s); ii=np.r_[i,k]; tt=np.r_[t,np.full(len(k),float(h))]; yy=np.r_[y,np.log(tr[k])-off]; nn=np.r_[n2,np.full(len(k),reg['sd'][h]**2)]; m2,V2=pred(p,dist,ii,tt,yy,nn,u,h,t0,reg['sd'][h]); z=np.exp(m2+off); e=np.sqrt(np.diag(V2)); rows.append(dict(region=reg['name'],hidden=h,task='C quarter known',**bench.metrics(z,tr[u],z*np.exp(-1.2816*e),z*np.exp(1.2816*e))))
     print(reg['name'],'done',np.exp(p).round(4),flush=True)
-R=pd.DataFrame(rows); R.to_csv('work/exp/gp_scores.csv',index=False)
+R=pd.DataFrame(rows); R.to_csv(OUT+'gp_scores.csv',index=False)
 print(R.groupby(['region','task','hidden'])[['typical_miss','covered80','width80']].mean().groupby(['region','task']).mean().round(1).to_string()); print(R[R.task=='A year hidden'].pivot(index='region',columns='hidden',values='typical_miss').round(1).to_string())

@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0,'work/exp'); from run_regions import *
+import sys; from run_regions import *
 r=regions.england(); D=r['data']; out=[]
 for L in (0,.15,.25,.35,.45,.55,.65):
     sh=[(y,(L if y==1349 else m),s,w) for (y,m,s,w) in r['shocks']]; f=shockgrowth(sh,r['drains']); d=dict(assumed_loss_1349=L)

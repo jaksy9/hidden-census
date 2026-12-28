@@ -1,6 +1,6 @@
 """How many people lived in every country in every century: three published world estimates and, where there are counts, the counts"""
 import numpy as np, pandas as pd, sys, re
-sys.path.insert(0,'/home/claude/night/atlas'); from wikipedia_page import text,tables,rows
+from wikipedia_page import text,tables,rows
 from method import *
 CEN=[1000,1100,1200,1300,1400,1500,1600,1700,1800]
 G={ # group: (today's countries or old regions, McEvedy row, Maddison row)

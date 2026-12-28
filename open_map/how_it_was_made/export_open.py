@@ -1,14 +1,16 @@
-"""Writes the open map as plain tables into the repository folder open_map/. Runs after all.sh in this folder."""
+"""Writes the open map as plain tables. Runs after all.sh. Without an argument the tables go to the work folder and nothing in open_map/ changes:
+HIDDEN_CENSUS_MAP=open PYTHONPATH=research/atlas python open_map/how_it_was_made/export_open.py [folder]"""
 import sys,json,re,pickle,gzip,unicodedata,numpy as np,pandas as pd
-sys.path.insert(0,'/home/claude/night/atlas/open'); sys.path.insert(0,'/home/claude/night/atlas')
+from where import B, CHINA, REPO, SRC, OPEN
+assert OPEN, 'set HIDDEN_CENSUS_MAP=open'
 import atlas as X, data_open as DO, data_gov as Z
 from pathlib import Path
-O=Path('/home/claude/hidden-census/open_map'); O.mkdir(exist_ok=True); C,M=X.C,X.M; INV={v:k for k,v in X.NAME.items()}
+O=Path(sys.argv[1] if len(sys.argv)>1 else B+'export'); O.mkdir(exist_ok=True); C,M=X.C,X.M; INV={v:k for k,v in X.NAME.items()}
 # ------------------------------------------------ regions
 FIX={'Sjaælland':'Sjælland','Orebro':'Örebro','Aoste':'Aosta','Turin':'Torino','Laoighis':'Laois','Barletta-Andria Trani':'Barletta-Andria-Trani','Bozen':'Bolzano (Bozen)','Crotene':'Crotone','Sankt Gallen':'St. Gallen','Lucerne':'Luzern','Severno-Backi':'Severno-Bački','Južno-Backi':'Južno-Bački','Zapadno-Backi':'Zapadno-Bački'}
 ALL={'LVA':'Latvia','MLT':'Malta','SVN':'Slovenia','MKD':'North Macedonia','MNG':'Mongolia'}
 ISO=dict(l.split('=') for l in 'ENG=England,WAL=Wales,SCO=Scotland,IRL=Ireland,DNK=Denmark,FRO=Faroe Islands,SWE=Sweden,NOR=Norway,FIN=Finland,ALD=Finland,FRA=France,MCO=Monaco,BEL=Belgium,LUX=Luxembourg,NLD=Netherlands,DEU=Germany,POL=Poland,CZE=Czechia,SVK=Slovakia,CHE=Switzerland,LIE=Liechtenstein,AUT=Austria,HUN=Hungary,ROU=Romania,ESP=Spain,AND=Andorra,GIB=Gibraltar,PRT=Portugal,ITA=Italy,SMR=San Marino,VAT=Vatican,SRB=Serbia,KOS=Kosovo,BIH=Bosnia and Herzegovina,HRV=Croatia,SVN=Slovenia,MNE=Montenegro,MKD=North Macedonia,ALB=Albania,GRC=Greece,BGR=Bulgaria,TUR=Turkey,RUS=Russia,UKR=Ukraine,BLR=Belarus,LTU=Lithuania,LVA=Latvia,EST=Estonia,MDA=Moldova,ISL=Iceland,MLT=Malta,JPN=Japan,KOR=Korea,MNG=Mongolia,CNP=China,CNO=China'.split(','))
-chi=pd.read_csv('/home/claude/hidden-census/research/china/china_map_1820.csv').set_index('id'); prov=chi.region.to_dict(); cname={i:n for i,n in chi['name'].items()}
+chi=pd.read_csv(CHINA+'china_map_1820.csv').set_index('id'); prov=chi.region.to_dict(); cname={i:n for i,n in chi['name'].items()}
 sz=X.R[['country','region']].drop_duplicates(); BS=M.BS; rows=[]
 rid=lambda b: 'CHN:'+b[4:] if b[:4] in('CNP:','CNO:') else b[:4]+FIX[b[4:]].replace('Bolzano (Bozen)','Bolzano') if b[4:] in FIX else b
 for g_,b in sz.values:
@@ -17,7 +19,7 @@ for g_,b in sz.values:
     elif n=='all': n=ALL[b[:3]]
     ch=b[:4] in('CNP:','CNO:'); rows.append((rid(b),{'BEL:Luxembourg':'Luxembourg (province of Belgium)','LUX:Luxembourg':'Luxembourg (district)'}.get(b,FIX.get(n,n)),g_,ISO[b[:3]],p,None if ch else round(BS['lat'][b],4),None if ch else round(BS['lon'][b],4),round(BS.l[b],1)))
 OTHER={'DEU:Bayern':'Bavaria','DEU:Hessen':'Hesse','DEU:Mecklenburg-Vorpommern':'Mecklenburg-Western Pomerania','DEU:Niedersachsen':'Lower Saxony','DEU:Nordrhein-Westfalen':'North Rhine-Westphalia','DEU:Rheinland-Pfalz':'Rhineland-Palatinate','DEU:Sachsen':'Saxony','DEU:Sachsen-Anhalt':'Saxony-Anhalt','DEU:Thüringen':'Thuringia','AUT:Kärnten':'Carinthia','AUT:Niederösterreich':'Lower Austria','AUT:Oberösterreich':'Upper Austria','AUT:Steiermark':'Styria','AUT:Tirol':'Tyrol','CHE:Luzern':'Lucerne','CHE:Genève':'Geneva','CHE:Graubünden':'Grisons','CHE:Ticino':'Tessin','CHE:Zürich':'Zurich','CHN:208':'Beijing;Peking','CHN:104':'Nanjing;Nanking','CHN:215':'Shanghai','CHN:247':'Wuhan','CHN:67':'Canton;Hong Kong','CHN:294':'Kunming','CHN:218':'Soochow','ENG:Shropshire':'Salop','ENG:Hampshire':'Southampton','SWE:Skåne':'Scania','SWE:Dalarna':'Kopparberg'}
-RG=pd.DataFrame(rows,columns='region_id region country state_today province_1820 lat lon land_km2'.split()).sort_values(['country','region_id']); assert RG.region_id.is_unique; assert set(OTHER)<=set(RG.region_id); RG.insert(2,'other_names',RG.region_id.map(OTHER)); RG.insert(5,'larger_region',RG.region_id.map(pd.read_csv(O/'how_it_was_made/larger_regions.csv').set_index('region_id').larger_region)); RG.to_csv(O/'regions.csv',index=False)
+RG=pd.DataFrame(rows,columns='region_id region country state_today province_1820 lat lon land_km2'.split()).sort_values(['country','region_id']); assert RG.region_id.is_unique; assert set(OTHER)<=set(RG.region_id); RG.insert(2,'other_names',RG.region_id.map(OTHER)); RG.insert(5,'larger_region',RG.region_id.map(pd.read_csv(REPO+'open_map/how_it_was_made/larger_regions.csv').set_index('region_id').larger_region)); RG.to_csv(O/'regions.csv',index=False)
 nm=RG.set_index('region_id').region; YY=[1000,1100,1200,1300,1400,1500,1600,1700,1720,1750,1780,1800]
 H=pd.DataFrame({str(y):M.hb(y) for y in YY}); extra=set(H.index)-set(sz.region); print('regions in HYDE sums but not in the map:',extra); H=H[H.index.isin(sz.region)]; H.index=[rid(b) for b in H.index]; H.round(1).rename_axis('region_id').reset_index().sort_values('region_id').to_csv(O/'hyde.csv',index=False)
 # ------------------------------------------------ sources
@@ -102,10 +104,10 @@ ids=set(RG.region_id)
 for r in PA.itertuples(index=False):
     if rid(r.base) in ids: pr.append((INV[r.country],r.scheme,un(r.unit),rid(r.base),round(float(r.weight),4)))
 # China: raw counts by old unit, and the main old unit of every prefecture of 1820
-cn=pd.read_csv('china_open.csv') if Path('china_open.csv').exists() else pd.read_csv('/home/claude/night/atlas/open/china_open.csv'); W=X.PA[X.PA.country=='China']; V=X.CO[X.CO.country=='China']; per={'1207':6.36,'1290':4.46,'1223':5.4}
+cn=pd.read_csv(SRC+'china_open.csv'); W=X.PA[X.PA.country=='China']; V=X.CO[X.CO.country=='China']; per={'1207':6.36,'1290':4.46,'1223':5.4}
 own={(int(y),int(i)):v for y,i,v in cn[['year','id','counted_in_book']].values}
 for sc,sid,what,kind in (('1102','songshi','households','tax list'),('1207','jinshi','households','tax list'),('1223','wenxian','households','tax list'),('1290','yuanshi','households','tax list'),('1393','ming','households, provinces divided by the county values of 1461','tax list'),('1820','qing','people of all ages with the garrisons','count')):
-    v=V[V.scheme==sc]; m93=pd.read_csv('/home/claude/hidden-census/research/china/china_map_1393.csv').set_index('id').counted
+    v=V[V.scheme==sc]; m93=pd.read_csv(CHINA+'china_map_1393.csv').set_index('id').counted
     for u,x in zip(v.unit,v.value):
         i=u.split(' ')[0]; n=own[int(sc),int(i)] if sc in('1102','1820') else x/per[sc] if sc in per else m93[int(i)]
         if n!=n: continue
@@ -119,7 +121,7 @@ Kc=X.Country('China',sorted(b for b in sz[sz.country=='China'].region)); cs=[]
 for (y,sc,u,v,WW) in Kc.anch:
     cov=np.clip(WW.sum(0),0,1); solo=(WW*(WW@np.ones(len(Kc.b)))[:,None]).max(0); cs+=[(y,rid(b),float(f'{s:.6g}'),round(float(c),3),round(float(o),2)) for b,s,c,o in zip(Kc.b,Kc.P[y],cov,solo)]
 pd.DataFrame(cs,columns='year region_id share covered regions_in_unit'.split()).to_csv(O/'china_shares.csv',index=False)
-rf=X.RF; held=eval([l for l in open('/home/claude/night/atlas/open/log_ranges.txt') if l.startswith('{')][0]); json.dump({'held_percent':{INV[k]:int(v) for k,v in held.items()},**{k:dict(time=float(np.exp(p[0])),count=float(np.exp(p[1])),size=float(p[2]),widen=float(w)) for k,p,w in (('other',rf['other'],rf['widen']),('China',rf['china'],1.))}},open(O/'range.json','w'),indent=1)
+rf=X.RF; held=eval([l for l in open(B+'log_ranges.txt') if l.startswith('{')][0]); json.dump({'held_percent':{INV[k]:int(v) for k,v in held.items()},**{k:dict(time=float(np.exp(p[0])),count=float(np.exp(p[1])),size=float(p[2]),widen=float(w)) for k,p,w in (('other',rf['other'],rf['widen']),('China',rf['china'],1.))}},open(O/'range.json','w'),indent=1)
 # ------------------------------------------------ country totals, cells, towns
 T=X.T[X.T.group.isin(sz.country)][['group','year','people','low','high']].rename(columns={'group':'country'}); hh=X.R.groupby(['country','year']).hyde.sum(); T['hyde_people']=[hh[a,b] for a,b in T[['country','year']].values]
 sig=lambda v,n: float(f'{v:.{n}g}'); 
@@ -136,7 +138,10 @@ def alt(r):
     return ';'.join(out[:14])
 g['other_names']=[alt(r) for _,r in g.iterrows()]; g[['name','other_names','latitude','longitude','population','region_id']].rename(columns={'name':'town','latitude':'lat','longitude':'lon','population':'people_today'}).round(3).sort_values('people_today',ascending=False).to_csv(O/'towns.csv',index=False); print(len(g),'towns')
 # ------------------------------------------------ estimates, worked out by the public code from these tables
-sys.path.insert(0,'/home/claude/hidden-census'); from hidden_census import openmap as OM; OM.table.cache_clear(); OM._ground.cache_clear(); OM._country.cache_clear(); OM._range.cache_clear()
+for f in ('disasters.csv','tests.csv'):   # not made here: written by hand, and worked out with the public code
+    if not (O/f).exists(): (O/f).write_bytes(Path(REPO+'open_map/'+f).read_bytes())
+X.R.assign(region_id=X.R.region.map(rid))[['region_id','year','people']].to_csv(O/'estimates.csv',index=False)   # the public code wants a first version, for the years between the centuries; replaced below
+sys.path.insert(0,REPO); from hidden_census import openmap as OM; OM.DATA=O; OM.table.cache_clear(); OM._ground.cache_clear(); OM._country.cache_clear(); OM._range.cache_clear()
 R=OM.rebuild(); o=X.R.assign(region_id=X.R.region.map(rid)).merge(R,on=['region_id','year'],suffixes=('_a','')); print('public code against the build: largest difference in %',{c:round(100*float((np.abs(o[c]-o[c+'_a'])/o[c+'_a']).max()),3) for c in('people','low','high')},'same evidence',round(100*(o.evidence==o.evidence_a).mean(),2))
 hy=pd.read_csv(O/'hyde.csv').set_index('region_id'); R['hyde_people']=[hy.loc[a,str(b)] for a,b in zip(R.region_id,R.year)]; r3=lambda v:int(round(v,-max(0,int(np.floor(np.log10(max(v,1))))-2)))
 for c in('people','low','high','hyde_people'): R[c]=[r3(v) for v in R[c]]

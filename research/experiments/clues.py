@@ -1,7 +1,7 @@
 """Which clue helps most? Invented histories with known truth on England's map, 1086-1801 (twin experiment).
 Error sizes of the clues follow lit/evidence.md where a number exists; the others are my assumptions (marked A)."""
 import os; os.environ['OPENBLAS_NUM_THREADS']='1'
-import sys,json; sys.path.insert(0,'work/exp'); from run_regions import *
+import sys,json; from run_regions import *
 reg=regions.england(); D=reg['data']; co=reg['coords']; n=len(D); ys=list(range(1086,1802,5))+[1801]; ys=sorted(set(ys+[1290,1377,1600,1761]))
 def ens(seed,M,shocks,drains):
     P=best(6); S=[histsim.simulate(co,1066,1801,ys,np.log(D[1086].mean())*np.ones(n),shocks,drains,M=M//6,seed=seed+i,p=p) for i,p in enumerate(P)]
@@ -46,4 +46,4 @@ if __name__=='__main__':
     rg=np.random.default_rng(0); T=ens(900,240,real,[(1350,1500,.004,.003)])[rg.permutation(240)[:80]]; pk=ens(100,9000,real,[(1350,1500,.004,.003)]); pv=ens(300,9000,vague,[])
     b='counts 1086, 1801'; names=['count 1377','count 1600','tax lists (4 extra years)','baptisms and burials from 1550','building dates (6 regions)','wages (whole country)','town sizes (every 100 years)','pollen (every 100 years)']
     A=run(T,pv,{'only the counts of 1086 and 1801':[b],**{'+ '+x:[b,x] for x in names},'+ everything':[b]+names}); B=run(T,pk,{'only the counts of 1086 and 1801':[b],**{'+ '+x:[b,x] for x in names},'+ all without 1377/1600':[b]+names[2:],'+ everything':[b]+names})
-    R=pd.DataFrame({'county, dates of disasters unknown':{k:v[0] for k,v in A.items()},'country total, unknown':{k:v[1] for k,v in A.items()},'county, dates known':{k:v[0] for k,v in B.items()},'country total, known':{k:v[1] for k,v in B.items()},'+-':{k:v[2] for k,v in B.items()}}); print(R.round(1).to_string()); R.to_csv('work/exp/clues_result.csv')
+    R=pd.DataFrame({'county, dates of disasters unknown':{k:v[0] for k,v in A.items()},'country total, unknown':{k:v[1] for k,v in A.items()},'county, dates known':{k:v[0] for k,v in B.items()},'country total, known':{k:v[1] for k,v in B.items()},'+-':{k:v[2] for k,v in B.items()}}); print(R.round(1).to_string()); R.to_csv(OUT+'clues_result.csv')

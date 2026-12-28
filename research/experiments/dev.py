@@ -1,5 +1,5 @@
 
-import sys; sys.path.insert(0,'work/exp')
+import sys; from where import DATA, OUT
 import numpy as np, pandas as pd, histsim, bench, os
 os.environ['OPENBLAS_NUM_THREADS']='1'
 def crps_ens(ens,y):   # ensemble CRPS on log population, mean over units

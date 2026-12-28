@@ -153,6 +153,22 @@ The table of Castile adds up to its printed total exactly. The one of Spain in 1
 | `central.py`, `central_towns.py` | Hungary and the Czech lands: the counts, and the towns that place the old counties. The table of 1495 is not in the repo, because the article is under copyright |
 | `germany.py`, `germany_territories.csv`, `germany_test.py` | the 21 German series, how they become regions, and the comparison with HYDE |
 | `method.py`, `tests.py`, `gpfit.py` | the method, the list of hidden counts, and the search for the best rule |
-| `ranges.py`, `totals.py`, `atlas.py`, `grid.py` | ranges, country totals, the atlas, the half-degree map. `all.sh` runs everything in order |
+| `ranges.py`, `totals.py`, `atlas.py`, `grid.py` | ranges, country totals, the atlas, the half-degree map |
+| `where.py`, `get_private_files.py`, `all.sh`, `same_as_before.py`, `requirements.txt` | where the files lie, how to fetch the private ones, the run from start to end, and the comparison with the map before |
 
-The code is a record of our run: it reads HYDE, the China files of [research/china](../china/README.md), the England squares and some tables that are not in this repo. Sources: [docs/sources.md](../../docs/sources.md), marked `research/atlas/README.md`. Tables from Wikipedia are CC BY-SA.
+## Work it out again
+
+This needs our private data set, because some tables may not be passed on. The [open map](../../open_map/README.md) needs nothing.
+
+```
+pip install -r research/atlas/requirements.txt
+python research/atlas/get_private_files.py NAME    # NAME of the private data set, and a commit of it if you do not want the newest; 77 files go to data/local/work/, which git ignores
+bash research/atlas/all.sh full                    # the map of this page
+bash research/atlas/all.sh open                    # the open map, with its tables
+```
+
+Each run starts from nothing, takes under a minute and ends with a comparison, which is an error from 0.001 % difference. On 28 December 2026 both maps came out the same as our saved copies: all 11,538 numbers and both ends of their ranges, with a largest difference below 0.001 %. Against the published `open_map/estimates.csv`, 94 of the 34,614 numbers are one person higher, all of them below 100 people: the published table cut off their decimals. Made with code `20cbe899e14e8ed615ada6e95bc434a708d23b73` and the private data set at `ebdddb89b889152a96023d754250c0dbf0b35833`. Nothing in `open_map/` is changed by a run.
+
+Taken as they are, not worked out again: the list of map cells with their region of today, the borders of the Chinese prefectures as cells (`research/china/ground.py`), the England squares, the Danish parishes with their places, and the map of 1470. The pictures on this page have no script here.
+
+Sources: [docs/sources.md](../../docs/sources.md), marked `research/atlas/README.md`. Tables from Wikipedia are CC BY-SA.
