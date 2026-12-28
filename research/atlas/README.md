@@ -143,7 +143,7 @@ The table of Castile adds up to its printed total exactly. The one of Spain in 1
 | File | What it is |
 |---|---|
 | `atlas_countries.csv` | people by country and century with range, beside HYDE |
-| `atlas_regions_free.csv` | the same by region (China worked out again on 28 December 2026 with code `7812c76b6862287e838abbfcc9731a7c277f7df8` and the private data set at `c96ac85614ea77914e5aeabc1468c27bd1dac9b4`; the pictures on this page still show it before), for the countries whose sources may be shared. England, the Netherlands, Italy, Spain, Sweden and Denmark are left out because of the rights |
+| `atlas_regions_free.csv` | the same by region (China worked out again on 28 December 2026 with code `337f59bbef6c5a347d41e3de5e947a7c4bea70c9` and the private data set at `c96ac85614ea77914e5aeabc1468c27bd1dac9b4`; the pictures on this page still show it before), for the countries whose sources may be shared. England, the Netherlands, Italy, Spain, Sweden and Denmark are left out because of the rights |
 | `atlas_regions_ireland_noncommercial.csv` | the same for Ireland. **Not for commercial use** (CC BY-NC-SA), because of the houses by county |
 | `atlas_tests.csv` | the hidden counts, with the share of people in the wrong region |
 | `atlas_tests_compare.csv`, `compare.py` | the same with the simpler rules, and the uncertainty of the averages |

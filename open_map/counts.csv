@@ -3670,7 +3670,7 @@ China,1393,1393,Chizhou Fu (27),14198.0,"households, provinces divided by the co
 China,1393,1393,Chu Zhou (28),7533.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Chuzhou Fu (30),191718.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Daming Fu (35),40248.0,"households, provinces divided by the county values of 1461",tax list,ming
-China,1393,1393,Datong Fu (36),12948.0,"households, provinces divided by the county values of 1461; uncertain, 豐鎮廳, 陽高縣, 天鎮縣: 3 of its 10 counties of 1820 were a guard or native land in the Ming, without a number",tax list,ming
+China,1393,1393,Datong Fu (36),12948.0,"households, provinces divided by the county values of 1461; uncertain, 豐鎮廳, 陽高縣, 天鎮縣: 3 of its 10 counties of 1820 were guards or land beyond the wall in the Ming, without a number",tax list,ming
 China,1393,1393,Dai Zhou (37),16706.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,De'an Fu (38),10915.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Dengzhou Fu (39),67629.0,"households, provinces divided by the county values of 1461",tax list,ming
@@ -3721,7 +3721,7 @@ China,1393,1393,Jianchang Fu (102),79452.0,"households, provinces divided by the
 China,1393,1393,Jianning Fu (103),184386.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Jiangning Fu (104),108221.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Jiang Zhou (105),40652.0,"households, provinces divided by the county values of 1461",tax list,ming
-China,1393,1393,Jie Zhou (106),2548.0,"households, provinces divided by the county values of 1461",tax list,ming
+China,1393,1393,Jie Zhou (106),2548.0,"households, provinces divided by the county values of 1461; uncertain, 西固城: a garrison of the Ming beside its 3 counties, without a number",tax list,ming
 China,1393,1393,Jie Zhou (107),39956.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Jinhua Fu (108),234983.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Jing Zhou (110),7403.0,"households, provinces divided by the county values of 1461",tax list,ming
@@ -3749,13 +3749,13 @@ China,1393,1393,Luzhou Fu (143),27526.0,"households, provinces divided by the co
 China,1393,1393,Lu Zhou (144),14643.0,"households, provinces divided by the county values of 1461; uncertain, 九姓長官司: native land of the Ming beside its 4 counties, without a number",tax list,ming
 China,1393,1393,Lu'an Fu (145),87709.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Luoding Zhou (146),5365.0,"households, provinces divided by the county values of 1461; uncertain, 羅定州: it has no number, and the two counties that have one were founded in 1577",tax list,ming
-China,1393,1393,Mao Zhou (147),1208.0,"households, provinces divided by the county values of 1461; uncertain, 瓦寺, 靜州, 岳希, 隴木, 沙壩, 實大關: native land of the Ming beside its 2 counties, without a number",tax list,ming
+China,1393,1393,Mao Zhou (147),1208.0,"households, provinces divided by the county values of 1461; uncertain, nine native offices beside its 2 counties, without a number",tax list,ming
 China,1393,1393,Mei Zhou (149),5284.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Mian Zhou (151),4529.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Nan’an Fu (153),9534.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Nanchang Fu (154),248844.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Nankang Fu (155),36389.0,"households, provinces divided by the county values of 1461",tax list,ming
-China,1393,1393,Nanning Fu (156),14047.0,"households, provinces divided by the county values of 1461; uncertain, 上思州: its number cannot be read",tax list,ming
+China,1393,1393,Nanning Fu (156),14047.0,"households, provinces divided by the county values of 1461; uncertain, 上思州: its number cannot be read, and 遷隆峒, a small native post, has none",tax list,ming
 China,1393,1393,Nanxiong Zhou (157),10945.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Nanyang Fu (158),32559.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Ningpo Fu (159),187618.0,"households, provinces divided by the county values of 1461",tax list,ming
@@ -3833,6 +3833,7 @@ China,1393,1393,Yingzhou Fu (279),35494.0,"households, provinces divided by the 
 China,1393,1393,Yongchun Zhou (282),14563.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Yongping Fu (283),18707.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Yongzhou Fu (286),34492.0,"households, provinces divided by the county values of 1461",tax list,ming
+China,1393,1393,Yulin Fu (288),2306.0,"households, provinces divided by the county values of 1461; uncertain, 榆林縣, 懷遠縣: 2 of its 5 counties of 1820 were a guard or native land in the Ming, without a number",tax list,ming
 China,1393,1393,Yulin Zhou (289),19777.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Yuanzhou Fu (291),10042.0,"households, provinces divided by the county values of 1461",tax list,ming
 China,1393,1393,Yuanzhou Fu (292),74049.0,"households, provinces divided by the county values of 1461",tax list,ming
