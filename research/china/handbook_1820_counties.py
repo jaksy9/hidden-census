@@ -3,7 +3,7 @@ Needs yi1820.pkl (from handbook_1820_text.py). Writes handbook_1820_counties.csv
 A sign that the scan lost is □. prefectures_1820.csv gives every prefecture the number that it has in the list of Zheng and Wu."""
 import re, pickle, bisect, pandas as pd
 # signs that the two old books write in more than one way
-SAME = dict('''髙高 懐懷 衞衛 夀壽 寿壽 㤗泰 濵濱 亷廉 㢘廉 䖍虔 䕫夔 劒劍 劔劍 劎劍 逺遠 寜寧 寕寧 甯寧 徳德 隂陰 縂總 鄊鄉 鄕鄉 郷鄉 冝宜 乆久 荘莊 贑贛 㑹會 㣲微 厯歷 曆歷 歴歷 黄黃 緜綿 㟁岸 塩鹽 鹻鹼 宻密 寳寶 峯峰 閒間 閑間 邱丘 榖穀 稾藁 稿藁 䝉蒙 畧略 襃褒 臯皋 雎睢 温溫 呉吳 强強 内內 叙敘 凉涼 眞真 鎭鎮 靑青 鷄雞 淸清 𥳑簡 陜陝 恵惠 虚虛 豊豐 随隨 汜氾 淛浙 閺閿 闅閿 卭邛 兖兗 栁柳 栢柏 巌巖 岩巖 澂澄 秘祕 闗關 関關 臈臘 葢蓋 㐮襄 羙美 慿憑 凭憑 晋晉 為爲 滙匯 鳯鳳 蘓蘇 疏疎 羗羌 潜潛 静靜 即卽 豋登 逰游 遊游 賔賓 濬浚 歩步 冨富 舘館 朐胊 増增 掲揭 筦莞 邉邊 縁緣 禄祿 隠隱 未米 渑澠 黾黽 雒洛 栖棲 峩峨 楡榆 磘瑤 郞郎 戸戶 户戶 逹達 衮袞 㫤昌 茘荔 祈祁 于於 谿溪 涞淶 渉涉 脩修 愽博 遥遙 徴徵 皐皋 䑓臺 𤋮熙 砦寨 㠄嶍'''.split())
+SAME = dict('''眀明 髙高 懐懷 衞衛 夀壽 寿壽 㤗泰 濵濱 亷廉 㢘廉 䖍虔 䕫夔 劒劍 劔劍 劎劍 逺遠 寜寧 寕寧 甯寧 徳德 隂陰 縂總 鄊鄉 鄕鄉 郷鄉 冝宜 乆久 荘莊 贑贛 㑹會 㣲微 厯歷 曆歷 歴歷 黄黃 緜綿 㟁岸 塩鹽 鹻鹼 宻密 寳寶 峯峰 閒間 閑間 邱丘 榖穀 稾藁 稿藁 䝉蒙 畧略 襃褒 臯皋 雎睢 温溫 呉吳 强強 内內 叙敘 凉涼 眞真 鎭鎮 靑青 鷄雞 淸清 𥳑簡 陜陝 恵惠 虚虛 豊豐 随隨 汜氾 淛浙 閺閿 闅閿 卭邛 兖兗 栁柳 栢柏 巌巖 岩巖 澂澄 秘祕 闗關 関關 臈臘 葢蓋 㐮襄 羙美 慿憑 凭憑 晋晉 為爲 滙匯 鳯鳳 蘓蘇 疏疎 羗羌 潜潛 静靜 即卽 豋登 逰游 遊游 賔賓 濬浚 歩步 冨富 舘館 朐胊 増增 掲揭 筦莞 邉邊 縁緣 禄祿 隠隱 未米 渑澠 黾黽 雒洛 栖棲 峩峨 楡榆 磘瑤 郞郎 戸戶 户戶 逹達 衮袞 㫤昌 茘荔 祈祁 于於 谿溪 涞淶 渉涉 脩修 愽博 遥遙 徴徵 皐皋 䑓臺 𤋮熙 砦寨 㠄嶍'''.split())
 norm = lambda s: ''.join(SAME.get(c, c) for c in str(s))
 # headings that the text on Wikisource has lost or that stand under the name of the province: volume: prefecture
 HEAD = {4:'順天府',6:'保定府',12:'大名府',24:'江寧府',26:'蘇州府',36:'安慶府',46:'太原府',57:'濟南府',68:'開封府',82:'西安府',100:'杭州府',113:'南昌府',123:'武昌府',131:'長沙府',141:'成都府',154:'福州府',164:'廣州府',172:'桂林府',178:'雲南府',185:'貴陽府'}
@@ -39,7 +39,7 @@ def entries():
     return d
 def told(text):
     """what the book says of a county from the Ming on: the words that name its prefecture then and now"""
-    t = norm(re.sub(r'[\s\u3000]', '', text)); a = [m.start() for m in re.finditer('明(?!帝|堂|年|昌|珍|玉|德|道|州|縣|元|中|統|史)', t)]; now = t.find('本朝'); a = [k for k in a if now < 0 or k < now] or a; return t[a[-1]:][:90] if a else ''
+    t = norm(re.sub(r'[\s\u3000]', '', text)); a = [m.start() for m in re.finditer('明(?!帝|堂|年|昌|珍|玉|德|道|州|縣|元|中|統志|史)', t)]; now = t.find('本朝'); a = [k for k in a if now < 0 or k < now] or a; return t[a[-1]:][:90] if a else ''
 if __name__ == '__main__':
     d = entries(); P = pd.read_csv('prefectures_1820.csv').set_index(['province', 'prefecture']).PrefID; d['PrefID'] = pd.array([P[a, b] for a, b in zip(d.province, d.prefecture)], 'Int64'); d['since_the_ming'] = d.text.map(told)
     d.drop(columns='text').to_csv('handbook_1820_counties.csv', index=False); print(len(d), 'counties in', d.groupby(['province', 'prefecture']).ngroups, 'prefectures')

@@ -1,11 +1,11 @@
 """Puts every Ming county of 1461 into its prefecture of 1820. The source is the imperial handbook of 1820 (嘉慶重修一統志): it names every county under its prefecture, tells its history since the Ming, and lists the counties that were given up since.
 1. By name: the county stands in the handbook under the same signs, once in its province (the two books write some signs differently, see SAME in handbook_1820_counties.py).
 2. By hand: ming_counties_by_hand.csv, for counties that were renamed, raised to a prefecture, joined to another one, or whose sign the scan lost. It gives the entry of 1820, or the words of the handbook that settle it. This script looks both up and stops if one is not there.
-Nothing is placed by its neighbours. Needs ming_counties_1461.csv, handbook_1820_counties.csv and yi1820.pkl. Writes ming_counties_1820.csv.
+Nothing is placed by its neighbours. One county cannot be placed by the book, 海門縣: see doubt(). Needs ming_counties_1461.csv, handbook_1820_counties.csv and yi1820.pkl. Writes ming_counties_1820.csv.
 china_doubt.csv marks the prefectures whose number the books do not settle:
 - a county or state stands in the book of 1461 without a number: the range gets wider by one more county of that Ming prefecture, as large as the largest tenth.
 - more than half of the counties of 1820 were a guard or native land in the Ming, for which the book gives no number: its li are not used, the prefecture counts as one without a count.
-- 海門縣 was joined to 通州 in 1672, so its li stand there. But the sea took its land and gave it back later, so a part of it may lie in the prefecture of Haimen of 1820, which has no li at all."""
+- 海門縣: see doubt()."""
 import re, pickle, bisect, numpy as np, pandas as pd
 from handbook_1820_counties import norm
 PROVINCES = {'直隸':(1,5), '江蘇 安徽':(6,18), '山西':(19,21), '山東':(22,25), '河南':(26,31), '陝西 甘肅':(32,37), '浙江':(38,48), '江西':(49,58), '湖北 湖南':(59,66), '四川':(67,73), '福建':(74,78), '廣東':(79,82), '廣西':(83,85), '雲南':(86,87), '貴州':(88,88)}
@@ -34,14 +34,16 @@ def place():
     m['PrefID'] = [int(P[(P.prefecture == p) & (P.province.isin(of[c]) | (p not in two))].PrefID.iloc[0]) for p, c in zip(m.prefecture_1820, m.chapter)]; return m
 # Where the li do not settle the number of a prefecture. doubt = half the width of the 80 % range that comes on top, as a logarithm; empty = the li are not used at all
 NO_NUMBER = [('靈璧縣', '鳳陽府', 49, 'its number is missing in the text'), ('上思州', '南寧府', 156, 'its number cannot be read'), ('懷安縣', '福州府', 54, 'it has no number, because it was given up before the text that we read was printed'),
-             ('羅定州', '肇慶府', 146, 'it has no number, and the two counties that have one were founded in 1577')]   # county, Ming prefecture, prefecture of 1820 (volume 42, page 80, and volume 176, page 73; the other two: 明一統志, chapters 74 and 81). 長武縣 and 天柱縣 have none either, but they were founded later, out of counties that have one
+             ('羅定州', '肇慶府', 146, 'it has no number, and the two counties that have one were founded in 1577'), ('龍州', '龍安府', 141, 'this state, later 平武縣, has no number, only three counties beside it')]   # county, Ming prefecture, prefecture of 1820 (volume 42, page 80, and volume 176, page 73; the other three: 明一統志, chapters 74, 81 and 70). 長武縣, 天柱縣, 新寧州 and 屏山縣 have none either: the first two were founded later out of counties that have one, the third on native land and in a prefecture marked for 上思州, the last on native land. The states of 太平府 in Guangxi have none, and its li are not used
 LATER = {215: 'Songjiang: its counties without a number were cut out of others that have one', 264: 'not in the map of 1393 anyway', 296: 'not in the map of 1393 anyway'}
 def doubt(m):
     li = m.groupby('PrefID').li.sum(); d = [(i, round(float(np.log(1+m.li[m.ming_prefecture == p].quantile(.9)/li[i])), 3), f'{c}: {why}') for c, p, i, why in NO_NUMBER]
-    sea = m.li[m.county == '海門縣'].item(); d.append((234, round(float(np.log(li[234]/(li[234]-sea))), 3), '海門縣: joined to it in 1672, after the sea had taken its land. Part of it may have lived in what is now Haimen Ting'))
+    # 海門縣 lay 100 li east of 通州. The sea took its land, in 1672 the rest was joined to 通州, and in 1768 Haimen Ting was founded on sandbanks that had risen there (volume 35, pages 76 and 112). So the book does not say
+    # on whose ground of 1820 its people had lived. They stay with Haimen Ting, whose ground lies east of 通州 as theirs did, but up to half of them, or all of them, may belong to 通州: both are marked
+    sea = li[74]; d += [(74, round(float(np.log(2)), 3), '海門縣: the sea took its land, and the ground of 1820 rose from the sea later'), (234, round(float(np.log(1+sea/li[234])), 3), '海門縣: its last land was joined to it in 1672, so a part of its people may have lived here')]
     K = pd.read_csv('handbook_1820_counties.csv'); K = K[K.county.str.contains('[縣州廳]$') & K.PrefID.isin(li.index) & ~K.province.isin(['雲南', '貴州'])]; have = set(zip(m.PrefID, m.county_1820)); K['no'] = [(p, c) not in have for p, c in zip(K.PrefID, K.county)]
     for i, x in K.groupby('PrefID'):   # guards and native land: the book of 1461 gives them no li
-        if x.no.mean() > .5 and i not in LATER: d.append((int(i), np.nan, f'{x.no.sum()} of its {len(x)} counties of 1820 were a guard or native land in the Ming, without a number'))
+        if x.no.mean() > .5 and i not in LATER and i != 74: d.append((int(i), np.nan, f'{x.no.sum()} of its {len(x)} counties of 1820 were a guard or native land in the Ming, without a number'))
     return pd.DataFrame([(1393, *x) for x in d], columns='year region doubt why'.split())
 if __name__ == '__main__':
     m = place(); m['chapter ming_prefecture county kind li prefecture_1820 PrefID found_by county_1820 volume page words'.split()].to_csv('ming_counties_1820.csv', index=False)
