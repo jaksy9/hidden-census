@@ -3,12 +3,20 @@ import numpy as np, pandas as pd, shapefile, shapely, pyproj, os
 from shapely.geometry import shape
 from hyde_corr import CORR
 F=''   # folder with the HYDE arrays, e.g. hyde35/popc_1800.npz
+CRS='+proj=aea +lat_1=25 +lat_2=47 +lat_0=0 +lon_0=105 +datum=WGS84'   # that of the shapes, to 60 m
 def read(n):
+    if not os.path.exists('zw/s/'+n+'.shp') and n=='ResearchArea': return areas()
     r=shapefile.Reader('zw/s/'+n,encoding='utf-8',encodingErrors='replace'); d=pd.DataFrame([list(x) for x in r.records()],columns=[x[0] for x in r.fields[1:]])
     d['geom']=[shapely.make_valid(shape(s.__geo_interface__)) for s in r.shapes()]; return d
 step=1/24; LO,LA=np.meshgrid(np.arange(73+step/2,136,step),np.arange(54-step/2,17,-step)); LO,LA=LO.ravel(),LA.ravel()
-crs=pyproj.CRS.from_wkt(open('zw/s/ResearchArea.prj').read()); X,Y=pyproj.Transformer.from_crs('EPSG:4326',crs,always_xy=True).transform(LO,LA)
+crs=pyproj.CRS.from_wkt(open('zw/s/ResearchArea.prj').read()) if os.path.exists('zw/s/ResearchArea.prj') else pyproj.CRS(CRS); X,Y=pyproj.Transformer.from_crs('EPSG:4326',crs,always_xy=True).transform(LO,LA)
 km=(111.32*step)**2*np.cos(np.radians(LA)); row,col=((90-LA)*12).astype(int),((LO+180)*12).astype(int)
+def areas():
+    """The prefectures of 1102 and 1820 without the shapes: names and counts from the table of Zheng and Wu (R11.pkl and R20.pkl in our private work files), and the middle of every prefecture from its cells."""
+    G=load(); o=[]
+    for f,l in (('R11.pkl','p11'),('R20.pkl','p20')):
+        d=pd.read_pickle(f)['ProvNAM PrefNAM PrefID POP RECORDS YEAR'.split()].copy(); k=G[l]>=0; w=np.bincount(G[l][k],km[k]); x,y=[np.bincount(G[l][k],km[k]*v[k])/np.where(w>0,w,1) for v in (X,Y)]; i=d.PrefID.astype(int).clip(upper=len(w)-1); d['geom']=[shapely.Point(a,b) for a,b in zip(x[i],y[i])]; o.append(d)
+    return pd.concat(o,ignore_index=True)
 def load():
     if os.path.exists('ground.npz'): z=np.load('ground.npz'); return {k:z[k] for k in z}
     tree=shapely.STRtree(shapely.points(X,Y)); R=read('ResearchArea')

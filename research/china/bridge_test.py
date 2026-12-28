@@ -1,6 +1,6 @@
 """Can we bridge the years between two counts? Hide 1290 (south) and 1207 (north), estimate them from 1102 and 1820, and check inside the gap with 1393 and 1461.
-Needs what hyde_test.py needs, HYDE 3.5 for 1300, 1400, 1800 and HYDE 3.2.1 for 1200 (paths in ground.py), pages.db, counts.csv and ming_placed.pkl (from ming_place.py)."""
-import re, numpy as np, pandas as pd, pyproj
+Needs what hyde_test.py needs, HYDE 3.5 for 1300, 1400, 1800 and HYDE 3.2.1 for 1200 (paths in ground.py), pages.db, counts.csv, ming_counties_1820.csv (from ming_place.py) and ming_placed.pkl (from ming_seats.py)."""
+import os, re, numpy as np, pandas as pd, pyproj
 from scipy.spatial import cKDTree
 import ground
 from units import Y1290, Y1207
@@ -25,18 +25,17 @@ def score(test,t,E,seed=0):
         print(f'  {n:34s}{wrong(t,e):5.1f} % ({lo:.0f} to {hi:.0f})   off by more than 2 times: {(f>2).mean()*100:3.0f} %   80 % within a factor of {np.exp(np.quantile(np.abs(r),.8)):.1f}'); out.append((test,len(t),n,round(wrong(t,e),1),round(lo,1),round(hi,1),round((f>2).mean()*100),round(float(np.exp(np.quantile(np.abs(r),.8))),2)))
 def four(d,y,h): return {'bridge':bridge(d.c1102,d.c1820,(y-1102)/718),'first count, nothing changes':d.c1102,'only 1820':d.c1820,'HYDE':d[h],'spread evenly':d.land}
 score('1290, south',S['count'],four(S,1290,'h1300')); Z=S[S.region!='Sichuan']; score('1290, south without Sichuan',Z['count'],four(Z,1290,'h1300')); score('1207, north',N['count'],four(N,1207,'h1200'))
-# --- 1461: li of every county, on the map
-M=pd.read_pickle('ming_placed.pkl'); ok=M.x.notna(); M.loc[ok,'X'],M.loc[ok,'Y']=pyproj.Transformer.from_crs(pyproj.CRS.from_wkt(open('zw/s/CountyPointsWithPopulation.prj').read()),ground.crs,always_xy=True).transform(M.x[ok].values,M.y[ok].values)
+# --- 1461: li of every county, in its prefecture of 1820 (ming_place.py) and in that of 1102. The latter follows from where its seat lies (ming_placed.pkl from ming_seats.py), if the seat was found by its name and in the right prefecture of 1820. The others go with most of the li of their prefecture of 1820
+M=pd.read_csv('ming_counties_1820.csv'); M['p20']=M.PrefID; seat=pd.read_pickle('ming_placed.pkl'); seat=seat[seat.name!='汾陽縣'].reset_index(drop=True); found=(M.kind=='county')&~M.county.isin(['慶雲縣','平度州','泰順縣','滑縣','建水縣','和曲州'])   # an earlier reading of the book had missed these six and all land that a prefecture ruled itself
+assert (M.li[found].values==seat.li.values).all() and (M.chapter[found].values==seat.chapter.values).all()
 def at(layer):
-    c=np.flatnonzero(G[layer]>=0); d,i=cKDTree(np.c_[ground.X,ground.Y][c]).query(np.c_[M.X.fillna(0),M.Y.fillna(0)]); return np.where(d<30000,G[layer][c[i]],-1)
-M['p11'],M['p20']=at('p11'),at('p20'); P={'北直隸':(1,5),'南直隸':(6,18),'山西':(19,21),'山東':(22,25),'河南':(26,31),'陝西':(32,37),'浙江':(38,48),'江西':(49,58),'湖廣':(59,66),'四川':(67,73),'福建':(74,78),'廣東':(79,82),'廣西':(83,85),'雲南':(86,87),'貴州':(88,88)}
+    X,Y=pyproj.Transformer.from_crs('EPSG:4497' if not os.path.exists('zw/s/CountyPointsWithPopulation.prj') else pyproj.CRS.from_wkt(open('zw/s/CountyPointsWithPopulation.prj').read()),ground.crs,always_xy=True).transform(seat.x.fillna(0).values,seat.y.fillna(0).values)
+    c=np.flatnonzero(G[layer]>=0); d,i=cKDTree(np.c_[ground.X,ground.Y][c]).query(np.nan_to_num(np.c_[X,Y],posinf=0,neginf=0)); return np.where((d<30000)&(seat.how=='name'),G[layer][c[i]],-1)
+M.loc[found,'p11'],M.loc[found,'s20']=at('p11'),at('p20'); M.loc[M.s20!=M.p20,'p11']=np.nan; most=M.dropna(subset=['p11']).groupby(['p20','p11']).li.sum().reset_index().sort_values('li').drop_duplicates('p20',keep='last').set_index('p20').p11; M['p11']=M.p11.fillna(M.p20.map(most)).fillna(-1).astype(int)
+P={'北直隸':(1,5),'南直隸':(6,18),'山西':(19,21),'山東':(22,25),'河南':(26,31),'陝西':(32,37),'浙江':(38,48),'江西':(49,58),'湖廣':(59,66),'四川':(67,73),'福建':(74,78),'廣東':(79,82),'廣西':(83,85),'雲南':(86,87),'貴州':(88,88)}
 M['prov']=M.chapter.map({c:p for p,(a,b) in P.items() for c in range(a,b+1)}); li=M.groupby('prov').li.sum()
 # --- 1393: real counts, southern capital region by prefecture, the rest by province
-one={6:'應天府',7:'鳳陽府',8:'蘇州府',9:'松江府',10:'常州府',11:'鎮江府',12:'揚州府',13:'淮安府'}; two={14:('廬州府','安慶府','懐寧'),15:('太平府','寧國府','宣城'),16:('池州府','徽州府','歙'),17:('廣德州',)*2+('x',)}; F=[]; seen={}
-for r in M.itertuples():
-    if r.chapter in two: a,b,k=two[r.chapter]; seen[r.chapter]=seen.get(r.chapter) or (b if k in r.county else None); F.append(seen[r.chapter] or a)
-    else: F.append(one.get(r.chapter))
-Lf=M.assign(f=F).groupby('f').li.sum(); m93=C[(C.book=='明史 地理志')&(C.year==1393)].set_index('unit').households; s=S.set_index('unit')
+Lf=M.groupby('ming_prefecture').li.sum(); m93=C[(C.book=='明史 地理志')&(C.year==1393)].set_index('unit').households; s=S.set_index('unit')
 U={'應天府':'集慶路','鳳陽府':'安豐路','蘇州府':'平江路','常州府':'常州路 江陰州','鎮江府':'鎮江路','揚州府':'揚州路','淮安府':'淮安路','廬州府':'廬州路','安慶府':'安慶路','太平府':'太平路','寧國府':'寧國路','池州府':'池州路','徽州府':'徽州路','廣德州':'廣德路'}
 A=pd.DataFrame([dict(unit=u,count=m93[u],c1290=s['count'][w],c1820=s.c1820[w],h1400=s.h1400[w],land=s.land[w],li=Lf[u]) for u,w in U.items()]); m=G['p20']==int(R20[R20.PrefNAM=='Songjiang Fu'].PrefID.iloc[0]); A.loc[len(A)]=['松江府',m93['松江府'],163931,G['c1820'][m].sum(),G['h1400'][m].sum(),km[m].sum(),Lf['松江府']]
 w=103/530; score('1393, southern capital region',A['count'],{'bridge':bridge(A.c1290,A.c1820,w),'first count, nothing changes':A.c1290,'only 1820':A.c1820,'HYDE':A.h1400,'spread evenly':A.land,'county values of 1461':A.li})
