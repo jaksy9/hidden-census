@@ -143,7 +143,7 @@ The table of Castile adds up to its printed total exactly. The one of Spain in 1
 | File | What it is |
 |---|---|
 | `atlas_countries.csv` | people by country and century with range, beside HYDE |
-| `atlas_regions_free.csv` | the same by region, for the countries whose sources may be shared. England, the Netherlands, Italy, Spain, Sweden and Denmark are left out because of the rights |
+| `atlas_regions_free.csv` | the same by region (China worked out again on 28 December 2026 with code `bd2e110fdcaddbedbc1e5bd55c1e351dbbb93043` and the private data set at `c96ac85614ea77914e5aeabc1468c27bd1dac9b4`; the pictures on this page still show it before), for the countries whose sources may be shared. England, the Netherlands, Italy, Spain, Sweden and Denmark are left out because of the rights |
 | `atlas_regions_ireland_noncommercial.csv` | the same for Ireland. **Not for commercial use** (CC BY-NC-SA), because of the houses by county |
 | `atlas_tests.csv` | the hidden counts, with the share of people in the wrong region |
 | `atlas_tests_compare.csv`, `compare.py` | the same with the simpler rules, and the uncertainty of the averages |
@@ -167,7 +167,7 @@ bash research/atlas/all.sh full                    # the map of this page
 bash research/atlas/all.sh open                    # the open map, with its tables
 ```
 
-Each run starts from nothing, takes under a minute and ends with a comparison, which is an error from 0.001 % difference. On 28 December 2026 both maps came out the same as our saved copies: all 11,538 numbers and both ends of their ranges, with a largest difference below 0.001 %. Against the published `open_map/estimates.csv`, 94 of the 34,614 numbers are one person higher, all of them below 100 people: the published table cut off their decimals. Made with code `20cbe899e14e8ed615ada6e95bc434a708d23b73` and the private data set at `ebdddb89b889152a96023d754250c0dbf0b35833`. Nothing in `open_map/` is changed by a run.
+Each run starts from nothing, takes under a minute and ends with a comparison, which is an error from 0.001 % difference. On 28 December 2026, before the repair of China, both maps came out the same as our saved copies: all 11,538 numbers and both ends of their ranges, with a largest difference below 0.001 %. Against the published `open_map/estimates.csv`, 94 of the 34,614 numbers are one person higher, all of them below 100 people: the published table cut off their decimals. Made with code `20cbe899e14e8ed615ada6e95bc434a708d23b73` and the private data set at `ebdddb89b889152a96023d754250c0dbf0b35833`. Nothing in `open_map/` is changed by a run. **Since the repair of China the comparison ends with "NOT THE SAME"** and names the countries: China against the saved copies, Italy and Austria against `open_map/estimates.csv`, because their older counts are not in this run. Any other country in that list is a fault.
 
 Taken as they are, not worked out again: the list of map cells with their region of today, the borders of the Chinese prefectures as cells (`research/china/ground.py`), the England squares, the Danish parishes with their places, and the map of 1470. The pictures on this page have no script here.
 

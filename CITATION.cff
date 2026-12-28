@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the open map as below, and the sources of the counts that matter: python -m hidden_census counts REGION"
 type: dataset
 title: "hidden-census, open map"
-version: "2026.12.28.2"
+version: "2026.12.28.3"
 url: "https://github.com/jaksy9/hidden-census"
 license: CC-BY-SA-4.0
 authors:
