@@ -203,8 +203,6 @@ on:
   workflow_run:
     workflows: [check]
     types: [completed]
-  pull_request_target:
-    types: [ready_for_review]
 permissions:
   contents: write
   pull-requests: read
@@ -223,3 +221,11 @@ jobs:
       - run: python3 tools/auto_merge.py
         env:
           GH_TOKEN: ${{ github.token }}""".splitlines()
+
+
+def test_ready_starts_the_check_and_the_check_starts_the_merge():
+    """GitHub blocks pull_request_target in public repositories, so "ready for review" has to go through the check."""
+    check = (ROOT / ".github" / "workflows" / "check.yml").read_text(encoding="utf-8")
+    assert check.startswith("name: check\n") and re.search(r"  pull_request:\n    types: \[.*\bready_for_review\b.*\]", check)
+    for file in (ROOT / ".github" / "workflows").glob("*.yml"):
+        assert "pull_request_target" not in file.read_text(encoding="utf-8")
