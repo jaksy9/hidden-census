@@ -3,7 +3,8 @@ Units (counties/provinces) are groups. Thousands of possible histories are simul
 How the hidden numbers move together with the known ones across these histories is then used to condition
 on the known numbers (ensemble smoother, Gaussian in log population)."""
 import numpy as np, pandas as pd
-RX = np.array([l.split() for l in open('work/exp/rx.txt').read().strip().splitlines()], float)
+from where import HERE
+RX = np.array([l.split() for l in open(HERE/'rx.txt').read().strip().splitlines()], float)
 
 def dist_km(c):
     la, lo = np.radians(c['lat'].values), np.radians(c['lon'].values)

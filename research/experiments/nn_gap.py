@@ -1,6 +1,6 @@
 """A neural network that has only ever seen invented histories, used to fill real gaps."""
 import os; os.environ['OPENBLAS_NUM_THREADS']='1'
-import sys,json,time; sys.path.insert(0,'work/exp')
+import sys,json,time; from where import DATA, OUT
 import numpy as np, pandas as pd, histsim, bench, regions; from dev import draw; from run_regions import cums
 from multiprocessing import Pool
 def feats(K,h,coords,shocks,drains):
@@ -43,7 +43,7 @@ if __name__=='__main__':
     os.environ['OPENBLAS_NUM_THREADS']='2'; nets=[]
     for s in range(3):
         m=MLPRegressor(hidden_layer_sizes=(96,96,48),activation='relu',alpha=1e-4,batch_size=2048,learning_rate_init=2e-3,max_iter=25,early_stopping=True,n_iter_no_change=4,random_state=s); m.fit(Z,Y); nets.append(m); print('net',s,'R2 on invented data',round(m.best_validation_score_,3),round(time.time()-t),'s',flush=True)
-    import pickle; pickle.dump((mu,sd,nets),open('work/exp/nn_gap.pkl','wb'))
+    import pickle; pickle.dump((mu,sd,nets),open(OUT+'nn_gap.pkl','wb'))
     rows=[]
     for reg in (regions.england(),regions.japan(),regions.ireland(),regions.sweden(),regions.denmark()):
         D=reg['data']; sh=[(y,m,0,None) for (y,m,s,w) in reg['shocks']]; dr=reg['drains']
@@ -51,5 +51,5 @@ if __name__=='__main__':
             for lab,S_,R_ in (('network trained on invented histories',sh,dr),('same network, disasters not told',[],[])):
                 x,b=feats({y:D[y].values for y in kn},h,reg['coords'],S_,R_); z=np.clip((x-mu)/sd,-5,5); p=np.exp(b+np.mean([m.predict(z) for m in nets],0)); tr=D[h]
                 rows.append(dict(region=reg['name'],hidden=h,method=lab,task='A year hidden',**bench.metrics(p,tr))); rows.append(dict(region=reg['name'],hidden=h,method=lab,task='B total known',**bench.metrics(p/p.sum()*tr.sum(),tr)))
-    R=pd.DataFrame(rows); R.to_csv('work/exp/nn_scores.csv',index=False)
+    R=pd.DataFrame(rows); R.to_csv(OUT+'nn_scores.csv',index=False)
     print(R.groupby(['region','task','method']).typical_miss.mean().unstack(['region','task']).round(1).to_string()); print(R[R.task=='A year hidden'].pivot_table(index='method',columns=['region','hidden'],values='typical_miss').round(1).to_string())

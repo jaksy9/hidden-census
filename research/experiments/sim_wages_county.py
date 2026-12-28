@@ -1,6 +1,6 @@
 
 import os; os.environ['OPENBLAS_NUM_THREADS']='1'
-import sys; sys.path.insert(0,'work/exp'); from run_regions import *; import smoother2
+import sys; from run_regions import *; import smoother2
 class Open(smoother2.Model):
     '''adds a surprise to yearly growth, one per 25-year block, shared by the country (sd GS per year)'''
     def __init__(s,*a,**k):
@@ -15,7 +15,7 @@ class Open(smoother2.Model):
 B={1190:3.10,1220:3.97,1250:4.23,1279:4.43,1315:4.69,1325:4.12,1348:4.81,1351:2.60,1400:2.08,1430:2.02,1450:1.90,1522:2.35,1541:2.83}
 reg=regions.england(); D=reg['data']; WY=list(range(1225,1800,25)); ys=sorted(set(list(D.columns)+list(B)+WY))
 
-W=pd.read_csv('work/data/england_real_wages.csv'); lw=np.convolve(np.pad(np.log(W.real_wage_index.astype(float).values),(1,1),mode='edge'),np.ones(3)/3,mode='valid'); mid=W.year_start.values+5.
+W=pd.read_csv(DATA+'england_real_wages.csv'); lw=np.convolve(np.pad(np.log(W.real_wage_index.astype(float).values),(1,1),mode='edge'),np.ones(3)/3,mode='valid'); mid=W.year_start.values+5.
 Sx=D.sum(); allk=list(D.columns)
 def wt(h,kn):
     a=max(y for y in kn if y<=h); b=min(y for y in kn if y>=h)
@@ -41,4 +41,4 @@ if __name__=='__main__':
     for (n,t,k) in L:
         for h in H:
             e=np.concatenate(R[c:c+4]); c+=4; e=e+np.random.default_rng(1).standard_normal(e.shape)*reg['sd'][h]; q=np.exp(np.percentile(e,[10,50,90],axis=0)); rows.append(dict(run=n,hidden=h,**bench.metrics(q[1],D[h].values,q[0],q[2])))
-    r=pd.DataFrame(rows); r.to_csv('work/exp/sim_wages_county.csv',index=False); print(r.pivot(index='run',columns='hidden',values='typical_miss').round(1).assign(mean=lambda d:d.mean(axis=1).round(1)).to_string()); print(r.pivot(index='run',columns='hidden',values='total_miss').round(0).to_string()); print(r.groupby('run')[['covered80','width80']].mean().round(0).to_string())
+    r=pd.DataFrame(rows); r.to_csv(OUT+'sim_wages_county.csv',index=False); print(r.pivot(index='run',columns='hidden',values='typical_miss').round(1).assign(mean=lambda d:d.mean(axis=1).round(1)).to_string()); print(r.pivot(index='run',columns='hidden',values='total_miss').round(0).to_string()); print(r.groupby('run')[['covered80','width80']].mean().round(0).to_string())

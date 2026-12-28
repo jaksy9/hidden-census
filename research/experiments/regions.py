@@ -1,9 +1,9 @@
 """Test regions. Disaster dates and rough sizes are general historical knowledge, given to every method that can use them;
 sizes are broad on purpose and were written down before the test regions were scored."""
 import numpy as np, pandas as pd
-D_='work/data/'
+from where import DATA
 def _r(f):
-    d=pd.read_csv(D_+f,index_col=0); return d
+    d=pd.read_csv(DATA+f,index_col=0); return d
 def england():
     d=_r('england_counties.csv'); d.columns=[int(c) for c in d.columns]; d=d[[1086,1290,1377,1600,1761,1801]].drop('Cornwall').astype(float)
     co=_r('england_coords.csv').loc[d.index]

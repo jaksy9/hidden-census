@@ -1,7 +1,8 @@
 """How wide must the ranges be? The spread of the misses on the hidden counts, as a function of what the rule itself expects, then checked on countries left out."""
 import numpy as np, pandas as pd, pickle
 from scipy.optimize import minimize
-X=pickle.load(open('/home/claude/night/atlas/build/gp_cases.pkl','rb')); a,tau=2.,400.
+from where import B
+X=pickle.load(open(B+'gp_cases.pkl','rb')); a,tau=2.,400.
 rows=[]
 for c in X:
     t=np.array(c['ys'],float); k=lambda d:a+np.exp(-np.abs(d)/tau); W,v=c['W'],c['v']
@@ -21,4 +22,4 @@ for k in np.arange(1,2,.05):
     cov=[np.mean(np.abs(D.z[D.country==n])<k*q80*sd(fit(D[(D.country!=n)&~ch]),D[D.country==n])) for n in D.country.unique() if n!='China']
     if np.mean(cov)>=.8: best=k; break
 print('\nwithout China: widen by',round(best,2),'so that countries left out are held in 80 %; now',round(100*np.mean(cov),1)); print('China on its own',np.round([np.exp(pc[0]),np.exp(pc[1]),pc[2]],3),round(100*np.mean(np.abs(D.z[ch])<q80*sd(pc,D[ch])),1)); p=dict(other=po,china=pc,widen=best)
-pickle.dump(p,open('/home/claude/night/atlas/build/range_fit.pkl','wb')); D.to_csv('/home/claude/night/atlas/build/tests_units.csv',index=False)
+pickle.dump(p,open(B+'range_fit.pkl','wb')); D.to_csv(B+'tests_units.csv',index=False)

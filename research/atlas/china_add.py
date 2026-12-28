@@ -1,8 +1,9 @@
 """China: the prefectures of 1820 are the regions; the counts of 1102, 1207 (north) and 1290 (south) come with their own borders, cut by where people lived in 1820"""
 import numpy as np, pandas as pd, sys, os
-A='/home/claude/night/atlas/build/'; B='/home/claude/night/bridge/'; sys.path.insert(0,B)
+from where import B as A, CHINA as B, WORK
+sys.path.insert(0,B)
 from units import Y1290, Y1207
-G=np.load(B+'ground.npz'); p11,p20,c=G['p11'],G['p20'],G['c1820']; m={y:pd.read_csv(B+f'china_map_{y}.csv').set_index('id') for y in (1102,1393,1820)}
+G=np.load(WORK+'bridge/ground.npz'); p11,p20,c=G['p11'],G['p20'],G['c1820']; m={y:pd.read_csv(B+f'china_map_{y}.csv').set_index('id') for y in (1102,1393,1820)}
 C=pd.read_pickle(A+'cells.pkl'); step=1/24; LO,LA=np.meshgrid(np.arange(73+step/2,136,step),np.arange(54-step/2,17,-step)); LO,LA=LO.ravel(),LA.ravel(); ca=((90-LA)*12).astype(int)*4320+((LO+180)*12).astype(int)
 ok=np.isin(p20,m[1820].index); d=pd.DataFrame(dict(a=ca[ok],p=p20[ok])).groupby(['a','p']).size().reset_index(name='n').sort_values('n').drop_duplicates('a',keep='last').set_index('a').p
 C['key']=C.row*4320+C.col; k=C.key.map(d); hit=k.notna()&C.iso.isin(['CHN','TWN','VNM','MMR','LAO','PRK','RUS','HKG','MAC','MNG']); C.loc[hit,'base']='CNP:'+k[hit].astype(int).astype(str)

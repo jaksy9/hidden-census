@@ -3,6 +3,7 @@ import numpy as np, pandas as pd, unicodedata, geonamescache, pickle, sys
 from scipy.spatial import cKDTree
 import central_towns as T
 from method import *
+from where import SRC, TXT
 cc_=('SK','HU','RO','RS','HR','UA','AT','SI','CZ','PL','BA'); ac=lambda s:unicodedata.normalize('NFD',s.replace('ş','ș').replace('ţ','ț').replace('đ','d').replace('Đ','D').replace('ł','l').replace('Ł','L')).encode('ascii','ignore').decode().lower(); ix={}
 for x in geonamescache.GeonamesCache(min_city_population=500).get_cities().values():
     if x['countrycode'] in cc_:
@@ -16,9 +17,9 @@ def place(units,isos):
     p=[(u,)+t for u,s in units.items() for t in towns(s)]; k=C.iso.isin(isos).values; xy=lambda a,o:np.c_[a,np.asarray(o)*.66]; i=cKDTree(xy([q[1] for q in p],[q[2] for q in p])).query(xy(C.lat[k].values,C.lon[k].values)); d=pd.DataFrame(dict(unit=[p[j][0] if x<.9 else '-' for j,x in zip(i[1],i[0])],base=C.base[k].values,iso=C.iso[k].values,h=pop[k],l=area[k]))
     tot=d.groupby('base')[['h','l']].sum(); g=d.groupby(['unit','base','iso'])[['h','l']].sum().reset_index(); g['w']=.5*g.h/g.base.map(tot.h).clip(lower=1e-9)+.5*g.l/g.base.map(tot.l); return g
 near=['HUN','SVK','ROU','SRB','HRV','UKR','AUT','SVN','BIH']; P05=place(h05,near); P95=place(h95,near); PCZ=place(czs,['CZE','POL'])
-V95={l.split('|')[0]:float(l.split('|')[1])*(1+3307225/2911190)/2 for l in open(A+'build/hungary1495.txt',encoding='utf8').read().split('\n') if l}   # middle of Kubinyi's lowest and highest number
+V95={l.split('|')[0]:float(l.split('|')[1])*(1+3307225/2911190)/2 for l in open(SRC+'hungary1495.txt',encoding='utf8').read().split('\n') if l}   # middle of Kubinyi's lowest and highest number
 V05={}
-for l in open(A+'build/hungary1805.txt',encoding='utf8').read().strip().split('\n'):
+for l in open(TXT+'hungary1805.txt',encoding='utf8').read().strip().split('\n'):
     u,a,b=[x.strip() for x in l.split(' | ')]; V05[u]=eval(a)+2*float(b)   # everybody but the nobles, and the noble men with as many women
 def country(P,V,iso):
     """the people of the old units shared out over today's regions of a country (inside a unit like the people of 1800, HYDE, and a little by land): region -> (people, [(region, part of it that the count covers)])"""
@@ -27,7 +28,7 @@ def country(P,V,iso):
 if __name__=='__main__':
     ar={}
     print('units without a number 1495:',sorted(set(h95)-set(V95)-{'-'}),'without a place:',sorted(set(V95)-set(h95))); print('1805:',sorted(set(h05)-set(V05)-{'-'}),sorted(set(V05)-set(h05)))
-    a=P95.groupby('unit').l.sum(); K=dict(l.rsplit(' ',1) for l in open(A+'build/hungary1495_km2.txt',encoding='utf8').read().strip().split('\n')); K={k:float(v) for k,v in K.items()}; z=pd.DataFrame(dict(ours=a,printed=pd.Series(K))).dropna(); z['ratio']=z.ours/z.printed; print('area of the counties of 1495, ours against the printed table: half of them within',round(100*np.abs(z.ratio-1).median()),'%, sum',round(z.ours.sum()),'against',round(z.printed.sum())); print(z[(z.ratio<.7)|(z.ratio>1.4)].round(1).to_string())
+    a=P95.groupby('unit').l.sum(); K=dict(l.rsplit(' ',1) for l in open(SRC+'hungary1495_km2.txt',encoding='utf8').read().strip().split('\n')); K={k:float(v) for k,v in K.items()}; z=pd.DataFrame(dict(ours=a,printed=pd.Series(K))).dropna(); z['ratio']=z.ours/z.printed; print('area of the counties of 1495, ours against the printed table: half of them within',round(100*np.abs(z.ratio-1).median()),'%, sum',round(z.ours.sum()),'against',round(z.printed.sum())); print(z[(z.ratio<.7)|(z.ratio>1.4)].round(1).to_string())
     H95=country(P95,V95,['HUN']); H05=country(P05,V05,['HUN']); print('Hungary of today 1495',round(sum(v for v,_ in H95.values())),'1805',round(sum(v for v,_ in H05.values()))); S95=country(P95,V95,['SVK']); S05=country(P05,V05,['SVK']); print('Slovakia 1495',round(sum(v for v,_ in S95.values())),'1805',round(sum(v for v,_ in S05.values())))
     # Czech lands around 1800: Bohemia 1820, Moravia 1775 and Austrian Silesia (what Moravia with Silesia had in 1784 beyond Moravia), all moved to 1800 with the growth of the whole land
     boh=2679304*np.exp(np.log(3379341/2679304)*16/36); g=np.log(1226653/1134938)/16; mor=1226653*np.exp(9*g); sil=(1510898-1134938*np.exp(9*g))*np.exp(16*g); CZ={u:v*boh/3379341 for u,v in T.BOH1820.items()}; CZ.update({u:v*mor/1134938 for u,v in T.MOR1775.items()}); CZ['Austrian Silesia']=sil

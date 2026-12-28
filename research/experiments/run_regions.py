@@ -1,6 +1,6 @@
 """Score simple methods and the group simulation on all regions. Simulation settings were chosen on England only."""
 import os; os.environ['OPENBLAS_NUM_THREADS']='2'
-import sys, json; sys.path.insert(0,'work/exp')
+import sys, json; from where import DATA, OUT
 import numpy as np, pandas as pd, histsim, bench, regions; from dev import crps_ens
 FR=.25; SEEDS=6
 def cums(sh,dr,t):
@@ -42,13 +42,13 @@ def simscore(reg,sim,label,infl=1.0):
             k,u=patch(len(D),s); q,lo,hi,e=histsim.estimate(sim,D,h,known,reg['sd'],known_units=k); add('C quarter known',q,lo,hi,e,u)
     return pd.DataFrame(rows)
 def best(n=12):
-    T=json.load(open('work/exp/tune_england.json')); T.sort(key=lambda r:r['crps']); return [t['p'] for t in T[:n]]
+    T=json.load(open(OUT+'tune_england.json')); T.sort(key=lambda r:r['crps']); return [t['p'] for t in T[:n]]
 if __name__=='__main__':
     out=[]
     for reg in (regions.england(),regions.japan(),regions.ireland()):
         out+= [simple(reg), simscore(reg,makesim(reg,best()),'group simulation')]
         ns=[] ; out.append(simscore(reg,makesim(reg,best(),shocks=[],drains=[]),'group simulation, no disasters given'))
-    R=pd.concat(out); R.to_csv('work/exp/regions_scores.csv',index=False)
+    R=pd.concat(out); R.to_csv(OUT+'regions_scores.csv',index=False)
     g=R.groupby(['region','task','method','hidden']).typical_miss.mean().groupby(['region','task','method']).mean().unstack('method').round(1)
     pd.set_option('display.width',250); print(g.T.to_string())
     print(R[R.method.str.startswith('group')].groupby(['region','task','method'])[['covered80','width80','crps','total_miss']].mean().round(2).to_string())
