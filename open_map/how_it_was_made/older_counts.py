@@ -1,8 +1,9 @@
-"""Older counts for Italy, Austria and Switzerland: puts the numbers of older_counts.csv on the map.
+"""Older counts for Italy and Austria: puts the numbers of older_counts.csv on the map.
 
     python open_map/how_it_was_made/older_counts.py          writes counts.csv, places.csv, printed_counts.csv and sources.csv
     python -m hidden_census rebuild --save                   works out the map again
     python open_map/how_it_was_made/older_counts.py tests    hides the counts again and writes tests.csv
+    python open_map/how_it_was_made/older_counts.py before   the same hidden counts with the map before and after, in older_counts_tests.csv
 
 It takes its own rows out first, so it can run again at any time, also after a merge.
 older_counts.csv holds every number as printed. "count", "year" and "unit_on_map" say where it goes; empty means that it is not used, and "remark" says why.
@@ -20,6 +21,7 @@ MAP = HERE.parent
 SOURCES = {
     "mazzella": ("S. Mazzella, Descrittione del Regno di Napoli, 1601, page 324; he gives no year, 1561 is from Beloch 1888, pages 9 and 12", "https://archive.org/details/bub_gb_GeNosdvCoM0C", "public domain"),
     "beloch": ("K. J. Beloch, La popolazione d'Italia nei secoli XVI, XVII e XVIII, Bulletin de l'Institut international de statistique 3, 1888, pages 1 to 42", "https://archive.org/details/bulletindelinst01unkngoog", "public domain"),
+    "goehlert": ("V. Goehlert, Die Ergebnisse der in Oesterreich im vorigen Jahrhundert ausgeführten Volkszählungen, Sitzungsberichte der Akademie der Wissenschaften, phil.-hist. Classe 14, Vienna 1854, pages 64 to 67", "https://archive.org/details/SitzungsberichteOsterreichischeAkademiePHC14", "public domain"),
 }
 
 NAPLES = """Principato Citra: Salerno
@@ -36,12 +38,84 @@ Abruzzo: Chieti, Pescara, L'Aquila, Teramo
 Molise: Campobasso, Isernia
 Terra di Lavoro with Naples and its villages: Caserta, Napoli, Latina .35, Frosinone .4"""
 
+LAZIO = "Roma, Viterbo, Frosinone .6, Latina .65, Rieti .6"
+PAPAL = f"""Rome and Lazio: {LAZIO}
+Umbria e Camerino: Perugia .95, Terni, Macerata .14
+Marca: Ancona .9, Macerata .86, Fermo, Ascoli Piceno
+Stato d'Urbino: Pesaro e Urbino, Ancona .1, Perugia .05
+Umbria, the Marches and Urbino: Perugia, Terni, Ancona, Macerata, Fermo, Ascoli Piceno, Pesaro e Urbino
+Romagna: Ravenna .85, Forlì-Cesena, Rimini
+Ducato di Ferrara: Ferrara, Ravenna .15, Rovigo .3
+Romagna and Ferrara: Ravenna, Forlì-Cesena, Rimini, Ferrara, Rovigo .3
+Bologna: Bologna"""   # Ferrara north of the Po is in the province of Rovigo today; Camerino held 14 % of Macerata in 1816
+
+VENICE = """Friuli: Udine, Pordenone
+Treviso, Venice and the Dogado: Treviso, Venezia
+Padua: Padova
+Vicenza: Vicenza
+Verona: Verona
+Belluno, Feltre and Cadore: Belluno
+Rovigo: Rovigo .5
+Brescia: Brescia
+Bergamo: Bergamo .85
+Crema: Cremona .2"""   # the Gera d'Adda, a part of today's Bergamo, was Milanese
+
+MILAN = """Milan and Como: Milano, Monza e Brianza, Varese, Como, Lecco, Bergamo .15, Verbano-Cusio-Ossola 0, Novara 0
+Pavia: Pavia
+Cremona: Cremona .8
+Lodi: Lodi
+Novara: Novara .8
+Tortona and Alessandria: Alessandria .36
+Tortona: Alessandria .11"""   # Alessandria and Tortona after the people of the provinces in 1789 (Hassel)
+
+SOUTH = ", ".join(x.split(": ")[1] for x in NAPLES.splitlines() if not x.startswith(("Abruzzo Citra", "Abruzzo Ultra")))
+STATES = f"""Sicily: Agrigento, Caltanissetta, Catania, Enna, Messina, Palermo, Ragusa, Siracusa, Trapani
+Kingdom of Naples: {SOUTH}, Rieti .4
+Papal States: {LAZIO}, Perugia, Terni, Ancona, Macerata, Fermo, Ascoli Piceno, Pesaro e Urbino, Ravenna, Forlì-Cesena, Rimini, Ferrara, Bologna, Rovigo .3
+Tuscany and Lucca: Firenze, Prato, Pistoia, Arezzo, Pisa, Livorno, Siena, Grosseto, Lucca, Massa-Carrara .5
+Tuscany: Firenze, Prato, Pistoia, Arezzo, Pisa, Livorno, Siena, Grosseto, Lucca .07, Massa-Carrara .5
+Lucca: Lucca .93
+Republic of Venice: Udine, Pordenone, Treviso, Venezia, Padova, Vicenza, Verona, Belluno, Rovigo .57, Brescia, Bergamo .85, Cremona .2
+State of Milan: Milano, Monza e Brianza, Varese, Como, Lecco, Lodi, Pavia, Novara, Verbano-Cusio-Ossola, Cremona .8, Bergamo .15, Alessandria .36
+Piedmont: Torino, Cuneo, Asti, Aosta, Biella, Vercelli, Alessandria .64
+Mantua: Mantova
+Modena, Parma and Piacenza: Modena, Reggio Emilia, Parma, Piacenza
+Valtellina: Sondrio
+Genoa: Genova, Savona, Imperia, La Spezia
+Sardinia: Cagliari, Carbonia-Iglesias, Medio Campidano, Nuoro, Ogliastra, Olbia-Tempio, Oristrano, Sassari"""
+
+AUSTRIA = """Niederösterreich: Niederösterreich
+Oberösterreich: Oberösterreich
+Steiermark: Steiermark
+Kärnten: Kärnten"""
+
 # count without its year: (prefix of the region ids, country, places)
 PLACES = {
     "provinces of Naples": ("ITA", "Italy", NAPLES),
+    "Papal provinces": ("ITA", "Italy", PAPAL),
+    "Venetian provinces": ("ITA", "Italy", VENICE),
+    "State of Milan": ("ITA", "Italy", MILAN),
+    "Tuscany and Lucca": ("ITA", "Italy", STATES),
+    "Italian states": ("ITA", "Italy", STATES),
+    "lands": ("AUT", "Austria", AUSTRIA),
 }
-# parts that differ in one year: (count, unit, region): part
-OTHER_PARTS = {}
+# parts that differ in one year, because something is missing in the count: (count, unit, region): part
+OTHER_PARTS = {
+    ("lands 1754", "Oberösterreich", "Oberösterreich"): .70,   # without the Innviertel, Bavarian until 1779; it held 30 % in 1816 (Hassel)
+    ("Venetian provinces 1548", "Belluno, Feltre and Cadore", "Belluno"): .77,   # no Cadore; these four after the numbers of 1766
+    ("Venetian provinces 1620", "Friuli", "Udine"): .99,   # no Palma
+    ("Venetian provinces 1620", "Vicenza", "Vicenza"): .90,   # no Bassano
+    ("Venetian provinces 1620", "Verona", "Verona"): .94,   # no Peschiera and Cologna
+    **{("State of Milan 1725", "Milan and Como", x): .80 for x in ("Milano", "Monza e Brianza", "Varese", "Como", "Lecco")},   # no cities of Milan, Como, Pavia and Cremona; these after the numbers of 1763
+    ("State of Milan 1725", "Milan and Como", "Bergamo"): .12,
+    ("State of Milan 1542", "Milan and Como", "Verbano-Cusio-Ossola"): .5,   # the duchy beyond the Ticino, ceded in 1743: 53,636 people in 1724 to 1727, half of what Pallanza and Ossola had in 1789 (Hassel)
+    ("State of Milan 1542", "Milan and Como", "Novara"): .1,
+    ("State of Milan 1725", "Pavia", "Pavia"): .18,   # without the city, and only the land north of the Po, as in 1763
+    ("State of Milan 1725", "Cremona", "Cremona"): .67,
+    **{(f"State of Milan {y}", "Pavia", "Pavia"): .27 for y in (1763, 1773)},   # only the part that stayed Milanese in 1748, after the numbers of 1800 (Beloch) and 1817 (Hassel)
+}
+# only a part of the old unit lies in today's country: unit: (factor, how it is written)
+ONLY_A_PART = {"Steiermark": ((286442 + 62538 + 87388) / 766261, " * (286442 + 62538 + 87388) / 766261")}   # districts of Graz, Bruck and Judenburg among all five in 1816 (Hassel); the others are in Slovenia
 KIND = {"hearths": "tax list", "people, estimated by Beloch from counts": "estimate"}
 
 
@@ -57,12 +131,16 @@ def tables() -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
     for (name, unit), g in d[d["count"] != ""].groupby(["count", "unit_on_map"], sort=False):
         year, (prefix, country, where) = int(g.year.iloc[0]), PLACES[re.sub(r" \d{4}$", "", name)]
         n, as_printed, what, source = sum(map(number, g.as_printed)), " + ".join(g.as_printed), g.counted.iloc[0], g.source_id.iloc[0]
+        if country == "Austria" and unit in ONLY_A_PART:
+            n, as_printed, what = n * ONLY_A_PART[unit][0], as_printed + ONLY_A_PART[unit][1], what + ", today's Austrian part after the districts of 1816"
         n = round(n, 1)
         counts.append((country, name, year, unit, n, what, KIND.get(what, "count"), source))
         printed.append((country, year, unit, as_printed, n, what, source))
         for r in dict(x.split(": ") for x in where.splitlines())[unit].split(", "):
-            m = re.fullmatch(r"(.*?)(?: (\.\d+))?", r)
-            places.append((country, name, unit, f"{prefix}:{m[1]}", OTHER_PARTS.get((name, unit, m[1]), float(m[2] or 1))))
+            m = re.fullmatch(r"(.*?)(?: (0|\.\d+))?", r)
+            part = OTHER_PARTS.get((name, unit, m[1]), float(m[2] or 1))
+            if part:   # 0: only in the years of OTHER_PARTS
+                places.append((country, name, unit, f"{prefix}:{m[1]}", part))
     return (pd.DataFrame(counts, columns=["country", "count", "year", "unit", "number", "counted", "kind", "source_id"]), pd.DataFrame(places, columns=["country", "count", "unit", "region_id", "part"]),
             pd.DataFrame(printed, columns=["country", "year", "unit", "as_printed", "number", "counted", "source_id"]))
 
@@ -111,6 +189,54 @@ def tests() -> None:
     print(f"{len(e)} counts of {len(m)} countries, mean of the countries:", m.mean().round(2).to_dict(), "closer than HYDE in", int((e.our_rule < e.HYDE).sum()))
 
 
+def before() -> None:
+    """Every hidden count of tests.csv with the map before these counts came and with the map now. A new count was not in the map before, so there the old map had to work it out without knowing it."""
+    import numpy as np
+    from hidden_census import openmap
+    now, mine = openmap.table, tables()[0]
+    c, p = now("counts"), now("places")
+    first = "provinces of Naples 1561"   # was in the map before, as 1595
+    drop = set(mine["count"]) - {first}
+    old = {"counts": c[~c["count"].isin(drop)].assign(year=lambda d: d.year.where(d["count"] != first, 1595)), "places": p[~p["count"].isin(drop)]}
+    t, new, rows = pd.read_csv(MAP / "tests.csv", dtype={"also_hidden": str}).fillna({"also_hidden": ""}), set(new_counts()) - {("Italy", 1561)}, []
+    for r in t.itertuples():
+        after, hyde, is_new = r.our_rule, r.HYDE, (r.country, r.hidden_year) in new
+        held = np.nan
+        if is_new and r.also_hidden:
+            continue   # the old map knew none of the new counts, so one row is enough
+        if r.can_be_repeated.startswith("no"):
+            b = r.our_rule   # China, nothing changed
+        elif is_new:
+            full = openmap.Country(r.country)
+            k = [a for a in full.counts if a[0] == r.hidden_year and any(set(a[1]) == set(g.unit) for _, g in mine[(mine.country == r.country) & (mine.year == r.hidden_year)].groupby("count"))]
+            v, W = np.concatenate([a[2] for a in k]), np.vstack([a[3] for a in k])
+            openmap.table = lambda n: old[n] if n in old else now(n)
+            m = openmap.Country(r.country)
+            openmap.table = now
+            wrong = lambda e: round(float(50 * np.abs(v / v.sum() - e / e.sum()).sum()), 1)
+            after = wrong(W @ np.exp(openmap.Country(r.country, hide=(r.hidden_year,)).log_shares(r.hidden_year)))   # on the new count alone, without others of the same year
+            hyde = wrong(W @ openmap._ground()[1][openmap._nearest(r.hidden_year)].reindex(m.ids).fillna(0).values)
+            e = W @ np.exp(m.log_shares(r.hidden_year))
+            b = wrong(e)
+            wide = np.array([m.together(r.hidden_year, [m.ids[j] for j in np.flatnonzero(w >= .5 * w.max())])[1] for w in W])
+            held = round(100 * float(np.mean(np.abs(np.log(v / v.sum()) - np.log(e / e.sum())) <= wide)))
+        else:
+            y = 1595 if (r.country, r.hidden_year) == ("Italy", 1561) else r.hidden_year
+            if y == 1595 and r.also_hidden:
+                continue
+            openmap.table = lambda n: old[n] if n in old else now(n)
+            x = openmap.hide(r.country, y, [int(a) for a in r.also_hidden.split()])
+            openmap.table = now
+            b = x["our_rule"]
+        rows.append((r.country, r.hidden_year, r.also_hidden, "new" if is_new else "in the map before", len(v) if is_new else r.units, b, after, hyde, held))
+    d = pd.DataFrame(rows, columns=["country", "hidden_year", "also_hidden", "count", "units", "map_before", "map_now", "HYDE", "ranges_before_held_percent"])
+    d.to_csv(HERE / "older_counts_tests.csv", index=False)
+    print(d[(d.map_before != d.map_now) | (d["count"] == "new")].to_string(index=False))
+    for k, g in d.groupby("count"):
+        e = g.groupby(["country", "hidden_year"])[["map_before", "map_now", "HYDE"]].mean()
+        print(k, len(e), "counts, mean of the countries", e.groupby("country").mean().mean().round(2).to_dict(), "closer than HYDE before", int((e.map_before < e.HYDE).sum()), "now", int((e.map_now < e.HYDE).sum()))
+
+
 def new_counts() -> list[tuple[str, int]]:
     """Country and year of every count in older_counts.csv."""
     c = tables()[0]
@@ -118,4 +244,4 @@ def new_counts() -> list[tuple[str, int]]:
 
 
 if __name__ == "__main__":
-    tests() if sys.argv[1:] == ["tests"] else write()
+    {"tests": tests, "before": before}.get("".join(sys.argv[1:]), write)()

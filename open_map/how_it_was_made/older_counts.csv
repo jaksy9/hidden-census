@@ -1,4 +1,17 @@
 source_id,page,table,year_printed,unit,as_printed,counted,role,count,year,unit_on_map,remark
+beloch,12,"Kingdom of Naples, provinces",1505,Terra di Lavoro,35542,hearths,part,,,,not on the map: the city of Naples and its villages are missing in it
+beloch,12,"Kingdom of Naples, provinces",1505,Principato Citra,32360,hearths,part,provinces of Naples 1505,1505,Principato Citra,
+beloch,12,"Kingdom of Naples, provinces",1505,Principato Ultra,14454,hearths,part,provinces of Naples 1505,1505,Principato Ultra,
+beloch,12,"Kingdom of Naples, provinces",1505,Abruzzo Citra,15291,hearths,part,provinces of Naples 1505,1505,Abruzzo Citra,
+beloch,12,"Kingdom of Naples, provinces",1505,Abruzzo Ultra,25931,hearths,part,provinces of Naples 1505,1505,Abruzzo Ultra,
+beloch,12,"Kingdom of Naples, provinces",1505,Molise,7586,hearths,part,provinces of Naples 1505,1505,Molise,
+beloch,13,"Kingdom of Naples, provinces",1505,Capitanata,12211,hearths,part,provinces of Naples 1505,1505,Capitanata,
+beloch,13,"Kingdom of Naples, provinces",1505,Terra di Bari,18965,hearths,part,provinces of Naples 1505,1505,Terra di Bari,
+beloch,13,"Kingdom of Naples, provinces",1505,Terra d'Otranto,17084,hearths,part,provinces of Naples 1505,1505,Terra d'Otranto,
+beloch,13,"Kingdom of Naples, provinces",1505,Basilicata,22295,hearths,part,provinces of Naples 1505,1505,Basilicata,"second digit filled with ink; read with the text of Giustiniani 1797, page CXXXIX, and the printed total"
+beloch,13,"Kingdom of Naples, provinces",1505,Calabria Citra,26535,hearths,part,provinces of Naples 1505,1505,Calabria Citra,
+beloch,13,"Kingdom of Naples, provinces",1505,Calabria Ultra,26569,hearths,part,provinces of Naples 1505,1505,Calabria Ultra,
+beloch,9,"Kingdom of Naples, provinces",1505,Total,254823,hearths,total,,,,
 mazzella,324,"Kingdom of Naples, provinces",1561,Terra di Lavoro,58152,hearths,part,,,,not on the map: the city of Naples and its villages are missing in it
 mazzella,324,"Kingdom of Naples, provinces",1561,Principato Citra,47562,hearths,part,provinces of Naples 1561,1561,Principato Citra,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
 mazzella,324,"Kingdom of Naples, provinces",1561,Principato Ultra,30535,hearths,part,provinces of Naples 1561,1561,Principato Ultra,"Mazzella gives no year; Beloch 1888, page 12, prints the same number for 1561"
@@ -25,3 +38,262 @@ beloch,13,"Kingdom of Naples, provinces",1595,Basilicata,45881,hearths,part,prov
 beloch,13,"Kingdom of Naples, provinces",1595,Calabria Citra,50222,hearths,part,provinces of Naples 1595,1595,Calabria Citra,
 beloch,13,"Kingdom of Naples, provinces",1595,Calabria Ultra,61079,hearths,part,provinces of Naples 1595,1595,Calabria Ultra,
 beloch,9,"Kingdom of Naples, provinces",1595,Total,550090,hearths,total,,,,
+beloch,12,"Kingdom of Naples, provinces",1669,Terra di Lavoro,56990 2/3,hearths,part,,,,not on the map: the city of Naples and its villages are missing in it
+beloch,12,"Kingdom of Naples, provinces",1669,Principato Citra,30130,hearths,part,provinces of Naples 1669,1669,Principato Citra,
+beloch,12,"Kingdom of Naples, provinces",1669,Principato Ultra,19118,hearths,part,provinces of Naples 1669,1669,Principato Ultra,
+beloch,12,"Kingdom of Naples, provinces",1669,Abruzzo Citra,23256,hearths,part,provinces of Naples 1669,1669,Abruzzo Citra,
+beloch,12,"Kingdom of Naples, provinces",1669,Abruzzo Ultra,39196,hearths,part,provinces of Naples 1669,1669,Abruzzo Ultra,
+beloch,12,"Kingdom of Naples, provinces",1669,Molise,12876,hearths,part,provinces of Naples 1669,1669,Molise,
+beloch,13,"Kingdom of Naples, provinces",1669,Capitanata,17090,hearths,part,provinces of Naples 1669,1669,Capitanata,
+beloch,13,"Kingdom of Naples, provinces",1669,Terra di Bari,41950,hearths,part,provinces of Naples 1669,1669,Terra di Bari,
+beloch,13,"Kingdom of Naples, provinces",1669,Terra d'Otranto,44678,hearths,part,provinces of Naples 1669,1669,Terra d'Otranto,
+beloch,13,"Kingdom of Naples, provinces",1669,Basilicata,27795,hearths,part,provinces of Naples 1669,1669,Basilicata,
+beloch,13,"Kingdom of Naples, provinces",1669,Calabria Citra,34791,hearths,part,provinces of Naples 1669,1669,Calabria Citra,
+beloch,13,"Kingdom of Naples, provinces",1669,Calabria Ultra,46851,hearths,part,provinces of Naples 1669,1669,Calabria Ultra,
+beloch,9,"Kingdom of Naples, provinces",1669,Total,394721 2/3,hearths,total,,,,
+beloch,12,"Kingdom of Naples, provinces",1788,Terra di Lavoro,714098,people,part,provinces of Naples 1788,1788,Terra di Lavoro with Naples and its villages,
+beloch,12,"Kingdom of Naples, provinces",1788,Principato Citra,485899,people,part,provinces of Naples 1788,1788,Principato Citra,
+beloch,12,"Kingdom of Naples, provinces",1788,Principato Ultra,335915,people,part,provinces of Naples 1788,1788,Principato Ultra,
+beloch,12,"Kingdom of Naples, provinces",1788,Abruzzo,587719,people,part,provinces of Naples 1788,1788,Abruzzo,
+beloch,12,"Kingdom of Naples, provinces",1788,Molise,178457,people,part,provinces of Naples 1788,1788,Molise,
+beloch,13,"Kingdom of Naples, provinces",1788,Capitanata,266270,people,part,provinces of Naples 1788,1788,Capitanata,
+beloch,13,"Kingdom of Naples, provinces",1788,Terra di Bari,289675,people,part,provinces of Naples 1788,1788,Terra di Bari,
+beloch,13,"Kingdom of Naples, provinces",1788,Terra d'Otranto,292171,people,part,provinces of Naples 1788,1788,Terra d'Otranto,
+beloch,13,"Kingdom of Naples, provinces",1788,Basilicata,361418,people,part,provinces of Naples 1788,1788,Basilicata,
+beloch,13,"Kingdom of Naples, provinces",1788,Calabria Citra,344713,people,part,provinces of Naples 1788,1788,Calabria Citra,
+beloch,13,"Kingdom of Naples, provinces",1788,Calabria Ultra,403712,people,part,provinces of Naples 1788,1788,Calabria Ultra,
+beloch,13,"Kingdom of Naples, provinces",1788,Naples,404000,people,part,provinces of Naples 1788,1788,Terra di Lavoro with Naples and its villages,footnote 4
+beloch,13,"Kingdom of Naples, provinces",1788,Villages around Naples,121325,people,part,provinces of Naples 1788,1788,Terra di Lavoro with Naples and its villages,footnote 4
+beloch,"12, 13","Kingdom of Naples, provinces",1788,Total,4785372,people,total,,,,
+beloch,16,Papal States without Rome,1656,"Campagna, Marittima, Sabina",170762,people from the age of 3,part,Papal provinces 1656,1656,Rome and Lazio,borders of the dioceses
+beloch,16,Papal States without Rome,1656,Patrimonio e Stato di Castro,114045,people from the age of 3,part,Papal provinces 1656,1656,Rome and Lazio,borders of the dioceses
+beloch,16,Papal States without Rome,1656,Umbria e Camerino,343239,people from the age of 3,part,Papal provinces 1656,1656,"Umbria, the Marches and Urbino",borders of the dioceses
+beloch,16,Papal States without Rome,1656,Marca,282260,people from the age of 3,part,Papal provinces 1656,1656,"Umbria, the Marches and Urbino",borders of the dioceses
+beloch,16,Papal States without Rome,1656,Stato d'Urbino,113201,people from the age of 3,part,Papal provinces 1656,1656,"Umbria, the Marches and Urbino",borders of the dioceses
+beloch,16,Papal States without Rome,1656,Romagna,252027,people from the age of 3,part,Papal provinces 1656,1656,Romagna and Ferrara,borders of the dioceses
+beloch,16,Papal States without Rome,1656,Ducato di Ferrara,86342,people from the age of 3,part,Papal provinces 1656,1656,Romagna and Ferrara,borders of the dioceses
+beloch,16,Papal States without Rome,1656,Bologna,203462,people from the age of 3,part,Papal provinces 1656,1656,Bologna,borders of the dioceses
+beloch,16,Papal States without Rome,1656,Total,1565338,people from the age of 3,total,,,,
+beloch,17,Rome,1656,Rome (city),120596,people,single,Papal provinces 1656,1656,Rome and Lazio,"printed beside the table, not in its total"
+beloch,16,Papal States without Rome,1701,"Campagna, Marittima, Sabina",241115,people,part,Papal provinces 1701,1701,Rome and Lazio,borders of the dioceses
+beloch,16,Papal States without Rome,1701,Patrimonio e Stato di Castro,136726,people,part,Papal provinces 1701,1701,Rome and Lazio,borders of the dioceses
+beloch,16,Papal States without Rome,1701,Umbria e Camerino,360493,people,part,Papal provinces 1701,1701,"Umbria, the Marches and Urbino",borders of the dioceses
+beloch,16,Papal States without Rome,1701,Marca,333362,people,part,Papal provinces 1701,1701,"Umbria, the Marches and Urbino",borders of the dioceses
+beloch,16,Papal States without Rome,1701,Stato d'Urbino,120172,people,part,Papal provinces 1701,1701,"Umbria, the Marches and Urbino",borders of the dioceses
+beloch,16,Papal States without Rome,1701,Romagna,295612,people,part,Papal provinces 1701,1701,Romagna and Ferrara,borders of the dioceses
+beloch,16,Papal States without Rome,1701,Ducato di Ferrara,117076,people,part,Papal provinces 1701,1701,Romagna and Ferrara,borders of the dioceses
+beloch,16,Papal States without Rome,1701,Bologna,237381,people,part,Papal provinces 1701,1701,Bologna,borders of the dioceses
+beloch,16,Papal States without Rome,1701,Total,1841937,people,total,,,,
+beloch,17,Rome,1701,Rome (city),141784,people,single,Papal provinces 1701,1701,Rome and Lazio,"printed beside the table, not in its total"
+beloch,16,Papal States without Rome,1736,"Campagna, Marittima, Sabina",254108,people,part,Papal provinces 1736,1736,Rome and Lazio,
+beloch,16,Papal States without Rome,1736,Patrimonio e Stato di Castro,149738,people,part,Papal provinces 1736,1736,Rome and Lazio,
+beloch,16,Papal States without Rome,1736,Umbria e Camerino,283881,people,part,Papal provinces 1736,1736,Umbria e Camerino,
+beloch,16,Papal States without Rome,1736,Marca,373107,people,part,Papal provinces 1736,1736,Marca,
+beloch,16,Papal States without Rome,1736,Stato d'Urbino,140830,people,part,Papal provinces 1736,1736,Stato d'Urbino,
+beloch,16,Papal States without Rome,1736,Romagna,231436,people,part,Papal provinces 1736,1736,Romagna,
+beloch,16,Papal States without Rome,1736,Ducato di Ferrara,223485,people,part,Papal provinces 1736,1736,Ducato di Ferrara,
+beloch,16,Papal States without Rome,1736,Total,1656585,people,total,,,,
+beloch,17,Rome,1736,Rome (city),150649,people,single,Papal provinces 1736,1736,Rome and Lazio,"printed beside the table, not in its total"
+beloch,16,Papal States without Rome,1769,"Campagna, Marittima, Sabina",277985,people,part,Papal provinces 1769,1769,Rome and Lazio,
+beloch,16,Papal States without Rome,1769,Patrimonio e Stato di Castro,146629,people,part,Papal provinces 1769,1769,Rome and Lazio,
+beloch,16,Papal States without Rome,1769,Umbria e Camerino,304703,people,part,Papal provinces 1769,1769,Umbria e Camerino,
+beloch,16,Papal States without Rome,1769,Marca,426222,people,part,Papal provinces 1769,1769,Marca,
+beloch,16,Papal States without Rome,1769,Stato d'Urbino,153006,people,part,Papal provinces 1769,1769,Stato d'Urbino,
+beloch,16,Papal States without Rome,1769,Romagna,240682,people,part,Papal provinces 1769,1769,Romagna,
+beloch,16,Papal States without Rome,1769,Ducato di Ferrara,216482,people,part,Papal provinces 1769,1769,Ducato di Ferrara,
+beloch,16,Papal States without Rome,1769,Total,1765709,people,total,,,,
+beloch,17,Rome,1769,Rome (city),158906,people,single,Papal provinces 1769,1769,Rome and Lazio,"printed beside the table, not in its total"
+beloch,26,"Republic of Venice, mainland",1548,Patria del Friuli,179150,people,part,Venetian provinces 1548,1548,Friuli,
+beloch,26,"Republic of Venice, mainland",1548,Cividale del Friuli,15815,people,part,Venetian provinces 1548,1548,Friuli,
+beloch,26,"Republic of Venice, mainland",1548,Treviso e territorio,67336,people,part,,,,not on the map: a part of the land around Treviso and Venice is missing in this year
+beloch,26,"Republic of Venice, mainland",1548,Castelli del Trevisano,69065,people,part,,,,not on the map: a part of the land around Treviso and Venice is missing in this year
+beloch,26,"Republic of Venice, mainland",1548,Conegliano,9270,people,part,,,,not on the map: a part of the land around Treviso and Venice is missing in this year
+beloch,26,"Republic of Venice, mainland",1548,Padova e territorio,147150,people,part,Venetian provinces 1548,1548,Padua,
+beloch,26,"Republic of Venice, mainland",1548,Vicenza e territorio,144708,people,part,Venetian provinces 1548,1548,Vicenza,
+beloch,26,"Republic of Venice, mainland",1548,Bassano,11495,people,part,Venetian provinces 1548,1548,Vicenza,
+beloch,26,"Republic of Venice, mainland",1548,Verona e territorio,150117,people,part,Venetian provinces 1548,1548,Verona,
+beloch,26,"Republic of Venice, mainland",1548,Legnago e Porto,6722,people,part,Venetian provinces 1548,1548,Verona,
+beloch,26,"Republic of Venice, mainland",1548,Peschiera,1963,people,part,Venetian provinces 1548,1548,Verona,
+beloch,26,"Republic of Venice, mainland",1548,Cologna,12035,people,part,Venetian provinces 1548,1548,Verona,
+beloch,26,"Republic of Venice, mainland",1548,Feltre,21835,people,part,Venetian provinces 1548,1548,"Belluno, Feltre and Cadore",
+beloch,26,"Republic of Venice, mainland",1548,Belluno,23815,people,part,Venetian provinces 1548,1548,"Belluno, Feltre and Cadore",
+beloch,26,"Republic of Venice, mainland",1548,Rovigo,25451,people,part,Venetian provinces 1548,1548,Rovigo,
+beloch,26,"Republic of Venice, mainland",1548,Brescia e territorio,298376,people,part,Venetian provinces 1548,1548,Brescia,
+beloch,26,"Republic of Venice, mainland",1548,Riviera di Salò,43447,people,part,Venetian provinces 1548,1548,Brescia,
+beloch,26,"Republic of Venice, mainland",1548,Bergamo e territorio,122511,people,part,Venetian provinces 1548,1548,Bergamo,
+beloch,26,"Republic of Venice, mainland",1548,Crema,29132,people,part,Venetian provinces 1548,1548,Crema,
+beloch,26,"Republic of Venice, mainland",1548,Total,1379393,people,total,,,,
+beloch,26,"Republic of Venice, mainland",about 1620,Patria del Friuli,187500,people,part,Venetian provinces 1620,1620,Friuli,
+beloch,26,"Republic of Venice, mainland",about 1620,Cividale del Friuli,15000,people,part,Venetian provinces 1620,1620,Friuli,
+beloch,26,"Republic of Venice, mainland",about 1620,Treviso e territorio,81777,people,part,,,,not on the map: a part of the land around Treviso and Venice is missing in this year
+beloch,26,"Republic of Venice, mainland",about 1620,Conegliano,11005,people,part,,,,not on the map: a part of the land around Treviso and Venice is missing in this year
+beloch,26,"Republic of Venice, mainland",about 1620,Ceneda,9000,people,part,,,,not on the map: a part of the land around Treviso and Venice is missing in this year
+beloch,26,"Republic of Venice, mainland",about 1620,Padova e territorio,180000,people,part,Venetian provinces 1620,1620,Padua,
+beloch,26,"Republic of Venice, mainland",about 1620,Vicenza e territorio,196183,people,part,Venetian provinces 1620,1620,Vicenza,
+beloch,26,"Republic of Venice, mainland",about 1620,Verona e territorio,175169,people,part,Venetian provinces 1620,1620,Verona,
+beloch,26,"Republic of Venice, mainland",about 1620,Legnago e Porto,6000,people,part,Venetian provinces 1620,1620,Verona,
+beloch,26,"Republic of Venice, mainland",about 1620,Feltre,20141,people,part,Venetian provinces 1620,1620,"Belluno, Feltre and Cadore",
+beloch,26,"Republic of Venice, mainland",about 1620,Belluno,27476,people,part,Venetian provinces 1620,1620,"Belluno, Feltre and Cadore",
+beloch,26,"Republic of Venice, mainland",about 1620,Cadore,13923,people,part,Venetian provinces 1620,1620,"Belluno, Feltre and Cadore",
+beloch,26,"Republic of Venice, mainland",about 1620,Rovigo,45000,people,part,Venetian provinces 1620,1620,Rovigo,
+beloch,26,"Republic of Venice, mainland",about 1620,Brescia e territorio,300000,people,part,Venetian provinces 1620,1620,Brescia,
+beloch,26,"Republic of Venice, mainland",about 1620,Riviera di Salò,50000,people,part,Venetian provinces 1620,1620,Brescia,
+beloch,26,"Republic of Venice, mainland",about 1620,Bergamo e territorio,147775,people,part,Venetian provinces 1620,1620,Bergamo,
+beloch,26,"Republic of Venice, mainland",about 1620,Crema,33000,people,part,Venetian provinces 1620,1620,Crema,
+beloch,26,"Republic of Venice, mainland",about 1620,Total,1498949,people,total,,,,counts of 1607 to 1640
+beloch,26,"Republic of Venice, mainland",1766,Patria del Friuli,285067,people,part,Venetian provinces 1766,1766,Friuli,
+beloch,26,"Republic of Venice, mainland",1766,Cividale del Friuli,28675,people,part,Venetian provinces 1766,1766,Friuli,
+beloch,26,"Republic of Venice, mainland",1766,Palma,3596,people,part,Venetian provinces 1766,1766,Friuli,
+beloch,26,"Republic of Venice, mainland",1766,Treviso e territorio,96046,people,part,Venetian provinces 1766,1766,"Treviso, Venice and the Dogado",
+beloch,26,"Republic of Venice, mainland",1766,Castelli del Trevisano,137750,people,part,Venetian provinces 1766,1766,"Treviso, Venice and the Dogado",
+beloch,26,"Republic of Venice, mainland",1766,Conegliano,13863,people,part,Venetian provinces 1766,1766,"Treviso, Venice and the Dogado",
+beloch,26,"Republic of Venice, mainland",1766,Ceneda,8175,people,part,Venetian provinces 1766,1766,"Treviso, Venice and the Dogado",
+beloch,26,"Republic of Venice, mainland",1766,Padova e territorio,271843,people,part,Venetian provinces 1766,1766,Padua,
+beloch,26,"Republic of Venice, mainland",1766,Vicenza e territorio,212855,people,part,Venetian provinces 1766,1766,Vicenza,
+beloch,26,"Republic of Venice, mainland",1766,Bassano,23780,people,part,Venetian provinces 1766,1766,Vicenza,
+beloch,26,"Republic of Venice, mainland",1766,Verona e territorio,211076,people,part,Venetian provinces 1766,1766,Verona,
+beloch,26,"Republic of Venice, mainland",1766,Legnago e Porto,9035,people,part,Venetian provinces 1766,1766,Verona,
+beloch,26,"Republic of Venice, mainland",1766,Peschiera,1601,people,part,Venetian provinces 1766,1766,Verona,
+beloch,26,"Republic of Venice, mainland",1766,Cologna,11781,people,part,Venetian provinces 1766,1766,Verona,
+beloch,26,"Republic of Venice, mainland",1766,Feltre,27453,people,part,Venetian provinces 1766,1766,"Belluno, Feltre and Cadore",
+beloch,26,"Republic of Venice, mainland",1766,Belluno,44664,people,part,Venetian provinces 1766,1766,"Belluno, Feltre and Cadore",
+beloch,26,"Republic of Venice, mainland",1766,Cadore,21298,people,part,Venetian provinces 1766,1766,"Belluno, Feltre and Cadore",
+beloch,26,"Republic of Venice, mainland",1766,Rovigo,64167,people,part,Venetian provinces 1766,1766,Rovigo,
+beloch,26,"Republic of Venice, mainland",1766,Brescia e territorio,273888,people,part,Venetian provinces 1766,1766,Brescia,
+beloch,26,"Republic of Venice, mainland",1766,Riviera di Salò,41273,people,part,Venetian provinces 1766,1766,Brescia,
+beloch,26,"Republic of Venice, mainland",1766,Bergamo e territorio,196799,people,part,Venetian provinces 1766,1766,Bergamo,
+beloch,26,"Republic of Venice, mainland",1766,Crema,39441,people,part,Venetian provinces 1766,1766,Crema,
+beloch,26,"Republic of Venice, mainland",1766,Total,2024126,people,total,,,,
+beloch,"26, 27","Republic of Venice, whole state",1766,Mainland,2024126,people,part,,,,the total of the table of the mainland
+beloch,27,"Republic of Venice, whole state",1766,Venezia (città),140256,people,part,Venetian provinces 1766,1766,"Treviso, Venice and the Dogado",
+beloch,27,"Republic of Venice, whole state",1766,Dogado,84822,people,part,Venetian provinces 1766,1766,"Treviso, Venice and the Dogado",
+beloch,27,"Republic of Venice, whole state",1766,Total,2249204,people,total,,,,
+beloch,29,"State of Milan, provinces kept in 1748",1542,Milano città,11415,hearths,part,State of Milan 1542,1542,Milan and Como,
+beloch,29,"State of Milan, provinces kept in 1748",1542,[Milano] Ducato,35974,hearths,part,State of Milan 1542,1542,Milan and Como,
+beloch,29,"State of Milan, provinces kept in 1748",1542,Pavia città,2670,hearths,part,State of Milan 1542,1542,Pavia,
+beloch,29,"State of Milan, provinces kept in 1748",1542,[Pavia] Principato,10661,hearths,part,State of Milan 1542,1542,Pavia,
+beloch,29,"State of Milan, provinces kept in 1748",1542,Cremona città,6463,hearths,part,State of Milan 1542,1542,Cremona,
+beloch,29,"State of Milan, provinces kept in 1748",1542,[Cremona] Contado e terre separate,15644,hearths,part,State of Milan 1542,1542,Cremona,
+beloch,29,"State of Milan, provinces kept in 1748",1542,Lodi città,1462,hearths,part,State of Milan 1542,1542,Lodi,
+beloch,29,"State of Milan, provinces kept in 1748",1542,[Lodi] Contado,7590,hearths,part,State of Milan 1542,1542,Lodi,
+beloch,29,"State of Milan, provinces kept in 1748",1542,Casalmaggiore e provincia,1994,hearths,part,State of Milan 1542,1542,Cremona,
+beloch,29,"State of Milan, provinces kept in 1748",1542,Como città,1661,hearths,part,State of Milan 1542,1542,Milan and Como,
+beloch,29,"State of Milan, provinces kept in 1748",1542,[Como] Contado,8895,hearths,part,State of Milan 1542,1542,Milan and Como,
+beloch,29,"State of Milan, provinces kept in 1748",1542,Total,104429,hearths,total,,,,
+beloch,29,"State of Milan, provinces ceded to Piedmont",1542,Pavese oltre Po (Lomellina),3893,hearths,part,State of Milan 1542,1542,Pavia,may hold hearths that are also in the first table (footnote 1)
+beloch,29,"State of Milan, provinces ceded to Piedmont",1542,Novarese,8343,hearths,part,State of Milan 1542,1542,Novara,
+beloch,29,"State of Milan, provinces ceded to Piedmont",1542,Tortonese,3477,hearths,part,State of Milan 1542,1542,Tortona and Alessandria,
+beloch,29,"State of Milan, provinces ceded to Piedmont",1542,Alessandria e contado,3791,hearths,part,State of Milan 1542,1542,Tortona and Alessandria,
+beloch,29,"State of Milan, provinces ceded to Piedmont",1542,Vigevanesco,2296,hearths,part,State of Milan 1542,1542,Pavia,
+beloch,29,"State of Milan, provinces ceded to Piedmont",1542,Total,21800,hearths,total,,,,
+beloch,29,"State of Milan, provinces kept in 1748",1724-27,[Milano] Ducato,418612,people,part,State of Milan 1725,1725,Milan and Como,
+beloch,29,"State of Milan, provinces kept in 1748",1724-27,[Pavia] Principato,48229,people,part,State of Milan 1725,1725,Pavia,
+beloch,29,"State of Milan, provinces kept in 1748",1724-27,[Cremona] Contado e terre separate,92130,people,part,State of Milan 1725,1725,Cremona,
+beloch,29,"State of Milan, provinces kept in 1748",1724-27,Lodi città,9427,people,part,State of Milan 1725,1725,Lodi,
+beloch,29,"State of Milan, provinces kept in 1748",1724-27,[Lodi] Contado,78977,people,part,State of Milan 1725,1725,Lodi,
+beloch,29,"State of Milan, provinces kept in 1748",1724-27,Casalmaggiore e provincia,9759,people,part,State of Milan 1725,1725,Cremona,
+beloch,29,"State of Milan, provinces kept in 1748",1724-27,[Como] Contado,47838,people,part,State of Milan 1725,1725,Milan and Como,
+beloch,29,"State of Milan, provinces kept in 1748",1724-27,Total,704972,people,total,,,,"without the four cities, which were not counted"
+beloch,29,"State of Milan, provinces ceded to Piedmont",1724-27,Pavese oltre Po (Lomellina),53874,people,part,,,,"not on the map: we cannot tell if the land around Voghera, south of the Po, is in it"
+beloch,29,"State of Milan, provinces ceded to Piedmont",1724-27,Novarese,73847,people,part,State of Milan 1725,1725,Novara,
+beloch,29,"State of Milan, provinces ceded to Piedmont",1724-27,Tortonese,28074,people,part,State of Milan 1725,1725,Tortona,
+beloch,29,"State of Milan, provinces ceded to Piedmont",1724-27,Vigevanesco,10884,people,part,,,,"not on the map, because the rest of the land of Pavia is missing (see Pavese oltre Po)"
+beloch,29,"State of Milan, provinces ceded to Piedmont",1724-27,Ducato di Milano oltre il Ticino,53636,people,part,,,,"not on the map: only about half as many people as later in the provinces of Pallanza and Ossola (125,781 in 1789), so it is not the same land"
+beloch,29,"State of Milan, provinces ceded to Piedmont",1724-27,Feudo di Bobbio,4256,people,part,,,,not on the map: we do not know well enough where it lay
+beloch,29,"State of Milan, provinces ceded to Piedmont",1724-27,Feudi oltre Po,14282,people,part,,,,not on the map: we do not know well enough where it lay
+beloch,29,"State of Milan, provinces ceded to Piedmont",1724-27,Total,238853,people,total,,,,
+beloch,29,"State of Milan, provinces kept in 1748",1763,Milano città,119560,people,part,State of Milan 1763,1763,Milan and Como,
+beloch,29,"State of Milan, provinces kept in 1748",1763,[Milano] Ducato,462663,people,part,State of Milan 1763,1763,Milan and Como,
+beloch,29,"State of Milan, provinces kept in 1748",1763,Pavia città,24286,people,part,State of Milan 1763,1763,Pavia,
+beloch,29,"State of Milan, provinces kept in 1748",1763,[Pavia] Principato,50281,people,part,State of Milan 1763,1763,Pavia,
+beloch,29,"State of Milan, provinces kept in 1748",1763,Cremona città,23568,people,part,State of Milan 1763,1763,Cremona,
+beloch,29,"State of Milan, provinces kept in 1748",1763,[Cremona] Contado e terre separate,110762,people,part,State of Milan 1763,1763,Cremona,
+beloch,29,"State of Milan, provinces kept in 1748",1763,Lodi città,12651,people,part,State of Milan 1763,1763,Lodi,
+beloch,29,"State of Milan, provinces kept in 1748",1763,[Lodi] Contado,86761,people,part,State of Milan 1763,1763,Lodi,
+beloch,29,"State of Milan, provinces kept in 1748",1763,Casalmaggiore e provincia,11439,people,part,State of Milan 1763,1763,Cremona,
+beloch,29,"State of Milan, provinces kept in 1748",1763,Como città,9354,people,part,State of Milan 1763,1763,Milan and Como,
+beloch,29,"State of Milan, provinces kept in 1748",1763,[Como] Contado,52857,people,part,State of Milan 1763,1763,Milan and Como,
+beloch,29,"State of Milan, provinces kept in 1748",1763,Total,964182,people,total,,,,
+beloch,29,"State of Milan, provinces kept in 1748",1773,Milano città,128473,people,part,State of Milan 1773,1773,Milan and Como,
+beloch,29,"State of Milan, provinces kept in 1748",1773,[Milano] Ducato,533327,people,part,State of Milan 1773,1773,Milan and Como,
+beloch,29,"State of Milan, provinces kept in 1748",1773,Pavia città,28123,people,part,State of Milan 1773,1773,Pavia,
+beloch,29,"State of Milan, provinces kept in 1748",1773,[Pavia] Principato,57640,people,part,State of Milan 1773,1773,Pavia,
+beloch,29,"State of Milan, provinces kept in 1748",1773,Cremona città,25423,people,part,State of Milan 1773,1773,Cremona,
+beloch,29,"State of Milan, provinces kept in 1748",1773,[Cremona] Contado e terre separate,124454,people,part,State of Milan 1773,1773,Cremona,
+beloch,29,"State of Milan, provinces kept in 1748",1773,Lodi città,15765,people,part,State of Milan 1773,1773,Lodi,
+beloch,29,"State of Milan, provinces kept in 1748",1773,[Lodi] Contado,105847,people,part,State of Milan 1773,1773,Lodi,
+beloch,29,"State of Milan, provinces kept in 1748",1773,Casalmaggiore e provincia,12881,people,part,State of Milan 1773,1773,Cremona,
+beloch,29,"State of Milan, provinces kept in 1748",1773,Como città,13686,people,part,State of Milan 1773,1773,Milan and Como,
+beloch,29,"State of Milan, provinces kept in 1748",1773,[Como] Contado,59977,people,part,State of Milan 1773,1773,Milan and Como,
+beloch,29,"State of Milan, provinces kept in 1748",1773,Total,1105596,people,total,,,,
+beloch,39,Italian states,middle of the 16th century,Sicilia,1070000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Sicily,of 1570
+beloch,39,Italian states,middle of the 16th century,Napoletano,2700000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Kingdom of Naples,of 1561
+beloch,39,Italian states,middle of the 16th century,Stato della Chiesa,1600000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Papal States,
+beloch,39,Italian states,middle of the 16th century,Toscana + Lucca,800000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Tuscany and Lucca,of 1562
+beloch,39,Italian states,middle of the 16th century,Venezia,1600000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Republic of Venice,of 1548
+beloch,39,Italian states,middle of the 16th century,Milano,1000000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,State of Milan,of 1542
+beloch,39,Italian states,middle of the 16th century,Piemonte,1050000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Piedmont,
+beloch,39,Italian states,middle of the 16th century,Mantova,120000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Mantua,of 1581
+beloch,39,Italian states,middle of the 16th century,Modena + Parma + Piacenza,525000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,"Modena, Parma and Piacenza",
+beloch,39,Italian states,middle of the 16th century,Valtellina,50000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Valtellina,
+beloch,39,Italian states,middle of the 16th century,Genova,400000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Genoa,of 1535
+beloch,39,Italian states,middle of the 16th century,Sardegna,250000,"people, estimated by Beloch from counts",part,Italian states 1550,1550,Sardinia,
+beloch,39,Italian states,middle of the 16th century,Total,11165000,"people, estimated by Beloch from counts",total,,,,
+beloch,39,Italian states,beginning of the 18th century,Sicilia,1123163,"people, estimated by Beloch from counts",part,Italian states 1715,1715,Sicily,of 1714
+beloch,39,Italian states,beginning of the 18th century,Napoletano,3000000,"people, estimated by Beloch from counts",part,Italian states 1715,1715,Kingdom of Naples,of 1700
+beloch,39,Italian states,beginning of the 18th century,Stato della Chiesa,1983723,"people, estimated by Beloch from counts",part,Italian states 1715,1715,Papal States,of 1701
+beloch,39,Italian states,beginning of the 18th century,Toscana,890605,"people, estimated by Beloch from counts",part,Italian states 1715,1715,Tuscany,of 1738
+beloch,39,Italian states,beginning of the 18th century,Lucca,113190,"people, estimated by Beloch from counts",part,Italian states 1715,1715,Lucca,of 1733
+beloch,39,Italian states,beginning of the 18th century,Milano,1110000,"people, estimated by Beloch from counts",part,Italian states 1715,1715,State of Milan,of 1724
+beloch,39,Italian states,beginning of the 18th century,Piemonte,1550000,"people, estimated by Beloch from counts",part,Italian states 1715,1715,Piedmont,of 1723
+beloch,39,Italian states,beginning of the 18th century,Sardegna,309994,"people, estimated by Beloch from counts",part,Italian states 1715,1715,Sardinia,of 1728
+beloch,39,Italian states,beginning of the 18th century,Total,10080675,"people, estimated by Beloch from counts",total,,,,
+beloch,39,Italian states,about 1770,Sicilia,1480000,"people, estimated by Beloch from counts",part,,,,not on the map: the table does not add up; of 1770
+beloch,39,Italian states,about 1770,Napoletano,4093661,"people, estimated by Beloch from counts",part,,,,not on the map: the table does not add up; of 1770
+beloch,39,Italian states,about 1770,Stato della Chiesa,2173000,"people, estimated by Beloch from counts",part,,,,not on the map: the table does not add up; of 1769
+beloch,39,Italian states,about 1770,Toscana,945043,"people, estimated by Beloch from counts",part,,,,not on the map: the table does not add up; of 1766
+beloch,39,Italian states,about 1770,Lucca,118128,"people, estimated by Beloch from counts",part,,,,not on the map: the table does not add up; of 1758
+beloch,39,Italian states,about 1770,Venezia,2249204,"people, estimated by Beloch from counts",part,,,,not on the map: the table does not add up; of 1766
+beloch,39,Italian states,about 1770,Milano,1105596,"people, estimated by Beloch from counts",part,,,,not on the map: the table does not add up; of 1773
+beloch,39,Italian states,about 1770,Piemonte,2300000,"people, estimated by Beloch from counts",part,,,,not on the map: the table does not add up; of 1773
+beloch,39,Italian states,about 1770,Mantova,183151,"people, estimated by Beloch from counts",part,,,,not on the map: the table does not add up; of 1770
+beloch,39,Italian states,about 1770,Modena,387845,"people, estimated by Beloch from counts",part,,,,not on the map: the table does not add up; of 1803
+beloch,39,Italian states,about 1770,Parma,165062,"people, estimated by Beloch from counts",part,,,,not on the map: the table does not add up; of 1795
+beloch,39,Italian states,about 1770,Piacenza,169835,"people, estimated by Beloch from counts",part,,,,not on the map: the table does not add up; of 1758
+beloch,39,Italian states,about 1770,Valtellina,81618,"people, estimated by Beloch from counts",part,,,,not on the map: the table does not add up; of 1801
+beloch,39,Italian states,about 1770,Genova,603459,"people, estimated by Beloch from counts",part,,,,not on the map: the table does not add up; of 1797
+beloch,39,Italian states,about 1770,Sardegna,426375,"people, estimated by Beloch from counts",part,,,,not on the map: the table does not add up; of 1775
+beloch,39,Italian states,about 1770,Total,16451977,"people, estimated by Beloch from counts",total,,,,"the parts add up to 30,000 more: the table is not on the map"
+beloch,21,Tuscany and Lucca,1744-45,Granducato,884377,people,part,Tuscany and Lucca 1745,1745,Tuscany,
+beloch,21,Tuscany and Lucca,1744-45,Lucca,114693,people,part,Tuscany and Lucca 1745,1745,Lucca,
+beloch,21,Tuscany and Lucca,1744-45,Total,999070,people,total,,,,
+beloch,21,Tuscany and Lucca,1766,Granducato,945043,people,part,Tuscany and Lucca 1766,1766,Tuscany,
+beloch,21,Tuscany and Lucca,1766,Lucca,118128,people,part,Tuscany and Lucca 1766,1766,Lucca,
+beloch,21,Tuscany and Lucca,1766,Total,1063171,people,total,,,,
+goehlert,66-67,Lands of the Austrian monarchy,1754,Böheim,1941284,people,part,,,,not on the map: outside today's Austria
+goehlert,66-67,Lands of the Austrian monarchy,1754,Mähren,867222,people,part,,,,not on the map: outside today's Austria
+goehlert,66-67,Lands of the Austrian monarchy,1754,Schlesien,154207,people,part,,,,not on the map: outside today's Austria
+goehlert,66-67,Lands of the Austrian monarchy,1754,Nieder-Österreich,929576,people,part,lands 1754,1754,Niederösterreich,
+goehlert,66-67,Lands of the Austrian monarchy,1754,Österreich ob der Enns,430339,people,part,lands 1754,1754,Oberösterreich,
+goehlert,66-67,Lands of the Austrian monarchy,1754,Steiermarkt,696606,people,part,lands 1754,1754,Steiermark,only the part in today's Austria is on the map
+goehlert,66-67,Lands of the Austrian monarchy,1754,Kärnten,271924,people,part,lands 1754,1754,Kärnten,
+goehlert,66-67,Lands of the Austrian monarchy,1754,Krayn mit Görz und Gradisca,446901,people,part,,,,not on the map: outside today's Austria
+goehlert,66-67,Lands of the Austrian monarchy,1754,Tyrol mit Vorarlberg,396499,people,part,,,,"not on the map: Tirol and Vorarlberg are one number here, with a part of Trentino"
+goehlert,66-67,Lands of the Austrian monarchy,1754,Total,6134558,people,total,,,,
+goehlert,64,Lands of the Austrian monarchy,1786,Niederösterreich,1001788,people,part,lands 1786,1786,Niederösterreich,
+goehlert,64,Lands of the Austrian monarchy,1786,Oberösterreich,619220,people,part,lands 1786,1786,Oberösterreich,
+goehlert,64,Lands of the Austrian monarchy,1786,Steiermark,819449,people,part,lands 1786,1786,Steiermark,only the part in today's Austria is on the map
+goehlert,64,Lands of the Austrian monarchy,1786,Kärnten,294104,people,part,lands 1786,1786,Kärnten,
+goehlert,64,Lands of the Austrian monarchy,1786,Krain,412409,people,part,,,,not on the map: outside today's Austria
+goehlert,64,Lands of the Austrian monarchy,1786,"Görz, Gradisca und Triest",139558,people,part,,,,not on the map: outside today's Austria
+goehlert,65,Lands of the Austrian monarchy,1786,Vorlande,352829,people,part,,,,not on the map: outside today's Austria
+goehlert,65,Lands of the Austrian monarchy,1786,Tirol und Vorarlberg,681631,people,part,,,,"not on the map: Tirol and Vorarlberg are one number here, with a part of Trentino"
+goehlert,65,Lands of the Austrian monarchy,1786,Böhmen,2745018,people,part,,,,not on the map: outside today's Austria
+goehlert,65,Lands of the Austrian monarchy,1786,Mähren und Schlesien,1530980,people,part,,,,not on the map: outside today's Austria
+goehlert,65,Lands of the Austrian monarchy,1786,Galizien,3277087,people,part,,,,not on the map: outside today's Austria
+goehlert,65,Lands of the Austrian monarchy,1786,Ungarn,7044462,people,part,,,,not on the map: outside today's Austria
+goehlert,65,Lands of the Austrian monarchy,1786,Siebenbürgen,1416035,people,part,,,,not on the map: outside today's Austria
+goehlert,65,Lands of the Austrian monarchy,1786,Militärgrenze,650000,people,part,,,,not on the map: outside today's Austria
+goehlert,65,Lands of the Austrian monarchy,1786,Lombardei,1340000,people,part,,,,not on the map: outside today's Austria
+goehlert,65,Lands of the Austrian monarchy,1786,Niederlande,2000000,people,part,,,,not on the map: outside today's Austria
+goehlert,65,Lands of the Austrian monarchy,1786,Total,24324570,people,total,,,,

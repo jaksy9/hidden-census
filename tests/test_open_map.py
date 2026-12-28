@@ -1,3 +1,4 @@
+import importlib.util
 import json
 import re
 import shlex
@@ -46,6 +47,26 @@ def test_printed_totals():
     assert h[h.year == 1494].florins.sum() + 500 == pytest.approx(206579.5, abs=1)
     # 1495: Slavonia paid the half florin twice
     assert h[h.year == 1495].florins.sum() + 14695 == pytest.approx(219686, abs=4)
+
+
+def test_older_counts_add_up_and_are_on_the_map():
+    f = om.DATA / "how_it_was_made" / "older_counts.py"
+    spec = importlib.util.spec_from_file_location("older_counts", f)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    d = pd.read_csv(f.with_suffix(".csv"), dtype=str, keep_default_na=False)
+    d["n"] = d.as_printed.map(m.number)
+    known = {("Kingdom of Naples, provinces", "1561"): 110, ("Italian states", "about 1770"): 30000}   # mistakes of the old books; the second table is not used
+    for k, g in d[d.role != "single"].groupby(["table", "year_printed"]):
+        assert (g.role == "total").sum() == 1
+        assert g.n[g.role == "part"].sum() - g.n[g.role == "total"].sum() == pytest.approx(known.get(k, 0), abs=.01), k
+    assert not (d["count"][d.table.eq("Italian states") & d.year_printed.eq("about 1770")] != "").any() and (d.remark[(d["count"] == "") & (d.role == "part")] != "").sum() > 0
+    counts, places, _ = m.tables()   # what the script makes is what stands in the tables
+    c, p = om.table("counts"), om.table("places")
+    key = ["country", "count", "unit"]
+    assert np.allclose(counts.merge(c, on=key + ["year", "source_id"], how="left").eval("number_x - number_y"), 0) and len(counts) == c["count"].isin(set(counts["count"])).sum()
+    assert np.allclose(places.merge(p, on=key + ["region_id"], how="left").eval("part_x - part_y"), 0) and len(places) == p["count"].isin(set(places["count"])).sum()
+    assert places.groupby(["count", "region_id"]).part.sum().max() < 1.001   # nobody lives in two old units
 
 
 def test_questions():

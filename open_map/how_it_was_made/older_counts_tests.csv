@@ -1,0 +1,75 @@
+country,hidden_year,also_hidden,count,units,map_before,map_now,HYDE,ranges_before_held_percent
+France,1328,,in the map before,21,8.8,8.8,9.2,
+France,1328,1700,in the map before,21,8.9,8.9,9.2,
+France,1700,,in the map before,28,8.8,8.8,8.5,
+Spain,1510,,in the map before,23,10.4,10.4,23.2,
+Spain,1594,,in the map before,20,6.8,6.8,20.7,
+Portugal,1527,,in the map before,6,4.2,4.2,13.0,
+Portugal,1700,,in the map before,6,9.2,9.2,13.7,
+Austria,1527,1600 1700 1754 1790,in the map before,2,2.1,3.0,3.2,
+Netherlands,1470,,in the map before,11,11.8,11.8,15.5,
+Netherlands,1795,1830 1849,in the map before,11,10.1,10.1,5.5,
+England and Wales,1086,,in the map before,34,16.6,16.6,22.7,
+England and Wales,1086,1377,in the map before,34,21.4,21.4,22.7,
+England and Wales,1377,,in the map before,37,11.1,11.1,16.3,
+England and Wales,1377,1086 1600,in the map before,37,17.0,17.0,16.3,
+England and Wales,1600,1750,in the map before,40,8.4,8.4,13.4,
+England and Wales,1750,,in the map before,40,5.2,5.2,14.0,
+Korea,1432,,in the map before,8,8.6,8.6,8.5,
+Korea,1669,1678 1717 1432,in the map before,9,8.4,8.4,16.3,
+Korea,1717,1753,in the map before,9,5.9,5.9,12.8,
+Japan,1150,725 800 900,in the map before,68,18.6,18.6,19.2,
+Japan,1600,725 800 900 1150,in the map before,69,12.8,12.8,20.4,
+Japan,1600,,in the map before,69,12.4,12.4,20.4,
+"Russia, Ukraine, Belarus, Baltic",1678,1719,in the map before,8,14.0,14.0,23.3,
+"Russia, Ukraine, Belarus, Baltic",1719,1678,in the map before,11,9.6,9.6,22.9,
+China,1102,,in the map before,284,25.2,25.2,29.3,
+China,1207,1290,in the map before,106,25.9,25.9,35.5,
+China,1223,1207 1290,in the map before,14,21.7,21.7,37.3,
+China,1290,1207,in the map before,110,22.6,22.6,45.7,
+China,1393,,in the map before,255,27.8,27.8,40.4,
+China,1102,1207 1290 1393,in the map before,284,22.7,22.7,29.3,
+China,1393,1102 1207 1290,in the map before,255,31.5,31.5,40.4,
+Italy,1800,,in the map before,79,14.6,13.2,17.3,
+Sweden,1751,,in the map before,17,2.5,2.5,10.8,
+Sweden,1751,1772,in the map before,17,4.0,4.0,10.8,
+Ireland,1712,1725 1732,in the map before,27,4.8,4.8,18.5,
+Ireland,1732,1712 1725,in the map before,27,5.3,5.3,18.8,
+Ireland,1790,,in the map before,27,4.7,4.7,16.9,
+Belgium and Luxembourg,1470,,in the map before,13,10.1,10.1,12.5,
+Romania,1772,,in the map before,8,12.2,12.2,13.0,
+Balkans,1525,,in the map before,9,11.1,11.1,12.3,
+Scotland,1755,,in the map before,17,7.4,7.4,12.0,
+Poland,1000,1340,in the map before,3,6.2,6.2,7.8,
+Poland,1340,1000,in the map before,3,9.0,9.0,11.4,
+Poland,1578,,in the map before,9,8.6,8.6,10.9,
+Poland,1662,1650,in the map before,8,9.9,9.9,9.9,
+Norway,1665,,in the map before,18,10.6,10.6,12.2,
+Denmark,1769,1787,in the map before,3,2.3,2.3,4.3,
+Hungary,1495,,in the map before,17,20.4,20.4,20.8,
+Czech lands and Slovakia,1702,,in the map before,9,4.6,4.6,5.8,
+"Russia, Ukraine, Belarus, Baltic",1795,,in the map before,117,14.9,14.9,22.2,
+Romania,1844,1772,in the map before,23,11.1,11.1,12.0,
+Finland,1754,1769,in the map before,5,6.5,6.5,20.9,
+Finland,1800,1754 1769,in the map before,16,7.1,7.1,15.2,
+Austria,1754,,new,4,2.4,2.2,3.8,100.0
+Austria,1786,,new,4,0.9,1.1,2.1,100.0
+Italy,1505,,new,11,6.8,6.7,17.5,91.0
+Italy,1542,,new,6,10.2,8.1,26.6,83.0
+Italy,1548,,new,9,12.2,5.1,12.2,89.0
+Italy,1550,,new,12,5.6,3.4,8.3,92.0
+Italy,1561,,in the map before,11,8.9,4.3,13.2,
+Italy,1595,,new,11,4.3,4.0,10.0,100.0
+Italy,1620,,new,9,9.6,9.1,8.5,89.0
+Italy,1656,,new,4,1.8,2.7,26.5,100.0
+Italy,1669,,new,11,8.6,14.1,12.2,82.0
+Italy,1701,,new,4,1.2,1.6,24.4,100.0
+Italy,1715,,new,8,7.6,7.6,9.1,75.0
+Italy,1725,,new,6,4.1,2.1,18.1,100.0
+Italy,1736,,new,6,4.7,1.8,25.9,100.0
+Italy,1745,,new,2,0.9,0.4,1.2,100.0
+Italy,1763,,new,4,2.6,1.3,19.0,100.0
+Italy,1766,,new,12,4.8,4.6,5.2,100.0
+Italy,1769,,new,6,3.3,3.5,26.3,100.0
+Italy,1773,,new,4,1.5,1.5,19.7,100.0
+Italy,1788,,new,11,2.9,3.2,14.3,100.0

@@ -3,6 +3,8 @@
 One or two lines each. Newest first. Numbers and details are behind the links.
 
 ## Did not help, do not repeat without a new reason
+- **28 Dec 2026: these books have no table by region from before 1800 for Italy or Austria**, only totals of whole lands: Serristori 1833, 1839 and 1842, Annuario 1853, Statistica d'Italia 1867, Becher 1841 and 1846, Demian 1804, Hassel 1805, 1823 and 1824.
+- **28 Dec 2026: tables that we read and left out.** Austria 1762 (Ficker 1860): no printed total. Italian states about 1770 (Beloch 1888, page 39): the parts add up to 30,000 more than the total. Tuscany 1562 by province (Beloch, page 21): no total. Sardinia 1688 to 1782 (Corridore 1899): 1782 does not add up, and we do not know when the author died.
 - **28 Dec 2026: births, deaths and moves** as a yearly simulation. No better than steady growth with a list of great disasters. [Test](../research/simulation/README.md)
 - **28 Dec 2026: lists of plague outbreaks and battles, summer weather, wages** as clues for the years between two counts. No gain. The lists say where something was written down, not how many died. [Test](../research/simulation/README.md)
 - **28 Dec 2026: carrying disasters on into where people lived.** Makes hidden counts a little worse the longer it lasts.
@@ -11,6 +13,9 @@ One or two lines each. Newest first. Numbers and details are behind the links.
 - **26 Dec 2026: soil and towns as clues for villages without a count**, Low Countries around 1470. No gain. [Map of 1470](../research/map_1470/README.md)
 
 ## Learned
+- **28 Dec 2026: read the terms in the book and on its page.** The page of the Swiss statistics office allows free use of Schuler 2023, the book itself only non-commercial use. So the Swiss cantons before 1800 are not on the map yet.
+- **28 Dec 2026: compare every old unit with a later count before you place it.** Three districts of Milan in 1725 had half of the people of the same names in 1789, so the borders had changed.
+- **28 Dec 2026: the map held up on 20 counts that it had never seen** (Italy 1505 to 1788, Austria 1754 and 1786): 3.4 % in the wrong region, HYDE 9.4 %. New counts change little where one was near, and a lot in Brescia, Cremona and Apulia around 1500. After the plague of 1656 neighbours in time mislead. [Table](../open_map/README.md#older-counts-for-italy-and-austria)
 - **28 Dec 2026: our hearths of Naples "around 1595" are those of 1561.** Mazzella (1601, page 324) prints them without a year. Beloch (1888, pages 9 and 12) prints the same twelve numbers and the same total, 483,468, for 1561, and other numbers for 1595 (total 550,090). The Handwörterbuch der Staatswissenschaften (1909, page 893) also has 483,468 for 1561. The open map now has both years. The full map (`research/atlas/data_new.py`) still says 1595.
 - **28 Dec 2026: every tool that we tried works in the cloud, except Consensus** (free searches used up; OpenAlex works). Work on the PC was not tried. `check_repo.py --strict` finds only 13 of the 30 scripts tied to the old machine. [Table](workplace.md)
 - **Old counts bring almost all of the gain, our rule little.** Copying the closest count gives 10.3 % in the wrong region, our rule 9.7 %, HYDE 14.4 %. So a new source is worth more than a better formula.

@@ -3832,6 +3832,29 @@ China,1820,Kaifeng Fu (119),CHN:119,
 China,1820,Kaihua Fu (120),CHN:120,
 China,1820,Kuizhou Fu (124),CHN:124,
 China,1820,Chengde Fu (321),CHN:321,
+Italy,provinces of Naples 1505,Principato Citra,ITA:Salerno,1.0
+Italy,provinces of Naples 1505,Principato Ultra,ITA:Avellino,1.0
+Italy,provinces of Naples 1505,Principato Ultra,ITA:Benevento,1.0
+Italy,provinces of Naples 1505,Abruzzo Citra,ITA:Chieti,1.0
+Italy,provinces of Naples 1505,Abruzzo Citra,ITA:Pescara,0.4
+Italy,provinces of Naples 1505,Abruzzo Ultra,ITA:L'Aquila,1.0
+Italy,provinces of Naples 1505,Abruzzo Ultra,ITA:Teramo,1.0
+Italy,provinces of Naples 1505,Abruzzo Ultra,ITA:Pescara,0.6
+Italy,provinces of Naples 1505,Molise,ITA:Campobasso,1.0
+Italy,provinces of Naples 1505,Molise,ITA:Isernia,1.0
+Italy,provinces of Naples 1505,Capitanata,ITA:Foggia,1.0
+Italy,provinces of Naples 1505,Terra di Bari,ITA:Bari,1.0
+Italy,provinces of Naples 1505,Terra di Bari,ITA:Barletta-Andria-Trani,1.0
+Italy,provinces of Naples 1505,Terra d'Otranto,ITA:Lecce,1.0
+Italy,provinces of Naples 1505,Terra d'Otranto,ITA:Brindisi,1.0
+Italy,provinces of Naples 1505,Terra d'Otranto,ITA:Taranto,1.0
+Italy,provinces of Naples 1505,Basilicata,ITA:Potenza,1.0
+Italy,provinces of Naples 1505,Basilicata,ITA:Matera,1.0
+Italy,provinces of Naples 1505,Calabria Citra,ITA:Cosenza,1.0
+Italy,provinces of Naples 1505,Calabria Ultra,ITA:Crotone,1.0
+Italy,provinces of Naples 1505,Calabria Ultra,ITA:Catanzaro,1.0
+Italy,provinces of Naples 1505,Calabria Ultra,ITA:Vibo Valentia,1.0
+Italy,provinces of Naples 1505,Calabria Ultra,ITA:Reggio Calabria,1.0
 Italy,provinces of Naples 1561,Principato Citra,ITA:Salerno,1.0
 Italy,provinces of Naples 1561,Principato Ultra,ITA:Avellino,1.0
 Italy,provinces of Naples 1561,Principato Ultra,ITA:Benevento,1.0
@@ -3878,3 +3901,439 @@ Italy,provinces of Naples 1595,Calabria Ultra,ITA:Crotone,1.0
 Italy,provinces of Naples 1595,Calabria Ultra,ITA:Catanzaro,1.0
 Italy,provinces of Naples 1595,Calabria Ultra,ITA:Vibo Valentia,1.0
 Italy,provinces of Naples 1595,Calabria Ultra,ITA:Reggio Calabria,1.0
+Italy,provinces of Naples 1669,Principato Citra,ITA:Salerno,1.0
+Italy,provinces of Naples 1669,Principato Ultra,ITA:Avellino,1.0
+Italy,provinces of Naples 1669,Principato Ultra,ITA:Benevento,1.0
+Italy,provinces of Naples 1669,Abruzzo Citra,ITA:Chieti,1.0
+Italy,provinces of Naples 1669,Abruzzo Citra,ITA:Pescara,0.4
+Italy,provinces of Naples 1669,Abruzzo Ultra,ITA:L'Aquila,1.0
+Italy,provinces of Naples 1669,Abruzzo Ultra,ITA:Teramo,1.0
+Italy,provinces of Naples 1669,Abruzzo Ultra,ITA:Pescara,0.6
+Italy,provinces of Naples 1669,Molise,ITA:Campobasso,1.0
+Italy,provinces of Naples 1669,Molise,ITA:Isernia,1.0
+Italy,provinces of Naples 1669,Capitanata,ITA:Foggia,1.0
+Italy,provinces of Naples 1669,Terra di Bari,ITA:Bari,1.0
+Italy,provinces of Naples 1669,Terra di Bari,ITA:Barletta-Andria-Trani,1.0
+Italy,provinces of Naples 1669,Terra d'Otranto,ITA:Lecce,1.0
+Italy,provinces of Naples 1669,Terra d'Otranto,ITA:Brindisi,1.0
+Italy,provinces of Naples 1669,Terra d'Otranto,ITA:Taranto,1.0
+Italy,provinces of Naples 1669,Basilicata,ITA:Potenza,1.0
+Italy,provinces of Naples 1669,Basilicata,ITA:Matera,1.0
+Italy,provinces of Naples 1669,Calabria Citra,ITA:Cosenza,1.0
+Italy,provinces of Naples 1669,Calabria Ultra,ITA:Crotone,1.0
+Italy,provinces of Naples 1669,Calabria Ultra,ITA:Catanzaro,1.0
+Italy,provinces of Naples 1669,Calabria Ultra,ITA:Vibo Valentia,1.0
+Italy,provinces of Naples 1669,Calabria Ultra,ITA:Reggio Calabria,1.0
+Italy,provinces of Naples 1788,Terra di Lavoro with Naples and its villages,ITA:Caserta,1.0
+Italy,provinces of Naples 1788,Terra di Lavoro with Naples and its villages,ITA:Napoli,1.0
+Italy,provinces of Naples 1788,Terra di Lavoro with Naples and its villages,ITA:Latina,0.35
+Italy,provinces of Naples 1788,Terra di Lavoro with Naples and its villages,ITA:Frosinone,0.4
+Italy,provinces of Naples 1788,Principato Citra,ITA:Salerno,1.0
+Italy,provinces of Naples 1788,Principato Ultra,ITA:Avellino,1.0
+Italy,provinces of Naples 1788,Principato Ultra,ITA:Benevento,1.0
+Italy,provinces of Naples 1788,Abruzzo,ITA:Chieti,1.0
+Italy,provinces of Naples 1788,Abruzzo,ITA:Pescara,1.0
+Italy,provinces of Naples 1788,Abruzzo,ITA:L'Aquila,1.0
+Italy,provinces of Naples 1788,Abruzzo,ITA:Teramo,1.0
+Italy,provinces of Naples 1788,Molise,ITA:Campobasso,1.0
+Italy,provinces of Naples 1788,Molise,ITA:Isernia,1.0
+Italy,provinces of Naples 1788,Capitanata,ITA:Foggia,1.0
+Italy,provinces of Naples 1788,Terra di Bari,ITA:Bari,1.0
+Italy,provinces of Naples 1788,Terra di Bari,ITA:Barletta-Andria-Trani,1.0
+Italy,provinces of Naples 1788,Terra d'Otranto,ITA:Lecce,1.0
+Italy,provinces of Naples 1788,Terra d'Otranto,ITA:Brindisi,1.0
+Italy,provinces of Naples 1788,Terra d'Otranto,ITA:Taranto,1.0
+Italy,provinces of Naples 1788,Basilicata,ITA:Potenza,1.0
+Italy,provinces of Naples 1788,Basilicata,ITA:Matera,1.0
+Italy,provinces of Naples 1788,Calabria Citra,ITA:Cosenza,1.0
+Italy,provinces of Naples 1788,Calabria Ultra,ITA:Crotone,1.0
+Italy,provinces of Naples 1788,Calabria Ultra,ITA:Catanzaro,1.0
+Italy,provinces of Naples 1788,Calabria Ultra,ITA:Vibo Valentia,1.0
+Italy,provinces of Naples 1788,Calabria Ultra,ITA:Reggio Calabria,1.0
+Italy,Papal provinces 1656,Rome and Lazio,ITA:Roma,1.0
+Italy,Papal provinces 1656,Rome and Lazio,ITA:Viterbo,1.0
+Italy,Papal provinces 1656,Rome and Lazio,ITA:Frosinone,0.6
+Italy,Papal provinces 1656,Rome and Lazio,ITA:Latina,0.65
+Italy,Papal provinces 1656,Rome and Lazio,ITA:Rieti,0.6
+Italy,Papal provinces 1656,"Umbria, the Marches and Urbino",ITA:Perugia,1.0
+Italy,Papal provinces 1656,"Umbria, the Marches and Urbino",ITA:Terni,1.0
+Italy,Papal provinces 1656,"Umbria, the Marches and Urbino",ITA:Ancona,1.0
+Italy,Papal provinces 1656,"Umbria, the Marches and Urbino",ITA:Macerata,1.0
+Italy,Papal provinces 1656,"Umbria, the Marches and Urbino",ITA:Fermo,1.0
+Italy,Papal provinces 1656,"Umbria, the Marches and Urbino",ITA:Ascoli Piceno,1.0
+Italy,Papal provinces 1656,"Umbria, the Marches and Urbino",ITA:Pesaro e Urbino,1.0
+Italy,Papal provinces 1656,Romagna and Ferrara,ITA:Ravenna,1.0
+Italy,Papal provinces 1656,Romagna and Ferrara,ITA:Forlì-Cesena,1.0
+Italy,Papal provinces 1656,Romagna and Ferrara,ITA:Rimini,1.0
+Italy,Papal provinces 1656,Romagna and Ferrara,ITA:Ferrara,1.0
+Italy,Papal provinces 1656,Romagna and Ferrara,ITA:Rovigo,0.3
+Italy,Papal provinces 1656,Bologna,ITA:Bologna,1.0
+Italy,Papal provinces 1701,Rome and Lazio,ITA:Roma,1.0
+Italy,Papal provinces 1701,Rome and Lazio,ITA:Viterbo,1.0
+Italy,Papal provinces 1701,Rome and Lazio,ITA:Frosinone,0.6
+Italy,Papal provinces 1701,Rome and Lazio,ITA:Latina,0.65
+Italy,Papal provinces 1701,Rome and Lazio,ITA:Rieti,0.6
+Italy,Papal provinces 1701,"Umbria, the Marches and Urbino",ITA:Perugia,1.0
+Italy,Papal provinces 1701,"Umbria, the Marches and Urbino",ITA:Terni,1.0
+Italy,Papal provinces 1701,"Umbria, the Marches and Urbino",ITA:Ancona,1.0
+Italy,Papal provinces 1701,"Umbria, the Marches and Urbino",ITA:Macerata,1.0
+Italy,Papal provinces 1701,"Umbria, the Marches and Urbino",ITA:Fermo,1.0
+Italy,Papal provinces 1701,"Umbria, the Marches and Urbino",ITA:Ascoli Piceno,1.0
+Italy,Papal provinces 1701,"Umbria, the Marches and Urbino",ITA:Pesaro e Urbino,1.0
+Italy,Papal provinces 1701,Romagna and Ferrara,ITA:Ravenna,1.0
+Italy,Papal provinces 1701,Romagna and Ferrara,ITA:Forlì-Cesena,1.0
+Italy,Papal provinces 1701,Romagna and Ferrara,ITA:Rimini,1.0
+Italy,Papal provinces 1701,Romagna and Ferrara,ITA:Ferrara,1.0
+Italy,Papal provinces 1701,Romagna and Ferrara,ITA:Rovigo,0.3
+Italy,Papal provinces 1701,Bologna,ITA:Bologna,1.0
+Italy,Papal provinces 1736,Rome and Lazio,ITA:Roma,1.0
+Italy,Papal provinces 1736,Rome and Lazio,ITA:Viterbo,1.0
+Italy,Papal provinces 1736,Rome and Lazio,ITA:Frosinone,0.6
+Italy,Papal provinces 1736,Rome and Lazio,ITA:Latina,0.65
+Italy,Papal provinces 1736,Rome and Lazio,ITA:Rieti,0.6
+Italy,Papal provinces 1736,Umbria e Camerino,ITA:Perugia,0.95
+Italy,Papal provinces 1736,Umbria e Camerino,ITA:Terni,1.0
+Italy,Papal provinces 1736,Umbria e Camerino,ITA:Macerata,0.14
+Italy,Papal provinces 1736,Marca,ITA:Ancona,0.9
+Italy,Papal provinces 1736,Marca,ITA:Macerata,0.86
+Italy,Papal provinces 1736,Marca,ITA:Fermo,1.0
+Italy,Papal provinces 1736,Marca,ITA:Ascoli Piceno,1.0
+Italy,Papal provinces 1736,Stato d'Urbino,ITA:Pesaro e Urbino,1.0
+Italy,Papal provinces 1736,Stato d'Urbino,ITA:Ancona,0.1
+Italy,Papal provinces 1736,Stato d'Urbino,ITA:Perugia,0.05
+Italy,Papal provinces 1736,Romagna,ITA:Ravenna,0.85
+Italy,Papal provinces 1736,Romagna,ITA:Forlì-Cesena,1.0
+Italy,Papal provinces 1736,Romagna,ITA:Rimini,1.0
+Italy,Papal provinces 1736,Ducato di Ferrara,ITA:Ferrara,1.0
+Italy,Papal provinces 1736,Ducato di Ferrara,ITA:Ravenna,0.15
+Italy,Papal provinces 1736,Ducato di Ferrara,ITA:Rovigo,0.3
+Italy,Papal provinces 1769,Rome and Lazio,ITA:Roma,1.0
+Italy,Papal provinces 1769,Rome and Lazio,ITA:Viterbo,1.0
+Italy,Papal provinces 1769,Rome and Lazio,ITA:Frosinone,0.6
+Italy,Papal provinces 1769,Rome and Lazio,ITA:Latina,0.65
+Italy,Papal provinces 1769,Rome and Lazio,ITA:Rieti,0.6
+Italy,Papal provinces 1769,Umbria e Camerino,ITA:Perugia,0.95
+Italy,Papal provinces 1769,Umbria e Camerino,ITA:Terni,1.0
+Italy,Papal provinces 1769,Umbria e Camerino,ITA:Macerata,0.14
+Italy,Papal provinces 1769,Marca,ITA:Ancona,0.9
+Italy,Papal provinces 1769,Marca,ITA:Macerata,0.86
+Italy,Papal provinces 1769,Marca,ITA:Fermo,1.0
+Italy,Papal provinces 1769,Marca,ITA:Ascoli Piceno,1.0
+Italy,Papal provinces 1769,Stato d'Urbino,ITA:Pesaro e Urbino,1.0
+Italy,Papal provinces 1769,Stato d'Urbino,ITA:Ancona,0.1
+Italy,Papal provinces 1769,Stato d'Urbino,ITA:Perugia,0.05
+Italy,Papal provinces 1769,Romagna,ITA:Ravenna,0.85
+Italy,Papal provinces 1769,Romagna,ITA:Forlì-Cesena,1.0
+Italy,Papal provinces 1769,Romagna,ITA:Rimini,1.0
+Italy,Papal provinces 1769,Ducato di Ferrara,ITA:Ferrara,1.0
+Italy,Papal provinces 1769,Ducato di Ferrara,ITA:Ravenna,0.15
+Italy,Papal provinces 1769,Ducato di Ferrara,ITA:Rovigo,0.3
+Italy,Venetian provinces 1548,Friuli,ITA:Udine,1.0
+Italy,Venetian provinces 1548,Friuli,ITA:Pordenone,1.0
+Italy,Venetian provinces 1548,Padua,ITA:Padova,1.0
+Italy,Venetian provinces 1548,Vicenza,ITA:Vicenza,1.0
+Italy,Venetian provinces 1548,Verona,ITA:Verona,1.0
+Italy,Venetian provinces 1548,"Belluno, Feltre and Cadore",ITA:Belluno,0.77
+Italy,Venetian provinces 1548,Rovigo,ITA:Rovigo,0.5
+Italy,Venetian provinces 1548,Brescia,ITA:Brescia,1.0
+Italy,Venetian provinces 1548,Bergamo,ITA:Bergamo,0.85
+Italy,Venetian provinces 1548,Crema,ITA:Cremona,0.2
+Italy,Venetian provinces 1620,Friuli,ITA:Udine,0.99
+Italy,Venetian provinces 1620,Friuli,ITA:Pordenone,1.0
+Italy,Venetian provinces 1620,Padua,ITA:Padova,1.0
+Italy,Venetian provinces 1620,Vicenza,ITA:Vicenza,0.9
+Italy,Venetian provinces 1620,Verona,ITA:Verona,0.94
+Italy,Venetian provinces 1620,"Belluno, Feltre and Cadore",ITA:Belluno,1.0
+Italy,Venetian provinces 1620,Rovigo,ITA:Rovigo,0.5
+Italy,Venetian provinces 1620,Brescia,ITA:Brescia,1.0
+Italy,Venetian provinces 1620,Bergamo,ITA:Bergamo,0.85
+Italy,Venetian provinces 1620,Crema,ITA:Cremona,0.2
+Italy,Venetian provinces 1766,Friuli,ITA:Udine,1.0
+Italy,Venetian provinces 1766,Friuli,ITA:Pordenone,1.0
+Italy,Venetian provinces 1766,"Treviso, Venice and the Dogado",ITA:Treviso,1.0
+Italy,Venetian provinces 1766,"Treviso, Venice and the Dogado",ITA:Venezia,1.0
+Italy,Venetian provinces 1766,Padua,ITA:Padova,1.0
+Italy,Venetian provinces 1766,Vicenza,ITA:Vicenza,1.0
+Italy,Venetian provinces 1766,Verona,ITA:Verona,1.0
+Italy,Venetian provinces 1766,"Belluno, Feltre and Cadore",ITA:Belluno,1.0
+Italy,Venetian provinces 1766,Rovigo,ITA:Rovigo,0.5
+Italy,Venetian provinces 1766,Brescia,ITA:Brescia,1.0
+Italy,Venetian provinces 1766,Bergamo,ITA:Bergamo,0.85
+Italy,Venetian provinces 1766,Crema,ITA:Cremona,0.2
+Italy,State of Milan 1542,Milan and Como,ITA:Milano,1.0
+Italy,State of Milan 1542,Milan and Como,ITA:Monza e Brianza,1.0
+Italy,State of Milan 1542,Milan and Como,ITA:Varese,1.0
+Italy,State of Milan 1542,Milan and Como,ITA:Como,1.0
+Italy,State of Milan 1542,Milan and Como,ITA:Lecco,1.0
+Italy,State of Milan 1542,Milan and Como,ITA:Bergamo,0.15
+Italy,State of Milan 1542,Milan and Como,ITA:Verbano-Cusio-Ossola,0.5
+Italy,State of Milan 1542,Milan and Como,ITA:Novara,0.1
+Italy,State of Milan 1542,Pavia,ITA:Pavia,1.0
+Italy,State of Milan 1542,Cremona,ITA:Cremona,0.8
+Italy,State of Milan 1542,Lodi,ITA:Lodi,1.0
+Italy,State of Milan 1542,Novara,ITA:Novara,0.8
+Italy,State of Milan 1542,Tortona and Alessandria,ITA:Alessandria,0.36
+Italy,State of Milan 1725,Milan and Como,ITA:Milano,0.8
+Italy,State of Milan 1725,Milan and Como,ITA:Monza e Brianza,0.8
+Italy,State of Milan 1725,Milan and Como,ITA:Varese,0.8
+Italy,State of Milan 1725,Milan and Como,ITA:Como,0.8
+Italy,State of Milan 1725,Milan and Como,ITA:Lecco,0.8
+Italy,State of Milan 1725,Milan and Como,ITA:Bergamo,0.12
+Italy,State of Milan 1725,Pavia,ITA:Pavia,0.18
+Italy,State of Milan 1725,Cremona,ITA:Cremona,0.67
+Italy,State of Milan 1725,Lodi,ITA:Lodi,1.0
+Italy,State of Milan 1725,Novara,ITA:Novara,0.8
+Italy,State of Milan 1725,Tortona,ITA:Alessandria,0.11
+Italy,State of Milan 1763,Milan and Como,ITA:Milano,1.0
+Italy,State of Milan 1763,Milan and Como,ITA:Monza e Brianza,1.0
+Italy,State of Milan 1763,Milan and Como,ITA:Varese,1.0
+Italy,State of Milan 1763,Milan and Como,ITA:Como,1.0
+Italy,State of Milan 1763,Milan and Como,ITA:Lecco,1.0
+Italy,State of Milan 1763,Milan and Como,ITA:Bergamo,0.15
+Italy,State of Milan 1763,Pavia,ITA:Pavia,0.27
+Italy,State of Milan 1763,Cremona,ITA:Cremona,0.8
+Italy,State of Milan 1763,Lodi,ITA:Lodi,1.0
+Italy,State of Milan 1773,Milan and Como,ITA:Milano,1.0
+Italy,State of Milan 1773,Milan and Como,ITA:Monza e Brianza,1.0
+Italy,State of Milan 1773,Milan and Como,ITA:Varese,1.0
+Italy,State of Milan 1773,Milan and Como,ITA:Como,1.0
+Italy,State of Milan 1773,Milan and Como,ITA:Lecco,1.0
+Italy,State of Milan 1773,Milan and Como,ITA:Bergamo,0.15
+Italy,State of Milan 1773,Pavia,ITA:Pavia,0.27
+Italy,State of Milan 1773,Cremona,ITA:Cremona,0.8
+Italy,State of Milan 1773,Lodi,ITA:Lodi,1.0
+Italy,Italian states 1550,Sicily,ITA:Agrigento,1.0
+Italy,Italian states 1550,Sicily,ITA:Caltanissetta,1.0
+Italy,Italian states 1550,Sicily,ITA:Catania,1.0
+Italy,Italian states 1550,Sicily,ITA:Enna,1.0
+Italy,Italian states 1550,Sicily,ITA:Messina,1.0
+Italy,Italian states 1550,Sicily,ITA:Palermo,1.0
+Italy,Italian states 1550,Sicily,ITA:Ragusa,1.0
+Italy,Italian states 1550,Sicily,ITA:Siracusa,1.0
+Italy,Italian states 1550,Sicily,ITA:Trapani,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Salerno,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Avellino,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Benevento,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Potenza,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Matera,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Cosenza,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Crotone,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Catanzaro,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Vibo Valentia,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Reggio Calabria,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Lecce,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Brindisi,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Taranto,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Bari,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Barletta-Andria-Trani,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Foggia,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Chieti,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Pescara,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:L'Aquila,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Teramo,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Campobasso,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Isernia,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Caserta,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Napoli,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Latina,0.35
+Italy,Italian states 1550,Kingdom of Naples,ITA:Frosinone,0.4
+Italy,Italian states 1550,Kingdom of Naples,ITA:Rieti,0.4
+Italy,Italian states 1550,Papal States,ITA:Roma,1.0
+Italy,Italian states 1550,Papal States,ITA:Viterbo,1.0
+Italy,Italian states 1550,Papal States,ITA:Frosinone,0.6
+Italy,Italian states 1550,Papal States,ITA:Latina,0.65
+Italy,Italian states 1550,Papal States,ITA:Rieti,0.6
+Italy,Italian states 1550,Papal States,ITA:Perugia,1.0
+Italy,Italian states 1550,Papal States,ITA:Terni,1.0
+Italy,Italian states 1550,Papal States,ITA:Ancona,1.0
+Italy,Italian states 1550,Papal States,ITA:Macerata,1.0
+Italy,Italian states 1550,Papal States,ITA:Fermo,1.0
+Italy,Italian states 1550,Papal States,ITA:Ascoli Piceno,1.0
+Italy,Italian states 1550,Papal States,ITA:Pesaro e Urbino,1.0
+Italy,Italian states 1550,Papal States,ITA:Ravenna,1.0
+Italy,Italian states 1550,Papal States,ITA:Forlì-Cesena,1.0
+Italy,Italian states 1550,Papal States,ITA:Rimini,1.0
+Italy,Italian states 1550,Papal States,ITA:Ferrara,1.0
+Italy,Italian states 1550,Papal States,ITA:Bologna,1.0
+Italy,Italian states 1550,Papal States,ITA:Rovigo,0.3
+Italy,Italian states 1550,Tuscany and Lucca,ITA:Firenze,1.0
+Italy,Italian states 1550,Tuscany and Lucca,ITA:Prato,1.0
+Italy,Italian states 1550,Tuscany and Lucca,ITA:Pistoia,1.0
+Italy,Italian states 1550,Tuscany and Lucca,ITA:Arezzo,1.0
+Italy,Italian states 1550,Tuscany and Lucca,ITA:Pisa,1.0
+Italy,Italian states 1550,Tuscany and Lucca,ITA:Livorno,1.0
+Italy,Italian states 1550,Tuscany and Lucca,ITA:Siena,1.0
+Italy,Italian states 1550,Tuscany and Lucca,ITA:Grosseto,1.0
+Italy,Italian states 1550,Tuscany and Lucca,ITA:Lucca,1.0
+Italy,Italian states 1550,Tuscany and Lucca,ITA:Massa-Carrara,0.5
+Italy,Italian states 1550,Republic of Venice,ITA:Udine,1.0
+Italy,Italian states 1550,Republic of Venice,ITA:Pordenone,1.0
+Italy,Italian states 1550,Republic of Venice,ITA:Treviso,1.0
+Italy,Italian states 1550,Republic of Venice,ITA:Venezia,1.0
+Italy,Italian states 1550,Republic of Venice,ITA:Padova,1.0
+Italy,Italian states 1550,Republic of Venice,ITA:Vicenza,1.0
+Italy,Italian states 1550,Republic of Venice,ITA:Verona,1.0
+Italy,Italian states 1550,Republic of Venice,ITA:Belluno,1.0
+Italy,Italian states 1550,Republic of Venice,ITA:Rovigo,0.57
+Italy,Italian states 1550,Republic of Venice,ITA:Brescia,1.0
+Italy,Italian states 1550,Republic of Venice,ITA:Bergamo,0.85
+Italy,Italian states 1550,Republic of Venice,ITA:Cremona,0.2
+Italy,Italian states 1550,State of Milan,ITA:Milano,1.0
+Italy,Italian states 1550,State of Milan,ITA:Monza e Brianza,1.0
+Italy,Italian states 1550,State of Milan,ITA:Varese,1.0
+Italy,Italian states 1550,State of Milan,ITA:Como,1.0
+Italy,Italian states 1550,State of Milan,ITA:Lecco,1.0
+Italy,Italian states 1550,State of Milan,ITA:Lodi,1.0
+Italy,Italian states 1550,State of Milan,ITA:Pavia,1.0
+Italy,Italian states 1550,State of Milan,ITA:Novara,1.0
+Italy,Italian states 1550,State of Milan,ITA:Verbano-Cusio-Ossola,1.0
+Italy,Italian states 1550,State of Milan,ITA:Cremona,0.8
+Italy,Italian states 1550,State of Milan,ITA:Bergamo,0.15
+Italy,Italian states 1550,State of Milan,ITA:Alessandria,0.36
+Italy,Italian states 1550,Piedmont,ITA:Torino,1.0
+Italy,Italian states 1550,Piedmont,ITA:Cuneo,1.0
+Italy,Italian states 1550,Piedmont,ITA:Asti,1.0
+Italy,Italian states 1550,Piedmont,ITA:Aosta,1.0
+Italy,Italian states 1550,Piedmont,ITA:Biella,1.0
+Italy,Italian states 1550,Piedmont,ITA:Vercelli,1.0
+Italy,Italian states 1550,Piedmont,ITA:Alessandria,0.64
+Italy,Italian states 1550,Mantua,ITA:Mantova,1.0
+Italy,Italian states 1550,"Modena, Parma and Piacenza",ITA:Modena,1.0
+Italy,Italian states 1550,"Modena, Parma and Piacenza",ITA:Reggio Emilia,1.0
+Italy,Italian states 1550,"Modena, Parma and Piacenza",ITA:Parma,1.0
+Italy,Italian states 1550,"Modena, Parma and Piacenza",ITA:Piacenza,1.0
+Italy,Italian states 1550,Valtellina,ITA:Sondrio,1.0
+Italy,Italian states 1550,Genoa,ITA:Genova,1.0
+Italy,Italian states 1550,Genoa,ITA:Savona,1.0
+Italy,Italian states 1550,Genoa,ITA:Imperia,1.0
+Italy,Italian states 1550,Genoa,ITA:La Spezia,1.0
+Italy,Italian states 1550,Sardinia,ITA:Cagliari,1.0
+Italy,Italian states 1550,Sardinia,ITA:Carbonia-Iglesias,1.0
+Italy,Italian states 1550,Sardinia,ITA:Medio Campidano,1.0
+Italy,Italian states 1550,Sardinia,ITA:Nuoro,1.0
+Italy,Italian states 1550,Sardinia,ITA:Ogliastra,1.0
+Italy,Italian states 1550,Sardinia,ITA:Olbia-Tempio,1.0
+Italy,Italian states 1550,Sardinia,ITA:Oristrano,1.0
+Italy,Italian states 1550,Sardinia,ITA:Sassari,1.0
+Italy,Italian states 1715,Sicily,ITA:Agrigento,1.0
+Italy,Italian states 1715,Sicily,ITA:Caltanissetta,1.0
+Italy,Italian states 1715,Sicily,ITA:Catania,1.0
+Italy,Italian states 1715,Sicily,ITA:Enna,1.0
+Italy,Italian states 1715,Sicily,ITA:Messina,1.0
+Italy,Italian states 1715,Sicily,ITA:Palermo,1.0
+Italy,Italian states 1715,Sicily,ITA:Ragusa,1.0
+Italy,Italian states 1715,Sicily,ITA:Siracusa,1.0
+Italy,Italian states 1715,Sicily,ITA:Trapani,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Salerno,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Avellino,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Benevento,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Potenza,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Matera,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Cosenza,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Crotone,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Catanzaro,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Vibo Valentia,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Reggio Calabria,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Lecce,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Brindisi,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Taranto,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Bari,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Barletta-Andria-Trani,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Foggia,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Chieti,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Pescara,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:L'Aquila,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Teramo,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Campobasso,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Isernia,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Caserta,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Napoli,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Latina,0.35
+Italy,Italian states 1715,Kingdom of Naples,ITA:Frosinone,0.4
+Italy,Italian states 1715,Kingdom of Naples,ITA:Rieti,0.4
+Italy,Italian states 1715,Papal States,ITA:Roma,1.0
+Italy,Italian states 1715,Papal States,ITA:Viterbo,1.0
+Italy,Italian states 1715,Papal States,ITA:Frosinone,0.6
+Italy,Italian states 1715,Papal States,ITA:Latina,0.65
+Italy,Italian states 1715,Papal States,ITA:Rieti,0.6
+Italy,Italian states 1715,Papal States,ITA:Perugia,1.0
+Italy,Italian states 1715,Papal States,ITA:Terni,1.0
+Italy,Italian states 1715,Papal States,ITA:Ancona,1.0
+Italy,Italian states 1715,Papal States,ITA:Macerata,1.0
+Italy,Italian states 1715,Papal States,ITA:Fermo,1.0
+Italy,Italian states 1715,Papal States,ITA:Ascoli Piceno,1.0
+Italy,Italian states 1715,Papal States,ITA:Pesaro e Urbino,1.0
+Italy,Italian states 1715,Papal States,ITA:Ravenna,1.0
+Italy,Italian states 1715,Papal States,ITA:Forlì-Cesena,1.0
+Italy,Italian states 1715,Papal States,ITA:Rimini,1.0
+Italy,Italian states 1715,Papal States,ITA:Ferrara,1.0
+Italy,Italian states 1715,Papal States,ITA:Bologna,1.0
+Italy,Italian states 1715,Papal States,ITA:Rovigo,0.3
+Italy,Italian states 1715,Tuscany,ITA:Firenze,1.0
+Italy,Italian states 1715,Tuscany,ITA:Prato,1.0
+Italy,Italian states 1715,Tuscany,ITA:Pistoia,1.0
+Italy,Italian states 1715,Tuscany,ITA:Arezzo,1.0
+Italy,Italian states 1715,Tuscany,ITA:Pisa,1.0
+Italy,Italian states 1715,Tuscany,ITA:Livorno,1.0
+Italy,Italian states 1715,Tuscany,ITA:Siena,1.0
+Italy,Italian states 1715,Tuscany,ITA:Grosseto,1.0
+Italy,Italian states 1715,Tuscany,ITA:Lucca,0.07
+Italy,Italian states 1715,Tuscany,ITA:Massa-Carrara,0.5
+Italy,Italian states 1715,Lucca,ITA:Lucca,0.93
+Italy,Italian states 1715,State of Milan,ITA:Milano,1.0
+Italy,Italian states 1715,State of Milan,ITA:Monza e Brianza,1.0
+Italy,Italian states 1715,State of Milan,ITA:Varese,1.0
+Italy,Italian states 1715,State of Milan,ITA:Como,1.0
+Italy,Italian states 1715,State of Milan,ITA:Lecco,1.0
+Italy,Italian states 1715,State of Milan,ITA:Lodi,1.0
+Italy,Italian states 1715,State of Milan,ITA:Pavia,1.0
+Italy,Italian states 1715,State of Milan,ITA:Novara,1.0
+Italy,Italian states 1715,State of Milan,ITA:Verbano-Cusio-Ossola,1.0
+Italy,Italian states 1715,State of Milan,ITA:Cremona,0.8
+Italy,Italian states 1715,State of Milan,ITA:Bergamo,0.15
+Italy,Italian states 1715,State of Milan,ITA:Alessandria,0.36
+Italy,Italian states 1715,Piedmont,ITA:Torino,1.0
+Italy,Italian states 1715,Piedmont,ITA:Cuneo,1.0
+Italy,Italian states 1715,Piedmont,ITA:Asti,1.0
+Italy,Italian states 1715,Piedmont,ITA:Aosta,1.0
+Italy,Italian states 1715,Piedmont,ITA:Biella,1.0
+Italy,Italian states 1715,Piedmont,ITA:Vercelli,1.0
+Italy,Italian states 1715,Piedmont,ITA:Alessandria,0.64
+Italy,Italian states 1715,Sardinia,ITA:Cagliari,1.0
+Italy,Italian states 1715,Sardinia,ITA:Carbonia-Iglesias,1.0
+Italy,Italian states 1715,Sardinia,ITA:Medio Campidano,1.0
+Italy,Italian states 1715,Sardinia,ITA:Nuoro,1.0
+Italy,Italian states 1715,Sardinia,ITA:Ogliastra,1.0
+Italy,Italian states 1715,Sardinia,ITA:Olbia-Tempio,1.0
+Italy,Italian states 1715,Sardinia,ITA:Oristrano,1.0
+Italy,Italian states 1715,Sardinia,ITA:Sassari,1.0
+Italy,Tuscany and Lucca 1745,Tuscany,ITA:Firenze,1.0
+Italy,Tuscany and Lucca 1745,Tuscany,ITA:Prato,1.0
+Italy,Tuscany and Lucca 1745,Tuscany,ITA:Pistoia,1.0
+Italy,Tuscany and Lucca 1745,Tuscany,ITA:Arezzo,1.0
+Italy,Tuscany and Lucca 1745,Tuscany,ITA:Pisa,1.0
+Italy,Tuscany and Lucca 1745,Tuscany,ITA:Livorno,1.0
+Italy,Tuscany and Lucca 1745,Tuscany,ITA:Siena,1.0
+Italy,Tuscany and Lucca 1745,Tuscany,ITA:Grosseto,1.0
+Italy,Tuscany and Lucca 1745,Tuscany,ITA:Lucca,0.07
+Italy,Tuscany and Lucca 1745,Tuscany,ITA:Massa-Carrara,0.5
+Italy,Tuscany and Lucca 1745,Lucca,ITA:Lucca,0.93
+Italy,Tuscany and Lucca 1766,Tuscany,ITA:Firenze,1.0
+Italy,Tuscany and Lucca 1766,Tuscany,ITA:Prato,1.0
+Italy,Tuscany and Lucca 1766,Tuscany,ITA:Pistoia,1.0
+Italy,Tuscany and Lucca 1766,Tuscany,ITA:Arezzo,1.0
+Italy,Tuscany and Lucca 1766,Tuscany,ITA:Pisa,1.0
+Italy,Tuscany and Lucca 1766,Tuscany,ITA:Livorno,1.0
+Italy,Tuscany and Lucca 1766,Tuscany,ITA:Siena,1.0
+Italy,Tuscany and Lucca 1766,Tuscany,ITA:Grosseto,1.0
+Italy,Tuscany and Lucca 1766,Tuscany,ITA:Lucca,0.07
+Italy,Tuscany and Lucca 1766,Tuscany,ITA:Massa-Carrara,0.5
+Italy,Tuscany and Lucca 1766,Lucca,ITA:Lucca,0.93
+Austria,lands 1754,Niederösterreich,AUT:Niederösterreich,1.0
+Austria,lands 1754,Oberösterreich,AUT:Oberösterreich,0.7
+Austria,lands 1754,Steiermark,AUT:Steiermark,1.0
+Austria,lands 1754,Kärnten,AUT:Kärnten,1.0
+Austria,lands 1786,Niederösterreich,AUT:Niederösterreich,1.0
+Austria,lands 1786,Oberösterreich,AUT:Oberösterreich,1.0
+Austria,lands 1786,Steiermark,AUT:Steiermark,1.0
+Austria,lands 1786,Kärnten,AUT:Kärnten,1.0

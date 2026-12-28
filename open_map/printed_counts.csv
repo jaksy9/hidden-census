@@ -467,6 +467,17 @@ Switzerland,1822,Vaud,158200,158200.0,people,hassel
 Switzerland,1822,Valais,67400,67400.0,people,hassel
 Switzerland,1822,Neuchâtel,52200,52200.0,people,hassel
 Switzerland,1822,Geneva,42100,42100.0,people,hassel
+Italy,1505,Principato Citra,32360,32360.0,hearths,beloch
+Italy,1505,Principato Ultra,14454,14454.0,hearths,beloch
+Italy,1505,Abruzzo Citra,15291,15291.0,hearths,beloch
+Italy,1505,Abruzzo Ultra,25931,25931.0,hearths,beloch
+Italy,1505,Molise,7586,7586.0,hearths,beloch
+Italy,1505,Capitanata,12211,12211.0,hearths,beloch
+Italy,1505,Terra di Bari,18965,18965.0,hearths,beloch
+Italy,1505,Terra d'Otranto,17084,17084.0,hearths,beloch
+Italy,1505,Basilicata,22295,22295.0,hearths,beloch
+Italy,1505,Calabria Citra,26535,26535.0,hearths,beloch
+Italy,1505,Calabria Ultra,26569,26569.0,hearths,beloch
 Italy,1561,Principato Citra,47562,47562.0,hearths,mazzella
 Italy,1561,Principato Ultra,30535,30535.0,hearths,mazzella
 Italy,1561,Abruzzo Citra,27046,27046.0,hearths,mazzella
@@ -489,3 +500,125 @@ Italy,1595,Terra d'Otranto,66737,66737.0,hearths,beloch
 Italy,1595,Basilicata,45881,45881.0,hearths,beloch
 Italy,1595,Calabria Citra,50222,50222.0,hearths,beloch
 Italy,1595,Calabria Ultra,61079,61079.0,hearths,beloch
+Italy,1669,Principato Citra,30130,30130.0,hearths,beloch
+Italy,1669,Principato Ultra,19118,19118.0,hearths,beloch
+Italy,1669,Abruzzo Citra,23256,23256.0,hearths,beloch
+Italy,1669,Abruzzo Ultra,39196,39196.0,hearths,beloch
+Italy,1669,Molise,12876,12876.0,hearths,beloch
+Italy,1669,Capitanata,17090,17090.0,hearths,beloch
+Italy,1669,Terra di Bari,41950,41950.0,hearths,beloch
+Italy,1669,Terra d'Otranto,44678,44678.0,hearths,beloch
+Italy,1669,Basilicata,27795,27795.0,hearths,beloch
+Italy,1669,Calabria Citra,34791,34791.0,hearths,beloch
+Italy,1669,Calabria Ultra,46851,46851.0,hearths,beloch
+Italy,1788,Terra di Lavoro with Naples and its villages,714098 + 404000 + 121325,1239423.0,people,beloch
+Italy,1788,Principato Citra,485899,485899.0,people,beloch
+Italy,1788,Principato Ultra,335915,335915.0,people,beloch
+Italy,1788,Abruzzo,587719,587719.0,people,beloch
+Italy,1788,Molise,178457,178457.0,people,beloch
+Italy,1788,Capitanata,266270,266270.0,people,beloch
+Italy,1788,Terra di Bari,289675,289675.0,people,beloch
+Italy,1788,Terra d'Otranto,292171,292171.0,people,beloch
+Italy,1788,Basilicata,361418,361418.0,people,beloch
+Italy,1788,Calabria Citra,344713,344713.0,people,beloch
+Italy,1788,Calabria Ultra,403712,403712.0,people,beloch
+Italy,1656,Rome and Lazio,170762 + 114045 + 120596,405403.0,people from the age of 3,beloch
+Italy,1656,"Umbria, the Marches and Urbino",343239 + 282260 + 113201,738700.0,people from the age of 3,beloch
+Italy,1656,Romagna and Ferrara,252027 + 86342,338369.0,people from the age of 3,beloch
+Italy,1656,Bologna,203462,203462.0,people from the age of 3,beloch
+Italy,1701,Rome and Lazio,241115 + 136726 + 141784,519625.0,people,beloch
+Italy,1701,"Umbria, the Marches and Urbino",360493 + 333362 + 120172,814027.0,people,beloch
+Italy,1701,Romagna and Ferrara,295612 + 117076,412688.0,people,beloch
+Italy,1701,Bologna,237381,237381.0,people,beloch
+Italy,1736,Rome and Lazio,254108 + 149738 + 150649,554495.0,people,beloch
+Italy,1736,Umbria e Camerino,283881,283881.0,people,beloch
+Italy,1736,Marca,373107,373107.0,people,beloch
+Italy,1736,Stato d'Urbino,140830,140830.0,people,beloch
+Italy,1736,Romagna,231436,231436.0,people,beloch
+Italy,1736,Ducato di Ferrara,223485,223485.0,people,beloch
+Italy,1769,Rome and Lazio,277985 + 146629 + 158906,583520.0,people,beloch
+Italy,1769,Umbria e Camerino,304703,304703.0,people,beloch
+Italy,1769,Marca,426222,426222.0,people,beloch
+Italy,1769,Stato d'Urbino,153006,153006.0,people,beloch
+Italy,1769,Romagna,240682,240682.0,people,beloch
+Italy,1769,Ducato di Ferrara,216482,216482.0,people,beloch
+Italy,1548,Friuli,179150 + 15815,194965.0,people,beloch
+Italy,1548,Padua,147150,147150.0,people,beloch
+Italy,1548,Vicenza,144708 + 11495,156203.0,people,beloch
+Italy,1548,Verona,150117 + 6722 + 1963 + 12035,170837.0,people,beloch
+Italy,1548,"Belluno, Feltre and Cadore",21835 + 23815,45650.0,people,beloch
+Italy,1548,Rovigo,25451,25451.0,people,beloch
+Italy,1548,Brescia,298376 + 43447,341823.0,people,beloch
+Italy,1548,Bergamo,122511,122511.0,people,beloch
+Italy,1548,Crema,29132,29132.0,people,beloch
+Italy,1620,Friuli,187500 + 15000,202500.0,people,beloch
+Italy,1620,Padua,180000,180000.0,people,beloch
+Italy,1620,Vicenza,196183,196183.0,people,beloch
+Italy,1620,Verona,175169 + 6000,181169.0,people,beloch
+Italy,1620,"Belluno, Feltre and Cadore",20141 + 27476 + 13923,61540.0,people,beloch
+Italy,1620,Rovigo,45000,45000.0,people,beloch
+Italy,1620,Brescia,300000 + 50000,350000.0,people,beloch
+Italy,1620,Bergamo,147775,147775.0,people,beloch
+Italy,1620,Crema,33000,33000.0,people,beloch
+Italy,1766,Friuli,285067 + 28675 + 3596,317338.0,people,beloch
+Italy,1766,"Treviso, Venice and the Dogado",96046 + 137750 + 13863 + 8175 + 140256 + 84822,480912.0,people,beloch
+Italy,1766,Padua,271843,271843.0,people,beloch
+Italy,1766,Vicenza,212855 + 23780,236635.0,people,beloch
+Italy,1766,Verona,211076 + 9035 + 1601 + 11781,233493.0,people,beloch
+Italy,1766,"Belluno, Feltre and Cadore",27453 + 44664 + 21298,93415.0,people,beloch
+Italy,1766,Rovigo,64167,64167.0,people,beloch
+Italy,1766,Brescia,273888 + 41273,315161.0,people,beloch
+Italy,1766,Bergamo,196799,196799.0,people,beloch
+Italy,1766,Crema,39441,39441.0,people,beloch
+Italy,1542,Milan and Como,11415 + 35974 + 1661 + 8895,57945.0,hearths,beloch
+Italy,1542,Pavia,2670 + 10661 + 3893 + 2296,19520.0,hearths,beloch
+Italy,1542,Cremona,6463 + 15644 + 1994,24101.0,hearths,beloch
+Italy,1542,Lodi,1462 + 7590,9052.0,hearths,beloch
+Italy,1542,Novara,8343,8343.0,hearths,beloch
+Italy,1542,Tortona and Alessandria,3477 + 3791,7268.0,hearths,beloch
+Italy,1725,Milan and Como,418612 + 47838,466450.0,people,beloch
+Italy,1725,Pavia,48229,48229.0,people,beloch
+Italy,1725,Cremona,92130 + 9759,101889.0,people,beloch
+Italy,1725,Lodi,9427 + 78977,88404.0,people,beloch
+Italy,1725,Novara,73847,73847.0,people,beloch
+Italy,1725,Tortona,28074,28074.0,people,beloch
+Italy,1763,Milan and Como,119560 + 462663 + 9354 + 52857,644434.0,people,beloch
+Italy,1763,Pavia,24286 + 50281,74567.0,people,beloch
+Italy,1763,Cremona,23568 + 110762 + 11439,145769.0,people,beloch
+Italy,1763,Lodi,12651 + 86761,99412.0,people,beloch
+Italy,1773,Milan and Como,128473 + 533327 + 13686 + 59977,735463.0,people,beloch
+Italy,1773,Pavia,28123 + 57640,85763.0,people,beloch
+Italy,1773,Cremona,25423 + 124454 + 12881,162758.0,people,beloch
+Italy,1773,Lodi,15765 + 105847,121612.0,people,beloch
+Italy,1550,Sicily,1070000,1070000.0,"people, estimated by Beloch from counts",beloch
+Italy,1550,Kingdom of Naples,2700000,2700000.0,"people, estimated by Beloch from counts",beloch
+Italy,1550,Papal States,1600000,1600000.0,"people, estimated by Beloch from counts",beloch
+Italy,1550,Tuscany and Lucca,800000,800000.0,"people, estimated by Beloch from counts",beloch
+Italy,1550,Republic of Venice,1600000,1600000.0,"people, estimated by Beloch from counts",beloch
+Italy,1550,State of Milan,1000000,1000000.0,"people, estimated by Beloch from counts",beloch
+Italy,1550,Piedmont,1050000,1050000.0,"people, estimated by Beloch from counts",beloch
+Italy,1550,Mantua,120000,120000.0,"people, estimated by Beloch from counts",beloch
+Italy,1550,"Modena, Parma and Piacenza",525000,525000.0,"people, estimated by Beloch from counts",beloch
+Italy,1550,Valtellina,50000,50000.0,"people, estimated by Beloch from counts",beloch
+Italy,1550,Genoa,400000,400000.0,"people, estimated by Beloch from counts",beloch
+Italy,1550,Sardinia,250000,250000.0,"people, estimated by Beloch from counts",beloch
+Italy,1715,Sicily,1123163,1123163.0,"people, estimated by Beloch from counts",beloch
+Italy,1715,Kingdom of Naples,3000000,3000000.0,"people, estimated by Beloch from counts",beloch
+Italy,1715,Papal States,1983723,1983723.0,"people, estimated by Beloch from counts",beloch
+Italy,1715,Tuscany,890605,890605.0,"people, estimated by Beloch from counts",beloch
+Italy,1715,Lucca,113190,113190.0,"people, estimated by Beloch from counts",beloch
+Italy,1715,State of Milan,1110000,1110000.0,"people, estimated by Beloch from counts",beloch
+Italy,1715,Piedmont,1550000,1550000.0,"people, estimated by Beloch from counts",beloch
+Italy,1715,Sardinia,309994,309994.0,"people, estimated by Beloch from counts",beloch
+Italy,1745,Tuscany,884377,884377.0,people,beloch
+Italy,1745,Lucca,114693,114693.0,people,beloch
+Italy,1766,Tuscany,945043,945043.0,people,beloch
+Italy,1766,Lucca,118128,118128.0,people,beloch
+Austria,1754,Niederösterreich,929576,929576.0,people,goehlert
+Austria,1754,Oberösterreich,430339,430339.0,people,goehlert
+Austria,1754,Steiermark,696606 * (286442 + 62538 + 87388) / 766261,396701.1,"people, today's Austrian part after the districts of 1816",goehlert
+Austria,1754,Kärnten,271924,271924.0,people,goehlert
+Austria,1786,Niederösterreich,1001788,1001788.0,people,goehlert
+Austria,1786,Oberösterreich,619220,619220.0,people,goehlert
+Austria,1786,Steiermark,819449 * (286442 + 62538 + 87388) / 766261,466657.3,"people, today's Austrian part after the districts of 1816",goehlert
+Austria,1786,Kärnten,294104,294104.0,people,goehlert

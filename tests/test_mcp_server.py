@@ -37,7 +37,7 @@ def test_same_numbers_as_the_table():
 
 
 def test_a_town_stands_for_its_region_and_the_answer_says_so():
-    _, text, x = ask("people", places=["Florence"], year=1600)
+    _, text, x = ask("people", places=["Florence"], year=1400)   # before the first count of Tuscany
     assert x["region_id"] == "ITA:Firenze" and "not the number of Florence itself" in text and "rough guess" in text and x["cite"]
 
 

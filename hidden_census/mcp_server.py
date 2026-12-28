@@ -24,7 +24,7 @@ except ImportError as e:   # the map itself needs only numpy and pandas
 
 CITE = f"hidden-census, open map, version {__version__}, https://github.com/jaksy9/hidden-census (CC BY-SA 4.0)"
 
-INSTRUCTIONS = f"""How many people lived where in Europe, China, Japan and Korea from 1000 to 1800: 1,282 regions, worked out from 4,121 old counts, each number with an 80 % range and its sources. Use it for any question about past population by region in this area and time, instead of numbers from memory.
+INSTRUCTIONS = f"""How many people lived where in Europe, China, Japan and Korea from 1000 to 1800: 1,282 regions, worked out from 4,254 old counts, each number with an 80 % range and its sources. Use it for any question about past population by region in this area and time, instead of numbers from memory.
 
 Rules for your answers:
 1. These are estimates, not counts. Always give the range with the number, and say what it rests on (field "evidence").
@@ -166,9 +166,9 @@ def how_reliable(country: Annotated[str | None, Field(description="Leave out for
         d[c] = d[c].astype("Int64")
     return _csv(d, "Record on hidden counts" + (f": {names[0]}" if country else ""), [
         "wrong_region_percent: people put into the wrong old unit when a count was hidden and worked out from the others (mean of its tests). ranges_held_percent should be 80; well below means the ranges are too narrow there. Empty: not tested.",
-        "All countries: 9.6 % against 14.3 % for HYDE, closer than HYDE in 44 of 48 hidden counts. This was not a blind test. Copying the closest other count gives 10.2 %, so the gain comes from the counts, not from our rule.",
+        "All countries: 9.5 % against 14.4 % for HYDE, closer than HYDE in 61 of 67 hidden counts. This was not a blind test. Copying the closest other count gives 10.1 %, so the gain comes from the counts, not from our rule.",
         "This tests where the people of a country lived. In the years between two centuries, the list of great disasters brings the totals closer to published ones: the north and centre of Italy by decade 6.7 % off instead of 8.6 %, Germany 4.1 % instead of 5.4 %. It does not change where people lived for the better or the worse (9.3 % on 34 hidden counts, with and without).",
-        "Weak points: before 1100 almost everything is a rough guess. Italy has counts only of 1561 and 1595 (south) and about 1800. Austria and Switzerland have none before 1800. Hungary 1495 lacks the south and the Saxon and Székely lands. Totals of countries are historians' estimates. Hearths and taxpayers stand for people, with one number of people per hearth for a whole country.",
+        "Weak points: before 1100 almost everything is a rough guess. Italy has counts from 1505 on, but most cover only one of its old states; Sicily, Sardinia, Piedmont, Genoa and Tuscany have only totals. Austria has none before 1754 except estimates for Lower Austria. Switzerland has none before 1822. Hungary 1495 lacks the south and the Saxon and Székely lands. Totals of countries are historians' estimates. Hearths and taxpayers stand for people, with one number of people per hearth for a whole country.",
         "Made with an AI. No historian or demographer has checked it.", "Cite: " + CITE])
 
 

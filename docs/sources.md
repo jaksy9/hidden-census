@@ -1,16 +1,16 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 28 December 2026: 654 links.
+Every page, paper and data set behind this project, collected from 24 to 28 December 2026: 659 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
-- **223 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
+- **228 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
 - **Everything else was only read online.** Here are the link and what we noted. Such a page can change or disappear.
 - **"Read" says how far a source was read.** Without it, that was not noted. Many papers were read through a tool that returns a summary, so compare a number with the original before you publish it.
 - Titles come from arXiv and Crossref. Where neither knows the source, the short name from the notes is shown.
 
 ## Contents
 
-- [Tables of old counts](#tables-of-old-counts): 163
+- [Tables of old counts](#tables-of-old-counts): 168
 - [Data sets from GitHub](#data-sets-from-github): 24
 - [Evidence and data on past populations](#evidence-and-data-on-past-populations): 67
 - [Clues and great disasters, 1300 to 1800](#clues-and-great-disasters-1300-to-1800): 11
@@ -166,6 +166,11 @@ Every page, paper and data set behind this project, collected from 24 to 28 Dece
 - [Wikipedia (Spanish): Fogaje de 1495](https://es.wikipedia.org/wiki/Fogaje_de_1495). hearths of Aragon by district in 1495. (Read: table read by code)
 - Mazzella, Scipione, 1601: [Descrittione del Regno di Napoli, page 324](https://archive.org/details/bub_gb_GeNosdvCoM0C). hearths of the Kingdom of Naples by province; he gives no year, 1561 after Beloch 1888. (Read: the table read from the page picture, sum checked. File: `tables/Page pictures of old counts - Naples Belgium.zip`)
 - Beloch, Karl Julius, 1888: [La popolazione d'Italia nei secoli XVI, XVII e XVIII, in: Bulletin de l'Institut international de statistique 3, pages 1 to 42](https://archive.org/details/bulletindelinst01unkngoog). people and hearths of the Italian states by province from 1505 to 1788; public domain. (Read: the tables read from the page pictures, sums checked. File: `papers/Beloch 1888 - La popolazione d'Italia nei secoli XVI, XVII e XVIII - in Bulletin de l'Institut international de statistique 3.pdf`)
+- Goehlert, Vincenz, 1854: [Die Ergebnisse der in Österreich im vorigen Jahrhundert ausgeführten Volkszählungen, in: Sitzungsberichte der Akademie der Wissenschaften, phil.-hist. Classe 14, pages 64 to 67](https://archive.org/details/SitzungsberichteOsterreichischeAkademiePHC14). people of the Austrian lands in 1754 and 1786; public domain. (Read: the tables read from the page pictures, sums checked. File: `papers/Goehlert 1854 - Die Ergebnisse der in Oesterreich im vorigen Jahrhundert ausgefuehrten Volkszaehlungen - in Sitzungsberichte phil-hist Classe 14.pdf`)
+- Schuler, Martin, 2023: [Volkszählungen in der Schweiz vor 1850, Bundesamt für Statistik](https://statistik.admin.ch/de/asset/25105964). Swiss communes, districts and cantons before 1850; not used yet: the page allows free use, the book only non-commercial use. (Read: the tables of the cantons read by code, sums checked. File: `papers/Schuler 2023 - Volkszaehlungen in der Schweiz vor 1850.pdf`)
+- Ficker, A., 1860: [Bevölkerung der österreichischen Monarchie](https://www.mek.oszk.hu/06600/06684/06684.pdf). people of the Austrian lands in 1762; not used, no printed total. (Read: the pages on the old counts. File: `papers/Ficker 1860 - Bevoelkerung der oesterreichischen Monarchie.pdf`)
+- Corridore, F., 1899: [Storia documentata della popolazione di Sardegna](https://archive.org/details/storiadocumenta00corrgoog). Sardinia 1688 to 1782; not used: 1782 does not add up, rights not clear. (Read: the tables read from the page pictures. File: `papers/Corridore 1899 - Storia documentata della popolazione di Sardegna.pdf`)
+- Corridore, F., 1906: [La popolazione dello Stato romano (1656-1901)](https://archive.org/details/popolazione_stato_romano_corridore_1906). the Papal States by diocese from 1656; not used, rights not clear. (Read: text looked through. File: `papers/Corridore 1906 - La popolazione dello Stato romano 1656-1901.pdf`)
 - Felloni, Giuseppe, 1998: [Italy, in: Scritti di storia economica, table 1.1 (after Beloch)](https://memoriedigitaliliguri.it/Docs/Biblioteca_Digitale/SB/396b22c37e8bbc6c44c30828fc127900/Estratti/a07fe46bfae36a02f66e1e581724591f.pdf). people of the Italian states from 1550 to 1790; not passed on in this repo. (Read: table read from the PDF. File: `papers/Felloni 1998 - Italy - population of the old states.pdf`)
 - Dickson, Ó Gráda, Daultrey, 1982: [Hearth tax, household size and Irish population change 1672-1821](http://hdl.handle.net/10197/369). houses in Ireland by county from 1706 to 1821 (appendix); CC BY-NC-SA 1.0. (Read: the tables read from the page pictures, sums checked. File: `papers/Dickson OGrada Daultrey 1982 - Irish population 1672-1821.pdf`)
 - Rickman, John, 1843: [Estimated population of England by county 1570 to 1750, in the census report of 1841](https://pastplace.org/census/GB1841ABS_1/6). a free replacement for the restricted English table; not used in the map. (Read: table read, sums checked)
