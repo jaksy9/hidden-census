@@ -78,6 +78,7 @@ def people_over_time(places: Places, years: Annotated[list[Year], Field(max_leng
     return _csv(d, f"{' + '.join(places)}: people through time, with 80 % range", [
         "Years with an old count that covers at least a part of it: " + (", ".join(map(str, counted)) if counted else "none") + ".",
         "percent_with_a_close_count: share of these people who live in regions with a count within 60 years. Where it is low, the number is a rough guess.",
+        *([f"No old book settles the number of 1393 for this place or a part of it, so the range is wider in {', '.join(map(str, d.attrs['unsettled']))}."] if d.attrs["unsettled"] else []),
         *(["Between the centuries the numbers follow steady growth and the great disasters of Europe that the map knows (great_disasters). Their size was put in from books, it is not a finding of the map."] if any(y % 100 for y in years) else []),
         "The ranges of two centuries move together. A difference is a finding only if there are counts near both, or if the ranges do not overlap.",
         *[v for k, v in openmap.PARTLY.items() if k in places]])
@@ -99,7 +100,9 @@ def list_regions(country: Annotated[str, Field(description="A country, state, la
     d = d[["region_id", "region", *(["part_of"] if d.part_of.notna().any() else []), "people", "low", "high", "hyde_people", "evidence", "closest_count"]]
     if d.closest_count.notna().any():
         d["closest_count"] = d.closest_count.astype("Int64")
-    return _csv(d, f"{country}: {len(d)} regions in {century}", ["Each number is for a whole region, town and country together. For the sum of several regions ask people with all of them, so that the range is right."])
+    open_ = openmap.unsettled(r, century)
+    return _csv(d, f"{country}: {len(d)} regions in {century}", ["Each number is for a whole region, town and country together. For the sum of several regions ask people with all of them, so that the range is right.",
+        *([f"No old book settles the number of 1393 for these, so their ranges are wider: {', '.join(open_)}."] if open_ else [])])
 
 
 @server.tool(title="Old counts behind a region", annotations=READ, structured_output=False)
@@ -168,7 +171,7 @@ def how_reliable(country: Annotated[str | None, Field(description="Leave out for
         "wrong_region_percent: people put into the wrong old unit when a count was hidden and worked out from the others (mean of its tests). ranges_held_percent should be 80; well below means the ranges are too narrow there. For Italy and Austria it was measured before their older counts came in. Empty: not tested.",
         "All countries: 9.5 % against 14.4 % for HYDE, closer than HYDE in 60 of 66 hidden counts. This was not a blind test. Copying the closest other count gives 10.1 %, so the gain comes from the counts, not from our rule.",
         "This tests where the people of a country lived. In the years between two centuries, the list of great disasters brings the totals closer to published ones: the north and centre of Italy by decade 6.7 % off instead of 8.6 %, Germany 4.1 % instead of 5.4 %. It does not change where people lived for the better or the worse (9.3 % on 34 hidden counts, with and without). These tests are from before the older counts for Italy and Austria came in.",
-        "Weak points: before 1100 almost everything is a rough guess. Italy has counts from 1505 on, but most cover only one of its old states; Sicily, Sardinia, Piedmont, Genoa and Tuscany have only totals; Modena, Reggio Emilia, Parma, Piacenza and Sondrio have none before 1800. Austria has none before 1754 (Upper Austria before 1786) except estimates for Lower Austria. In China, 74 of 269 prefectures have no sure number in 1393 (Yunnan, Guizhou, native and garrison land, the northern and western border), so their ranges are wide, and 45 of the 284 numbers of the count of 1102 are of about 1080: old_counts gives their year. Switzerland has none before 1822. Hungary 1495 lacks the south and the Saxon and Székely lands. Totals of countries are historians' estimates. Hearths and taxpayers stand for people, with one number of people per hearth for a whole country.",
+        "Weak points: before 1100 almost everything is a rough guess. Italy has counts from 1505 on, but most cover only one of its old states; Sicily, Sardinia, Piedmont, Genoa and Tuscany have only totals; Modena, Reggio Emilia, Parma, Piacenza and Sondrio have none before 1800. Austria has none before 1754 (Upper Austria before 1786) except estimates for Lower Austria. In China, 74 of 269 prefectures have no sure number in 1393 (Yunnan, Guizhou, native and garrison land, the northern and western border), so most of their ranges are wide, and 45 of the 284 numbers of the count of 1102 are of about 1080: old_counts gives their year. Switzerland has none before 1822. Hungary 1495 lacks the south and the Saxon and Székely lands. Totals of countries are historians' estimates. Hearths and taxpayers stand for people, with one number of people per hearth for a whole country.",
         "Made with an AI. No historian or demographer has checked it.", "Cite: " + CITE])
 
 

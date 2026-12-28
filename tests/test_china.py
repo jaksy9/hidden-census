@@ -65,3 +65,19 @@ def test_a_prefecture_that_no_book_settles_has_a_wider_range():
     assert e.width[unsure].median() > 1.5 * e.width[~unsure].median()
     d = pd.read_csv(CHINA / "china_doubt.csv").dropna(subset=["doubt"])
     assert s.set_index("region_id").doubt[[f"CHN:{i}" for i in d.region]].tolist() == pytest.approx(d.doubt.tolist())
+
+
+def test_every_answer_says_that_a_prefecture_is_uncertain():
+    s = om.table("china_shares")
+    s = s[s.year == 1393].set_index("region_id").doubt
+    sentence = "No old book settles the number of this prefecture in 1393"
+    for i in s.index[s > 0]:
+        for answer in (om.people(i, 1400), om.area([i], 1400)):
+            assert any(n.startswith(sentence) for n in answer["notes"]), i
+    for i in ("CHN:315", "CHN:104", "ENG:Yorkshire"):   # these have a number that a book settles
+        assert not any(sentence in n for n in om.people(i, 1400)["notes"]), i
+    assert not any(sentence in n for n in om.people("CHN:146", 1100)["notes"])   # a year on which 1393 has no weight
+    assert 1400 in om.over_time("CHN:146").attrs["unsettled"] and om.over_time("CHN:104").attrs["unsettled"] == [] == om.over_time("China", [1400]).attrs["unsettled"]
+    c = om.table("counts")
+    c = c[(c.country == "China") & (c["count"].astype(str) == "1393") & c.counted.str.contains("uncertain")]
+    assert set("CHN:" + c.unit.str.extract(r"\((\d+)\)$")[0]) == {"CHN:49", "CHN:54", "CHN:74", "CHN:141", "CHN:146", "CHN:156", "CHN:234"}

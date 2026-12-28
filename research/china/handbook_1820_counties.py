@@ -28,7 +28,7 @@ def entries():
         if name is None or (first and not near and body.count('<在') < 3): continue
         name = norm(re.sub('32隸', '直隸', name.replace('㕔', '廳'))); keep = [(k, c) for k, c in enumerate(body) if c not in ' \n\u3000\r\t']; text = ''.join(c for _, c in keep).replace('><', '\0\0')
         seen = []
-        for m in re.finditer(r'(?:^|>|\0\0|[^<>\0])*?([^<>\0，]{1,9}?[縣州廳㕔司])<((?:在|附郭|附府|倚郭|府治)[^>]*)', text):
+        for m in re.finditer(r'(?:^|>|\0\0|[^<>\0])*?([^<>\0，]{1,9}?[縣州廳㕔司])<((?:在|附郭|附府|倚郭|府治|舊[爲為][^<>]{2,5}在)[^>]*)', text):
             n = re.sub(r'^.*(?:總督|隸焉|雁門郡治|屬西寧府|[縣州廳司][一二三四五六七八九十]+)(?=.{2,})', '', norm(m[1]).replace('㕔', '廳').replace('廰', '廳')); n = LOST.get((name, n), n)
             if n == '善無縣': continue   # the seat of a commandery of the Han, named in the history of 代州
             v, q = page(a+keep[m.start(1)][0]); seen.append(n)

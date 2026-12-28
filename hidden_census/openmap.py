@@ -192,7 +192,22 @@ def people(place: str | None = None, year: int = 1500, lat: float | None = None,
         notes.append(f"The closest count covers {out['regions_in_that_unit']} regions together. How its people divide among them rests on other counts, HYDE and the land.")
     if out["evidence"] in ("before the first count", "no old count"):
         notes.append("There is no count of this region from this time or before. The number carries a later pattern back: treat it as a rough guess.")
+    if unsettled(r.to_frame().T, year):
+        notes.append(UNSETTLED)
     out["notes"] = notes
+    return out
+
+
+UNSETTLED = "No old book settles the number of this prefecture in 1393, so the range is wider."
+
+
+def unsettled(r: pd.DataFrame, year: int) -> list[str]:
+    """Which of these regions have a wider range in this year, because no old book settles their number of 1393 (only China). For a country as a whole it does not matter."""
+    out = []
+    for n, g in r.groupby("country"):
+        c = _country(n)
+        if len(g) < len(c.ids):
+            out += [x.region for x in g.itertuples() if c._doubted(year)[c.ids.index(x.region_id)] > .1]
     return out
 
 
@@ -262,8 +277,8 @@ def area(places, year: int) -> dict:
     if out["percent_with_a_close_count"] < 50:
         n = out["percent_with_a_close_count"]
         notes.append((f"Only {n} % of these people live" if n else "None of these people live") + " in regions with a count within 60 years. How they divide among the regions rests on counts of other times.")
-    if any((_country(n)._doubted(year)[[_country(n).ids.index(i) for i in g.region_id]] > .1).any() and len(g) < len(_country(n).ids) for n, g in r.groupby("country")):
-        notes.append("For some or all of these prefectures no old book settles the number of 1393, so the range is wider." if len(r) > 1 else "No old book settles the number of this prefecture in 1393, so the range is wider.")
+    if unsettled(r, year):
+        notes.append(UNSETTLED if len(r) == 1 else "For some or all of these prefectures no old book settles the number of 1393, so the range is wider.")
     notes += [v for k, v in PARTLY.items() if k in {str(p) for p in places}]
     notes.append("Places are cut along today's borders" + (", China along those of 1820." if "China" in set(r.country) else "."))
     out["notes"] = notes
@@ -280,7 +295,7 @@ def _hyde_share(name: str, year: int, ids) -> float:
 
 
 def over_time(places, years=CENTURIES) -> pd.DataFrame:
-    """One or several places together, in every century or in the years you give, with ranges. attrs['counts']: the years with an old count."""
+    """One or several places together, in every century or in the years you give, with ranges. attrs['counts']: the years with an old count; attrs['unsettled']: the years with a wider range because no old book settles the number of 1393."""
     places = [places] if isinstance(places, str) else list(places)
     x = [area(places, int(y)) for y in years]
     d = pd.DataFrame([{k: a[k] for k in ("year", "people", "low", "high", "hyde_people", "percent_with_a_close_count")} for a in x])
@@ -288,6 +303,8 @@ def over_time(places, years=CENTURIES) -> pd.DataFrame:
     p = table("places")
     p = p[p.region_id.isin(ids) & (p.unit != "rest")].merge(table("counts")[["country", "count", "unit", "year"]], on=["country", "count", "unit"])
     d.attrs["counts"] = sorted(int(y) for y in p.year.unique())
+    r = pd.concat([resolve(p) for p in places]).drop_duplicates("region_id")
+    d.attrs["unsettled"] = [int(y) for y in years if unsettled(r, int(y))]
     return d
 
 
@@ -699,7 +716,7 @@ def run(o) -> int:
             print(_show(x, True) if o.json else "\n".join([f"{' + '.join(o.place)} in {x['year']}: about {x['people']:,} people, range {x['low']:,} to {x['high']:,}. HYDE: {x['hyde_people']:,}. {x['regions']} regions."] + x["notes"]))
         elif o.do == "time":
             x = over_time(o.place, o.years)
-            print(_show(x, True) if o.json else _show(x, False) + "\nYears with an old count: " + (", ".join(map(str, x.attrs["counts"])) or "none"))
+            print(_show(x, True) if o.json else _show(x, False) + "\nYears with an old count: " + (", ".join(map(str, x.attrs["counts"])) or "none") + (f"\nNo old book settles the number of 1393 for this place or a part of it, so the range is wider in {', '.join(map(str, x.attrs['unsettled']))}." if x.attrs["unsettled"] else ""))
         elif o.do == "compare":
             x = compare_with_hyde(o.name, o.year)
             if not o.json:
