@@ -4064,7 +4064,7 @@ Italy,State of Milan 1542,Pavia,ITA:Pavia,1.0
 Italy,State of Milan 1542,Cremona,ITA:Cremona,0.8
 Italy,State of Milan 1542,Lodi,ITA:Lodi,1.0
 Italy,State of Milan 1542,Novara,ITA:Novara,0.8
-Italy,State of Milan 1542,Tortona and Alessandria,ITA:Alessandria,0.3
+Italy,State of Milan 1542,Tortona and Alessandria,ITA:Alessandria,0.305
 Italy,State of Milan 1725,Milan and Como,ITA:Milano,0.8
 Italy,State of Milan 1725,Milan and Como,ITA:Monza e Brianza,0.8
 Italy,State of Milan 1725,Milan and Como,ITA:Varese,0.8
@@ -4181,14 +4181,14 @@ Italy,Italian states 1550,State of Milan,ITA:Novara,1.0
 Italy,Italian states 1550,State of Milan,ITA:Verbano-Cusio-Ossola,1.0
 Italy,Italian states 1550,State of Milan,ITA:Cremona,0.8
 Italy,Italian states 1550,State of Milan,ITA:Bergamo,0.15
-Italy,Italian states 1550,State of Milan,ITA:Alessandria,0.3
+Italy,Italian states 1550,State of Milan,ITA:Alessandria,0.305
 Italy,Italian states 1550,Piedmont,ITA:Torino,1.0
 Italy,Italian states 1550,Piedmont,ITA:Cuneo,1.0
 Italy,Italian states 1550,Piedmont,ITA:Asti,1.0
 Italy,Italian states 1550,Piedmont,ITA:Aosta,1.0
 Italy,Italian states 1550,Piedmont,ITA:Biella,1.0
 Italy,Italian states 1550,Piedmont,ITA:Vercelli,1.0
-Italy,Italian states 1550,Piedmont,ITA:Alessandria,0.7
+Italy,Italian states 1550,Piedmont,ITA:Alessandria,0.512
 Italy,Italian states 1550,Mantua,ITA:Mantova,1.0
 Italy,Italian states 1550,"Modena, Parma and Piacenza",ITA:Modena,1.0
 Italy,Italian states 1550,"Modena, Parma and Piacenza",ITA:Reggio Emilia,1.0
@@ -4199,6 +4199,7 @@ Italy,Italian states 1550,Genoa,ITA:Genova,1.0
 Italy,Italian states 1550,Genoa,ITA:Savona,1.0
 Italy,Italian states 1550,Genoa,ITA:Imperia,1.0
 Italy,Italian states 1550,Genoa,ITA:La Spezia,1.0
+Italy,Italian states 1550,Genoa,ITA:Alessandria,0.183
 Italy,Italian states 1550,Sardinia,ITA:Cagliari,1.0
 Italy,Italian states 1550,Sardinia,ITA:Carbonia-Iglesias,1.0
 Italy,Italian states 1550,Sardinia,ITA:Medio Campidano,1.0
@@ -4290,7 +4291,7 @@ Italy,Italian states 1715,Piedmont,ITA:Asti,1.0
 Italy,Italian states 1715,Piedmont,ITA:Aosta,1.0
 Italy,Italian states 1715,Piedmont,ITA:Biella,1.0
 Italy,Italian states 1715,Piedmont,ITA:Vercelli,1.0
-Italy,Italian states 1715,Piedmont,ITA:Alessandria,0.89
+Italy,Italian states 1715,Piedmont,ITA:Alessandria,0.707
 Italy,Italian states 1715,Sardinia,ITA:Cagliari,1.0
 Italy,Italian states 1715,Sardinia,ITA:Carbonia-Iglesias,1.0
 Italy,Italian states 1715,Sardinia,ITA:Medio Campidano,1.0
