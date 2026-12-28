@@ -1,6 +1,6 @@
 
 import os; os.environ['OPENBLAS_NUM_THREADS']='1'
-import sys; sys.path.insert(0,'work/exp'); from run_regions import *; import smoother2
+import sys; from run_regions import *; import smoother2
 class Open(smoother2.Model):
     '''adds a surprise to yearly growth, one per 25-year block, shared by the country (sd GS per year)'''
     def __init__(s,*a,**k):
@@ -28,7 +28,7 @@ def job(a):
     extra,i,GS,tsd,shk=a; m=Open(reg['coords'],reg['y0'],ys,np.log(D[1086].mean()),reg['shocks'] if shk else [],reg['drains'] if shk else [],best(4)[i]); o=assim(m,extra,seed=i,tsd=tsd); return np.stack([np.exp(o[y]).sum(1) for y in B],1)*1.0131/1e6
 from multiprocessing import Pool
 
-W=pd.read_csv('work/data/england_real_wages.csv'); lw=np.convolve(np.pad(np.log(W.real_wage_index.astype(float).values),(1,1),mode='edge'),np.ones(3)/3,mode='valid'); mid=W.year_start.values+5.
+W=pd.read_csv(DATA+'england_real_wages.csv'); lw=np.convolve(np.pad(np.log(W.real_wage_index.astype(float).values),(1,1),mode='edge'),np.ones(3)/3,mode='valid'); mid=W.year_start.values+5.
 Sx=D.sum()*1.0131/1e6; kn=list(D.columns)
 def wt(h):
     a=max(y for y in kn if y<=h); b=min(y for y in kn if y>=h)
@@ -43,5 +43,5 @@ if __name__=='__main__':
     for k,(n,*_) in enumerate(lab):
         T=np.concatenate(R[4*k:4*k+4]); q=np.percentile(T,[10,50,90],axis=0)
         for j,y in enumerate(B): rows.append(dict(run=n,year=y,low=q[0,j],middle=q[1,j],high=q[2,j],published=B[y],miss=100*(q[1,j]/B[y]-1),inside=q[0,j]<=B[y]<=q[2,j]))
-    r=pd.DataFrame(rows); r.to_csv('work/exp/sim_wages.csv',index=False); print(r.pivot(index='run',columns='year',values='miss').round(0).to_string())
+    r=pd.DataFrame(rows); r.to_csv(OUT+'sim_wages.csv',index=False); print(r.pivot(index='run',columns='year',values='miss').round(0).to_string())
     r['late']=np.where(r.year>=1400,'1400-1541','to 1351'); print(r.groupby(['run','late']).agg(miss=('miss',lambda v:v.abs().mean()),inside=('inside','mean')).round(2).to_string()); print(r.groupby('run').miss.agg(lambda v:v.abs().mean()).round(1).to_string())

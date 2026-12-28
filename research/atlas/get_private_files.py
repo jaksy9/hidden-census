@@ -22,7 +22,7 @@ ZIPS = {   # archive: {file or folder inside: place in the work folder}
         **{f'atlas/open/{f}': f'before/open/{f}' for f in ('atlas.pkl', 'counts.csv', 'parts.csv', 'tests.csv', 'tests_compare.csv', 'range_fit.pkl')}},
     'tables/Web pages read for the atlas.zip': {f'Austria - {l}.html': f'atlas/src/at_{l}.html' for l in ('steiermark', 'kaernten', 'salzburg', 'tirol', 'vorarlberg', 'burgenland')},
     'tables/Wikipedia pages read for the atlas.zip': {'wiki/': 'atlas/wiki/'},
-    'archive/past-populations.zip': {'past-populations/data/': 'first_night/data/', 'past-populations/results/tune_england.json': 'first_night/out/tune_england.json'},
+    'archive/past-populations.zip': {'past-populations/data/': 'first_night/data/', 'past-populations/results/tune_england.json': 'first_night/out/tune_england.json', 'past-populations/results/england_total.csv': 'first_night/out/england_total.csv'},
 }
 FILES = {f'maps/HYDE 3.2.1/popc_{y}.npz': f'data/hyde32/popc_{y}.npz' for y in (1100, 1200, 1500, 1720, 1750, 1780)}
 

@@ -1,5 +1,5 @@
 import os; os.environ['OPENBLAS_NUM_THREADS']='1'
-import sys,json,time; sys.path.insert(0,'work/exp'); from run_regions import *; import smoother2
+import sys,json,time; from run_regions import *; import smoother2
 from multiprocessing import Pool
 def one(a):
     rn,ci,pi,task,seed=a; reg=getattr(regions,rn)(); D=reg['data']; known,h=reg['cases'][ci]; p=best(4)[pi]; ys=sorted(set(known+[h])); t=D[h]
@@ -26,4 +26,4 @@ if __name__=='__main__':
         u=slice(None) if task[0]!='C' else patch(len(D),s)[1]
         ew=e+rg.normal(0,reg['sd'][h],e.shape); lo,hi=np.exp(np.percentile(ew,[10,90],axis=0)); q=np.exp(np.median(e,0)); l=np.log(t.values)
         rows.append(dict(region=reg['name'],hidden=h,task=task,method='simulation v2 (evidence corrects assumptions)',crps=crps_ens(ew[:,u],l[u]),**bench.metrics(q[u],t.values[u],lo[u],hi[u])))
-    R=pd.DataFrame(rows); R.to_csv('work/exp/v2_%s.csv'%'_'.join(regs),index=False); print(round(time.time()-t0),'s'); print(R.groupby(['region','task'])[['typical_miss','total_miss','covered80','width80','crps']].mean().round(2).to_string()); print(R[R.task=='A year hidden'].pivot_table(index='region',columns='hidden',values='typical_miss').round(1).to_string())
+    R=pd.DataFrame(rows); R.to_csv(OUT+'v2_%s.csv'%'_'.join(regs),index=False); print(round(time.time()-t0),'s'); print(R.groupby(['region','task'])[['typical_miss','total_miss','covered80','width80','crps']].mean().round(2).to_string()); print(R[R.task=='A year hidden'].pivot_table(index='region',columns='hidden',values='typical_miss').round(1).to_string())

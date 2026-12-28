@@ -1,6 +1,6 @@
 
 import os; os.environ['OPENBLAS_NUM_THREADS']='1'
-import sys; sys.path.insert(0,'work/exp'); from run_regions import *; import smoother2
+import sys; from run_regions import *; import smoother2
 class Open(smoother2.Model):
     '''adds a surprise to yearly growth, one per 25-year block, shared by the country (sd GS per year)'''
     def __init__(s,*a,**k):
@@ -34,4 +34,4 @@ if __name__=='__main__':
     for k,(g,e) in enumerate(lab):
         T=np.concatenate(R[4*k:4*k+4]); q=np.percentile(T,[10,50,90],axis=0)
         for j,y in enumerate(B): rows.append(dict(extra=str(g)+' '+('+'.join(map(str,e)) or 'none'),year=y,low=q[0,j],middle=q[1,j],high=q[2,j],published=B[y],miss=100*(q[1,j]/B[y]-1),inside=q[0,j]<=B[y]<=q[2,j]))
-    r=pd.DataFrame(rows); r.to_csv('work/exp/england_total_open.csv',index=False); print(r.pivot(index='year',columns='extra',values='miss').round(1).to_string()); print(r.pivot(index='year',columns='extra',values='inside').to_string()); print(r.groupby('extra').agg(miss=('miss',lambda v:v.abs().mean()),inside=('inside','mean')))
+    r=pd.DataFrame(rows); r.to_csv(OUT+'england_total_open.csv',index=False); print(r.pivot(index='year',columns='extra',values='miss').round(1).to_string()); print(r.pivot(index='year',columns='extra',values='inside').to_string()); print(r.groupby('extra').agg(miss=('miss',lambda v:v.abs().mean()),inside=('inside','mean')))

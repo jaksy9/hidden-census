@@ -2,7 +2,7 @@
 
 - `simulation/`: does a simulation of births, deaths and moves help between two counts? No, but a list of great disasters does.
 - `notes/`: what the literature says, with links. Each source is marked with how far it was read. All links in one list: [docs/sources.md](../docs/sources.md).
-- `experiments/`: the code of the night and its score tables. It is a record, not a finished program: the paths (`work/...`) and some input files are not in this repo. The methods that proved useful are in `hidden_census/`.
+- `experiments/`: the code of the night and its score tables. It is a record, not a finished program. The input tables are not in this repo; `research/atlas/get_private_files.py` fetches them from our private data set, and new results go to `data/local/work/first_night/out/`. The methods that proved useful are in `hidden_census/`.
 
 | Question | Code | Scores in `results/` |
 |---|---|---|

@@ -21,4 +21,4 @@ Every tool in the table of [CLAUDE.md](../CLAUDE.md), tried once in a cloud sess
 
 ## Good to know
 - `hf upload` was tried with a placeholder in place of a key: `HF_TOKEN=hf_dummy hf upload ...`. `hf download` works with and without the placeholder. `hf auth whoami` says "Not logged in", also when all is well.
-- `python tools/check_repo.py --strict` finds only 13 of the 30 scripts of task 2, those with a full path of the old machine. The other 17 point to its folder `work/`, which is not in the repository. So the check can pass before task 2 is done.
+- `python tools/check_repo.py --strict` found only 13 of the 30 scripts of task 2 on that day. It was corrected with task 2: it now also finds paths into the old folder `work/`.
