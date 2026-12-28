@@ -13,10 +13,6 @@
 ## Tasks
 Only one task is "now". Order and content are decided by jaksy9.
 
-### 2. Free the full map from the old machine
-30 scripts in `research/` and `open_map/how_it_was_made/` still point to folders of the machine they were written on.
-**Done when:** the full map can be rebuilt in a fresh cloud session from this repository and the private files, less than 1 % different from today, and `tools/check_repo.py --strict` passes.
-
 ### 3. A version that can replace HYDE in a program (Europe first)
 The same grid (5 arc minutes), units, names and file formats as HYDE 3.5, plus one file each for the low and the high end of the range.
 **Done when:** the cells of every region add up to the open map (0.1 %), a script that reads HYDE's people per cell reads our files without a change, and a side-by-side check with HYDE is in the repository.
@@ -33,7 +29,9 @@ More of the world. Farmland last.
 
 ## Ideas
 Not decided. Add one line each.
+- A script for the list of map cells with their regions of today, and for the pictures of the full map. We have only the results.
 
 ## Done
+- 28 December 2026: the full map can be rebuilt in a fresh cloud session, with no difference (task 2). [How](research/atlas/README.md#work-it-out-again)
 - 28 December 2026: the workplace in the cloud was checked (task 1). [What works](docs/workplace.md)
 - 28 December 2026: open map, commands and server for AI, test of a simulation, great disasters between the centuries

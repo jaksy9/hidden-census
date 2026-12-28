@@ -11,7 +11,8 @@ One or two lines each. Newest first. Numbers and details are behind the links.
 - **26 Dec 2026: soil and towns as clues for villages without a count**, Low Countries around 1470. No gain. [Map of 1470](../research/map_1470/README.md)
 
 ## Learned
-- **28 Dec 2026: every tool that we tried works in the cloud, except Consensus** (free searches used up; OpenAlex works). Work on the PC was not tried. `check_repo.py --strict` finds only 13 of the 30 scripts tied to the old machine. [Table](workplace.md)
+- **28 Dec 2026: the full map can be rebuilt from this repository and the private data set,** with the same 11,538 numbers. Two things were missing in the pack of files: six years of HYDE 3.2 (they lay elsewhere in the data set) and three pages of Wikipedia (saved now, because the dump they came from will be deleted). [How](../research/atlas/README.md#work-it-out-again)
+- **28 Dec 2026: every tool that we tried works in the cloud, except Consensus** (free searches used up; OpenAlex works). Work on the PC was not tried. [Table](workplace.md)
 - **Old counts bring almost all of the gain, our rule little.** Copying the closest count gives 10.3 % in the wrong region, our rule 9.7 %, HYDE 14.4 %. So a new source is worth more than a better formula.
 - **AI models know many of these tables by heart.** They cannot be tested on public counts.
 - **AI helpers copy old tables well, but not perfectly:** 827 of 839 numbers right, 11 of the 12 mistakes came from empty cells. So every table needs its printed total. [Check](number-check.md)
