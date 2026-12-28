@@ -48,7 +48,7 @@ PrefID,ProvNAM,PrefNAM,households_1393,land_km2,hyde_1400
 69,Shanxi Prov.,Guisui Liuting,,21077.1,37627.6
 71,Guangxi Prov.,Guilin Fu,69127.2,23537.4,226389.4
 72,Hunan Prov.,Guiyang Zhou,25323.2,6868.2,146320.5
-74,Jiangsu Prov.,Haimen Ting,,1040.9,54668.0
+74,Jiangsu Prov.,Haimen Ting,5360.3,1040.9,54668.0
 75,Jiangsu Prov.,Hai Zhou,28540.1,10043.1,617770.3
 76,Hubei Prov.,Hanyang Fu,34492.0,13098.9,304923.9
 77,Shaanxi Prov.,Hanzhong Fu,15047.9,29222.7,175446.6
@@ -171,7 +171,7 @@ PrefID,ProvNAM,PrefNAM,households_1393,land_km2,hyde_1400
 229,Shandong Prov.,Taian Fu,34134.3,10686.6,497275.4
 232,Zhili Prov.,Tianjin Fu,14738.6,12260.6,306721.2
 233,Fujian Prov.,Tingzhou Fu,74928.9,19458.3,217217.3
-234,Jiangsu Prov.,Tong Zhou,43172.4,6315.5,319724.8
+234,Jiangsu Prov.,Tong Zhou,37812.1,6315.5,319724.8
 235,Shaanxi Prov.,Tong Zhou Fu,45750.4,11199.0,135801.7
 237,Sichuan Prov.,Tongchuan Fu,11019.9,16250.5,370754.0
 240,Guangdong Prov.,South China Sea Islands,,41.1,0.0
