@@ -61,6 +61,7 @@ def test_older_counts_add_up_and_are_on_the_map():
         assert (g.role == "total").sum() == 1
         assert g.n[g.role == "part"].sum() - g.n[g.role == "total"].sum() == pytest.approx(known.get(k, 0), abs=.01), k
     assert not (d["count"][d.table.eq("Italian states") & d.year_printed.eq("about 1770")] != "").any() and (d.remark[(d["count"] == "") & (d.role == "part")] != "").sum() > 0
+    assert not (d["count"][d.counted.str.contains("assumed")] != "").any()   # a guess of the author is no count
     counts, places, _ = m.tables()   # what the script makes is what stands in the tables
     c, p = om.table("counts"), om.table("places")
     key = ["country", "count", "unit"]

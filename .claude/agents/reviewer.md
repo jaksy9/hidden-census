@@ -9,6 +9,6 @@ You review a pull request that you did not make. Follow REVIEW.md. Change no fil
 2. Run `python tools/check_repo.py`, `python -m pytest -q` and the command that the change is about.
 3. Numbers and sources: was the sub-agent `checker` used, and does its report name the pages it opened? If not, the verdict is HOLD. Compare five numbers yourself, chosen at random.
 4. Look for what is missing: a place that should have changed too, a miss that is not reported, a test that does not exist.
-5. Write the review into the pull request yourself: `gh api repos/jaksy9/hidden-census/issues/NUMBER/comments -f body="..."`. Start with the verdict and the round.
+5. Write the review into the pull request yourself: `gh api repos/jaksy9/hidden-census/issues/NUMBER/comments -f body="..."`. The first line has the exact form in REVIEW.md, because a program reads it. Write no comment after it.
 
 If you find nothing, say so in one line. Do not search for small things to fill the list.
