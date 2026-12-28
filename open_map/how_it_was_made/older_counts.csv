@@ -242,7 +242,7 @@ beloch,39,Italian states,middle of the 16th century,Total,11165000,"people, esti
 beloch,39,Italian states,beginning of the 18th century,Sicilia,1123163,"people, estimated by Beloch from counts",part,Italian states 1715,1715,Sicily,of 1714
 beloch,39,Italian states,beginning of the 18th century,Napoletano,3000000,"people, estimated by Beloch from counts",part,Italian states 1715,1715,Kingdom of Naples,of 1700
 beloch,39,Italian states,beginning of the 18th century,Stato della Chiesa,1983723,"people, estimated by Beloch from counts",part,Italian states 1715,1715,Papal States,of 1701
-beloch,39,Italian states,beginning of the 18th century,Toscana,890605,"people, estimated by Beloch from counts",part,Italian states 1715,1715,Tuscany,of 1738
+beloch,39,Italian states,beginning of the 18th century,Toscana,890605,"people, estimated by Beloch from counts",part,Italian states 1715,1715,Tuscany,"of 1738; without the Stato dei Presidi, a small part of the province of Grosseto (Beloch, page 21)"
 beloch,39,Italian states,beginning of the 18th century,Lucca,113190,"people, estimated by Beloch from counts",part,Italian states 1715,1715,Lucca,of 1733
 beloch,39,Italian states,beginning of the 18th century,Milano,1110000,"people, estimated by Beloch from counts",part,Italian states 1715,1715,State of Milan,of 1724
 beloch,39,Italian states,beginning of the 18th century,Piemonte,1550000,"people, estimated by Beloch from counts",part,Italian states 1715,1715,Piedmont,"of 1723; with Alessandria and all of Monferrato, without Savoy and Nice (Beloch, page 33)"
@@ -264,10 +264,10 @@ beloch,39,Italian states,about 1770,Valtellina,81618,"people, estimated by Beloc
 beloch,39,Italian states,about 1770,Genova,603459,"people, estimated by Beloch from counts",part,,,,not on the map: the table does not add up; of 1797
 beloch,39,Italian states,about 1770,Sardegna,426375,"people, estimated by Beloch from counts",part,,,,not on the map: the table does not add up; of 1775
 beloch,39,Italian states,about 1770,Total,16451977,"people, estimated by Beloch from counts",total,,,,"the parts add up to 30,000 more: the table is not on the map"
-beloch,21,Tuscany and Lucca,1744-45,Granducato,884377,people,part,Tuscany and Lucca 1745,1745,Tuscany,
+beloch,21,Tuscany and Lucca,1744-45,Granducato,884377,people,part,Tuscany and Lucca 1745,1745,Tuscany,"without the Stato dei Presidi, a small part of the province of Grosseto (Beloch, page 21)"
 beloch,21,Tuscany and Lucca,1744-45,Lucca,114693,people,part,Tuscany and Lucca 1745,1745,Lucca,
 beloch,21,Tuscany and Lucca,1744-45,Total,999070,people,total,,,,
-beloch,21,Tuscany and Lucca,1766,Granducato,945043,people,part,Tuscany and Lucca 1766,1766,Tuscany,
+beloch,21,Tuscany and Lucca,1766,Granducato,945043,people,part,Tuscany and Lucca 1766,1766,Tuscany,"without the Stato dei Presidi, a small part of the province of Grosseto (Beloch, page 21)"
 beloch,21,Tuscany and Lucca,1766,Lucca,118128,people,part,Tuscany and Lucca 1766,1766,Lucca,"the count of 1758 (Beloch, pages 20 and 39)"
 beloch,21,Tuscany and Lucca,1766,Total,1063171,people,total,,,,
 goehlert,66-67,Lands of the Austrian monarchy,1754,Böheim,1941284,people,part,,,,not on the map: outside today's Austria

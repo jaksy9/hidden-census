@@ -67,6 +67,11 @@ def test_older_counts_add_up_and_are_on_the_map():
     assert np.allclose(counts.merge(c, on=key + ["year", "source_id"], how="left").eval("number_x - number_y"), 0) and len(counts) == c["count"].isin(set(counts["count"])).sum()
     assert np.allclose(places.merge(p, on=key + ["region_id"], how="left").eval("part_x - part_y"), 0) and len(places) == p["count"].isin(set(places["count"])).sum()
     assert places.groupby(["count", "region_id"]).part.sum().max() < 1.001   # nobody lives in two old units
+    # the Kingdom of Naples is the same land in every table. Only the Pope's town of Benevento, 13 % of its province, comes in with the count of 1800
+    naples = "Naples|Terra di Lavoro|Principato|Molise|L'Aquila|Teramo|Chieti|Capitanata|Terra d|Basilicata|Calabria|Catanzaro"
+    land = [q.groupby("region_id").part.sum().round(3) for q in (places[places["count"] == "provinces of Naples 1788"], places[places["count"].eq("Italian states 1550") & places.unit.eq("Kingdom of Naples")], p[p["count"].eq("provinces 1800") & p.unit.str.contains(naples)])]
+    land[2]["ITA:Benevento"] -= .13
+    assert land[0].to_dict() == pytest.approx(land[1].to_dict()) and land[0].to_dict() == pytest.approx(land[2].to_dict())
 
 
 def test_questions():

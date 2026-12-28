@@ -30,7 +30,7 @@ China,1290,1207,110,103,22.6,22.7,26.4,46.1,45.7,no: the borders of the old unit
 China,1393,,255,103,27.8,28.0,30.7,41.1,40.4,no: the borders of the old units may not be passed on
 China,1102,1207 1290 1393,284,718,22.7,22.0,22.0,28.6,29.3,no: the borders of the old units may not be passed on
 China,1393,1102 1207 1290,255,427,31.5,29.4,29.4,41.1,40.4,no: the borders of the old units may not be passed on
-Italy,1800,,79,12,13.2,13.2,13.2,14.8,17.3,yes: python -m hidden_census hide
+Italy,1800,,79,12,13.1,13.1,13.1,14.8,17.3,yes: python -m hidden_census hide
 Sweden,1751,,17,21,2.5,1.8,1.8,15.7,10.8,yes: python -m hidden_census hide
 Sweden,1751,1772,17,49,4.0,3.8,3.8,15.7,10.8,yes: python -m hidden_census hide
 Ireland,1712,1725 1732,27,78,4.8,4.7,4.7,15.5,18.5,yes: python -m hidden_census hide
@@ -56,39 +56,39 @@ Austria,1754,,5,32,1.1,2.7,1.8,3.0,1.4,yes: python -m hidden_census hide
 Austria,1754,1700 1786 1790,5,62,1.2,0.6,1.1,3.0,1.4,yes: python -m hidden_census hide
 Austria,1786,,4,4,1.0,1.0,0.9,3.4,2.1,yes: python -m hidden_census hide
 Austria,1786,1754 1790 1816,4,86,2.9,3.7,3.7,3.4,2.1,yes: python -m hidden_census hide
-Italy,1505,,11,37,6.8,6.7,6.7,15.2,17.5,yes: python -m hidden_census hide
-Italy,1505,1542 1548 1550 1561,11,90,9.6,9.8,9.8,15.2,17.5,yes: python -m hidden_census hide
-Italy,1542,,5,6,13.0,13.0,13.0,23.4,25.6,yes: python -m hidden_census hide
+Italy,1505,,11,37,6.8,6.7,6.7,15.3,17.4,yes: python -m hidden_census hide
+Italy,1505,1542 1548 1550 1561,11,90,9.5,9.8,9.8,15.3,17.4,yes: python -m hidden_census hide
+Italy,1542,,5,6,12.9,12.9,12.9,23.4,25.6,yes: python -m hidden_census hide
 Italy,1542,1505 1548 1550 1561 1595,5,78,14.4,14.8,14.8,23.4,25.6,yes: python -m hidden_census hide
 Italy,1548,,9,2,5.0,5.0,5.0,9.8,12.2,yes: python -m hidden_census hide
 Italy,1548,1505 1542 1550 1561 1595,9,72,5.6,5.1,5.1,9.8,12.2,yes: python -m hidden_census hide
-Italy,1550,,12,2,3.1,3.1,3.1,7.9,8.3,yes: python -m hidden_census hide
-Italy,1550,1505 1542 1548 1561 1595,12,70,2.9,3.3,3.3,7.9,8.3,yes: python -m hidden_census hide
-Italy,1561,,11,11,4.3,4.3,4.3,10.4,13.2,yes: python -m hidden_census hide
-Italy,1561,1505 1542 1548 1550 1595 1620,11,95,5.6,6.4,6.4,10.4,13.2,yes: python -m hidden_census hide
-Italy,1595,,11,25,4.0,4.0,5.3,6.8,10.0,yes: python -m hidden_census hide
-Italy,1595,1542 1548 1550 1561 1620,11,61,4.9,4.9,5.4,6.8,10.0,yes: python -m hidden_census hide
+Italy,1550,,12,2,3.3,3.3,3.3,7.9,8.3,yes: python -m hidden_census hide
+Italy,1550,1505 1542 1548 1561 1595,12,70,3.1,3.4,3.4,7.9,8.3,yes: python -m hidden_census hide
+Italy,1561,,11,11,4.3,4.3,4.3,11.0,13.4,yes: python -m hidden_census hide
+Italy,1561,1505 1542 1548 1550 1595 1620,11,95,5.6,6.3,6.3,11.0,13.4,yes: python -m hidden_census hide
+Italy,1595,,11,25,4.0,4.0,5.3,7.4,10.3,yes: python -m hidden_census hide
+Italy,1595,1542 1548 1550 1561 1620,11,61,4.9,4.9,5.4,7.4,10.3,yes: python -m hidden_census hide
 Italy,1620,,9,25,9.0,9.1,9.1,8.4,8.5,yes: python -m hidden_census hide
 Italy,1620,1561 1595 1656 1669,9,70,8.9,9.1,9.1,8.4,8.5,yes: python -m hidden_census hide
-Italy,1656,,4,13,2.7,2.7,2.7,23.1,26.5,yes: python -m hidden_census hide
+Italy,1656,,4,13,2.8,2.8,2.8,23.1,26.5,yes: python -m hidden_census hide
 Italy,1656,1620 1669 1701 1715,4,61,5.1,5.1,5.1,23.1,26.5,yes: python -m hidden_census hide
-Italy,1669,,11,13,14.1,14.1,14.1,9.2,12.2,yes: python -m hidden_census hide
-Italy,1669,1620 1656 1701 1715 1725,11,67,9.5,9.4,14.2,9.2,12.2,yes: python -m hidden_census hide
+Italy,1669,,11,13,14.0,14.0,14.0,8.3,11.0,yes: python -m hidden_census hide
+Italy,1669,1620 1656 1701 1715 1725,11,67,9.5,9.4,14.2,8.3,11.0,yes: python -m hidden_census hide
 Italy,1701,,4,14,1.6,1.7,1.6,20.9,24.4,yes: python -m hidden_census hide
 Italy,1701,1656 1669 1715 1725 1736 1745,4,62,0.8,0.7,0.8,20.9,24.4,yes: python -m hidden_census hide
-Italy,1715,,8,10,7.3,7.3,7.3,8.3,9.0,yes: python -m hidden_census hide
-Italy,1715,1656 1669 1701 1725 1736 1745 1763 1766 1769 1773,8,73,6.9,6.9,6.9,8.3,9.0,yes: python -m hidden_census hide
+Italy,1715,,8,10,7.5,7.6,7.6,8.3,9.1,yes: python -m hidden_census hide
+Italy,1715,1656 1669 1701 1725 1736 1745 1763 1766 1769 1773,8,73,7.2,7.2,7.2,8.3,9.1,yes: python -m hidden_census hide
 Italy,1736,,6,9,1.8,1.8,1.8,21.9,25.9,yes: python -m hidden_census hide
-Italy,1736,1701 1715 1725 1745 1763 1766 1769 1773 1788,6,64,4.8,4.9,4.7,21.9,25.9,yes: python -m hidden_census hide
+Italy,1736,1701 1715 1725 1745 1763 1766 1769 1773 1788,6,64,4.8,4.8,4.7,21.9,25.9,yes: python -m hidden_census hide
 Italy,1745,,2,9,0.4,0.4,0.4,1.8,1.2,yes: python -m hidden_census hide
-Italy,1745,1701 1715 1725 1736 1763 1766 1769 1773 1788 1800,2,76,1.9,1.9,1.9,1.8,1.2,yes: python -m hidden_census hide
+Italy,1745,1701 1715 1725 1736 1763 1766 1769 1773 1788 1800,2,76,1.8,1.8,1.8,1.8,1.2,yes: python -m hidden_census hide
 Italy,1763,,4,3,1.3,0.8,0.8,17.5,19.0,yes: python -m hidden_census hide
 Italy,1763,1715 1725 1736 1745 1766 1769 1773 1788 1800,4,62,18.3,18.0,18.0,17.5,19.0,yes: python -m hidden_census hide
-Italy,1766,,12,3,4.6,4.6,4.6,4.8,5.2,yes: python -m hidden_census hide
-Italy,1766,1715 1725 1736 1745 1763 1769 1773 1788 1800,12,65,4.3,4.2,4.2,4.8,5.2,yes: python -m hidden_census hide
-Italy,1769,,6,3,3.5,3.5,3.5,22.3,26.3,yes: python -m hidden_census hide
+Italy,1766,,12,3,4.4,4.5,4.5,4.7,5.1,yes: python -m hidden_census hide
+Italy,1766,1715 1725 1736 1745 1763 1769 1773 1788 1800,12,65,4.2,4.2,4.2,4.7,5.1,yes: python -m hidden_census hide
+Italy,1769,,6,3,3.4,3.4,3.4,22.3,26.3,yes: python -m hidden_census hide
 Italy,1769,1715 1725 1736 1745 1763 1766 1773 1788 1800,6,68,6.5,6.6,6.6,22.3,26.3,yes: python -m hidden_census hide
 Italy,1773,,4,4,1.5,1.5,1.5,18.2,19.7,yes: python -m hidden_census hide
 Italy,1773,1715 1725 1736 1745 1763 1766 1769 1788 1800,4,72,19.0,18.4,18.4,18.2,19.7,yes: python -m hidden_census hide
-Italy,1788,,11,12,3.2,3.2,3.2,10.5,14.3,yes: python -m hidden_census hide
-Italy,1788,1736 1745 1763 1766 1769 1773 1800,11,63,8.5,8.9,8.9,10.5,14.3,yes: python -m hidden_census hide
+Italy,1788,,11,12,2.7,2.7,2.7,10.5,14.1,yes: python -m hidden_census hide
+Italy,1788,1736 1745 1763 1766 1769 1773 1800,11,63,8.6,9.0,9.0,10.5,14.1,yes: python -m hidden_census hide

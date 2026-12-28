@@ -3834,15 +3834,18 @@ China,1820,Kuizhou Fu (124),CHN:124,
 China,1820,Chengde Fu (321),CHN:321,
 Italy,provinces of Naples 1505,Principato Citra,ITA:Salerno,1.0
 Italy,provinces of Naples 1505,Principato Ultra,ITA:Avellino,1.0
-Italy,provinces of Naples 1505,Principato Ultra,ITA:Benevento,1.0
+Italy,provinces of Naples 1505,Principato Ultra,ITA:Benevento,0.57
 Italy,provinces of Naples 1505,Abruzzo Citra,ITA:Chieti,1.0
 Italy,provinces of Naples 1505,Abruzzo Citra,ITA:Pescara,0.4
 Italy,provinces of Naples 1505,Abruzzo Ultra,ITA:L'Aquila,1.0
 Italy,provinces of Naples 1505,Abruzzo Ultra,ITA:Teramo,1.0
 Italy,provinces of Naples 1505,Abruzzo Ultra,ITA:Pescara,0.6
+Italy,provinces of Naples 1505,Abruzzo Ultra,ITA:Rieti,0.4
 Italy,provinces of Naples 1505,Molise,ITA:Campobasso,1.0
 Italy,provinces of Naples 1505,Molise,ITA:Isernia,1.0
+Italy,provinces of Naples 1505,Molise,ITA:Benevento,0.2
 Italy,provinces of Naples 1505,Capitanata,ITA:Foggia,1.0
+Italy,provinces of Naples 1505,Capitanata,ITA:Benevento,0.1
 Italy,provinces of Naples 1505,Terra di Bari,ITA:Bari,1.0
 Italy,provinces of Naples 1505,Terra di Bari,ITA:Barletta-Andria-Trani,1.0
 Italy,provinces of Naples 1505,Terra d'Otranto,ITA:Lecce,1.0
@@ -3857,15 +3860,18 @@ Italy,provinces of Naples 1505,Calabria Ultra,ITA:Vibo Valentia,1.0
 Italy,provinces of Naples 1505,Calabria Ultra,ITA:Reggio Calabria,1.0
 Italy,provinces of Naples 1561,Principato Citra,ITA:Salerno,1.0
 Italy,provinces of Naples 1561,Principato Ultra,ITA:Avellino,1.0
-Italy,provinces of Naples 1561,Principato Ultra,ITA:Benevento,1.0
+Italy,provinces of Naples 1561,Principato Ultra,ITA:Benevento,0.57
 Italy,provinces of Naples 1561,Abruzzo Citra,ITA:Chieti,1.0
 Italy,provinces of Naples 1561,Abruzzo Citra,ITA:Pescara,0.4
 Italy,provinces of Naples 1561,Abruzzo Ultra,ITA:L'Aquila,1.0
 Italy,provinces of Naples 1561,Abruzzo Ultra,ITA:Teramo,1.0
 Italy,provinces of Naples 1561,Abruzzo Ultra,ITA:Pescara,0.6
+Italy,provinces of Naples 1561,Abruzzo Ultra,ITA:Rieti,0.4
 Italy,provinces of Naples 1561,Molise,ITA:Campobasso,1.0
 Italy,provinces of Naples 1561,Molise,ITA:Isernia,1.0
+Italy,provinces of Naples 1561,Molise,ITA:Benevento,0.2
 Italy,provinces of Naples 1561,Capitanata,ITA:Foggia,1.0
+Italy,provinces of Naples 1561,Capitanata,ITA:Benevento,0.1
 Italy,provinces of Naples 1561,Terra di Bari,ITA:Bari,1.0
 Italy,provinces of Naples 1561,Terra di Bari,ITA:Barletta-Andria-Trani,1.0
 Italy,provinces of Naples 1561,Terra d'Otranto,ITA:Lecce,1.0
@@ -3880,15 +3886,18 @@ Italy,provinces of Naples 1561,Calabria Ultra,ITA:Vibo Valentia,1.0
 Italy,provinces of Naples 1561,Calabria Ultra,ITA:Reggio Calabria,1.0
 Italy,provinces of Naples 1595,Principato Citra,ITA:Salerno,1.0
 Italy,provinces of Naples 1595,Principato Ultra,ITA:Avellino,1.0
-Italy,provinces of Naples 1595,Principato Ultra,ITA:Benevento,1.0
+Italy,provinces of Naples 1595,Principato Ultra,ITA:Benevento,0.57
 Italy,provinces of Naples 1595,Abruzzo Citra,ITA:Chieti,1.0
 Italy,provinces of Naples 1595,Abruzzo Citra,ITA:Pescara,0.4
 Italy,provinces of Naples 1595,Abruzzo Ultra,ITA:L'Aquila,1.0
 Italy,provinces of Naples 1595,Abruzzo Ultra,ITA:Teramo,1.0
 Italy,provinces of Naples 1595,Abruzzo Ultra,ITA:Pescara,0.6
+Italy,provinces of Naples 1595,Abruzzo Ultra,ITA:Rieti,0.4
 Italy,provinces of Naples 1595,Molise,ITA:Campobasso,1.0
 Italy,provinces of Naples 1595,Molise,ITA:Isernia,1.0
+Italy,provinces of Naples 1595,Molise,ITA:Benevento,0.2
 Italy,provinces of Naples 1595,Capitanata,ITA:Foggia,1.0
+Italy,provinces of Naples 1595,Capitanata,ITA:Benevento,0.1
 Italy,provinces of Naples 1595,Terra di Bari,ITA:Bari,1.0
 Italy,provinces of Naples 1595,Terra di Bari,ITA:Barletta-Andria-Trani,1.0
 Italy,provinces of Naples 1595,Terra d'Otranto,ITA:Lecce,1.0
@@ -3903,15 +3912,18 @@ Italy,provinces of Naples 1595,Calabria Ultra,ITA:Vibo Valentia,1.0
 Italy,provinces of Naples 1595,Calabria Ultra,ITA:Reggio Calabria,1.0
 Italy,provinces of Naples 1669,Principato Citra,ITA:Salerno,1.0
 Italy,provinces of Naples 1669,Principato Ultra,ITA:Avellino,1.0
-Italy,provinces of Naples 1669,Principato Ultra,ITA:Benevento,1.0
+Italy,provinces of Naples 1669,Principato Ultra,ITA:Benevento,0.57
 Italy,provinces of Naples 1669,Abruzzo Citra,ITA:Chieti,1.0
 Italy,provinces of Naples 1669,Abruzzo Citra,ITA:Pescara,0.4
 Italy,provinces of Naples 1669,Abruzzo Ultra,ITA:L'Aquila,1.0
 Italy,provinces of Naples 1669,Abruzzo Ultra,ITA:Teramo,1.0
 Italy,provinces of Naples 1669,Abruzzo Ultra,ITA:Pescara,0.6
+Italy,provinces of Naples 1669,Abruzzo Ultra,ITA:Rieti,0.4
 Italy,provinces of Naples 1669,Molise,ITA:Campobasso,1.0
 Italy,provinces of Naples 1669,Molise,ITA:Isernia,1.0
+Italy,provinces of Naples 1669,Molise,ITA:Benevento,0.2
 Italy,provinces of Naples 1669,Capitanata,ITA:Foggia,1.0
+Italy,provinces of Naples 1669,Capitanata,ITA:Benevento,0.1
 Italy,provinces of Naples 1669,Terra di Bari,ITA:Bari,1.0
 Italy,provinces of Naples 1669,Terra di Bari,ITA:Barletta-Andria-Trani,1.0
 Italy,provinces of Naples 1669,Terra d'Otranto,ITA:Lecce,1.0
@@ -3930,14 +3942,17 @@ Italy,provinces of Naples 1788,Terra di Lavoro with Naples and its villages,ITA:
 Italy,provinces of Naples 1788,Terra di Lavoro with Naples and its villages,ITA:Frosinone,0.4
 Italy,provinces of Naples 1788,Principato Citra,ITA:Salerno,1.0
 Italy,provinces of Naples 1788,Principato Ultra,ITA:Avellino,1.0
-Italy,provinces of Naples 1788,Principato Ultra,ITA:Benevento,1.0
+Italy,provinces of Naples 1788,Principato Ultra,ITA:Benevento,0.57
 Italy,provinces of Naples 1788,Abruzzo,ITA:Chieti,1.0
 Italy,provinces of Naples 1788,Abruzzo,ITA:Pescara,1.0
 Italy,provinces of Naples 1788,Abruzzo,ITA:L'Aquila,1.0
 Italy,provinces of Naples 1788,Abruzzo,ITA:Teramo,1.0
+Italy,provinces of Naples 1788,Abruzzo,ITA:Rieti,0.4
 Italy,provinces of Naples 1788,Molise,ITA:Campobasso,1.0
 Italy,provinces of Naples 1788,Molise,ITA:Isernia,1.0
+Italy,provinces of Naples 1788,Molise,ITA:Benevento,0.2
 Italy,provinces of Naples 1788,Capitanata,ITA:Foggia,1.0
+Italy,provinces of Naples 1788,Capitanata,ITA:Benevento,0.1
 Italy,provinces of Naples 1788,Terra di Bari,ITA:Bari,1.0
 Italy,provinces of Naples 1788,Terra di Bari,ITA:Barletta-Andria-Trani,1.0
 Italy,provinces of Naples 1788,Terra d'Otranto,ITA:Lecce,1.0
@@ -4105,7 +4120,7 @@ Italy,Italian states 1550,Sicily,ITA:Siracusa,1.0
 Italy,Italian states 1550,Sicily,ITA:Trapani,1.0
 Italy,Italian states 1550,Kingdom of Naples,ITA:Salerno,1.0
 Italy,Italian states 1550,Kingdom of Naples,ITA:Avellino,1.0
-Italy,Italian states 1550,Kingdom of Naples,ITA:Benevento,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Benevento,0.87
 Italy,Italian states 1550,Kingdom of Naples,ITA:Potenza,1.0
 Italy,Italian states 1550,Kingdom of Naples,ITA:Matera,1.0
 Italy,Italian states 1550,Kingdom of Naples,ITA:Cosenza,1.0
@@ -4123,13 +4138,13 @@ Italy,Italian states 1550,Kingdom of Naples,ITA:Chieti,1.0
 Italy,Italian states 1550,Kingdom of Naples,ITA:Pescara,1.0
 Italy,Italian states 1550,Kingdom of Naples,ITA:L'Aquila,1.0
 Italy,Italian states 1550,Kingdom of Naples,ITA:Teramo,1.0
+Italy,Italian states 1550,Kingdom of Naples,ITA:Rieti,0.4
 Italy,Italian states 1550,Kingdom of Naples,ITA:Campobasso,1.0
 Italy,Italian states 1550,Kingdom of Naples,ITA:Isernia,1.0
 Italy,Italian states 1550,Kingdom of Naples,ITA:Caserta,1.0
 Italy,Italian states 1550,Kingdom of Naples,ITA:Napoli,1.0
 Italy,Italian states 1550,Kingdom of Naples,ITA:Latina,0.35
 Italy,Italian states 1550,Kingdom of Naples,ITA:Frosinone,0.4
-Italy,Italian states 1550,Kingdom of Naples,ITA:Rieti,0.4
 Italy,Italian states 1550,Papal States,ITA:Roma,1.0
 Italy,Italian states 1550,Papal States,ITA:Viterbo,1.0
 Italy,Italian states 1550,Papal States,ITA:Frosinone,0.6
@@ -4157,7 +4172,7 @@ Italy,Italian states 1550,Tuscany and Lucca,ITA:Livorno,1.0
 Italy,Italian states 1550,Tuscany and Lucca,ITA:Siena,1.0
 Italy,Italian states 1550,Tuscany and Lucca,ITA:Grosseto,1.0
 Italy,Italian states 1550,Tuscany and Lucca,ITA:Lucca,1.0
-Italy,Italian states 1550,Tuscany and Lucca,ITA:Massa-Carrara,0.5
+Italy,Italian states 1550,Tuscany and Lucca,ITA:Massa-Carrara,1.0
 Italy,Italian states 1550,Republic of Venice,ITA:Udine,1.0
 Italy,Italian states 1550,Republic of Venice,ITA:Pordenone,1.0
 Italy,Italian states 1550,Republic of Venice,ITA:Treviso,1.0
@@ -4182,12 +4197,13 @@ Italy,Italian states 1550,State of Milan,ITA:Verbano-Cusio-Ossola,1.0
 Italy,Italian states 1550,State of Milan,ITA:Cremona,0.8
 Italy,Italian states 1550,State of Milan,ITA:Bergamo,0.15
 Italy,Italian states 1550,State of Milan,ITA:Alessandria,0.305
+Italy,Italian states 1550,State of Milan,ITA:Vercelli,0.27
 Italy,Italian states 1550,Piedmont,ITA:Torino,1.0
 Italy,Italian states 1550,Piedmont,ITA:Cuneo,1.0
 Italy,Italian states 1550,Piedmont,ITA:Asti,1.0
 Italy,Italian states 1550,Piedmont,ITA:Aosta,1.0
 Italy,Italian states 1550,Piedmont,ITA:Biella,1.0
-Italy,Italian states 1550,Piedmont,ITA:Vercelli,1.0
+Italy,Italian states 1550,Piedmont,ITA:Vercelli,0.73
 Italy,Italian states 1550,Piedmont,ITA:Alessandria,0.512
 Italy,Italian states 1550,Mantua,ITA:Mantova,1.0
 Italy,Italian states 1550,"Modena, Parma and Piacenza",ITA:Modena,1.0
@@ -4219,7 +4235,7 @@ Italy,Italian states 1715,Sicily,ITA:Siracusa,1.0
 Italy,Italian states 1715,Sicily,ITA:Trapani,1.0
 Italy,Italian states 1715,Kingdom of Naples,ITA:Salerno,1.0
 Italy,Italian states 1715,Kingdom of Naples,ITA:Avellino,1.0
-Italy,Italian states 1715,Kingdom of Naples,ITA:Benevento,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Benevento,0.87
 Italy,Italian states 1715,Kingdom of Naples,ITA:Potenza,1.0
 Italy,Italian states 1715,Kingdom of Naples,ITA:Matera,1.0
 Italy,Italian states 1715,Kingdom of Naples,ITA:Cosenza,1.0
@@ -4237,13 +4253,13 @@ Italy,Italian states 1715,Kingdom of Naples,ITA:Chieti,1.0
 Italy,Italian states 1715,Kingdom of Naples,ITA:Pescara,1.0
 Italy,Italian states 1715,Kingdom of Naples,ITA:L'Aquila,1.0
 Italy,Italian states 1715,Kingdom of Naples,ITA:Teramo,1.0
+Italy,Italian states 1715,Kingdom of Naples,ITA:Rieti,0.4
 Italy,Italian states 1715,Kingdom of Naples,ITA:Campobasso,1.0
 Italy,Italian states 1715,Kingdom of Naples,ITA:Isernia,1.0
 Italy,Italian states 1715,Kingdom of Naples,ITA:Caserta,1.0
 Italy,Italian states 1715,Kingdom of Naples,ITA:Napoli,1.0
 Italy,Italian states 1715,Kingdom of Naples,ITA:Latina,0.35
 Italy,Italian states 1715,Kingdom of Naples,ITA:Frosinone,0.4
-Italy,Italian states 1715,Kingdom of Naples,ITA:Rieti,0.4
 Italy,Italian states 1715,Papal States,ITA:Roma,1.0
 Italy,Italian states 1715,Papal States,ITA:Viterbo,1.0
 Italy,Italian states 1715,Papal States,ITA:Frosinone,0.6
@@ -4270,7 +4286,6 @@ Italy,Italian states 1715,Tuscany,ITA:Pisa,1.0
 Italy,Italian states 1715,Tuscany,ITA:Livorno,1.0
 Italy,Italian states 1715,Tuscany,ITA:Siena,1.0
 Italy,Italian states 1715,Tuscany,ITA:Grosseto,1.0
-Italy,Italian states 1715,Tuscany,ITA:Lucca,0.07
 Italy,Italian states 1715,Tuscany,ITA:Massa-Carrara,0.5
 Italy,Italian states 1715,Lucca,ITA:Lucca,0.93
 Italy,Italian states 1715,State of Milan,ITA:Milano,1.0
@@ -4308,7 +4323,6 @@ Italy,Tuscany and Lucca 1745,Tuscany,ITA:Pisa,1.0
 Italy,Tuscany and Lucca 1745,Tuscany,ITA:Livorno,1.0
 Italy,Tuscany and Lucca 1745,Tuscany,ITA:Siena,1.0
 Italy,Tuscany and Lucca 1745,Tuscany,ITA:Grosseto,1.0
-Italy,Tuscany and Lucca 1745,Tuscany,ITA:Lucca,0.07
 Italy,Tuscany and Lucca 1745,Tuscany,ITA:Massa-Carrara,0.5
 Italy,Tuscany and Lucca 1745,Lucca,ITA:Lucca,0.93
 Italy,Tuscany and Lucca 1766,Tuscany,ITA:Firenze,1.0
@@ -4319,7 +4333,6 @@ Italy,Tuscany and Lucca 1766,Tuscany,ITA:Pisa,1.0
 Italy,Tuscany and Lucca 1766,Tuscany,ITA:Livorno,1.0
 Italy,Tuscany and Lucca 1766,Tuscany,ITA:Siena,1.0
 Italy,Tuscany and Lucca 1766,Tuscany,ITA:Grosseto,1.0
-Italy,Tuscany and Lucca 1766,Tuscany,ITA:Lucca,0.07
 Italy,Tuscany and Lucca 1766,Tuscany,ITA:Massa-Carrara,0.5
 Italy,Tuscany and Lucca 1766,Lucca,ITA:Lucca,0.93
 Austria,lands 1754,Niederösterreich,AUT:Niederösterreich,1.0
