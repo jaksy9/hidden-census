@@ -1,0 +1,30 @@
+# Merges pull requests of low risk. The conditions stand in REVIEW.md and tools/auto_merge.py.
+# All three events use this file as it stands on main. The only code that is fetched and run is that of main:
+# never check out a pull request here, because this job may write to main.
+name: auto-merge
+on:
+  issue_comment:            # a verdict was written
+    types: [created, edited]
+  workflow_run:             # the check is through
+    workflows: [check]
+    types: [completed]
+  pull_request_target:      # a draft was marked as ready
+    types: [ready_for_review]
+permissions:
+  contents: write
+  pull-requests: read
+  checks: read
+jobs:
+  merge:
+    if: github.event_name != 'issue_comment' || (github.event.issue.pull_request && github.event.comment.user.login == 'jaksy9')
+    concurrency: auto-merge   # one at a time. Each run looks at all open pull requests, so a run that was replaced is not missed
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - run: python3 tools/auto_merge.py
+        env:
+          GH_TOKEN: ${{ github.token }}
