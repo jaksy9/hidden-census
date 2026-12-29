@@ -4,7 +4,7 @@ Plan of 29 December 2026 for task 3 of the [roadmap](../ROADMAP.md). Only a [tri
 
 **Goal.** Whoever reads HYDE's people per cell today changes the folder and nothing else, and has our people in Europe, with a low and a high end.
 
-**May we use HYDE's numbers? Yes.** The [record of the data set](https://api.datacite.org/dois/10.24416/uu01-f45d44) says CC BY 4.0, the readme inside it "CC BY 3.0 applies to all of the HYDE data". Both allow a changed copy if HYDE is named and the change is stated. Our files get CC BY-SA 4.0 like the open map. The page of the data set itself refuses programs, so we read its official record instead.
+**May we use HYDE's numbers? Yes.** The [record of the data set](https://api.datacite.org/dois/10.24416/uu01-f45d44) says CC BY 4.0, the readme in the files says "The Creative Commons License (CC BY 3.0) applies to all of the HYDE data". Both allow a changed copy if HYDE is named and the change is stated. Our files get CC BY-SA 4.0 like the open map. The page of the data set refuses programs and was not opened.
 
 **What we make**
 - `popc` (people per cell) and `popd` (people per km²) for 1000, 1100 ... 1800, in three folders `baseline`, `lower` and `upper`, with the file names of HYDE: `popc_1600AD.asc` in `1600AD_pop.zip`.
@@ -23,10 +23,10 @@ Plan of 29 December 2026 for task 3 of the [roadmap](../ROADMAP.md). Only a [tri
 | The same cells in HYDE, million | 35.8 | 81.6 | 59.1 | 98.9 | 112.4 | 182.9 |
 | People in another cell than in HYDE | 19 % | 20 % | 21 % | 20 % | 21 % | 23 % |
 
-- The cells of 924 of the 926 regions add up to the open map: the largest miss is 0.015 % and comes from rounding, allowed is 0.1 %. To check it, use the new grid of regions, not `open_map/cells.csv.gz`, because of the next two points. **The other two,** Föglö and Kumlinge in Åland (1,707 people in 1800), are sea in HYDE. They go to the nearest island with land and are checked together with it.
+- The cells of 924 of the 926 regions add up to the open map: the largest miss is 0.015 % and comes from rounding, allowed is 0.1 %. This holds for the new grid of regions, not for `open_map/cells.csv.gz`, because of the next two points. **The other two,** Föglö and Kumlinge in Åland (1,707 people in 1800), are sea in HYDE. They go to the nearest island with land and are checked together with it.
 - 5,064 cells of HYDE on coasts and between our regions lie in none of them (2.3 million people in 1800). Left alone, these people would count twice, so each cell goes to the nearest region. This is the one new setting: a piece of such land counts only if no cell of it is more than 5 cells from our regions. With 6, Jersey would come in, which is not on our map.
-- **Where our map ends on land** (Russia, Turkey, Morocco), the cells beyond the edge stay HYDE's. The first version of the trial took some of them, the check found it.
-- One packed file of `popc` has 12 MB, so all 54 files need about 650 MB. That is too much for the repository.
+- **Where our map ends on land** (Russia, Turkey, Morocco), the cells beyond the edge stay HYDE's.
+- One packed `popc` has 12 MB, so 54 files need about 650 MB, too much for the repository.
 
 **Steps, one pull request**
 1. `tools/build_hyde_format.py` makes all files from the open map and a folder with HYDE. Tests: sums of the regions; a list by country of every changed cell outside `cells.csv.gz`; all other cells like HYDE; no cell below 0; low ≤ people ≤ high.
