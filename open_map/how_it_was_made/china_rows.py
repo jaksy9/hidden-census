@@ -25,6 +25,11 @@ TESTS = [(1102, ()), (1207, (1290,)), (1223, (1207, 1290)), (1290, (1207,)), (13
 
 def take_over() -> None:
     read = lambda f: pd.read_csv(f, dtype=str, keep_default_na=False)
+    law, new = [json.loads((d / "range.json").read_text()) for d in (MAP, NEW)]   # looked at before any file is written
+    if law["other"] != new["other"]:   # so since the hearths of Naples have their right year in the run (1561, not 1595)
+        print("NOTE: the run has other widths of the ranges outside China. The open map keeps its own:", law["other"], "- the run:", new["other"])
+    print("ranges that hold the hidden number, percent, open map and run (only China is taken over):", {k: (v, new["held_percent"][k]) for k, v in law["held_percent"].items() if v != new["held_percent"][k]})
+    law["China"], law["held_percent"]["China"] = new["China"], new["held_percent"]["China"]
     for n in ("counts", "places"):
         old, new = read(MAP / f"{n}.csv"), read(NEW / f"{n}.csv")
         k, new = old.index[old.country == "China"], new[new.country == "China"]
@@ -37,10 +42,7 @@ def take_over() -> None:
         old = pd.concat([old.loc[:k], new.loc[[i]].reset_index(), old.loc[k + 1:]], ignore_index=True)
     old.to_csv(MAP / "sources.csv", index=False)
     (MAP / "china_shares.csv").write_bytes((NEW / "china_shares.csv").read_bytes())
-    old, new = [json.loads((d / "range.json").read_text()) for d in (MAP, NEW)]
-    assert old["other"] == new["other"], "the law of the other countries has changed"
-    print("ranges that hold the hidden number, percent:", {k: (v, new["held_percent"][k]) for k, v in old["held_percent"].items() if v != new["held_percent"][k]})
-    (MAP / "range.json").write_bytes((NEW / "range.json").read_bytes())
+    (MAP / "range.json").write_text(json.dumps(law, indent=1))
     old, new = [json.loads((d / "datapackage.json").read_text()) for d in (MAP, NEW)]
     put = next(r for r in new["resources"] if r["name"] == "china_shares")
     old["resources"] = [put if r["name"] == "china_shares" else r for r in old["resources"]]

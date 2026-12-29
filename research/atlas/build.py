@@ -121,7 +121,7 @@ import pickle; pickle.dump(pickle_,open(B+'gov_raw.pkl','wb'))
 import data_new as W2   # counts added on 28 December 2026
 ev=lambda b: float(sum(float(x) for x in b.split('+')))
 add('Spain','provinces 1594',[1594],{a:(c,[ev(b)]) for a,b,c in L(W2.ES1594)},'ESP'); add('Spain','provinces 1787',[1787],{a:(c,[ev(b)]) for a,b,c in L(W2.ES1787)},'ESP')
-add('Italy','provinces of Naples 1595',[1595],{a:(c,[ev(b)]) for a,b,c in L(W2.IT1595)},'ITA'); IS=rd('local/italy_states.csv').set_index('state')
+add('Italy','provinces of Naples 1561',[1561],{a:(c,[ev(b)]) for a,b,c in L(W2.IT1561)},'ITA'); IS=rd('local/italy_states.csv').set_index('state')
 add('Italy','states',[int(y) for y in IS.columns if y!='1790'],{a:(c,[None if any(IS.loc[k,y]!=IS.loc[k,y] for k in b.split('+')) else float(sum(IS.loc[k,y] for k in b.split('+'))) for y in IS.columns if y!='1790']) for a,b,c in L(W2.IT_ST)},'ITA')
 add('Portugal','hearths 1700',[1700],{u:(c,[W2.PT1700[i]]) for i,(u,c) in enumerate(W.PTU.items())},'PRT'); add('Romania','Moldavia 1772',[1772],{a:(c,[ev(b)]) for a,b,c in L(W2.MD1772)},'ROU')
 SP=rd('local/sweden_palm.csv').set_index('county'); VO={'Värmland':'Värmland & Örebro','Örebro':'Värmland & Örebro','Västerbotten':'Far North','Norrbotten':'Far North','Gävleborg':'Middle North','Västernorrland':'Middle North','Jämtland':'Middle North'}; g=SP.groupby([O.SWS.get(VO.get(u,u),VO.get(u,u)) for u in SP.index]).sum(); print('Sweden, units not in the later counts:',set(g.index)-set(SW.groupby([O.SWS.get(u,u) for u in SW.index]).sum().index)); add('Sweden','estimates before 1700',[int(y) for y in g.columns],{u:(O.SWU.get(u,u),g.loc[u].tolist()) for u in g.index},'SWE')
