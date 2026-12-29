@@ -53,17 +53,18 @@ Catalonia | 814412 | Barcelona,Gerona,Lérida,Tarragona'''
 # Aragon in 1495, hearths by district (Spanish Wikipedia, Fogaje de 1495). Only used to share the 250 000 people of Aragon around 1510 among its three provinces; the district of Daroca lay in two of them.
 AR1495={'Zaragoza':9069+6732+4953+.6*4160,'Teruel':4268+3996+2720+.4*4160,'Huesca':3765+2762+1483+4480+2662}
 # Kingdom of Naples in 1561, hearths. Scipione Mazzella, Descrittione del Regno di Napoli, Naples 1601, p. 324. He gives no year; Beloch 1888, pp. 9, 12 and 13, prints the same numbers for 1561 and others for 1595. The parts add up to 110 more than the printed 483 468. Terra di Lavoro (58 152) is left out, because the city of Naples and its villages are missing in it.
-IT1561='''Principato Citra | 47562 | Salerno
-Principato Ultra | 30535 | Avellino,Benevento
-Basilicata | 38747 | Potenza,Matera
-Calabria Citra | 50878 | Cosenza
-Calabria Ultra | 55457 | Crotene,Catanzaro,Vibo Valentia,Reggio Calabria
-Terra d'Otranto | 50874 | Lecce,Brindisi,Taranto
-Terra di Bari | 39141 | Bari,Barletta-Andria Trani
-Capitanata | 20804 | Foggia
-Abruzzo Citra | 27046 | Chieti,Pescara:.4
-Abruzzo Ultra | 48689 | L'Aquila,Teramo,Pescara:.6
-Molise | 15693 | Campobasso,Isernia'''
+# The parts are those of the open map, worked out from Mazzella's lists of towns (open_map/how_it_was_made/naples_parts.py). A test compares the two.
+IT1561='''Principato Citra | 47562 | Salerno,Avellino:.06,Potenza:.06,Napoli:.03
+Principato Ultra | 30535 | Avellino:.87,Benevento:.52,Foggia:.04
+Basilicata | 38747 | Potenza:.94,Matera:.83,Barletta-Andria Trani:.04,Cosenza:.02
+Calabria Citra | 50878 | Cosenza:.98,Crotene:.41,Catanzaro:.11
+Calabria Ultra | 55457 | Reggio Calabria,Vibo Valentia,Catanzaro:.89,Crotene:.59
+Terra d'Otranto | 50874 | Lecce,Taranto,Brindisi:.89,Matera:.17
+Terra di Bari | 39141 | Bari,Barletta-Andria Trani:.96,Brindisi:.11
+Capitanata | 20804 | Foggia:.96,Campobasso:.36,Benevento:.13
+Abruzzo Citra | 27046 | Chieti,Pescara:.3,L'Aquila:.2,Isernia:.17
+Abruzzo Ultra | 48689 | Teramo,L'Aquila:.8,Pescara:.7,Rieti:.4
+Molise | 15693 | Campobasso:.64,Isernia:.6,Benevento:.06'''
 # places of the Italian states (numbers in data/local/italy_states.csv, not in the repository)
 IT_ST='''Piedmont and Monferrat | Principality of Piedmont+Duchy of Monferrat | Turin,Cuneo,Asti,Vercelli,Biella,Alessandria:.5
 Sardinia | Kingdom of Sardinia | Cagliari,Carbonia-Iglesias,Medio Campidano,Nuoro,Ogliastra,Olbia-Tempio,Oristrano,Sassari

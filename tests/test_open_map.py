@@ -12,6 +12,14 @@ import pytest
 from hidden_census import __version__, openmap as om
 
 
+def load(name):
+    """One of the scripts in open_map/how_it_was_made."""
+    spec = importlib.util.spec_from_file_location(name, om.DATA / "how_it_was_made" / f"{name}.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
 def test_every_number_can_be_worked_out_again():
     m = om.rebuild().merge(om.table("estimates"), on=["region_id", "year"], suffixes=("", "_file"))
     assert len(m) == len(om.table("estimates")) == 9 * len(om.table("regions"))
@@ -50,11 +58,8 @@ def test_printed_totals():
 
 
 def test_older_counts_add_up_and_are_on_the_map():
-    f = om.DATA / "how_it_was_made" / "older_counts.py"
-    spec = importlib.util.spec_from_file_location("older_counts", f)
-    m = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(m)
-    d = pd.read_csv(f.with_suffix(".csv"), dtype=str, keep_default_na=False)
+    m = load("older_counts")
+    d = pd.read_csv(om.DATA / "how_it_was_made" / "older_counts.csv", dtype=str, keep_default_na=False)
     d["n"] = d.as_printed.map(m.number)
     known = {("Kingdom of Naples, provinces", "1561"): 110, ("Italian states", "about 1770"): 30000}   # mistakes of the old books; the second table is not used
     for k, g in d[d.role != "single"].groupby(["table", "year_printed"]):
@@ -74,11 +79,40 @@ def test_older_counts_add_up_and_are_on_the_map():
     assert swiss.number.sum()["Swiss cantons 1798"] == pytest.approx(1668919, rel=.0005)
     at = d[(d.source_id == "schuler") & (d["count"] != "")]
     assert (at.year_printed.str[:4].astype(int) - at.year.astype(int)).abs().max() <= 15
-    # the Kingdom of Naples is the same land in every table. Only the Pope's town of Benevento, 13 % of its province, comes in with the count of 1800
+    # the Kingdom of Naples is the same land in every table. Only the Pope's town of Benevento, 11 % of its province, comes in with the count of 1800
     naples = "Naples|Terra di Lavoro|Principato|Molise|L'Aquila|Teramo|Chieti|Capitanata|Terra d|Basilicata|Calabria|Catanzaro"
     land = [q.groupby("region_id").part.sum().round(3) for q in (places[places["count"] == "provinces of Naples 1788"], places[places["count"].eq("Italian states 1550") & places.unit.eq("Kingdom of Naples")], p[p["count"].eq("provinces 1800") & p.unit.str.contains(naples)])]
-    land[2]["ITA:Benevento"] -= .13
+    land[2]["ITA:Benevento"] -= .11
     assert land[0].to_dict() == pytest.approx(land[1].to_dict()) and land[0].to_dict() == pytest.approx(land[2].to_dict())
+
+
+def test_the_parts_of_naples_come_from_the_list_of_towns():
+    """Which part of a region of today lay in which old province of Naples is worked out from the towns of 1561, for the counts of 1505 to 1788 and for that of 1793."""
+    m, n, o = load("older_counts"), load("naples_parts"), load("data_open")
+    t = pd.DataFrame(n.towns())
+    names = set(om.table("regions").query("country == 'Italy'").region)
+    assert set(t.province_today) - {""} <= names and set(t.source_id) == {"mazzella", "giustiniani"} and not t.duplicated(["old_province", "page", "town", "hearths", "place_today", "remark"]).any()
+    h = t.assign(hearths=t.hearths.astype(int))
+    assert h.hearths[h.province_today == ""].sum() < .015 * h.hearths.sum()   # not found
+    printed = om.table("printed_counts").query("country == 'Italy' and year == 1561 and source_id == 'mazzella'").set_index("unit").number
+    added = h.groupby("old_province").hearths.sum()
+    assert (added.reindex(printed.index) / printed - 1).drop("Principato Citra").abs().max() < .06   # Principato Citra lacks a page in the scan
+    old = {}
+    for line in m.NAPLES.splitlines():
+        unit, regions = line.split(": ")
+        old[unit.replace(" with Naples and its villages", "")] = {a: float(b or 1) for a, b in (re.fullmatch(r"(.*?)(?: (\.\d+))?", x).groups() for x in regions.split(", "))}
+    both = old.pop("Abruzzo")
+    parts = n.parts()
+    assert old == {k: pytest.approx(v) for k, v in parts.items()}
+    basilicata = om.table("places").query("country == 'Italy' and region_id == 'ITA:Matera' and unit == 'Basilicata'").set_index("count").part.to_dict()
+    assert {k[-4:]: v for k, v in basilicata.items()} == {"1505": .83, "1561": .83, "1595": .83, "1669": 1, "1788": 1, "1800": 1}   # the town of Matera moved
+    assert both == pytest.approx({r: sum(parts[k].get(r, 0) for k in ("Abruzzo Citra", "Abruzzo Ultra")) for r in both})
+    p = om.table("places")
+    in_table = {u: g.set_index("region_id").part.to_dict() for u, g in p[p["count"] == "provinces 1800"].groupby("unit")}
+    spelled = {"Crotene": "Crotone", "Barletta-Andria Trani": "Barletta-Andria-Trani"}
+    script = {u: {spelled.get(a, a): float(b or 1) for a, _, b in (x.partition(":") for x in w.split(","))} for u, _, _, w in (line.split(" | ") for line in o.IT1800.split("\n"))}
+    for unit, want in n.parts_1793().items():
+        assert script[unit] == pytest.approx(want) and in_table[unit] == pytest.approx({"ITA:" + r: x for r, x in want.items()}), unit
 
 
 def test_questions():

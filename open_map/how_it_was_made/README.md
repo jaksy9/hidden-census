@@ -10,6 +10,7 @@ They show how the old books became the tables. They run together with the code i
 | `open_swap.py` | takes out every count that may not be passed on and puts the free ones in |
 | `central.py` | places the counties of old Hungary and the districts of Bohemia by their towns |
 | `older_counts.py`, `older_counts.csv`, `older_counts_tests.csv` | older counts for Italy, Austria and Switzerland: every number as printed, the places, and the hidden counts before and after. This one runs in the repository, at any time |
+| `naples_towns.csv`, `naples_parts.py` | the 1,856 towns of the Kingdom of Naples in 1561, with their hearths and the province of today, and the parts of the old provinces that follow from them |
 | `china_add.py` | China, only from our own reading of the old books |
 | `china_rows.py` | takes over China from such a run into `open_map/`, and nothing else, and works out its seven hidden counts |
 | `tests.py` | the list of hidden counts |
