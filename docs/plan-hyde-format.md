@@ -37,8 +37,8 @@ Plan of 29 December 2026 for task 3 of the [roadmap](../ROADMAP.md). Only a [tri
 
 **Done when:** the three points of task 3 hold, and jaksy9 has the files.
 
-**Open**
-1. **Where do the files lie?** Recommended: as a release on GitHub, which jaksy9 publishes, and the script for everybody who wants to make them. The other way is the script alone.
-2. **HYDE 3.5 for 1100, 1200 and 1500 is missing.** We have only HYDE 3.2 for these years, and the files should not mix two versions. jaksy9 downloads three files by hand: `1100AD_pop.zip`, `1200AD_pop.zip` and `1500AD_pop.zip` from [HYDE 3.5](https://public.yoda.uu.nl/geo/UU01/F45D44.html), free, each probably about 40 MB like the other six. Until then six of the nine years can be built.
+**Decided by jaksy9** on 29 December 2026: the plan is OK, a fresh thread builds it. The files lie in a release on GitHub, which jaksy9 publishes. The script is in the repository for everybody who wants to make them.
+
+**Open:** **HYDE 3.5 for 1100, 1200 and 1500 is missing.** We have only HYDE 3.2 for these years, and the files should not mix two versions. jaksy9 downloads three files by hand: `1100AD_pop.zip`, `1200AD_pop.zip` and `1500AD_pop.zip` from [HYDE 3.5](https://public.yoda.uu.nl/geo/UU01/F45D44.html), free, each probably about 40 MB like the other six. Until then six of the nine years can be built.
 
 Trial made with the code of commit `711a293bba711769e39817d3f221ce7c4f872111`. Private data set: `11868632b6796b9ed61ec373322de68d281824d5` (the public files of HYDE 3.5, saved there).
