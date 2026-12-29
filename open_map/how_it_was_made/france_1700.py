@@ -5,8 +5,8 @@
 
 Vauban gives 28 provinces, most of them as large as five regions of today. Three tables help to divide them:
 - france_1700.csv: Vauban's numbers beside those of the reports he used, as Levasseur printed them in 1889 (page 204).
-- france_hearths.csv: hearths of 443 tax districts (Doisy 1753). Most of their totals by tax province are the same as in a list of 1720, or within about 5 % of it (Levasseur 1889, pages 208 and 209; not so Metz +31 %, Artois -16 %, Hainaut +15 %), so the hearths are of about 1720 or a little before. The large towns are in them (Lyon 7,780, Toulouse 8,265), only Orléans and Chartres have no number, and Vauban leaves these two out as well. "regions" says how a district is divided: by its parishes, or as a whole to one region.
-- france_parishes.csv: 20,975 parishes and 233 large towns of a dictionary of 1726 that we found on a map of today. They only say in which regions a district lay. Its numbers were not counted the same way everywhere, so they stand for people inside one district only.
+- france_hearths.csv: hearths of 443 tax districts (Doisy 1753). Most of their totals by tax province are the same as in a list of 1720, or within about 5 % of it (Levasseur 1889, pages 208 and 209; not so Metz +31 %, Artois -16 %, Hainaut +15 %), so the hearths are of about 1720 or a little before. The large towns are in them (Lyon 7,780, Toulouse 8,265), only Orléans and Chartres have no number. Vauban's number for the province of Orléans leaves out these two and also Blois and Montargis (Levasseur, note 15), so the hearths of Blois and Montargis are taken off here. "regions" says how a district is divided: by its parishes, or as a whole to one region.
+- france_parishes.csv: 20,597 parishes and 335 towns (large ones and chief towns of a district) of a dictionary of 1726 that we found on a map of today. Entries with a number under 20 are left out, because nearly all of them have lost their first digits in the reading. They only say in which regions a district lay. Its numbers were not counted the same way everywhere, so they stand for people inside one district only.
 
 People of a district = people of the province x hearths of the district / hearths of all its districts. The province keeps its number, so the hearths need not be people.
 Where a "hearth" was only a share of the tax (Provence, Dauphiné, Montauban, Béarn, Brittany), where the numbers look like people (Artois), or where all lies in one region or the borders are unsure (Flanders, Roussillon, Three Bishoprics), the province stays whole."""
@@ -33,7 +33,7 @@ PER_HEARTH = 4   # what Vauban himself takes for Tours, Riom, Caen and Rouen (Le
 # Burgundy: only the hearths speak against Vauban, and a dictionary of 1726 (about 750,000 people). He seems to have worked from the salt that was used (note 29).
 # False takes the three corrections back: then run this script, rebuild --save and france_hungary_tests.py again
 CORRECT = True
-ADDED = {"Berry": (201232, "people, as in the report; not in Vauban", "levasseur")}   # only 2.9 people per hearth of Doisy, the lowest of all; nobody knows how the report found the number (note 7)
+ADDED = {"Berry": (201232, "people, as in the report; not in Vauban", "levasseur")}   # only 2.9 people per hearth of Doisy, the lowest of all. Levasseur thinks that the report worked it out from its 66,475 hearths (note 7)
 CORRECTED = {
     "Soissons": (322500, "people, as in the report that Vauban used", "levasseur"),
     "Flanders and Hainaut": (160937 + 158836 + 85449, "people; Walloon Flanders as in the report that Vauban used", "levasseur"),
@@ -43,6 +43,7 @@ WHOLE = {"Paris (city)": "Paris", "Brittany": "Côtes-d'Armor, Finistère, Ille-
          "Dauphine": "Isère, Drôme, Hautes-Alpes", "Montauban": "Lot, Aveyron, Tarn-et-Garonne, Gers, Ariège, Haute-Garonne, Hautes-Pyrénées, Tarn", "Bearn": "Pyrénées-Atlantiques", "Flanders and Hainaut": "Nord", "Artois": "Pas-de-Calais", "Roussillon": "Pyrénées-Orientales",
          "Three Bishoprics": "Moselle, Meuse, Meurthe-et-Moselle"}
 INSIDE = {"Moselle": .4, "Meuse": .45, "Meurthe-et-Moselle": .1, "Alpes-Maritimes": .4, "Vaucluse": .2}   # how much of a region was French in 1700, set by hand as before
+WITHOUT = {"Orléans: Blois": 1859, "Orléans: Montargis": 1210}   # hearths of these two towns in Doisy's list of places (pages 318 and 748), which Vauban's number leaves out
 OUTSIDE = {"Savoie", "Haute-Savoie", "Vosges", "outside"}
 SMALL, SMALL_HERE = .005, .04   # a piece with less than this part of its province, or of its region, is dropped: most are parishes placed at a wrong village of the same name
 
@@ -60,9 +61,10 @@ def pieces(correct: bool = CORRECT) -> pd.DataFrame:
     h = pd.read_csv(HERE / "france_hearths.csv", dtype=str, keep_default_na=False)
     h = h[(h.role == "unit") & (h.regions != "")]
     h = h.assign(hearths=h.hearths.astype(float), parishes=pd.to_numeric(h.parishes, errors="coerce"), district=h.generality + ": " + h.unit.replace("Haut Vivarais", "Viviers"))
+    h["hearths"] -= h.district.map(WITHOUT).fillna(0)
     p = pd.read_csv(HERE / "france_parishes.csv", keep_default_na=False)
-    # The large towns are all in the list, but only about 6 of 10 parishes: so the parishes count for the missing ones too
-    town, printed, found = p.kind == "large town", h.groupby("district").parishes.sum(), p[p.kind == "parish"].groupby("district").size()
+    # Nearly all large towns are in the list (not Aix, Agen and Niort, for which we found no number), but only a little more than half of the parishes: so these count for the missing ones too
+    town, printed, found = p.kind == "town", h.groupby("district").parishes.sum(), p[p.kind == "parish"].groupby("district").size()
     known = printed[printed > 0].index.intersection(found.index)
     usual = printed[known].sum() / found[known].sum()
     each = ((printed[known] - p[town].groupby("district").size().reindex(known, fill_value=0)) / found[known]).clip(lower=1)
