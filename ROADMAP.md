@@ -8,15 +8,24 @@
 - a game, or a simulation of single people
 - a new model where a simple rule does as well ([what we tried](docs/log.md))
 - numbers without a source, or ranges that we did not test
-- a website or an app, until researchers ask for one
+- a website or an app, until researchers ask for one. The one exception is the simple viewer of task 8, one file and nothing bigger
 
 ## Tasks
 Only one task is "now". Order and content are decided by jaksy9.
+
+### 2c. Older counts for Hungary and France
+Printed counts by region from before 1800 that we may pass on. In these two countries the map misses the hidden counts by about as much as HYDE ([tests](open_map/tests.csv)). Before 1800 it has counts of only two years for each: 1495 and 1720 in Hungary, 1328 and 1700 in France.
+**Done when:** every new table adds up to its printed total, the checker has compared the numbers, and the hidden counts are shown before and after for all countries, misses too. If there is nothing we can use, a note says so.
 
 ### 3. A version that can replace HYDE in a program (Europe first)
 The same grid (5 arc minutes), units, names and file formats as HYDE 3.5, plus one file each for the low and the high end of the range.
 **Done when:** the cells of every region add up to the open map (0.1 %), a script that reads HYDE's people per cell reads our files without a change, and a side-by-side check with HYDE is in the repository.
 **To decide:** what stands outside Europe, HYDE's numbers or nothing.
+
+### 8. A simple viewer for the map
+One file that opens in a browser, without a server and without an app. A slider from 1000 to 1800, the regions coloured by people per km², and a switch between our map, HYDE and the difference.
+**Starts after** task 3 is done.
+**Done when:** the file works without internet; a click on a region shows the same number, range, old counts and sources as `people` and `counts`; one view shows where the map is only a rough guess; and China is left empty and says why, because its borders may not be passed on (task 4).
 
 ### 7. Which theory of states fits best?
 A simulation of how states and their people rise, grow and collapse, with rules and without single people. Each theory becomes a set of rules, all start from the same borders and people, and the years after 1400 stay hidden. [Plan of one page](docs/plan-states.md)
