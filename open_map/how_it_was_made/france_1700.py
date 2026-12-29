@@ -1,7 +1,7 @@
 """France around 1700: divides the provinces of Vauban's count with the hearths of their tax districts.
 
     python open_map/how_it_was_made/france_1700.py          writes the count of 1700 into counts.csv, places.csv and sources.csv
-    python open_map/how_it_was_made/france_1700.py show     prints the people of every province, by region of today
+    python open_map/how_it_was_made/france_1700.py show     prints the people of every province by region of today, beside its hearths and the dictionary
 
 Vauban gives 28 provinces, most of them as large as five regions of today. Three tables help to divide them:
 - france_1700.csv: Vauban's numbers beside those of the reports he used, as Levasseur printed them in 1889 (page 204).
@@ -22,15 +22,15 @@ COUNT = "1700"
 BY_HEARTHS = "divided with the hearths of the tax districts in Doisy, Le royaume de France et les états de Lorraine, Paris 1753, pages 9 to 72 (https://archive.org/details/bub_gb_3KqcNV8zsykC), and the parishes of the Dictionnaire universel de la France, Paris 1726, placed with GeoNames (CC BY 4.0)"
 REPORTS = "Reports of 1696 to 1699, as printed by E. Levasseur, La population française, volume 1, Paris 1889, pages 204 to 206"
 SOURCES = {
-    "vauban_doisy": (f"S. de Vauban, La dixme royale, 1707, chapter 7: people of the province, {BY_HEARTHS}", "http://echo.auxerre.free.fr/dossier_telechargement/Vauban/La%20dixme%20royale.pdf", "public domain"),
+    "vauban_doisy": (f"S. de Vauban, La dixme royale, 1707, chapter 7: people of the province, {BY_HEARTHS}", "http://echo.auxerre.free.fr/dossier_telechargement/Vauban/La%20dixme%20royale.pdf", "public domain; places from GeoNames, CC BY 4.0"),
     "levasseur": (REPORTS, "https://archive.org/details/lapopulationfran01leva", "public domain"),
-    "levasseur_doisy": (f"{REPORTS}: people of the province, {BY_HEARTHS}", "https://archive.org/details/lapopulationfran01leva", "public domain"),
-    "doisy": ("Doisy, Le royaume de France et les états de Lorraine, Paris 1753, pages 42 to 44: hearths x 4; places with the parishes of the Dictionnaire universel de la France, Paris 1726, and GeoNames (CC BY 4.0)", "https://archive.org/details/bub_gb_3KqcNV8zsykC", "public domain"),
+    "levasseur_doisy": (f"{REPORTS}: people of the province, {BY_HEARTHS}", "https://archive.org/details/lapopulationfran01leva", "public domain; places from GeoNames, CC BY 4.0"),
+    "doisy": ("Doisy, Le royaume de France et les états de Lorraine, Paris 1753, pages 42 to 44: hearths x 4; places with the parishes of the Dictionnaire universel de la France, Paris 1726, and GeoNames (CC BY 4.0)", "https://archive.org/details/bub_gb_3KqcNV8zsykC", "public domain; places from GeoNames, CC BY 4.0"),
 }
 PER_HEARTH = 4   # what Vauban himself takes for Tours, Riom, Caen and Rouen (Levasseur, notes 12, 14, 17 and 18)
 # Vauban's number is changed where it is more than a quarter above the hearths of Doisy x 4, and where the report he used has a much lower number (Soissons, Walloon Flanders) or neither people nor hearths (Burgundy). Limoges is as far above, but its report has 130,000 hearths.
 # Flanders: the three reports together have 520,785 people, only 11 % less than Vauban, because that of Hainaut (201,012) counts the conquered lands too. Des Cilleuls holds Vauban's 85,449 for Hainaut to be exact (note 25), so it stays.
-# Burgundy: only the hearths speak against Vauban, and a dictionary of 1726 (about 750,000 people). He seems to have worked from the salt that was used (note 29).
+# Burgundy: only the hearths speak against Vauban, and the dictionary of 1726, which points to about 680,000 people there ("show"). He seems to have worked from the salt that was used (note 29).
 # False takes the three corrections back: then run this script, rebuild --save and france_hungary_tests.py again
 CORRECT = True
 ADDED = {"Berry": (201232, "people, as in the report; not in Vauban", "levasseur")}   # only 2.9 people per hearth of Doisy, the lowest of all. Levasseur thinks that the report worked it out from its 66,475 hearths (note 7)
@@ -55,9 +55,8 @@ def provinces(correct: bool = CORRECT) -> dict[str, tuple[int, str, str]]:
     return {r.province: changed.get(r.province) or (int(r.vauban), "people", "vauban") for r in t.itertuples()}
 
 
-def pieces(correct: bool = CORRECT) -> pd.DataFrame:
-    """People of every province by region of today."""
-    people = {u: x[0] for u, x in provinces(correct).items()}
+def districts() -> tuple[pd.DataFrame, pd.DataFrame]:
+    """The hearths of the districts, and the parishes with the people that each stands for."""
     h = pd.read_csv(HERE / "france_hearths.csv", dtype=str, keep_default_na=False)
     h = h[(h.role == "unit") & (h.regions != "")]
     h = h.assign(hearths=h.hearths.astype(float), parishes=pd.to_numeric(h.parishes, errors="coerce"), district=h.generality + ": " + h.unit.replace("Haut Vivarais", "Viviers"))
@@ -69,6 +68,13 @@ def pieces(correct: bool = CORRECT) -> pd.DataFrame:
     usual = printed[known].sum() / found[known].sum()
     each = ((printed[known] - p[town].groupby("district").size().reindex(known, fill_value=0)) / found[known]).clip(lower=1)
     p["people"] = p.people_1726 * p.district.map(each).fillna(usual).where(~town, 1)
+    return h, p
+
+
+def pieces(correct: bool = CORRECT) -> pd.DataFrame:
+    """People of every province by region of today."""
+    people = {u: x[0] for u, x in provinces(correct).items()}
+    h, p = districts()
     rows = []
     for (province, district, how), g in h.groupby(["province_1700", "district", "regions"], sort=False):
         n = g.hearths.sum()
@@ -130,9 +136,11 @@ def write() -> None:
 
 
 def show() -> None:
-    d = pieces()
+    d, (h, p) = pieces(), districts()
+    hearths, book = h.groupby("province_1700").hearths.sum(), p.groupby("province_1700").people.sum()
+    n = lambda s, u: f"{s[u]:,.0f}" if u in s.index else "none"
     for u, g in d.groupby("province", sort=False):
-        print(f"{u} {g.people.sum():,.0f}:", ", ".join(f"{r.region} {r.people:,.0f} ({r.part:.2f})" for r in g.itertuples()))
+        print(f"{u} {g.people.sum():,.0f} (hearths x 4: {n(4 * hearths, u)}; dictionary of 1726, with the missing parishes like the others: {n(book, u)}):", ", ".join(f"{r.region} {r.people:,.0f} ({r.part:.2f})" for r in g.itertuples()))
 
 
 if __name__ == "__main__":
