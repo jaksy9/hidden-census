@@ -15,7 +15,7 @@ Plan of 29 December 2026 for task 3 of the [roadmap](../ROADMAP.md). Only a [tri
 
 **How people are spread inside a region.** By the rule of the full map ([grid.py](../research/atlas/grid.py)): mostly even over the land where HYDE has people in 1800, more like HYDE where a region is large. In two counties of [England](../research/england/README.md) and in the [Low Countries](../research/map_1470/README.md) even was better than HYDE's pattern. So a single cell is a guess, only the region rests on counts, and the readme of the files must say so.
 
-**The trial** with the six years of HYDE 3.5 that we have:
+**The trial** with six years of HYDE 3.5:
 
 | | 1000 | 1300 | 1400 | 1600 | 1700 | 1800 |
 |---|---:|---:|---:|---:|---:|---:|
@@ -39,6 +39,6 @@ Plan of 29 December 2026 for task 3 of the [roadmap](../ROADMAP.md). Only a [tri
 
 **Decided by jaksy9** on 29 December 2026: the plan is OK, a fresh thread builds it. The files lie in a release on GitHub, which jaksy9 publishes. The script is in the repository for everybody who wants to make them.
 
-**Open:** **HYDE 3.5 for 1100, 1200 and 1500 is missing.** We have only HYDE 3.2 for these years, and the files should not mix two versions. jaksy9 downloads three files by hand: `1100AD_pop.zip`, `1200AD_pop.zip` and `1500AD_pop.zip` from [HYDE 3.5](https://public.yoda.uu.nl/geo/UU01/F45D44.html), free, each probably about 40 MB like the other six. Until then six of the nine years can be built.
+**HYDE 3.5 is there for all nine centuries.** jaksy9 downloaded 1100, 1200 and 1500 on 29 December 2026, after the trial. They lie in the private data set (`maps/HYDE 3.5/`, commit `e5df6c74109841b8092312bfeb7e929ca2858f37`). They are the baseline of version 3.5: their people by province equal HYDE's own table `subpop_4apr2025.txt`, as in the other six years.
 
 Trial made with the code of commit `711a293bba711769e39817d3f221ce7c4f872111`. Private data set: `11868632b6796b9ed61ec373322de68d281824d5` (the public files of HYDE 3.5, saved there).
