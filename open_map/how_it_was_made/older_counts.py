@@ -6,7 +6,7 @@
     python open_map/how_it_was_made/older_counts.py before   the same hidden counts with the map before and after, in older_counts_tests.csv
 
 It takes its own rows out first, so it can run again at any time, also after a merge.
-older_counts.csv holds every number as printed. "count", "year" and "unit_on_map" say where it goes; empty means that it is not used, and "remark" says why.
+older_counts.csv holds the numbers that we copied, as printed. "count", "year" and "unit_on_map" say where it goes; empty means that it is not used, and "remark" says why.
 PLACES says which regions of today lie in an old unit, and which part of their people (1 if nothing is said). The parts follow the counts of 1763 to 1817, never a test. Where no book gives a number, they are set by hand, the same as in the count of 1800 (such as Rieti .4)."""
 import re
 import sys
@@ -94,8 +94,9 @@ Kärnten: Kärnten"""
 
 # Every unit is a canton in the borders that the book calls those of today (since 1996). Bern is one unit: the old canton, the Bernese Jura and Biel, which stand in two tables of the book
 # The cantons did not count in the same year. Four years stand for the counts around them: 1749, 1768 and 1798 are the years of large counts, and from 1678 the counts of 1667 to 1692 are at most 14 years away
-# The rule, set before any test: from each canton the count closest to that year and at most 15 years from it, each count for one year only, of the whole canton, with at most a fifth of the people estimated, and three cantons at least
-# After the first test four counts were taken off, because the pages around the tables show that they break this rule: Fribourg 1669, Ticino 1683, Basel-Stadt 1743 and Glarus 1777
+# The rule, set before the first test: from each canton the count closest to that year and at most 15 years from it, of the whole canton, with at most a fifth of the people estimated, and three cantons at least
+# Made clearer after the first test: each count stands for one year only (Bern and Vaud counted in 1764, 15 years from 1749), and "estimated" means by any later historian, not only by the author
+# Taken off after the first test, because of the pages around the tables: Fribourg 1669, Ticino 1683, Basel-Stadt 1743 and Glarus 1777
 CANTONS = "\n".join(f"{x}: {x}" for x in ("Zürich", "Bern", "Luzern", "Uri", "Schwyz", "Obwalden", "Nidwalden", "Glarus", "Zug", "Fribourg", "Solothurn", "Basel-Stadt", "Basel-Landschaft", "Schaffhausen", "Appenzell Ausserrhoden",
                                            "Appenzell Innerrhoden", "St. Gallen", "Graubünden", "Aargau", "Thurgau", "Ticino", "Vaud", "Valais", "Neuchâtel", "Genève", "Jura"))
 

@@ -307,9 +307,9 @@ schuler,152,Swiss cantons in the borders of today,1754,Kanton Obwalden >1815,105
 schuler,153,Swiss cantons in the borders of today,1749,Kanton Nidwalden,8084,people,single,Swiss cantons 1749,1749,Nidwalden,"its 6 communes add up to it; the book finds the course of the numbers of Stans, half of the canton, unlikely (page 149)"
 schuler,164,Swiss cantons in the borders of today,1749,Kanton Zug,11641,people,single,Swiss cantons 1749,1749,Zug,its 10 communes add up to it
 schuler,211,Swiss cantons in the borders of today,1734,Kanton Appenzell Ausserrhoden,34571,people,single,Swiss cantons 1749,1749,Appenzell Ausserrhoden,its 19 communes add up to it
-schuler,212,Swiss cantons in the borders of today,1749,Kanton Appenzell Innerrhoden,9745,people,single,Swiss cantons 1749,1749,Appenzell Innerrhoden,its 4 communes add up to it
+schuler,212,Swiss cantons in the borders of today,1749,Kanton Appenzell Innerrhoden,9745,people,single,Swiss cantons 1749,1749,Appenzell Innerrhoden,"its 4 communes add up to it; probably too high, for the inner part the book itself reckons with 7,700 people in 1713 and 7,400 in 1801 (page 209), not with these 8,510"
 schuler,317,Swiss cantons in the borders of today,1750,Canton de Neuchâtel,33065,people,single,Swiss cantons 1749,1749,Neuchâtel,its communes add up to it
-schuler,104,Swiss cantons in the borders of today,1771,Kanton Zürich,154857,people,single,Swiss cantons 1768,1768,Zürich,its 12 districts add up to it; without Dietikon and Rheinau
+schuler,104,Swiss cantons in the borders of today,1771,Kanton Zürich,154857,people,single,Swiss cantons 1768,1768,Zürich,"its 12 districts add up to it; without Dietikon and Rheinau; the town of Winterthur is of 1766, three communes are estimated"
 schuler,125,Swiss cantons in the borders of today,1764,Alter Kanton Bern (ohne Schwarzenburg),174744,people,single,Swiss cantons 1768,1768,Bern,"its 363 communes add up to it; Schwarzenburg is missing, the book names an estimate of 6,800 people for it"
 schuler,341,Swiss cantons in the borders of today,1771,"Jura bernois (<1979, 1996)",13856,people,single,Swiss cantons 1768,1768,Bern,"added to Bern; 1,179 people, 9 %, added by the author for the Montagne de Diesse"
 schuler,341,Swiss cantons in the borders of today,1771,Bienne et Montmenil,2976,people,single,Swiss cantons 1768,1768,Bern,added to Bern
@@ -322,18 +322,18 @@ schuler,164,Swiss cantons in the borders of today,1768,Kanton Zug,12294,people,s
 schuler,196,Swiss cantons in the borders of today,1774/79,Kanton Basel-Stadt,16726,people,single,Swiss cantons 1768,1768,Basel-Stadt,"its 4 communes add up to it; the town, 15,040, is of 1779"
 schuler,199,Swiss cantons in the borders of today,1774,Kanton Basel-Landschaft (>1994),30067,people,single,Swiss cantons 1768,1768,Basel-Landschaft,its 89 communes add up to it; Birseck and Laufen are of 1771
 schuler,205,Swiss cantons in the borders of today,1771,Kanton Schaffhausen >1800,21176,people,single,Swiss cantons 1768,1768,Schaffhausen,its 36 communes add up to it; 11 % estimated by the author; the town of Schaffhausen is of 1766
-schuler,212,Swiss cantons in the borders of today,1768,Kanton Appenzell Innerrhoden,10647,people,single,Swiss cantons 1768,1768,Appenzell Innerrhoden,its 4 communes add up to it
+schuler,212,Swiss cantons in the borders of today,1768,Kanton Appenzell Innerrhoden,10647,people,single,Swiss cantons 1768,1768,Appenzell Innerrhoden,"its 4 communes add up to it; probably too high, as in 1749"
 schuler,254,Swiss cantons in the borders of today,1764/68,Kanton Aargau,98500,people,single,Swiss cantons 1768,1768,Aargau,"rounded in the book, its districts add up to 98,509; 7 % are estimated or not listed by commune"
 schuler,297,Swiss cantons in the borders of today,1764,Canton de Vaud,124620,people,single,Swiss cantons 1768,1768,Vaud,its 396 communes add up to it; 8 % estimated by the author
 schuler,317,Swiss cantons in the borders of today,1770,Canton de Neuchâtel,35863,people,single,Swiss cantons 1768,1768,Neuchâtel,its communes add up to it
 schuler,341,Swiss cantons in the borders of today,1771,"Canton du Jura (>1979, 1996)",29206,people,single,Swiss cantons 1768,1768,Jura,its 3 districts add up to it
 schuler,104,Swiss cantons in the borders of today,1799,Kanton Zürich,182290,people,single,Swiss cantons 1798,1798,Zürich,its 12 districts add up to it; two thirds of the communes are of 1801
 schuler,125,Swiss cantons in the borders of today,1798,Kantone Bern und Oberland der Helvetik,221499,people,single,Swiss cantons 1798,1798,Bern,its 347 communes add up to it
-schuler,341,Swiss cantons in the borders of today,1797,"Jura bernois (<1979, 1996)",16668,people,single,Swiss cantons 1798,1798,Bern,added to Bern; 7 % estimated by the author; people who were away are counted too
+schuler,341,Swiss cantons in the borders of today,1797,"Jura bernois (<1979, 1996)",16668,people,single,Swiss cantons 1798,1798,Bern,"added to Bern; 7 % estimated by the author; people who were away are counted too, so the author prefers 1801 (page 334)"
 schuler,341,Swiss cantons in the borders of today,1797,Bienne et Montmenil,3400,people,single,Swiss cantons 1798,1798,Bern,added to Bern
 schuler,135,Swiss cantons in the borders of today,1798,Kanton Luzern >1803,90408,people,single,Swiss cantons 1798,1798,Luzern,its 112 communes add up to it
 schuler,140,Swiss cantons in the borders of today,1799,Kanton Uri >1803,11843,people,single,Swiss cantons 1798,1798,Uri,its 22 communes add up to it
-schuler,145,Swiss cantons in the borders of today,1799,Kanton Schwyz,34232,people,single,Swiss cantons 1798,1798,Schwyz,"its 30 communes add up to it; the author thinks that the chief town is too high and reckons with 32,800 for the canton (page 144)"
+schuler,145,Swiss cantons in the borders of today,1799,Kanton Schwyz,34232,people,single,Swiss cantons 1798,1798,Schwyz,"its 30 communes add up to it; the author thinks that the chief town is too high and reckons with 32,800 for the canton (page 144); the officials only estimated several communes (page 143)"
 schuler,152,Swiss cantons in the borders of today,1799,Kanton Obwalden >1815,11064,people,single,Swiss cantons 1798,1798,Obwalden,its 7 communes add up to it
 schuler,153,Swiss cantons in the borders of today,1799,Kanton Nidwalden,8496,people,single,Swiss cantons 1798,1798,Nidwalden,its 12 communes add up to it
 schuler,159,Swiss cantons in the borders of today,1801,Kanton Glarus,22809,people,single,Swiss cantons 1798,1798,Glarus,its 27 communes add up to it
@@ -343,18 +343,18 @@ schuler,189,Swiss cantons in the borders of today,1798/1800,Kanton Solothurn,452
 schuler,196,Swiss cantons in the borders of today,1798,Kanton Basel-Stadt,16911,people,single,Swiss cantons 1798,1798,Basel-Stadt,its 4 communes add up to it
 schuler,199,Swiss cantons in the borders of today,1798,Kanton Basel-Landschaft (>1994),32935,people,single,Swiss cantons 1798,1798,Basel-Landschaft,its 88 communes add up to it; Birseck and Laufen are of 1797
 schuler,205,Swiss cantons in the borders of today,1798,Kanton Schaffhausen >1800,23318,people,single,Swiss cantons 1798,1798,Schaffhausen,its 36 communes add up to it
-schuler,211,Swiss cantons in the borders of today,1798,Kanton Appenzell Ausserrhoden,38425,people,single,Swiss cantons 1798,1798,Appenzell Ausserrhoden,its 20 communes add up to it
+schuler,211,Swiss cantons in the borders of today,1798,Kanton Appenzell Ausserrhoden,38425,people,single,Swiss cantons 1798,1798,Appenzell Ausserrhoden,"its 20 communes add up to it; the book finds this count poor in Appenzell, with rounded and low numbers around Herisau (page 208)"
 schuler,212,Swiss cantons in the borders of today,1801,Kanton Appenzell Innerrhoden,8769,people,single,Swiss cantons 1798,1798,Appenzell Innerrhoden,its 7 communes add up to it
 schuler,223,Swiss cantons in the borders of today,1798,Kanton St. Gallen >1803,128795,people,single,Swiss cantons 1798,1798,St. Gallen,its 14 districts add up to it
 schuler,239,Swiss cantons in the borders of today,1803,Kanton Graubünden,73058,people,single,Swiss cantons 1798,1798,Graubünden,its 224 communes add up to it
-schuler,254,Swiss cantons in the borders of today,1798,Kanton Aargau,126234,people,single,Swiss cantons 1798,1798,Aargau,its 250 communes add up to it
+schuler,254,Swiss cantons in the borders of today,1798,Kanton Aargau,126234,people,single,Swiss cantons 1798,1798,Aargau,its 250 communes add up to it; the Fricktal is of 1800
 schuler,266,Swiss cantons in the borders of today,1800,Kanton Thurgau,71255,people,single,Swiss cantons 1798,1798,Thurgau,its 209 communes add up to it
 schuler,280,Swiss cantons in the borders of today,1799,Cantone del Ticino,90449,people,single,Swiss cantons 1798,1798,Ticino,its 271 communes add up to it
 schuler,297,Swiss cantons in the borders of today,1798,Canton de Vaud,145012,people,single,Swiss cantons 1798,1798,Vaud,its 397 communes add up to it
 schuler,311,Swiss cantons in the borders of today,1798,Kanton Wallis,60528,people,single,Swiss cantons 1798,1798,Valais,its 170 communes add up to it
-schuler,317,Swiss cantons in the borders of today,1798,Canton de Neuchâtel,46615,people,single,Swiss cantons 1798,1798,Neuchâtel,its communes add up to it
+schuler,317,Swiss cantons in the borders of today,1798,Canton de Neuchâtel,46615,people,single,Swiss cantons 1798,1798,Neuchâtel,"its communes add up to it; without Le Cerneux-Péquignot, about 300 people, which was French until 1819 (page 56)"
 schuler,328,Swiss cantons in the borders of today,1803/04,Canton de Genève,47174,people,single,Swiss cantons 1798,1798,Genève,its 36 communes add up to it
-schuler,341,Swiss cantons in the borders of today,1797,"Canton du Jura (>1979, 1996)",31439,people,single,Swiss cantons 1798,1798,Jura,its 3 districts add up to it; people who were away are counted too
+schuler,341,Swiss cantons in the borders of today,1797,"Canton du Jura (>1979, 1996)",31439,people,single,Swiss cantons 1798,1798,Jura,"its 3 districts add up to it; people who were away are counted too, so the author prefers 1801 (page 334)"
 schuler,178,Swiss cantons in the borders of today,1669,Canton de Fribourg,52799,people,single,,,,"not on the map: without Murten, and the sums do not fit: the communes add up to 49,926, the districts to 55,671"
 schuler,280,Swiss cantons in the borders of today,1683,Cantone del Ticino,89128,people,single,,,,"not on the map: more than a fifth estimated, 8,162 people in single communes and the 10,200 of the Pieve di Lugano (pages 271 and 280)"
 schuler,196,Swiss cantons in the borders of today,1743,Kanton Basel-Stadt,14660,people,single,,,,"not on the map: the town, 13,150 of them, was first counted in 1779 (pages 193 and 194)"
