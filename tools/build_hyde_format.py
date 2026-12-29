@@ -21,7 +21,6 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from scipy.ndimage import distance_transform_edt, label, maximum
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -58,6 +57,7 @@ def place(cells: np.ndarray, sea: np.ndarray, country: np.ndarray, rim: int = RI
     So a piece of such land goes to the nearest region if no cell of it is more than `rim` cells away. A piece that goes on
     beyond the edge of our map stays HYDE's. Pieces end at the borders of HYDE's own countries, otherwise Samos belongs to Turkey.
     """
+    from scipy.ndimage import distance_transform_edt, label, maximum
     g = np.where(sea, -1, cells)
     free = (g < 0) & ~sea
     d, (i, j) = distance_transform_edt(g < 0, return_indices=True)
@@ -173,8 +173,9 @@ and the format of HYDE 3.5: popc_1600AD.asc (people per cell) and popd_1600AD.as
   upper     the high end of the range of every region
 
 Europe is ours: {n} regions, from Iceland to the Urals. EVERYTHING ELSE IS HYDE 3.5 (baseline), UNCHANGED, also China,
-Japan, Korea, Turkey except for its north-west, Russia east of 60 degrees east, the Canary Islands, Madeira, the Azores,
-the Isle of Man and the Channel Islands. HYDE's numbers are the same in all three folders: there they are no range.
+Japan, Korea, Turkey except for its north-west, Russia east of 60 degrees east and south of 45 degrees north, the Canary
+Islands, Madeira, the Azores, the Isle of Man and the Channel Islands. HYDE's numbers are the same in all three folders:
+there they are no range.
 
 
 PLEASE READ BEFORE YOU USE IT
@@ -210,7 +211,8 @@ of HYDE will not find them. general_files.zip with the area of the cells is on H
 LICENCE
 Our cells: CC BY-SA 4.0. Name "hidden-census, open map, version {version}, https://github.com/jaksy9/hidden-census".
 All other cells: HYDE 3.5, CC BY 3.0 (readme of its files; CC BY 4.0 in the record of its DOI). Name
-"Klein Goldewijk, K., A. Beusen, M. Vander Linden, J. Doelman, 2025. HYDE 3.5, https://doi.org/10.24416/UU01-F45D44".
+"Klein Goldewijk, K., A. Beusen, M. Vander Linden, J. Doelman, 2025. Holocene anthropogenic land-use reconstructions;
+HYDE 3.5, https://doi.org/10.24416/UU01-F45D44".
 What we changed in HYDE's files: the numbers of the cells with 1 in source.asc. HYDE's makers have not seen or approved it.
 
 
@@ -256,6 +258,7 @@ def main(hyde: Path, out: Path) -> None:
     names = {**dict(zip(names.iloc[:, 0], names.iloc[:, 1].astype(str).str.strip())), 826: "United Kingdom"}
     key = pd.DataFrame(dict(number=np.arange(1, n + 1), region_id=ids, region=reg.region, country=reg.country, state_today=reg.state_today,
                             cells=np.bincount(g[m], minlength=n), people_in=[ids[k] for k in to]))
+    from scipy.ndimage import distance_transform_edt
     near = ~m & ~sea & (distance_transform_edt(~(m & ~given)) <= RIM)
     edge = given | near
     r, c = np.nonzero(edge)

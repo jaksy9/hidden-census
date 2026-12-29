@@ -44,17 +44,14 @@ def reader_of_the_test(folder: Path):
 
 
 def one_year(job) -> dict:
-    y, hyde, out, ids, host = job
+    y, hyde, out, ids, host, source, region, land = job
     name, wrong, big = f"{y}AD_pop.zip", [], 0.
-    grid = lambda x: read(out, "cells.zip", x)[1]
-    source, region = grid("source.asc"), grid("region.asc").astype(int)
-    land = np.array(zipfile.ZipFile(hyde / "general_files.zip").read("general_files/maxln_cr.asc").split()[12:], dtype=float).reshape(source.shape)
     head, h = read(hyde, name, f"popc_{y}AD.asc")
     hd = read(hyde, name, f"popd_{y}AD.asc")[1]
     sea, ours = h == -9999, source == 1
     e = om.table("estimates").query("year == @y").set_index("region_id").reindex(ids)
     shared = [r for r in ids if (host == host[r]).sum() > 1]   # regions that share cells: low and high are the range of their sum
-    asc, got = reader_of_the_test, {}
+    got = {}
     for folder, column in FOLDERS.items():
         where = out / folder
         members = sorted(zipfile.ZipFile(where / name).namelist())
@@ -81,7 +78,7 @@ def one_year(job) -> dict:
         big = max(big, miss.max())
         say((miss > .1).sum(), "regions are more than 0.1 % off")
         # two programs that were written for HYDE's files, not for ours
-        t = asc(where)(name, f"popc_{y}AD.asc")
+        t = reader_of_the_test(where)(name, f"popc_{y}AD.asc")
         say((t != np.where(sea, 0, c)).sum(), "cells are read differently by tools/build_hyde_baseline.py")
         with rasterio.open(f"/vsizip/{where / name}/popc_{y}AD.asc") as o, rasterio.open(f"/vsizip/{hyde / name}/popc_{y}AD.asc") as q:
             say(sum(getattr(o, k) != getattr(q, k) for k in ("shape", "transform", "bounds", "nodata", "dtypes", "driver", "count")), "properties of the map differ from HYDE's in rasterio")
@@ -142,8 +139,11 @@ def main(hyde: Path, out: Path, save: bool) -> None:
         wrong.append("regions.csv does not hold every region of Europe once")
     host = pd.Series(key.people_in.values, index=key.region_id)
     print(f"{len(key)} regions. In the cells of another one:", {a: b for a, b in host.items() if a != b})
+    grid = lambda x: read(out, "cells.zip", x)[1]
+    land = np.array(zipfile.ZipFile(hyde / "general_files.zip").read("general_files/maxln_cr.asc").split()[12:], dtype=float).reshape(2160, 4320)
+    same = list(key.region_id), host, grid("source.asc"), grid("region.asc").astype(int), land
     with Pool(4) as pool:
-        x = pool.map(one_year, [(y, hyde, out, list(key.region_id), host) for y in YEARS], chunksize=1)
+        x = pool.map(one_year, [(y, hyde, out, *same) for y in YEARS], chunksize=1)
     d = pd.DataFrame(x)
     print(d.drop(columns="wrong").round(4).to_string(index=False))
     print(f"\nLand of HYDE within 5 cells of our regions and in none of them, by HYDE's country: {t.iloc[:, 0].sum():,} cells given to the nearest region ({t.iloc[:, 1].sum():,} people in 1800), "
