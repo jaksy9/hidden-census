@@ -39,6 +39,6 @@ Plan of 29 December 2026 for task 3 of the [roadmap](../ROADMAP.md). Only a [tri
 
 **Decided by jaksy9** on 29 December 2026: the plan is OK, a fresh thread builds it. The files lie in a release on GitHub, which jaksy9 publishes. The script is in the repository for everybody who wants to make them.
 
-**HYDE 3.5 is there for all nine centuries.** jaksy9 downloaded 1100, 1200 and 1500 on 29 December 2026, after the trial. They lie in the private data set (`maps/HYDE 3.5/`, commit `e5df6c74109841b8092312bfeb7e929ca2858f37`). They are the baseline of version 3.5: their people by province equal HYDE's own table `subpop_4apr2025.txt`, except in 19 provinces with 0.1 % of the world's people that do not fit it in the other six years either.
+**HYDE 3.5 is there for all nine centuries.** jaksy9 downloaded 1100, 1200 and 1500 on 29 December 2026, after the trial. They lie in the private data set (`maps/HYDE 3.5/`, commit `e5df6c74109841b8092312bfeb7e929ca2858f37`). They are the baseline of version 3.5. In all but 21 of the provinces that have cells, their people equal HYDE's own table `subpop_4apr2025.txt`. In these 21 the grid has more, together 0.1 to 0.2 % of the world's people, and it is the same 21 in the other six years.
 
 Trial made with the code of commit `711a293bba711769e39817d3f221ce7c4f872111`. Private data set: `11868632b6796b9ed61ec373322de68d281824d5` (the public files of HYDE 3.5, saved there).
