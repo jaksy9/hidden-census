@@ -7,7 +7,7 @@
 
 It takes its own rows out first, so it can run again at any time, also after a merge.
 older_counts.csv holds the numbers that we copied, as printed. "count", "year" and "unit_on_map" say where it goes; empty means that it is not used, and "remark" says why.
-PLACES says which regions of today lie in an old unit, and which part of their people (1 if nothing is said). The parts follow the counts of 1763 to 1817, never a test. Where no book gives a number, they are set by hand, the same as in the count of 1800 (such as Rieti .4)."""
+PLACES says which regions of today lie in an old unit, and which part of their people (1 if nothing is said). The parts follow the counts of 1763 to 1817, and in the Kingdom of Naples the towns of 1561 (naples_parts.py), never a test. Where no book gives a number, they are set by hand, the same as in the count of 1800 (such as Rieti .4)."""
 import re
 import sys
 from pathlib import Path
@@ -19,25 +19,26 @@ sys.path.insert(0, str(HERE.parents[1]))
 MAP = HERE.parent
 
 SOURCES = {
-    "mazzella": ("S. Mazzella, Descrittione del Regno di Napoli, 1601, page 324; he gives no year, 1561 is from Beloch 1888, pages 9, 12 and 13", "https://archive.org/details/bub_gb_GeNosdvCoM0C", "public domain"),
+    "mazzella": ("S. Mazzella, Descrittione del Regno di Napoli, 1601, page 324, and the towns of every province on pages 35 to 317; he gives no year, 1561 is from Beloch 1888, pages 9, 12 and 13", "https://archive.org/details/bub_gb_GeNosdvCoM0C", "public domain"),
+    "giustiniani": ("L. Giustiniani, Dizionario geografico-ragionato del Regno di Napoli, Naples 1797 to 1805, volumes 1 to 10; only for the places of the old provinces of Naples: three towns whose page is missing in the scan of Mazzella (volumes 8, 9 and 10), Matera (volume 5, page 409) and the places of some other towns", "https://archive.org/details/bub_gb_Scs4Fmo886YC", "public domain"),
     "beloch": ("K. J. Beloch, La popolazione d'Italia nei secoli XVI, XVII e XVIII, Bulletin de l'Institut international de statistique 3, 1888, pages 1 to 42", "https://archive.org/details/bulletindelinst01unkngoog", "public domain"),
     "goehlert": ("V. Goehlert, Die Ergebnisse der in Oesterreich im vorigen Jahrhundert ausgeführten Volkszählungen, Sitzungsberichte der Akademie der Wissenschaften, phil.-hist. Classe 14, Vienna 1854, pages 64 to 67", "https://archive.org/details/SitzungsberichteOsterreichischeAkademiePHC14", "public domain"),
     "schuler": ("M. Schuler, Volkszählungen in der Schweiz vor 1850, Bundesamt für Statistik, Neuchâtel 2023, pages 100 to 341", "https://statistik.admin.ch/de/asset/25105964", "free reuse if the source is named (OPEN-BY, on its web page). The imprint of the book says non-commercial use only; asked about this, the office wrote to jaksy9 on 29 December 2026 that data marked OPEN-BY may be used freely"),
 }
 
-NAPLES = """Principato Citra: Salerno
-Principato Ultra: Avellino, Benevento .57
-Basilicata: Potenza, Matera
-Calabria Citra: Cosenza
-Calabria Ultra: Crotone, Catanzaro, Vibo Valentia, Reggio Calabria
-Terra d'Otranto: Lecce, Brindisi, Taranto
-Terra di Bari: Bari, Barletta-Andria-Trani
-Capitanata: Foggia, Benevento .1
-Abruzzo Citra: Chieti, Pescara .4
-Abruzzo Ultra: L'Aquila, Teramo, Pescara .6, Rieti .4
-Abruzzo: Chieti, Pescara, L'Aquila, Teramo, Rieti .4
-Molise: Campobasso, Isernia, Benevento .2
-Terra di Lavoro with Naples and its villages: Caserta, Napoli, Latina .35, Frosinone .4"""   # the parts of the count of 1800, but without the town of Benevento, which was the Pope's: 20,184 people in 1816 (Hassel 1824, page 197), 13 % of the province
+NAPLES = """Principato Citra: Salerno, Avellino .06, Potenza .06, Napoli .03
+Principato Ultra: Avellino .87, Benevento .5, Foggia .04
+Basilicata: Potenza .94, Matera .83, Barletta-Andria-Trani .04, Cosenza .02
+Calabria Citra: Cosenza .98, Crotone .41, Catanzaro .11
+Calabria Ultra: Reggio Calabria, Vibo Valentia, Catanzaro .89, Crotone .59
+Terra d'Otranto: Lecce, Taranto, Brindisi .89, Matera .17
+Terra di Bari: Bari, Barletta-Andria-Trani .96, Brindisi .11
+Capitanata: Foggia .96, Campobasso .36, Benevento .13
+Abruzzo Citra: Chieti, Pescara .3, L'Aquila .2, Isernia .17
+Abruzzo Ultra: Teramo, L'Aquila .8, Pescara .7, Rieti .4
+Abruzzo: Chieti, Teramo, L'Aquila, Pescara, Rieti .4, Isernia .17
+Molise: Campobasso .64, Isernia .6, Benevento .06
+Terra di Lavoro with Naples and its villages: Caserta, Napoli .97, Frosinone .4, Latina .35, Isernia .23, Benevento .18, Avellino .07"""   # worked out by naples_parts.py from the towns that Mazzella lists for 1561. The town of Benevento was the Pope's: 20,184 people in 1816 (Hassel 1824, page 197), 13 % of the province
 
 LAZIO = "Roma, Viterbo, Frosinone .6, Latina .65, Rieti .6"
 PAPAL = f"""Rome and Lazio: {LAZIO}
@@ -69,8 +70,13 @@ Novara: Novara .8
 Tortona and Alessandria: Alessandria .305
 Tortona: Alessandria .11"""   # today's province of Alessandria: Alessandria 70,728, Tortona 39,993, Acqui 91,535 and Casale 94,370 people in 1789, and Novi in the duchy of Genoa 66,479 in 1802 (Hassel 1824, pages 190 and 193; Beloch, pages 36 and 37)
 
-SOUTH = ", ".join(x.split(": ")[1] for x in NAPLES.splitlines() if not x.startswith(("Abruzzo Citra", "Abruzzo Ultra")))
-SOUTH = SOUTH.replace("Benevento .57", "Benevento .87").replace(", Benevento .1", "").replace(", Benevento .2", "")   # one unit, so its three parts are one
+SOUTH = {}   # the whole kingdom as one unit: the parts of each region added up, with Abruzzo once
+for line in NAPLES.splitlines():
+    if not line.startswith(("Abruzzo Citra", "Abruzzo Ultra")):
+        for x in line.split(": ")[1].split(", "):
+            m = re.fullmatch(r"(.*?)(?: (\.\d+))?", x)
+            SOUTH[m[1]] = SOUTH.get(m[1], 0) + float(m[2] or 1)
+SOUTH = ", ".join(r + (f" {x:.2f}".replace(" 0.", " .") if x < .999 else "") for r, x in SOUTH.items())
 STATES = f"""Sicily: Agrigento, Caltanissetta, Catania, Enna, Messina, Palermo, Ragusa, Siracusa, Trapani
 Kingdom of Naples: {SOUTH}
 Papal States: {LAZIO}, Perugia, Terni, Ancona, Macerata, Fermo, Ascoli Piceno, Pesaro e Urbino, Ravenna, Forlì-Cesena, Rimini, Ferrara, Bologna, Rovigo .37
@@ -113,6 +119,7 @@ PLACES = {
 }
 # parts that differ in one year, because something is missing in the count: (count, unit, region): part
 OTHER_PARTS = {
+    **{(f"provinces of Naples {y}", *k): v for y in (1669, 1788) for k, v in {("Terra d'Otranto", "Matera"): 0, ("Basilicata", "Matera"): 1}.items()},   # the town of Matera, in Terra d'Otranto in every earlier list, stands under Basilicata in 1669 (Giustiniani 1802, volume 5, page 409)
     ("Italian states 1715", "State of Milan", "Alessandria"): .11,   # Alessandria was in Piedmont by then, Tortona not yet (Beloch, page 33)
     ("Italian states 1715", "Piedmont", "Alessandria"): .707,   # all but Tortona and Novi
     ("Italian states 1715", "State of Milan", "Vercelli"): 0,
