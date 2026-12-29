@@ -2,7 +2,7 @@
 
 29 December 2026, open map version 2026.12.29.2. **Whoever reads HYDE's people per cell today changes the folder and nothing else, and has our people in Europe, with a low and a high end.**
 
-**The files** (664 MB) are too large for this repository. They lie in the [releases](https://github.com/jaksy9/hidden-census/releases) as soon as jaksy9 publishes them, or you make them yourself in about a minute, see below.
+**The files** (664 MB) are too large for this repository. They will lie in the [releases](https://github.com/jaksy9/hidden-census/releases) as soon as jaksy9 publishes them, or you make them yourself in about a minute, see below.
 
 | File | Content |
 |---|---|
@@ -12,7 +12,7 @@
 | `SHA256SUMS.txt` | to see if a download is complete |
 
 ## Read this before you use them
-- **Europe is ours** (926 regions, 198,244 cells). **Everything else is HYDE 3.5, unchanged,** also China, Japan and Korea, in all three folders.
+- **Europe is ours** (926 regions, 198,244 cells). **Everything else is HYDE 3.5, unchanged,** also China, Japan and Korea, in all three folders. In and near Europe HYDE's are: Turkey except for its north-west, Russia east of 60° E and south of about 45.5° N, Cyprus, the Canary Islands, Madeira, the Isle of Man and Jersey.
 - **Never add up the cells of `lower` or `upper` over several regions.** For France in 1600 that gives 10.9 to 31.9 million, the right range is 15.7 to 21.8 million (`python -m hidden_census area France 1600`).
 - **A single cell is a guess,** only the region rests on counts. The people of a region are spread mostly evenly over the land where HYDE has people in 1800, and more like HYDE where the region is large. There are no towns.
 - Not in the files: `urbc`, `rurc`, `uopp`, farmland, and the years between the centuries.
@@ -25,10 +25,10 @@
 | Do the cells of every region add up to the open map? (allowed: 0.1 %) | yes, in all three folders and nine years. The largest miss is 0.000008 %. Föglö and Kumlinge in Åland are sea in HYDE. Their people are in Lumparland and are checked together with it, with the range of the sum |
 | Did a cell outside of our regions change? | no, not in people and not in people per km² |
 | Is a number below 0, or is low above high? | no |
-| Does a program for HYDE's files read ours? | yes. [build_hyde_baseline.py](../../tools/build_hyde_baseline.py), which sums HYDE for our test, ran from start to end on our folder without a change. From HYDE's folder it gave [its old result](../../baselines/hyde35_regions.csv) again (Italy and the Netherlands were not tried, their tables are missing here). [rasterio](https://rasterio.readthedocs.io), a common library for maps, sees the same grid, the same sea and our numbers |
+| Does a program for HYDE's files read ours? | yes. [build_hyde_baseline.py](../../tools/build_hyde_baseline.py), which sums HYDE for our test, ran unchanged from start to end on a folder with our maps in place of HYDE's. It also needs three files that we do not make and that stayed HYDE's (2020, the general files, the table by province), and it uses our 1000, 1300, 1400, 1600, 1700 and 1800. Its reader opens the other three years as well. From HYDE's folder the script gave [its old result](../../baselines/hyde35_regions.csv) again (Italy and the Netherlands were not tried, their tables are missing here). [rasterio](https://rasterio.readthedocs.io), a common library for maps, sees the same grid, the same sea and our numbers |
 | Does the check find mistakes? | three planted ones, all found: a changed cell in Turkey, a wrong number and a hole in Paris |
 
-**Where our regions and HYDE's land do not fit:** 5,120 cells of HYDE on coasts and between our regions lie in none of them (2.35 million people in 1800). They went to the nearest region, or their people would count twice. 3,550 cells just as near stay HYDE's (1.48 million people), because they belong to land beyond the edge of our map: Russia, Turkey, Kazakhstan, Morocco, and the Isle of Man and the Channel Islands. By country: [edge_by_country.csv](edge_by_country.csv), cell by cell: `edge_cells.csv` in `cells.zip`. In the [plan](../../docs/plan-hyde-format.md) 56 more cells stayed HYDE's, on Greek islands near Turkey and on the Russian side of the border with Kazakhstan. Now a piece of land ends at the borders of HYDE's own countries, and these 7,200 people no longer count twice.
+**Where our regions and HYDE's land do not fit:** 5,120 cells of HYDE on coasts and between our regions lie in none of them (2.35 million people in 1800). They went to the nearest region, or their people would count twice. 3,550 cells just as near stay HYDE's (1.48 million people), because they belong to land beyond the edge of our map: Russia, Turkey, Kazakhstan and Morocco, and the Isle of Man. By country: [edge_by_country.csv](edge_by_country.csv), cell by cell: `edge_cells.csv` in `cells.zip`. In the [plan](../../docs/plan-hyde-format.md) 56 more cells stayed HYDE's, on Greek islands near Turkey and on the Russian side of the border with Kazakhstan. Now a piece of land ends at the borders of HYDE's own countries, and these 7,200 people no longer count twice.
 
 ## Side by side with HYDE
 
@@ -43,10 +43,10 @@
 | People in another region than in HYDE | 13 % | 14 % | 16 % | 15 % | 16 % | 17 % | 15 % | 16 % | 13 % |
 | People in another cell than in HYDE | 19 % | 20 % | 21 % | 20 % | 21 % | 22 % | 21 % | 21 % | 23 % |
 
-- **The totals are close, the places are not.** HYDE lies inside our range of the country in 194 of 216 cases (24 countries, nine years). It lies outside in all four years from 1500 to 1800 in Norway, and in 1500, 1600 and 1800 in Finland. All totals: [totals.csv](totals.csv), shares: [moved.csv](moved.csv).
+- **The totals are close, the places are not.** HYDE lies inside our range of the country in 194 of 216 cases (24 countries, nine years). It lies outside in all four years from 1500 to 1800 in Norway, and in 1500, 1600 and 1800 in Finland. All totals: [totals.csv](totals.csv), shares: [moved.csv](moved.csv). HYDE's totals are a little higher here than in [countries.csv](../../open_map/countries.csv), because the 5,120 cells on the coast are in.
 - This says how different the two maps are, not which one is right. For that we have the [hidden counts](../../open_map/README.md#check-it).
 
-**How far are the cells off in the Low Countries around 1470?** 5,737 areas with 2.35 million people, counted one by one ([map of 1470](../map_1470/README.md)). People in the wrong place, for our files and for HYDE:
+**How far are the cells off in the Low Countries around 1470?** 5,656 areas with 1.91 million people that stand in a list of the time, and 81 towns with 0.45 million whose size is an estimate for 1450 ([map of 1470](../map_1470/README.md)). People in the wrong place, for our files and for HYDE:
 
 | | Ours | HYDE | Even inside every region |
 |---|---:|---:|---:|
@@ -57,7 +57,7 @@
 | only the pattern inside our regions: wrong cell | 30.3 % | 31.4 % | 30.0 % |
 
 - **The first three rows are no test.** The open map takes its totals of the Low Countries around 1470 from the same places.
-- **Inside a region our files are no better than HYDE.** The last two rows give every region the right total and look only at the pattern in it. Both maps and even land are about equally far off, and in blocks of 28 km HYDE is a little closer. So three of ten people are in the wrong cell, in our files as in HYDE's. This is no blind test either: these places already spoke for the rule.
+- **Inside a region our files are hardly better than HYDE.** The last two rows give every region the right total and look only at the pattern in it. Ours is a little closer in the cells, HYDE a little closer in the blocks of 28 km, and simply spreading the people evenly beats both. So three of ten people are in the wrong cell, in our files as in HYDE's. This is no blind test either: these places already spoke for the rule.
 - Both maps for 1470 are .3 of 1400 and .7 of 1500, as in the map of 1470. Table: [low_countries_1470.csv](low_countries_1470.csv).
 
 ## Make them yourself
@@ -70,7 +70,7 @@ python research/hyde_format/compare.py HYDE OUT ATLAS  # the tables and the pict
 `HYDE` holds the nine files `1000AD_pop.zip` to `1800AD_pop.zip` and `general_files.zip` of [HYDE 3.5](https://public.yoda.uu.nl/geo/UU01/F45D44.html), baseline. That page refuses programs, so download them by hand. The script stops if they are of another version. `ATLAS`: the [Historical Atlas of the Low Countries](https://doi.org/10.34894/BTKFHV). [trial.py](trial.py) is the first trial for the plan.
 
 ## Licence
-Our cells: CC BY-SA 4.0. All other cells: HYDE 3.5, Klein Goldewijk and others, CC BY 3.0. More in [DATA_LICENCES.md](../../DATA_LICENCES.md).
+Our cells: CC BY-SA 4.0, name hidden-census and HYDE, because our cells use HYDE's land and people for the pattern inside a region. All other cells: HYDE 3.5, Klein Goldewijk and others, CC BY 3.0. More in [DATA_LICENCES.md](../../DATA_LICENCES.md).
 
 ## Made with
 Code: commit `db2261c0256a6d477f126ce8e08f0d64cc22c4af`. Private data set: `e93c3be865c1b8cbd0b7c180ba0c82549da0a871` (the public files of HYDE 3.5 and of the atlas, saved there).

@@ -173,9 +173,9 @@ and the format of HYDE 3.5: popc_1600AD.asc (people per cell) and popd_1600AD.as
   upper     the high end of the range of every region
 
 Europe is ours: {n} regions, from Iceland to the Urals. EVERYTHING ELSE IS HYDE 3.5 (baseline), UNCHANGED, also China,
-Japan, Korea, Turkey except for its north-west, Russia east of 60 degrees east and south of 45 degrees north, the Canary
-Islands, Madeira, the Azores, the Isle of Man and the Channel Islands. HYDE's numbers are the same in all three folders:
-there they are no range.
+Japan and Korea. In and near Europe these are HYDE's: Turkey except for its north-west, Russia east of 60 degrees east
+and south of about 45.5 degrees north, Cyprus, the Canary Islands, Madeira, the Isle of Man and Jersey. HYDE's numbers
+are the same in all three folders: there they are no range.
 
 
 PLEASE READ BEFORE YOU USE IT
@@ -209,10 +209,12 @@ of HYDE will not find them. general_files.zip with the area of the cells is on H
 
 
 LICENCE
-Our cells: CC BY-SA 4.0. Name "hidden-census, open map, version {version}, https://github.com/jaksy9/hidden-census".
-All other cells: HYDE 3.5, CC BY 3.0 (readme of its files; CC BY 4.0 in the record of its DOI). Name
-"Klein Goldewijk, K., A. Beusen, M. Vander Linden, J. Doelman, 2025. Holocene anthropogenic land-use reconstructions;
-HYDE 3.5, https://doi.org/10.24416/UU01-F45D44".
+Our cells: CC BY-SA 4.0. Name both, hidden-census and HYDE, because the way the people of a region are spread over its
+cells uses HYDE's land and people.
+All other cells: HYDE 3.5, CC BY 3.0 (readme of its files; CC BY 4.0 in the record of its DOI). Name HYDE.
+  hidden-census, open map, version {version}, https://github.com/jaksy9/hidden-census
+  HYDE 3.5: Klein Goldewijk, K., A. Beusen, M. Vander Linden, J. Doelman, 2025. Holocene anthropogenic land-use
+  reconstructions; HYDE 3.5, Earth System Science Data (in prep). Data: https://doi.org/10.24416/UU01-F45D44
 What we changed in HYDE's files: the numbers of the cells with 1 in source.asc. HYDE's makers have not seen or approved it.
 
 
