@@ -31,7 +31,7 @@ d=(G.HYDE-G.closest).values; b=d[I].mean(1); print(f'HYDE minus closest: {d.mean
 def part(name,m): q=Q[m]; g=q.groupby('country')[N].mean(); print(f'{name}: {len(q)} counts, {len(g)} countries',g.mean().round(1).to_dict(),'closer than HYDE in',int((q.our_rule<q.HYDE).sum()),'; than closest in',int((q.our_rule<q.closest).sum()))
 part('hidden before 1500',Q.hidden_count<1500); part('hidden 1500 to 1699',(Q.hidden_count>=1500)&(Q.hidden_count<1700)); part('hidden from 1700',Q.hidden_count>=1700)
 # the regional numbers of these countries were worked out by historians
-est={'Austria','Netherlands','Poland','England'}; part('without estimates by researchers',~(Q.country.isin(est)|((Q.country=='Japan')&(Q.hidden_count<1721))|((Q.country=='Italy')&(Q.hidden_count!=1595))|((Q.country=='Sweden')&(Q.hidden_count<1749))|(Q.country=='Belgium')))
+est={'Austria','Netherlands','Poland','England'}; part('without estimates by researchers',~(Q.country.isin(est)|((Q.country=='Japan')&(Q.hidden_count<1721))|((Q.country=='Italy')&(Q.hidden_count!=1561))|((Q.country=='Sweden')&(Q.hidden_count<1749))|(Q.country=='Belgium')))
 gp=T.groupby(['country','hidden_count'],sort=False).years_to_closest_count.min().values; part('closest count 150 years away or more',gp>=150); part('closest count less than 150 years away',gp<150)
 
 # every hidden region with its share in the count, in our rule, in the closest other count and in HYDE, for the countries whose numbers may be passed on
