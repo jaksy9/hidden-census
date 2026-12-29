@@ -31,7 +31,7 @@ SHAPE = (2160, 4320)
 SEA = -9999
 RIM = 5   # cells. With 3, parts of Orkney and of Åland stay out; with 6 Jersey would come in and with 9 the Isle of Man, which are not on our map
 FOLDERS = {"baseline": "people", "lower": "low", "upper": "high"}
-# CRC-32 of HYDE's maps, version 3.5, baseline: popc and popd of every year. HYDE's own low and high end have files with the same names
+# CRC-32 of HYDE's maps, version 3.5, baseline: popc and popd of every year. So a wrong year or another version is noticed
 HYDE_35 = {1000: (0x259cf0fa, 0x2f6b457e), 1100: (0x72fc9ee9, 0x96c04bcd), 1200: (0x17f7aed3, 0xeae51a1e), 1300: (0xbc8a0dd2, 0x995058fc), 1400: (0xa936078f, 0x177bc90e),
            1500: (0x1767b60e, 0xbd98b3ea), 1600: (0xad3176da, 0x55617815), 1700: (0x9bb1b812, 0x407ec7c7), 1800: (0x0307e8a8, 0x4836a43d)}
 GENERAL = {"maxln_cr": 0xa8bb101c, "iso_cr": 0xbd491cff}
@@ -249,6 +249,8 @@ def main(hyde: Path, out: Path) -> None:
         raise SystemExit("\n".join(bad))
     for f in (*FOLDERS, "release"):
         (out / f).mkdir()
+    names = pd.read_excel(io.BytesIO(member(hyde, "general_files.zip", "HYDE_country_codes.xlsx")), usecols=[0, 1])
+    names = {**dict(zip(names.iloc[:, 0], names.iloc[:, 1].astype(str).str.strip())), 826: "United Kingdom"}
     reg = regions()
     ids, n = list(reg.region_id), len(reg)
     cells, number = np.full(SHAPE, -1), {r: i for i, r in enumerate(ids)}
@@ -267,8 +269,6 @@ def main(hyde: Path, out: Path) -> None:
             print(x, flush=True)
 
     grid = lambda a: HEAD + b"\n".join(b" ".join(b"%d" % v for v in r) for r in a.tolist()) + b"\n"
-    names = pd.read_excel(io.BytesIO(member(hyde, "general_files.zip", "HYDE_country_codes.xlsx")), usecols=[0, 1])
-    names = {**dict(zip(names.iloc[:, 0], names.iloc[:, 1].astype(str).str.strip())), 826: "United Kingdom"}
     key = pd.DataFrame(dict(number=np.arange(1, n + 1), region_id=ids, region=reg.region, country=reg.country, state_today=reg.state_today,
                             cells=np.bincount(g[m], minlength=n), people_in=[ids[k] for k in to]))
     from scipy.ndimage import distance_transform_edt
