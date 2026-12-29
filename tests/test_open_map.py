@@ -86,6 +86,41 @@ def test_older_counts_add_up_and_are_on_the_map():
     assert land[0].to_dict() == pytest.approx(land[1].to_dict()) and land[0].to_dict() == pytest.approx(land[2].to_dict())
 
 
+def test_the_counts_of_france_1700_and_hungary_add_up_and_are_on_the_map():
+    f, h = load("france_1700"), load("hungary_counties")
+    # Hungary: every subtotal and both totals of the printed table
+    t = h.table()
+    for y, transylvania in ((1720, 864737), (1787, 1440986)):
+        n = pd.to_numeric(t[f"people_{y}"])
+        for region, g in t.assign(n=n).groupby("region"):
+            if region != "Összefoglalás":
+                assert g.n[g.role == "unit"].sum() == g.n[g.role == "subtotal"].sum(), (y, region)
+        assert sum(h.units(y).values()) == n[t.unit == "Magyarország"].sum() == {1720: 1717861, 1787: 6467829}[y] and n[t.unit == "Erdély"].sum() == transylvania
+    assert pd.to_numeric(t.people_1787)[t.unit.isin(["Magyarország", "Erdély", "Horvátország", "Határőrvidék"])].sum() == 9265185
+    # France: the hearths of the districts against the printed total of every generality, and the slips of the book
+    d = pd.read_csv(om.DATA / "how_it_was_made" / "france_hearths.csv", dtype=str, keep_default_na=False)
+    d["n"] = pd.to_numeric(d.hearths)
+    slips = {"Alsace": 300, "Bordeaux": -10, "Franche-Comté": -15255, "Montauban": -10, "Aix": -3329}   # Franche-Comté counts Vesoul twice, Aix prints its total twice, Montauban leaves out fractions
+    for g, x in d.groupby("generality"):
+        assert x.n[x.role == "unit"].sum() - x.n[x.role == "total"].sum() == slips.get(g, 0), g
+    p = pd.read_csv(om.DATA / "how_it_was_made" / "france_parishes.csv")
+    assert set(p.region) <= set(om.table("regions").query("country == 'France'").region) | {"Savoie", "Haute-Savoie"}
+    assert set((d.generality + ": " + d.unit)[d.regions == "parishes"].replace("Montpellier: Haut Vivarais", "Montpellier: Viviers")) <= set(p.district)
+    b = f.provinces(correct=True)["Burgundy with Bresse"][0]
+    assert b == 4 * d.n[(d.generality == "Dijon") & (d.role == "total")].item()
+    # what the scripts make is what stands in the tables
+    c, q, key = om.table("counts"), om.table("places"), ["country", "count", "unit"]
+    for counts, places in (f.tables(), h.rows()):
+        m = counts.merge(c, on=key + ["year", "source_id", "counted", "kind"], how="left")
+        assert np.allclose(m.number_x - m.number_y, 0) and len(counts) == (c["count"].isin(set(counts["count"])) & c.country.isin(counts.country)).sum()
+        assert np.allclose(places.merge(q, on=key + ["region_id"], how="left").eval("part_x - part_y"), 0) and len(places) == (q["count"].isin(set(places["count"])) & q.country.isin(places.country)).sum()
+        assert places.groupby(["count", "region_id"]).part.sum().max() < 1.002
+    # a province keeps its people: only seven districts of Alsace lie in Germany today
+    n = f.tables()[0].assign(province=lambda x: x.unit.str.split(", in ").str[0]).groupby("province").number.sum()
+    for u, (people, _, _) in f.provinces().items():
+        assert n[u] == pytest.approx(people, abs=1) or (u == "Alsace" and .97 * people < n[u] < people)
+
+
 def test_the_parts_of_naples_come_from_the_list_of_towns():
     """Which part of a region of today lay in which old province of Naples is worked out from the towns of 1561, for the counts of 1505 to 1788 and for that of 1793."""
     m, n, o = load("older_counts"), load("naples_parts"), load("data_open")
