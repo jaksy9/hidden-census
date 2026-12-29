@@ -43,7 +43,7 @@
 | People in another region than in HYDE | 13 % | 14 % | 16 % | 15 % | 16 % | 17 % | 15 % | 16 % | 13 % |
 | People in another cell than in HYDE | 19 % | 20 % | 21 % | 20 % | 21 % | 22 % | 21 % | 21 % | 23 % |
 
-- **The totals are close, the places are not.** HYDE lies inside our range of the country in 194 of 216 cases (24 countries, nine years). It lies outside in all four years from 1500 to 1800 in Norway, and in 1500, 1600 and 1800 in Finland. All totals: [totals.csv](totals.csv), shares: [moved.csv](moved.csv). HYDE's totals are added up from HYDE's own cells here. In [countries.csv](../../open_map/countries.csv) most are a little lower, because the 5,120 cells on the coast are not in. Russia, Ukraine, Belarus and the Baltic are 3.4 to 3.5 % lower here in 1100, 1200 and 1500, because the open map's column for HYDE is wrong in 48 regions of Russia in these years ([Ideas](../../ROADMAP.md#ideas)).
+- **The totals are close, the places are not.** HYDE lies inside our range of the country in 194 of 216 cases (24 countries, nine years). It lies outside in all four years from 1500 to 1800 in Norway, and in 1500, 1600 and 1800 in Finland. All totals: [totals.csv](totals.csv), shares: [moved.csv](moved.csv). HYDE's totals are added up from HYDE's own cells here. In [countries.csv](../../open_map/countries.csv) most are lower, because the 5,120 cells on the coast are not in: Malta by 18 to 19 %, Iceland, Norway, Denmark and Scotland by 5 to 12 %, the others by at most 4 %. Russia, Ukraine, Belarus and the Baltic are the exception in 1100, 1200 and 1500. There the open map's column for HYDE is 3.6 % too high, because it is wrong in Russia in these years ([Ideas](../../ROADMAP.md#ideas)).
 - This says how different the two maps are, not which one is right. For that we have the [hidden counts](../../open_map/README.md#check-it).
 
 **How far are the cells off in the Low Countries around 1470?** 5,656 areas with 1.91 million people that stand in a list of the time, and 81 towns with 0.45 million whose size is an estimate for 1450 ([map of 1470](../map_1470/README.md)). People in the wrong place, for our files and for HYDE:
@@ -73,4 +73,4 @@ python research/hyde_format/compare.py HYDE OUT ATLAS  # the tables and the pict
 Our cells: CC BY-SA 4.0, name hidden-census and HYDE, because our cells use HYDE's land and people for the pattern inside a region. All other cells: HYDE 3.5, Klein Goldewijk and others, CC BY 3.0. More in [DATA_LICENCES.md](../../DATA_LICENCES.md).
 
 ## Made with
-Code: commit `b6b53a5dceee588ba55fe9f65bcf68fd7bd775e1`. Private data set: `e93c3be865c1b8cbd0b7c180ba0c82549da0a871` (the public files of HYDE 3.5 and of the atlas, saved there).
+Code: commit `11dd44f33601d5dddc24d9aee5e4034e89c28673`. Private data set: `e93c3be865c1b8cbd0b7c180ba0c82549da0a871` (the public files of HYDE 3.5 and of the atlas, saved there).
