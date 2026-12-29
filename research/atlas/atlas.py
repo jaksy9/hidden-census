@@ -4,7 +4,7 @@ from scipy.stats import t as st
 from scipy.spatial import cKDTree
 import method as M
 from method import *
-from where import REPO
+from where import REPO, CHINA
 C=pd.read_pickle(B+'cells3.pkl'); T=pd.read_csv(B+'totals.csv'); CEN=[1000,1100,1200,1300,1400,1500,1600,1700,1800]; RF=pickle.load(open(B+'range_fit.pkl','rb')); q80=st.ppf(.9,5)
 # slivers of coast and border that no prefecture of 1820 covers go to the nearest one; the lands beyond the provinces get two groups with the totals of McEvedy and Jones, because HYDE puts 22 million into Manchuria by 1800
 b=C.group=='China beyond the provinces'; out={'Liaoning','Jilin','Heilongjiang','Inner Mongol'}; west={'Xinjiang','Xizang','Qinghai'}; C.loc[b&C.prov.isin(out),'group']='Manchuria and Inner Mongolia'; C.loc[b&C.prov.isin(west),'group']='Xinjiang, Tibet and Qinghai'; s=C.group=='China beyond the provinces'; k=C.group=='China'; tr=cKDTree(C.loc[k,['lat','lon']].values); C.loc[s,'base']=C.base[k].values[tr.query(C.loc[s,['lat','lon']].values)[1]]; C.loc[s,'group']='China'
@@ -44,22 +44,24 @@ addpart('Romania','Romania',1720,{'Banat':(h_['Banat']*f_*.65,[('ROU:Timis',1.),
 # Balkans, Russia and others: the places of the old units must lie inside the group
 M.CO,M.PA=CO,PA; pickle.dump((CO,PA),open(B+'final_counts.pkl','wb')); NAME={'Scotland':'Scotland','Poland':'Poland','Germany':'Germany','Norway':'Norway','Denmark':'Denmark','Switzerland':'Switzerland','France':'France','Spain':'Spain','Portugal':'Portugal','Austria':'Austria','Netherlands':'Netherlands','England and Wales':'England','Korea':'Korea','Japan':'Japan','China':'China','Italy':'Italy','Sweden':'Sweden','Ireland':'Ireland','Balkans':'Balkans','Russia, Ukraine, Belarus, Baltic':'Russia','Czech lands and Slovakia':'Czechoslovakia','Hungary':'Hungary','Finland':'Finland','Romania':'Romania','Belgium and Luxembourg':'Belgium'}
 x_=T.groupby('group').year.nunique(); print('incomplete',x_[x_<9].to_dict(),T.columns.tolist()); print('groups without a total:',sorted(set(C.group)-set(T.group)),'sizes',C[~C.group.isin(T.group)].iso.value_counts().to_dict(),C[~C.group.isin(T.group)].prov.value_counts().head(5).to_dict()); C=C[C.group.isin(T.group)]
+# China in 1393: a prefecture without a count of its own there does not count as covered, and where no book settles its number the range gets wider (research/china/china_doubt.csv)
+m93=pd.read_csv(CHINA+'china_map_1393.csv'); m93.index='CNP:'+m93.id.astype(str); doubt=m93.doubt; guess=m93.source=='estimated'
 a,tau=2.,400.; k_=lambda d:a+np.exp(-np.abs(d)/tau); res=[]
 for g_ in sorted(C.group.unique()):
     bs=sorted(C[C.group==g_].base.unique()); K=Country(NAME.get(g_,'-'),bs); l=K.bs.l.fillna(0).values; l=l/max(l.sum(),1e-9); ys=sorted(K.P) if K.anch else []
     def pr(t): h=hs(t).reindex(bs).fillna(0).values; return np.log(.8*h/max(h.sum(),1e-9)+.2*l+1e-9) if h.sum()>0 else np.log(l+1e-9)
     lp=np.array([np.log(np.maximum(K.P[t],1e-9)) for t in ys]).reshape(len(ys),len(bs)); mk=np.array([pr(t) for t in ys]).reshape(len(ys),len(bs)); t=np.array(ys,float); p=RF['china' if g_=='China' else 'other']; wd=1 if g_=='China' else RF['widen']
     known=lambda A_:np.array([u!='rest' and v<.6*A_[3].sum() for u,v in zip(A_[2],A_[3])])[:,None]   # the rest of a country, or a unit with most of its people, says nothing about one region
-    cov=[np.clip((A_[4]*known(A_)).sum(0),0,1) for A_ in K.anch] if K.anch else []; ay=[A_[0] for A_ in K.anch] if K.anch else []; solo=[ (A_[4]*(A_[4]@np.ones(len(bs)))[:,None]).max(0) for A_ in K.anch] if K.anch else []
+    cov=[np.clip((A_[4]*known(A_)).sum(0),0,1) for A_ in K.anch] if K.anch else []; ay=[A_[0] for A_ in K.anch] if K.anch else []; cov=[np.where(guess.reindex(bs,fill_value=False),0,v_) if g_=='China' and y_==1393 else v_ for v_,y_ in zip(cov,ay)]; solo=[ (A_[4]*(A_[4]@np.ones(len(bs)))[:,None]).max(0) for A_ in K.anch] if K.anch else []
     for y in CEN:
         r_=T[(T.group==g_)&(T.year==y)].iloc[0]; m=pr(y)
         if ys: KK=k_(t[:,None]-t[None])+1e-9*np.eye(len(t)); w=np.linalg.solve(KK,k_(t-y)); m=m+w@(lp-mk)
-        q=np.exp(m); q/=q.sum(); V=np.empty(len(bs))
+        q=np.exp(m); q/=q.sum(); V=np.empty(len(bs)); dd=abs(w[ys.index(1393)])*doubt.reindex(bs).fillna(0).values if g_=='China' else 0
         for j in range(len(bs)):   # what is known about this very region: the counts that cover it
             c=[i for i in range(len(ay)) if cov[i][j]>.5]
             if c: tj=np.array(sorted({ay[i] for i in c}),float); Kj=k_(tj[:,None]-tj[None])+1e-9*np.eye(len(tj)); g=a+1-k_(tj-y)@np.linalg.solve(Kj,k_(tj-y)); near=min(c,key=lambda i:abs(ay[i]-y)); V[j]=np.exp(p[0])*g+np.exp(p[1])*(.5+.5*min(1,g))+(.06 if solo[near][j]>2.5 else .03 if solo[near][j]>1.5 else 0)
             else: V[j]=np.exp(p[0])*(a+1)+np.exp(p[1])
-        s=wd*np.exp(np.clip(p[2]*np.log(np.clip(q,1e-4,1)/.02),-1.2,1.2))*np.sqrt(V)*(1-q); sT=np.log(r_.high/r_.low)/2; e=np.sqrt((q80*s)**2+sT**2); h=hb(y).reindex(bs).fillna(0).values; counted=max([1e9]+[] if not ay else [0]) 
+        s=wd*np.exp(np.clip(p[2]*np.log(np.clip(q,1e-4,1)/.02),-1.2,1.2))*np.sqrt(V)*(1-q); sT=np.log(r_.high/r_.low)/2; e=np.sqrt((q80*s)**2+sT**2+dd**2); h=hb(y).reindex(bs).fillna(0).values; counted=max([1e9]+[] if not ay else [0]) 
         for j,b_ in enumerate(bs):
             c=[ay[i] for i in range(len(ay)) if cov[i][j]>.5]; dist=min([abs(x-y) for x in c],default=9999); ins=bool(c) and min(c)-25<=y<=max(c)+25; ev='count within 60 years' if dist<=60 else 'between counts' if ins else 'before the first count' if c else 'no old count'
             res.append((g_,b_,y,r_.people*q[j],r_.people*q[j]/np.exp(e[j]),r_.people*q[j]*np.exp(e[j]),h[j],ev,l[j]))

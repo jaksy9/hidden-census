@@ -309,7 +309,7 @@ year,book,region,unit,households,people,counted,status,note,place
 1102,宋史 地理志,京東西路,徐州,64430.0,,"registered households (the persons in the book are mostly men only: 152,237)",as printed,,chapter 85
 1102,宋史 地理志,京東西路,興仁府,35980.0,,"registered households (the persons in the book are mostly men only: 66,931)",as printed,,chapter 85
 1102,宋史 地理志,京東西路,東平府,130305.0,,"registered households (the persons in the book are mostly men only: 396,063)",as printed,,chapter 85
-1102,宋史 地理志,京東西路,濟州,50718.0,,"registered households (the persons in the book are mostly men only: 159,137)",as printed,,chapter 85
+1102,宋史 地理志,京東西路,濟州,50718.0,,"registered households (the persons in the book are mostly men only: 159,137)",as printed,the book gives no year,chapter 85
 1102,宋史 地理志,京東西路,單州,61409.0,,"registered households (the persons in the book are mostly men only: 116,969)",as printed,,chapter 85
 1102,宋史 地理志,京東西路,濮州,31747.0,,"registered households (the persons in the book are mostly men only: 52,681)",as printed,,chapter 85
 1102,宋史 地理志,京西南路,襄陽府,87307.0,,"registered households (the persons in the book are mostly men only: 192,605)",as printed,,chapter 85
@@ -506,14 +506,14 @@ year,book,region,unit,households,people,counted,status,note,place
 1102,宋史 地理志,福建路,漳州,100469.0,,registered households (the persons in the book are mostly men only: none),as printed,,chapter 89
 1102,宋史 地理志,福建路,汀州,81454.0,,registered households (the persons in the book are mostly men only: none),as printed,,chapter 89
 1102,宋史 地理志,福建路,邵武軍,87594.0,,registered households (the persons in the book are mostly men only: none),as printed,,chapter 89
-1102,宋史 地理志,福建路,興化軍,63157.0,,registered households (the persons in the book are mostly men only: none),as printed,,chapter 89
+1102,宋史 地理志,福建路,興化軍,63157.0,,registered households (the persons in the book are mostly men only: none),as printed,the book gives no year,chapter 89
 1175,宋史 地理志,成都府路,成都府路 (printed total),2580000.0,,"registered households (the persons in the book are mostly men only: 7,420,000)",printed total,,chapter 89
 1102,宋史 地理志,成都府路,成都府,182090.0,,"registered households (the persons in the book are mostly men only: 589,930)",as printed,,chapter 89
 1102,宋史 地理志,成都府路,眉州,72809.0,,"registered households (the persons in the book are mostly men only: 192,384)",as printed,,chapter 89
 1102,宋史 地理志,成都府路,崇慶府,67835.0,,"registered households (the persons in the book are mostly men only: 273,050)",as printed,,chapter 89
 1102,宋史 地理志,成都府路,彭州,57524.0,,registered households (the persons in the book are mostly men only: none),as printed,,chapter 89
 1102,宋史 地理志,成都府路,綿州,122915.0,,"registered households (the persons in the book are mostly men only: 230,409)",as printed,,chapter 89
-1102,宋史 地理志,成都府路,漢州,120900.0,,"registered households (the persons in the book are mostly men only: 527,252)",as printed,,chapter 89
+1102,宋史 地理志,成都府路,漢州,120900.0,,"registered households (the persons in the book are mostly men only: 527,252)",as printed,the book gives no year,chapter 89
 1102,宋史 地理志,成都府路,嘉定府,71652.0,,"registered households (the persons in the book are mostly men only: 210,472)",as printed,,chapter 89
 1102,宋史 地理志,成都府路,邛州,79279.0,,"registered households (the persons in the book are mostly men only: 193,032)",as printed,,chapter 89
 1102,宋史 地理志,成都府路,簡州,41888.0,,"registered households (the persons in the book are mostly men only: 95,619)",as printed,,chapter 89
@@ -571,7 +571,7 @@ year,book,region,unit,households,people,counted,status,note,place
 1080,宋史 地理志,廣南東路,梅州,12370.0,,registered households (the persons in the book are mostly men only: none),as printed,,chapter 90
 1080,宋史 地理志,廣南東路,南雄州,20339.0,,registered households (the persons in the book are mostly men only: none),as printed,,chapter 90
 1080,宋史 地理志,廣南東路,英德府,3019.0,,registered households (the persons in the book are mostly men only: none),as printed,,chapter 90
-1102,宋史 地理志,廣南東路,賀州,40205.0,,registered households (the persons in the book are mostly men only: none),as printed,,chapter 90
+1080,宋史 地理志,廣南東路,賀州,40205.0,,registered households (the persons in the book are mostly men only: none),as printed,the book gives no year; the same number stands in 元豐九域志,chapter 90
 1080,宋史 地理志,廣南東路,封州,2779.0,,registered households (the persons in the book are mostly men only: none),as printed,,chapter 90
 1080,宋史 地理志,廣南東路,肇慶府,25103.0,,registered households (the persons in the book are mostly men only: none),as printed,,chapter 90
 1080,宋史 地理志,廣南東路,新州,13641.0,,registered households (the persons in the book are mostly men only: none),as printed,,chapter 90

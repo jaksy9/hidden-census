@@ -76,7 +76,7 @@ All scores: [results/README.md](results/README.md).
 
 **Maps of China around 1102, 1393 and 1820.** Every prefecture has a number and a range: [tables and method](research/china/README.md#maps-around-1102-1393-and-1820). 95, 72 and 353 million people. HYDE puts 30, 40 and 22 % of them in the wrong prefecture, and it misses the collapse of Sichuan between 1102 and 1393.
 
-**Can we bridge years without a count?** Roughly. We hid the counts of 1207, 1290 and 1393 and estimated them from the years around them: 16 to 32 % of the households land in the wrong place, against 36 to 46 % for HYDE. The household groups of 1,362 Ming counties do better (10 %), so they carry our map of China [around 1393](research/china/README.md#the-county-values-of-1461-are-the-better-way).
+**Can we bridge years without a count?** Roughly. We hid the counts of 1207, 1290 and 1393 and estimated them from the years around them: 16 to 32 % of the households land in the wrong place, against 36 to 46 % for HYDE. The household groups of 1,367 Ming counties do better (9 to 10 %), so they carry our map of China [around 1393](research/china/README.md#the-county-values-of-1461-are-the-better-way).
 
 ![Our map, HYDE, and how sure ours is](research/map_1470/map_1470.png)
 

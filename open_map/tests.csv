@@ -23,13 +23,13 @@ Japan,1600,725 800 900 1150,69,121,12.8,12.0,12.0,22.1,20.4,yes: python -m hidde
 Japan,1600,,69,121,12.4,12.3,12.0,22.1,20.4,yes: python -m hidden_census hide
 "Russia, Ukraine, Belarus, Baltic",1678,1719,8,104,14.0,13.4,13.4,23.8,23.3,yes: python -m hidden_census hide
 "Russia, Ukraine, Belarus, Baltic",1719,1678,11,63,9.6,9.7,9.7,28.9,22.9,yes: python -m hidden_census hide
-China,1102,,284,105,25.2,28.0,28.0,28.6,29.3,no: the borders of the old units may not be passed on
-China,1207,1290,106,105,25.9,25.8,28.6,34.1,35.5,no: the borders of the old units may not be passed on
-China,1223,1207 1290,14,121,21.7,21.5,16.2,37.6,37.3,no: the borders of the old units may not be passed on
-China,1290,1207,110,103,22.6,22.7,26.4,46.1,45.7,no: the borders of the old units may not be passed on
-China,1393,,255,103,27.8,28.0,30.7,41.1,40.4,no: the borders of the old units may not be passed on
+China,1102,,284,105,25.3,28.3,28.3,28.6,29.3,no: the borders of the old units may not be passed on
+China,1207,1290,106,105,26.3,26.2,28.7,34.1,35.5,no: the borders of the old units may not be passed on
+China,1223,1207 1290,14,121,21.8,21.6,16.1,37.6,37.3,no: the borders of the old units may not be passed on
+China,1290,1207,110,103,22.5,22.7,26.3,46.1,45.7,no: the borders of the old units may not be passed on
+China,1393,,255,103,27.9,28.1,30.7,40.6,39.9,no: the borders of the old units may not be passed on
 China,1102,1207 1290 1393,284,718,22.7,22.0,22.0,28.6,29.3,no: the borders of the old units may not be passed on
-China,1393,1102 1207 1290,255,427,31.5,29.4,29.4,41.1,40.4,no: the borders of the old units may not be passed on
+China,1393,1102 1207 1290,255,427,31.1,28.9,28.9,40.6,39.9,no: the borders of the old units may not be passed on
 Italy,1800,,79,12,13.1,13.1,13.1,14.8,17.3,yes: python -m hidden_census hide
 Sweden,1751,,17,21,2.5,1.8,1.8,15.7,10.8,yes: python -m hidden_census hide
 Sweden,1751,1772,17,49,4.0,3.8,3.8,15.7,10.8,yes: python -m hidden_census hide

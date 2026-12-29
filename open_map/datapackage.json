@@ -313,6 +313,16 @@
       "name": "regions_in_unit",
       "type": "number",
       "description": "how many regions share one old unit"
+     },
+     {
+      "name": "count_year",
+      "type": "integer",
+      "description": "true year of the number behind this region: 45 numbers in the count of 1102 are of about 1080, one in the count of 1290 is of about 1330"
+     },
+     {
+      "name": "doubt",
+      "type": "number",
+      "description": "how much wider the range gets because no old book settles the number (logarithm of the factor; 0 = settled, or outside the map of 1393 if covered is 0 too)"
      }
     ]
    }

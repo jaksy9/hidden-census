@@ -23,7 +23,9 @@ def faults(new, old, keys, numbers, what, whole=False):
                 continue
             d = (m[c]-m[c+'_old']).abs(); one = (d == 1) & whole; p = (100*d/m[c+'_old'].abs().clip(lower=1e-9)).mask(one, 0).max()
             print(f'  {c}: largest difference {p:.2g} %' + (f', and {int(one.sum())} numbers with one person more or less (rounding, the largest is {int(m[c+"_old"][one].max())})' if one.any() else ''))
-            if not p < LIMIT: wrong.append(f'{c}: {p:.2g} % different, the limit is {LIMIT:g} %')
+            if not p < LIMIT:
+                where = sorted(m.country[(100*d/m[c+'_old'].abs().clip(lower=1e-9)).mask(one, 0) >= LIMIT].unique()) if 'country' in m else []
+                wrong.append(f'{c}: {p:.2g} % different, the limit is {LIMIT:g} %'+(f'. It differs in {", ".join(where)}' if where else ''))
     return [f'{what}: {w}' for w in wrong]
 
 if __name__ == '__main__':

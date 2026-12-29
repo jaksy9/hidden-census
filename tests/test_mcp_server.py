@@ -70,3 +70,16 @@ def test_sources_and_record():
     assert "1351," in t and "put in from books" in t and "put in from books" not in ask("people_over_time", places=["Tuscany"])[1]
     assert "Black Death" in ask("great_disasters", place="Tuscany")[1] and "no great disaster" in ask("great_disasters", place="Japan")[1]
     assert "% of the people live in another region" in ask("compare_with_hyde", country="Sichuan", year=1400)[1]
+
+
+def test_the_tools_say_which_prefectures_of_china_are_uncertain():
+    _, text, _ = ask("people", places=["CHN:146"], year=1400)
+    assert "No old book settles the number of this prefecture in 1393" in text
+    assert "No old book settles" in ask("people_over_time", places=["CHN:146"])[1] and "No old book settles" not in ask("people_over_time", places=["CHN:104"])[1]
+    assert "Luoding Zhou" in ask("list_regions", country="Guangdong", century=1400)[1].split("No old book settles")[1]
+    s = om.table("china_shares")
+    names = [f"{n} ({i})" for i, n in om.table("regions").set_index("region_id").region[s[(s.year == 1393) & (s.doubt > 0)].region_id].items()]
+    told = ask("list_regions", country="China", century=1400)[1].split("No old book settles")[1]
+    assert len(names) == 73 and all(n in told for n in names) and "Shuntian" not in told
+    assert "1393 uncertain: no old book" in ask("compare_with_hyde", country="Guangdong", year=1400)[1] and "uncertain" not in ask("compare_with_hyde", country="Guangdong", year=1100)[1]
+    assert "uncertain" in ask("old_counts", place="CHN:146")[1]

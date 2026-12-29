@@ -8,13 +8,13 @@
   "Denmark": 100,
   "England and Wales": 84,
   "Finland": 81,
-  "France": 89,
-  "Hungary": 59,
+  "France": 87,
+  "Hungary": 53,
   "Ireland": 94,
   "Italy": 89,
   "Japan": 88,
   "Korea": 73,
-  "Netherlands": 77,
+  "Netherlands": 73,
   "Norway": 83,
   "Poland": 65,
   "Portugal": 75,
@@ -31,9 +31,9 @@
   "widen": 1.0
  },
  "China": {
-  "time": 7.283678102035985e-16,
-  "count": 0.21419864516908474,
-  "size": -0.20764464725454324,
+  "time": 9.027347438289781e-16,
+  "count": 0.22201369872836588,
+  "size": -0.1946929017443589,
   "widen": 1.0
  }
 }

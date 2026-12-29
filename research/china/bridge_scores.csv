@@ -19,13 +19,13 @@ test,units,method,wrong_place_percent,low,high,off_by_more_than_2_percent,factor
 "1393, southern capital region",15,only 1820,29.2,19.9,34.7,40,2.46
 "1393, southern capital region",15,HYDE,38.6,23.5,45.5,40,2.84
 "1393, southern capital region",15,spread evenly,46.5,32.0,54.6,73,3.58
-"1393, southern capital region",15,county values of 1461,9.7,6.0,14.1,13,1.52
+"1393, southern capital region",15,county values of 1461,9.2,5.5,13.4,7,1.43
 "1393, 13 provinces",13,only 1820,24.4,15.5,32.6,38,2.31
 "1393, 13 provinces",13,HYDE,36.3,21.4,46.4,54,4.03
 "1393, 13 provinces",13,spread evenly,45.5,30.3,55.6,46,5.16
-"1393, 13 provinces",13,county values of 1461,9.8,5.8,12.9,0,1.37
-"1393, south, against the county values",109,bridge,25.7,21.4,29.8,43,2.77
-"1393, south, against the county values",109,"first count, nothing changes",28.2,23.0,33.0,46,3.36
-"1393, south, against the county values",109,only 1820,34.4,29.7,38.8,54,3.79
-"1393, south, against the county values",109,HYDE,46.2,40.9,50.6,69,5.81
-"1393, south, against the county values",109,spread evenly,50.3,44.1,55.6,70,5.98
+"1393, 13 provinces",13,county values of 1461,10.2,6.2,13.4,0,1.44
+"1393, south, against the county values",109,bridge,26.1,21.9,30.0,43,2.65
+"1393, south, against the county values",109,"first count, nothing changes",28.4,23.1,32.9,47,3.32
+"1393, south, against the county values",109,only 1820,35.3,30.8,39.4,56,3.71
+"1393, south, against the county values",109,HYDE,47.2,42.1,51.2,67,5.61
+"1393, south, against the county values",109,spread evenly,50.2,44.1,55.6,70,5.74
