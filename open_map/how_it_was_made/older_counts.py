@@ -22,7 +22,7 @@ SOURCES = {
     "mazzella": ("S. Mazzella, Descrittione del Regno di Napoli, 1601, page 324; he gives no year, 1561 is from Beloch 1888, pages 9, 12 and 13", "https://archive.org/details/bub_gb_GeNosdvCoM0C", "public domain"),
     "beloch": ("K. J. Beloch, La popolazione d'Italia nei secoli XVI, XVII e XVIII, Bulletin de l'Institut international de statistique 3, 1888, pages 1 to 42", "https://archive.org/details/bulletindelinst01unkngoog", "public domain"),
     "goehlert": ("V. Goehlert, Die Ergebnisse der in Oesterreich im vorigen Jahrhundert ausgeführten Volkszählungen, Sitzungsberichte der Akademie der Wissenschaften, phil.-hist. Classe 14, Vienna 1854, pages 64 to 67", "https://archive.org/details/SitzungsberichteOsterreichischeAkademiePHC14", "public domain"),
-    "schuler": ("M. Schuler, Volkszählungen in der Schweiz vor 1850, Bundesamt für Statistik, Neuchâtel 2023, pages 100 to 341", "https://statistik.admin.ch/de/asset/25105964", "OPEN-BY on its web page: free use, the source must be named. The imprint of the book says non-commercial use only; asked about this, the office wrote to jaksy9 on 29 December 2026 that data marked OPEN-BY may be used freely"),
+    "schuler": ("M. Schuler, Volkszählungen in der Schweiz vor 1850, Bundesamt für Statistik, Neuchâtel 2023, pages 100 to 341", "https://statistik.admin.ch/de/asset/25105964", "free reuse if the source is named (OPEN-BY, on its web page). The imprint of the book says non-commercial use only; asked about this, the office wrote to jaksy9 on 29 December 2026 that data marked OPEN-BY may be used freely"),
 }
 
 NAPLES = """Principato Citra: Salerno

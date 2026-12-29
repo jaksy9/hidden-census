@@ -92,3 +92,10 @@ Italy,1773,,4,4,1.5,1.5,1.5,18.2,19.7,yes: python -m hidden_census hide
 Italy,1773,1715 1725 1736 1745 1763 1766 1769 1788 1800,4,72,19.0,18.4,18.4,18.2,19.7,yes: python -m hidden_census hide
 Italy,1788,,11,12,2.7,2.7,2.7,10.5,14.1,yes: python -m hidden_census hide
 Italy,1788,1736 1745 1763 1766 1769 1773 1800,11,63,8.6,9.0,9.0,10.5,14.1,yes: python -m hidden_census hide
+Switzerland,1678,,3,71,3.7,4.2,4.2,8.8,8.2,yes: python -m hidden_census hide
+Switzerland,1749,,9,19,1.5,1.6,1.1,11.8,11.2,yes: python -m hidden_census hide
+Switzerland,1749,1768 1798,9,71,5.3,5.3,5.8,11.8,11.2,yes: python -m hidden_census hide
+Switzerland,1768,,16,19,2.5,2.7,3.0,8.8,8.8,yes: python -m hidden_census hide
+Switzerland,1768,1749 1798 1822,16,90,6.8,6.7,6.7,8.8,8.8,yes: python -m hidden_census hide
+Switzerland,1798,,26,24,2.6,2.6,3.7,9.8,7.1,yes: python -m hidden_census hide
+Switzerland,1798,1749 1768 1822,26,120,8.8,8.8,8.8,9.8,7.1,yes: python -m hidden_census hide
