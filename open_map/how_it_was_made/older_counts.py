@@ -22,7 +22,7 @@ SOURCES = {
     "mazzella": ("S. Mazzella, Descrittione del Regno di Napoli, 1601, page 324; he gives no year, 1561 is from Beloch 1888, pages 9, 12 and 13", "https://archive.org/details/bub_gb_GeNosdvCoM0C", "public domain"),
     "beloch": ("K. J. Beloch, La popolazione d'Italia nei secoli XVI, XVII e XVIII, Bulletin de l'Institut international de statistique 3, 1888, pages 1 to 42", "https://archive.org/details/bulletindelinst01unkngoog", "public domain"),
     "goehlert": ("V. Goehlert, Die Ergebnisse der in Oesterreich im vorigen Jahrhundert ausgeführten Volkszählungen, Sitzungsberichte der Akademie der Wissenschaften, phil.-hist. Classe 14, Vienna 1854, pages 64 to 67", "https://archive.org/details/SitzungsberichteOsterreichischeAkademiePHC14", "public domain"),
-    "schuler": ("M. Schuler, Volkszählungen in der Schweiz vor 1850, Bundesamt für Statistik, Neuchâtel 2023, pages 100 to 341", "https://statistik.admin.ch/de/asset/25105964", "OPEN-BY: free use, the source must be named (web page of the book; confirmed by the office on 29 December 2026)"),
+    "schuler": ("M. Schuler, Volkszählungen in der Schweiz vor 1850, Bundesamt für Statistik, Neuchâtel 2023, pages 100 to 341", "https://statistik.admin.ch/de/asset/25105964", "OPEN-BY on its web page: free use, the source must be named. The imprint of the book says non-commercial use only; asked about this, the office wrote to jaksy9 on 29 December 2026 that data marked OPEN-BY may be used freely"),
 }
 
 NAPLES = """Principato Citra: Salerno
@@ -92,9 +92,10 @@ Oberösterreich: Oberösterreich
 Steiermark: Steiermark
 Kärnten: Kärnten"""
 
-# Every unit is a canton of today, in the borders of today. Bern is one unit: the old canton, the Bernese Jura and Biel, which stand in two tables of the book
-# The cantons did not count in the same year. Four years stand for the counts around them: 1749, 1768 and 1798 are the years of large counts, and from 1678 the five counts of 1667 to 1692 are at most 14 years away
-# Chosen before any test: from each canton the count closest to that year and at most 15 years from it, of the whole canton, with at most a fifth of the people estimated by the author, and three cantons at least
+# Every unit is a canton in the borders that the book calls those of today (since 1996). Bern is one unit: the old canton, the Bernese Jura and Biel, which stand in two tables of the book
+# The cantons did not count in the same year. Four years stand for the counts around them: 1749, 1768 and 1798 are the years of large counts, and from 1678 the counts of 1667 to 1692 are at most 14 years away
+# The rule, set before any test: from each canton the count closest to that year and at most 15 years from it, each count for one year only, of the whole canton, with at most a fifth of the people estimated, and three cantons at least
+# After the first test four counts were taken off, because the pages around the tables show that they break this rule: Fribourg 1669, Ticino 1683, Basel-Stadt 1743 and Glarus 1777
 CANTONS = "\n".join(f"{x}: {x}" for x in ("Zürich", "Bern", "Luzern", "Uri", "Schwyz", "Obwalden", "Nidwalden", "Glarus", "Zug", "Fribourg", "Solothurn", "Basel-Stadt", "Basel-Landschaft", "Schaffhausen", "Appenzell Ausserrhoden",
                                            "Appenzell Innerrhoden", "St. Gallen", "Graubünden", "Aargau", "Thurgau", "Ticino", "Vaud", "Valais", "Neuchâtel", "Genève", "Jura"))
 
@@ -124,6 +125,7 @@ OTHER_PARTS = {
     ("State of Milan 1725", "Pavia", "Pavia"): .18,   # without the city, and only the land north of the Po, as in 1763
     ("State of Milan 1725", "Cremona", "Cremona"): .67,
     **{(f"State of Milan {y}", "Pavia", "Pavia"): .27 for y in (1763, 1773)},   # only the part that stayed Milanese in 1748, after the numbers of 1800 (Beloch) and 1817 (Hassel)
+    **{(f"Swiss cantons {y}", "Zürich", "Zürich"): .99 for y in (1678, 1768)},   # no Dietikon and Rheinau: 1,317 of 182,290 people in 1799 (Schuler, pages 100 to 104)
     ("Swiss cantons 1768", "Bern", "Bern"): .97,   # no Schwarzenburg: 6,800 people beside 191,576 (Schuler, page 125)
 }
 # only a part of the old unit lies in today's country: unit: (factor, how it is written)
