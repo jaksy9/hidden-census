@@ -30,7 +30,7 @@ SOURCES = {
 PER_HEARTH = 4   # what Vauban himself takes for Tours, Riom, Caen and Rouen (Levasseur, notes 12, 14, 17 and 18)
 # Vauban's number is changed only where two things speak against it by more than a quarter: the hearths of Doisy x 4, and the report he used, or what Des Cilleuls says about it.
 # False takes the three corrections back: then run this script, rebuild --save and france_hungary_tests.py again
-CORRECT = False
+CORRECT = True
 ADDED = {"Berry": (201232, "people, as in the report; not in Vauban", "levasseur")}
 CORRECTED = {
     "Soissons": (322500, "people, as in the report that Vauban used", "levasseur"),
