@@ -24,7 +24,7 @@ except ImportError as e:   # the map itself needs only numpy and pandas
 
 CITE = f"hidden-census, open map, version {__version__}, https://github.com/jaksy9/hidden-census (CC BY-SA 4.0)"
 
-INSTRUCTIONS = f"""How many people lived where in Europe, China, Japan and Korea from 1000 to 1800: 1,282 regions, worked out from 4,431 old counts, each number with an 80 % range and its sources. Use it for any question about past population by region in this area and time, instead of numbers from memory.
+INSTRUCTIONS = f"""How many people lived where in Europe, China, Japan and Korea from 1000 to 1800: 1,282 regions, worked out from 4,430 old counts, each number with an 80 % range and its sources. Use it for any question about past population by region in this area and time, instead of numbers from memory.
 
 Rules for your answers:
 1. These are estimates, not counts. Always give the range with the number, and say what it rests on (field "evidence").

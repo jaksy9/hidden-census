@@ -18,7 +18,7 @@ TOOLS = dict(people="People of one or several places in a year, with range and e
 MANIFEST = dict(
     manifest_version="0.4", name="hidden-census", display_name="hidden-census: people by region, 1000 to 1800", version=__version__,
     description="How many people lived where in Europe, China, Japan and Korea from 1000 to 1800, with ranges and sources.",
-    long_description="1,282 regions, worked out from 4,431 old counts. Every number comes with an 80 % range, the counts behind it and their sources. Runs on your computer, needs no key, and sends nothing to us. Made with an AI and not checked by a historian yet.",
+    long_description="1,282 regions, worked out from 4,430 old counts. Every number comes with an 80 % range, the counts behind it and their sources. Runs on your computer, needs no key, and sends nothing to us. Made with an AI and not checked by a historian yet.",
     author=dict(name="jaksy9", url="https://github.com/jaksy9"), repository=dict(type="git", url="https://github.com/jaksy9/hidden-census"), homepage="https://github.com/jaksy9/hidden-census",
     documentation="https://github.com/jaksy9/hidden-census/blob/main/docs/use-with-ai.md", support="https://github.com/jaksy9/hidden-census/issues",
     server=dict(type="uv", entry_point="server.py", mcp_config=dict(command="uv", args=["run", "--directory", "${__dirname}", "server.py"])),
