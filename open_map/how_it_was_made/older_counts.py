@@ -1,4 +1,4 @@
-"""Older counts for Italy and Austria: puts the numbers of older_counts.csv on the map.
+"""Older counts for Italy, Austria and Switzerland: puts the numbers of older_counts.csv on the map.
 
     python open_map/how_it_was_made/older_counts.py          writes counts.csv, places.csv, printed_counts.csv and sources.csv
     python -m hidden_census rebuild --save                   works out the map again
@@ -22,6 +22,7 @@ SOURCES = {
     "mazzella": ("S. Mazzella, Descrittione del Regno di Napoli, 1601, page 324; he gives no year, 1561 is from Beloch 1888, pages 9, 12 and 13", "https://archive.org/details/bub_gb_GeNosdvCoM0C", "public domain"),
     "beloch": ("K. J. Beloch, La popolazione d'Italia nei secoli XVI, XVII e XVIII, Bulletin de l'Institut international de statistique 3, 1888, pages 1 to 42", "https://archive.org/details/bulletindelinst01unkngoog", "public domain"),
     "goehlert": ("V. Goehlert, Die Ergebnisse der in Oesterreich im vorigen Jahrhundert ausgeführten Volkszählungen, Sitzungsberichte der Akademie der Wissenschaften, phil.-hist. Classe 14, Vienna 1854, pages 64 to 67", "https://archive.org/details/SitzungsberichteOsterreichischeAkademiePHC14", "public domain"),
+    "schuler": ("M. Schuler, Volkszählungen in der Schweiz vor 1850, Bundesamt für Statistik, Neuchâtel 2023, pages 100 to 341", "https://statistik.admin.ch/de/asset/25105964", "OPEN-BY: free use, the source must be named (web page of the book; confirmed by the office on 29 December 2026)"),
 }
 
 NAPLES = """Principato Citra: Salerno
@@ -91,6 +92,12 @@ Oberösterreich: Oberösterreich
 Steiermark: Steiermark
 Kärnten: Kärnten"""
 
+# Every unit is a canton of today, in the borders of today. Bern is one unit: the old canton, the Bernese Jura and Biel, which stand in two tables of the book
+# The cantons did not count in the same year. Four years stand for the counts around them: 1749, 1768 and 1798 are the years of large counts, and from 1678 the five counts of 1667 to 1692 are at most 14 years away
+# Chosen before any test: from each canton the count closest to that year and at most 15 years from it, of the whole canton, with at most a fifth of the people estimated by the author, and three cantons at least
+CANTONS = "\n".join(f"{x}: {x}" for x in ("Zürich", "Bern", "Luzern", "Uri", "Schwyz", "Obwalden", "Nidwalden", "Glarus", "Zug", "Fribourg", "Solothurn", "Basel-Stadt", "Basel-Landschaft", "Schaffhausen", "Appenzell Ausserrhoden",
+                                           "Appenzell Innerrhoden", "St. Gallen", "Graubünden", "Aargau", "Thurgau", "Ticino", "Vaud", "Valais", "Neuchâtel", "Genève", "Jura"))
+
 # count without its year: (prefix of the region ids, country, places)
 PLACES = {
     "provinces of Naples": ("ITA", "Italy", NAPLES),
@@ -100,6 +107,7 @@ PLACES = {
     "Tuscany and Lucca": ("ITA", "Italy", STATES),
     "Italian states": ("ITA", "Italy", STATES),
     "lands": ("AUT", "Austria", AUSTRIA),
+    "Swiss cantons": ("CHE", "Switzerland", CANTONS),
 }
 # parts that differ in one year, because something is missing in the count: (count, unit, region): part
 OTHER_PARTS = {
@@ -116,6 +124,7 @@ OTHER_PARTS = {
     ("State of Milan 1725", "Pavia", "Pavia"): .18,   # without the city, and only the land north of the Po, as in 1763
     ("State of Milan 1725", "Cremona", "Cremona"): .67,
     **{(f"State of Milan {y}", "Pavia", "Pavia"): .27 for y in (1763, 1773)},   # only the part that stayed Milanese in 1748, after the numbers of 1800 (Beloch) and 1817 (Hassel)
+    ("Swiss cantons 1768", "Bern", "Bern"): .97,   # no Schwarzenburg: 6,800 people beside 191,576 (Schuler, page 125)
 }
 # only a part of the old unit lies in today's country: unit: (factor, how it is written)
 ONLY_A_PART = {"Steiermark": ((286442 + 62538 + 87388) / 766261, " * (286442 + 62538 + 87388) / 766261")}   # districts of Graz, Bruck and Judenburg among all five in 1816 (Hassel); the others are in Slovenia
