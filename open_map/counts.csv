@@ -4285,6 +4285,44 @@ Switzerland,Swiss cantons 1798,1798,Valais,60528.0,people,count,schuler
 Switzerland,Swiss cantons 1798,1798,Neuchâtel,46615.0,people,count,schuler
 Switzerland,Swiss cantons 1798,1798,Genève,47174.0,people,count,schuler
 Switzerland,Swiss cantons 1798,1798,Jura,31439.0,people,count,schuler
+Hungary,counties 1720,1720,Baranya,35409.1,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Borsod-Abaúj-Zemplén,54343.6,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Bács-Kiskun,36784.6,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Békés,11214.7,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Csongrád,11430.5,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Fejér,25883.9,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Gyor-Moson-Sopron,82224.9,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Hajdú-Bihar,35611.0,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Heves,19344.2,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Jász-Nagykun-Szolnok,24558.5,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Komárom-Esztergom,29142.3,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Nógrád,26494.6,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Pest,85023.8,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Somogy,27102.3,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Szabolcs-Szatmár-Bereg,43718.9,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Tolna,12581.2,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Vas,68269.6,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Veszprém,50842.3,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Zala,33048.6,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1787,1787,Baranya,185322.8,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Borsod-Abaúj-Zemplén,291475.2,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Bács-Kiskun,170893.0,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Békés,96225.6,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Csongrád,84431.8,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Fejér,134235.5,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Gyor-Moson-Sopron,163074.9,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Hajdú-Bihar,154462.6,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Heves,86530.5,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Jász-Nagykun-Szolnok,111565.5,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Komárom-Esztergom,91098.7,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Nógrád,110339.6,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Pest,288997.4,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Somogy,148383.0,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Szabolcs-Szatmár-Bereg,156645.5,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Tolna,110447.1,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Vas,130860.5,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Veszprém,191032.5,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Zala,122970.5,"people, shared out over counties of today",count,thirring
 France,1700,1700,Paris (city),720000.0,people,count,vauban
 France,1700,1700,"Paris (generality), in Seien-et-Marne",186010.1,"people, province divided by hearths",count,vauban_doisy
 France,1700,1700,"Paris (generality), in Yonne",163381.0,"people, province divided by hearths",count,vauban_doisy
@@ -4334,33 +4372,33 @@ France,1700,1700,"Picardy, in Oise",70873.0,"people, province divided by hearths
 France,1700,1700,"Picardy, in Aisne",28783.8,"people, province divided by hearths",count,vauban_doisy
 France,1700,1700,"Picardy, in Seine-Maritime",16782.0,"people, province divided by hearths",count,vauban_doisy
 France,1700,1700,Artois,211869.0,people,count,vauban
-France,1700,1700,Flanders and Hainaut,582241.0,people,count,vauban
+France,1700,1700,Flanders and Hainaut,405222.0,people; Walloon Flanders as in the report that Vauban used,count,levasseur
 France,1700,1700,Three Bishoprics,156599.0,people,count,vauban
-France,1700,1700,"Champagne, in Marne",228716.3,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Champagne, in Haute-Marne",152641.0,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Champagne, in Ardennes",152625.4,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Champagne, in Aube",119604.5,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Champagne, in Meuse",20402.8,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Champagne, in Aisne",19254.0,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Soissons, in Aisne",385011.5,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Soissons, in Oise",151189.9,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Soissons, in Somme",22604.1,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Soissons, in Seien-et-Marne",22439.0,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Soissons, in Marne",22195.9,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Soissons, in Ardennes",7563.5,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Burgundy with Bresse, in Saône-et-Loire",417914.3,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Burgundy with Bresse, in Côte-d'Or",304665.8,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Burgundy with Bresse, in Ain",272225.8,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Burgundy with Bresse, in Yonne",155606.0,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Burgundy with Bresse, in Jura",40729.0,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Burgundy with Bresse, in Haute-Marne",24661.9,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Burgundy with Bresse, in Nièvre",20410.6,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Burgundy with Bresse, in Rhône",15501.7,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Burgundy with Bresse, in Aube",14643.8,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Lyonnais, in Loire",175523.9,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Lyonnais, in Rhône",154778.2,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Lyonnais, in Haute-Loire",20901.9,"people, province divided by hearths",count,vauban_doisy
-France,1700,1700,"Lyonnais, in Ardèche",11796.0,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Champagne, in Marne",224584.2,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Champagne, in Haute-Marne",149883.3,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Champagne, in Ardennes",149868.0,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Champagne, in Aube",117443.7,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Champagne, in Meuse",20034.2,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Champagne, in Aisne",18906.2,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Champagne, in Côte-d'Or",12524.5,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Soissons, in Aisne",213771.4,"people, as in the report that Vauban used, province divided by hearths",count,levasseur_doisy
+France,1700,1700,"Soissons, in Oise",83945.7,"people, as in the report that Vauban used, province divided by hearths",count,levasseur_doisy
+France,1700,1700,"Soissons, in Seien-et-Marne",12458.9,"people, as in the report that Vauban used, province divided by hearths",count,levasseur_doisy
+France,1700,1700,"Soissons, in Marne",12323.9,"people, as in the report that Vauban used, province divided by hearths",count,levasseur_doisy
+France,1700,1700,"Burgundy with Bresse, in Saône-et-Loire",198275.5,"people, worked out from hearths, province divided by hearths",estimate,doisy
+France,1700,1700,"Burgundy with Bresse, in Côte-d'Or",144545.8,"people, worked out from hearths, province divided by hearths",estimate,doisy
+France,1700,1700,"Burgundy with Bresse, in Ain",129154.9,"people, worked out from hearths, province divided by hearths",estimate,doisy
+France,1700,1700,"Burgundy with Bresse, in Yonne",73825.8,"people, worked out from hearths, province divided by hearths",estimate,doisy
+France,1700,1700,"Burgundy with Bresse, in Jura",19323.5,"people, worked out from hearths, province divided by hearths",estimate,doisy
+France,1700,1700,"Burgundy with Bresse, in Haute-Marne",11700.6,"people, worked out from hearths, province divided by hearths",estimate,doisy
+France,1700,1700,"Burgundy with Bresse, in Nièvre",9683.6,"people, worked out from hearths, province divided by hearths",estimate,doisy
+France,1700,1700,"Burgundy with Bresse, in Rhône",7354.6,"people, worked out from hearths, province divided by hearths",estimate,doisy
+France,1700,1700,"Burgundy with Bresse, in Aube",6947.6,"people, worked out from hearths, province divided by hearths",estimate,doisy
+France,1700,1700,"Lyonnais, in Loire",170568.1,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Lyonnais, in Rhône",150408.1,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Lyonnais, in Haute-Loire",20311.8,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Lyonnais, in Ardèche",11463.0,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Lyonnais, in Saône-et-Loire",10249.1,"people, province divided by hearths",count,vauban_doisy
 France,1700,1700,"Franche-Comte, in Jura",132528.8,"people, province divided by hearths",count,vauban_doisy
 France,1700,1700,"Franche-Comte, in Doubs",111151.8,"people, province divided by hearths",count,vauban_doisy
 France,1700,1700,"Franche-Comte, in Haute-Saône",97039.4,"people, province divided by hearths",count,vauban_doisy
@@ -4429,41 +4467,3 @@ France,1700,1700,"Moulins, in Puy-de-Dôme",42655.3,"people, province divided by
 France,1700,1700,"Moulins, in Haute-Vienne",8122.2,"people, province divided by hearths",count,vauban_doisy
 France,1700,1700,"Moulins, in Cher",7567.6,"people, province divided by hearths",count,vauban_doisy
 France,1700,1700,"Moulins, in Indre",5305.5,"people, province divided by hearths",count,vauban_doisy
-Hungary,counties 1720,1720,Baranya,35409.1,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
-Hungary,counties 1720,1720,Borsod-Abaúj-Zemplén,54343.6,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
-Hungary,counties 1720,1720,Bács-Kiskun,36784.6,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
-Hungary,counties 1720,1720,Békés,11214.7,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
-Hungary,counties 1720,1720,Csongrád,11430.5,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
-Hungary,counties 1720,1720,Fejér,25883.9,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
-Hungary,counties 1720,1720,Gyor-Moson-Sopron,82224.9,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
-Hungary,counties 1720,1720,Hajdú-Bihar,35611.0,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
-Hungary,counties 1720,1720,Heves,19344.2,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
-Hungary,counties 1720,1720,Jász-Nagykun-Szolnok,24558.5,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
-Hungary,counties 1720,1720,Komárom-Esztergom,29142.3,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
-Hungary,counties 1720,1720,Nógrád,26494.6,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
-Hungary,counties 1720,1720,Pest,85023.8,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
-Hungary,counties 1720,1720,Somogy,27102.3,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
-Hungary,counties 1720,1720,Szabolcs-Szatmár-Bereg,43718.9,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
-Hungary,counties 1720,1720,Tolna,12581.2,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
-Hungary,counties 1720,1720,Vas,68269.6,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
-Hungary,counties 1720,1720,Veszprém,50842.3,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
-Hungary,counties 1720,1720,Zala,33048.6,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
-Hungary,counties 1787,1787,Baranya,185322.8,"people, shared out over counties of today",count,thirring
-Hungary,counties 1787,1787,Borsod-Abaúj-Zemplén,291475.2,"people, shared out over counties of today",count,thirring
-Hungary,counties 1787,1787,Bács-Kiskun,170893.0,"people, shared out over counties of today",count,thirring
-Hungary,counties 1787,1787,Békés,96225.6,"people, shared out over counties of today",count,thirring
-Hungary,counties 1787,1787,Csongrád,84431.8,"people, shared out over counties of today",count,thirring
-Hungary,counties 1787,1787,Fejér,134235.5,"people, shared out over counties of today",count,thirring
-Hungary,counties 1787,1787,Gyor-Moson-Sopron,163074.9,"people, shared out over counties of today",count,thirring
-Hungary,counties 1787,1787,Hajdú-Bihar,154462.6,"people, shared out over counties of today",count,thirring
-Hungary,counties 1787,1787,Heves,86530.5,"people, shared out over counties of today",count,thirring
-Hungary,counties 1787,1787,Jász-Nagykun-Szolnok,111565.5,"people, shared out over counties of today",count,thirring
-Hungary,counties 1787,1787,Komárom-Esztergom,91098.7,"people, shared out over counties of today",count,thirring
-Hungary,counties 1787,1787,Nógrád,110339.6,"people, shared out over counties of today",count,thirring
-Hungary,counties 1787,1787,Pest,288997.4,"people, shared out over counties of today",count,thirring
-Hungary,counties 1787,1787,Somogy,148383.0,"people, shared out over counties of today",count,thirring
-Hungary,counties 1787,1787,Szabolcs-Szatmár-Bereg,156645.5,"people, shared out over counties of today",count,thirring
-Hungary,counties 1787,1787,Tolna,110447.1,"people, shared out over counties of today",count,thirring
-Hungary,counties 1787,1787,Vas,130860.5,"people, shared out over counties of today",count,thirring
-Hungary,counties 1787,1787,Veszprém,191032.5,"people, shared out over counties of today",count,thirring
-Hungary,counties 1787,1787,Zala,122970.5,"people, shared out over counties of today",count,thirring
