@@ -67,7 +67,7 @@ python tools/build_hyde_format.py HYDE OUT             # one minute, 1.3 GB
 python tools/check_hyde_format.py HYDE OUT             # one minute, ends with "All good."
 python research/hyde_format/compare.py HYDE OUT ATLAS  # the tables and the picture on this page
 ```
-`HYDE` holds the nine files `1000AD_pop.zip` to `1800AD_pop.zip` and `general_files.zip` of [HYDE 3.5](https://public.yoda.uu.nl/geo/UU01/F45D44.html), baseline. That page refuses programs, so download them by hand. The script stops if they are of another version. `ATLAS`: the [Historical Atlas of the Low Countries](https://doi.org/10.34894/BTKFHV). [trial.py](trial.py) is the first trial for the plan.
+`HYDE` holds the nine files `1000AD_pop.zip` to `1800AD_pop.zip` and `general_files.zip` of [HYDE 3.5](https://public.yoda.uu.nl/geo/UU01/F45D44.html), baseline. That page refuses programs, so download them by hand. The script stops if they are of another version. After a change of the open map, run the same three commands with a new `OUT` and correct the numbers on this page. `ATLAS`: the [Historical Atlas of the Low Countries](https://doi.org/10.34894/BTKFHV). [trial.py](trial.py) is the first trial for the plan.
 
 ## Licence
 Our cells: CC BY-SA 4.0, name hidden-census and HYDE, because our cells use HYDE's land and people for the pattern inside a region. All other cells: HYDE 3.5, Klein Goldewijk and others, CC BY 3.0. More in [DATA_LICENCES.md](../../DATA_LICENCES.md).
