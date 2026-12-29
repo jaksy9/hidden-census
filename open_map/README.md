@@ -189,7 +189,7 @@ Without the three corrections, the old map had 696,000 people in Aisne in 1700 (
 - **What looks odd:** from 1700 to 1800 Hungary doubles, but Vas grows by 6 % and Győr-Moson-Sopron by 11 %. The tax list of 1720 probably missed fewer people in the west, so these two may be too high in 1700 (HYDE has 50,500 and 76,100). In France, Dordogne has 518,000 people in 1700, but only 409,475 were counted in 1801.
 - **Not used:** the counties of Hungary around 1553 and 1598 (Acsády 1889 and 1906), because the part under Turkish rule is missing, and the numbers of people in the dictionary of 1726, because they were not counted the same way everywhere.
 
-Made with the code of commit `be331683979392d74a36969fb2960bccd3d536cb`. Private data set: `0c5faedd1efa2ee372fcfbca25b1c683f777f66c` (the map cells that place the counties of Hungary; the scripts for France read only files of this repository), and `SHA_AFTER` after we saved the books and the reading of the dictionary there.
+Made with the code of commit `be331683979392d74a36969fb2960bccd3d536cb`. Private data set: `0c5faedd1efa2ee372fcfbca25b1c683f777f66c` (the map cells that place the counties of Hungary; the scripts for France read only files of this repository), and `aa199d05463e5cb669b71af0641552ae042e280f` after we saved the books and the reading of the dictionary there.
 
 ## China, repaired on 28 December 2026
 
