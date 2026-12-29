@@ -1,16 +1,16 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 28 December 2026: 659 links.
+Every page, paper and data set behind this project, collected from 24 to 29 December 2026: 667 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
-- **228 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
+- **234 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
 - **Everything else was only read online.** Here are the link and what we noted. Such a page can change or disappear.
 - **"Read" says how far a source was read.** Without it, that was not noted. Many papers were read through a tool that returns a summary, so compare a number with the original before you publish it.
 - Titles come from arXiv and Crossref. Where neither knows the source, the short name from the notes is shown.
 
 ## Contents
 
-- [Tables of old counts](#tables-of-old-counts): 168
+- [Tables of old counts](#tables-of-old-counts): 176
 - [Data sets from GitHub](#data-sets-from-github): 24
 - [Evidence and data on past populations](#evidence-and-data-on-past-populations): 67
 - [Clues and great disasters, 1300 to 1800](#clues-and-great-disasters-1300-to-1800): 11
@@ -195,6 +195,14 @@ Every page, paper and data set behind this project, collected from 24 to 28 Dece
 - Landbouwuniversiteit Wageningen: [Report 429176: people of the Netherlands by province 1795 to 1971, table 2](https://edepot.wur.nl/429176). Dutch provinces in 1795, 1830 and 1849. (Read: table read by code; adds up to the printed totals. File: `papers/Wageningen report 429176 - Dutch provinces 1795 to 1971.pdf`)
 - [Wikipedia (German): Niederösterreich, and Demografie Österreichs](https://de.wikipedia.org/wiki/Demografie_%C3%96sterreichs). people of Lower Austria and of all of Austria from 1527. (Read: tables read by code)
 - [Statistics Sweden: terms of use](https://www.scb.se/en/About-us/about-the-website-and-terms-of-use/). the statistics may be passed on under CC BY 4.0. (Read: page read)
+- Mazzella, Scipione, 1601: [Descrittione del Regno di Napoli, lists of towns, pages 35 to 317](https://archive.org/details/bub_gb_GeNosdvCoM0C). hearths of 1561 town by town, to place the old provinces of Naples; public domain. (Read: all twelve lists read twice from the page pictures; page 88 is missing in the scan. File: `papers/Mazzella 1601 - Descrittione del Regno di Napoli.pdf`)
+- Giustiniani, Lorenzo, 1802: [Dizionario geografico ragionato del Regno di Napoli, volume 5](https://archive.org/details/bub_gb_ORrfeAbWVVkC). hearths of single towns from 1532 to 1669 and their province; public domain. (Read: Matera, page 409, and single entries searched in the text. File: `papers/Giustiniani 1802 - Dizionario geografico-ragionato del Regno di Napoli, volume 5.pdf`)
+- Giustiniani, Lorenzo, 1804: [Dizionario geografico ragionato del Regno di Napoli, volume 8](https://archive.org/details/bub_gb_Scs4Fmo886YC). hearths of single towns from 1532 to 1669 and their province; public domain. (Read: Saponara, page 334, and single entries searched in the text. File: `papers/Giustiniani 1804 - Dizionario geografico-ragionato del Regno di Napoli, volume 8.pdf`)
+- Giustiniani, Lorenzo, 1805: [Dizionario geografico ragionato del Regno di Napoli, volume 9](https://archive.org/details/bub_gb_MeMk9LFC0DMC). hearths of single towns from 1532 to 1669 and their province; public domain. (Read: Senerchia, page 8, and single entries searched in the text. File: `papers/Giustiniani 1805 - Dizionario geografico-ragionato del Regno di Napoli, volume 9.pdf`)
+- Giustiniani, Lorenzo, 1805: [Dizionario geografico ragionato del Regno di Napoli, volume 10](https://archive.org/details/bub_gb_2SF9lXvMebEC). hearths of single towns from 1532 to 1669 and their province; public domain. (Read: Vietri di Potenza, page 58, and single entries searched in the text. File: `papers/Giustiniani 1805 - Dizionario geografico-ragionato del Regno di Napoli, volume 10.pdf`)
+- GeoNames, 2026: [Places of Italy (IT.zip)](https://download.geonames.org/export/dump/IT.zip). communes and villages of today with their province, to place old towns; CC BY 4.0. (Read: used by code, unclear names by hand. File: `datasets/GeoNames 2026 - Places of Italy (IT).zip`)
+- Ministero per i beni culturali: [Guida generale degli Archivi di Stato italiani, Campobasso, pages 787 and 788](http://www.maas.ccr.it/PDF/Campobas.pdf). laws of 1806 and 1811 on the borders of Molise; free to read, no licence named. (Read: these two pages.)
+- Pontelandolfo News: [La legge che distaccava il Contado di Molise dalla Capitanata](https://www.pontelandolfonews.com/storia/pontelandolfo-2/la-legge-che-distaccava-il-contado-di-molise-dalla-capitanata/). protest of the deputies of Molise of September 1806: 102 towns, 203,000 people; free to read, no licence named. (Read: the protest, as printed there after the State Archive of Naples.)
 
 ## Data sets from GitHub
 
