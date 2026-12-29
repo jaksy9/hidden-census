@@ -1,16 +1,16 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 29 December 2026: 670 links.
+Every page, paper and data set behind this project, collected from 24 to 29 December 2026: 675 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
-- **235 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
+- **240 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
 - **Everything else was only read online.** Here are the link and what we noted. Such a page can change or disappear.
 - **"Read" says how far a source was read.** Without it, that was not noted. Many papers were read through a tool that returns a summary, so compare a number with the original before you publish it.
 - Titles come from arXiv and Crossref. Where neither knows the source, the short name from the notes is shown.
 
 ## Contents
 
-- [Tables of old counts](#tables-of-old-counts): 179
+- [Tables of old counts](#tables-of-old-counts): 184
 - [Data sets from GitHub](#data-sets-from-github): 24
 - [Evidence and data on past populations](#evidence-and-data-on-past-populations): 67
 - [Clues and great disasters, 1300 to 1800](#clues-and-great-disasters-1300-to-1800): 11
@@ -196,6 +196,11 @@ Every page, paper and data set behind this project, collected from 24 to 29 Dece
 - [Wikipedia (German): Niederösterreich, and Demografie Österreichs](https://de.wikipedia.org/wiki/Demografie_%C3%96sterreichs). people of Lower Austria and of all of Austria from 1527. (Read: tables read by code)
 - [Statistics Sweden: terms of use](https://www.scb.se/en/About-us/about-the-website-and-terms-of-use/). the statistics may be passed on under CC BY 4.0. (Read: page read)
 - Mazzella, Scipione, 1601: [Descrittione del Regno di Napoli, lists of towns, pages 35 to 317](https://archive.org/details/bub_gb_GeNosdvCoM0C). hearths of 1561 town by town, to place the old provinces of Naples; public domain. (Read: all twelve lists read twice from the page pictures; page 88 is missing in the scan. File: `papers/Mazzella 1601 - Descrittione del Regno di Napoli.pdf`)
+- Giustiniani, Lorenzo, 1797: [Dizionario geografico ragionato del Regno di Napoli, volume 2](https://archive.org/details/bub_gb_nQ2zqZZ-wgQC). hearths of single towns from 1532 to 1669 and their province; public domain. (Read: Atena, and single entries searched in the text. File: `papers/Giustiniani 1797 - Dizionario geografico-ragionato del Regno di Napoli, volume 2.pdf`)
+- Giustiniani, Lorenzo, 1797: [Dizionario geografico ragionato del Regno di Napoli, volume 3](https://archive.org/details/bub_gb_Q2hl4C65S7YC). hearths of single towns from 1532 to 1669 and their province; public domain. (Read: Caccuri, Caloveto, Castelluccio degli Schiavi (page 345), and single entries searched in the text. File: `papers/Giustiniani 1797 - Dizionario geografico-ragionato del Regno di Napoli, volume 3.pdf`)
+- Giustiniani, Lorenzo, 1802: [Dizionario geografico ragionato del Regno di Napoli, volume 4](https://archive.org/details/bub_gb_pgN83_H8Vt4C). hearths of single towns from 1532 to 1669 and their province; public domain. (Read: Felitto (page 263), Feudo della Cerra, and single entries searched in the text. File: `papers/Giustiniani 1802 - Dizionario geografico-ragionato del Regno di Napoli, volume 4.pdf`)
+- Giustiniani, Lorenzo, 1803: [Dizionario geografico ragionato del Regno di Napoli, volume 6](https://archive.org/details/bub_gb_C1ImeWOfp9oC). hearths of single towns from 1532 to 1669 and their province; public domain. (Read: Mugnano (pages 177 to 180), Morigino, and single entries searched in the text. File: `papers/Giustiniani 1803 - Dizionario geografico-ragionato del Regno di Napoli, volume 6.pdf`)
+- Giustiniani, Lorenzo, 1804: [Dizionario geografico ragionato del Regno di Napoli, volume 7](https://archive.org/details/bub_gb_7myGwuPd8FAC). hearths of single towns from 1532 to 1669 and their province; public domain. (Read: Oria, and single entries searched in the text. File: `papers/Giustiniani 1804 - Dizionario geografico-ragionato del Regno di Napoli, volume 7.pdf`)
 - Giustiniani, Lorenzo, 1802: [Dizionario geografico ragionato del Regno di Napoli, volume 5](https://archive.org/details/bub_gb_ORrfeAbWVVkC). hearths of single towns from 1532 to 1669 and their province; public domain. (Read: Matera, page 409, and single entries searched in the text. File: `papers/Giustiniani 1802 - Dizionario geografico-ragionato del Regno di Napoli, volume 5.pdf`)
 - Giustiniani, Lorenzo, 1804: [Dizionario geografico ragionato del Regno di Napoli, volume 8](https://archive.org/details/bub_gb_Scs4Fmo886YC). hearths of single towns from 1532 to 1669 and their province; public domain. (Read: Saponara, page 334, and single entries searched in the text. File: `papers/Giustiniani 1804 - Dizionario geografico-ragionato del Regno di Napoli, volume 8.pdf`)
 - Giustiniani, Lorenzo, 1805: [Dizionario geografico ragionato del Regno di Napoli, volume 9](https://archive.org/details/bub_gb_MeMk9LFC0DMC). hearths of single towns from 1532 to 1669 and their province; public domain. (Read: Senerchia, page 8, and single entries searched in the text. File: `papers/Giustiniani 1805 - Dizionario geografico-ragionato del Regno di Napoli, volume 9.pdf`)
