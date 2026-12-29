@@ -6520,14 +6520,14 @@ ITA:Alessandria,Alessandria,Italy,1100,98900,49800,196000,49200,before the first
 ITA:Alessandria,Alessandria,Italy,1200,111000,56200,218000,64300,before the first count,1550,350
 ITA:Alessandria,Alessandria,Italy,1300,191000,104000,352000,94600,before the first count,1550,250
 ITA:Alessandria,Alessandria,Italy,1400,123000,68900,218000,60500,before the first count,1550,150
-ITA:Alessandria,Alessandria,Italy,1500,138000,83800,228000,68100,count within 60 years,1550,50
+ITA:Alessandria,Alessandria,Italy,1500,138000,83900,228000,68100,count within 60 years,1550,50
 ITA:Alessandria,Alessandria,Italy,1600,282000,182000,437000,100000,count within 60 years,1550,50
 ITA:Alessandria,Alessandria,Italy,1700,281000,184000,427000,102000,count within 60 years,1715,15
 ITA:Alessandria,Alessandria,Italy,1800,363000,296000,444000,143000,count within 60 years,1800,0
 ITA:Ancona,Ancona,Italy,1000,45500,20600,101000,36800,before the first count,1550,550
 ITA:Ancona,Ancona,Italy,1100,57400,26500,124000,46100,before the first count,1550,450
 ITA:Ancona,Ancona,Italy,1200,64600,30300,138000,60200,before the first count,1550,350
-ITA:Ancona,Ancona,Italy,1300,113000,56500,224000,88600,before the first count,1550,250
+ITA:Ancona,Ancona,Italy,1300,113000,56500,225000,88600,before the first count,1550,250
 ITA:Ancona,Ancona,Italy,1400,73100,38300,140000,56700,before the first count,1550,150
 ITA:Ancona,Ancona,Italy,1500,83700,47700,147000,63800,count within 60 years,1550,50
 ITA:Ancona,Ancona,Italy,1600,125000,73800,212000,94100,count within 60 years,1550,50
@@ -6540,12 +6540,12 @@ ITA:Aosta,Aosta,Italy,1300,46300,19800,108000,25800,before the first count,1550,
 ITA:Aosta,Aosta,Italy,1400,29400,13300,65100,16600,before the first count,1550,150
 ITA:Aosta,Aosta,Italy,1500,32700,16200,65700,18800,count within 60 years,1550,50
 ITA:Aosta,Aosta,Italy,1600,58200,30500,111000,27500,count within 60 years,1550,50
-ITA:Aosta,Aosta,Italy,1700,56900,30600,106000,28200,count within 60 years,1715,15
+ITA:Aosta,Aosta,Italy,1700,57000,30600,106000,28200,count within 60 years,1715,15
 ITA:Aosta,Aosta,Italy,1800,65400,48200,88800,39300,count within 60 years,1800,0
 ITA:Arezzo,Arezzo,Italy,1000,36500,15900,83900,29000,before the first count,1550,550
 ITA:Arezzo,Arezzo,Italy,1100,45400,20200,102000,36200,before the first count,1550,450
-ITA:Arezzo,Arezzo,Italy,1200,50400,22700,112000,47300,before the first count,1550,350
-ITA:Arezzo,Arezzo,Italy,1300,86400,41500,180000,69600,before the first count,1550,250
+ITA:Arezzo,Arezzo,Italy,1200,50500,22700,112000,47300,before the first count,1550,350
+ITA:Arezzo,Arezzo,Italy,1300,86500,41500,180000,69600,before the first count,1550,250
 ITA:Arezzo,Arezzo,Italy,1400,54900,27500,109000,44600,before the first count,1550,150
 ITA:Arezzo,Arezzo,Italy,1500,61000,33300,112000,50100,count within 60 years,1550,50
 ITA:Arezzo,Arezzo,Italy,1600,95800,54100,170000,73900,count within 60 years,1550,50
@@ -6555,7 +6555,7 @@ ITA:Ascoli Piceno,Ascoli Piceno,Italy,1000,20500,8000,52600,19300,before the fir
 ITA:Ascoli Piceno,Ascoli Piceno,Italy,1100,25700,10200,64300,24200,before the first count,1550,450
 ITA:Ascoli Piceno,Ascoli Piceno,Italy,1200,28700,11600,70700,31600,before the first count,1550,350
 ITA:Ascoli Piceno,Ascoli Piceno,Italy,1300,49500,21500,114000,46500,before the first count,1550,250
-ITA:Ascoli Piceno,Ascoli Piceno,Italy,1400,31700,14500,69200,29800,before the first count,1550,150
+ITA:Ascoli Piceno,Ascoli Piceno,Italy,1400,31700,14500,69300,29800,before the first count,1550,150
 ITA:Ascoli Piceno,Ascoli Piceno,Italy,1500,35600,17900,70600,33500,count within 60 years,1550,50
 ITA:Ascoli Piceno,Ascoli Piceno,Italy,1600,53200,27900,102000,49400,count within 60 years,1550,50
 ITA:Ascoli Piceno,Ascoli Piceno,Italy,1700,52900,28600,97600,50100,count within 60 years,1701,1
@@ -6566,26 +6566,26 @@ ITA:Asti,Asti,Italy,1200,42700,18700,97700,35900,before the first count,1550,350
 ITA:Asti,Asti,Italy,1300,73800,34500,158000,52800,before the first count,1550,250
 ITA:Asti,Asti,Italy,1400,47300,23200,96700,33800,before the first count,1550,150
 ITA:Asti,Asti,Italy,1500,53300,28600,99500,38000,count within 60 years,1550,50
-ITA:Asti,Asti,Italy,1600,96800,54800,171000,56100,count within 60 years,1550,50
+ITA:Asti,Asti,Italy,1600,96900,54800,171000,56100,count within 60 years,1550,50
 ITA:Asti,Asti,Italy,1700,95900,55500,166000,56900,count within 60 years,1715,15
 ITA:Asti,Asti,Italy,1800,111000,84400,145000,76000,count within 60 years,1800,0
-ITA:Avellino,Avellino,Italy,1000,54400,28800,103000,37100,before the first count,1505,505
-ITA:Avellino,Avellino,Italy,1100,67300,36600,124000,46400,before the first count,1505,405
-ITA:Avellino,Avellino,Italy,1200,74000,41000,134000,60700,before the first count,1505,305
-ITA:Avellino,Avellino,Italy,1300,125000,75800,206000,89300,before the first count,1505,205
-ITA:Avellino,Avellino,Italy,1400,78100,50300,121000,57100,before the first count,1505,105
-ITA:Avellino,Avellino,Italy,1500,84900,63800,113000,64300,count within 60 years,1505,5
-ITA:Avellino,Avellino,Italy,1600,127000,98200,165000,94800,count within 60 years,1595,5
-ITA:Avellino,Avellino,Italy,1700,171000,106000,274000,96300,count within 60 years,1715,15
+ITA:Avellino,Avellino,Italy,1000,54100,28700,102000,37100,before the first count,1505,505
+ITA:Avellino,Avellino,Italy,1100,66900,36400,123000,46400,before the first count,1505,405
+ITA:Avellino,Avellino,Italy,1200,73500,40700,133000,60700,before the first count,1505,305
+ITA:Avellino,Avellino,Italy,1300,124000,75200,205000,89300,before the first count,1505,205
+ITA:Avellino,Avellino,Italy,1400,77500,49900,120000,57100,before the first count,1505,105
+ITA:Avellino,Avellino,Italy,1500,84200,63200,112000,64300,count within 60 years,1505,5
+ITA:Avellino,Avellino,Italy,1600,126000,97300,164000,94800,count within 60 years,1595,5
+ITA:Avellino,Avellino,Italy,1700,169000,105000,271000,96300,count within 60 years,1715,15
 ITA:Avellino,Avellino,Italy,1800,300000,243000,371000,136000,count within 60 years,1800,0
 ITA:Bari,Bari,Italy,1000,61200,30900,121000,89800,before the first count,1505,505
 ITA:Bari,Bari,Italy,1100,75700,39100,146000,112000,before the first count,1505,405
 ITA:Bari,Bari,Italy,1200,83200,43600,159000,147000,before the first count,1505,305
 ITA:Bari,Bari,Italy,1300,141000,79800,248000,216000,before the first count,1505,205
 ITA:Bari,Bari,Italy,1400,87900,52300,148000,138000,before the first count,1505,105
-ITA:Bari,Bari,Italy,1500,95600,63700,144000,155000,count within 60 years,1505,5
+ITA:Bari,Bari,Italy,1500,95700,63800,144000,155000,count within 60 years,1505,5
 ITA:Bari,Bari,Italy,1600,175000,121000,254000,229000,count within 60 years,1595,5
-ITA:Bari,Bari,Italy,1700,126000,75800,209000,233000,count within 60 years,1715,15
+ITA:Bari,Bari,Italy,1700,126000,75900,210000,233000,count within 60 years,1715,15
 ITA:Bari,Bari,Italy,1800,193000,132000,281000,353000,count within 60 years,1800,0
 ITA:Barletta-Andria-Trani,Barletta-Andria-Trani,Italy,1000,27600,12300,61700,44600,before the first count,1505,505
 ITA:Barletta-Andria-Trani,Barletta-Andria-Trani,Italy,1100,33900,15500,74000,55700,before the first count,1505,405
@@ -6594,25 +6594,25 @@ ITA:Barletta-Andria-Trani,Barletta-Andria-Trani,Italy,1300,61700,31100,122000,10
 ITA:Barletta-Andria-Trani,Barletta-Andria-Trani,Italy,1400,37900,20300,70700,68500,before the first count,1505,105
 ITA:Barletta-Andria-Trani,Barletta-Andria-Trani,Italy,1500,40500,24800,66200,77100,count within 60 years,1505,5
 ITA:Barletta-Andria-Trani,Barletta-Andria-Trani,Italy,1600,73700,46800,116000,114000,count within 60 years,1595,5
-ITA:Barletta-Andria-Trani,Barletta-Andria-Trani,Italy,1700,52900,28300,99000,115000,count within 60 years,1715,15
+ITA:Barletta-Andria-Trani,Barletta-Andria-Trani,Italy,1700,53000,28300,99100,115000,count within 60 years,1715,15
 ITA:Barletta-Andria-Trani,Barletta-Andria-Trani,Italy,1800,81500,51200,130000,141000,count within 60 years,1800,0
 ITA:Belluno,Belluno,Italy,1000,29300,14200,60500,18000,before the first count,1548,548
 ITA:Belluno,Belluno,Italy,1100,36700,18300,73600,22500,before the first count,1548,448
 ITA:Belluno,Belluno,Italy,1200,40900,20800,80700,29500,before the first count,1548,348
 ITA:Belluno,Belluno,Italy,1300,70600,39000,128000,43300,before the first count,1548,248
-ITA:Belluno,Belluno,Italy,1400,45200,26500,76900,27700,before the first count,1548,148
+ITA:Belluno,Belluno,Italy,1400,45200,26600,76900,27700,before the first count,1548,148
 ITA:Belluno,Belluno,Italy,1500,50800,34100,75700,31200,count within 60 years,1548,48
 ITA:Belluno,Belluno,Italy,1600,60900,43600,85000,46000,count within 60 years,1620,20
-ITA:Belluno,Belluno,Italy,1700,75900,52800,109000,46700,between counts,1766,66
+ITA:Belluno,Belluno,Italy,1700,76000,52800,109000,46700,between counts,1766,66
 ITA:Belluno,Belluno,Italy,1800,105000,80300,139000,64900,count within 60 years,1800,0
-ITA:Benevento,Benevento,Italy,1000,36000,18100,71700,25900,before the first count,1505,505
-ITA:Benevento,Benevento,Italy,1100,44600,23000,86200,32400,before the first count,1505,405
-ITA:Benevento,Benevento,Italy,1200,49000,25800,92900,42400,before the first count,1505,305
-ITA:Benevento,Benevento,Italy,1300,82900,47900,143000,62300,before the first count,1505,205
-ITA:Benevento,Benevento,Italy,1400,51800,32100,83500,39900,before the first count,1505,105
-ITA:Benevento,Benevento,Italy,1500,56400,41400,76900,44900,count within 60 years,1505,5
-ITA:Benevento,Benevento,Italy,1600,82400,61800,110000,66200,count within 60 years,1595,5
-ITA:Benevento,Benevento,Italy,1700,105000,61500,178000,67200,count within 60 years,1715,15
+ITA:Benevento,Benevento,Italy,1000,35700,17900,71100,25900,before the first count,1505,505
+ITA:Benevento,Benevento,Italy,1100,44100,22800,85400,32400,before the first count,1505,405
+ITA:Benevento,Benevento,Italy,1200,48400,25500,92000,42400,before the first count,1505,305
+ITA:Benevento,Benevento,Italy,1300,81900,47200,142000,62300,before the first count,1505,205
+ITA:Benevento,Benevento,Italy,1400,51100,31600,82400,39900,before the first count,1505,105
+ITA:Benevento,Benevento,Italy,1500,55500,40700,75700,44900,count within 60 years,1505,5
+ITA:Benevento,Benevento,Italy,1600,81100,60800,108000,66200,count within 60 years,1595,5
+ITA:Benevento,Benevento,Italy,1700,103000,60700,176000,67200,count within 60 years,1715,15
 ITA:Benevento,Benevento,Italy,1800,175000,137000,222000,87100,count within 60 years,1800,0
 ITA:Bergamo,Bergamo,Italy,1000,75500,41300,138000,87000,before the first count,1548,548
 ITA:Bergamo,Bergamo,Italy,1100,93800,52700,167000,109000,before the first count,1548,448
@@ -6625,10 +6625,10 @@ ITA:Bergamo,Bergamo,Italy,1700,183000,136000,246000,225000,between counts,1766,6
 ITA:Bergamo,Bergamo,Italy,1800,276000,222000,342000,310000,count within 60 years,1800,0
 ITA:Biella,Biella,Italy,1000,27200,11200,66000,16300,before the first count,1550,550
 ITA:Biella,Biella,Italy,1100,34300,14500,81300,20400,before the first count,1550,450
-ITA:Biella,Biella,Italy,1200,38700,16600,90200,26700,before the first count,1550,350
+ITA:Biella,Biella,Italy,1200,38800,16600,90300,26700,before the first count,1550,350
 ITA:Biella,Biella,Italy,1300,67800,31200,147000,39200,before the first count,1550,250
 ITA:Biella,Biella,Italy,1400,44200,21400,91300,25100,before the first count,1550,150
-ITA:Biella,Biella,Italy,1500,50900,27100,95600,28200,count within 60 years,1550,50
+ITA:Biella,Biella,Italy,1500,50900,27100,95700,28200,count within 60 years,1550,50
 ITA:Biella,Biella,Italy,1600,90700,50800,162000,41700,count within 60 years,1550,50
 ITA:Biella,Biella,Italy,1700,89300,51200,156000,42300,count within 60 years,1715,15
 ITA:Biella,Biella,Italy,1800,103000,78000,135000,58500,count within 60 years,1800,0
@@ -6662,11 +6662,11 @@ ITA:Brescia,Brescia,Italy,1800,281000,226000,348000,349000,count within 60 years
 ITA:Brindisi,Brindisi,Italy,1000,19500,7560,50100,32400,before the first count,1505,505
 ITA:Brindisi,Brindisi,Italy,1100,23700,9390,59800,40500,before the first count,1505,405
 ITA:Brindisi,Brindisi,Italy,1200,25500,10300,63400,52900,before the first count,1505,305
-ITA:Brindisi,Brindisi,Italy,1300,42000,18100,97700,77800,before the first count,1505,205
+ITA:Brindisi,Brindisi,Italy,1300,42100,18100,97700,77800,before the first count,1505,205
 ITA:Brindisi,Brindisi,Italy,1400,25400,11500,55800,49800,before the first count,1505,105
-ITA:Brindisi,Brindisi,Italy,1500,26400,13500,51900,56000,count within 60 years,1505,5
-ITA:Brindisi,Brindisi,Italy,1600,65900,36700,118000,82600,count within 60 years,1595,5
-ITA:Brindisi,Brindisi,Italy,1700,41600,21500,80900,83900,count within 60 years,1715,15
+ITA:Brindisi,Brindisi,Italy,1500,26500,13500,51900,56000,count within 60 years,1505,5
+ITA:Brindisi,Brindisi,Italy,1600,66000,36700,118000,82600,count within 60 years,1595,5
+ITA:Brindisi,Brindisi,Italy,1700,41700,21500,80900,83900,count within 60 years,1715,15
 ITA:Brindisi,Brindisi,Italy,1800,64400,34500,120000,119000,count within 60 years,1800,0
 ITA:Cagliari,Cagliari,Italy,1000,32500,13800,76300,39900,before the first count,1550,550
 ITA:Cagliari,Cagliari,Italy,1100,39900,17300,91800,49800,before the first count,1550,450
@@ -6677,7 +6677,7 @@ ITA:Cagliari,Cagliari,Italy,1500,47700,25100,90400,69000,count within 60 years,1
 ITA:Cagliari,Cagliari,Italy,1600,73000,39700,134000,102000,count within 60 years,1550,50
 ITA:Cagliari,Cagliari,Italy,1700,74600,41700,133000,103000,count within 60 years,1715,15
 ITA:Cagliari,Cagliari,Italy,1800,112000,64700,193000,141000,count within 60 years,1800,0
-ITA:Caltanissetta,Caltanissetta,Italy,1000,27500,11300,66600,24600,before the first count,1550,550
+ITA:Caltanissetta,Caltanissetta,Italy,1000,27500,11400,66600,24600,before the first count,1550,550
 ITA:Caltanissetta,Caltanissetta,Italy,1100,34400,14500,81400,30700,before the first count,1550,450
 ITA:Caltanissetta,Caltanissetta,Italy,1200,38400,16500,89600,40100,before the first count,1550,350
 ITA:Caltanissetta,Caltanissetta,Italy,1300,66300,30400,145000,59000,before the first count,1550,250
@@ -6686,18 +6686,18 @@ ITA:Caltanissetta,Caltanissetta,Italy,1500,47800,25200,90600,42500,count within 
 ITA:Caltanissetta,Caltanissetta,Italy,1600,64700,34500,121000,62700,count within 60 years,1550,50
 ITA:Caltanissetta,Caltanissetta,Italy,1700,63400,34600,116000,63600,count within 60 years,1715,15
 ITA:Caltanissetta,Caltanissetta,Italy,1800,89100,56500,140000,88200,count within 60 years,1800,0
-ITA:Campobasso,Campobasso,Italy,1000,34900,17400,69700,20200,before the first count,1505,505
-ITA:Campobasso,Campobasso,Italy,1100,43000,22100,83500,25200,before the first count,1505,405
-ITA:Campobasso,Campobasso,Italy,1200,47000,24600,89500,33000,before the first count,1505,305
-ITA:Campobasso,Campobasso,Italy,1300,78900,45300,137000,48500,before the first count,1505,205
-ITA:Campobasso,Campobasso,Italy,1400,48800,30100,79200,31000,before the first count,1505,105
-ITA:Campobasso,Campobasso,Italy,1500,52600,38400,72000,34900,count within 60 years,1505,5
-ITA:Campobasso,Campobasso,Italy,1600,75600,56300,101000,51500,count within 60 years,1595,5
-ITA:Campobasso,Campobasso,Italy,1700,108000,63500,183000,52300,count within 60 years,1715,15
+ITA:Campobasso,Campobasso,Italy,1000,34900,17500,69800,20200,before the first count,1505,505
+ITA:Campobasso,Campobasso,Italy,1100,43000,22100,83600,25200,before the first count,1505,405
+ITA:Campobasso,Campobasso,Italy,1200,47000,24700,89600,33000,before the first count,1505,305
+ITA:Campobasso,Campobasso,Italy,1300,79000,45400,138000,48500,before the first count,1505,205
+ITA:Campobasso,Campobasso,Italy,1400,48900,30200,79300,31000,before the first count,1505,105
+ITA:Campobasso,Campobasso,Italy,1500,52700,38500,72100,34900,count within 60 years,1505,5
+ITA:Campobasso,Campobasso,Italy,1600,75700,56400,102000,51500,count within 60 years,1595,5
+ITA:Campobasso,Campobasso,Italy,1700,108000,63600,183000,52300,count within 60 years,1715,15
 ITA:Campobasso,Campobasso,Italy,1800,202000,160000,255000,73500,count within 60 years,1800,0
 ITA:Carbonia-Iglesias,Carbonia-Iglesias,Italy,1000,13000,4610,36900,17500,before the first count,1550,550
 ITA:Carbonia-Iglesias,Carbonia-Iglesias,Italy,1100,16000,5770,44400,21800,before the first count,1550,450
-ITA:Carbonia-Iglesias,Carbonia-Iglesias,Italy,1200,17400,6370,47700,28500,before the first count,1550,350
+ITA:Carbonia-Iglesias,Carbonia-Iglesias,Italy,1200,17400,6380,47700,28500,before the first count,1550,350
 ITA:Carbonia-Iglesias,Carbonia-Iglesias,Italy,1300,29100,11300,74900,42000,before the first count,1550,250
 ITA:Carbonia-Iglesias,Carbonia-Iglesias,Italy,1400,17900,7340,43700,26900,before the first count,1550,150
 ITA:Carbonia-Iglesias,Carbonia-Iglesias,Italy,1500,19100,8660,42200,30200,count within 60 years,1550,50
@@ -6707,19 +6707,19 @@ ITA:Carbonia-Iglesias,Carbonia-Iglesias,Italy,1800,44300,22400,87800,60300,count
 ITA:Caserta,Caserta,Italy,1000,71900,34900,148000,77800,before the first count,1550,550
 ITA:Caserta,Caserta,Italy,1100,89100,44200,180000,97300,before the first count,1550,450
 ITA:Caserta,Caserta,Italy,1200,98200,49000,197000,127000,before the first count,1550,350
-ITA:Caserta,Caserta,Italy,1300,167000,88700,313000,187000,before the first count,1550,250
+ITA:Caserta,Caserta,Italy,1300,167000,88800,313000,187000,before the first count,1550,250
 ITA:Caserta,Caserta,Italy,1400,104000,57500,190000,120000,before the first count,1550,150
 ITA:Caserta,Caserta,Italy,1500,114000,67800,193000,135000,count within 60 years,1550,50
-ITA:Caserta,Caserta,Italy,1600,157000,94500,260000,199000,count within 60 years,1550,50
-ITA:Caserta,Caserta,Italy,1700,171000,107000,276000,202000,count within 60 years,1715,15
+ITA:Caserta,Caserta,Italy,1600,157000,94600,261000,199000,count within 60 years,1550,50
+ITA:Caserta,Caserta,Italy,1700,172000,107000,276000,202000,count within 60 years,1715,15
 ITA:Caserta,Caserta,Italy,1800,284000,202000,400000,273000,count within 60 years,1800,0
 ITA:Catania,Catania,Italy,1000,75500,36900,154000,87000,before the first count,1550,550
-ITA:Catania,Catania,Italy,1100,94400,47200,189000,109000,before the first count,1550,450
+ITA:Catania,Catania,Italy,1100,94500,47200,189000,109000,before the first count,1550,450
 ITA:Catania,Catania,Italy,1200,105000,53200,209000,142000,before the first count,1550,350
 ITA:Catania,Catania,Italy,1300,182000,98000,337000,209000,before the first count,1550,250
 ITA:Catania,Catania,Italy,1400,116000,64900,208000,134000,before the first count,1550,150
 ITA:Catania,Catania,Italy,1500,131000,78700,217000,151000,count within 60 years,1550,50
-ITA:Catania,Catania,Italy,1600,177000,108000,290000,222000,count within 60 years,1550,50
+ITA:Catania,Catania,Italy,1600,177000,109000,290000,222000,count within 60 years,1550,50
 ITA:Catania,Catania,Italy,1700,173000,108000,278000,226000,count within 60 years,1715,15
 ITA:Catania,Catania,Italy,1800,243000,194000,304000,328000,count within 60 years,1800,0
 ITA:Catanzaro,Catanzaro,Italy,1000,37100,16300,84500,33200,before the first count,1505,505
@@ -6727,31 +6727,31 @@ ITA:Catanzaro,Catanzaro,Italy,1100,46200,20700,103000,41500,before the first cou
 ITA:Catanzaro,Catanzaro,Italy,1200,51200,23400,112000,54300,before the first count,1505,305
 ITA:Catanzaro,Catanzaro,Italy,1300,87600,43000,178000,79900,before the first count,1505,205
 ITA:Catanzaro,Catanzaro,Italy,1400,55500,28700,107000,51100,before the first count,1505,105
-ITA:Catanzaro,Catanzaro,Italy,1500,61500,35300,107000,57500,count within 60 years,1505,5
+ITA:Catanzaro,Catanzaro,Italy,1500,61600,35300,107000,57500,count within 60 years,1505,5
 ITA:Catanzaro,Catanzaro,Italy,1600,91800,53400,158000,84800,count within 60 years,1595,5
-ITA:Catanzaro,Catanzaro,Italy,1700,81000,46000,143000,86100,count within 60 years,1715,15
+ITA:Catanzaro,Catanzaro,Italy,1700,81100,46100,143000,86100,count within 60 years,1715,15
 ITA:Catanzaro,Catanzaro,Italy,1800,136000,90300,205000,118000,count within 60 years,1800,0
-ITA:Chieti,Chieti,Italy,1000,42800,20500,89300,34000,before the first count,1505,505
-ITA:Chieti,Chieti,Italy,1100,53400,26300,109000,42500,before the first count,1505,405
-ITA:Chieti,Chieti,Italy,1200,59400,29700,119000,55600,before the first count,1505,305
-ITA:Chieti,Chieti,Italy,1300,102000,55300,188000,81800,before the first count,1505,205
-ITA:Chieti,Chieti,Italy,1400,64800,37200,113000,52400,before the first count,1505,105
-ITA:Chieti,Chieti,Italy,1500,72200,46900,111000,58900,count within 60 years,1505,5
-ITA:Chieti,Chieti,Italy,1600,91700,59600,141000,86900,count within 60 years,1595,5
-ITA:Chieti,Chieti,Italy,1700,102000,59700,174000,88200,count within 60 years,1715,15
-ITA:Chieti,Chieti,Italy,1800,176000,138000,224000,123000,count within 60 years,1800,0
+ITA:Chieti,Chieti,Italy,1000,43000,20600,89600,34000,before the first count,1505,505
+ITA:Chieti,Chieti,Italy,1100,53600,26400,109000,42500,before the first count,1505,405
+ITA:Chieti,Chieti,Italy,1200,59600,29800,119000,55600,before the first count,1505,305
+ITA:Chieti,Chieti,Italy,1300,102000,55500,188000,81800,before the first count,1505,205
+ITA:Chieti,Chieti,Italy,1400,64900,37300,113000,52400,before the first count,1505,105
+ITA:Chieti,Chieti,Italy,1500,72300,46900,111000,58900,count within 60 years,1505,5
+ITA:Chieti,Chieti,Italy,1600,91800,59700,141000,86900,count within 60 years,1595,5
+ITA:Chieti,Chieti,Italy,1700,103000,60600,176000,88200,count within 60 years,1715,15
+ITA:Chieti,Chieti,Italy,1800,178000,140000,227000,123000,count within 60 years,1800,0
 ITA:Como,Como,Italy,1000,35800,15500,82600,46600,before the first count,1550,550
 ITA:Como,Como,Italy,1100,44400,19600,100000,58300,before the first count,1550,450
 ITA:Como,Como,Italy,1200,48900,21900,109000,76100,before the first count,1550,350
-ITA:Como,Como,Italy,1300,83100,39700,174000,112000,before the first count,1550,250
+ITA:Como,Como,Italy,1300,83200,39700,174000,112000,before the first count,1550,250
 ITA:Como,Como,Italy,1400,52100,25900,105000,71900,before the first count,1550,150
 ITA:Como,Como,Italy,1500,57000,30800,105000,81100,count within 60 years,1550,50
 ITA:Como,Como,Italy,1600,85200,47300,153000,119000,count within 60 years,1550,50
 ITA:Como,Como,Italy,1700,84300,47900,148000,122000,count within 60 years,1715,15
 ITA:Como,Como,Italy,1800,121000,71100,207000,162000,count within 60 years,1800,0
-ITA:Cosenza,Cosenza,Italy,1000,92700,52200,165000,64600,before the first count,1505,505
+ITA:Cosenza,Cosenza,Italy,1000,92800,52200,165000,64600,before the first count,1505,505
 ITA:Cosenza,Cosenza,Italy,1100,117000,67900,202000,80700,before the first count,1505,405
-ITA:Cosenza,Cosenza,Italy,1200,132000,77900,225000,106000,before the first count,1505,305
+ITA:Cosenza,Cosenza,Italy,1200,132000,78000,225000,106000,before the first count,1505,305
 ITA:Cosenza,Cosenza,Italy,1300,232000,150000,360000,155000,before the first count,1505,205
 ITA:Cosenza,Cosenza,Italy,1400,152000,103000,223000,99400,before the first count,1505,105
 ITA:Cosenza,Cosenza,Italy,1500,175000,136000,225000,112000,count within 60 years,1505,5
@@ -6759,7 +6759,7 @@ ITA:Cosenza,Cosenza,Italy,1600,209000,165000,263000,165000,count within 60 years
 ITA:Cosenza,Cosenza,Italy,1700,194000,123000,306000,167000,count within 60 years,1715,15
 ITA:Cosenza,Cosenza,Italy,1800,306000,247000,377000,233000,count within 60 years,1800,0
 ITA:Cremona,Cremona,Italy,1000,67700,36600,125000,29000,before the first count,1542,542
-ITA:Cremona,Cremona,Italy,1100,88500,49500,159000,36200,before the first count,1542,442
+ITA:Cremona,Cremona,Italy,1100,88600,49500,159000,36200,before the first count,1542,442
 ITA:Cremona,Cremona,Italy,1200,105000,59500,184000,47400,before the first count,1542,342
 ITA:Cremona,Cremona,Italy,1300,194000,121000,312000,69600,before the first count,1542,242
 ITA:Cremona,Cremona,Italy,1400,137000,90000,208000,44600,before the first count,1542,142
@@ -6777,7 +6777,7 @@ ITA:Crotone,Crotone,Italy,1600,44300,26600,74000,34800,count within 60 years,159
 ITA:Crotone,Crotone,Italy,1700,39700,20300,77700,35400,count within 60 years,1715,15
 ITA:Crotone,Crotone,Italy,1800,65200,48000,88600,48700,count within 60 years,1800,0
 ITA:Cuneo,Cuneo,Italy,1000,124000,65000,236000,52400,before the first count,1550,550
-ITA:Cuneo,Cuneo,Italy,1100,157000,84100,292000,65500,before the first count,1550,450
+ITA:Cuneo,Cuneo,Italy,1100,157000,84200,292000,65500,before the first count,1550,450
 ITA:Cuneo,Cuneo,Italy,1200,177000,96000,328000,85700,before the first count,1550,350
 ITA:Cuneo,Cuneo,Italy,1300,312000,181000,537000,126000,before the first count,1550,250
 ITA:Cuneo,Cuneo,Italy,1400,204000,122000,341000,80700,before the first count,1550,150
@@ -6801,16 +6801,16 @@ ITA:Fermo,Fermo,Italy,1300,51400,22500,118000,31000,before the first count,1550,
 ITA:Fermo,Fermo,Italy,1400,33900,15700,73300,19900,before the first count,1550,150
 ITA:Fermo,Fermo,Italy,1500,39600,20300,77300,22300,count within 60 years,1550,50
 ITA:Fermo,Fermo,Italy,1600,59000,31400,111000,32900,count within 60 years,1550,50
-ITA:Fermo,Fermo,Italy,1700,59000,32500,107000,33500,count within 60 years,1701,1
+ITA:Fermo,Fermo,Italy,1700,59100,32500,107000,33500,count within 60 years,1701,1
 ITA:Fermo,Fermo,Italy,1800,71000,52600,95900,49700,count within 60 years,1800,0
 ITA:Ferrara,Ferrara,Italy,1000,45300,20500,100000,30100,before the first count,1550,550
 ITA:Ferrara,Ferrara,Italy,1100,57500,26600,124000,37700,before the first count,1550,450
 ITA:Ferrara,Ferrara,Italy,1200,65300,30700,139000,49300,before the first count,1550,350
 ITA:Ferrara,Ferrara,Italy,1300,115000,58000,229000,72500,before the first count,1550,250
-ITA:Ferrara,Ferrara,Italy,1400,75900,39900,144000,46400,before the first count,1550,150
+ITA:Ferrara,Ferrara,Italy,1400,75900,40000,144000,46400,before the first count,1550,150
 ITA:Ferrara,Ferrara,Italy,1500,88500,50800,154000,52200,count within 60 years,1550,50
 ITA:Ferrara,Ferrara,Italy,1600,132000,78700,222000,76900,count within 60 years,1550,50
-ITA:Ferrara,Ferrara,Italy,1700,145000,90000,235000,78100,count within 60 years,1701,1
+ITA:Ferrara,Ferrara,Italy,1700,146000,90000,235000,78100,count within 60 years,1701,1
 ITA:Ferrara,Ferrara,Italy,1800,137000,106000,177000,110000,count within 60 years,1800,0
 ITA:Firenze,Firenze,Italy,1000,84300,41900,170000,82800,before the first count,1550,550
 ITA:Firenze,Firenze,Italy,1100,105000,53500,207000,103000,before the first count,1550,450
@@ -6821,14 +6821,14 @@ ITA:Firenze,Firenze,Italy,1500,143000,87200,235000,143000,count within 60 years,
 ITA:Firenze,Firenze,Italy,1600,224000,141000,357000,211000,count within 60 years,1550,50
 ITA:Firenze,Firenze,Italy,1700,235000,152000,365000,215000,count within 60 years,1715,15
 ITA:Firenze,Firenze,Italy,1800,294000,191000,452000,297000,count within 60 years,1800,0
-ITA:Foggia,Foggia,Italy,1000,44700,23100,86500,57500,before the first count,1505,505
-ITA:Foggia,Foggia,Italy,1100,54800,29100,103000,71900,before the first count,1505,405
-ITA:Foggia,Foggia,Italy,1200,59600,32200,110000,94000,before the first count,1505,305
-ITA:Foggia,Foggia,Italy,1300,99500,58800,168000,138000,before the first count,1505,205
-ITA:Foggia,Foggia,Italy,1400,61000,38400,96800,88500,before the first count,1505,105
-ITA:Foggia,Foggia,Italy,1500,64900,48000,87700,99500,count within 60 years,1505,5
-ITA:Foggia,Foggia,Italy,1600,74400,55400,99900,147000,count within 60 years,1595,5
-ITA:Foggia,Foggia,Italy,1700,114000,68000,192000,149000,count within 60 years,1715,15
+ITA:Foggia,Foggia,Italy,1000,44800,23200,86600,57500,before the first count,1505,505
+ITA:Foggia,Foggia,Italy,1100,54900,29200,103000,71900,before the first count,1505,405
+ITA:Foggia,Foggia,Italy,1200,59700,32300,111000,94000,before the first count,1505,305
+ITA:Foggia,Foggia,Italy,1300,99600,58800,169000,138000,before the first count,1505,205
+ITA:Foggia,Foggia,Italy,1400,61100,38500,96900,88500,before the first count,1505,105
+ITA:Foggia,Foggia,Italy,1500,65000,48100,87800,99500,count within 60 years,1505,5
+ITA:Foggia,Foggia,Italy,1600,74500,55500,100000,147000,count within 60 years,1595,5
+ITA:Foggia,Foggia,Italy,1700,115000,68100,193000,149000,count within 60 years,1715,15
 ITA:Foggia,Foggia,Italy,1800,160000,125000,204000,207000,count within 60 years,1800,0
 ITA:Forlì-Cesena,Forlì-Cesena,Italy,1000,27600,11400,66800,33600,before the first count,1550,550
 ITA:Forlì-Cesena,Forlì-Cesena,Italy,1100,34200,14400,81000,42000,before the first count,1550,450
@@ -6836,13 +6836,13 @@ ITA:Forlì-Cesena,Forlì-Cesena,Italy,1200,37700,16100,88300,55000,before the fi
 ITA:Forlì-Cesena,Forlì-Cesena,Italy,1300,64100,29200,141000,80800,before the first count,1550,250
 ITA:Forlì-Cesena,Forlì-Cesena,Italy,1400,40200,19200,84300,51700,before the first count,1550,150
 ITA:Forlì-Cesena,Forlì-Cesena,Italy,1500,44000,22900,84500,58200,count within 60 years,1550,50
-ITA:Forlì-Cesena,Forlì-Cesena,Italy,1600,65600,35400,121000,85800,count within 60 years,1550,50
-ITA:Forlì-Cesena,Forlì-Cesena,Italy,1700,72200,40800,127000,87200,count within 60 years,1701,1
+ITA:Forlì-Cesena,Forlì-Cesena,Italy,1600,65600,35500,121000,85800,count within 60 years,1550,50
+ITA:Forlì-Cesena,Forlì-Cesena,Italy,1700,72200,40800,128000,87200,count within 60 years,1701,1
 ITA:Forlì-Cesena,Forlì-Cesena,Italy,1800,88700,56300,140000,123000,count within 60 years,1800,0
 ITA:Frosinone,Frosinone,Italy,1000,38400,16900,87600,43100,before the first count,1550,550
 ITA:Frosinone,Frosinone,Italy,1100,47800,21400,106000,53900,before the first count,1550,450
 ITA:Frosinone,Frosinone,Italy,1200,52800,23900,117000,70500,before the first count,1550,350
-ITA:Frosinone,Frosinone,Italy,1300,90100,43600,186000,104000,before the first count,1550,250
+ITA:Frosinone,Frosinone,Italy,1300,90000,43600,186000,104000,before the first count,1550,250
 ITA:Frosinone,Frosinone,Italy,1400,56800,28600,113000,66300,before the first count,1550,150
 ITA:Frosinone,Frosinone,Italy,1500,62600,34300,114000,74600,count within 60 years,1550,50
 ITA:Frosinone,Frosinone,Italy,1600,90200,51000,160000,110000,count within 60 years,1550,50
@@ -6853,7 +6853,7 @@ ITA:Genova,Genova,Italy,1100,88600,43900,179000,96300,before the first count,155
 ITA:Genova,Genova,Italy,1200,98800,49400,198000,126000,before the first count,1550,350
 ITA:Genova,Genova,Italy,1300,170000,90900,318000,185000,before the first count,1550,250
 ITA:Genova,Genova,Italy,1400,109000,60200,196000,118000,before the first count,1550,150
-ITA:Genova,Genova,Italy,1500,122000,72800,204000,133000,count within 60 years,1550,50
+ITA:Genova,Genova,Italy,1500,122000,72900,204000,133000,count within 60 years,1550,50
 ITA:Genova,Genova,Italy,1600,180000,110000,295000,197000,count within 60 years,1550,50
 ITA:Genova,Genova,Italy,1700,180000,129000,251000,200000,between counts,1800,100
 ITA:Genova,Genova,Italy,1800,232000,185000,290000,266000,count within 60 years,1800,0
@@ -6879,53 +6879,53 @@ ITA:Imperia,Imperia,Italy,1000,26000,10600,63700,20300,before the first count,15
 ITA:Imperia,Imperia,Italy,1100,32700,13700,78100,25300,before the first count,1550,450
 ITA:Imperia,Imperia,Italy,1200,36700,15600,86300,33100,before the first count,1550,350
 ITA:Imperia,Imperia,Italy,1300,64100,29200,141000,48800,before the first count,1550,250
-ITA:Imperia,Imperia,Italy,1400,41400,19800,86400,31400,before the first count,1550,150
+ITA:Imperia,Imperia,Italy,1400,41400,19800,86500,31400,before the first count,1550,150
 ITA:Imperia,Imperia,Italy,1500,47100,24800,89500,35800,count within 60 years,1550,50
-ITA:Imperia,Imperia,Italy,1600,70100,37700,131000,52100,count within 60 years,1550,50
+ITA:Imperia,Imperia,Italy,1600,70200,37700,131000,52100,count within 60 years,1550,50
 ITA:Imperia,Imperia,Italy,1700,69900,40500,120000,53500,between counts,1800,100
 ITA:Imperia,Imperia,Italy,1800,89700,57000,141000,69900,count within 60 years,1800,0
 ITA:Isernia,Isernia,Italy,1000,19100,8720,41700,8660,before the first count,1505,505
 ITA:Isernia,Isernia,Italy,1100,23600,11100,50000,10800,before the first count,1505,405
-ITA:Isernia,Isernia,Italy,1200,25900,12500,53600,14200,before the first count,1505,305
-ITA:Isernia,Isernia,Italy,1300,43900,23300,82600,20800,before the first count,1505,205
+ITA:Isernia,Isernia,Italy,1200,25900,12600,53600,14200,before the first count,1505,305
+ITA:Isernia,Isernia,Italy,1300,43900,23400,82600,20800,before the first count,1505,205
 ITA:Isernia,Isernia,Italy,1400,27400,15900,47300,13300,before the first count,1505,105
 ITA:Isernia,Isernia,Italy,1500,29900,21000,42500,15000,count within 60 years,1505,5
 ITA:Isernia,Isernia,Italy,1600,45200,32500,62900,22100,count within 60 years,1595,5
-ITA:Isernia,Isernia,Italy,1700,56300,30400,104000,22500,count within 60 years,1715,15
-ITA:Isernia,Isernia,Italy,1800,112000,85800,147000,31500,count within 60 years,1800,0
-ITA:L'Aquila,L'Aquila,Italy,1000,56500,28200,113000,29300,before the first count,1505,505
-ITA:L'Aquila,L'Aquila,Italy,1100,71200,36500,139000,36700,before the first count,1505,405
-ITA:L'Aquila,L'Aquila,Italy,1200,80300,41900,154000,48000,before the first count,1505,305
-ITA:L'Aquila,L'Aquila,Italy,1300,140000,79400,247000,70500,before the first count,1505,205
-ITA:L'Aquila,L'Aquila,Italy,1400,91200,54500,152000,45100,before the first count,1505,105
-ITA:L'Aquila,L'Aquila,Italy,1500,105000,70300,156000,50800,count within 60 years,1505,5
-ITA:L'Aquila,L'Aquila,Italy,1600,128000,85800,190000,74900,count within 60 years,1595,5
-ITA:L'Aquila,L'Aquila,Italy,1700,120000,72000,201000,76100,count within 60 years,1715,15
-ITA:L'Aquila,L'Aquila,Italy,1800,206000,163000,260000,101000,count within 60 years,1800,0
+ITA:Isernia,Isernia,Italy,1700,56400,30400,104000,22500,count within 60 years,1715,15
+ITA:Isernia,Isernia,Italy,1800,112000,85900,147000,31500,count within 60 years,1800,0
+ITA:L'Aquila,L'Aquila,Italy,1000,56100,28000,113000,29300,before the first count,1505,505
+ITA:L'Aquila,L'Aquila,Italy,1100,70700,36200,138000,36700,before the first count,1505,405
+ITA:L'Aquila,L'Aquila,Italy,1200,79700,41600,153000,48000,before the first count,1505,305
+ITA:L'Aquila,L'Aquila,Italy,1300,139000,78800,246000,70500,before the first count,1505,205
+ITA:L'Aquila,L'Aquila,Italy,1400,90500,54100,152000,45100,before the first count,1505,105
+ITA:L'Aquila,L'Aquila,Italy,1500,104000,69700,155000,50800,count within 60 years,1505,5
+ITA:L'Aquila,L'Aquila,Italy,1600,127000,85100,189000,74900,count within 60 years,1595,5
+ITA:L'Aquila,L'Aquila,Italy,1700,119000,71100,199000,76100,count within 60 years,1715,15
+ITA:L'Aquila,L'Aquila,Italy,1800,204000,161000,257000,101000,count within 60 years,1800,0
 ITA:La Spezia,La Spezia,Italy,1000,27300,11300,66300,17400,before the first count,1550,550
-ITA:La Spezia,La Spezia,Italy,1100,34600,14600,81800,21800,before the first count,1550,450
+ITA:La Spezia,La Spezia,Italy,1100,34600,14600,81900,21800,before the first count,1550,450
 ITA:La Spezia,La Spezia,Italy,1200,39300,16900,91300,28500,before the first count,1550,350
-ITA:La Spezia,La Spezia,Italy,1300,69200,32000,150000,41900,before the first count,1550,250
+ITA:La Spezia,La Spezia,Italy,1300,69300,32000,150000,41900,before the first count,1550,250
 ITA:La Spezia,La Spezia,Italy,1400,45600,22200,93600,26800,before the first count,1550,150
-ITA:La Spezia,La Spezia,Italy,1500,53000,28400,99000,30200,count within 60 years,1550,50
+ITA:La Spezia,La Spezia,Italy,1500,53000,28400,99100,30200,count within 60 years,1550,50
 ITA:La Spezia,La Spezia,Italy,1600,77700,42300,143000,44500,count within 60 years,1550,50
 ITA:La Spezia,La Spezia,Italy,1700,78800,52600,118000,45200,between counts,1800,100
 ITA:La Spezia,La Spezia,Italy,1800,101000,76400,133000,64000,count within 60 years,1800,0
 ITA:Latina,Latina,Italy,1000,35300,15300,81700,44200,before the first count,1550,550
 ITA:Latina,Latina,Italy,1100,43800,19400,99300,55200,before the first count,1550,450
 ITA:Latina,Latina,Italy,1200,48500,21700,108000,72200,before the first count,1550,350
-ITA:Latina,Latina,Italy,1300,82600,39400,173000,106000,before the first count,1550,250
+ITA:Latina,Latina,Italy,1300,82600,39300,173000,106000,before the first count,1550,250
 ITA:Latina,Latina,Italy,1400,52000,25900,105000,68000,before the first count,1550,150
 ITA:Latina,Latina,Italy,1500,57300,31000,106000,76500,count within 60 years,1550,50
 ITA:Latina,Latina,Italy,1600,83000,46400,148000,113000,count within 60 years,1550,50
 ITA:Latina,Latina,Italy,1700,94400,55400,161000,115000,count within 60 years,1701,1
 ITA:Latina,Latina,Italy,1800,112000,85200,146000,158000,count within 60 years,1800,0
-ITA:Lecce,Lecce,Italy,1000,39200,17400,88600,70600,before the first count,1505,505
+ITA:Lecce,Lecce,Italy,1000,39300,17400,88600,70600,before the first count,1505,505
 ITA:Lecce,Lecce,Italy,1100,47700,21500,106000,88300,before the first count,1505,405
 ITA:Lecce,Lecce,Italy,1200,51200,23400,112000,115000,before the first count,1505,305
-ITA:Lecce,Lecce,Italy,1300,84100,41000,172000,170000,before the first count,1505,205
+ITA:Lecce,Lecce,Italy,1300,84200,41000,173000,170000,before the first count,1505,205
 ITA:Lecce,Lecce,Italy,1400,50600,25800,99200,109000,before the first count,1505,105
-ITA:Lecce,Lecce,Italy,1500,52400,29500,93200,122000,count within 60 years,1505,5
+ITA:Lecce,Lecce,Italy,1500,52400,29500,93300,122000,count within 60 years,1505,5
 ITA:Lecce,Lecce,Italy,1600,136000,83500,223000,180000,count within 60 years,1595,5
 ITA:Lecce,Lecce,Italy,1700,84600,48300,148000,183000,count within 60 years,1715,15
 ITA:Lecce,Lecce,Italy,1800,131000,77200,221000,257000,count within 60 years,1800,0
@@ -6936,7 +6936,7 @@ ITA:Lecco,Lecco,Italy,1300,44100,18700,104000,60300,before the first count,1550,
 ITA:Lecco,Lecco,Italy,1400,27600,12300,62000,38600,before the first count,1550,150
 ITA:Lecco,Lecco,Italy,1500,30200,14800,61600,43400,count within 60 years,1550,50
 ITA:Lecco,Lecco,Italy,1600,45000,22700,89300,64100,count within 60 years,1550,50
-ITA:Lecco,Lecco,Italy,1700,44600,23100,86100,65100,count within 60 years,1715,15
+ITA:Lecco,Lecco,Italy,1700,44600,23100,86200,65100,count within 60 years,1715,15
 ITA:Lecco,Lecco,Italy,1800,64300,34400,120000,86900,count within 60 years,1800,0
 ITA:Livorno,Livorno,Italy,1000,38200,16700,87100,31300,before the first count,1550,550
 ITA:Livorno,Livorno,Italy,1100,47900,21500,107000,39100,before the first count,1550,450
@@ -6953,7 +6953,7 @@ ITA:Lodi,Lodi,Italy,1200,45900,23700,89000,61600,before the first count,1542,342
 ITA:Lodi,Lodi,Italy,1300,77600,43500,138000,90600,before the first count,1542,242
 ITA:Lodi,Lodi,Italy,1400,48400,28800,81300,58000,before the first count,1542,142
 ITA:Lodi,Lodi,Italy,1500,52600,35700,77400,65200,count within 60 years,1542,42
-ITA:Lodi,Lodi,Italy,1600,76100,41600,139000,96200,count within 60 years,1550,50
+ITA:Lodi,Lodi,Italy,1600,76200,41600,139000,96200,count within 60 years,1550,50
 ITA:Lodi,Lodi,Italy,1700,75500,42300,135000,97700,count within 60 years,1715,15
 ITA:Lodi,Lodi,Italy,1800,137000,106000,178000,124000,count within 60 years,1800,0
 ITA:Lucca,Lucca,Italy,1000,41500,18500,93400,34000,before the first count,1550,550
@@ -6963,7 +6963,7 @@ ITA:Lucca,Lucca,Italy,1300,101000,50000,206000,81600,before the first count,1550
 ITA:Lucca,Lucca,Italy,1400,65400,33700,127000,52200,before the first count,1550,150
 ITA:Lucca,Lucca,Italy,1500,74200,41600,132000,58800,count within 60 years,1550,50
 ITA:Lucca,Lucca,Italy,1600,116000,67400,200000,86700,count within 60 years,1550,50
-ITA:Lucca,Lucca,Italy,1700,120000,90200,159000,88000,count within 60 years,1715,15
+ITA:Lucca,Lucca,Italy,1700,120000,90300,159000,88000,count within 60 years,1715,15
 ITA:Lucca,Lucca,Italy,1800,141000,109000,181000,120000,count within 60 years,1800,0
 ITA:Macerata,Macerata,Italy,1000,59300,28000,126000,28000,before the first count,1550,550
 ITA:Macerata,Macerata,Italy,1100,75600,36600,156000,35000,before the first count,1550,450
@@ -6974,12 +6974,12 @@ ITA:Macerata,Macerata,Italy,1500,121000,72300,203000,48400,count within 60 years
 ITA:Macerata,Macerata,Italy,1600,181000,112000,293000,71400,count within 60 years,1550,50
 ITA:Macerata,Macerata,Italy,1700,180000,114000,284000,72500,count within 60 years,1701,1
 ITA:Macerata,Macerata,Italy,1800,211000,167000,265000,101000,count within 60 years,1800,0
-ITA:Mantova,Mantova,Italy,1000,55300,29200,105000,38100,before the first count,1550,550
+ITA:Mantova,Mantova,Italy,1000,55400,29200,105000,38100,before the first count,1550,550
 ITA:Mantova,Mantova,Italy,1100,69300,37600,128000,47600,before the first count,1550,450
 ITA:Mantova,Mantova,Italy,1200,77500,42500,141000,62300,before the first count,1550,350
 ITA:Mantova,Mantova,Italy,1300,134000,79900,224000,91600,before the first count,1550,250
 ITA:Mantova,Mantova,Italy,1400,85900,53900,137000,58600,before the first count,1550,150
-ITA:Mantova,Mantova,Italy,1500,96700,68100,137000,65900,count within 60 years,1550,50
+ITA:Mantova,Mantova,Italy,1500,96800,68200,137000,65900,count within 60 years,1550,50
 ITA:Mantova,Mantova,Italy,1600,162000,119000,222000,97200,count within 60 years,1550,50
 ITA:Mantova,Mantova,Italy,1700,166000,118000,233000,98700,between counts,1800,100
 ITA:Mantova,Mantova,Italy,1800,212000,168000,267000,129000,count within 60 years,1800,0
@@ -6987,7 +6987,7 @@ ITA:Massa-Carrara,Massa-Carrara,Italy,1000,21400,8410,54500,18300,before the fir
 ITA:Massa-Carrara,Massa-Carrara,Italy,1100,26700,10700,66400,22900,before the first count,1550,450
 ITA:Massa-Carrara,Massa-Carrara,Italy,1200,29700,12100,72700,30000,before the first count,1550,350
 ITA:Massa-Carrara,Massa-Carrara,Italy,1300,50900,22200,117000,44100,before the first count,1550,250
-ITA:Massa-Carrara,Massa-Carrara,Italy,1400,32400,14900,70500,28200,before the first count,1550,150
+ITA:Massa-Carrara,Massa-Carrara,Italy,1400,32400,14900,70600,28200,before the first count,1550,150
 ITA:Massa-Carrara,Massa-Carrara,Italy,1500,36100,18200,71400,31700,count within 60 years,1550,50
 ITA:Massa-Carrara,Massa-Carrara,Italy,1600,56600,29400,109000,46800,count within 60 years,1550,50
 ITA:Massa-Carrara,Massa-Carrara,Italy,1700,57400,32400,102000,47600,between counts,1800,100
@@ -6995,10 +6995,10 @@ ITA:Massa-Carrara,Massa-Carrara,Italy,1800,72200,44700,116000,58400,count within
 ITA:Matera,Matera,Italy,1000,34000,15700,73500,21900,before the first count,1505,505
 ITA:Matera,Matera,Italy,1100,42400,20100,89200,27400,before the first count,1505,405
 ITA:Matera,Matera,Italy,1200,47100,22800,97200,35800,before the first count,1505,305
-ITA:Matera,Matera,Italy,1300,80600,42300,154000,52700,before the first count,1505,205
+ITA:Matera,Matera,Italy,1300,80700,42400,154000,52700,before the first count,1505,205
 ITA:Matera,Matera,Italy,1400,51200,28600,91700,33700,before the first count,1505,105
-ITA:Matera,Matera,Italy,1500,56900,36100,89700,38000,count within 60 years,1505,5
-ITA:Matera,Matera,Italy,1600,78200,49900,122000,56000,count within 60 years,1595,5
+ITA:Matera,Matera,Italy,1500,56900,36100,89800,38000,count within 60 years,1505,5
+ITA:Matera,Matera,Italy,1600,78200,50000,122000,56000,count within 60 years,1595,5
 ITA:Matera,Matera,Italy,1700,81200,46100,143000,56800,count within 60 years,1715,15
 ITA:Matera,Matera,Italy,1800,133000,87800,201000,77300,count within 60 years,1800,0
 ITA:Medio Campidano,Medio Campidano,Italy,1000,9480,3100,29000,10800,before the first count,1550,550
@@ -7012,9 +7012,9 @@ ITA:Medio Campidano,Medio Campidano,Italy,1700,22300,10300,48500,28000,count wit
 ITA:Medio Campidano,Medio Campidano,Italy,1800,33400,16100,69400,41900,count within 60 years,1800,0
 ITA:Messina,Messina,Italy,1000,65200,31200,136000,58400,before the first count,1550,550
 ITA:Messina,Messina,Italy,1100,81800,40000,167000,73000,before the first count,1550,450
-ITA:Messina,Messina,Italy,1200,91500,45300,185000,95400,before the first count,1550,350
+ITA:Messina,Messina,Italy,1200,91600,45300,185000,95400,before the first count,1550,350
 ITA:Messina,Messina,Italy,1300,159000,83800,300000,140000,before the first count,1550,250
-ITA:Messina,Messina,Italy,1400,102000,55900,186000,89800,before the first count,1550,150
+ITA:Messina,Messina,Italy,1400,102000,56000,186000,89800,before the first count,1550,150
 ITA:Messina,Messina,Italy,1500,115000,68500,194000,101000,count within 60 years,1550,50
 ITA:Messina,Messina,Italy,1600,158000,95000,261000,149000,count within 60 years,1550,50
 ITA:Messina,Messina,Italy,1700,154000,94900,251000,151000,count within 60 years,1715,15
@@ -7033,7 +7033,7 @@ ITA:Modena,Modena,Italy,1100,58100,29600,114000,65400,before the first count,180
 ITA:Modena,Modena,Italy,1200,64500,33000,126000,85500,before the first count,1800,600
 ITA:Modena,Modena,Italy,1300,110000,59600,204000,126000,before the first count,1800,500
 ITA:Modena,Modena,Italy,1400,69900,38300,128000,80400,before the first count,1800,400
-ITA:Modena,Modena,Italy,1500,77500,44200,136000,90500,before the first count,1800,300
+ITA:Modena,Modena,Italy,1500,77600,44300,136000,90500,before the first count,1800,300
 ITA:Modena,Modena,Italy,1600,119000,72700,194000,133000,before the first count,1800,200
 ITA:Modena,Modena,Italy,1700,123000,82000,184000,136000,before the first count,1800,100
 ITA:Modena,Modena,Italy,1800,156000,122000,200000,193000,count within 60 years,1800,0
@@ -7049,20 +7049,20 @@ ITA:Monza e Brianza,Monza e Brianza,Italy,1800,71800,44500,116000,229000,count w
 ITA:Napoli,Napoli,Italy,1000,210000,118000,375000,246000,before the first count,1550,550
 ITA:Napoli,Napoli,Italy,1100,261000,149000,457000,308000,before the first count,1550,450
 ITA:Napoli,Napoli,Italy,1200,289000,166000,504000,402000,before the first count,1550,350
-ITA:Napoli,Napoli,Italy,1300,494000,304000,803000,591000,before the first count,1550,250
+ITA:Napoli,Napoli,Italy,1300,494000,304000,804000,591000,before the first count,1550,250
 ITA:Napoli,Napoli,Italy,1400,312000,196000,497000,379000,before the first count,1550,150
 ITA:Napoli,Napoli,Italy,1500,345000,231000,515000,426000,count within 60 years,1550,50
-ITA:Napoli,Napoli,Italy,1600,467000,318000,687000,628000,count within 60 years,1550,50
-ITA:Napoli,Napoli,Italy,1700,510000,356000,730000,638000,count within 60 years,1715,15
+ITA:Napoli,Napoli,Italy,1600,468000,318000,687000,628000,count within 60 years,1550,50
+ITA:Napoli,Napoli,Italy,1700,510000,356000,731000,638000,count within 60 years,1715,15
 ITA:Napoli,Napoli,Italy,1800,840000,714000,989000,916000,count within 60 years,1800,0
-ITA:Novara,Novara,Italy,1000,39500,20000,78100,55000,before the first count,1542,542
-ITA:Novara,Novara,Italy,1100,48800,25300,93900,68700,before the first count,1542,442
+ITA:Novara,Novara,Italy,1000,39500,20000,78200,55000,before the first count,1542,542
+ITA:Novara,Novara,Italy,1100,48800,25300,94000,68700,before the first count,1542,442
 ITA:Novara,Novara,Italy,1200,53500,28100,102000,89800,before the first count,1542,342
 ITA:Novara,Novara,Italy,1300,90100,51500,158000,132000,before the first count,1542,242
 ITA:Novara,Novara,Italy,1400,56000,33800,92600,84500,before the first count,1542,142
 ITA:Novara,Novara,Italy,1500,60600,41600,88100,95100,count within 60 years,1542,42
 ITA:Novara,Novara,Italy,1600,80500,44400,146000,140000,count within 60 years,1550,50
-ITA:Novara,Novara,Italy,1700,78900,44500,140000,142000,count within 60 years,1715,15
+ITA:Novara,Novara,Italy,1700,79000,44500,140000,142000,count within 60 years,1715,15
 ITA:Novara,Novara,Italy,1800,125000,95800,162000,157000,count within 60 years,1800,0
 ITA:Nuoro,Nuoro,Italy,1000,16700,6210,44600,13500,before the first count,1550,550
 ITA:Nuoro,Nuoro,Italy,1100,20500,7790,53800,16800,before the first count,1550,450
@@ -7088,14 +7088,14 @@ ITA:Olbia-Tempio,Olbia-Tempio,Italy,1200,22100,8520,57500,27500,before the first
 ITA:Olbia-Tempio,Olbia-Tempio,Italy,1300,36800,15100,90000,40400,before the first count,1550,250
 ITA:Olbia-Tempio,Olbia-Tempio,Italy,1400,22500,9650,52400,25900,before the first count,1550,150
 ITA:Olbia-Tempio,Olbia-Tempio,Italy,1500,23800,11200,50500,29100,count within 60 years,1550,50
-ITA:Olbia-Tempio,Olbia-Tempio,Italy,1600,36600,17800,75300,42900,count within 60 years,1550,50
+ITA:Olbia-Tempio,Olbia-Tempio,Italy,1600,36700,17800,75300,42900,count within 60 years,1550,50
 ITA:Olbia-Tempio,Olbia-Tempio,Italy,1700,37800,19100,75000,43600,count within 60 years,1715,15
 ITA:Olbia-Tempio,Olbia-Tempio,Italy,1800,57100,34400,94800,53500,count within 60 years,1800,0
 ITA:Oristrano,Oristrano,Italy,1000,14900,5410,40900,14800,before the first count,1550,550
 ITA:Oristrano,Oristrano,Italy,1100,18300,6780,49200,18500,before the first count,1550,450
 ITA:Oristrano,Oristrano,Italy,1200,19900,7480,52900,24200,before the first count,1550,350
 ITA:Oristrano,Oristrano,Italy,1300,33300,13300,83100,35600,before the first count,1550,250
-ITA:Oristrano,Oristrano,Italy,1400,20500,8610,48600,22800,before the first count,1550,150
+ITA:Oristrano,Oristrano,Italy,1400,20500,8620,48600,22800,before the first count,1550,150
 ITA:Oristrano,Oristrano,Italy,1500,21800,10100,47100,25600,count within 60 years,1550,50
 ITA:Oristrano,Oristrano,Italy,1600,33500,16100,69900,37800,count within 60 years,1550,50
 ITA:Oristrano,Oristrano,Italy,1700,34300,17000,69100,38400,count within 60 years,1715,15
@@ -7118,10 +7118,10 @@ ITA:Palermo,Palermo,Italy,1500,196000,124000,310000,204000,count within 60 years
 ITA:Palermo,Palermo,Italy,1600,265000,170000,413000,300000,count within 60 years,1550,50
 ITA:Palermo,Palermo,Italy,1700,264000,172000,404000,305000,count within 60 years,1715,15
 ITA:Palermo,Palermo,Italy,1800,372000,305000,455000,426000,count within 60 years,1800,0
-ITA:Parma,Parma,Italy,1000,60000,29300,123000,37400,before the first count,1800,800
+ITA:Parma,Parma,Italy,1000,60100,29300,123000,37400,before the first count,1800,800
 ITA:Parma,Parma,Italy,1100,75700,37600,152000,46700,before the first count,1800,700
 ITA:Parma,Parma,Italy,1200,85200,42500,171000,61100,before the first count,1800,600
-ITA:Parma,Parma,Italy,1300,149000,78300,282000,89800,before the first count,1800,500
+ITA:Parma,Parma,Italy,1300,149000,78300,283000,89800,before the first count,1800,500
 ITA:Parma,Parma,Italy,1400,96600,51500,181000,57500,before the first count,1800,400
 ITA:Parma,Parma,Italy,1500,111000,61400,199000,64700,before the first count,1800,300
 ITA:Parma,Parma,Italy,1600,170000,99900,289000,95400,before the first count,1800,200
@@ -7129,7 +7129,7 @@ ITA:Parma,Parma,Italy,1700,172000,108000,274000,96900,before the first count,180
 ITA:Parma,Parma,Italy,1800,220000,152000,316000,134000,count within 60 years,1800,0
 ITA:Pavia,Pavia,Italy,1000,72200,39300,132000,56200,before the first count,1542,542
 ITA:Pavia,Pavia,Italy,1100,89300,49900,160000,70300,before the first count,1542,442
-ITA:Pavia,Pavia,Italy,1200,98200,55500,174000,91900,before the first count,1542,342
+ITA:Pavia,Pavia,Italy,1200,98300,55500,174000,91900,before the first count,1542,342
 ITA:Pavia,Pavia,Italy,1300,166000,102000,271000,135000,before the first count,1542,242
 ITA:Pavia,Pavia,Italy,1400,104000,66800,162000,86500,before the first count,1542,142
 ITA:Pavia,Pavia,Italy,1500,113000,81600,157000,97300,count within 60 years,1542,42
@@ -7151,46 +7151,46 @@ ITA:Pesaro e Urbino,Pesaro e Urbino,Italy,1200,63600,29700,136000,53700,before t
 ITA:Pesaro e Urbino,Pesaro e Urbino,Italy,1300,111000,55500,222000,77800,before the first count,1550,250
 ITA:Pesaro e Urbino,Pesaro e Urbino,Italy,1400,71600,37400,137000,50900,before the first count,1550,150
 ITA:Pesaro e Urbino,Pesaro e Urbino,Italy,1500,81300,46200,143000,56900,count within 60 years,1550,50
-ITA:Pesaro e Urbino,Pesaro e Urbino,Italy,1600,121000,71500,206000,82600,count within 60 years,1550,50
+ITA:Pesaro e Urbino,Pesaro e Urbino,Italy,1600,122000,71500,207000,82600,count within 60 years,1550,50
 ITA:Pesaro e Urbino,Pesaro e Urbino,Italy,1700,120000,72800,199000,83900,count within 60 years,1701,1
 ITA:Pesaro e Urbino,Pesaro e Urbino,Italy,1800,157000,123000,202000,115000,count within 60 years,1800,0
-ITA:Pescara,Pescara,Italy,1000,23900,10400,54700,24000,before the first count,1505,505
-ITA:Pescara,Pescara,Italy,1100,29900,13400,66600,30000,before the first count,1505,405
-ITA:Pescara,Pescara,Italy,1200,33300,15300,72600,39300,before the first count,1505,305
-ITA:Pescara,Pescara,Italy,1300,57400,28600,115000,57800,before the first count,1505,205
-ITA:Pescara,Pescara,Italy,1400,36700,19600,68700,37000,before the first count,1505,105
-ITA:Pescara,Pescara,Italy,1500,41200,25300,67200,41600,count within 60 years,1505,5
-ITA:Pescara,Pescara,Italy,1600,50300,30600,82700,61400,count within 60 years,1595,5
-ITA:Pescara,Pescara,Italy,1700,48500,25600,91900,62300,count within 60 years,1715,15
-ITA:Pescara,Pescara,Italy,1800,83300,62400,111000,86700,count within 60 years,1800,0
+ITA:Pescara,Pescara,Italy,1000,24000,10500,55000,24000,before the first count,1505,505
+ITA:Pescara,Pescara,Italy,1100,30000,13500,66900,30000,before the first count,1505,405
+ITA:Pescara,Pescara,Italy,1200,33500,15400,73000,39300,before the first count,1505,305
+ITA:Pescara,Pescara,Italy,1300,57800,28800,116000,57800,before the first count,1505,205
+ITA:Pescara,Pescara,Italy,1400,37000,19800,69200,37000,before the first count,1505,105
+ITA:Pescara,Pescara,Italy,1500,41500,25500,67700,41600,count within 60 years,1505,5
+ITA:Pescara,Pescara,Italy,1600,50700,30900,83300,61400,count within 60 years,1595,5
+ITA:Pescara,Pescara,Italy,1700,48700,25700,92300,62300,count within 60 years,1715,15
+ITA:Pescara,Pescara,Italy,1800,83700,62700,112000,86700,count within 60 years,1800,0
 ITA:Piacenza,Piacenza,Italy,1000,43800,20300,94400,26800,before the first count,1800,800
 ITA:Piacenza,Piacenza,Italy,1100,55200,26100,117000,33500,before the first count,1800,700
 ITA:Piacenza,Piacenza,Italy,1200,62100,29500,130000,43800,before the first count,1800,600
 ITA:Piacenza,Piacenza,Italy,1300,108000,54200,216000,64400,before the first count,1800,500
 ITA:Piacenza,Piacenza,Italy,1400,70100,35700,138000,41200,before the first count,1800,400
-ITA:Piacenza,Piacenza,Italy,1500,80100,42400,151000,46400,before the first count,1800,300
-ITA:Piacenza,Piacenza,Italy,1600,124000,69600,219000,68400,before the first count,1800,200
+ITA:Piacenza,Piacenza,Italy,1500,80200,42400,151000,46400,before the first count,1800,300
+ITA:Piacenza,Piacenza,Italy,1600,124000,69700,219000,68400,before the first count,1800,200
 ITA:Piacenza,Piacenza,Italy,1700,124000,74500,205000,69400,before the first count,1800,100
 ITA:Piacenza,Piacenza,Italy,1800,159000,107000,236000,93500,count within 60 years,1800,0
 ITA:Pisa,Pisa,Italy,1000,49600,22700,108000,36000,before the first count,1550,550
 ITA:Pisa,Pisa,Italy,1100,62400,29300,133000,45000,before the first count,1550,450
 ITA:Pisa,Pisa,Italy,1200,70100,33300,148000,58800,before the first count,1550,350
 ITA:Pisa,Pisa,Italy,1300,122000,61900,240000,86500,before the first count,1550,250
-ITA:Pisa,Pisa,Italy,1400,78800,41700,149000,55400,before the first count,1550,150
+ITA:Pisa,Pisa,Italy,1400,78900,41700,149000,55400,before the first count,1550,150
 ITA:Pisa,Pisa,Italy,1500,89800,51700,156000,62300,count within 60 years,1550,50
-ITA:Pisa,Pisa,Italy,1600,141000,83800,237000,91900,count within 60 years,1550,50
+ITA:Pisa,Pisa,Italy,1600,141000,83900,237000,91900,count within 60 years,1550,50
 ITA:Pisa,Pisa,Italy,1700,147000,89700,241000,93300,count within 60 years,1715,15
 ITA:Pisa,Pisa,Italy,1800,183000,125000,269000,136000,count within 60 years,1800,0
 ITA:Pistoia,Pistoia,Italy,1000,21200,8310,54000,20300,before the first count,1550,550
 ITA:Pistoia,Pistoia,Italy,1100,26500,10600,66000,25300,before the first count,1550,450
-ITA:Pistoia,Pistoia,Italy,1200,29600,12100,72400,33100,before the first count,1550,350
+ITA:Pistoia,Pistoia,Italy,1200,29600,12100,72500,33100,before the first count,1550,350
 ITA:Pistoia,Pistoia,Italy,1300,50900,22200,117000,48700,before the first count,1550,250
 ITA:Pistoia,Pistoia,Italy,1400,32600,15000,70900,31200,before the first count,1550,150
 ITA:Pistoia,Pistoia,Italy,1500,36600,18500,72200,35100,count within 60 years,1550,50
 ITA:Pistoia,Pistoia,Italy,1600,57200,29900,109000,51800,count within 60 years,1550,50
-ITA:Pistoia,Pistoia,Italy,1700,59400,32100,110000,52600,count within 60 years,1715,15
+ITA:Pistoia,Pistoia,Italy,1700,59400,32200,110000,52600,count within 60 years,1715,15
 ITA:Pistoia,Pistoia,Italy,1800,74100,40600,136000,75100,count within 60 years,1800,0
-ITA:Pordenone,Pordenone,Italy,1000,31800,14500,69900,24500,before the first count,1548,548
+ITA:Pordenone,Pordenone,Italy,1000,31800,14500,70000,24500,before the first count,1548,548
 ITA:Pordenone,Pordenone,Italy,1100,40000,18700,85700,30600,before the first count,1548,448
 ITA:Pordenone,Pordenone,Italy,1200,44900,21300,94700,40100,before the first count,1548,348
 ITA:Pordenone,Pordenone,Italy,1300,78000,39900,153000,58900,before the first count,1548,248
@@ -7205,8 +7205,8 @@ ITA:Potenza,Potenza,Italy,1200,91400,48500,172000,68500,before the first count,1
 ITA:Potenza,Potenza,Italy,1300,158000,91200,275000,101000,before the first count,1505,205
 ITA:Potenza,Potenza,Italy,1400,102000,61800,169000,64400,before the first count,1505,105
 ITA:Potenza,Potenza,Italy,1500,116000,78400,171000,72500,count within 60 years,1505,5
-ITA:Potenza,Potenza,Italy,1600,141000,95300,208000,107000,count within 60 years,1595,5
-ITA:Potenza,Potenza,Italy,1700,144000,88000,235000,109000,count within 60 years,1715,15
+ITA:Potenza,Potenza,Italy,1600,141000,95400,208000,107000,count within 60 years,1595,5
+ITA:Potenza,Potenza,Italy,1700,144000,88100,235000,109000,count within 60 years,1715,15
 ITA:Potenza,Potenza,Italy,1800,234000,163000,335000,143000,count within 60 years,1800,0
 ITA:Prato,Prato,Italy,1000,19800,7680,51300,21600,before the first count,1550,550
 ITA:Prato,Prato,Italy,1100,24800,9810,62500,26900,before the first count,1550,450
@@ -7214,24 +7214,24 @@ ITA:Prato,Prato,Italy,1200,27500,11100,68400,35200,before the first count,1550,3
 ITA:Prato,Prato,Italy,1300,47300,20300,110000,51800,before the first count,1550,250
 ITA:Prato,Prato,Italy,1400,30100,13600,66400,33200,before the first count,1550,150
 ITA:Prato,Prato,Italy,1500,33500,16700,67200,37300,count within 60 years,1550,50
-ITA:Prato,Prato,Italy,1600,52500,27200,102000,55000,count within 60 years,1550,50
+ITA:Prato,Prato,Italy,1600,52600,27200,102000,55000,count within 60 years,1550,50
 ITA:Prato,Prato,Italy,1700,54800,29300,102000,55900,count within 60 years,1715,15
 ITA:Prato,Prato,Italy,1800,68500,37000,127000,76000,count within 60 years,1800,0
 ITA:Ragusa,Ragusa,Italy,1000,25900,10600,63400,30900,before the first count,1550,550
 ITA:Ragusa,Ragusa,Italy,1100,32300,13500,77300,38600,before the first count,1550,450
-ITA:Ragusa,Ragusa,Italy,1200,35800,15200,84700,50500,before the first count,1550,350
+ITA:Ragusa,Ragusa,Italy,1200,35900,15200,84700,50500,before the first count,1550,350
 ITA:Ragusa,Ragusa,Italy,1300,61500,27800,136000,74200,before the first count,1550,250
 ITA:Ragusa,Ragusa,Italy,1400,39100,18500,82400,47500,before the first count,1550,150
 ITA:Ragusa,Ragusa,Italy,1500,43500,22600,83600,53400,count within 60 years,1550,50
-ITA:Ragusa,Ragusa,Italy,1600,58800,31000,112000,78800,count within 60 years,1550,50
+ITA:Ragusa,Ragusa,Italy,1600,58900,31000,112000,78800,count within 60 years,1550,50
 ITA:Ragusa,Ragusa,Italy,1700,56800,30500,106000,80000,count within 60 years,1715,15
 ITA:Ragusa,Ragusa,Italy,1800,79500,49800,127000,112000,count within 60 years,1800,0
 ITA:Ravenna,Ravenna,Italy,1000,38600,17000,88000,30300,before the first count,1550,550
-ITA:Ravenna,Ravenna,Italy,1100,48500,21800,108000,37900,before the first count,1550,450
+ITA:Ravenna,Ravenna,Italy,1100,48600,21800,108000,37900,before the first count,1550,450
 ITA:Ravenna,Ravenna,Italy,1200,54500,24800,120000,49600,before the first count,1550,350
-ITA:Ravenna,Ravenna,Italy,1300,94500,46100,194000,72900,before the first count,1550,250
+ITA:Ravenna,Ravenna,Italy,1300,94600,46100,194000,72900,before the first count,1550,250
 ITA:Ravenna,Ravenna,Italy,1400,61000,31100,120000,46700,before the first count,1550,150
-ITA:Ravenna,Ravenna,Italy,1500,69300,38500,125000,52500,count within 60 years,1550,50
+ITA:Ravenna,Ravenna,Italy,1500,69300,38600,125000,52500,count within 60 years,1550,50
 ITA:Ravenna,Ravenna,Italy,1600,103000,59600,180000,77500,count within 60 years,1550,50
 ITA:Ravenna,Ravenna,Italy,1700,114000,68400,190000,78700,count within 60 years,1701,1
 ITA:Ravenna,Ravenna,Italy,1800,134000,104000,174000,110000,count within 60 years,1800,0
@@ -7240,7 +7240,7 @@ ITA:Reggio Calabria,Reggio Calabria,Italy,1100,67800,32500,142000,60500,before t
 ITA:Reggio Calabria,Reggio Calabria,Italy,1200,75100,36500,155000,79100,before the first count,1505,305
 ITA:Reggio Calabria,Reggio Calabria,Italy,1300,128000,66900,246000,116000,before the first count,1505,205
 ITA:Reggio Calabria,Reggio Calabria,Italy,1400,81000,44200,148000,74400,before the first count,1505,105
-ITA:Reggio Calabria,Reggio Calabria,Italy,1500,89600,53800,149000,83700,count within 60 years,1505,5
+ITA:Reggio Calabria,Reggio Calabria,Italy,1500,89600,53900,149000,83700,count within 60 years,1505,5
 ITA:Reggio Calabria,Reggio Calabria,Italy,1600,137000,84100,224000,123000,count within 60 years,1595,5
 ITA:Reggio Calabria,Reggio Calabria,Italy,1700,120000,71800,201000,125000,count within 60 years,1715,15
 ITA:Reggio Calabria,Reggio Calabria,Italy,1800,203000,161000,256000,163000,count within 60 years,1800,0
@@ -7250,16 +7250,16 @@ ITA:Reggio Emilia,Reggio Emilia,Italy,1200,63900,32700,125000,66700,before the f
 ITA:Reggio Emilia,Reggio Emilia,Italy,1300,110000,59600,204000,98000,before the first count,1800,500
 ITA:Reggio Emilia,Reggio Emilia,Italy,1400,70600,38700,129000,62700,before the first count,1800,400
 ITA:Reggio Emilia,Reggio Emilia,Italy,1500,79400,45400,139000,70600,before the first count,1800,300
-ITA:Reggio Emilia,Reggio Emilia,Italy,1600,121000,74500,198000,104000,before the first count,1800,200
+ITA:Reggio Emilia,Reggio Emilia,Italy,1600,122000,74500,198000,104000,before the first count,1800,200
 ITA:Reggio Emilia,Reggio Emilia,Italy,1700,124000,83100,186000,106000,before the first count,1800,100
 ITA:Reggio Emilia,Reggio Emilia,Italy,1800,158000,124000,203000,147000,count within 60 years,1800,0
-ITA:Rieti,Rieti,Italy,1000,31500,13300,74300,18800,before the first count,1550,550
-ITA:Rieti,Rieti,Italy,1100,39600,17200,91300,23400,before the first count,1550,450
-ITA:Rieti,Rieti,Italy,1200,44600,19600,101000,30600,before the first count,1550,350
-ITA:Rieti,Rieti,Italy,1300,77700,36600,165000,45100,before the first count,1550,250
-ITA:Rieti,Rieti,Italy,1400,50400,24900,102000,28800,before the first count,1550,150
-ITA:Rieti,Rieti,Italy,1500,57600,31200,106000,32400,count within 60 years,1550,50
-ITA:Rieti,Rieti,Italy,1600,79000,43900,142000,47900,count within 60 years,1550,50
+ITA:Rieti,Rieti,Italy,1000,31500,13300,74400,18800,before the first count,1550,550
+ITA:Rieti,Rieti,Italy,1100,39700,17200,91500,23400,before the first count,1550,450
+ITA:Rieti,Rieti,Italy,1200,44700,19700,101000,30600,before the first count,1550,350
+ITA:Rieti,Rieti,Italy,1300,77900,36700,165000,45100,before the first count,1550,250
+ITA:Rieti,Rieti,Italy,1400,50600,25000,102000,28800,before the first count,1550,150
+ITA:Rieti,Rieti,Italy,1500,57800,31400,107000,32400,count within 60 years,1550,50
+ITA:Rieti,Rieti,Italy,1600,79300,44100,143000,47900,count within 60 years,1550,50
 ITA:Rieti,Rieti,Italy,1700,82200,53100,127000,48600,count within 60 years,1701,1
 ITA:Rieti,Rieti,Italy,1800,101000,76600,133000,61300,count within 60 years,1800,0
 ITA:Rimini,Rimini,Italy,1000,15700,5770,42600,21500,before the first count,1550,550
@@ -7273,10 +7273,10 @@ ITA:Rimini,Rimini,Italy,1700,41000,21400,78700,55200,count within 60 years,1701,
 ITA:Rimini,Rimini,Italy,1800,50400,29900,84900,77900,count within 60 years,1800,0
 ITA:Roma,Roma,Italy,1000,102000,51900,199000,334000,before the first count,1550,550
 ITA:Roma,Roma,Italy,1100,124000,64300,238000,417000,before the first count,1550,450
-ITA:Roma,Roma,Italy,1200,133000,69600,256000,545000,before the first count,1550,350
+ITA:Roma,Roma,Italy,1200,133000,69500,256000,545000,before the first count,1550,350
 ITA:Roma,Roma,Italy,1300,220000,122000,398000,802000,before the first count,1550,250
-ITA:Roma,Roma,Italy,1400,133000,75800,235000,513000,before the first count,1550,150
-ITA:Roma,Roma,Italy,1500,139000,84700,229000,577000,count within 60 years,1550,50
+ITA:Roma,Roma,Italy,1400,133000,75800,234000,513000,before the first count,1550,150
+ITA:Roma,Roma,Italy,1500,139000,84600,229000,577000,count within 60 years,1550,50
 ITA:Roma,Roma,Italy,1600,207000,130000,330000,851000,count within 60 years,1550,50
 ITA:Roma,Roma,Italy,1700,241000,158000,368000,864000,count within 60 years,1701,1
 ITA:Roma,Roma,Italy,1800,244000,195000,305000,1210000,count within 60 years,1800,0
@@ -7289,14 +7289,14 @@ ITA:Rovigo,Rovigo,Italy,1500,39800,26100,60600,46500,count within 60 years,1548,
 ITA:Rovigo,Rovigo,Italy,1600,81100,59400,111000,68600,count within 60 years,1620,20
 ITA:Rovigo,Rovigo,Italy,1700,103000,73600,145000,69700,between counts,1766,66
 ITA:Rovigo,Rovigo,Italy,1800,124000,95500,161000,85500,count within 60 years,1800,0
-ITA:Salerno,Salerno,Italy,1000,113000,65200,197000,104000,before the first count,1505,505
+ITA:Salerno,Salerno,Italy,1000,114000,65200,198000,104000,before the first count,1505,505
 ITA:Salerno,Salerno,Italy,1100,143000,84700,242000,130000,before the first count,1505,405
-ITA:Salerno,Salerno,Italy,1200,162000,96800,269000,170000,before the first count,1505,305
-ITA:Salerno,Salerno,Italy,1300,282000,186000,429000,250000,before the first count,1505,205
+ITA:Salerno,Salerno,Italy,1200,162000,96800,270000,170000,before the first count,1505,305
+ITA:Salerno,Salerno,Italy,1300,282000,186000,430000,250000,before the first count,1505,205
 ITA:Salerno,Salerno,Italy,1400,184000,127000,266000,160000,before the first count,1505,105
 ITA:Salerno,Salerno,Italy,1500,211000,166000,269000,180000,count within 60 years,1505,5
 ITA:Salerno,Salerno,Italy,1600,201000,159000,254000,265000,count within 60 years,1595,5
-ITA:Salerno,Salerno,Italy,1700,263000,172000,401000,269000,count within 60 years,1715,15
+ITA:Salerno,Salerno,Italy,1700,263000,172000,402000,269000,count within 60 years,1715,15
 ITA:Salerno,Salerno,Italy,1800,384000,314000,468000,366000,count within 60 years,1800,0
 ITA:Sassari,Sassari,Italy,1000,22300,8820,56200,22600,before the first count,1550,550
 ITA:Sassari,Sassari,Italy,1100,27400,11100,67700,28300,before the first count,1550,450
@@ -7323,15 +7323,15 @@ ITA:Siena,Siena,Italy,1300,65800,30100,144000,56600,before the first count,1550,
 ITA:Siena,Siena,Italy,1400,41400,19800,86500,36200,before the first count,1550,150
 ITA:Siena,Siena,Italy,1500,45600,23900,87000,40800,count within 60 years,1550,50
 ITA:Siena,Siena,Italy,1600,71600,38800,132000,60100,count within 60 years,1550,50
-ITA:Siena,Siena,Italy,1700,75300,42200,135000,61100,count within 60 years,1715,15
+ITA:Siena,Siena,Italy,1700,75400,42200,135000,61100,count within 60 years,1715,15
 ITA:Siena,Siena,Italy,1800,94200,71200,125000,84700,count within 60 years,1800,0
 ITA:Siracusa,Siracusa,Italy,1000,32400,13800,76200,40900,before the first count,1550,550
-ITA:Siracusa,Siracusa,Italy,1100,40300,17500,92700,51100,before the first count,1550,450
+ITA:Siracusa,Siracusa,Italy,1100,40300,17600,92700,51100,before the first count,1550,450
 ITA:Siracusa,Siracusa,Italy,1200,44700,19700,101000,66800,before the first count,1550,350
 ITA:Siracusa,Siracusa,Italy,1300,76200,35800,162000,98300,before the first count,1550,250
-ITA:Siracusa,Siracusa,Italy,1400,48100,23600,98100,62900,before the first count,1550,150
+ITA:Siracusa,Siracusa,Italy,1400,48200,23600,98100,62900,before the first count,1550,150
 ITA:Siracusa,Siracusa,Italy,1500,53200,28500,99300,70800,count within 60 years,1550,50
-ITA:Siracusa,Siracusa,Italy,1600,72300,39200,133000,104000,count within 60 years,1550,50
+ITA:Siracusa,Siracusa,Italy,1600,72400,39300,133000,104000,count within 60 years,1550,50
 ITA:Siracusa,Siracusa,Italy,1700,69600,38500,126000,106000,count within 60 years,1715,15
 ITA:Siracusa,Siracusa,Italy,1800,97500,62500,152000,138000,count within 60 years,1800,0
 ITA:Sondrio,Sondrio,Italy,1000,21200,9400,47800,13500,before the first count,1800,800
@@ -7339,7 +7339,7 @@ ITA:Sondrio,Sondrio,Italy,1100,26500,12000,58600,16800,before the first count,18
 ITA:Sondrio,Sondrio,Italy,1200,29500,13500,64800,22000,before the first count,1800,600
 ITA:Sondrio,Sondrio,Italy,1300,51000,24500,106000,32400,before the first count,1800,500
 ITA:Sondrio,Sondrio,Italy,1400,32500,15900,66500,20800,before the first count,1800,400
-ITA:Sondrio,Sondrio,Italy,1500,36400,18700,71100,23500,before the first count,1800,300
+ITA:Sondrio,Sondrio,Italy,1500,36500,18700,71100,23500,before the first count,1800,300
 ITA:Sondrio,Sondrio,Italy,1600,54800,30300,99000,34600,before the first count,1800,200
 ITA:Sondrio,Sondrio,Italy,1700,54900,33600,89700,35300,before the first count,1800,100
 ITA:Sondrio,Sondrio,Italy,1800,71200,52800,96100,53100,count within 60 years,1800,0
@@ -7349,22 +7349,22 @@ ITA:Taranto,Taranto,Italy,1200,38400,16700,88300,91200,before the first count,15
 ITA:Taranto,Taranto,Italy,1300,62700,29100,135000,134000,before the first count,1505,205
 ITA:Taranto,Taranto,Italy,1400,37400,18200,76900,85800,before the first count,1505,105
 ITA:Taranto,Taranto,Italy,1500,38400,20700,71300,96600,count within 60 years,1505,5
-ITA:Taranto,Taranto,Italy,1600,101000,59400,171000,142000,count within 60 years,1595,5
+ITA:Taranto,Taranto,Italy,1600,101000,59500,171000,142000,count within 60 years,1595,5
 ITA:Taranto,Taranto,Italy,1700,62700,34400,114000,145000,count within 60 years,1715,15
 ITA:Taranto,Taranto,Italy,1800,97200,55200,171000,190000,count within 60 years,1800,0
-ITA:Teramo,Teramo,Italy,1000,29200,12300,69500,27900,before the first count,1505,505
-ITA:Teramo,Teramo,Italy,1100,36600,15800,84900,34900,before the first count,1505,405
-ITA:Teramo,Teramo,Italy,1200,41000,18000,93200,45600,before the first count,1505,305
-ITA:Teramo,Teramo,Italy,1300,71000,33700,150000,67100,before the first count,1505,205
-ITA:Teramo,Teramo,Italy,1400,45700,23000,91000,42900,before the first count,1505,105
-ITA:Teramo,Teramo,Italy,1500,51700,29000,92200,48300,count within 60 years,1505,5
-ITA:Teramo,Teramo,Italy,1600,62200,34300,113000,71200,count within 60 years,1595,5
-ITA:Teramo,Teramo,Italy,1700,56400,30500,105000,72400,count within 60 years,1715,15
-ITA:Teramo,Teramo,Italy,1800,97200,62300,152000,109000,count within 60 years,1800,0
+ITA:Teramo,Teramo,Italy,1000,29300,12300,69600,27900,before the first count,1505,505
+ITA:Teramo,Teramo,Italy,1100,36700,15800,85200,34900,before the first count,1505,405
+ITA:Teramo,Teramo,Italy,1200,41200,18100,93500,45600,before the first count,1505,305
+ITA:Teramo,Teramo,Italy,1300,71300,33800,150000,67100,before the first count,1505,205
+ITA:Teramo,Teramo,Italy,1400,46000,23100,91400,42900,before the first count,1505,105
+ITA:Teramo,Teramo,Italy,1500,52100,29200,92700,48300,count within 60 years,1505,5
+ITA:Teramo,Teramo,Italy,1600,62600,34600,113000,71200,count within 60 years,1595,5
+ITA:Teramo,Teramo,Italy,1700,56300,30400,104000,72400,count within 60 years,1715,15
+ITA:Teramo,Teramo,Italy,1800,96900,62100,151000,109000,count within 60 years,1800,0
 ITA:Terni,Terni,Italy,1000,25600,10400,62900,20100,before the first count,1550,550
 ITA:Terni,Terni,Italy,1100,32400,13500,77500,25100,before the first count,1550,450
-ITA:Terni,Terni,Italy,1200,36600,15500,86100,32900,before the first count,1550,350
-ITA:Terni,Terni,Italy,1300,64200,29200,141000,48300,before the first count,1550,250
+ITA:Terni,Terni,Italy,1200,36600,15600,86100,32900,before the first count,1550,350
+ITA:Terni,Terni,Italy,1300,64200,29300,141000,48300,before the first count,1550,250
 ITA:Terni,Terni,Italy,1400,42000,20100,87400,30900,before the first count,1550,150
 ITA:Terni,Terni,Italy,1500,48500,25600,91700,34800,count within 60 years,1550,50
 ITA:Terni,Terni,Italy,1600,72400,39700,132000,51300,count within 60 years,1550,50
@@ -7372,7 +7372,7 @@ ITA:Terni,Terni,Italy,1700,71500,40400,126000,52100,count within 60 years,1701,1
 ITA:Terni,Terni,Italy,1800,70400,43500,114000,73000,count within 60 years,1800,0
 ITA:Torino,Torino,Italy,1000,184000,101000,333000,193000,before the first count,1550,550
 ITA:Torino,Torino,Italy,1100,229000,129000,406000,241000,before the first count,1550,450
-ITA:Torino,Torino,Italy,1200,254000,144000,449000,316000,before the first count,1550,350
+ITA:Torino,Torino,Italy,1200,254000,144000,450000,316000,before the first count,1550,350
 ITA:Torino,Torino,Italy,1300,435000,264000,719000,465000,before the first count,1550,250
 ITA:Torino,Torino,Italy,1400,276000,171000,445000,297000,before the first count,1550,150
 ITA:Torino,Torino,Italy,1500,307000,203000,464000,335000,count within 60 years,1550,50
@@ -7417,14 +7417,14 @@ ITA:Trieste,Trieste,Italy,1700,56100,21000,150000,56000,no old count,,
 ITA:Trieste,Trieste,Italy,1800,72000,26700,194000,79200,no old count,,
 ITA:Udine,Udine,Italy,1000,60400,30200,121000,43900,before the first count,1548,548
 ITA:Udine,Udine,Italy,1100,76000,39000,148000,54800,before the first count,1548,448
-ITA:Udine,Udine,Italy,1200,85300,44400,164000,71800,before the first count,1548,348
+ITA:Udine,Udine,Italy,1200,85400,44400,164000,71800,before the first count,1548,348
 ITA:Udine,Udine,Italy,1300,148000,83200,265000,106000,before the first count,1548,248
-ITA:Udine,Udine,Italy,1400,96000,56200,164000,67600,before the first count,1548,148
+ITA:Udine,Udine,Italy,1400,96100,56200,164000,67600,before the first count,1548,148
 ITA:Udine,Udine,Italy,1500,109000,70300,170000,76300,count within 60 years,1548,48
 ITA:Udine,Udine,Italy,1600,132000,88000,199000,112000,count within 60 years,1620,20
 ITA:Udine,Udine,Italy,1700,169000,112000,255000,114000,between counts,1766,66
 ITA:Udine,Udine,Italy,1800,204000,141000,296000,160000,count within 60 years,1800,0
-ITA:Varese,Varese,Italy,1000,44800,20200,99400,69300,before the first count,1550,550
+ITA:Varese,Varese,Italy,1000,44800,20200,99500,69300,before the first count,1550,550
 ITA:Varese,Varese,Italy,1100,55400,25500,120000,86600,before the first count,1550,450
 ITA:Varese,Varese,Italy,1200,60800,28200,131000,113000,before the first count,1550,350
 ITA:Varese,Varese,Italy,1300,103000,50800,208000,167000,before the first count,1550,250
@@ -7435,7 +7435,7 @@ ITA:Varese,Varese,Italy,1700,103000,60400,177000,180000,count within 60 years,17
 ITA:Varese,Varese,Italy,1800,149000,99700,223000,253000,count within 60 years,1800,0
 ITA:Venezia,Venezia,Italy,1000,74000,36100,152000,68000,before the first count,1550,550
 ITA:Venezia,Venezia,Italy,1100,93200,46500,187000,85000,before the first count,1550,450
-ITA:Venezia,Venezia,Italy,1200,105000,52900,208000,111000,before the first count,1550,350
+ITA:Venezia,Venezia,Italy,1200,105000,53000,208000,111000,before the first count,1550,350
 ITA:Venezia,Venezia,Italy,1300,183000,99000,339000,163000,before the first count,1550,250
 ITA:Venezia,Venezia,Italy,1400,119000,66700,212000,105000,before the first count,1550,150
 ITA:Venezia,Venezia,Italy,1500,136000,82700,225000,118000,count within 60 years,1550,50
@@ -7448,8 +7448,8 @@ ITA:Verbano-Cusio-Ossola,Verbano-Cusio-Ossola,Italy,1200,35100,14800,83300,23000
 ITA:Verbano-Cusio-Ossola,Verbano-Cusio-Ossola,Italy,1300,60700,27400,135000,33900,before the first count,1550,250
 ITA:Verbano-Cusio-Ossola,Verbano-Cusio-Ossola,Italy,1400,39000,18500,82200,21700,before the first count,1550,150
 ITA:Verbano-Cusio-Ossola,Verbano-Cusio-Ossola,Italy,1500,44000,22900,84400,24400,count within 60 years,1550,50
-ITA:Verbano-Cusio-Ossola,Verbano-Cusio-Ossola,Italy,1600,66100,35400,124000,36000,count within 60 years,1550,50
-ITA:Verbano-Cusio-Ossola,Verbano-Cusio-Ossola,Italy,1700,65100,35700,119000,36500,count within 60 years,1715,15
+ITA:Verbano-Cusio-Ossola,Verbano-Cusio-Ossola,Italy,1600,66200,35400,124000,36000,count within 60 years,1550,50
+ITA:Verbano-Cusio-Ossola,Verbano-Cusio-Ossola,Italy,1700,65200,35700,119000,36500,count within 60 years,1715,15
 ITA:Verbano-Cusio-Ossola,Verbano-Cusio-Ossola,Italy,1800,101000,76500,133000,51800,count within 60 years,1800,0
 ITA:Vercelli,Vercelli,Italy,1000,36800,16000,84500,19700,before the first count,1550,550
 ITA:Vercelli,Vercelli,Italy,1100,46400,20700,104000,24600,before the first count,1550,450
@@ -7462,38 +7462,38 @@ ITA:Vercelli,Vercelli,Italy,1700,116000,68600,195000,51000,count within 60 years
 ITA:Vercelli,Vercelli,Italy,1800,133000,103000,172000,71600,count within 60 years,1800,0
 ITA:Verona,Verona,Italy,1000,79200,43600,144000,75400,before the first count,1548,548
 ITA:Verona,Verona,Italy,1100,99800,56500,176000,94200,before the first count,1548,448
-ITA:Verona,Verona,Italy,1200,112000,64300,197000,123000,before the first count,1548,348
+ITA:Verona,Verona,Italy,1200,112000,64400,197000,123000,before the first count,1548,348
 ITA:Verona,Verona,Italy,1300,196000,122000,315000,181000,before the first count,1548,248
 ITA:Verona,Verona,Italy,1400,128000,83300,196000,116000,before the first count,1548,148
 ITA:Verona,Verona,Italy,1500,147000,107000,202000,130000,count within 60 years,1548,48
-ITA:Verona,Verona,Italy,1600,190000,147000,246000,192000,count within 60 years,1620,20
+ITA:Verona,Verona,Italy,1600,191000,147000,246000,192000,count within 60 years,1620,20
 ITA:Verona,Verona,Italy,1700,191000,142000,255000,195000,between counts,1766,66
 ITA:Verona,Verona,Italy,1800,247000,198000,309000,273000,count within 60 years,1800,0
 ITA:Vibo Valentia,Vibo Valentia,Italy,1000,17600,6680,46200,15400,before the first count,1505,505
 ITA:Vibo Valentia,Vibo Valentia,Italy,1100,21900,8520,56100,19300,before the first count,1505,405
 ITA:Vibo Valentia,Vibo Valentia,Italy,1200,24200,9650,60800,25200,before the first count,1505,305
-ITA:Vibo Valentia,Vibo Valentia,Italy,1300,41300,17700,96400,37100,before the first count,1505,205
+ITA:Vibo Valentia,Vibo Valentia,Italy,1300,41400,17700,96400,37100,before the first count,1505,205
 ITA:Vibo Valentia,Vibo Valentia,Italy,1400,26100,12000,57100,23700,before the first count,1505,105
 ITA:Vibo Valentia,Vibo Valentia,Italy,1500,28900,14900,55900,26700,count within 60 years,1505,5
 ITA:Vibo Valentia,Vibo Valentia,Italy,1600,44300,23300,84400,39300,count within 60 years,1595,5
-ITA:Vibo Valentia,Vibo Valentia,Italy,1700,38900,19800,76400,40000,count within 60 years,1715,15
+ITA:Vibo Valentia,Vibo Valentia,Italy,1700,39000,19900,76400,40000,count within 60 years,1715,15
 ITA:Vibo Valentia,Vibo Valentia,Italy,1800,65900,40400,108000,55900,count within 60 years,1800,0
 ITA:Vicenza,Vicenza,Italy,1000,76600,42000,140000,72100,before the first count,1548,548
 ITA:Vicenza,Vicenza,Italy,1100,96000,54100,170000,90200,before the first count,1548,448
 ITA:Vicenza,Vicenza,Italy,1200,107000,61100,189000,118000,before the first count,1548,348
 ITA:Vicenza,Vicenza,Italy,1300,185000,115000,300000,173000,before the first count,1548,248
-ITA:Vicenza,Vicenza,Italy,1400,119000,77000,184000,111000,before the first count,1548,148
-ITA:Vicenza,Vicenza,Italy,1500,134000,96900,185000,125000,count within 60 years,1548,48
+ITA:Vicenza,Vicenza,Italy,1400,119000,77100,184000,111000,before the first count,1548,148
+ITA:Vicenza,Vicenza,Italy,1500,134000,96900,186000,125000,count within 60 years,1548,48
 ITA:Vicenza,Vicenza,Italy,1600,215000,168000,276000,184000,count within 60 years,1620,20
 ITA:Vicenza,Vicenza,Italy,1700,193000,144000,258000,187000,between counts,1766,66
 ITA:Vicenza,Vicenza,Italy,1800,270000,218000,336000,267000,count within 60 years,1800,0
 ITA:Viterbo,Viterbo,Italy,1000,33900,14500,79000,25000,before the first count,1550,550
 ITA:Viterbo,Viterbo,Italy,1100,42500,18700,96800,31200,before the first count,1550,450
-ITA:Viterbo,Viterbo,Italy,1200,47700,21200,107000,40800,before the first count,1550,350
-ITA:Viterbo,Viterbo,Italy,1300,82600,39400,173000,60000,before the first count,1550,250
+ITA:Viterbo,Viterbo,Italy,1200,47600,21200,107000,40800,before the first count,1550,350
+ITA:Viterbo,Viterbo,Italy,1300,82600,39300,173000,60000,before the first count,1550,250
 ITA:Viterbo,Viterbo,Italy,1400,53200,26500,107000,38400,before the first count,1550,150
-ITA:Viterbo,Viterbo,Italy,1500,60200,32900,110000,43200,count within 60 years,1550,50
-ITA:Viterbo,Viterbo,Italy,1600,90100,50900,159000,63700,count within 60 years,1550,50
+ITA:Viterbo,Viterbo,Italy,1500,60200,32800,110000,43200,count within 60 years,1550,50
+ITA:Viterbo,Viterbo,Italy,1600,90000,50900,159000,63700,count within 60 years,1550,50
 ITA:Viterbo,Viterbo,Italy,1700,104000,61700,175000,64700,count within 60 years,1701,1
 ITA:Viterbo,Viterbo,Italy,1800,105000,80300,139000,91200,count within 60 years,1800,0
 SMR:Domagnano,Domagnano,Italy,1000,1910,322,11400,1770,no old count,,

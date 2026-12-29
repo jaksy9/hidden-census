@@ -11,11 +11,11 @@ Ireland,Galway,1000,17300,10300,29100,30100,before the first count
 Ireland,Kerry,1000,10400,5900,18200,10700,before the first count
 Ireland,Kildare,1000,6000,3200,11100,10700,before the first count
 Ireland,Kilkenny,1000,7800,4300,14100,8600,before the first count
-Ireland,Laoighis,1000,7100,3900,13000,9800,before the first count
+Ireland,Laoighis,1000,7100,3900,12900,9800,before the first count
 Ireland,Leitrim,1000,5400,2900,10100,4400,before the first count
 Ireland,Limerick,1000,12100,7000,20900,11200,before the first count
 Ireland,Longford,1000,5000,2700,9500,6700,before the first count
-Ireland,Louth,1000,4500,2400,8600,3400,before the first count
+Ireland,Louth,1000,4500,2400,8500,3400,before the first count
 Ireland,Mayo,1000,12900,7500,22200,18900,before the first count
 Ireland,Meath,1000,9400,5300,16600,14300,before the first count
 Ireland,Monaghan,1000,5400,2900,10000,3200,before the first count
@@ -97,7 +97,7 @@ Ireland,Cavan,1300,18500,11100,30900,12600,before the first count
 Ireland,Clare,1300,24800,15300,40200,29200,before the first count
 Ireland,Cork,1300,83800,57100,123000,67800,before the first count
 Ireland,Donegal,1300,30600,19200,48700,28600,before the first count
-Ireland,Dublin,1300,5000,2200,11400,5800,before the first count
+Ireland,Dublin,1300,5000,2200,11300,5800,before the first count
 Ireland,Dún Laoghaire–Rathdown,1300,5700,2600,12500,8100,before the first count
 Ireland,Fingal,1300,12200,6200,24100,20000,before the first count
 Ireland,Galway,1300,45500,29500,69900,80400,before the first count
@@ -122,7 +122,7 @@ Ireland,"Ulster, north-east",1300,221800,161900,303900,215000,before the first c
 Ireland,Waterford,1300,23500,14400,38300,19400,before the first count
 Ireland,Westmeath,1300,20300,12300,33500,29300,before the first count
 Ireland,Wexford,1300,24200,14900,39300,27300,before the first count
-Ireland,Wicklow,1300,20200,12200,33400,34100,before the first count
+Ireland,Wicklow,1300,20200,12200,33300,34100,before the first count
 Ireland,Carlow,1400,7100,4100,12400,7900,before the first count
 Ireland,Cavan,1400,13600,8300,22200,9400,before the first count
 Ireland,Clare,1400,17900,11200,28600,21900,before the first count
@@ -174,7 +174,7 @@ Ireland,Louth,1500,12800,8100,20500,9000,before the first count
 Ireland,Mayo,1500,29100,19600,43300,50400,before the first count
 Ireland,Meath,1500,26900,18000,40200,38000,before the first count
 Ireland,Monaghan,1500,14700,9300,23100,8600,before the first count
-Ireland,North Tipperary,1500,21800,13400,35300,26600,before the first count
+Ireland,North Tipperary,1500,21800,13500,35300,26600,before the first count
 Ireland,Offaly,1500,17600,11300,27200,21500,before the first count
 Ireland,Roscommon,1500,25400,16900,38200,33800,before the first count
 Ireland,Sligo,1500,15400,9800,24100,10500,before the first count
@@ -188,7 +188,7 @@ Ireland,Wicklow,1500,19600,12700,30000,34100,before the first count
 Ireland,Carlow,1600,15300,10200,23000,16500,before the first count
 Ireland,Cavan,1600,28800,20100,41300,19500,before the first count
 Ireland,Clare,1600,36900,26200,52000,45700,before the first count
-Ireland,Cork,1600,136200,104700,177100,106000,before the first count
+Ireland,Cork,1600,136200,104700,177200,106000,before the first count
 Ireland,Donegal,1600,44800,32300,62300,44500,before the first count
 Ireland,Dublin,1600,9500,5000,18100,9000,before the first count
 Ireland,Dún Laoghaire–Rathdown,1600,9500,5000,18100,12700,before the first count
@@ -256,25 +256,25 @@ Ireland,Dublin,1800,45600,27100,76700,165000,count within 60 years
 Ireland,Dún Laoghaire–Rathdown,1800,42600,25100,72200,152000,count within 60 years
 Ireland,Fingal,1800,84300,53700,132300,299900,count within 60 years
 Ireland,Galway,1800,242700,200600,293600,469300,count within 60 years
-Ireland,Kerry,1800,168100,136800,206600,156600,count within 60 years
+Ireland,Kerry,1800,168100,136800,206700,156600,count within 60 years
 Ireland,Kildare,1800,88000,69500,111600,207500,count within 60 years
 Ireland,Kilkenny,1800,145600,117700,180100,136700,count within 60 years
 Ireland,Laoighis,1800,122000,97800,152200,142600,count within 60 years
 Ireland,Leitrim,1800,101100,80300,127300,57500,count within 60 years
 Ireland,Limerick,1800,232900,192200,282200,177700,count within 60 years
 Ireland,Longford,1800,85300,67200,108300,89500,count within 60 years
-Ireland,Louth,1800,102300,81300,128600,61600,count within 60 years
+Ireland,Louth,1800,102300,81300,128700,61600,count within 60 years
 Ireland,Mayo,1800,241100,199200,291700,283700,count within 60 years
 Ireland,Meath,1800,168600,137200,207200,242700,count within 60 years
-Ireland,Monaghan,1800,165000,134100,202900,55400,count within 60 years
+Ireland,Monaghan,1800,165000,134100,203000,55400,count within 60 years
 Ireland,North Tipperary,1800,130500,94200,180800,131500,count within 60 years
 Ireland,Offaly,1800,117200,93800,146500,115900,count within 60 years
 Ireland,Roscommon,1800,154300,125100,190400,185300,count within 60 years
 Ireland,Sligo,1800,121100,97100,151100,58100,count within 60 years
 Ireland,South Dublin,1800,53400,32400,88100,191500,count within 60 years
 Ireland,South Tipperary,1800,129600,93500,179600,127000,count within 60 years
-Ireland,"Ulster, north-east",1800,1249900,1100800,1419200,1205200,count within 60 years
-Ireland,Waterford,1800,145000,117200,179400,104000,count within 60 years
+Ireland,"Ulster, north-east",1800,1249900,1100800,1419300,1205200,count within 60 years
+Ireland,Waterford,1800,145000,117200,179500,104000,count within 60 years
 Ireland,Westmeath,1800,111000,88600,139100,147900,count within 60 years
 Ireland,Wexford,1800,161100,130800,198400,165100,count within 60 years
 Ireland,Wicklow,1800,93000,73500,117500,172200,count within 60 years
