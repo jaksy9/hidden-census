@@ -5,8 +5,8 @@
 
 Vauban gives 28 provinces, most of them as large as five regions of today. Three tables help to divide them:
 - france_1700.csv: Vauban's numbers beside those of the reports he used, as Levasseur printed them in 1889 (page 204).
-- france_hearths.csv: hearths of 443 tax districts (Doisy 1753). Their totals are almost the same as in a list of 1720 (Levasseur 1889, pages 208 and 209), so the hearths are of about 1720 or a little before. "regions" says how a district is divided: by its parishes, or as a whole to one region.
-- france_parishes.csv: 20,977 parishes of a dictionary of 1726 that we found on a map of today. They only say in which regions a district lay. Its numbers were not counted the same way everywhere, so they stand for people inside one district only.
+- france_hearths.csv: hearths of 443 tax districts (Doisy 1753). Most of their totals by tax province are the same as in a list of 1720, or within about 5 % of it (Levasseur 1889, pages 208 and 209; not so Metz +31 %, Artois -16 %, Hainaut +15 %), so the hearths are of about 1720 or a little before. The large towns are in them (Lyon 7,780, Toulouse 8,265), only Orléans and Chartres have no number, and Vauban leaves these two out as well. "regions" says how a district is divided: by its parishes, or as a whole to one region.
+- france_parishes.csv: 20,975 parishes and 233 large towns of a dictionary of 1726 that we found on a map of today. They only say in which regions a district lay. Its numbers were not counted the same way everywhere, so they stand for people inside one district only.
 
 People of a district = people of the province x hearths of the district / hearths of all its districts. The province keeps its number, so the hearths need not be people.
 Where a "hearth" was only a share of the tax (Provence, Dauphiné, Montauban, Béarn, Brittany), where the numbers look like people (Artois), or where all lies in one region or the borders are unsure (Flanders, Roussillon, Three Bishoprics), the province stays whole."""
@@ -28,10 +28,12 @@ SOURCES = {
     "doisy": ("Doisy, Le royaume de France et les états de Lorraine, Paris 1753, pages 42 to 44: hearths x 4; places with the parishes of the Dictionnaire universel de la France, Paris 1726, and GeoNames (CC BY 4.0)", "https://archive.org/details/bub_gb_3KqcNV8zsykC", "public domain"),
 }
 PER_HEARTH = 4   # what Vauban himself takes for Tours, Riom, Caen and Rouen (Levasseur, notes 12, 14, 17 and 18)
-# Vauban's number is changed only where two things speak against it by more than a quarter: the hearths of Doisy x 4, and the report he used, or what Des Cilleuls says about it.
+# Vauban's number is changed where it is more than a quarter above the hearths of Doisy x 4, and where the report he used has a much lower number (Soissons, Walloon Flanders) or no number at all (Burgundy).
+# Flanders: the three reports together have 520,785 people, only 11 % less than Vauban, because that of Hainaut (201,012) counts the conquered lands too. Des Cilleuls holds Vauban's 85,449 for Hainaut to be exact (note 25), so it stays.
+# Burgundy: only the hearths speak against Vauban, and a dictionary of 1726 (about 750,000 people). He seems to have worked from the salt that was used (note 29).
 # False takes the three corrections back: then run this script, rebuild --save and france_hungary_tests.py again
 CORRECT = True
-ADDED = {"Berry": (201232, "people, as in the report; not in Vauban", "levasseur")}
+ADDED = {"Berry": (201232, "people, as in the report; not in Vauban", "levasseur")}   # only 2.9 people per hearth of Doisy, the lowest of all; nobody knows how the report found the number (note 7)
 CORRECTED = {
     "Soissons": (322500, "people, as in the report that Vauban used", "levasseur"),
     "Flanders and Hainaut": (160937 + 158836 + 85449, "people; Walloon Flanders as in the report that Vauban used", "levasseur"),
@@ -57,22 +59,28 @@ def pieces(correct: bool = CORRECT) -> pd.DataFrame:
     people = {u: x[0] for u, x in provinces(correct).items()}
     h = pd.read_csv(HERE / "france_hearths.csv", dtype=str, keep_default_na=False)
     h = h[(h.role == "unit") & (h.regions != "")]
-    h = h.assign(hearths=h.hearths.astype(float), district=h.generality + ": " + h.unit.replace("Haut Vivarais", "Viviers"))
+    h = h.assign(hearths=h.hearths.astype(float), parishes=pd.to_numeric(h.parishes, errors="coerce"), district=h.generality + ": " + h.unit.replace("Haut Vivarais", "Viviers"))
     p = pd.read_csv(HERE / "france_parishes.csv", keep_default_na=False)
+    # The large towns are all in the list, but only about 6 of 10 parishes: so the parishes count for the missing ones too
+    town, printed, found = p.kind == "large town", h.groupby("district").parishes.sum(), p[p.kind == "parish"].groupby("district").size()
+    known = printed[printed > 0].index.intersection(found.index)
+    usual = printed[known].sum() / found[known].sum()
+    each = ((printed[known] - p[town].groupby("district").size().reindex(known, fill_value=0)) / found[known]).clip(lower=1)
+    p["people"] = p.people_1726 * p.district.map(each).fillna(usual).where(~town, 1)
     rows = []
     for (province, district, how), g in h.groupby(["province_1700", "district", "regions"], sort=False):
         n = g.hearths.sum()
         if how != "parishes":
             rows.append((province, how, n))
             continue
-        s = p[p.district == district].groupby("region").people_1726.sum()
+        s = p[p.district == district].groupby("region").people.sum()
         rows += [(province, r, n * x) for r, x in (s / s.sum()).items()]
         if district.startswith("Amiens"):   # Boulogne and Calais paid other taxes and are missing in Doisy: as many people beside the six districts as in the dictionary
-            six, more = p[p.district.str.startswith("Amiens") & (p.district != "Amiens: Boulogne and Calais")].people_1726.sum(), p[p.district == "Amiens: Boulogne and Calais"].people_1726.sum()
+            six, more = p[p.district.str.startswith("Amiens") & (p.district != "Amiens: Boulogne and Calais")].people.sum(), p[p.district == "Amiens: Boulogne and Calais"].people.sum()
             rows.append((province, "Pas-de-Calais", n * more / six))
     d = pd.DataFrame(rows, columns=["province", "region", "x"]).groupby(["province", "region"], as_index=False).x.sum()
     for province, regions in WHOLE.items():   # not divided: the parishes only say how much of a region belongs to it
-        s = p[(p.province_1700 == province) & p.region.isin(regions.split(", "))].groupby("region").people_1726.sum()
+        s = p[(p.province_1700 == province) & p.region.isin(regions.split(", "))].groupby("region").people.sum()
         s = s if len(s) else pd.Series(1., index=regions.split(", "))
         d = pd.concat([d, pd.DataFrame(dict(province=province, region=s.index, x=s.values))])
     d["people"] = d.x / d.groupby("province").x.transform("sum") * d.province.map(people)

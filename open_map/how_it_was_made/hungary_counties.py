@@ -6,7 +6,7 @@
 hungary_counties.csv is the table of G. Thirring, 1938, pages 35 and 36, as printed: all counties of the old Kingdom of Hungary, with the totals.
 hungary_parts.csv says how the people of an old county are shared out over the counties of today: by the towns that lay in it, inside a county like the people of 1800 (HYDE, 90 %) and the land (10 %).
 This is the same rule and the same list of towns as for the counts of 1495 and 1805 (central.py). "covered" is the part of a county of today that the old counties cover.
-The numbers of 1720 come from the tax list of that year (I. Acsády, 1896) and are too low: all in all 2.6 million people, while historians think of more than 4 million. The map only uses the shares."""
+The numbers of 1720 come from the tax list of that year (I. Acsády, 1896) and are too low: 2.6 million people in Hungary and Transylvania, while other estimates of 1720 go up to 4.5 million (https://en.wikipedia.org/wiki/Demographics_of_Hungary). The map only uses the shares."""
 import sys
 from pathlib import Path
 
@@ -16,7 +16,7 @@ HERE = Path(__file__).resolve().parent
 MAP = HERE.parent
 
 SOURCES = {"thirring": ("G. Thirring, Magyarország népessége II. József korában, Budapest 1938, pages 35 and 36: counties in 1787, and in 1720 after I. Acsády 1896", "https://real-eod.mtak.hu/4196/", "public domain")}
-REPLACED = {"part 1720"}   # six areas of the south after a quotation of Acsády's table; now the whole table is here
+REPLACED = {"part 1720"}   # three areas of the south and the rest of the country, after a quotation of Acsády's table; now the whole table is here
 COUNTED = {1720: ("people, worked out from taxed households, shared out over counties of today", "tax list"), 1787: ("people, shared out over counties of today", "count")}
 # names of the counties in central_towns.py (Schwartner 1805); the same county had the same towns
 SAME = {"Baranya": "Baranya", "Fejér": "Stuhlweissenburg", "Győr": "Raab", "Moson": "Wieselburg", "Komárom": "Komorn", "Esztergom": "Gran", "Somogy": "Sümegh", "Sopron": "Oedenburg", "Tolna": "Tolna", "Vas": "Eisenburg", "Veszprém": "Veszprim", "Zala": "Szala",

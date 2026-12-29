@@ -3,7 +3,8 @@
     python open_map/how_it_was_made/france_hungary_tests.py          hides every count of the two countries again and writes their rows of tests.csv
     python open_map/how_it_was_made/france_hungary_tests.py before   all hidden counts of all countries with the map before and now, in france_hungary_tests.csv
 
-"Before" is the map of the commit BEFORE. Both maps are scored on the same units, those of the map now."""
+"Before" is the map of the commit BEFORE. Both maps are scored on the same units, those of the map now.
+The column for Vauban's own numbers in 1700 is scored on those numbers, because there the correction changes the hidden count itself."""
 import io
 import subprocess
 import sys
@@ -69,7 +70,15 @@ def before() -> None:
             b = n = r.our_rule
         else:
             b, n = wrong(old, r.country, r.hidden_year, also), wrong({}, r.country, r.hidden_year, also)
-        rows.append((r.country, r.hidden_year, r.also_hidden, r.units, b, n, wrong(plain, r.country, r.hidden_year, also) if plain and r.country == "France" and r.hidden_year != 1700 else np.nan, r.HYDE))
+        u = np.nan
+        if plain and r.country == "France" and r.hidden_year == 1700:   # here the hidden numbers themselves are Vauban's
+            openmap.table = lambda x: plain[x] if x in plain else now(x)
+            x = openmap.hide("France", 1700, also)
+            openmap.table, u = now, x["our_rule"]
+            print("France 1700 with Vauban's own numbers: our rule", u, "HYDE", x["HYDE"], "closest count copied", x.get("closest_count_copied"))
+        elif plain and r.country == "France":
+            u = wrong(plain, r.country, r.hidden_year, also)
+        rows.append((r.country, r.hidden_year, r.also_hidden, r.units, b, n, u, r.HYDE))
     d = pd.DataFrame(rows, columns=["country", "hidden_year", "also_hidden", "units", "map_before", "map_now", "map_now_with_vauban_uncorrected", "HYDE"])
     d.to_csv(HERE / "france_hungary_tests.csv", index=False)
     print(d[(d.map_before != d.map_now) | d.country.isin(COUNTRIES)].to_string(index=False))
