@@ -28,7 +28,7 @@ SOURCES = {
     "doisy": ("Doisy, Le royaume de France et les états de Lorraine, Paris 1753, pages 42 to 44: hearths x 4; places with the parishes of the Dictionnaire universel de la France, Paris 1726, and GeoNames (CC BY 4.0)", "https://archive.org/details/bub_gb_3KqcNV8zsykC", "public domain"),
 }
 PER_HEARTH = 4   # what Vauban himself takes for Tours, Riom, Caen and Rouen (Levasseur, notes 12, 14, 17 and 18)
-# Vauban's number is changed where it is more than a quarter above the hearths of Doisy x 4, and where the report he used has a much lower number (Soissons, Walloon Flanders) or no number at all (Burgundy).
+# Vauban's number is changed where it is more than a quarter above the hearths of Doisy x 4, and where the report he used has a much lower number (Soissons, Walloon Flanders) or neither people nor hearths (Burgundy). Limoges is as far above, but its report has 130,000 hearths.
 # Flanders: the three reports together have 520,785 people, only 11 % less than Vauban, because that of Hainaut (201,012) counts the conquered lands too. Des Cilleuls holds Vauban's 85,449 for Hainaut to be exact (note 25), so it stays.
 # Burgundy: only the hearths speak against Vauban, and a dictionary of 1726 (about 750,000 people). He seems to have worked from the salt that was used (note 29).
 # False takes the three corrections back: then run this script, rebuild --save and france_hungary_tests.py again
