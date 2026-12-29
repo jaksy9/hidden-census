@@ -79,10 +79,10 @@ def test_older_counts_add_up_and_are_on_the_map():
     assert swiss.number.sum()["Swiss cantons 1798"] == pytest.approx(1668919, rel=.0005)
     at = d[(d.source_id == "schuler") & (d["count"] != "")]
     assert (at.year_printed.str[:4].astype(int) - at.year.astype(int)).abs().max() <= 15
-    # the Kingdom of Naples is the same land in every table. Only the Pope's town of Benevento, 13 % of its province, comes in with the count of 1800
+    # the Kingdom of Naples is the same land in every table. Only the Pope's town of Benevento, 11 % of its province, comes in with the count of 1800
     naples = "Naples|Terra di Lavoro|Principato|Molise|L'Aquila|Teramo|Chieti|Capitanata|Terra d|Basilicata|Calabria|Catanzaro"
     land = [q.groupby("region_id").part.sum().round(3) for q in (places[places["count"] == "provinces of Naples 1788"], places[places["count"].eq("Italian states 1550") & places.unit.eq("Kingdom of Naples")], p[p["count"].eq("provinces 1800") & p.unit.str.contains(naples)])]
-    land[2]["ITA:Benevento"] -= .13
+    land[2]["ITA:Benevento"] -= .11
     assert land[0].to_dict() == pytest.approx(land[1].to_dict()) and land[0].to_dict() == pytest.approx(land[2].to_dict())
 
 
@@ -104,6 +104,8 @@ def test_the_parts_of_naples_come_from_the_list_of_towns():
     both = old.pop("Abruzzo")
     parts = n.parts()
     assert old == {k: pytest.approx(v) for k, v in parts.items()}
+    basilicata = om.table("places").query("country == 'Italy' and region_id == 'ITA:Matera' and unit == 'Basilicata'").set_index("count").part.to_dict()
+    assert {k[-4:]: v for k, v in basilicata.items()} == {"1505": .83, "1561": .83, "1595": .83, "1669": 1, "1788": 1, "1800": 1}   # the town of Matera moved
     assert both == pytest.approx({r: sum(parts[k].get(r, 0) for k in ("Abruzzo Citra", "Abruzzo Ultra")) for r in both})
     p = om.table("places")
     in_table = {u: g.set_index("region_id").part.to_dict() for u, g in p[p["count"] == "provinces 1800"].groupby("unit")}

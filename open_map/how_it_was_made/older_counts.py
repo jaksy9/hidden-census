@@ -27,7 +27,7 @@ SOURCES = {
 }
 
 NAPLES = """Principato Citra: Salerno, Avellino .06, Potenza .06, Napoli .03
-Principato Ultra: Avellino .87, Benevento .5, Foggia .04
+Principato Ultra: Avellino .87, Benevento .52, Foggia .04
 Basilicata: Potenza .94, Matera .83, Barletta-Andria-Trani .04, Cosenza .02
 Calabria Citra: Cosenza .98, Crotone .41, Catanzaro .11
 Calabria Ultra: Reggio Calabria, Vibo Valentia, Catanzaro .89, Crotone .59
@@ -38,7 +38,7 @@ Abruzzo Citra: Chieti, Pescara .3, L'Aquila .2, Isernia .17
 Abruzzo Ultra: Teramo, L'Aquila .8, Pescara .7, Rieti .4
 Abruzzo: Chieti, Teramo, L'Aquila, Pescara, Rieti .4, Isernia .17
 Molise: Campobasso .64, Isernia .6, Benevento .06
-Terra di Lavoro with Naples and its villages: Caserta, Napoli .97, Frosinone .4, Latina .35, Isernia .23, Benevento .18, Avellino .07"""   # worked out by naples_parts.py from the towns that Mazzella lists for 1561. The town of Benevento was the Pope's: 20,184 people in 1816 (Hassel 1824, page 197), 13 % of the province
+Terra di Lavoro with Naples and its villages: Caserta, Napoli .97, Frosinone .4, Latina .35, Isernia .23, Benevento .18, Avellino .07"""   # worked out by naples_parts.py from the towns that Mazzella lists for 1561. The town of Benevento was the Pope's: 20,184 people in 1816 (Hassel 1824, page 197), 11 % of the province
 
 LAZIO = "Roma, Viterbo, Frosinone .6, Latina .65, Rieti .6"
 PAPAL = f"""Rome and Lazio: {LAZIO}

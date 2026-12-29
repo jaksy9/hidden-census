@@ -179,9 +179,9 @@ Terra di Lavoro | 1793 | 584804 | Caserta,Napoli:.15,Latina:.35,Frosinone:.4,Ise
 Principato Citra | 1793 | 428285 | Salerno,Potenza:.09,Avellino:.06
 Principato Ultra and Benevento | 1793 | 362361+20184 | Avellino:.87,Benevento:.63,Foggia:.04
 Molise | 1793 | 209675 | Campobasso:.64,Isernia:.6,Benevento:.06
-L'Aquila | 1793 | 249598 | L'Aquila,Rieti:.4
+L'Aquila | 1793 | 249598 | L'Aquila,Rieti:.4,Pescara:.03
 Teramo | 1793 | 157516 | Teramo,Pescara:.7
-Chieti | 1793 | 222773 | Chieti,Pescara:.3,Isernia:.17
+Chieti | 1793 | 222773 | Chieti,Pescara:.27,Isernia:.17
 Capitanata | 1793 | 251828 | Foggia:.96,Campobasso:.36,Benevento:.13
 Terra di Bari | 1793 | 281873 | Bari,Barletta-Andria Trani:.96,Brindisi:.11
 Terra d'Otranto | 1793 | 288793 | Lecce,Taranto,Brindisi:.89

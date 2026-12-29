@@ -55,7 +55,7 @@ AR1495={'Zaragoza':9069+6732+4953+.6*4160,'Teruel':4268+3996+2720+.4*4160,'Huesc
 # Kingdom of Naples in 1561, hearths. Scipione Mazzella, Descrittione del Regno di Napoli, Naples 1601, p. 324. He gives no year; Beloch 1888, pp. 9, 12 and 13, prints the same numbers for 1561 and others for 1595. The parts add up to 110 more than the printed 483 468. Terra di Lavoro (58 152) is left out, because the city of Naples and its villages are missing in it.
 # The parts are those of the open map, worked out from Mazzella's lists of towns (open_map/how_it_was_made/naples_parts.py). A test compares the two.
 IT1561='''Principato Citra | 47562 | Salerno,Avellino:.06,Potenza:.06,Napoli:.03
-Principato Ultra | 30535 | Avellino:.87,Benevento:.5,Foggia:.04
+Principato Ultra | 30535 | Avellino:.87,Benevento:.52,Foggia:.04
 Basilicata | 38747 | Potenza:.94,Matera:.83,Barletta-Andria Trani:.04,Cosenza:.02
 Calabria Citra | 50878 | Cosenza:.98,Crotene:.41,Catanzaro:.11
 Calabria Ultra | 55457 | Reggio Calabria,Vibo Valentia,Catanzaro:.89,Crotene:.59

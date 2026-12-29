@@ -57,7 +57,7 @@ Terra di Lavoro,36,Dragone,220,Dragoni,Caserta,,mazzella
 Terra di Lavoro,36,Ducenta,22,Dugenta,Benevento,,mazzella
 Terra di Lavoro,36,Durazzano,349,Durazzano,Benevento,,mazzella
 Terra di Lavoro,36,Faicchino,191,Faicchio,Benevento,,mazzella
-Terra di Lavoro,36,Feudo della Cerra,86,,,,mazzella
+Terra di Lavoro,36,Feudo della Cerra,86,Acerra,Napoli,found in Giustiniani by the same hearths,mazzella
 Terra di Lavoro,36,Fontana,108,Fontana,Frosinone,,mazzella
 Terra di Lavoro,36,"Formicula, & casali",313,Formicola,Caserta,,mazzella
 Terra di Lavoro,36,Fossa ceca,55,Fontegreca,Caserta,,mazzella
@@ -80,7 +80,7 @@ Terra di Lavoro,37,Limata,8,Limata,Benevento,,mazzella
 Terra di Lavoro,37,Limatula,265,Limatola,Benevento,,mazzella
 Terra di Lavoro,37,Lathina,88,Latina,Caserta,,mazzella
 Terra di Lavoro,37,Mataloni,698,Maddaloni,Caserta,,mazzella
-Terra di Lavoro,37,Maranola,285,Marandola,Frosinone,,mazzella
+Terra di Lavoro,37,Maranola,285,Maranola,Latina,in the diocese of Gaeta (Giustiniani),mazzella
 Terra di Lavoro,37,Marianella,68,Marianella,Napoli,,mazzella
 Terra di Lavoro,37,"Marigliano, & casali",849,Marigliano,Napoli,,mazzella
 Terra di Lavoro,37,Marzano,708,Marzano Appio,Caserta,,mazzella
@@ -90,7 +90,7 @@ Terra di Lavoro,37,Massa superiore,29,Massa,Benevento,,mazzella
 Terra di Lavoro,37,Massa inferiore,34,Massa,Benevento,,mazzella
 Terra di Lavoro,37,Mastrata,51,Mastrati,Caserta,,mazzella
 Terra di Lavoro,37,Mignano,60,Mignano Monte Lungo,Caserta,,mazzella
-Terra di Lavoro,37,Mognano,90,Mignano Monte Lungo,Caserta,,mazzella
+Terra di Lavoro,37,Mognano,90,Mugnano del Cardinale,Avellino,found in Giustiniani by the same hearths,mazzella
 Terra di Lavoro,37,Molizano,56,Melizzano,Benevento,,mazzella
 Terra di Lavoro,37,Monte aquilo,53,Montaquila,Isernia,,mazzella
 Terra di Lavoro,37,Montanaro,23,Montanaro,Caserta,,mazzella
@@ -198,7 +198,7 @@ Principato Citra,84,Altauilla,361,Altavilla Silentina,Salerno,,mazzella
 Principato Citra,84,"Amalfe, & Casali",452,Amalfi,Salerno,,mazzella
 Principato Citra,84,Angri,569,Angri,Salerno,,mazzella
 Principato Citra,85,Angillara,49,Angellara,Salerno,,mazzella
-Principato Citra,85,Athane,277,Atrani,Salerno,,mazzella
+Principato Citra,85,Athane,277,Atena Lucana,Salerno,found in Giustiniani by the same hearths,mazzella
 Principato Citra,85,Atrani d'Amalfe,140,Atrani,Salerno,,mazzella
 Principato Citra,85,Auletta,226,Auletta,Salerno,,mazzella
 Principato Citra,85,Battaglia,74,Battaglia,Salerno,,mazzella
@@ -261,7 +261,7 @@ Principato Citra,85,Conuignenti,22,,,,mazzella
 Principato Citra,85,"Casola, casale di lettere",50,Casola di Napoli,Napoli,,mazzella
 Principato Citra,85,Diano,397,Teggiano,Salerno,,mazzella
 Principato Citra,85,Euoli,895,Eboli,Salerno,,mazzella
-Principato Citra,85,Felitto,509,Felitto,Salerno,hard to read,mazzella
+Principato Citra,85,Felitto,109,Felitto,Salerno,"the first digit is blotted; Giustiniani has 109, and 101 in 1595",mazzella
 Principato Citra,85,Futani,11,Futani,Salerno,,mazzella
 Principato Citra,85,Furore,37,Furore,Salerno,,mazzella
 Principato Citra,85,Filetta,52,Filette,Salerno,,mazzella
@@ -323,7 +323,6 @@ Principato Citra,86,Nocera Pucciano,40,Nocera Inferiore,Salerno,,mazzella
 Principato Citra,86,Nocera Spera in Deo,21,Nocera Inferiore,Salerno,,mazzella
 Principato Citra,86,Noui la terra,91,Novi Velia,Salerno,,mazzella
 Principato Citra,86,Ogliastro,45,Ogliastro Cilento,Salerno,,mazzella
-Principato Citra,86,Olibano,371,Olevano sul Tusciano,Salerno,,mazzella
 Principato Citra,86,Olibano Ariano,98,Olevano sul Tusciano,Salerno,,mazzella
 Principato Citra,86,Olibano soprano separato dalla valle,182,Olevano sul Tusciano,Salerno,,mazzella
 Principato Citra,86,Olibano la valle separato,25,Olevano sul Tusciano,Salerno,,mazzella
@@ -557,7 +556,7 @@ Principato Ultra,111,Bagnara,66,Bagnara,Benevento,,mazzella
 Principato Ultra,111,casale di S. Marco a monte,16,San Marco ai Monti,Benevento,,mazzella
 Principato Ultra,111,Monte d'vrso,53,,,,mazzella
 Principato Ultra,111,Pietra delli Fusi,127,Pietradefusi,Avellino,,mazzella
-Principato Ultra,111,Terranoua,257,Terranova,Benevento,,mazzella
+Principato Ultra,111,Terranoua,257,Terranova,Benevento,"with S. Martino, Cucciano and Lentace",mazzella
 Principato Ultra,111,Frustulari,21,,,,mazzella
 Principato Ultra,111,S. Giacopo,22,San Giacomo,Benevento,,mazzella
 Principato Ultra,111,Mercogliano,382,Mercogliano,Avellino,,mazzella
@@ -676,7 +675,7 @@ Calabria Citra,142,Aieta,199,Aieta,Cosenza,,mazzella
 Calabria Citra,142,Aiello,744,Aiello Calabro,Cosenza,,mazzella
 Calabria Citra,142,Aluidona,220,Albidona,Cosenza,,mazzella
 Calabria Citra,142,Altomonte,330,Altomonte,Cosenza,,mazzella
-Calabria Citra,142,Amãtea detta anco la Mantea,1093,San Pietro in Amantea,Cosenza,,mazzella
+Calabria Citra,142,Amãtea detta anco la Mantea,1093,Amantea,Cosenza,,mazzella
 Calabria Citra,142,Amandolara,578,Amendolara,Cosenza,,mazzella
 Calabria Citra,142,Aprigliano,730,Aprigliano,Cosenza,,mazzella
 Calabria Citra,142,Argentina,15,,,,mazzella
@@ -692,7 +691,7 @@ Calabria Citra,143,Baccarizzo,14,Vaccarizzo,Cosenza,,mazzella
 Calabria Citra,143,Bucchiglieri,166,Bocchigliero,Cosenza,,mazzella
 Calabria Citra,143,Buonuicino,84,Buonvicino,Cosenza,,mazzella
 Calabria Citra,143,Calapizzati,155,Calopezzati,Cosenza,,mazzella
-Calabria Citra,143,Caluiti,261,Calvisi,Cosenza,,mazzella
+Calabria Citra,143,Caluiti,261,Caloveto,Cosenza,found in Giustiniani by the same hearths,mazzella
 Calabria Citra,143,Casalnuouo,346,Villapiana,Cosenza,,mazzella
 Calabria Citra,143,Castiglione maritimo,228,Castiglione Marittimo,Catanzaro,hard to read,mazzella
 Calabria Citra,143,Carolei,431,Carolei,Cosenza,,mazzella
@@ -787,7 +786,7 @@ Calabria Citra,144,Sant' Agata,205,Sant'Agata di Esaro,Cosenza,,mazzella
 Calabria Citra,144,Saracina,434,Saracena,Cosenza,,mazzella
 Calabria Citra,144,Sauotello,190,Savuto,Cosenza,,mazzella
 Calabria Citra,144,Scalia,165,Scalea,Cosenza,hard to read,mazzella
-Calabria Citra,144,Scala,215,Scalea,Cosenza,,mazzella
+Calabria Citra,144,Scala,215,Scala Coeli,Cosenza,found in Giustiniani by the same hearths,mazzella
 Calabria Citra,144,Sicigliano,1419,Scigliano,Cosenza,,mazzella
 Calabria Citra,144,Scifo,28,,,,mazzella
 Calabria Citra,144,Serra de Lio,35,Serra d'Olivo,Cosenza,,mazzella
@@ -946,7 +945,7 @@ Calabria Ultra,165,Simori,381,Simeri Crichi,Catanzaro,hard to read,mazzella
 Calabria Ultra,165,Sinopoli,444,Sinopoli,Reggio Calabria,,mazzella
 Calabria Ultra,165,"Spatula, & Serra",132,Spadola,Vibo Valentia,,mazzella
 Calabria Ultra,165,Squillace,470,Squillace,Catanzaro,,mazzella
-Calabria Ultra,165,Stilo,995,Stilo,Reggio Calabria,,mazzella
+Calabria Ultra,165,Stilo,995,Stilo,Reggio Calabria,955 in the list of royal towns on page 166,mazzella
 Calabria Ultra,165,Stallatti,215,Stalettì,Catanzaro,,mazzella
 Calabria Ultra,165,Stafanacone,38,Stefanaconi,Vibo Valentia,,mazzella
 Calabria Ultra,165,Suriano,381,Soriano Calabro,Vibo Valentia,,mazzella
@@ -960,11 +959,10 @@ Calabria Ultra,165,s.Calioto,81,San Calogero,Vibo Valentia,,mazzella
 Calabria Ultra,165,s.Caterina,210,Santa Caterina dello Ionio,Catanzaro,,mazzella
 Calabria Ultra,165,s.Cristina,542,Santa Cristina d'Aspromonte,Reggio Calabria,,mazzella
 Calabria Ultra,165,s.Demitri,85,,,,mazzella
-Calabria Ultra,165,s.Eufemia,229,,,,mazzella
+Calabria Ultra,165,s.Eufemia,229,Sant'Eufemia Lamezia,Catanzaro,found in Giustiniani by the same hearths,mazzella
 Calabria Ultra,165,s.Elia,126,Sellia,Catanzaro,,mazzella
 Calabria Ultra,165,s.Floro,106,San Floro,Catanzaro,,mazzella
 Calabria Ultra,165,s.Giouanni Mignano,94,,,,mazzella
-Calabria Ultra,165,s Giorgio,1056,San Giorgio Morgeto,Reggio Calabria,,mazzella
 Calabria Ultra,165,s.Lorenzo,558,San Lorenzo,Reggio Calabria,,mazzella
 Calabria Ultra,165,s.Pietro Meliconza,17,,,,mazzella
 Calabria Ultra,165,s.Pietro dell' Isola,35,,,,mazzella
@@ -1005,8 +1003,8 @@ Terra d'Otranto,191,Cellino,126,Cellino San Marco,Brindisi,,mazzella
 Terra d'Otranto,191,Cermiano,91,Carmiano,Lecce,,mazzella
 Terra d'Otranto,191,Cupertino,515,Copertino,Lecce,,mazzella
 Terra d'Otranto,191,Casamasella,28,Casamassella,Lecce,,mazzella
-Terra d'Otranto,191,Carpignano,215,Martignano,Lecce,,mazzella
-Terra d'Otranto,191,Castroguarino,40,Castro Marina,Lecce,,mazzella
+Terra d'Otranto,191,Carpignano,215,Carpignano Salentino,Lecce,found in Giustiniani by the same hearths,mazzella
+Terra d'Otranto,191,Castroguarino,40,,,,mazzella
 Terra d'Otranto,191,Castrofrancone,41,,,,mazzella
 Terra d'Otranto,191,Cauallino,152,Cavallino,Lecce,,mazzella
 Terra d'Otranto,191,Curigliano,392,Corigliano d'Otranto,Lecce,,mazzella
@@ -1066,7 +1064,7 @@ Terra d'Otranto,192,Merine,56,Merine,Lecce,,mazzella
 Terra d'Otranto,192,Melpignano,297,Melpignano,Lecce,,mazzella
 Terra d'Otranto,192,Montesardo,114,Montesardo,Lecce,,mazzella
 Terra d'Otranto,192,Montesano,19,Montesano Salentino,Lecce,,mazzella
-Terra d'Otranto,192,Mariceno,91,,,,mazzella
+Terra d'Otranto,192,Mariceno,91,Morigino,Lecce,found in Giustiniani by the same hearths,mazzella
 Terra d'Otranto,192,Morciano,293,Morciano di Leuca,Lecce,,mazzella
 Terra d'Otranto,192,Mendoruino,154,Minervino di Lecce,Lecce,,mazzella
 Terra d'Otranto,192,Misciano,66,Miggiano,Lecce,,mazzella
@@ -1095,13 +1093,13 @@ Terra d'Otranto,192,Rocca,35,Roca Vecchia,Lecce,,mazzella
 Terra d'Otranto,192,Saua,100,Sava,Taranto,,mazzella
 Terra d'Otranto,192,Salue,215,Salve,Lecce,,mazzella
 Terra d'Otranto,192,Salignano,47,Salignano,Lecce,,mazzella
-Terra d'Otranto,192,Saluie,297,Salve,Lecce,,mazzella
+Terra d'Otranto,192,Saluie,297,Salice Salentino,Lecce,found in Giustiniani by the same hearths,mazzella
 Terra d'Otranto,192,Sanarica,121,Sanarica,Lecce,,mazzella
 Terra d'Otranto,192,Secli,106,Seclì,Lecce,,mazzella
 Terra d'Otranto,192,Scorrano,195,Scorrano,Lecce,,mazzella
 Terra d'Otranto,192,Serrano,45,Serrano,Lecce,,mazzella
-Terra d'Otranto,192,Sagliano,52,,,,mazzella
-Terra d'Otranto,192,Salito,481,Salice Salentino,Lecce,,mazzella
+Terra d'Otranto,192,Sogliano,52,Sogliano Cavour,Lecce,,mazzella
+Terra d'Otranto,192,Salito,481,Soleto,Lecce,,mazzella
 Terra d'Otranto,192,Specchia di Preite,201,Specchia,Lecce,,mazzella
 Terra d'Otranto,192,Specchia di Monoruino,67,Specchia Gallone,Lecce,,mazzella
 Terra d'Otranto,192,Squinzano,537,Squinzano,Lecce,,mazzella
@@ -1184,7 +1182,7 @@ Terra di Bari,212,Monopoli,1786,Monopoli,Bari,,mazzella
 Terra di Bari,212,Molfetta,1124,Molfetta,Bari,,mazzella
 Terra di Bari,212,Modugno,1072,Modugno,Bari,,mazzella
 Terra di Bari,212,Mola,770,Mola di Bari,Bari,,mazzella
-Terra di Bari,212,Montrene,40,Montrone,Bari,,mazzella
+Terra di Bari,212,Montrone,40,Montrone,Bari,,mazzella
 Terra di Bari,212,Monoruino,553,Minervino Murge,Barletta-Andria-Trani,,mazzella
 Terra di Bari,212,Noia,569,Noicattaro,Bari,,mazzella
 Terra di Bari,212,Nuci,688,Noci,Bari,,mazzella
@@ -1235,7 +1233,7 @@ Abruzzo Citra,237,Celenza,148,Celenza sul Trigno,Chieti,,mazzella
 Abruzzo Citra,237,Ciuità di Chieti,1816,Chieti,Chieti,,mazzella
 Abruzzo Citra,237,Ciuità Luparella,96,Civitaluparella,Chieti,,mazzella
 Abruzzo Citra,237,Ciuitella di Raimondo,82,Civitella Messer Raimondo,Chieti,,mazzella
-Abruzzo Citra,237,Ciuità Burella,97,Civitaluparella,Chieti,,mazzella
+Abruzzo Citra,237,Ciuità Burella,97,Borrello,Chieti,,mazzella
 Abruzzo Citra,237,Colle di Maline,102,Colledimacine,Chieti,,mazzella
 Abruzzo Citra,237,Ciuitella Alfidena,48,Civitella Alfedena,L'Aquila,,mazzella
 Abruzzo Citra,237,Colle de mezo,124,Colledimezzo,Chieti,,mazzella
@@ -1379,7 +1377,7 @@ Abruzzo Citra,236,Villa Santo Pietro mont'vrso,5,,,,mazzella
 Abruzzo Citra,236,Vrsagna,146,Orsogna,Chieti,,mazzella
 Abruzzo Ultra,263,Acciano,178,Acciano,L'Aquila,,mazzella
 Abruzzo Ultra,263,Acquauiua,37,,,,mazzella
-Abruzzo Ultra,263,Acumoli,786,Accumoli,Rieti,,mazzella
+Abruzzo Ultra,263,Acumoli,786,Accumoli,Rieti,about 768 in the list of royal towns on page 268,mazzella
 Abruzzo Ultra,263,Alanno,250,Alanno,Pescara,,mazzella
 Abruzzo Ultra,263,Apignano,43,Appignano,Teramo,,mazzella
 Abruzzo Ultra,263,Amatrice,1133,Amatrice,Rieti,,mazzella
@@ -1388,7 +1386,7 @@ Abruzzo Ultra,263,Aquilano,73,Aquilano,Teramo,,mazzella
 Abruzzo Ultra,263,Assergie,216,Assergi,L'Aquila,,mazzella
 Abruzzo Ultra,263,Aragne,45,Aragno,L'Aquila,,mazzella
 Abruzzo Ultra,263,Arischie,147,Arischia,L'Aquila,,mazzella
-Abruzzo Ultra,263,Atri,950,Atri,Teramo,,mazzella
+Abruzzo Ultra,263,Atri,950,Atri,Teramo,hard to read,mazzella
 Abruzzo Ultra,264,Bacucco,73,Arsita,Teramo,,mazzella
 Abruzzo Ultra,264,Bagno,208,Bagno,L'Aquila,,mazzella
 Abruzzo Ultra,264,Barisciano,286,Barisciano,L'Aquila,,mazzella
@@ -1536,7 +1534,7 @@ Abruzzo Ultra,266,Santo Giglio,103,Sant'Egidio alla Vibrata,Teramo,,mazzella
 Abruzzo Ultra,266,Santo Vito,120,San Vito,Teramo,,mazzella
 Abruzzo Ultra,266,Santo Omero,130,Sant'Omero,Teramo,,mazzella
 Abruzzo Ultra,266,Scolpito,74,Scoppito,L'Aquila,,mazzella
-Abruzzo Ultra,266,Schrano,86,,,,mazzella
+Abruzzo Ultra,266,Schrano,86,Scorrano,Teramo,found in Giustiniani by the same hearths,mazzella
 Abruzzo Ultra,266,Silue,104,Silvi,Teramo,,mazzella
 Abruzzo Ultra,266,Spoltore,209,Spoltore,Pescara,,mazzella
 Abruzzo Ultra,266,Stiffe,22,Stiffe,L'Aquila,,mazzella
@@ -1793,7 +1791,7 @@ Capitanata,315,Casal nuouo,11,,,,mazzella
 Capitanata,315,Castello pagano,119,Castelpagano,Benevento,,mazzella
 Capitanata,316,Castelluccio valle maiure,186,Castelluccio Valmaggiore,Foggia,,mazzella
 Capitanata,316,Castello vetere,257,Castelvetere in Val Fortore,Benevento,,mazzella
-Capitanata,316,Castello vecchio d'Ischia,191,,,,mazzella
+Capitanata,316,Castello vecchio d'Ischia,191,Castelnuovo della Daunia,Foggia,Giustiniani has it in Capitanata,mazzella
 Capitanata,316,Castelluccio delli schiaui,27,,,,mazzella
 Capitanata,316,Cagnano,105,Cagnano Varano,Foggia,,mazzella
 Capitanata,316,Cercia maiure,228,Cercemaggiore,Campobasso,,mazzella
