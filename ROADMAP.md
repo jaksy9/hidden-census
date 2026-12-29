@@ -51,7 +51,8 @@ Not decided. Add one line each.
 - The li of 靈璧縣, 上思州, 懷安縣, 瀧水縣 (later 羅定州), 龍州 (later 平武縣) and 田州, and those of the old counties that lost land after 1461, from a print of 1461 instead of the later edition on Wikisource.
 - `area` and `time` stop with an error where the map has 0 people, for example `python -m hidden_census time CHN:318`. This was so before the repair of China.
 - New saved copies of both maps in the private data set, so that `same_as_before.py` can end with "SAME" again.
-- Fit the width of the ranges of the open map again. It is from before the older counts for Italy and Austria and from before Naples had its right year. With that year alone, `all.sh open` gives ends of ranges that differ by up to 5.6 %.
+- Fit the width of the ranges of the open map again. It is from before the older counts for Italy and Austria and from before Naples had its right year. With that year alone, the ends of the ranges in `all.sh open` move by up to 3.6 % outside Italy.
+- The full map places the hearths of Naples in the regions of today as the open map did before #8: all of Benevento in Principato Ultra, and Abruzzo Ultra without Rieti. `open_map/places.csv` has the corrected parts.
 
 ## Done
 - 29 December 2026: the full map has the hearths of Naples under 1561 instead of 1595, like the open map. [What changed](docs/log.md#learned)
