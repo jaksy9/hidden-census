@@ -74,4 +74,4 @@ python research/hyde_format/compare.py HYDE OUT ATLAS  # the tables and the pict
 Our cells: CC BY-SA 4.0, name hidden-census and HYDE, because our cells use HYDE's land and people for the pattern inside a region. All other cells: HYDE 3.5, Klein Goldewijk and others, CC BY 3.0. More in [DATA_LICENCES.md](../../DATA_LICENCES.md).
 
 ## Made with
-Code: commit `11dd44f33601d5dddc24d9aee5e4034e89c28673`. Private data set: `e93c3be865c1b8cbd0b7c180ba0c82549da0a871` (the public files of HYDE 3.5 and of the atlas, saved there).
+Code: commit `2cfa8fddea84573815ad26cffed7443594a32ae7`. Private data set: `e93c3be865c1b8cbd0b7c180ba0c82549da0a871` (the public files of HYDE 3.5 and of the atlas, saved there).
