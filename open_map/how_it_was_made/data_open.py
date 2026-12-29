@@ -175,19 +175,19 @@ Viterbo | 1816 | 114488 | Viterbo
 Rome with Tivoli, Subiaco and Civitavecchia | 1816 | 132078+113381+19266 | Roma
 Frosinone | 1816 | 159766 | Frosinone:.6,Latina:.65
 Naples | 1793 | 723296 | Napoli:.85
-Terra di Lavoro | 1793 | 584804 | Caserta,Napoli:.15,Latina:.35,Frosinone:.4
-Principato Citra | 1793 | 428285 | Salerno
-Principato Ultra and Benevento | 1793 | 362361+20184 | Avellino,Benevento:.7
-Molise | 1793 | 209675 | Campobasso,Isernia,Benevento:.2
-L'Aquila | 1793 | 249598 | L'Aquila,Rieti:.4
-Teramo | 1793 | 157516 | Teramo,Pescara:.6
-Chieti | 1793 | 222773 | Chieti,Pescara:.4
-Capitanata | 1793 | 251828 | Foggia,Benevento:.1
-Terra di Bari | 1793 | 281873 | Bari,Barletta-Andria Trani
-Terra d'Otranto | 1793 | 288793 | Lecce,Brindisi,Taranto
-Basilicata | 1793 | 359439 | Potenza,Matera
-Calabria Citra | 1793 | 345532 | Cosenza
-Catanzaro | 1793 | 228500 | Catanzaro,Crotene,Vibo Valentia
+Terra di Lavoro | 1793 | 584804 | Caserta,Napoli:.15,Latina:.35,Frosinone:.4,Isernia:.23,Benevento:.18,Avellino:.07
+Principato Citra | 1793 | 428285 | Salerno,Potenza:.09,Avellino:.06
+Principato Ultra and Benevento | 1793 | 362361+20184 | Avellino:.87,Benevento:.63,Foggia:.04
+Molise | 1793 | 209675 | Campobasso:.64,Isernia:.6,Benevento:.06
+L'Aquila | 1793 | 249598 | L'Aquila,Rieti:.4,Pescara:.03
+Teramo | 1793 | 157516 | Teramo,Pescara:.7
+Chieti | 1793 | 222773 | Chieti,Pescara:.27,Isernia:.17
+Capitanata | 1793 | 251828 | Foggia:.96,Campobasso:.36,Benevento:.13
+Terra di Bari | 1793 | 281873 | Bari,Barletta-Andria Trani:.96,Brindisi:.11
+Terra d'Otranto | 1793 | 288793 | Lecce,Taranto,Brindisi:.89
+Basilicata | 1793 | 359439 | Matera,Potenza:.91,Barletta-Andria Trani:.04,Cosenza:.02
+Calabria Citra | 1793 | 345532 | Cosenza:.98,Crotene:.41,Catanzaro:.11
+Catanzaro | 1793 | 228500 | Vibo Valentia,Catanzaro:.89,Crotene:.59
 Reggio Calabria | 1793 | 205417 | Reggio Calabria
 Palermo | 1817 | 405231 | Palermo
 Messina | 1817 | 236784 | Messina
