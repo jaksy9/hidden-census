@@ -13,7 +13,7 @@ from collections import defaultdict
 from pathlib import Path
 
 # Not in the lists of hearths, because it was the Pope's: the parts of Frosinone, Latina and Rieti, set by hand as in the count of 1800, and the town of Benevento.
-# Rieti: 55,563 people belonged to the district of Cittaducale and 77,976 to that of Rieti in 1861 (legal population, pages 166 and 168 of https://ebiblio.istat.it/digibib/Censimenti%20popolazione/censpop1861/IST7875_statisticaitalia.pdf), .42 for Naples; of the people present it was .38. So .4 stays.
+# Rieti: 55,563 people belonged to the district of Cittaducale and 77,976 to that of Rieti in 1861 (legal population, pages 164 and 168 of https://ebiblio.istat.it/digibib/Censimenti%20popolazione/censpop1861/IST7875_statisticaitalia.pdf), .42 for Naples; of the people present it was .38. So .4 stays.
 # Benevento: 20,184 people in the town and its villages in 1816 (Hassel 1824, page 197), beside the hearths of the rest with the people per hearth of their old province in 1793 (pages 184 to 186)
 BENEVENTO = sum(h * people / hearths for h, people, hearths in ((2801, 584804, 58152), (7772, 362361, 30535), (950, 209675, 15693), (2012, 251828, 20804)))
 IN_THE_KINGDOM = {"Benevento": round(BENEVENTO / (BENEVENTO + 20184), 2), "Frosinone": .4, "Latina": .35, "Rieti": .4}
