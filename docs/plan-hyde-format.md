@@ -25,7 +25,7 @@ Plan of 29 December 2026 for task 3 of the [roadmap](../ROADMAP.md). Only a [tri
 
 - The cells of 924 of the 926 regions add up to the open map: the largest miss is 0.015 % and comes from rounding, allowed is 0.1 %. This holds for the new grid of regions, not for `open_map/cells.csv.gz`, because of the next two points. **The other two,** Föglö and Kumlinge in Åland (1,707 people in 1800), are sea in HYDE. The trial leaves them out. In the build they go to the nearest island with land and are checked together with it.
 - 5,064 cells of HYDE on coasts and between our regions lie in none of them (2.3 million people in 1800). Left alone, these people would count twice, so each cell goes to the nearest region. This is the one new setting: a piece of such land counts only if no cell of it is more than 5 cells from our regions. With 6, Jersey would come in, which is not on our map.
-- **Where our map ends on land** (Russia, Turkey, Morocco), the cells beyond the edge stay HYDE's. In the trial, 18 coast cells of Greek islands such as Samos, Chios and Kos stay HYDE's too, because on the grid they touch Turkey, so 4,691 people in 1800 count twice. The build has to put this right.
+- **Where our map ends on land** (Russia, Turkey, Kazakhstan, Morocco), the cells beyond the edge stay HYDE's. In the trial, 18 coast cells of Greek islands such as Samos, Chios and Kos stay HYDE's too, because on the grid they touch Turkey, so 4,691 people in 1800 count twice. The build has to put this right.
 - One packed `popc` has 12 MB, so 54 files need about 650 MB, too much for the repository.
 
 **Steps, one pull request**
@@ -39,6 +39,6 @@ Plan of 29 December 2026 for task 3 of the [roadmap](../ROADMAP.md). Only a [tri
 
 **Decided by jaksy9** on 29 December 2026: the plan is OK, a fresh thread builds it. The files lie in a release on GitHub, which jaksy9 publishes. The script is in the repository for everybody who wants to make them.
 
-**HYDE 3.5 is there for all nine centuries.** jaksy9 downloaded 1100, 1200 and 1500 on 29 December 2026, after the trial. They lie in the private data set (`maps/HYDE 3.5/`, commit `e5df6c74109841b8092312bfeb7e929ca2858f37`). They are the baseline of version 3.5. In all but 21 of the provinces that have cells, their people equal HYDE's own table `subpop_4apr2025.txt`. In these 21 the grid has more, together 0.1 to 0.2 % of the world's people, and it is the same 21 in the other six years.
+**HYDE 3.5 is there for all nine centuries.** jaksy9 downloaded 1100, 1200 and 1500 on 29 December 2026. The trial does not use them yet. They lie in the private data set (`maps/HYDE 3.5/`, commit `e5df6c74109841b8092312bfeb7e929ca2858f37`). They are the baseline of version 3.5. In all but 21 of the provinces that have cells, their people equal HYDE's own table `subpop_4apr2025.txt`. In these 21 the grid has more, together 0.1 to 0.2 % of the world's people, and it is the same 21 in the other six years.
 
 Trial made with the code of commit `a15932af8bcf11e9c2457d779b490dd489171ea1`. Private data set: `11868632b6796b9ed61ec373322de68d281824d5` (the public files of HYDE 3.5, saved there).
