@@ -53,7 +53,7 @@ Catalonia | 814412 | Barcelona,Gerona,Lérida,Tarragona'''
 # Aragon in 1495, hearths by district (Spanish Wikipedia, Fogaje de 1495). Only used to share the 250 000 people of Aragon around 1510 among its three provinces; the district of Daroca lay in two of them.
 AR1495={'Zaragoza':9069+6732+4953+.6*4160,'Teruel':4268+3996+2720+.4*4160,'Huesca':3765+2762+1483+4480+2662}
 # Kingdom of Naples in 1561, hearths. Scipione Mazzella, Descrittione del Regno di Napoli, Naples 1601, p. 324. He gives no year; Beloch 1888, pp. 9, 12 and 13, prints the same numbers for 1561 and others for 1595. The parts add up to 110 more than the printed 483 468. Terra di Lavoro (58 152) is left out, because the city of Naples and its villages are missing in it.
-# Today's province of Benevento lay in three old provinces, and its town, 13 % of its people, was the Pope's. The parts are those of the open map (NAPLES in open_map/how_it_was_made/older_counts.py says where they come from), and a test compares the two.
+# The parts are those of the open map (NAPLES in open_map/how_it_was_made/older_counts.py), and a test compares the two. In both maps they are still rough: in Mazzella's own lists of towns, Capitanata also holds Larino and Termoli, which lie in the province of Campobasso today (pp. 315 and 316). See "Ideas" in ROADMAP.md.
 IT1561='''Principato Citra | 47562 | Salerno
 Principato Ultra | 30535 | Avellino,Benevento:.57
 Basilicata | 38747 | Potenza,Matera

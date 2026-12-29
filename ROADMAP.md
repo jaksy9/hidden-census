@@ -36,6 +36,8 @@ More of the world. Farmland last.
 
 ## Ideas
 Not decided. Add one line each.
+- **The old provinces of Naples have wrong borders in both maps, in all counts from 1505 to 1800.** Mazzella (1601, pages 315 and 316) lists Larino, Termoli, Guglionesi and others under Capitanata, and Hassel (1824, page 186) still has Termoli there, but the maps give today's province of Campobasso no part of Capitanata. After a first sum of Mazzella's towns, Campobasso and Isernia held about 19,900 hearths in 1561 where the open map has the share of 12,900, and Foggia about 14,000 instead of 19,400. A part of Benevento and of Isernia also lay in Terra di Lavoro. The lists need a second reading, then new parts for both maps.
+- Four hidden counts in the text of `research/atlas/README.md` differ from `atlas_tests_compare.csv` by 0.1 to 0.2 points (Finland 1754 and 1800, Norway 1665, Hungary 1495).
 - Hearths of the Kingdom of Naples town by town, 1532 to 1669: Giustiniani, Dizionario geografico-ragionato, 1797 to 1805 (free of rights). Much finer than the twelve provinces.
 - The Papal States by diocese from 1656: Corridore 1906. First find out when the author died, and so whether the book is free of rights.
 - The Val Camonica belonged to the province of Bergamo in 1817 (Hassel), but the map puts the whole count into today's borders of Bergamo and Brescia. This was so before task 2b.
@@ -46,12 +48,12 @@ Not decided. Add one line each.
 - The li of 靈璧縣, 上思州, 懷安縣, 瀧水縣 (later 羅定州), 龍州 (later 平武縣) and 田州, and those of the old counties that lost land after 1461, from a print of 1461 instead of the later edition on Wikisource.
 - `area` and `time` stop with an error where the map has 0 people, for example `python -m hidden_census time CHN:318`. This was so before the repair of China.
 - New saved copies of both maps in the private data set, so that `same_as_before.py` can end with "SAME" again.
-- Fit the width of the ranges of the open map again. It is from before the older counts for Italy, Austria and Switzerland and from before Naples had its right year and borders. With these two alone, the ends of the ranges in `all.sh open` move by up to 2.3 % outside Italy.
+- Fit the width of the ranges of the open map again. It is from before the older counts for Italy, Austria and Switzerland and from before Naples had its right year and the parts of four provinces that the full map has now. With these two alone, the ends of the ranges in `all.sh open` move by up to 2.3 % outside Italy.
 - In the estimates by state (1550 to 1750), the full map still draws the border between the Kingdom of Naples and the Papal States in another way than the open map (half of Rieti in Naples instead of .4, nothing of Latina instead of .35, and all of Benevento instead of .87). In a trial, the open map's parts move Latina by up to 11 % and other regions by up to 5 %, and the hidden counts get no better (1550 from 6.3 to 6.5 % in the wrong region).
 - For 139 regions, `people` says in some century "There is no count of this region from this time or before", although an older count covers at least half of the region. In 126 of them because `_spread` in `hidden_census/openmap.py` also calls the time after the last count of a region "before the first count" (such as Dibër in 1700 with its count of 1525). In Zürich in 1700 because `_coverage` leaves out a unit with 60 % or more of a count, here that of 1678. We have not looked into the other 12. The people in `estimates.csv` do not hang on it, only the words, and for Zürich the width of the range.
 
 ## Done
-- 29 December 2026: the full map places four provinces of Naples in 1561 by the better borders of the open map. [What changed](docs/log.md#learned)
+- 29 December 2026: the full map places four provinces of Naples in 1561 like the open map. Both still need better parts, see "Ideas". [What changed](docs/log.md#learned)
 - 29 December 2026: Swiss counts from before 1800 (around 1678, 1749, 1768 and 1798), version 2026.12.29.1. This ends task 2b. [What was read and how it did](open_map/README.md#swiss-counts-before-1800)
 - 29 December 2026: the full map has the hearths of Naples under 1561 instead of 1595, like the open map. [What changed](docs/log.md#learned)
 - 28 December 2026: the counts of China for 1102, 1290 and 1393 repaired, version 2026.12.28.3. [What was wrong and how it did](open_map/README.md#china-repaired-on-28-december-2026)

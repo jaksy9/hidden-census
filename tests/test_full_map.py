@@ -1,5 +1,6 @@
 """The full map in research/atlas and the open map must say the same where they use the same old table."""
 import importlib.util
+import re
 
 from hidden_census import openmap as om
 
@@ -17,6 +18,7 @@ def test_the_provinces_of_naples_in_1561_are_the_same_in_both_maps():
         parts = {}
         for x in places.split(","):
             region, _, part = x.partition(":")
+            assert region not in NAMES.values() and re.fullmatch(r"(\.\d+)?", part), x   # build.py would leave out such a region or part and say so only in its log
             parts["ITA:" + NAMES.get(region, region)] = float(part or 1)
         full[unit] = float(number), parts
     c, p = (t[t["count"] == "provinces of Naples 1561"] for t in (om.table("counts"), om.table("places")))
