@@ -55,7 +55,7 @@ Not decided. Add one line each.
 - For 139 regions, `people` says in some century "There is no count of this region from this time or before", although an older count covers at least half of the region. In 126 of them because `_spread` in `hidden_census/openmap.py` also calls the time after the last count of a region "before the first count" (such as Dibër in 1700 with its count of 1525). In Zürich in 1700 because `_coverage` leaves out a unit with 60 % or more of a count, here that of 1678. We have not looked into the other 12. The people in `estimates.csv` do not hang on it, only the words, and for Zürich the width of the range.
 
 ## Done
-- 29 December 2026: Hungary with all counties in 1720 and 1787, and France in 1700 in 144 pieces instead of 28, with three provinces corrected, version 2026.12.29.3. [What was read and how it did](open_map/README.md#france-in-1700-and-hungary-in-1720-and-1787)
+- 29 December 2026: Hungary with all counties in 1720 and 1787, and France in 1700 in 123 pieces instead of 28, with three provinces corrected, version 2026.12.29.3. [What was read and how it did](open_map/README.md#france-in-1700-and-hungary-in-1720-and-1787)
 - 29 December 2026: the old provinces of Naples have better borders in both maps, worked out from the towns of 1561, version 2026.12.29.2. [What was wrong and what moved](open_map/README.md#the-old-provinces-of-naples-repaired-on-29-december-2026)
 - 29 December 2026: Swiss counts from before 1800 (around 1678, 1749, 1768 and 1798), version 2026.12.29.1. This ends task 2b. [What was read and how it did](open_map/README.md#swiss-counts-before-1800)
 - 29 December 2026: the full map has the hearths of Naples under 1561 instead of 1595, like the open map. [What changed](docs/log.md#learned)

@@ -105,6 +105,7 @@ def test_the_counts_of_france_1700_and_hungary_add_up_and_are_on_the_map():
         assert x.n[x.role == "unit"].sum() - x.n[x.role == "total"].sum() == slips.get(g, 0), g
     p = pd.read_csv(om.DATA / "how_it_was_made" / "france_parishes.csv")
     assert set(p.region) <= set(om.table("regions").query("country == 'France'").region) | {"Savoie", "Haute-Savoie"}
+    assert set(p.kind) == {"parish", "large town"} and p[p.kind == "large town"].set_index("place").district.reindex(["Lyon", "Toulouse", "Montpellier"]).tolist() == ["Lyon: Lyon", "Toulouse: Toulouze", "Montpellier: Montpellier"]
     assert set((d.generality + ": " + d.unit)[d.regions == "parishes"].replace("Montpellier: Haut Vivarais", "Montpellier: Viviers")) <= set(p.district)
     b = f.provinces(correct=True)["Burgundy with Bresse"][0]
     assert b == 4 * d.n[(d.generality == "Dijon") & (d.role == "total")].item()
