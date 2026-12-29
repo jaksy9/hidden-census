@@ -23,15 +23,17 @@ Plan of 29 December 2026 for task 3 of the [roadmap](../ROADMAP.md). Only a [tri
 | The same cells in HYDE, million | 35.8 | 81.6 | 59.1 | 98.9 | 112.4 | 182.9 |
 | People in another cell than in HYDE | 19 % | 20 % | 21 % | 20 % | 21 % | 23 % |
 
-- The cells of 924 of the 926 regions add up to the open map: the largest miss is 0.015 % and comes from rounding, allowed is 0.1 %. This holds for the new grid of regions, not for `open_map/cells.csv.gz`, because of the next two points. **The other two,** Föglö and Kumlinge in Åland (1,707 people in 1800), are sea in HYDE. They go to the nearest island with land and are checked together with it.
+- The cells of 924 of the 926 regions add up to the open map: the largest miss is 0.015 % and comes from rounding, allowed is 0.1 %. This holds for the new grid of regions, not for `open_map/cells.csv.gz`, because of the next two points. **The other two,** Föglö and Kumlinge in Åland (1,707 people in 1800), are sea in HYDE. The trial leaves them out. In the build they go to the nearest island with land and are checked together with it.
 - 5,064 cells of HYDE on coasts and between our regions lie in none of them (2.3 million people in 1800). Left alone, these people would count twice, so each cell goes to the nearest region. This is the one new setting: a piece of such land counts only if no cell of it is more than 5 cells from our regions. With 6, Jersey would come in, which is not on our map.
-- **Where our map ends on land** (Russia, Turkey, Morocco), the cells beyond the edge stay HYDE's.
+- **Where our map ends on land** (Russia, Turkey, Morocco), the cells beyond the edge stay HYDE's. In the trial, 18 coast cells of Greek islands such as Samos, Chios and Kos stay HYDE's too, because on the grid they touch Turkey, so 4,691 people in 1800 count twice. The build has to put this right.
 - One packed `popc` has 12 MB, so 54 files need about 650 MB, too much for the repository.
 
 **Steps, one pull request**
-1. `tools/build_hyde_format.py` makes all files from the open map and a folder with HYDE. Tests: sums of the regions; a list by country of every changed cell outside `cells.csv.gz`; all other cells like HYDE; no cell below 0; low ≤ people ≤ high.
+1. `tools/build_hyde_format.py` makes all files from the open map and a folder with HYDE. Tests: sums of the regions; a list by country of every changed cell outside `cells.csv.gz`, and of every cell near our regions that stays HYDE's (3,606 in the trial, with 1.5 million people in 1800); all other cells like HYDE; no cell below 0; low ≤ people ≤ high.
 2. Two programs read our files as they read HYDE's, without a change: the reader in `tools/build_hyde_baseline.py` and a common map program (rasterio).
 3. Side by side with HYDE in the repository: totals by country and century, one map, and how far the cells of both are off in the places of the Low Countries around 1470, also if HYDE is closer. No blind test: these places already spoke for the rule.
+
+**The files are made once, from the newest open map.** If jaksy9 decides to repair the old borders of Molise and Capitanata in the open map first, they are made only after that repair is merged.
 
 **Done when:** the three points of task 3 hold, and jaksy9 has the files.
 
