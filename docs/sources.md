@@ -1,16 +1,16 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 29 December 2026: 667 links.
+Every page, paper and data set behind this project, collected from 24 to 29 December 2026: 670 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
-- **234 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
+- **235 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
 - **Everything else was only read online.** Here are the link and what we noted. Such a page can change or disappear.
 - **"Read" says how far a source was read.** Without it, that was not noted. Many papers were read through a tool that returns a summary, so compare a number with the original before you publish it.
 - Titles come from arXiv and Crossref. Where neither knows the source, the short name from the notes is shown.
 
 ## Contents
 
-- [Tables of old counts](#tables-of-old-counts): 176
+- [Tables of old counts](#tables-of-old-counts): 179
 - [Data sets from GitHub](#data-sets-from-github): 24
 - [Evidence and data on past populations](#evidence-and-data-on-past-populations): 67
 - [Clues and great disasters, 1300 to 1800](#clues-and-great-disasters-1300-to-1800): 11
@@ -203,6 +203,9 @@ Every page, paper and data set behind this project, collected from 24 to 29 Dece
 - GeoNames, 2026: [Places of Italy (IT.zip)](https://download.geonames.org/export/dump/IT.zip). communes and villages of today with their province, to place old towns; CC BY 4.0. (Read: used by code, unclear names by hand. File: `datasets/GeoNames 2026 - Places of Italy (IT).zip`)
 - Ministero per i beni culturali: [Guida generale degli Archivi di Stato italiani, Campobasso, pages 787 and 788](http://www.maas.ccr.it/PDF/Campobas.pdf). laws of 1806 and 1811 on the borders of Molise; free to read, no licence named. (Read: these two pages.)
 - Pontelandolfo News: [La legge che distaccava il Contado di Molise dalla Capitanata](https://www.pontelandolfonews.com/storia/pontelandolfo-2/la-legge-che-distaccava-il-contado-di-molise-dalla-capitanata/). protest of the deputies of Molise of September 1806: 102 towns, 203,000 people; free to read, no licence named. (Read: the protest, as printed there after the State Archive of Naples.)
+- [Wikipedia (Italian): Distretto di Sulmona](https://it.wikipedia.org/wiki/Distretto_di_Sulmona). places of the district of 1806, with Popoli; for the count of 1793. (Read: page read through a fetch tool)
+- [Wikipedia (Italian): Distretto di Castellammare](https://it.wikipedia.org/wiki/Distretto_di_Castellammare). places of the district of 1806, with Gragnano; for the count of 1793. (Read: page read through a fetch tool)
+- Direzione generale di Statistica, 1867: [Statistica d'Italia, Popolazione, parte I, Censimento generale (31 dicembre 1861)](https://ebiblio.istat.it/digibib/Censimenti%20popolazione/censpop1861/IST7875_statisticaitalia.pdf). people of Italy by district in 1861, to check the old provinces of Naples; free of rights by age. (Read: district tables, pages 165 to 168. File: `papers/Statistica d Italia 1867 - Popolazione, censimento generale 1861.pdf`)
 
 ## Data sets from GitHub
 
