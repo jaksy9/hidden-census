@@ -68,6 +68,12 @@ def test_older_counts_add_up_and_are_on_the_map():
     assert np.allclose(counts.merge(c, on=key + ["year", "source_id"], how="left").eval("number_x - number_y"), 0) and len(counts) == c["count"].isin(set(counts["count"])).sum()
     assert np.allclose(places.merge(p, on=key + ["region_id"], how="left").eval("part_x - part_y"), 0) and len(places) == p["count"].isin(set(places["count"])).sum()
     assert places.groupby(["count", "region_id"]).part.sum().max() < 1.001   # nobody lives in two old units
+    # Switzerland: around 1798 all 26 cantons, 0.03 % less than the book adds up for the whole country (1,668,919, page 55; 1,424,243 + 244,676, page 56, where the printed total is 951 higher)
+    swiss = counts[counts.source_id == "schuler"].groupby("count")
+    assert swiss.size().to_dict() == {"Swiss cantons 1678": 3, "Swiss cantons 1749": 9, "Swiss cantons 1768": 16, "Swiss cantons 1798": 26}
+    assert swiss.number.sum()["Swiss cantons 1798"] == pytest.approx(1668919, rel=.0005)
+    at = d[(d.source_id == "schuler") & (d["count"] != "")]
+    assert (at.year_printed.str[:4].astype(int) - at.year.astype(int)).abs().max() <= 15
     # the Kingdom of Naples is the same land in every table. Only the Pope's town of Benevento, 13 % of its province, comes in with the count of 1800
     naples = "Naples|Terra di Lavoro|Principato|Molise|L'Aquila|Teramo|Chieti|Capitanata|Terra d|Basilicata|Calabria|Catanzaro"
     land = [q.groupby("region_id").part.sum().round(3) for q in (places[places["count"] == "provinces of Naples 1788"], places[places["count"].eq("Italian states 1550") & places.unit.eq("Kingdom of Naples")], p[p["count"].eq("provinces 1800") & p.unit.str.contains(naples)])]

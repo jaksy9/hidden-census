@@ -1,4 +1,4 @@
-"""Older counts for Italy and Austria: puts the numbers of older_counts.csv on the map.
+"""Older counts for Italy, Austria and Switzerland: puts the numbers of older_counts.csv on the map.
 
     python open_map/how_it_was_made/older_counts.py          writes counts.csv, places.csv, printed_counts.csv and sources.csv
     python -m hidden_census rebuild --save                   works out the map again
@@ -6,7 +6,7 @@
     python open_map/how_it_was_made/older_counts.py before   the same hidden counts with the map before and after, in older_counts_tests.csv
 
 It takes its own rows out first, so it can run again at any time, also after a merge.
-older_counts.csv holds every number as printed. "count", "year" and "unit_on_map" say where it goes; empty means that it is not used, and "remark" says why.
+older_counts.csv holds the numbers that we copied, as printed. "count", "year" and "unit_on_map" say where it goes; empty means that it is not used, and "remark" says why.
 PLACES says which regions of today lie in an old unit, and which part of their people (1 if nothing is said). The parts follow the counts of 1763 to 1817, never a test. Where no book gives a number, they are set by hand, the same as in the count of 1800 (such as Rieti .4)."""
 import re
 import sys
@@ -22,6 +22,7 @@ SOURCES = {
     "mazzella": ("S. Mazzella, Descrittione del Regno di Napoli, 1601, page 324; he gives no year, 1561 is from Beloch 1888, pages 9, 12 and 13", "https://archive.org/details/bub_gb_GeNosdvCoM0C", "public domain"),
     "beloch": ("K. J. Beloch, La popolazione d'Italia nei secoli XVI, XVII e XVIII, Bulletin de l'Institut international de statistique 3, 1888, pages 1 to 42", "https://archive.org/details/bulletindelinst01unkngoog", "public domain"),
     "goehlert": ("V. Goehlert, Die Ergebnisse der in Oesterreich im vorigen Jahrhundert ausgeführten Volkszählungen, Sitzungsberichte der Akademie der Wissenschaften, phil.-hist. Classe 14, Vienna 1854, pages 64 to 67", "https://archive.org/details/SitzungsberichteOsterreichischeAkademiePHC14", "public domain"),
+    "schuler": ("M. Schuler, Volkszählungen in der Schweiz vor 1850, Bundesamt für Statistik, Neuchâtel 2023, pages 100 to 341", "https://statistik.admin.ch/de/asset/25105964", "free reuse if the source is named (OPEN-BY, on its web page). The imprint of the book says non-commercial use only; asked about this, the office wrote to jaksy9 on 29 December 2026 that data marked OPEN-BY may be used freely"),
 }
 
 NAPLES = """Principato Citra: Salerno
@@ -91,6 +92,14 @@ Oberösterreich: Oberösterreich
 Steiermark: Steiermark
 Kärnten: Kärnten"""
 
+# Every unit is a canton in the borders that the book calls those of today (since 1996). Bern is one unit: the old canton, the Bernese Jura and Biel, which stand in two tables of the book
+# The cantons did not count in the same year. Four years stand for the counts around them: 1749, 1768 and 1798 are the years of large counts, and from 1678 the counts of 1667 to 1692 are at most 14 years away
+# The rule, set before the first test: from each canton the count closest to that year and at most 15 years from it, of the whole canton, with at most a fifth of the people estimated, and three cantons at least
+# Made clearer after the first test: each count stands for one year only (Bern and Vaud counted in 1764, 15 years from 1749), and "estimated" means by any later historian, not only by the author
+# Taken off after the first test, because of the pages around the tables: Fribourg 1669, Ticino 1683, Basel-Stadt 1743 and Glarus 1777
+CANTONS = "\n".join(f"{x}: {x}" for x in ("Zürich", "Bern", "Luzern", "Uri", "Schwyz", "Obwalden", "Nidwalden", "Glarus", "Zug", "Fribourg", "Solothurn", "Basel-Stadt", "Basel-Landschaft", "Schaffhausen", "Appenzell Ausserrhoden",
+                                           "Appenzell Innerrhoden", "St. Gallen", "Graubünden", "Aargau", "Thurgau", "Ticino", "Vaud", "Valais", "Neuchâtel", "Genève", "Jura"))
+
 # count without its year: (prefix of the region ids, country, places)
 PLACES = {
     "provinces of Naples": ("ITA", "Italy", NAPLES),
@@ -100,6 +109,7 @@ PLACES = {
     "Tuscany and Lucca": ("ITA", "Italy", STATES),
     "Italian states": ("ITA", "Italy", STATES),
     "lands": ("AUT", "Austria", AUSTRIA),
+    "Swiss cantons": ("CHE", "Switzerland", CANTONS),
 }
 # parts that differ in one year, because something is missing in the count: (count, unit, region): part
 OTHER_PARTS = {
@@ -116,6 +126,8 @@ OTHER_PARTS = {
     ("State of Milan 1725", "Pavia", "Pavia"): .18,   # without the city, and only the land north of the Po, as in 1763
     ("State of Milan 1725", "Cremona", "Cremona"): .67,
     **{(f"State of Milan {y}", "Pavia", "Pavia"): .27 for y in (1763, 1773)},   # only the part that stayed Milanese in 1748, after the numbers of 1800 (Beloch) and 1817 (Hassel)
+    **{(f"Swiss cantons {y}", "Zürich", "Zürich"): .99 for y in (1678, 1768)},   # no Dietikon and Rheinau: 1,317 of 182,290 people in 1799 (Schuler, pages 100 to 104)
+    ("Swiss cantons 1768", "Bern", "Bern"): .97,   # no Schwarzenburg: 6,800 people beside 191,576 (Schuler, page 125)
 }
 # only a part of the old unit lies in today's country: unit: (factor, how it is written)
 ONLY_A_PART = {"Steiermark": ((286442 + 62538 + 87388) / 766261, " * (286442 + 62538 + 87388) / 766261")}   # districts of Graz, Bruck and Judenburg among all five in 1816 (Hassel); the others are in Slovenia

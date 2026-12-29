@@ -42,7 +42,7 @@ python -m hidden_census rebuild            # works out all 11,538 numbers again 
 python -m hidden_census hide Italy 1595    # takes a count away, works it out from the others, scores it
 ```
 
-We hid 66 counts of 23 countries like this ([tests.csv](tests.csv)). **On average the open map puts 9.5 % of the people into the wrong region, HYDE 14.4 %.** It is closer than HYDE in 60 of 66. HYDE is as good or better for France in 1700, the Netherlands in 1795, Korea in 1432, Poland in 1662, the Venetian lands around 1620 and the Kingdom of Naples in 1669. Copying the closest other count gives 10.1 %, so most of the gain comes from the counts and not from our rule. The rule was fixed before the old books of this version were read, but it was shaped on similar counts, so this is not a blind test. You can repeat all tests except the seven of China.
+We hid 70 counts of 24 countries like this ([tests.csv](tests.csv)). **On average the open map puts 9.3 % of the people into the wrong region, HYDE 14.2 %.** It is closer than HYDE in 64 of 70. HYDE is as good or better for France in 1700, the Netherlands in 1795, Korea in 1432, Poland in 1662, the Venetian lands around 1620 and the Kingdom of Naples in 1669. Copying the closest other count gives 9.9 %, so most of the gain comes from the counts and not from our rule. The rule was fixed before the old books of this version were read, but it was shaped on similar counts, so this is not a blind test. You can repeat all tests except the seven of China.
 
 ## Files
 
@@ -51,12 +51,12 @@ We hid 66 counts of 23 countries like this ([tests.csv](tests.csv)). **On averag
 | `estimates.csv` | **the map**: people by region and century, low, high, HYDE's number, evidence, distance to the closest count |
 | `regions.csv` | the regions: name, country, larger region, centre, inhabited land |
 | `countries.csv` | the country totals that are divided among the regions |
-| `counts.csv` | the 4,247 old numbers that the map uses, with what was counted and the source (and 17 rests of country totals) |
+| `counts.csv` | the 4,301 old numbers that the map uses, with what was counted and the source (and 17 rests of country totals) |
 | `places.csv` | which regions of today lie in which old unit |
 | `disasters.csv` | 50 rows: the great disasters of Europe from 1315 to 1741, with the share of people lost, low, high and source |
-| `sources.csv` | 57 sources with links and licences |
+| `sources.csv` | 58 sources with links and licences |
 | `tests.csv` | the hidden counts and how far each method was off |
-| `printed_counts.csv` | 621 numbers read from old books for this version, as printed, among them the tax households of the Kingdom of Hungary by county in 1494 and 1495 |
+| `printed_counts.csv` | 673 numbers read from books for this version, as printed, among them the tax households of the Kingdom of Hungary by county in 1494 and 1495 |
 | `hyde.csv`, `china_shares.csv`, `range.json`, `cells.csv.gz`, `towns.csv` | what the code needs: HYDE by region, the shares of China's prefectures, the width of the ranges, a map of cells, towns to find a region by name |
 | `datapackage.json` | describes every column for programs ([Data Package](https://datapackage.org)) |
 
@@ -97,6 +97,40 @@ All tests: [older_counts_tests.csv](how_it_was_made/older_counts_tests.csv). To 
 
 Made with the code of commit `6776c7cbbb5741966c173648da1c9cf427d13ae7`. Private data set: `ebdddb89b889152a96023d754250c0dbf0b35833` (the scanned books, compared with the table; the script itself reads only files of this repository).
 
+## Swiss counts before 1800
+
+Added on 29 December 2026 from one book: M. Schuler, [Volkszählungen in der Schweiz vor 1850](https://statistik.admin.ch/de/asset/25105964), Bundesamt für Statistik 2023. It gives the old counts by commune (Solothurn in 1692 only by district) and adds them up to the cantons in the borders since 1996. Its web page allows free use if the source is named, its imprint only non-commercial use. Asked about this, the office wrote to jaksy9 on 29 December 2026 that data marked OPEN-BY, as this book is, may be used freely. The part of the answer that we have seen does not mention the imprint.
+
+The cantons did not count in the same year, so four years stand for the counts around them:
+
+| Year on the map | Cantons | Counted in |
+|---|---:|---|
+| 1678 | 3 (Zürich, Solothurn, Appenzell Ausserrhoden) | 1667 to 1692 |
+| 1749 | 9 | 1734 to 1754 |
+| 1768 | 16 | 1764 to 1779 |
+| 1798 | all 26 | 1797 to 1804 |
+
+- **The rule for choosing,** set before the first test: from each canton the count closest to that year and at most 15 years from it, of the whole canton, with at most a fifth of the people estimated, and three cantons at least. Two things were made clearer after that test: each count stands for one year only (Bern and Vaud counted in 1764, also just within 15 years of 1749), and "estimated" means by any later historian, not only by the author of the book. Rough numbers of the officials of 1798 themselves stay in. The book says that there are many of them in Appenzell and Schwyz, but not which (page 218). Where a small piece of a canton is missing in the count, the map takes that into account: Schwarzenburg in Bern in 1764 (3 % of the people), Dietikon and Rheinau in Zürich in 1671 and 1771 (1 %). The numbers stay as printed, they are not moved to the common year. [older_counts.csv](how_it_was_made/older_counts.csv) has page and year of each, and why 14 others are not used. The book has more counts that lie further from the four years.
+- **Sums:** the communes or districts of every canton add up to its printed total. Two exceptions: Aargau 1764/68 is rounded in the book (98,500, its districts give 98,509), and for Solothurn in 1692 one person is missing (31,963 of 31,964). The 26 cantons around 1798 add up to 1,668,456 people. The book has 1,668,919 for the whole country in the text (page 55) and 1,669,870 in its table (page 56), whose parts add up to the smaller number.
+
+People in the wrong canton:
+
+| Hidden count | Map before | Map now | HYDE |
+|---|---:|---:|---:|
+| 1678, 3 cantons | 2.5 % | 3.7 % | 8.2 % |
+| 1749, 9 cantons | 5.7 % | 1.5 % | 11.2 % |
+| 1768, 16 cantons | 6.0 % | 2.5 % | 8.8 % |
+| 1798, 26 cantons | 3.7 % | 2.6 % | 7.1 % |
+
+- "Map before" knew only the Swiss count of 1822, so these four rows are a real test of it. It was closer than HYDE in all four, and its ranges held 88 to 100 % of the numbers. "Map now" knows the other counts, most of them only 19 to 30 years away, so its task is easier.
+- **Worse:** 1678. The only near count is that of 1749, and Zürich and Solothurn are not in it.
+- **With only far counts left it is mixed:** 1749 is 5.3 % wrong (HYDE 11.2 %) when 1768 and 1798 are hidden too, and 1768 is 6.8 % wrong (HYDE 8.8 %) without 1749, 1798 and 1822. But 1798 is 8.8 % wrong without 1749, 1768 and 1822, and HYDE 7.1 %: there HYDE is better.
+- No other country changed, neither its numbers nor its tests. But the map files the two regions of Liechtenstein under Switzerland, and they fall too, without any count of their own: Triesenberg by up to 16 % (1600: 2,320 instead of 2,760 people), Eschen by up to 8 %. The total of Switzerland did not change either, only how it is divided: 3.5 % of its people moved to another canton in 1800, 5.2 % in 1700. The largest changes in 1800: Basel-Stadt has 1.9 times as many people as before, Nidwalden 1.4 times, Appenzell Innerrhoden 0.57 times. The count of 1822 had joined these three with their neighbours. Basel-Stadt changes most further back, to three times as many in 1700, but before 1768 it has no count, so that is a rough guess.
+- **Four counts were taken off after the first test,** because of what the book says, not because of a score: Fribourg 1669 (without Murten, and its sums do not fit), Ticino 1683 (more than a fifth estimated), Basel-Stadt 1743 (the town was first counted in 1779) and Glarus 1777 (only the men who were citizens were counted). In that first test the four years were 6.8, 1.8, 2.7 and 2.5 % wrong (map before: 7.4, 7.1, 6.0 and 3.7 %). Without the four, the tests with only far counts left came out better: 1749 went from 7.8 to 5.3 %, 1768 from 7.9 to 6.8 %, 1798 from 10.0 to 8.8 %.
+- **Take with care:** the counts of 1749, 1754 and 1768 in Luzern, Uri, Schwyz, Unterwalden, Zug and Innerrhoden come from visits of the bishop's men. They wrote the same 6,200 people for the town of Luzern in 1754 and 1768, about 2,000 too many, and Innerrhoden is probably too high as well. The book calls the numbers of Obwalden in those years doubtful, finds those of Stans in Nidwalden unlikely, and says that the counts of both cantons before 1798 hardly show how the population developed, except perhaps the first one of 1743 (pages 149 and 150). For the Jura in 1797 its author prefers the count of 1801, which leaves out people who were away; our rule takes the closest year. The book thinks that Schwyz in 1799 is about 1,400 too high. The people of Vaud, Aargau and Bern in 1764 may hold some widowed people twice.
+
+Made with the code of commit `4eb2ff0e44a9d4418b69192616975ffc2b888091`. Private data set: `7680071cd1139e8db844ee7391fde12a055a73fe` (the book, compared with the table; the script itself reads only files of this repository). In `older_counts_tests.csv` the rows of China now also have the numbers from after their repair, the same as in `tests.csv`.
+
 ## China, repaired on 28 December 2026
 
 A check of random numbers had found two mistakes in the counts of China. The repair found two more.
@@ -132,9 +166,9 @@ Made with the code of commit `337f59bbef6c5a347d41e3de5e947a7c4bea70c9`. Private
 
 ## How it differs from the full map
 
-The [full map](../research/atlas/README.md) also uses tables that we may not pass on. In the open map these are replaced by old books: England 1086 and 1377, the Netherlands 1795, Sweden from 1751, Denmark 1801, Ireland 1712 to 1790, Italy from 1505, Austria from 1754, Switzerland in 1822, Hungary 1494 and 1495.
+The [full map](../research/atlas/README.md) also uses tables that we may not pass on. In the open map these are replaced by old books: England 1086 and 1377, the Netherlands 1795, Sweden from 1751, Denmark 1801, Ireland 1712 to 1790, Italy from 1505, Austria from 1754, Switzerland from 1678, Hungary 1494 and 1495.
 
-These three numbers are from before the older counts for Italy and Austria came in and before the repair of China:
+These three numbers are from before the older counts for Italy, Austria and Switzerland came in and before the repair of China:
 
 - The two maps place 1 to 4 % of the people in different regions, depending on the century.
 - 98 % of the open numbers lie inside the range of the full map. The ranges are about as wide.
@@ -144,7 +178,7 @@ These three numbers are from before the older counts for Italy and Austria came 
 
 - **Italy:** most counts before 1800 cover one old state. "Count within 60 years" can there mean one number for a whole state, such as Tuscany: how its people divide inside still comes from 1800. `people` says how many regions share the count. Sicily, Sardinia, Piedmont, Genoa and Tuscany have only totals, for the most part estimated by Beloch from counts. Modena, Reggio Emilia, Parma, Piacenza and Sondrio have no count before 1800, so everything earlier is a rough guess there, and Trentino, South Tyrol, Trieste and Gorizia have nothing. The plagues of 1630 and 1656 come from the list of disasters. After the plague of 1656 the map does badly: hide the hearths of Naples of 1669, and 14.0 % are in the wrong place, HYDE 11.0 %.
 - **Austria:** the first real count is that of 1754, for Upper Austria that of 1786. Tyrol, Vorarlberg, Salzburg and Burgenland have none before 1816. For Lower Austria there are older estimates by historians.
-- **Switzerland** has no count before 1822. We found a good source, but its terms are not clear.
+- **Switzerland** has all cantons only around 1798. Around 1768 there are 16, around 1749 nine and around 1678 three. Fribourg, Geneva, Glarus, Graubünden, St. Gallen, Thurgau, Ticino and Valais have none before 1798, so everything earlier is a rough guess there. How often the ranges hold in Switzerland is not in `range.json`.
 - **Hungary in 1495** lacks the south and the lands of the Saxons and Székelys. They kept their tax and are not in the accounts.
 - **The ranges are too narrow** for Russia, Hungary, China and Poland. There they held only 53 to 65 % of the hidden numbers instead of 80 %. The numbers for Italy (89 %) and Austria (100 %) in `range.json` are from before the older counts came in.
 - **Between two centuries** the numbers follow steady growth and the [great disasters](disasters.csv). The losses are rough numbers from books, one for a whole area. Where they do not fit the people at the two ends of the century, the map takes a smaller or larger loss; `people` shows both numbers. Smaller plagues, wars and famines are missing, and all of those in East Asia. This brings totals closer to published ones (north and centre of Italy by decade 6.7 % off instead of 8.6 %, Germany 4.1 % instead of 5.4 %, both tested before the older counts for Italy came in), but it does not change where people lived for the better or the worse. [How we tested it](../research/simulation/README.md)

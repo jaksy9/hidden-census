@@ -2,7 +2,7 @@
 
 **Goal.** The best open map of how many people lived where before 1800, with honest ranges, that researchers and their AI use instead of HYDE.
 
-**What we have.** 1,282 regions of Europe and East Asia, 1000 to 1800, every number with a range and its sources. On 66 hidden counts it puts 9.5 % of the people into the wrong region, HYDE 14.4 %.
+**What we have.** 1,282 regions of Europe and East Asia, 1000 to 1800, every number with a range and its sources. On 70 hidden counts it puts 9.3 % of the people into the wrong region, HYDE 14.2 %.
 
 **What we do not build**
 - a game, or a simulation of single people
@@ -13,11 +13,6 @@
 ## Tasks
 Only one task is "now". Order and content are decided by jaksy9.
 
-### 2b. Older counts for Italy, Austria and Switzerland
-Printed counts by region from before 1800 that we may pass on. Rights are checked before anything is copied.
-**Done when:** every new table adds up to its printed total, the checker has compared the numbers, and the hidden counts are shown before and after for all countries, misses too. If there is nothing that we can use, a note says so.
-**Italy and Austria are on the map. Switzerland waits:** the only usable source (Schuler 2023, Bundesamt für Statistik) names two different terms. jaksy9 has asked the office. After a yes its cantons can follow.
-
 ### 3. A version that can replace HYDE in a program (Europe first)
 The same grid (5 arc minutes), units, names and file formats as HYDE 3.5, plus one file each for the low and the high end of the range.
 **Done when:** the cells of every region add up to the open map (0.1 %), a script that reads HYDE's people per cell reads our files without a change, and a side-by-side check with HYDE is in the repository.
@@ -25,7 +20,7 @@ The same grid (5 arc minutes), units, names and file formats as HYDE 3.5, plus o
 
 ### 7. Which theory of states fits best?
 A simulation of how states and their people rise, grow and collapse, with rules and without single people. Each theory becomes a set of rules, all start from the same borders and people, and the years after 1400 stay hidden. [Plan of one page](docs/plan-states.md)
-**Starts after** the [mistakes in the China numbers](open_map/README.md#what-is-weak) are repaired (under way) and task 3 is done.
+**Starts after** task 3 is done. The [mistakes in the China numbers](open_map/README.md#china-repaired-on-28-december-2026) are repaired.
 **Done when:** one command repeats a table with the miss of every theory and of the simple rule in each hidden century, and one sentence says which theory is closest, or that none beats the simple rule. If the data on old borders turn out too rough for this, a note says so and the task ends.
 
 ### 4. China with borders that everybody may use
@@ -51,10 +46,12 @@ Not decided. Add one line each.
 - The li of 靈璧縣, 上思州, 懷安縣, 瀧水縣 (later 羅定州), 龍州 (later 平武縣) and 田州, and those of the old counties that lost land after 1461, from a print of 1461 instead of the later edition on Wikisource.
 - `area` and `time` stop with an error where the map has 0 people, for example `python -m hidden_census time CHN:318`. This was so before the repair of China.
 - New saved copies of both maps in the private data set, so that `same_as_before.py` can end with "SAME" again.
-- Fit the width of the ranges of the open map again. It is from before the older counts for Italy and Austria and from before Naples had its right year. With that year alone, the ends of the ranges in `all.sh open` move by up to 3.6 % outside Italy.
+- Fit the width of the ranges of the open map again. It is from before the older counts for Italy, Austria and Switzerland and from before Naples had its right year. With that year alone, the ends of the ranges in `all.sh open` move by up to 3.6 % outside Italy.
 - The full map places the hearths of Naples in the regions of today as the open map did before #8: all of Benevento in Principato Ultra, and Abruzzo Ultra without Rieti. `open_map/places.csv` has the corrected parts.
+- For 139 regions, `people` says in some century "There is no count of this region from this time or before", although an older count covers at least half of the region. In 126 of them because `_spread` in `hidden_census/openmap.py` also calls the time after the last count of a region "before the first count" (such as Dibër in 1700 with its count of 1525). In Zürich in 1700 because `_coverage` leaves out a unit with 60 % or more of a count, here that of 1678. We have not looked into the other 12. The people in `estimates.csv` do not hang on it, only the words, and for Zürich the width of the range.
 
 ## Done
+- 29 December 2026: Swiss counts from before 1800 (around 1678, 1749, 1768 and 1798), version 2026.12.29.1. This ends task 2b. [What was read and how it did](open_map/README.md#swiss-counts-before-1800)
 - 29 December 2026: the full map has the hearths of Naples under 1561 instead of 1595, like the open map. [What changed](docs/log.md#learned)
 - 28 December 2026: the counts of China for 1102, 1290 and 1393 repaired, version 2026.12.28.3. [What was wrong and how it did](open_map/README.md#china-repaired-on-28-december-2026)
 - 28 December 2026: GitHub merges pull requests of low risk by itself (task 6). [#10](https://github.com/jaksy9/hidden-census/pull/10) was merged, [#9](https://github.com/jaksy9/hidden-census/pull/9) with a changed code file stayed open. [The conditions](REVIEW.md#low-risk-merges-itself)
