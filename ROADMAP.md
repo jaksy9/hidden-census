@@ -2,7 +2,7 @@
 
 **Goal.** The best open map of how many people lived where before 1800, with honest ranges, that researchers and their AI use instead of HYDE.
 
-**What we have.** 1,282 regions of Europe and East Asia, 1000 to 1800, every number with a range and its sources. On 70 hidden counts it puts 9.3 % of the people into the wrong region, HYDE 14.2 %.
+**What we have.** 1,282 regions of Europe and East Asia, 1000 to 1800, every number with a range and its sources. On 72 hidden counts it puts 9.1 % of the people into the wrong region, HYDE 14.0 %.
 
 **What we do not build**
 - a game, or a simulation of single people
@@ -40,6 +40,8 @@ Not decided. Add one line each.
 - Hearths of the Kingdom of Naples town by town, 1532 to 1669, and people around 1800: Giustiniani, Dizionario geografico-ragionato, 1797 to 1805 (free of rights). Much finer than the twelve provinces, and it would give every year its own parts instead of those of 1561.
 - The Papal States by diocese from 1656: Corridore 1906. First find out when the author died, and so whether the book is free of rights.
 - The Val Camonica belonged to the province of Bergamo in 1817 (Hassel), but the map puts the whole count into today's borders of Bergamo and Brescia. This was so before task 2b.
+- Slovakia, the Romanian Banat and Transylvania, western Ukraine and Burgenland in 1720 and 1787: the same table of Thirring 1938 has their old counties ([hungary_counties.csv](open_map/how_it_was_made/hungary_counties.csv)). For Slovakia also 1553 and 1598 (Acsády 1889 and 1906), because the Turks never held most of it.
+- France by tax district around 1700: other reports of 1696 to 1699 than those of the three corrected provinces also differ from Vauban (Provence, Poitiers, the Three Bishoprics; [france_1700.csv](open_map/how_it_was_made/france_1700.csv)). Look up the printed reports.
 - A script for the list of map cells with their regions of today, and for the pictures of the full map. We have only the results.
 - Three names of Chinese regions are misspelt in `research/atlas/atlas_regions_free.csv` (Chengdufu, Lan Zhoufu, Suntian Fu). `open_map/regions.csv` has them right.
 
@@ -53,6 +55,7 @@ Not decided. Add one line each.
 - For 139 regions, `people` says in some century "There is no count of this region from this time or before", although an older count covers at least half of the region. In 126 of them because `_spread` in `hidden_census/openmap.py` also calls the time after the last count of a region "before the first count" (such as Dibër in 1700 with its count of 1525). In Zürich in 1700 because `_coverage` leaves out a unit with 60 % or more of a count, here that of 1678. We have not looked into the other 12. The people in `estimates.csv` do not hang on it, only the words, and for Zürich the width of the range.
 
 ## Done
+- 29 December 2026: Hungary with all counties in 1720 and 1787, and France in 1700 in 144 pieces instead of 28, with three provinces corrected, version 2026.12.29.3. [What was read and how it did](open_map/README.md#france-in-1700-and-hungary-in-1720-and-1787)
 - 29 December 2026: the old provinces of Naples have better borders in both maps, worked out from the towns of 1561, version 2026.12.29.2. [What was wrong and what moved](open_map/README.md#the-old-provinces-of-naples-repaired-on-29-december-2026)
 - 29 December 2026: Swiss counts from before 1800 (around 1678, 1749, 1768 and 1798), version 2026.12.29.1. This ends task 2b. [What was read and how it did](open_map/README.md#swiss-counts-before-1800)
 - 29 December 2026: the full map has the hearths of Naples under 1561 instead of 1595, like the open map. [What changed](docs/log.md#learned)

@@ -7,7 +7,7 @@ The [MIT licence](LICENSE) covers the code only (`.py`, `.sh`, `.c`), not the ol
 | `data/` | one licence per file, see [data/datasets.csv](data/datasets.csv) | the tables come from different places. **`sweden_noncommercial.csv` (CC BY-NC-SA 4.0) and `ireland_houses_noncommercial.csv` (CC BY-NC-SA 1.0) may not be used commercially** |
 | `data/hainaut.csv`, `data/holland.csv`, `data/brabant.csv`, `data/low_countries_places.csv`, `research/map_1470/` | CC BY-SA 4.0 | made from (Re)counting the Uncounted and the Historical Atlas of the Low Countries, Stapel and others |
 | `data/japan.csv`, and the Japanese rows in `research/atlas/` | CC BY-SA 4.0 | after tables in Japanese Wikipedia |
-| `open_map/` | CC BY-SA 4.0 | made only from counts that may be passed on; the licence of every source stands in [open_map/sources.csv](open_map/sources.csv). `towns.csv` and the places of today in `how_it_was_made/naples_towns.csv` are from GeoNames, CC BY 4.0 |
+| `open_map/` | CC BY-SA 4.0 | made only from counts that may be passed on; the licence of every source stands in [open_map/sources.csv](open_map/sources.csv). `towns.csv` and the places of today in `how_it_was_made/naples_towns.csv` and `france_parishes.csv` are from GeoNames, CC BY 4.0 |
 | `baselines/`, `results/hyde.csv` | CC BY 4.0 | sums of HYDE 3.5, Klein Goldewijk and others, CC BY 3.0 |
 | `research/china/` | CC BY-SA 4.0 | read from old books in Chinese Wikisource. Names, numbers and areas of the prefectures follow Zheng and Wu 2026, see below |
 | `research/atlas/`: tables, and the old counts inside the code | CC BY-SA 4.0 | made from HYDE, from tables in Wikipedia and from old books |

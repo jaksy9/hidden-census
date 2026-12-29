@@ -42,7 +42,7 @@ python -m hidden_census rebuild            # works out all 11,538 numbers again 
 python -m hidden_census hide Italy 1595    # takes a count away, works it out from the others, scores it
 ```
 
-We hid 70 counts of 24 countries like this ([tests.csv](tests.csv)). **On average the open map puts 9.3 % of the people into the wrong region, HYDE 14.2 %.** It is closer than HYDE in 65 of 70. HYDE is as good or better for France in 1700, the Netherlands in 1795, Korea in 1432, Poland in 1662 and the Venetian lands around 1620. For the Kingdom of Naples in 1669 it is better too, as long as the counts around it are not hidden. Copying the closest other count gives 9.9 %, so most of the gain comes from the counts and not from our rule. The rule was fixed before the old books of this version were read, but it was shaped on similar counts, so this is not a blind test. You can repeat all tests except the seven of China.
+We hid 72 counts of 24 countries like this ([tests.csv](tests.csv)). **On average the open map puts 9.1 % of the people into the wrong region, HYDE 14.0 %.** It is closer than HYDE in 65 of 72. HYDE is as good or better for France in 1328 and 1700, Hungary in 1495, the Netherlands in 1795, Korea in 1432, Poland in 1662 and the Venetian lands around 1620. For the Kingdom of Naples in 1669 it is better too, as long as the counts around it are not hidden. Copying the closest other count gives 9.8 %, so most of the gain comes from the counts and not from our rule. The rule was fixed before the old books of this version were read, but it was shaped on similar counts, so this is not a blind test. You can repeat all tests except the seven of China.
 
 ## Files
 
@@ -51,10 +51,10 @@ We hid 70 counts of 24 countries like this ([tests.csv](tests.csv)). **On averag
 | `estimates.csv` | **the map**: people by region and century, low, high, HYDE's number, evidence, distance to the closest count |
 | `regions.csv` | the regions: name, country, larger region, centre, inhabited land |
 | `countries.csv` | the country totals that are divided among the regions |
-| `counts.csv` | the 4,301 old numbers that the map uses, with what was counted and the source (and 17 rests of country totals) |
+| `counts.csv` | the 4,452 old numbers that the map uses, with what was counted and the source (and 16 rests of country totals) |
 | `places.csv` | which regions of today lie in which old unit |
 | `disasters.csv` | 50 rows: the great disasters of Europe from 1315 to 1741, with the share of people lost, low, high and source |
-| `sources.csv` | 59 sources with links and licences |
+| `sources.csv` | 64 sources with links and licences |
 | `tests.csv` | the hidden counts and how far each method was off |
 | `printed_counts.csv` | 673 numbers read from books for this version, as printed, among them the tax households of the Kingdom of Hungary by county in 1494 and 1495 |
 | `hyde.csv`, `china_shares.csv`, `range.json`, `cells.csv.gz`, `towns.csv` | what the code needs: HYDE by region, the shares of China's prefectures, the width of the ranges, a map of cells, towns to find a region by name |
@@ -144,6 +144,50 @@ People in the wrong canton:
 
 Made with the code of commit `4eb2ff0e44a9d4418b69192616975ffc2b888091`. Private data set: `7680071cd1139e8db844ee7391fde12a055a73fe` (the book, compared with the table; the script itself reads only files of this repository). In `older_counts_tests.csv` the rows of China now also have the numbers from after their repair, the same as in `tests.csv`.
 
+## France in 1700 and Hungary in 1720 and 1787
+
+Added on 29 December 2026. In these two countries the map was hardly better than HYDE.
+
+**Hungary.** [Thirring 1938](https://real-eod.mtak.hu/4196/) prints all old counties on pages 35 and 36: the census of 1787, and the tax list of 1720 as I. Acsády worked it out in 1896. The map had only six areas of the south in 1720. We copied the table twice, and all subtotals and totals agree ([hungary_counties.csv](how_it_was_made/hungary_counties.csv)). The old counties are placed like those of 1495 and 1805, by the towns that lay in them.
+
+**France.** The map had 28 provinces of Vauban (1707), most of them as large as several regions of today, and Berry was missing.
+
+- **Finer:** [Doisy 1753](https://archive.org/details/bub_gb_3KqcNV8zsykC) prints the hearths of 443 tax districts ([france_hearths.csv](how_it_was_made/france_hearths.csv)). They are almost the same as in a list of 1720. We divide a province of 1700 by the hearths of its districts and keep its number of people. Where a district lay follows from 20,977 parishes of a [dictionary of 1726](https://archive.org/details/cihm_47574) that we found on a map of today ([france_parishes.csv](how_it_was_made/france_parishes.csv)). So 28 units become 144.
+- **Not divided:** Provence, Dauphiné, Montauban, Béarn and Brittany, because a "hearth" was only a share of the tax there or the number is far too low; Artois, where the hearths look like people; and Flanders, Roussillon and the Three Bishoprics.
+- **The sums:** in 28 of the 33 provinces of the book the districts add up to the printed total (in Rouen and Grenoble in two columns). Alsace differs by 300, Bordeaux and Montauban by 10, Franche-Comté counts one district twice, and Aix is printed in fractions.
+- **Read by a program:** the names and places of the parishes. Of 208 numbers compared by eye, about 16 were misread, most of them slightly. They only say how a district is divided where it lies in several regions. Counting parishes instead of their people would move about 2 % of the people of France.
+- **Berry** is new, with 201,232 people from the report of its intendant.
+
+**Three provinces corrected.** Vauban took his numbers from reports of 1696 to 1699. Levasseur (1889, [page 204](https://archive.org/details/lapopulationfran01leva)) prints what the reports really say ([france_1700.csv](how_it_was_made/france_1700.csv)). We change a number only where the report, or what Levasseur's book says about it, and the hearths both speak against Vauban by more than a quarter:
+
+| Province | Vauban | Now | Because |
+|---|---:|---:|---|
+| Soissons | 611,004 | 322,500 | the number of the report; 92,587 hearths |
+| Flanders and Hainaut | 582,241 | 405,222 | the report has 160,937 people for Walloon Flanders, Vauban 337,956; 91,500 hearths |
+| Burgundy with Bresse | 1,266,359 | 600,812 | 150,203 hearths, times four. The report has no total. Vauban seems to have worked with the salt that people used, which Levasseur's book calls "fort exagéré", much too high |
+
+With Vauban's number, the map had 696,000 people in Aisne in 1700, and in 1801 only 425,981 were counted. The number for Burgundy is the least sure, and may be too low: the dictionary of 1726, as read by our program, adds up to about 750,000 people there, and to about 340,000 for Soissons. To take the three corrections back, set `CORRECT = False` in [france_1700.py](how_it_was_made/france_1700.py) and run it, `python -m hidden_census rebuild --save` and [france_hungary_tests.py](how_it_was_made/france_hungary_tests.py).
+
+**Is the map better now?** Near 1700 yes, because it now holds counts that it did not know. **On the hidden counts, no.** People in the wrong old unit:
+
+| Hidden count | Map before | Map now | HYDE |
+|---|---:|---:|---:|
+| France 1328 | 8.8 % | 9.8 % (without the three corrections 8.9 %) | 9.2 % |
+| France 1328, 1700 hidden too | 8.9 % | 8.9 % | 9.2 % |
+| France 1700, 144 pieces | 10.5 % | 10.5 % | 10.0 % |
+| Hungary 1495 | 20.4 % | 24.4 % | 20.8 % |
+| Hungary 1720, 19 counties (new) | 18.6 % | 17.3 % | 19.6 % |
+| Hungary 1787, 19 counties (new) | 3.1 % | 3.1 % | 11.0 % |
+| Hungary 1787, 1805 hidden too | 13.1 % | 12.3 % | 11.0 % |
+
+- **Two old counts get worse, 1328 and 1495, and HYDE is closer there now.** Both lie more than 200 years before the new ones. In Hungary the Turkish wars lie in between: the south was full in 1495 and nearly empty in 1720. The map itself holds the counts of 1328 and 1495, so its numbers near these years do not suffer.
+- All 72 hidden counts together: 9.1 % before and now, on the same counts. The mean was 9.3 % with 70 counts. It is lower only because Hungary in 1787, an easy one, came in. Before, the map was closer than HYDE in 67 of the 72, now in 65. No other country changed ([all tests](how_it_was_made/france_hungary_tests.csv)).
+- **How wrong was the map before, near these years?** In 1720 it had 14.5 % of the people of Hungary in the wrong county, although it knew six areas, and its ranges held only 8 of the 19 numbers. In 1787 it was 3.1 %.
+- **What moved:** in 1700, 13.2 % of the people of Hungary and 8.3 % of those of France are in another region than before (France without the corrections 5.9 %), in 1600 6.7 and 7.4 %, in 1800 0.9 and 0.1 %. In 1700 Vas has 129,000 people instead of 70,000 and Győr-Moson-Sopron 155,000 instead of 87,500, Baranya 89,400 instead of 124,000. In France, Aisne, Ain, Côte-d'Or and Saône-et-Loire have less than half as many as before, Val-d'Oise and Gers more than 1.6 times as many.
+- **Not used:** the counties of Hungary around 1553 and 1598 (Acsády 1889 and 1906), because the part under Turkish rule is missing, and the numbers of people in the dictionary of 1726, because they were not counted the same way everywhere.
+
+Made with the code of commit `c794e4343c262ce355d447347ddd2140248f7766`. Private data set: `0c5faedd1efa2ee372fcfbca25b1c683f777f66c` (the map cells that place the counties of Hungary; the scripts for France read only files of this repository), and `bb6871c2708bc190bdee1b982809eaefc1b33b88` after we saved the books and the reading of the dictionary there.
+
 ## China, repaired on 28 December 2026
 
 A check of random numbers had found two mistakes in the counts of China. The repair found two more.
@@ -181,7 +225,7 @@ Made with the code of commit `337f59bbef6c5a347d41e3de5e947a7c4bea70c9`. Private
 
 The [full map](../research/atlas/README.md) also uses tables that we may not pass on. In the open map these are replaced by old books: England 1086 and 1377, the Netherlands 1795, Sweden from 1751, Denmark 1801, Ireland 1712 to 1790, Italy from 1505, Austria from 1754, Switzerland from 1678, Hungary 1494 and 1495.
 
-These three numbers are from before the older counts for Italy, Austria and Switzerland came in and before the repair of China:
+These three numbers are from before the older counts for Italy, Austria, Switzerland, France and Hungary came in and before the repair of China:
 
 - The two maps place 1 to 4 % of the people in different regions, depending on the century.
 - 98 % of the open numbers lie inside the range of the full map. The ranges are about as wide.
@@ -192,8 +236,10 @@ These three numbers are from before the older counts for Italy, Austria and Swit
 - **Italy:** most counts before 1800 cover one old state. "Count within 60 years" can there mean one number for a whole state, such as Tuscany: how its people divide inside still comes from 1800. `people` says how many regions share the count. Sicily, Sardinia, Piedmont, Genoa and Tuscany have only totals, for the most part estimated by Beloch from counts. Modena, Reggio Emilia, Parma, Piacenza and Sondrio have no count before 1800, so everything earlier is a rough guess there, and Trentino, South Tyrol, Trieste and Gorizia have nothing. The plagues of 1630 and 1656 come from the list of disasters. After the plague of 1656 the map does badly: hide the hearths of Naples of 1669, and 14.0 % are in the wrong place, HYDE 12.7 %.
 - **Austria:** the first real count is that of 1754, for Upper Austria that of 1786. Tyrol, Vorarlberg, Salzburg and Burgenland have none before 1816. For Lower Austria there are older estimates by historians.
 - **Switzerland** has all cantons only around 1798. Around 1768 there are 16, around 1749 nine and around 1678 three. Fribourg, Geneva, Glarus, Graubünden, St. Gallen, Thurgau, Ticino and Valais have none before 1798, so everything earlier is a rough guess there. How often the ranges hold in Switzerland is not in `range.json`.
+- **France in 1700:** most provinces are divided by the hearths of their tax districts, the others (Brittany, Provence, Dauphiné, Montauban, Béarn, Artois, the Three Bishoprics) stay whole. Burgundy rests on hearths alone, with four people to a hearth. Between 1328 and 1700 there is no count.
+- **Hungary in 1720** is a tax list. It has 2.6 million people for the whole old kingdom, historians think of more than 4 million, and nobody knows if it missed the same part everywhere.
 - **Hungary in 1495** lacks the south and the lands of the Saxons and Székelys. They kept their tax and are not in the accounts.
-- **The ranges are too narrow** for Russia, Hungary, China and Poland. There they held only 53 to 65 % of the hidden numbers instead of 80 %. The numbers for Italy (89 %) and Austria (100 %) in `range.json` are from before the older counts came in.
+- **The ranges are too narrow** for Russia, Hungary, China and Poland. There they held only 53 to 65 % of the hidden numbers instead of 80 %. The numbers for Italy (89 %), Austria (100 %), France (87 %) and Hungary (53 %) in `range.json` are from before the older counts came in.
 - **Between two centuries** the numbers follow steady growth and the [great disasters](disasters.csv). The losses are rough numbers from books, one for a whole area. Where they do not fit the people at the two ends of the century, the map takes a smaller or larger loss; `people` shows both numbers. Smaller plagues, wars and famines are missing, and all of those in East Asia. This brings totals closer to published ones (north and centre of Italy by decade 6.7 % off instead of 8.6 %, Germany 4.1 % instead of 5.4 %, both tested before the older counts for Italy came in), but it does not change where people lived for the better or the worse. [How we tested it](../research/simulation/README.md)
 - **Counts are not the truth.** Hearths, taxpayers and communicants stand for people, and we take the same number of people per hearth everywhere in a country.
 - Old units were placed on today's regions by hand, with rough shares where borders cut through.

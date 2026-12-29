@@ -11,6 +11,9 @@ They show how the old books became the tables. They run together with the code i
 | `central.py` | places the counties of old Hungary and the districts of Bohemia by their towns |
 | `older_counts.py`, `older_counts.csv`, `older_counts_tests.csv` | older counts for Italy, Austria and Switzerland: every number as printed, the places, and the hidden counts before and after. This one runs in the repository, at any time |
 | `naples_towns.csv`, `naples_parts.py` | the 1,856 towns of the Kingdom of Naples in 1561, with their hearths and the province of today, and the parts of the old provinces that follow from them |
+| `france_1700.py`, `france_1700.csv`, `france_hearths.csv`, `france_parishes.csv` | France in 1700: the numbers of Vauban beside those of the reports he used, the hearths of 443 tax districts, 20,977 parishes that show where a district lay, and the count that follows from them. Runs in the repository, at any time |
+| `hungary_counties.py`, `hungary_counties.csv`, `hungary_parts.csv` | Hungary in 1720 and 1787: the printed table, and how each old county is shared out over the counties of today. Only `place` needs the work folder of the full map |
+| `france_hungary_tests.py`, `france_hungary_tests.csv` | all hidden counts with the map before and after these two |
 | `china_add.py` | China, only from our own reading of the old books |
 | `china_rows.py` | takes over China from such a run into `open_map/`, and nothing else, and works out its seven hidden counts |
 | `tests.py` | the list of hidden counts |
