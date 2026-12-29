@@ -15,13 +15,13 @@ Plan of 29 December 2026 for task 3 of the [roadmap](../ROADMAP.md). Only a [tri
 
 **How people are spread inside a region.** By the rule of the full map ([grid.py](../research/atlas/grid.py)): mostly even over the land where HYDE has people in 1800, more like HYDE where a region is large. In two counties of [England](../research/england/README.md) and in the [Low Countries](../research/map_1470/README.md) even was better than HYDE's pattern. So a single cell is a guess, only the region rests on counts, and the readme of the files must say so.
 
-**The trial** with six years of HYDE 3.5:
+**The trial** with six years of HYDE 3.5 and version 2026.12.29.2 of the open map:
 
 | | 1000 | 1300 | 1400 | 1600 | 1700 | 1800 |
 |---|---:|---:|---:|---:|---:|---:|
-| Europe, ours, million | 36.0 | 80.7 | 60.6 | 98.8 | 113.4 | 185.2 |
+| Europe, ours, million | 36.1 | 80.7 | 60.6 | 98.8 | 113.4 | 185.2 |
 | The same cells in HYDE, million | 35.8 | 81.6 | 59.1 | 98.9 | 112.4 | 182.9 |
-| People in another cell than in HYDE | 19 % | 20 % | 21 % | 20 % | 21 % | 23 % |
+| People in another cell than in HYDE | 19 % | 20 % | 21 % | 21 % | 21 % | 23 % |
 
 - The cells of 924 of the 926 regions add up to the open map: the largest miss is 0.015 % and comes from rounding, allowed is 0.1 %. This holds for the new grid of regions, not for `open_map/cells.csv.gz`, because of the next two points. **The other two,** Föglö and Kumlinge in Åland (1,707 people in 1800), are sea in HYDE. The trial leaves them out. In the build they go to the nearest island with land and are checked together with it.
 - 5,064 cells of HYDE on coasts and between our regions lie in none of them (2.3 million people in 1800). Left alone, these people would count twice, so each cell goes to the nearest region. This is the one new setting: a piece of such land counts only if no cell of it is more than 5 cells from our regions. With 6, Jersey would come in, which is not on our map.
@@ -33,7 +33,7 @@ Plan of 29 December 2026 for task 3 of the [roadmap](../ROADMAP.md). Only a [tri
 2. Two programs read our files as they read HYDE's, without a change: the reader in `tools/build_hyde_baseline.py` and a common map program (rasterio).
 3. Side by side with HYDE in the repository: totals by country and century, one map, and how far the cells of both are off in the places of the Low Countries around 1470, also if HYDE is closer. No blind test: these places already spoke for the rule.
 
-**The files are made once, from the newest open map.** If jaksy9 decides to repair the old borders of Molise and Capitanata in the open map first, they are made only after that repair is merged.
+**The files are made from the newest open map** and name its version. The [repair of the old provinces of Naples](../open_map/README.md#the-old-provinces-of-naples-repaired-on-29-december-2026) is in since version 2026.12.29.2, so the build does not have to wait for it any more.
 
 **Done when:** the three points of task 3 hold, and jaksy9 has the files.
 
@@ -41,4 +41,4 @@ Plan of 29 December 2026 for task 3 of the [roadmap](../ROADMAP.md). Only a [tri
 
 **HYDE 3.5 is there for all nine centuries.** jaksy9 downloaded 1100, 1200 and 1500 on 29 December 2026, after the trial. They lie in the private data set (`maps/HYDE 3.5/`, commit `e5df6c74109841b8092312bfeb7e929ca2858f37`). They are the baseline of version 3.5. In all but 21 of the provinces that have cells, their people equal HYDE's own table `subpop_4apr2025.txt`. In these 21 the grid has more, together 0.1 to 0.2 % of the world's people, and it is the same 21 in the other six years.
 
-Trial made with the code of commit `711a293bba711769e39817d3f221ce7c4f872111`. Private data set: `11868632b6796b9ed61ec373322de68d281824d5` (the public files of HYDE 3.5, saved there).
+Trial made with the code of commit `a15932af8bcf11e9c2457d779b490dd489171ea1`. Private data set: `11868632b6796b9ed61ec373322de68d281824d5` (the public files of HYDE 3.5, saved there).
