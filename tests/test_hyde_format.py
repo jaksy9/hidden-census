@@ -63,6 +63,13 @@ def test_ranges_of_regions_that_share_cells_are_not_added_up():
     assert b.together(ids[:1], 1800) == tuple(e.loc[ids[0], ["people", "low", "high"]].astype(float))
 
 
+def test_another_version_of_hyde_is_refused(tmp_path):
+    b.pack(tmp_path / "1600AD_pop.zip", {"popc_1600AD.asc": b.HEAD + b"1.0\n"})
+    bad = b.other_version(tmp_path)
+    assert len(bad) == 2 * 9 + 2 and "popc_1600AD.asc in 1600AD_pop.zip is not that of HYDE 3.5, baseline" in bad
+    assert "popd_1600AD.asc in 1600AD_pop.zip is missing" in bad and "popc_1500AD.asc in 1500AD_pop.zip is missing" in bad
+
+
 def test_a_file_is_the_same_every_time_and_opens_like_hyde(tmp_path):
     for k in "ab":
         b.pack(tmp_path / f"{k}.zip", {"popc_1600AD.asc": b.HEAD + b"1.0 2.0\n"})

@@ -31,6 +31,10 @@ SHAPE = (2160, 4320)
 SEA = -9999
 RIM = 5   # cells. With 3, parts of Orkney and of Åland stay out; with 6 Jersey would come in and with 9 the Isle of Man, which are not on our map
 FOLDERS = {"baseline": "people", "lower": "low", "upper": "high"}
+# CRC-32 of HYDE's maps, version 3.5, baseline: popc and popd of every year. HYDE's own low and high end have files with the same names
+HYDE_35 = {1000: (0x259cf0fa, 0x2f6b457e), 1100: (0x72fc9ee9, 0x96c04bcd), 1200: (0x17f7aed3, 0xeae51a1e), 1300: (0xbc8a0dd2, 0x995058fc), 1400: (0xa936078f, 0x177bc90e),
+           1500: (0x1767b60e, 0xbd98b3ea), 1600: (0xad3176da, 0x55617815), 1700: (0x9bb1b812, 0x407ec7c7), 1800: (0x0307e8a8, 0x4836a43d)}
+GENERAL = {"maxln_cr": 0xa8bb101c, "iso_cr": 0xbd491cff}
 HEAD = b"ncols 4320\nnrows 2160\nxllcorner -180.0\nyllcorner -90.0\ncellsize 0.0833333\nNODATA_value -9999.0\n"
 
 
@@ -48,6 +52,20 @@ def numbers(body: bytes) -> np.ndarray:
 
 def member(folder: Path, name: str, inside: str) -> bytes:
     return zipfile.ZipFile(folder / name).read(inside)
+
+
+def other_version(folder: Path) -> list[str]:
+    """The maps in this folder that are missing or not those of HYDE 3.5, baseline."""
+    want = {(f"{y}AD_pop.zip", f"{k}_{y}AD.asc"): c for y in YEARS for k, c in zip(("popc", "popd"), HYDE_35[y])}
+    want |= {("general_files.zip", f"general_files/{k}.asc"): c for k, c in GENERAL.items()}
+    bad = []
+    for (name, inside), crc in want.items():
+        try:
+            if zipfile.ZipFile(folder / name).getinfo(inside).CRC != crc:
+                bad.append(f"{inside} in {name} is not that of HYDE 3.5, baseline")
+        except (OSError, KeyError, zipfile.BadZipFile):
+            bad.append(f"{inside} in {name} is missing")
+    return bad
 
 
 def place(cells: np.ndarray, sea: np.ndarray, country: np.ndarray, rim: int = RIM) -> tuple[np.ndarray, np.ndarray]:
@@ -227,9 +245,8 @@ def main(hyde: Path, out: Path) -> None:
     out.mkdir(parents=True, exist_ok=True)
     if any(out.iterdir()):
         raise SystemExit(f"{out} is not empty")
-    for f in [f"{y}AD_pop.zip" for y in YEARS] + ["general_files.zip"]:
-        if not (hyde / f).exists():
-            raise SystemExit(f"{f} is missing in {hyde}")
+    if bad := other_version(hyde):
+        raise SystemExit("\n".join(bad))
     for f in (*FOLDERS, "release"):
         (out / f).mkdir()
     reg = regions()
@@ -244,12 +261,6 @@ def main(hyde: Path, out: Path) -> None:
     to = hosts(cells, g, n)
     m = g >= 0
     print(f"{n} regions on {m.sum():,} cells, {given.sum():,} of them given to the nearest region. Sea in HYDE:", {ids[r]: ids[to[r]] for r in np.flatnonzero(to != np.arange(n))})
-
-    # the open map knows how many people HYDE has in our regions: that finds a folder with HYDE's own low or high end
-    e = om.table("estimates")
-    want, have = e[(e.year == 1800) & e.region_id.isin(ids)].hyde_people.sum(), h1800[m & ~given].sum()
-    if abs(have / want - 1) > .001:
-        raise SystemExit(f"HYDE has {have / 1e6:.1f} million people in our regions in 1800, expected are {want / 1e6:.1f}. Is this the baseline of version 3.5?")
 
     with Pool(4) as pool:
         for x in pool.imap(one_year, [(y, hyde, out, g, to, land, h1800, ids) for y in YEARS]):
@@ -271,6 +282,7 @@ def main(hyde: Path, out: Path) -> None:
     pack(out / "cells.zip", {"source.asc": grid(np.where(sea, SEA, np.where(m, 1, 2))), "region.asc": grid(np.where(sea, SEA, g + 1)),
                              "regions.csv": table(key), "edge_cells.csv": table(lines)})
 
+    e = om.table("estimates")
     fr = e[(e.year == 1600) & (e.country == "France")]
     a = om.area("France", 1600)
     lost = np.flatnonzero(to != np.arange(n))
