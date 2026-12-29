@@ -1,6 +1,6 @@
 # Plan: which theory of states fits best?
 
-Draft of 28 December 2026, nothing is built. It starts when the [China numbers](../open_map/README.md#what-is-weak) are repaired (under way) and task 3 of the [roadmap](../ROADMAP.md) is done.
+Plan of 29 December 2026, nothing is built. It starts when the [China numbers](../open_map/README.md#what-is-weak) are repaired (under way) and task 3 of the [roadmap](../ROADMAP.md) is done.
 
 **Goal.** A simulation in which states and their people rise, grow and collapse, to find out which theory comes closest to what really happened. Rules, no single people, not a game.
 
@@ -30,8 +30,8 @@ In all four, people grow steadily, and war and collapse cost lives (yearly birth
 4. Open the hidden years and write it up. **Stop** if no theory has a miss at least 10 % smaller than the simple rule, and smaller in three of the four hidden centuries. No new rules after that.
 
 **Weak points**
-- **Not a blind test.** We and the AI know this history, so no rule may name a state or a place. Before Claude chose the bar in step 4, it saw for each century up to 1800 which share of these pairs changes, close to the miss of the rule "nothing changes". No theory was run. So jaksy9 sets it.
+- **Not a blind test.** We and the AI know this history, so no rule may name a state or a place. Before Claude chose the bar in step 4, it saw for each century up to 1800 which share of these pairs changes, close to the miss of the rule "nothing changes". No theory was run. So jaksy9 set it.
 - **The middle of Europe is missing.** Cliopatria draws the Holy Roman Empire as one state until 1259, then in parts, so pairs inside its 1200 borders never count. This hurts "Shape of the land" most.
 - **Our early numbers know the future,** because they lean on later counts and HYDE. So every theory also runs with land instead of people. A win only with our people may be hindsight.
 
-**For jaksy9 to decide,** I recommend yes: (1) Europe first, China after task 4? (2) Borders decide? (3) The bar in step 4?
+**Decided by jaksy9** on 29 December 2026: Europe first, China after task 4. Borders decide. The bar in step 4 stands.
