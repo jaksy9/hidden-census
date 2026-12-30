@@ -11,6 +11,7 @@ Plan of 30 December 2026, nothing is built. A fresh thread builds it after the O
 - The same rule, columns and commands everywhere, also the list of great disasters. Today that list covers Europe only.
 - Nothing is published for single countries. The new version comes when all of them are done.
 - What cannot be the same is the evidence. `evidence` and the range say so beside every number, as today.
+- Two outputs stay uneven for now. In the [files in HYDE's format](plan-hyde-format.md) only Europe is ours, as jaksy9 decided on 29 December 2026, and the viewer leaves China empty. Both change only when the borders of China may be passed on (task 4 of the [roadmap](../ROADMAP.md)).
 
 **Sources seen so far.** Only the pages or articles were read, no number was copied.
 
@@ -24,6 +25,7 @@ Plan of 30 December 2026, nothing is built. A fresh thread builds it after the O
 - **China from 1820 to 1975.** It had more than half of the people of our map in 1800, and the Taiping war lies in this gap. Numbers exist: a table in [Zheng and Wu 2026](https://doi.org/10.1038/s41597-026-07086-6) lists an atlas of 2014 with provinces for 1840 and 1851 and prefectures for 1909 to 1911, and a [book by Cao Shuji](https://cqh.hku.hk/?p=17696) goes up to 1953. We have seen neither, and the rights are open. The numbers of old officials themselves should be free, if we find them in an old print. The county tables of the [census of 1953](https://hgl.harvard.edu/catalog/harvard-ch-census1953) are listed as restricted.
 - **Russia, Ukraine, Belarus, Moldova and the north-west of Turkey.** The article on HANZE names none of them. That proves nothing yet: it does not name Switzerland or Iceland either, and its list of countries is in a supplement that we have not read. [Ristat](https://ristat.org/how-cite) has only the Russia of today (1795, 1858, 1897, 1959, 2002), and its licence forbids commercial use, so its numbers cannot go into the open map (CC BY-SA 4.0). For Russia we need the printed censuses.
 - **Japan from 1846 to 1920 and Korea from 1807 to 1925.** We have looked at no source for 1850 and 1900 yet.
+- **Lands without any old count today:** Iceland, Malta, Mongolia, Manchuria with Inner Mongolia, and Xinjiang with Tibet and Qinghai, together 18 regions with 9.8 million people in 1800. Our numbers there follow HYDE. No source is looked at yet, except that HANZE and GHS-POP may help.
 - **GHS-POP is a model too.** It spreads census numbers over a grid. How good its 1975 is for our regions has to be checked.
 
 **What we expect.** Most gain where HYDE stands still. In [its table of provinces](../baselines/hyde35_province_shares.csv), every province still has the same share of its country in 1950 as in 1300 in China, both Koreas, Poland, Ukraine, Belarus, Greece and Croatia, and in Poland and Croatia nearly or fully so in 2000. In Italy they have moved by 0.5 % until 2000. Little gain in countries like France, where HYDE was already as good as the counts in [1821 and 1831](../README.md#results-so-far) (0.4 % in the wrong region).
@@ -31,7 +33,7 @@ Plan of 30 December 2026, nothing is built. A fresh thread builds it after the O
 **Test.** As before: hide a count, work it out from the others, compare with HYDE, all countries, misses too. The rule stays as it is. A number out of HANZE or GHS-POP is no test of these two, so they are compared with printed censuses.
 
 **Steps, one pull request each**
-1. **Sources and rights.** One table: country, year, source, rights, how many of our regions it covers. Files to download by hand and questions to authors go to jaksy9 in one list. **Stop** if a country has no number by region that we may use between its last count of today and 1975. Then jaksy9 decides, see below.
+1. **Sources and rights.** One table: country, year, source, rights, how many of our regions it covers. Files to download by hand and questions to authors go to jaksy9 in one list. **Stop** if a country has no number by region between 1800 and 1975 that we may use. Then jaksy9 decides, see question 2.
 2. **The counts for 1850 to 2020,** each table with its printed total, read twice and checked by the checker.
 3. **The map up to 2020:** rule, ranges, disasters after 1800 for all countries, HYDE 3.5 beside it, commands, server and texts.
 4. **HYDE's file format and the viewer** up to 2020.
@@ -43,4 +45,4 @@ Plan of 30 December 2026, nothing is built. A fresh thread builds it after the O
 
 **Open questions for jaksy9**
 1. **When?** Recommended: after the first release of the HYDE files, next to step 1 of the [simulation](plan-states.md). The two do not need each other, because the simulation ends in 1800. For it: the release does not wait. Against it: the first release still ends in 1800. The other way is to extend the map first. Then there is one release with everything, but it comes much later.
-2. **If China has no free numbers between 1820 and 1975?** Recommended: steady change between the two, the Taiping war from books, in the list of disasters, a wide range and "between counts" beside it. For it: every country has all years. Against it: China in 1850 and 1900 is then hardly more than a guess. The other way is to wait with all countries until we have the numbers.
+2. **If a country has no free numbers between 1800 and 1975?** This may happen in China and in the lands without any old count. Recommended: steady change between the counts that we have, great disasters such as the Taiping war from books, a wide range and the honest word under `evidence`. For it: every country has all years. Against it: 1850 and 1900 are then hardly more than a guess there. The other way is to wait with all countries until we have the numbers.

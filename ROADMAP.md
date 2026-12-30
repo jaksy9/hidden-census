@@ -1,6 +1,6 @@
 # Roadmap
 
-**Goal.** The best open map of how many people lived where before 1800, with honest ranges, that researchers and their AI use instead of HYDE.
+**Goal.** The best open map of how many people lived where from 1000 to 2020 (today it ends in 1800), with honest ranges, that researchers and their AI use instead of HYDE.
 
 **What we have.** 1,282 regions of Europe and East Asia, 1000 to 1800, every number with a range and its sources. On 70 hidden counts it puts 9.3 % of the people into the wrong region, HYDE 14.2 %.
 
