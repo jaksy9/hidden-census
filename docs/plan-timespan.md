@@ -36,17 +36,16 @@ Plan of 30 December 2026, nothing is built. A fresh thread builds it after the O
 1. **Sources and rights.** One table: country, year, source, rights, how many of our regions it covers. Files to download by hand (also HYDE 3.5 as a grid for 1850, 1900, 1950 and 2000, we have 2020) and questions to authors go to jaksy9 in one list. The table also names every country of today for which we find no number by region that we may use, that lies between 1800 and 1975 and is newer than its last count on our map. There the gap is filled as decided below.
 2. **The counts for 1850 to 2020,** each table with its printed total, read twice and checked by the checker. HANZE and GHS-POP have no printed total, so their sum for a country is compared with a printed census.
 3. **The map up to 2020:** rule, ranges, disasters after 1800 for all countries, HYDE 3.5 beside it, commands, server and texts.
-4. **HYDE's file format and the viewer** up to 2020.
+4. **HYDE's file format and the viewer** up to 2020. Then jaksy9 publishes the first release.
 
 **Done when**
 - `people`, `area` and `time` answer every year from 1000 to 2020 for all 1,282 regions, with range, evidence and sources, and no country has fewer years than another
 - the hidden counts after 1800 are shown beside HYDE for all countries, misses too, and the countries with too few counts for this test are named
+- the files in HYDE's format and the viewer reach 2020 and are ready for the first release
 - the numbers for 1000 to 1800 stay as they are, or a table shows what moved and why
 
 **Decided by jaksy9** on 30 December 2026
+- **The map is extended before the first release.** There is no hurry, so there is one release with everything: the files in HYDE's format and the viewer, both up to 2020. The price: these files come out much later. The code and the tables of the map stay public in this repository all the time. Not chosen: to publish 1000 to 1800 first. The [simulation](plan-states.md) does not wait for the release and may run next to this plan, because it ends in 1800.
 - **The years after 1800 are 1850, 1900, 1950, 2000 and 2020.** Fewer tables to find, read twice and check, and any year in between can be asked with `time --years`. The price: what happens between two of them, such as the world wars, shows only if it is on the list of disasters. Not chosen: every tenth year, which HANZE has too. It is finer for most of Europe, but in China many of these years would only be filled in.
 - **A country without free numbers between 1800 and 1975 that are newer than its last count of today is filled with steady change between the counts that we have,** with great disasters such as the Taiping war from books, a wide range and the honest word under `evidence`. This may happen in China (55 % of the people of our map in 1800), in Russia, Ukraine, Belarus, Moldova and the north-west of Turkey (21 % of Europe), and in the three lands of East Asia without any old count. The price: 1850, 1900 and 1950 are then hardly more than a guess there. Not chosen: to wait with all countries until we have the numbers.
 - **Japan, Korea and Mongolia get our numbers in the files in HYDE's format too,** before the first release. This replaces the decision of 29 December 2026 for these three. In Korea the total changes too, because ours is 1.6 to 2.5 times HYDE's from 1400 on (18.2 against 11.3 million in 1800), after an estimate of [two Korean scholars](https://contents.nahf.or.kr/item/level.do?levelId=edeah.d_0004_0030_0020_0030), and 1.4 times before that. In Mongolia our numbers are HYDE's, rounded, so only the range is new. The work belongs to task 3 of the roadmap, not to this plan.
-
-**Open question for jaksy9**
-- **When?** Recommended: after the first release of the HYDE files, next to step 1 of the [simulation](plan-states.md). The two do not need each other, because the simulation ends in 1800. For it: the release does not wait. Against it: the first release still ends in 1800. The other way is to extend the map first. Then there is one release with everything, but it comes much later.
