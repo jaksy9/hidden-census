@@ -31,7 +31,7 @@ PER_HEARTH = 4   # what Vauban himself takes for Tours, Riom, Caen and Rouen (Le
 # Vauban's number is changed where it is more than a quarter above the hearths of Doisy x 4, and where the report he used has a much lower number (Soissons, Walloon Flanders) or neither people nor hearths (Burgundy). Limoges is as far above, but its report has 130,000 hearths.
 # Flanders: the three reports together have 520,785 people, only 11 % less than Vauban, because that of Hainaut (201,012) counts the conquered lands too. Des Cilleuls holds Vauban's 85,449 for Hainaut to be exact (note 25), so it stays.
 # Burgundy: only the hearths speak against Vauban, and the dictionary of 1726, which points to about 690,000 people there ("show"). He seems to have worked from the salt that was used (note 29).
-# To keep Vauban's number for one of them, take its name out of CORRECT, run this script, rebuild --save and france_hungary_tests.py, and correct the numbers in the texts.
+# To keep Vauban's number for one of them, take its name out of CORRECT (a single name needs a comma: ("Soissons",)), run this script, rebuild --save and france_hungary_tests.py, and correct the numbers in the texts.
 CORRECT = ("Soissons", "Flanders and Hainaut", "Burgundy with Bresse")
 ADDED = {"Berry": (201232, "people, as in the report; not in Vauban", "levasseur")}   # only 2.9 people per hearth of Doisy, the lowest of all. Des Cilleuls thinks it likely that the report worked it out from its 66,475 hearths (note 7)
 CORRECTED = {
@@ -137,10 +137,11 @@ def show() -> None:
     d, (h, p) = pieces(), districts()
     hearths, book = h.groupby("province_1700").hearths.sum(), p.groupby("province_1700").people.sum()
     e = pd.read_csv(MAP / "estimates.csv").query("country == 'France'").pivot(index="region", columns="year", values="people")
-    back = (d.part * d.region.map(e[1800])).groupby(d.province).sum() * e[1700].sum() / e[1800].sum()
+    # how much of a region belongs to a province depends on the number itself, so once with our numbers and once with Vauban's
+    back, vauban = ((x.part * x.region.map(e[1800])).groupby(x.province).sum() * e[1700].sum() / e[1800].sum() for x in (d, pieces(())))
     n = lambda s, u: f"{s[u]:,.0f}" if u in s.index else "none"
     for u, g in d.groupby("province", sort=False):
-        print(f"{u} {g.people.sum():,.0f} (hearths x 4: {n(4 * hearths, u)}; dictionary of 1726, with the missing parishes like the others: {n(book, u)}; people of 1800 on the map if all of France had grown alike: {n(back, u)}):", ", ".join(f"{r.region} {r.people:,.0f} ({r.part:.2f})" for r in g.itertuples()))
+        print(f"{u} {g.people.sum():,.0f} (hearths x 4: {n(4 * hearths, u)}; dictionary of 1726, with the missing parishes like the others: {n(book, u)}; people of 1800 on the map if all of France had grown alike: {n(back, u)}, with Vauban's numbers {n(vauban, u)}):", ", ".join(f"{r.region} {r.people:,.0f} ({r.part:.2f})" for r in g.itertuples()))
 
 
 if __name__ == "__main__":
