@@ -11,7 +11,7 @@ Plan of 30 December 2026, nothing is built. A fresh thread builds it after the O
 - The same rule, columns and commands everywhere, also the list of great disasters. Today that list covers Europe only.
 - Nothing is published for single countries. The new version comes when all of them are done.
 - What cannot be the same is the evidence. `evidence` and the range say so beside every number, as today.
-- Two outputs stay uneven for now. In the [files in HYDE's format](plan-hyde-format.md) only Europe is ours, as jaksy9 decided on 29 December 2026, and the viewer leaves China empty. Both change only when the borders of China may be passed on (task 4 of the [roadmap](../ROADMAP.md)).
+- Two outputs are uneven today. The viewer leaves China empty, because its borders may not be passed on, and the [files in HYDE's format](plan-hyde-format.md) have our numbers only in Europe. China, Manchuria with Inner Mongolia, and Xinjiang with Tibet and Qinghai have to wait for task 4 of the [roadmap](../ROADMAP.md). Japan, Korea and Mongolia do not: their cells are already in [cells.csv.gz](../open_map/cells.csv.gz), see question 3.
 
 **Sources seen so far.** Only the pages or articles were read, no number was copied.
 
@@ -33,7 +33,7 @@ Plan of 30 December 2026, nothing is built. A fresh thread builds it after the O
 **Test.** As before: hide a count, work it out from the others, compare with HYDE, all countries, misses too. The rule stays as it is. A number out of HANZE or GHS-POP is no test of these two, so they are compared with printed censuses.
 
 **Steps, one pull request each**
-1. **Sources and rights.** One table: country, year, source, rights, how many of our regions it covers. Files to download by hand and questions to authors go to jaksy9 in one list. **Stop** if a country has no number by region between 1800 and 1975 that we may use. Then jaksy9 decides, see question 2.
+1. **Sources and rights.** One table: country, year, source, rights, how many of our regions it covers. Files to download by hand and questions to authors go to jaksy9 in one list. **Stop** if a country has no number by region that we may use between its last count of today (or 1800, if it has none) and 1975. Then jaksy9 decides, see question 2.
 2. **The counts for 1850 to 2020,** each table with its printed total, read twice and checked by the checker.
 3. **The map up to 2020:** rule, ranges, disasters after 1800 for all countries, HYDE 3.5 beside it, commands, server and texts.
 4. **HYDE's file format and the viewer** up to 2020.
@@ -45,4 +45,5 @@ Plan of 30 December 2026, nothing is built. A fresh thread builds it after the O
 
 **Open questions for jaksy9**
 1. **When?** Recommended: after the first release of the HYDE files, next to step 1 of the [simulation](plan-states.md). The two do not need each other, because the simulation ends in 1800. For it: the release does not wait. Against it: the first release still ends in 1800. The other way is to extend the map first. Then there is one release with everything, but it comes much later.
-2. **If a country has no free numbers between 1800 and 1975?** This may happen in China and in the lands without any old count. Recommended: steady change between the counts that we have, great disasters such as the Taiping war from books, a wide range and the honest word under `evidence`. For it: every country has all years. Against it: 1850 and 1900 are then hardly more than a guess there. The other way is to wait with all countries until we have the numbers.
+2. **If a country has no free numbers between its last count of today (or 1800, if it has none) and 1975?** This may happen in China and in the lands without any old count. Recommended: steady change between the counts that we have, great disasters such as the Taiping war from books, a wide range and the honest word under `evidence`. For it: every country has all years. Against it: 1850 and 1900 are then hardly more than a guess there. The other way is to wait with all countries until we have the numbers.
+3. **Our numbers for Japan, Korea and Mongolia in the files in HYDE's format too?** On 29 December 2026 jaksy9 decided that HYDE's own numbers stay everywhere outside Europe. Recommended: ours, already in the next build of the files, before the release. For it: the same in more countries, and the cells may be passed on. Against it: the build and its checks have to be changed first, so the release comes a little later, and China still stays HYDE's. The other way is to leave it as decided.
