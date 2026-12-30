@@ -151,7 +151,7 @@ def data(years: list[int] = YEARS) -> dict:
     held, hyde = om._range()["held_percent"], om.table("sources").set_index("source_id").loc["hyde"]
     empty = om.table("regions")[~om.table("regions").region_id.isin(reg.region_id)]
     return dict(version=__version__, commit=commit(), made=date.today().isoformat(), years=years, box=[ROWS[0], ROWS[1] - ROWS[0], COLS[0], COLS[1] - COLS[0]], regions=out, towns=towns(list(reg.region_id)), grid=grid(list(reg.region_id)),
-                held={n: held.get(n) for n in names}, sources=src, between=words, hyde=[hyde.source, hyde.link, hyde.licence],
+                held={n: held.get(n) for n in names}, sources=src, between=words, hyde=[hyde.source, hyde.link, hyde.licence], hydeYears=[y for y in om.HYDE_YEARS if y % 100],
                 disasters=[[d.disaster, d.start, d.end, d.source, d.link if isinstance(d.link, str) else None] for d in om.table("disasters").itertuples()],
                 empty=dict(regions=len(empty), china=int((empty.country == "China").sum()), around=sorted(set(empty.country) - {"China"})))
 
@@ -332,17 +332,20 @@ const S = {year: Y.includes(1500) ? Y.indexOf(1500) : 0, view: "ours", region: n
 const [ROW0, ROWS, COL0, COLS] = D.box, G = new Uint16Array(ROWS * COLS);
 for (let i = 0, p = 0; i < D.grid.length; i += 2) { G.fill(D.grid[i], p, p + D.grid[i + 1]); p += D.grid[i + 1]; }
 const COUNTRY = [...new Set(R.map(r => r.country))], countryOf = new Uint8Array([0, 0, 0, ...R.map(r => COUNTRY.indexOf(r.country) + 1), 0]);
-const OUT = R.length + FIRST, NONE = "#d9d9d9", SEA = "#f3f5f6", INK = "#191919";
+const OUT = R.length + FIRST, NONE = "#d9d9d9", BLANK = "#d9c79a", SEA = "#f3f5f6", INK = "#191919";
 const DENSITY = {edges: [1, 3, 10, 20, 40, 80], colours: ["#dcebfd", "#b6d5f8", "#84b9f3", "#519ced", "#2370cd", "#0f4a96", "#08285a"], names: ["under 1", "1 to 3", "3 to 10", "10 to 20", "20 to 40", "40 to 80", "80 and more"]};
-const RATIO = {edges: [1 / 2, 2 / 3, 5 / 6, 6 / 5, 3 / 2, 2], colours: ["#b3282d", "#e2696a", "#f3b5b3", "#efefef", "#9dc8f7", "#519ced", "#1757ac"], names: ["less than half of HYDE", "half to two thirds", "two thirds to five sixths", "about the same", "1.2 to 1.5 times HYDE", "1.5 to 2 times", "more than twice HYDE"]};
-const SURE = {colours: ["#1757ac", "#84b9f3", "#f09a63", "#b03a10"], names: ["count within 60 years", "between counts", "rough guess: before the first count, or long after the last", "rough guess: no old count, or only one that says little about it"]};
+const RATIO = {edges: [1 / 2, 2 / 3, 5 / 6, 6 / 5, 3 / 2, 2], colours: ["#b3282d", "#e2696a", "#f3b5b3", "#efefef", "#9dc8f7", "#519ced", "#1757ac"], names: ["less than half of HYDE", "half to two thirds", "two thirds to five sixths", "about the same (up to 1.2 times)", "1.2 to 1.5 times HYDE", "1.5 to 2 times", "more than twice HYDE"]};
+const SURE = {colours: ["#1757ac", "#84b9f3", "#f09a63", "#b03a10"], names: ["count within 60 years", "between counts", "rough guess: before the first count, or long after the last", "rough guess: no old count to rest on"]};
 const step = (scale, v) => { let k = 0; while (k < scale.edges.length && v >= scale.edges[k]) k++; return k; };
 const basis = (r, y) => { let b; for (const [i, x] of r.basis) if (i <= y) b = x; return b; };   // evidence, closest count, regions that share it
+// rounded as they stand on the page, so that a number and its colour never disagree
+const density = (r, n) => { const d = n / r.land; return d < 9.95 ? Math.round(10 * d) / 10 : Math.round(d); };
+const times = (r, y) => Math.round(100 * r.people[y] / r.hyde[y]) / 100;
 function colour(r) {
   const y = S.year;
   if (S.view === "sure") return SURE.colours[basis(r, y)[0]];
-  if (S.view === "difference") return r.hyde[y] > 0 ? RATIO.colours[step(RATIO, r.people[y] / r.hyde[y])] : NONE;
-  return r.land > 0 ? DENSITY.colours[step(DENSITY, (S.view === "hyde" ? r.hyde : r.people)[y] / r.land)] : NONE;
+  if (S.view === "difference") return r.hyde[y] > 0 ? RATIO.colours[step(RATIO, times(r, y))] : BLANK;
+  return r.land > 0 ? DENSITY.colours[step(DENSITY, density(r, (S.view === "hyde" ? r.hyde : r.people)[y]))] : BLANK;
 }
 const pack = c => { const n = parseInt(c.slice(1), 16); return (255 << 24 | (n & 255) << 16 | n & 0xff00 | n >> 16) >>> 0; };
 const mix = (a, b, w) => { let o = 255 << 24; for (const s of [0, 8, 16]) o |= Math.round((a >> s & 255) * (1 - w) + (b >> s & 255) * w) << s; return o >>> 0; };
@@ -454,16 +457,16 @@ canvas.addEventListener("pointerleave", () => $("tip").hidden = true);
 canvas.addEventListener("wheel", e => { e.preventDefault(); zoom(Math.exp(-e.deltaY * (e.deltaMode ? .05 : .0016)), ...spot(e)); }, {passive: false});
 
 function against(r, y) {   // our number beside HYDE's, in words
-  if (!r.hyde[y]) return "HYDE has nobody here";
-  const q = r.people[y] / r.hyde[y], p = Math.round(100 * Math.abs(q - 1));
-  return q >= 2 ? `${q.toFixed(1)} times as many as in HYDE` : q <= .5 ? `HYDE has ${(1 / q).toFixed(1)} times as many` : p === 0 ? "the same as in HYDE" : `${p} % ${q > 1 ? "more" : "fewer"} than in HYDE`;
+  if (!r.hyde[y]) return Math.max(...r.hyde) ? "so few in HYDE that its number is rounded to 0" : "HYDE has nobody here";
+  const q = times(r, y), p = Math.round(100 * Math.abs(q - 1));
+  return q >= 2 ? `${(r.people[y] / r.hyde[y]).toFixed(1)} times as many as in HYDE` : q <= .5 ? `HYDE has ${(r.hyde[y] / r.people[y]).toFixed(1)} times as many` : p === 0 ? "the same as in HYDE" : `${p} % ${q > 1 ? "more" : "fewer"} than in HYDE`;
 }
-function per(r, n) { const d = n / r.land; return r.land > 0 ? `${d < 10 ? d.toFixed(1) : Math.round(d)} per km²` : "no number per km²"; }
+function per(r, n) { const d = density(r, n); return r.land > 0 ? `${d < 10 ? d.toFixed(1) : d} per km²` : "no number per km²"; }
 function tip(e, p) {
   const v = cell(...p), t = $("tip"), y = S.year;
   t.hidden = v === 0 || v === OUT;
   if (t.hidden) return;
-  if (v < FIRST) t.replaceChildren(v === 2 ? "Left empty: the borders of China's old prefectures may not be passed on" : "Not on the map");
+  if (v < FIRST) t.replaceChildren(v === 2 ? "Left empty: the borders of China's old prefectures may not be passed on" : "In none of our regions");
   else {
     const r = R[v - FIRST], [k, near, many] = basis(r, y);
     t.replaceChildren(el("b", {}, r.name), S.view === "hyde" ? `HYDE: ${num(r.hyde[y])} people, ${per(r, r.hyde[y])}` : S.view === "difference" ? against(r, y)
@@ -475,23 +478,28 @@ function tip(e, p) {
 // ---------------------------------------------------------------- legend, years, views
 function legend() {
   const scale = {ours: DENSITY, hyde: DENSITY, difference: RATIO, sure: SURE}[S.view], y = Y[S.year];
-  const title = {ours: `People per km² of inhabited land, our map, ${y}`, hyde: `People per km² of inhabited land, HYDE, ${y}`, difference: `Our number beside HYDE's, ${y}`, sure: `What our number rests on, ${y}`}[S.view];
+  const title = {ours: `People per km² of inhabited land, our map, ${y}`, hyde: `People per km² of inhabited land, HYDE, ${y}` + (y % 100 ? " (between two centuries)" : ""), difference: `Our number beside HYDE's, ${y}`, sure: `What our number rests on, ${y}`}[S.view];
   const note = {ours: null, hyde: "HYDE is the world map used in climate models. It is a comparison, not the truth.", difference: "A difference does not say who is right.", sure: "A count can also be a tax list or a historian's estimate, and one number can cover several regions: click to see."}[S.view];
   const swatch = (c, s) => el("li", {}, el("i", {style: "background:" + c}), s);
   $("legend").replaceChildren(el("b", {}, title + ". "), note ? el("span", {}, note) : "", el("ul", {}, scale.colours.map((c, i) => swatch(c, scale.names[i])),
-    swatch(`repeating-linear-gradient(135deg,#a9a9a9 0 1px,${NONE} 1px 5px)`, "China: left empty"), swatch(NONE, "not on the map")));
+    swatch(`repeating-linear-gradient(135deg,#a9a9a9 0 1px,${NONE} 1px 5px)`, "China: left empty"), swatch(NONE, "in none of our regions"), S.view === "sure" ? "" : swatch(BLANK, S.view === "difference" ? "HYDE has nobody or almost nobody" : "no inhabited land in HYDE")));
 }
-const CENTURY = `One of the ${Y.filter(y => y % 100 === 0).length} years that the map works out from the old counts.`, BETWEEN = "Between two centuries: steady growth, and in Europe a list of great disasters whose size we took from books. The map did not find them out.";
+function below(view, year) {   // the line under the slider
+  const between = year % 100, hyde = "a line of steady growth between HYDE's numbers for the two centuries" + (D.hydeYears.length ? `, not its own ones for ${D.hydeYears.join(", ")}` : "");
+  if (view === "hyde") return between ? `Between two centuries: ${hyde}.` : "HYDE's own numbers, added up over our regions.";
+  if (!between) return `One of the ${Y.filter(y => y % 100 === 0).length} years that our map works out from the old counts.`;
+  return "Between two centuries: steady growth, and in Europe a list of great disasters whose size we took from books. The map did not find them out." + (view === "difference" ? ` HYDE: ${hyde}.` : "");
+}
 function steady() {   // the texts below the map keep one height, so that the map does not jump from year to year or from view to view
   const view = S.view, tall = (e, states) => { e.style.minHeight = ""; e.style.minHeight = Math.max(...states.map(f => { f(); return e.getBoundingClientRect().height; })) + "px"; };
   tall($("legend"), ["ours", "hyde", "difference", "sure"].map(v => () => { S.view = v; legend(); }));
-  tall($("between"), [CENTURY, BETWEEN].map(s => () => { $("between").textContent = s; }));
+  tall($("between"), ["ours", "hyde", "difference"].flatMap(v => [1000, 1010].map(y => () => { $("between").textContent = below(v, y); })));
   S.view = view; show();
 }
 function show() {
   const y = Y[S.year];
   $("year").textContent = y; $("slider").value = S.year; $("slider").setAttribute("aria-valuetext", y);
-  $("between").textContent = y % 100 ? BETWEEN : CENTURY;
+  $("between").textContent = below(S.view, y);
   document.querySelectorAll("[data-view]").forEach(b => b.setAttribute("aria-pressed", b.dataset.view === S.view));
   legend(); panel(); draw();
 }
@@ -573,7 +581,8 @@ function counts(r) {
 function about() {
   return [el("h3", {}, "About"), el("p", {className: "small"}, "These are estimates, not counts. The range is meant to hold the true number in 8 of 10 cases. The map was made with an AI, and no historian has checked it."),
     el("p", {className: "small"}, "Cite: hidden-census, open map, version " + D.version + ", ", link(REPO, REPO), ", ", link("CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/"), ", and the sources of the counts that matter."),
-    el("p", {className: "small"}, "HYDE's numbers, and land and sea on this map: ", link(D.hyde[0], D.hyde[1]), ` (${D.hyde[2]}).`),
+    el("p", {className: "small"}, "HYDE's numbers: ", link(D.hyde[0], D.hyde[1]), ` (${D.hyde[2]}). Land and sea on this map: HYDE 3.5, `, link("CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/"), "."),
+    el("p", {className: "small"}, "Borders of the regions: ", link("Natural Earth", "https://www.naturalearthdata.com/"), ", in England the ", link("Historic County Borders Project", "https://county-borders.co.uk/"), ". Towns of today: ", link("GeoNames", "https://www.geonames.org/"), ", ", link("CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/"), "."),
     el("p", {className: "small soft"}, `This file loads nothing from the internet. Made on ${D.made} with tools/build_viewer.py, commit ${D.commit}.`)];
 }
 function panel() {
@@ -595,7 +604,7 @@ function panel() {
     S.town && S.town !== r.name ? el("p", {id: "town"}, `${S.town} is a town of today in this region. The numbers are for the whole region, not for ${S.town} itself.`) : "",
     el("p", {className: "big", id: "people"}, `about ${num(r.people[y])} people`),
     el("div", {id: "range"}, `in ${year}, range ${num(r.low[y])} to ${num(r.high[y])}`), el("div", {className: "soft"}, r.land > 0 ? `${per(r, r.people[y])} of inhabited land` : "HYDE has no inhabited land here, so there is no number per km²"),
-    el("div", {id: "hyde"}, `HYDE: ${num(r.hyde[y])}`, el("span", {className: "soft"}, ` (${against(r, y)})`)),
+    el("div", {id: "hyde"}, `HYDE: ${num(r.hyde[y])}`, el("span", {className: "soft"}, ` (${against(r, y)}${year % 100 ? "; a line between its two centuries" : ""})`)),
     el("h3", {}, "What it rests on"),
     el("div", {}, el("span", {className: "tag", id: "evidence", style: "border-color:" + SURE.colours[k]}, SURE.names[k])),
     el("div", {id: "closest"}, near ? `Closest count: ${near}` + (near === year ? "" : `, ${Math.abs(near - year)} years away`) + (many > 1 ? `. It covers ${many} regions together. How its people divide among them rests on other counts, HYDE and the land.` : "") : "There is no old count of this region."),
