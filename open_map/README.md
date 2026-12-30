@@ -163,13 +163,27 @@ Added on 29 December 2026. In these two countries the map was hardly better than
 
 | Province | Vauban | Now | For the change | Against it |
 |---|---:|---:|---|---|
-| Soissons | 611,004 | 322,500 | the report says 322,500; 92,587 hearths; 1800 scaled back gives 372,000 | nothing found |
+| Soissons | 611,004 | 322,500 | the report says 322,500; 92,587 hearths; 1800 scaled back gives 372,000 to 445,000 | the hidden count of 1328 gets worse with it: 9.9 instead of 9.1 % |
 | Flanders and Hainaut | 582,241 | 405,222 | the report has 160,937 people for Walloon Flanders, Vauban 337,956; 91,500 hearths | the reports have 201,012 for Hainaut, Vauban 85,449. So all of them together are only 11 % below Vauban. The report counts the conquered lands too, and Levasseur's book holds Vauban's number to be exact, so we keep that one. 1800 scaled back gives 592,000 and fits Vauban |
-| Burgundy with Bresse | 1,266,359 | 600,812 | 150,203 hearths, times four | no report gives a total, so only the hearths speak against Vauban. He seems to have worked it out from the salt that people used. 1800 scaled back gives 922,000, between the two |
+| Burgundy with Bresse | 1,266,359 | 600,812 | 150,203 hearths, times four | no report gives a total, so only the hearths speak against Vauban. He seems to have worked it out from the salt that people used. 1800 scaled back gives 922,000 to 1,042,000, between the two |
 
-"1800 scaled back" is what the people of 1800 on the map would give if all of France had grown alike since 1700. It is a weak test: for most other provinces it is higher than their number of 1700 (Alsace has 41 % of it, Béarn 112 %). So **Soissons is clear, Burgundy is probably between the two numbers, and for Flanders only the report and the hearths speak for the change.**
+"1800 scaled back" is what the people of 1800 on the map would give if all of France had grown alike since 1700. The two ends come from our numbers and from Vauban's, because they also decide how much of a region belongs to the province. It is a weak test: most other provinces have fewer people in 1700 than it gives (Alsace 41 %, but Béarn 112 %). So:
 
-The map before had 696,000 people in Aisne in 1700. Finer pieces alone bring that to 497,000, with the corrections it is 303,000. In 1801 425,981 were counted. **Burgundy** may be too low: the dictionary of 1726 points to about 690,000 people there, and to about 430,000 in Soissons, if the parishes that we did not find are like the others (`python open_map/how_it_was_made/france_1700.py show`). But it gives more than four people to a hearth in all 18 provinces where we can compare. To take one of the corrections back, take its name out of `CORRECT` in [france_1700.py](how_it_was_made/france_1700.py) and run it, `python -m hidden_census rebuild --save` and [france_hungary_tests.py](how_it_was_made/france_hungary_tests.py). The numbers on this page then have to change too.
+- **Soissons is clear.** The report (322,500), the hearths times four (370,000), the dictionary of 1726 (about 430,000) and 1800 scaled back all lie far below Vauban's 611,004.
+- **Burgundy** is probably between the two numbers.
+- **Flanders is the least sure.** Only the report and the hearths speak for the change.
+
+What each correction does to the hidden counts (France 1700 is scored on the corrected numbers, so its rows compare less well):
+
+| Corrected | France 1328 | France 1700 |
+|---|---:|---:|
+| all three (on the map) | 9.9 % | 9.8 % |
+| only Soissons | 9.9 % | 9.3 % |
+| only Flanders | 9.1 % | 10.1 % |
+| only Burgundy | 9.0 % | 9.8 % |
+| none | 9.1 % | 9.6 % |
+
+The map before had 696,000 people in Aisne in 1700. Finer pieces alone bring that to 497,000, with the corrections it is 303,000. In 1801 425,981 were counted. **Burgundy** may be too low: the dictionary of 1726 points to about 690,000 people there, if the parishes that we did not find are like the others (`python open_map/how_it_was_made/france_1700.py show`). But it gives more than four people to a hearth in all 18 provinces where we can compare. To take one of the corrections back, take its name out of `CORRECT` in [france_1700.py](how_it_was_made/france_1700.py) (a single name needs a comma: `("Soissons",)`) and run it, `python -m hidden_census rebuild --save` and [france_hungary_tests.py](how_it_was_made/france_hungary_tests.py). The numbers on this page then have to change too.
 
 **Is the map better now?** Near 1720 in Hungary and near 1700 in France it now holds counts that it did not know. **On the hidden counts, no.** People in the wrong old unit:
 
@@ -184,7 +198,7 @@ The map before had 696,000 people in Aisne in 1700. Finer pieces alone bring tha
 | Hungary 1787, 1805 hidden too | 13.1 % | 12.3 % | 11.0 % |
 
 - **Two old counts get worse, 1328 and 1495, and HYDE is closer there now.** Both lie more than 200 years before the new ones. In Hungary the Turkish wars lie in between: the south was full in 1495 and nearly empty in 1720. The map itself holds the counts of 1328 and 1495, so its numbers near these years do not suffer.
-- **The three corrections make both tests of France a little worse,** 1328 and 1700. So the tests do not speak for them, only the books do.
+- **The three corrections together make both tests of France a little worse,** 1328 only because of Soissons. So the tests do not speak for them, only the books do.
 - All 72 hidden counts together: 9.1 % before and now, on the same counts. The mean was 9.3 % with 70 counts. It is lower only because Hungary in 1787, an easy one, came in. Before, the map was closer than HYDE in 67 of the 72, now in 65. No other country changed ([all tests](how_it_was_made/france_hungary_tests.csv)).
 - **What the tests cannot show:** the 122 pieces are not 122 separate counts. Only 29 provinces were counted, and by whole province the map is 8.7 % wrong. In Hungary the counties of 1720, 1787 and 1805 are cut with the same list of towns, so a wrong cut would not show.
 - **How wrong was the map before, near these years?** In 1720 it had 14.5 % of the people of Hungary in the wrong county, although it knew the three numbers of the south, and its ranges held only 8 of the 19 numbers. In 1787 it was 3.1 %.
@@ -192,7 +206,7 @@ The map before had 696,000 people in Aisne in 1700. Finer pieces alone bring tha
 - **What looks odd:** from 1700 to 1800 Hungary doubles, but Vas grows by 6 % and Győr-Moson-Sopron by 11 %. The tax list of 1720 probably missed fewer people in the west, so these two may be too high in 1700 (HYDE has 50,500 and 76,100). In France some regions have more people in 1700 than were counted there in 1801: Dordogne 518,000 (409,475 in 1801), Gironde 521,000 (502,723), Charente 340,000 (299,029) and Paris 815,000 (631,585 in the whole department of the Seine). Vauban has 720,000 for the city alone, HYDE 470,000. On the other side the regions of Alsace, Haute-Saône, Lot, Cher, Ain and the suburbs of Paris double or triple from 1700 to 1800. A few towns are printed with surprisingly many people (Pamiers 14,636, Amboise about 14,000); we took them as printed.
 - **Not used:** the counties of Hungary around 1553 and 1598 (Acsády 1889 and 1906), because the part under Turkish rule is missing, and the numbers of people in the dictionary of 1726, because they were not counted the same way everywhere.
 
-Made with the code of commit `ba3fd200d9e82e712c5c892b1c3ef6de27c7aa7c`. Private data set: `0c5faedd1efa2ee372fcfbca25b1c683f777f66c` (the map cells that place the counties of Hungary; the scripts for France read only files of this repository), and `c61ff3cd9e75ec4d83f9c3f5cae1d2aef222469e` after we saved the books and the reading of the dictionary there.
+Made with the code of commit `d05b349d553f1945799b4fc91127a72329918a96`. Private data set: `0c5faedd1efa2ee372fcfbca25b1c683f777f66c` (the map cells that place the counties of Hungary; the scripts for France read only files of this repository), and `c61ff3cd9e75ec4d83f9c3f5cae1d2aef222469e` after we saved the books and the reading of the dictionary there.
 
 ## China, repaired on 28 December 2026
 
