@@ -29,8 +29,8 @@ SOURCES = {
 }
 PER_HEARTH = 4   # what Vauban himself takes for Tours, Riom, Caen and Rouen (Levasseur, notes 12, 14, 17 and 18)
 # Vauban's number is changed where it is more than a quarter above the hearths of Doisy x 4, and where the report he used has a much lower number (Soissons, Walloon Flanders). Limoges is as far above, but its report has 130,000 hearths.
-# Flanders: this number is only roughly right. The reports count the land that France held before 1713, with Ypres and Furnes in Flemish Flanders, and Mons and Ath in the 201,012 people of Hainaut (Boulainvilliers 1752, volume 4, pages 512 to 527 and 660 to 662). We take the first as it is, and for Hainaut Vauban's 85,449, which Des Cilleuls holds to be exact without the conquered lands (note 25). The 91,500 hearths of Doisy, all inside the borders after 1713, times 4 to 4.5 give 366,000 to 412,000.
-# Burgundy: no number holds. Vauban's 1,266,359 seems to be worked out from the salt that was used, at a rate that Des Cilleuls calls much exaggerated (note 29). Later numbers are lower, 1,043,375 in Expilly and 1,105,408 in the census of 1786, the best of that time (Levasseur, pages 219 and 220). Hearths x 4 (600,812) are too low: Levasseur says that such a list does not fit Burgundy (page 213, note 2), and the report has 90,000 people for the Mâconnais, 6.8 to a hearth of Doisy (Boulainvilliers, volume 4, page 192). So the province is left out, and the map fills it from its neighbours and from the years around.
+# Flanders: this number is only roughly right. The reports count the land that France held before 1713, with Ypres and Furnes in Flemish Flanders, and Mons and Ath in the 201,012 people of Hainaut (Boulainvilliers 1752, volume 4, pages 511 to 527 and 660 to 662). We take the first as it is, and for Hainaut Vauban's 85,449, which seems exact to Des Cilleuls (note 25). So 55,000 to 70,000 of these people lived in Belgium of today. The 91,500 hearths of Doisy, nearly all in France of today, times 4 to 4.5 give 366,000 to 412,000, but Levasseur finds such a list too low for Hainaut (page 213, note 2).
+# Burgundy: no number holds. Vauban's 1,266,359 seems to be worked out from the salt that was used, at a rate that Des Cilleuls calls much exaggerated (note 29). Later numbers are lower, 1,043,375 in Expilly and 1,105,408 in the census of 1786, the best of that time (Levasseur, pages 219 and 220). Hearths x 4 (600,812) are too low: Levasseur says that such a list also fits Burgundy badly, though to a lesser degree (page 213, note 2), and the report has 90,000 people for the Mâconnais, 6.8 to a hearth of Doisy (Boulainvilliers, volume 4, page 192). So the province is left out, and the map fills it from its neighbours and from the years around.
 # To choose otherwise, change these two lines (a single name needs a comma: ("Soissons",)): a name in CORRECT gets the number of CORRECTED, a name in LEFT_OUT none, any other Vauban's. Then run this script, rebuild --save and france_hungary_tests.py, and correct the numbers in the texts.
 CORRECT = ("Soissons", "Flanders and Hainaut")
 LEFT_OUT = ("Burgundy with Bresse",)
@@ -140,10 +140,14 @@ def show() -> None:
     hearths, book = h.groupby("province_1700").hearths.sum(), p.groupby("province_1700").people.sum()
     e = pd.read_csv(MAP / "estimates.csv").query("country == 'France'").pivot(index="region", columns="year", values="people")
     # how much of a region belongs to a province depends on the number itself, so once with our numbers and once with Vauban's
-    back, vauban = ((x.part * x.region.map(e[1800])).groupby(x.province).sum() * e[1700].sum() / e[1800].sum() for x in (d, pieces((), ())))
+    # The map has more people in 1700 than the count (France as a whole comes from another source), so its people are brought to the scale of the count
+    counted = ~d.province.isin(LEFT_OUT)
+    scale = d.people[counted].sum() / (d.part * d.region.map(e[1700]))[counted].sum()
+    back, vauban = ((x.part * x.region.map(e[1800])).groupby(x.province).sum() * e[1700].sum() / e[1800].sum() * scale for x in (d, pieces((), ())))
+    now = (d.part * d.region.map(e[1700])).groupby(d.province).sum() * scale
     n = lambda s, u: f"{s[u]:,.0f}" if u in s.index else "none"
     for u, g in d.groupby("province", sort=False):
-        print(f"{u} {'left out, for the borders only' if u in LEFT_OUT else ''} {g.people.sum():,.0f} (hearths x 4: {n(4 * hearths, u)}; dictionary of 1726, with the missing parishes like the others: {n(book, u)}; people of 1800 on the map if all of France had grown alike: {n(back, u)}, with Vauban's numbers {n(vauban, u)}):", ", ".join(f"{r.region} {r.people:,.0f} ({r.part:.2f})" for r in g.itertuples()))
+        print(f"{u}{', left out, the map gives it ' + n(now, u) + ', for the borders we take' if u in LEFT_OUT else ''} {g.people.sum():,.0f} (hearths x 4: {n(4 * hearths, u)}; dictionary of 1726, with the missing parishes like the others: {n(book, u)}; people of 1800 on the map if all of France had grown alike: {n(back, u)}, with Vauban's numbers {n(vauban, u)}):", ", ".join(f"{r.region} {r.people:,.0f} ({r.part:.2f})" for r in g.itertuples()))
 
 
 if __name__ == "__main__":
