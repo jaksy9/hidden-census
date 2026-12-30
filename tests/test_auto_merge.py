@@ -148,6 +148,8 @@ def test_main_has_changed_since():
         assert missing(**good | {"on_main": [text]}) == []
         assert "main has changed since, such as 'tools/check_repo.py'" in missing(**good | {"on_main": [text, code]})[0]
         assert "main has changed since" in missing(**good | {"on_main": [text] * 300})[0]       # there can be more than GitHub lists
+    old = verdict("MERGE normal", 1), verdict("MERGE low", 2, second=True)
+    assert "main has changed since" in missing(**GOOD | {"comments": old, "on_main": [code]})[0]
     for low in ([VERDICT], [VERDICT, verdict("MERGE low", 1, second=True)]):                    # low risk: texts only
         assert missing(**GOOD | {"comments": low, "on_main": [text, code] * 150}) == []
 
@@ -274,6 +276,12 @@ def test_goes_on_after_a_refused_merge(monkeypatch, capsys):
     three = {"pulls": [{"number": 6}, {"number": 7}, {"number": 8}]}
     assert run(monkeypatch, refused={"pulls": []}, **three) == (False, [MERGE_CALL, ("pulls/8/merge", *MERGE_CALL[1:])])
     assert "#8 merged at" in capsys.readouterr().out
+
+
+def test_goes_on_if_github_does_not_answer_after_a_refused_merge(monkeypatch, capsys):
+    three = {"pulls": [{"number": 6}, {"number": 7}, {"number": 8}]}
+    assert run(monkeypatch, refused={"pulls/7/files": None}, **three) == (False, [MERGE_CALL, ("pulls/8/merge", *MERGE_CALL[1:])])
+    assert re.search(r"#7 stays open: GitHub did not answer.+\n#8 merged", capsys.readouterr().out)
 
 
 @pytest.mark.parametrize("value", [None, "", "false"])

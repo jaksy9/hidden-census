@@ -15,7 +15,7 @@ import time
 REPO, OWNER = "jaksy9/hidden-census", "jaksy9"
 VERDICT = re.compile(r"(?P<word>MERGE|HOLD|YOUR DECISION) \((?P<risk>low|normal|high) risk\)(?P<second>, second review)?, "
                      r"round [1-3], commit (?P<commit>[0-9a-f]{7,40})")
-STOP = re.compile(r"\W*(HOLD|YOUR DECISION)\b.*")      # a reviewer who says no counts in any form
+STOP = re.compile(r"\W*(HOLD|YOUR DECISION)\b.*")      # a no counts without the exact form, if the line begins with it
 RISKS = ["low", "normal", "high", "jaksy9"]      # jaksy9: nobody else merges it, whatever the reviews say
 MERGE_RULES = {"review.md", "tools/auto_merge.py", "tests/test_auto_merge.py"}
 HIGH = {"docs/release.md", "data_licences.md", "license", "hidden_census/openmap.py", ".mcp.json"}
@@ -126,35 +126,39 @@ def look(n: int) -> tuple[str, list[str]]:
                          api(f"compare/{head}...main")["files"])
 
 
+def merge(n: int, on_github: bool) -> bool:
+    """Merges one pull request if all conditions are met. False if GitHub refused it although they still are."""
+    head, why = look(n)
+    if why:
+        print(f"#{n} stays open: {'; '.join(why)}")
+    elif not on_github:
+        print(f"#{n} would be merged at {head}")
+    else:
+        try:
+            # Not "squash": GitHub would name jaksy9, who opened the pull request, as the author of that commit.
+            api(f"pulls/{n}/merge", "-X", "PUT", "-f", "merge_method=merge", "-f", f"sha={head}")
+            print(f"#{n} merged at {head}")
+        except subprocess.CalledProcessError:
+            # "Ready for review" starts the check again. In the first seconds GitHub already refuses the merge, but the
+            # old check still looks green. That is no fault: the end of the check starts the next run.
+            time.sleep(10)
+            why = look(n)[1]
+            if not why:
+                print(f"#{n} meets all conditions, but GitHub refused the merge. The reason stands above.")
+                return False
+            print(f"#{n} stays open, GitHub refused the merge: {'; '.join(why)}")
+    return True
+
+
 def main() -> bool:
-    """Looks at every open pull request. False if GitHub gave no answer, or refused a merge although all conditions are met."""
+    """Looks at every open pull request. False if something went wrong with one of them."""
     on_github, fine = os.environ.get("GITHUB_ACTIONS") == "true", True
     for n in [p["number"] for p in pages("pulls?state=open")]:
         try:
-            head, why = look(n)
+            fine = merge(n, on_github) and fine
         except subprocess.CalledProcessError:
             print(f"#{n} stays open: GitHub did not answer. The reason stands above.")
             fine = False
-            continue
-        if why:
-            print(f"#{n} stays open: {'; '.join(why)}")
-        elif not on_github:
-            print(f"#{n} would be merged at {head}")
-        else:
-            try:
-                # Not "squash": GitHub would name jaksy9, who opened the pull request, as the author of that commit.
-                api(f"pulls/{n}/merge", "-X", "PUT", "-f", "merge_method=merge", "-f", f"sha={head}")
-                print(f"#{n} merged at {head}")
-            except subprocess.CalledProcessError:
-                # "Ready for review" starts the check again. In the first seconds GitHub already refuses the merge, but the
-                # old check still looks green. That is no fault: the end of the check starts the next run.
-                time.sleep(10)
-                why = look(n)[1]
-                if why:
-                    print(f"#{n} stays open, GitHub refused the merge: {'; '.join(why)}")
-                else:
-                    print(f"#{n} meets all conditions, but GitHub refused the merge. The reason stands above.")
-                    fine = False
     return fine
 
 

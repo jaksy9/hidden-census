@@ -46,7 +46,7 @@ The first line of the review has exactly this form, with the verdict, the risk, 
 
 Then at most ten lines: what changes for users of the map, what was checked and how, what could not be checked, what is still open.
 
-**If jaksy9 has already made the choice** in the project, the description of the pull request links that message or card. It is then high risk, and the second review opens the link and compares. If it fits, the verdict is `MERGE`. The word of the thread alone is not enough. The first review cannot open the link: if nothing else is open, its verdict is `MERGE (high risk)`, and it says that the second one has to open the link.
+**If jaksy9 has already made the choice** in the project, the description of the pull request links that message or card. It is then high risk, and the second review opens the link and compares. If it fits, the verdict is `MERGE`. The word of the thread alone is not enough. The first review cannot open the link: if nothing else is open, its verdict is `MERGE (high risk)`, and it says that the second one has to open the link. A review that ended with `YOUR DECISION` has to look again after the choice, also the first one.
 
 ## How a choice is put to jaksy9
 In the project, in simple English, and not limited to ten lines:
@@ -65,7 +65,7 @@ GitHub merges a pull request without jaksy9 if **all** of this is true (`tools/a
 - **normal risk:** one `MERGE`. Since the branch took in `main`, nothing but such texts has changed there
 - **high risk:** the same, but `MERGE (high risk)` from both reviews, the second one for the newest commit
 - the verdict does not say less than the files demand. Files other than such texts are at least normal risk. Deleted or moved files, everything in `open_map/` except texts and scripts, `hidden_census/openmap.py`, the licences, `docs/release.md` and `.mcp.json` are high risk
-- it does not change the rules for merging and reviewing: `.github/`, `REVIEW.md`, `tools/auto_merge.py` and its test, and `CLAUDE.md` and `.claude/` in any folder. **Only jaksy9 merges these**
+- it does not change the rules for merging and reviewing: `.github/`, `REVIEW.md`, `tools/auto_merge.py` and its test, and `CLAUDE.md`, `CLAUDE.local.md` and `.claude/` in any folder. **Only jaksy9 merges these**
 - jaksy9 wrote no comment in person. GitHub marks what Claude writes, so the program can tell
 
 If something is missing, nothing happens, and the run of `auto-merge` names the reason. The merge commit bears the name github-actions[bot], the commits in it that of Claude.
