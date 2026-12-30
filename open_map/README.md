@@ -35,6 +35,10 @@ In Python: `from hidden_census import openmap; openmap.people("Florence", 1600)`
 
 **A number is for a whole region, town and country together.** Do not add up ranges: `area` works out the range of a sum. On hidden counts of 2 to 8 neighbouring old units it held the true number in 80 % of the cases.
 
+## Use it in place of HYDE
+
+For programs that read HYDE's people per cell, there are [files with the same names, grid and units](../research/hyde_format/README.md): ours in Europe, HYDE's own numbers everywhere else, and one folder each for the low and the high end.
+
 ## Check it
 
 ```

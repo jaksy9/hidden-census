@@ -1,6 +1,8 @@
 # Plan: the open map in HYDE's own files
 
-Plan of 29 December 2026 for task 3 of the [roadmap](../ROADMAP.md). Only a [trial](../research/hyde_format/trial.py) exists.
+**Built on 29 December 2026:** [what came out](../research/hyde_format/README.md). The numbers below are those of the trial.
+
+Plan of 29 December 2026 for task 3 of the [roadmap](../ROADMAP.md), written after a [trial](../research/hyde_format/trial.py).
 
 **Goal.** Whoever reads HYDE's people per cell today changes the folder and nothing else, and has our people in Europe, with a low and a high end.
 

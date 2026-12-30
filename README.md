@@ -19,6 +19,8 @@ On 70 hidden counts of 24 countries it puts 9.3 % of the people into the wrong r
 
 You can ask for any year. Between two centuries the numbers follow steady growth and a short list of great disasters, such as the Black Death ([how we tested this](research/simulation/README.md)).
 
+**Do you work with HYDE's grid?** The open map also comes [in HYDE's own file format](research/hyde_format/README.md), with our numbers in Europe and HYDE's everywhere else.
+
 ### Let your AI ask it
 Connect the map to Claude or another AI, and ask in your own words. It answers with the range, the old counts and their sources:
 
