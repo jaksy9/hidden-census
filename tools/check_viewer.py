@@ -17,7 +17,7 @@ sys.path.insert(0, str(ROOT))
 from hidden_census import openmap as om  # noqa: E402
 
 SHOW = "async ([lon, lat, k]) => { await new Promise(f => requestAnimationFrame(() => requestAnimationFrame(f))); M.lon = lon; M.lat = lat; M.k = k; M.area = null; paint(); const b = canvas.getBoundingClientRect(), [x, y] = pixel(lon, lat); return [b.left + x, b.top + y]; }"
-SLIDE = "y => { const s = document.getElementById('slider'); s.value = (y - 1000) / 10; s.dispatchEvent(new Event('input')); }"
+SLIDE = "y => { const s = document.getElementById('slider'); s.value = Y.indexOf(y); s.dispatchEvent(new Event('input')); }"
 
 
 def spot(rid: str) -> tuple[float, float]:
@@ -45,15 +45,15 @@ def wrong(page, rid: str, year: int, command_line: bool = False) -> list[str]:
         out.append(f"{rid} {year}: {e!r}, not {p['evidence']!r}")
     if p.get("closest_count") and not t("#closest").startswith(f"Closest count: {p['closest_count']}"):
         out.append(f"{rid} {year}: {t('#closest')!r}, not {p['closest_count']}")
+    src = page.locator("#sources li").evaluate_all("r => r.map(x => [x.textContent, x.querySelector('a')?.getAttribute('href') ?? null])")
+    source = lambda x: [f"{x.source} ({x.licence})", x.link if isinstance(x.link, str) else None]
+    if sorted(map(str, src)) != sorted({str(source(x)) for x in c.itertuples()}):
+        out.append(f"{rid}: the sources are {src}")
+    part = lambda x: "" if x.part != x.part or round(100 * x.part) == 100 else f" ({round(100 * x.part)} % of the region lies in it)"
     for box, d in (("#counts", c[c.unit != "rest"]), ("#rest", c[c.unit == "rest"])):
         rows = page.locator(f"{box} tbody tr").evaluate_all("r => r.map(x => [...x.cells].map(c => c.textContent))")
-        real = [(str(x.year), "rest of the country" if x.unit == "rest" else x.unit, f"{x.number:,.0f}", f"{x.counted} [{x.kind}]") for x in d.itertuples()]
-        if len(rows) != len(real) or any(a[0] != b[0] or not a[1].startswith(b[1]) or a[2] != b[2] or not a[3].startswith(b[3]) for a, b in zip(rows, real)):
-            out.append(f"{rid}: the old counts are {rows}, not {real}")
-    src = page.locator("#sources li").evaluate_all("r => r.map(x => [x.textContent, x.querySelector('a')?.getAttribute('href') ?? null])")
-    real = [(f"{a} ({li})", b if isinstance(b, str) else None) for a, b, li in c[["source", "link", "licence"]].drop_duplicates().values]
-    if sorted(map(str, map(tuple, src))) != sorted(map(str, real)):
-        out.append(f"{rid}: the sources are {src}, not {real}")
+        real = [[str(x.year), ("rest of the country" if x.unit == "rest" else x.unit) + part(x), f"{x.number:,.0f}", f"{x.counted} [{x.kind}] ({src.index(source(x)) + 1 if source(x) in src else 'missing'})"] for x in d.itertuples()]
+        out += [f"{rid}: an old count is {a}, not {b}" for a, b in zip(rows, real) if a != b] + ([f"{rid}: {len(rows)} old counts, not {len(real)}"] if len(rows) != len(real) else [])
     if command_line:   # the same words as in the terminal
         a = ask("people", rid, year)
         out += [f"{rid} {year}: the command line does not say {x!r}" for x in (f"about {n(p['people'])} people, range {n(p['low'])} to {n(p['high'])}. HYDE: {n(p['hyde_people'])}.",) if x not in a]
@@ -75,7 +75,7 @@ def main(file: Path, many: int) -> int:
         ids = random.sample(sorted(om.table("cells").region_id.unique()), many)
         for i, rid in enumerate(ids):
             lon, lat = spot(rid)
-            year = random.choice(range(1000, 1801, 100 if i % 3 == 0 else 10))
+            year = random.choice(range(om.CENTURIES[0], om.CENTURIES[-1] + 1, 100 if i % 3 == 0 else 10))
             page.evaluate(SLIDE, year)
             page.mouse.click(*page.evaluate(SHOW, [lon, lat, 90]))
             bad += wrong(page, rid, year, command_line=i < 5)

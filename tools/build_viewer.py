@@ -26,7 +26,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from hidden_census import __version__, openmap as om  # noqa: E402
 
-YEARS = list(range(1000, 1801, 10))
+FROM, TO = om.CENTURIES[0], om.CENTURIES[-1]   # as far as the map goes
+YEARS = list(range(FROM, TO + 1, 10))
 EVIDENCE = ["count within 60 years", "between counts", "before the first count", "no old count"]
 LAND = ROOT / "tools" / "viewer_land.csv.gz"
 ROWS, COLS = (192, 864), (1656, 3984)   # the part of the world grid of 5 minutes that is shown: 74 to 18 degrees north, 42 west to 152 east
@@ -46,7 +47,7 @@ def numbers(job: tuple[str, list[int]]) -> dict[str, dict]:
     name, years = job
     e = om.table("estimates")
     e = {y: d.set_index("region_id") for y, d in e[e.country == name].groupby("year")}
-    ids, c = list(e[1000].index), om._country(name)
+    ids, c = list(e[FROM].index), om._country(name)
     for f in ("_coverage", "_bend", "log_shares"):   # the same answers are needed again and again
         setattr(c, f, lru_cache(None)(getattr(c, f)))
     out = {i: dict(people=[], low=[], high=[], hyde=[], evidence=[]) for i in ids}
@@ -178,7 +179,7 @@ def compare(d: dict, n: int = 400, seed: int | None = None) -> int:
         if ours != theirs:
             raise SystemExit(f"{r['id']} in {d['years'][k]}: the viewer has {ours}, people() says {theirs}")
         for text in [p["notes"][0]] + [t for t in p["notes"] if t.startswith("Between ")]:
-            if text != r["whole"] and text != d["between"][r["between"][min((d["years"][k] - 1000) // 100, 7)]]:
+            if text != r["whole"] and text != d["between"][r["between"][min((d["years"][k] - FROM) // 100, len(r["between"]) - 1)]]:
                 raise SystemExit(f"{r['id']} in {d['years'][k]}: people() says {text!r}, the viewer does not")
     return n
 
@@ -207,7 +208,7 @@ def write_land(general_files: Path) -> None:
 
 def page(d: dict) -> str:
     text = json.dumps(d, ensure_ascii=False, separators=(",", ":"), allow_nan=False).replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
-    return PAGE.replace("@DATA@", text)
+    return PAGE.replace("@YEARS@", f"{FROM} to {TO}").replace("@DATA@", text)
 
 
 PAGE = r"""<!DOCTYPE html>
@@ -215,7 +216,7 @@ PAGE = r"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>hidden-census: how many people lived where, 1000 to 1800</title>
+<title>hidden-census: how many people lived where, @YEARS@</title>
 <style>
 :root { color-scheme: light; --surface: #ffffff; --plane: #f9f9f9; --ink: #191919; --ink2: #5c5c5c; --line: #e2e2e2; --accent: #2370cd; }
 * { box-sizing: border-box; }
@@ -285,7 +286,7 @@ code { font-size: 12px; background: #f1f1f1; padding: 1px 4px; border-radius: 4p
 <body>
 <noscript>This page needs JavaScript. It loads nothing from the internet.</noscript>
 <header>
-  <h1>How many people lived where?<small>Europe and East Asia, 1000 to 1800</small></h1>
+  <h1>How many people lived where?<small>Europe and East Asia, @YEARS@</small></h1>
   <div class="group" role="group" aria-label="What the colours show" id="views">
     <button data-view="ours" aria-pressed="true">Our map</button><button data-view="hyde">HYDE</button><button data-view="difference">Difference</button><button data-view="sure">Rough guesses</button>
   </div>
@@ -312,7 +313,7 @@ code { font-size: 12px; background: #f1f1f1; padding: 1px 4px; border-radius: 4p
 <script id="data" type="application/json">@DATA@</script>
 <script>
 "use strict";
-const D = JSON.parse(document.getElementById("data").textContent), R = D.regions, Y = D.years;
+const D = JSON.parse(document.getElementById("data").textContent), R = D.regions, Y = D.years, FROM = Y[0], TO = Y[Y.length - 1];
 const $ = id => document.getElementById(id), num = n => n.toLocaleString("en-US");
 const REPO = "https://github.com/jaksy9/hidden-census", FIRST = 3;
 
@@ -480,7 +481,7 @@ function legend() {
   $("legend").replaceChildren(el("b", {}, title + ". "), note ? el("span", {}, note) : "", el("ul", {}, scale.colours.map((c, i) => swatch(c, scale.names[i])),
     swatch(`repeating-linear-gradient(135deg,#a9a9a9 0 1px,${NONE} 1px 5px)`, "China: left empty"), swatch(NONE, "not on the map")));
 }
-const CENTURY = "One of the nine centuries that the map works out from the old counts.", BETWEEN = "Between two centuries: steady growth, and in Europe a list of great disasters whose size we took from books. The map did not find them out.";
+const CENTURY = `One of the ${Y.filter(y => y % 100 === 0).length} years that the map works out from the old counts.`, BETWEEN = "Between two centuries: steady growth, and in Europe a list of great disasters whose size we took from books. The map did not find them out.";
 function steady() {   // the texts below the map keep one height, so that the map does not jump from year to year or from view to view
   const view = S.view, tall = (e, states) => { e.style.minHeight = ""; e.style.minHeight = Math.max(...states.map(f => { f(); return e.getBoundingClientRect().height; })) + "px"; };
   tall($("legend"), ["ours", "hyde", "difference", "sure"].map(v => () => { S.view = v; legend(); }));
@@ -539,16 +540,16 @@ function choose(i, china, town = null) { S.town = town; S.region = i; S.china = 
 // ---------------------------------------------------------------- the panel
 function chart(r) {
   const w = 364, h = 150, L = 44, B = 22, T = 8, top = Math.max(...r.high, ...r.hyde, 1), unit = 10 ** Math.floor(Math.log10(top)), tick = [1, 2, 5, 10].map(k => k * unit / 5).find(k => top / k <= 4.2) || unit * 2;
-  const x = y => L + (y - 1000) / 800 * (w - L - 16), v = n => T + (1 - n / top) * (h - T - B), line = a => "M" + a.map((n, i) => `${x(Y[i]).toFixed(1)},${v(n).toFixed(1)}`).join("L");
+  const x = y => L + (y - FROM) / (TO - FROM) * (w - L - 16), v = n => T + (1 - n / top) * (h - T - B), line = a => "M" + a.map((n, i) => `${x(Y[i]).toFixed(1)},${v(n).toFixed(1)}`).join("L");
   const short = n => n >= 1e6 ? n / 1e6 + " m" : n >= 1e3 ? n / 1e3 + " k" : String(n);
-  const svg = el("svg", {id: "chart", viewBox: `0 0 ${w} ${h}`, role: "img", "aria-label": `People in ${r.name} from 1000 to 1800, with range, and HYDE`});
+  const svg = el("svg", {id: "chart", viewBox: `0 0 ${w} ${h}`, role: "img", "aria-label": `People in ${r.name} from ${FROM} to ${TO}, with range, and HYDE`});
   for (let n = 0; n <= top; n += tick) svg.append(el("line", {x1: L, x2: w - 16, y1: v(n), y2: v(n), stroke: n ? "#e7e7e7" : "#c2c2c2"}), el("text", {x: L - 5, y: v(n) + 4, "text-anchor": "end"}, short(n)));
-  for (let y = 1000; y <= 1800; y += 200) svg.append(el("text", {x: x(y), y: h - 5, "text-anchor": "middle"}, String(y)));
+  for (let y = Math.ceil(FROM / 200) * 200; y <= TO; y += 200) svg.append(el("text", {x: x(y), y: h - 5, "text-anchor": "middle"}, String(y)));
   svg.append(el("path", {d: line(r.high) + "L" + line([...r.low]).slice(1).split("L").reverse().join("L") + "Z", fill: "#cce3fd"}));
   svg.append(el("path", {d: line(r.hyde), fill: "none", stroke: "#e76624", "stroke-width": 2}), el("path", {d: line(r.people), fill: "none", stroke: "#2370cd", "stroke-width": 2}));
-  for (const y of new Set(r.counts.filter(c => c[1] !== "rest" && c[0] >= 1000 && c[0] <= 1800).map(c => c[0]))) svg.append(el("line", {x1: x(y), x2: x(y), y1: h - B, y2: h - B - 7, stroke: INK, "stroke-width": 2}));
+  for (const y of new Set(r.counts.filter(c => c[1] !== "rest" && c[0] >= FROM && c[0] <= TO).map(c => c[0]))) svg.append(el("line", {x1: x(y), x2: x(y), y1: h - B, y2: h - B - 7, stroke: INK, "stroke-width": 2}));
   svg.append(el("line", {x1: x(Y[S.year]), x2: x(Y[S.year]), y1: T, y2: h - B, stroke: INK, "stroke-width": 1}), el("circle", {cx: x(Y[S.year]), cy: v(r.people[S.year]), r: 4, fill: "#2370cd", stroke: "#fff", "stroke-width": 2}));
-  const near = e => { const b = svg.getBoundingClientRect(), y = 1000 + ((e.clientX - b.left) / b.width * w - L) / (w - L - 16) * 800; return Y.reduce((k, z, i) => Math.abs(z - y) < Math.abs(Y[k] - y) ? i : k, 0); };
+  const near = e => { const b = svg.getBoundingClientRect(), y = FROM + ((e.clientX - b.left) / b.width * w - L) / (w - L - 16) * (TO - FROM); return Y.reduce((k, z, i) => Math.abs(z - y) < Math.abs(Y[k] - y) ? i : k, 0); };
   svg.addEventListener("pointermove", e => {
     const i = near(e), t = $("tip");
     t.replaceChildren(el("b", {}, String(Y[i])), `about ${num(r.people[i])} (${num(r.low[i])} to ${num(r.high[i])}). HYDE: ${num(r.hyde[i])}`);
@@ -599,8 +600,8 @@ function panel() {
     el("div", {}, el("span", {className: "tag", id: "evidence", style: "border-color:" + SURE.colours[k]}, SURE.names[k])),
     el("div", {id: "closest"}, near ? `Closest count: ${near}` + (near === year ? "" : `, ${Math.abs(near - year)} years away`) + (many > 1 ? `. It covers ${many} regions together. How its people divide among them rests on other counts, HYDE and the land.` : "") : "There is no old count of this region."),
     ...(k > 1 ? [el("p", {}, "Treat this number as a rough guess: a pattern from another time is carried to this year.")] : []),
-    ...(year % 100 ? [el("p", {className: "small soft"}, D.between[r.between[Math.min(7, Math.floor((year - 1000) / 100))]])] : []),
-    el("h3", {}, "People from 1000 to 1800"), ...chart(r),
+    ...(year % 100 ? [el("p", {className: "small soft"}, D.between[r.between[Math.min(r.between.length - 1, Math.floor((year - FROM) / 100))]])] : []),
+    el("h3", {}, `People from ${FROM} to ${TO}`), ...chart(r),
     el("h3", {}, "Old counts"), ...counts(r),
     ...(hit.length ? [el("h3", {}, "Great disasters here"), el("p", {className: "small soft"}, "We put these in from books, as rough numbers for a whole area. They are not a finding of the map."),
       el("ul", {className: "small", id: "disasters", style: "padding-left:18px;margin:4px 0"}, hit.map(([n, a, b, s, url, lost]) => el("li", {}, `${n}, ${a}${b > a ? " to " + b : ""}: ${lost} % lost on the map. `, el("span", {className: "soft"}, link(s, url)))))] : []),

@@ -71,6 +71,17 @@ def test_every_number_count_and_source_of_the_centuries_is_in_the_file(d):
         assert [(k[0], k[1], k[3], k[4], k[5], d["sources"][k[6]][0], d["sources"][k[6]][2]) for k in r["counts"]] == [(x.year, x.unit, f"{x.number:,.0f}", x.counted, x.kind, x.source, x.licence) for x in c.itertuples()]
 
 
+def test_the_disasters_and_notes_are_those_of_people(d):
+    for r in d["regions"][::60]:
+        ours = {(d["disasters"][i][0], d["disasters"][i][1]): p for i, p in r["disasters"]}
+        theirs = {}
+        for k, y in enumerate(range(om.CENTURIES[0] + 50, om.CENTURIES[-1], 100)):
+            p = om.people(r["id"], y)
+            theirs |= {(x["disaster"], int(x["years"][:4])): x["percent_lost_on_the_map"] for x in p["disasters"]}
+            assert d["between"][r["between"][k]] in p["notes"] and r["whole"] in p["notes"], (r["id"], y)
+        assert ours == theirs, r["id"]
+
+
 def test_china_is_left_empty_and_nothing_about_its_regions_is_in_the_file(d, html):
     assert not [r["id"] for r in d["regions"] if r["id"].startswith("CHN") or r["country"] == "China"]
     assert "CHN:" not in html and d["empty"]["china"] == (om.table("regions").country == "China").sum()
