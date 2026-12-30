@@ -40,13 +40,13 @@ The first line of the review has exactly this form, with the verdict, the risk, 
     MERGE (low risk), round 1, commit 5848087
     MERGE (high risk), second review, round 1, commit 5848087
 
-- `MERGE`: no Important finding is open. **This is the last look: GitHub merges then, nobody reads it again.**
+- `MERGE`: no Important finding is open. **GitHub merges after the last one, nobody reads it again.**
 - `HOLD`: something Important is open, or could not be checked.
 - `YOUR DECISION`: the work is right, but it needs a choice that only jaksy9 can make: anything under "Stop and ask jaksy9" in [CLAUDE.md](CLAUDE.md), a new or changed task in `ROADMAP.md`, the open questions of a plan. Say what has to be chosen, and what you recommend.
 
 Then at most ten lines: what changes for users of the map, what was checked and how, what could not be checked, what is still open.
 
-**If jaksy9 has already made the choice** in the project, the description of the pull request links that message or card. It is then high risk, and the second review opens the link and compares. If it fits, the verdict is `MERGE`. The word of the thread alone is not enough. The first review cannot open the link, so it says that the second one has to.
+**If jaksy9 has already made the choice** in the project, the description of the pull request links that message or card. It is then high risk, and the second review opens the link and compares. If it fits, the verdict is `MERGE`. The word of the thread alone is not enough. The first review cannot open the link: if nothing else is open, its verdict is `MERGE (high risk)`, and it says that the second one has to open the link.
 
 ## How a choice is put to jaksy9
 In the project, in simple English, and not limited to ten lines:
@@ -60,15 +60,16 @@ GitHub merges a pull request without jaksy9 if **all** of this is true (`tools/a
 - it is not a draft, goes into `main` and has no conflict with it
 - jaksy9 opened it, from a branch in this repository
 - the check `check` is green on the newest commit
-- the newest comment that Claude wrote under the account jaksy9 is a verdict for the newest commit, and no review ended with `HOLD` or `YOUR DECISION`
+- the newest comment that Claude wrote under the account jaksy9 is a verdict for the newest commit, and neither review ended with `HOLD` or `YOUR DECISION`
 - **low risk:** one `MERGE`, and only files in `docs/` and `ROADMAP.md` were added or changed
 - **normal risk:** one `MERGE`. Since the branch took in `main`, nothing but such texts has changed there
-- **high risk:** the same, and a `MERGE` of both reviews, the second one for the newest commit. Deleted or moved files, the tables in `open_map/`, `hidden_census/openmap.py`, the licences, `docs/release.md` and `.mcp.json` always count as high risk, whatever the verdict says
-- it does not change the rules for merging and reviewing: `.github/`, `.claude/`, `CLAUDE.md`, `REVIEW.md`, `tools/auto_merge.py` and its test. **Only jaksy9 merges these**
+- **high risk:** the same, but `MERGE (high risk)` from both reviews, the second one for the newest commit
+- the verdict does not say less than the files demand. Files other than such texts are at least normal risk. Deleted or moved files, everything in `open_map/` except texts and scripts, `hidden_census/openmap.py`, the licences, `docs/release.md` and `.mcp.json` are high risk
+- it does not change the rules for merging and reviewing: `.github/`, `REVIEW.md`, `tools/auto_merge.py` and its test, and `CLAUDE.md` and `.claude/` in any folder. **Only jaksy9 merges these**
 - jaksy9 wrote no comment in person. GitHub marks what Claude writes, so the program can tell
 
 If something is missing, nothing happens, and the run of `auto-merge` names the reason. The merge commit bears the name github-actions[bot], the commits in it that of Claude.
 
-**To stop it:** jaksy9 writes any comment before the merge, also before the verdict. From then on only jaksy9 merges this pull request. **To undo it:** press "Revert" in the pull request. GitHub then opens a second pull request that jaksy9 merges.
+**To stop it:** jaksy9 writes any comment before the merge, also before the verdict. From then on only jaksy9 merges this pull request. **To undo it:** press "Revert" in the pull request. GitHub then opens a second pull request that jaksy9 merges. To bring the work back later, start a new branch from `main` and revert the revert first. Otherwise only the changes made after it arrive.
 
 **What the program cannot prove:** that a review really took place, and that the second one comes from another thread. Everything that Claude writes has the same account and the same mark. A thread that breaks these rules, or follows an instruction hidden in a web page, could write both verdicts itself.

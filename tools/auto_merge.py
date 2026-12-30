@@ -15,6 +15,7 @@ import time
 REPO, OWNER = "jaksy9/hidden-census", "jaksy9"
 VERDICT = re.compile(r"(?P<word>MERGE|HOLD|YOUR DECISION) \((?P<risk>low|normal|high) risk\)(?P<second>, second review)?, "
                      r"round [1-3], commit (?P<commit>[0-9a-f]{7,40})")
+STOP = re.compile(r"\W*(HOLD|YOUR DECISION)\b.*")      # a reviewer who says no counts in any form
 RISKS = ["low", "normal", "high", "jaksy9"]      # jaksy9: nobody else merges it, whatever the reviews say
 MERGE_RULES = {"review.md", "tools/auto_merge.py", "tests/test_auto_merge.py"}
 HIGH = {"docs/release.md", "data_licences.md", "license", "hidden_census/openmap.py", ".mcp.json"}
@@ -24,12 +25,21 @@ def least_risk(file: dict) -> str:
     """The lowest risk that a changed file can have. The reviewers may say more, never less."""
     name = file["filename"].lower()
     for n in (name, file.get("previous_filename", "").lower()):       # a moved file has two names
-        if n in MERGE_RULES or n.startswith((".github/", ".claude/")) or "/.claude/" in n or n.split("/")[-1] == "claude.md":
+        if n in MERGE_RULES or n.startswith((".github/", ".claude/")) or "/.claude/" in n or n.split("/")[-1] in ("claude.md", "claude.local.md"):
             return "jaksy9"
-    table = name.startswith("open_map/") and name.count("/") == 1 and not name.endswith(".md")
+    table = name.startswith("open_map/") and not name.endswith((".md", ".py"))
     if table or name in HIGH or file["status"] not in ("added", "modified"):
         return "high"
     return "low" if name == "roadmap.md" or name.startswith("docs/") else "normal"
+
+
+def verdict(comment: dict) -> dict | None:
+    """The verdict in the first line of a comment, or None."""
+    line = re.sub(r"[`*]", "", comment["body"].strip().splitlines()[0]).strip()
+    if said := VERDICT.fullmatch(line):
+        return said.groupdict()
+    said = STOP.fullmatch(line)
+    return said and {"word": said[1], "risk": "low", "second": "second review" in line, "commit": ""}
 
 
 def missing(pr: dict, files: list, checks: list, comments: list, on_main: list) -> list[str]:
@@ -69,26 +79,25 @@ def missing(pr: dict, files: list, checks: list, comments: list, on_main: list) 
 
     # The commit in the verdict proves that it was written after that commit. Dates do not: a commit can be made early
     # and pushed late.
-    first_lines = [re.sub(r"[`*]", "", c["body"].strip().splitlines()[0]).strip() for c in sorted(by_claude, key=lambda c: c["created_at"])]
-    verdicts = [VERDICT.fullmatch(line) for line in first_lines]
+    verdicts = [verdict(c) for c in sorted(by_claude, key=lambda c: c["created_at"])]
     if not verdicts or not verdicts[-1]:
         return out + ["the newest comment by Claude does not begin with a verdict, such as 'MERGE (low risk), round N, commit SHA'"]
     newest = verdicts[-1]
     first, second = ([v for v in verdicts if v and bool(v["second"]) == is_second][-1:] for is_second in (False, True))
     if not pr["head"]["sha"].startswith(newest["commit"]):
         out.append("the newest verdict is about an older commit")
-    for v in first + second:
-        if v["word"] != "MERGE":
-            out.append(f"the {'second' if v['second'] else 'first'} review says {v['word']}")
-    risk = max((v["risk"] for v in first + second), key=RISKS.index)
+    no = [f"the {'second' if v['second'] else 'first'} review says {v['word']}" for v in first + second if v["word"] != "MERGE"]
+    if no:
+        return out + no
     if RISKS.index(newest["risk"]) < RISKS.index(floor) < RISKS.index("jaksy9"):
         out.append(f"the newest verdict says {newest['risk']} risk, but {named!r} is at least {floor} risk")
     # The first review may be about an older commit: after a finding of the second review, only that one looks again.
-    if risk == "high" and not (first and second and pr["head"]["sha"].startswith(second[0]["commit"])):
-        out.append("high risk needs a first review, and a second review of the newest commit")
+    risks = [v["risk"] for v in first + second]
+    if "high" in risks and not (risks == ["high", "high"] and pr["head"]["sha"].startswith(second[0]["commit"])):
+        out.append("high risk needs a first and a second review that both say so, the second one of the newest commit")
     # The reviews and the check know only the main that the branch took in. Texts in docs/ and the roadmap do not matter.
     moved = [f["filename"] for f in on_main if least_risk(f) != "low"]
-    if risk != "low" and (moved or len(on_main) >= 300):       # GitHub lists 300 files at most
+    if set(risks) != {"low"} and (moved or len(on_main) >= 300):       # GitHub lists 300 files at most
         out.append(f"main has changed since, such as {(moved or ['many files'])[0]!r}. Take it in and let the last reviewer look at that")
     return out
 
@@ -118,10 +127,15 @@ def look(n: int) -> tuple[str, list[str]]:
 
 
 def main() -> bool:
-    """Looks at every open pull request. False if GitHub refused a merge although all conditions are met."""
+    """Looks at every open pull request. False if GitHub gave no answer, or refused a merge although all conditions are met."""
     on_github, fine = os.environ.get("GITHUB_ACTIONS") == "true", True
     for n in [p["number"] for p in pages("pulls?state=open")]:
-        head, why = look(n)
+        try:
+            head, why = look(n)
+        except subprocess.CalledProcessError:
+            print(f"#{n} stays open: GitHub did not answer. The reason stands above.")
+            fine = False
+            continue
         if why:
             print(f"#{n} stays open: {'; '.join(why)}")
         elif not on_github:

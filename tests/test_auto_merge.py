@@ -71,10 +71,10 @@ def test_pull_request(change, reason):
     ("ROADMAP.md", "low"), ("docs/log.md", "low"), ("docs/deep/er.csv", "low"),
     ("README.md", "normal"), ("AGENTS.md", "normal"), ("tests/test_china.py", "normal"), ("tools/check_repo.py", "normal"),
     ("docs.py", "normal"), ("research/docs/x.md", "normal"), ("research/ROADMAP.md", "normal"),
-    ("open_map/README.md", "normal"), ("open_map/how_it_was_made/tests.py", "normal"),
+    ("open_map/README.md", "normal"), ("open_map/how_it_was_made/tests.py", "normal"), ("open_map/how_it_was_made/older_counts.csv", "high"),
     ("open_map/counts.csv", "high"), ("open_map/range.json", "high"), ("open_map/cells.csv.gz", "high"),
     ("hidden_census/openmap.py", "high"), ("DATA_LICENCES.md", "high"), ("LICENSE", "high"), ("docs/release.md", "high"), (".mcp.json", "high"),
-    ("REVIEW.md", "jaksy9"), ("CLAUDE.md", "jaksy9"), ("docs/claude.md", "jaksy9"), (".claude/agents/reviewer.md", "jaksy9"),
+    ("REVIEW.md", "jaksy9"), ("CLAUDE.md", "jaksy9"), ("docs/claude.md", "jaksy9"), ("docs/CLAUDE.local.md", "jaksy9"), (".claude/agents/reviewer.md", "jaksy9"),
     ("docs/.claude/settings.json", "jaksy9"), (".github/workflows/auto-merge.yml", "jaksy9"), (".github/dependabot.yml", "jaksy9"),
     ("tools/auto_merge.py", "jaksy9"), ("tests/test_auto_merge.py", "jaksy9"),
 ])
@@ -105,7 +105,6 @@ OLD = "1234567"
     (["open_map/counts.csv"], [verdict("MERGE high", 1, commit=OLD), SECOND]),
     (["open_map/counts.csv"], [verdict("MERGE high", 0, commit=OLD), verdict("HOLD high", 1, second=True, commit=OLD), SECOND]),
     (["docs/log.md"], [FIRST, SECOND]),
-    (["tools/check_repo.py"], [verdict("MERGE normal", 1), SECOND]),                                       # only the second one saw the risk
 ])
 def test_what_the_reviews_recommend_is_merged(files, comments):
     assert missing(**changed(*files) | {"comments": comments}) == []
@@ -115,12 +114,15 @@ def test_what_the_reviews_recommend_is_merged(files, comments):
     (["tools/check_repo.py"], [VERDICT], "says low risk, but 'tools/check_repo.py' is at least normal"),
     (["docs/log.md", "docs/release.md"], [VERDICT], "says low risk, but 'docs/release.md' is at least high"),
     (["docs/log.md", "open_map/counts.csv"], [verdict("MERGE normal", 1)], "says normal risk, but 'open_map/counts.csv' is at least high"),
-    (["open_map/counts.csv"], [FIRST], "needs a first review, and a second"),
-    (["open_map/counts.csv"], [SECOND], "needs a first review, and a second"),
-    (["docs/log.md"], [FIRST], "needs a first review, and a second"),
-    (["tools/check_repo.py"], [verdict("MERGE high", 1), verdict("MERGE high", 2)], "needs a first review, and a second"),     # the first one, twice
-    (["open_map/counts.csv"], [verdict("MERGE high", 1, second=True, commit=OLD), verdict("MERGE high", 2)], "a second review of the newest"),
-    (["tools/check_repo.py"], [verdict("MERGE high", 1, second=True, commit=OLD), verdict("MERGE normal", 2)], "a second review of the newest"),
+    (["open_map/counts.csv"], [FIRST], "needs a first and a second"),
+    (["tools/check_repo.py"], [verdict("MERGE normal", 1), SECOND], "that both say so"),           # only the second one saw the risk
+    (["tools/check_repo.py"], [FIRST, verdict("MERGE normal", 2, second=True)], "that both say so"),
+    (["open_map/counts.csv"], [verdict("MERGE low", 1, commit=OLD), SECOND], "that both say so"),   # the first one never saw the table
+    (["open_map/counts.csv"], [SECOND], "needs a first and a second"),
+    (["docs/log.md"], [FIRST], "needs a first and a second"),
+    (["tools/check_repo.py"], [verdict("MERGE high", 1), verdict("MERGE high", 2)], "needs a first and a second"),     # the first one, twice
+    (["open_map/counts.csv"], [verdict("MERGE high", 1, second=True, commit=OLD), verdict("MERGE high", 2)], "the second one of the newest"),
+    (["tools/check_repo.py"], [verdict("MERGE high", 1, second=True, commit=OLD), verdict("MERGE normal", 2)], "the second one of the newest"),
     (["open_map/counts.csv"], [verdict("HOLD high", 1, commit=OLD), SECOND], "the first review says HOLD"),
     (["open_map/counts.csv"], [verdict("YOUR DECISION high", 1), SECOND], "the first review says YOUR DECISION"),
     (["open_map/counts.csv"], [FIRST, verdict("YOUR DECISION high", 2, second=True)], "the second review says YOUR DECISION"),
@@ -146,7 +148,8 @@ def test_main_has_changed_since():
         assert missing(**good | {"on_main": [text]}) == []
         assert "main has changed since, such as 'tools/check_repo.py'" in missing(**good | {"on_main": [text, code]})[0]
         assert "main has changed since" in missing(**good | {"on_main": [text] * 300})[0]       # there can be more than GitHub lists
-    assert missing(**GOOD | {"on_main": [text, code] * 150}) == []                              # low risk: texts only
+    for low in ([VERDICT], [VERDICT, verdict("MERGE low", 1, second=True)]):                    # low risk: texts only
+        assert missing(**GOOD | {"comments": low, "on_main": [text, code] * 150}) == []
 
 
 def test_no_files():
@@ -171,6 +174,7 @@ def test_check_not_green(checks):
     [says("MERGE (low risk), round 1")],
     [says("MERGE (low risk), round 1, commit 5848087, but read point 2")],
     [says("MERGE (low risk), round 4, commit 5848087")],
+    [says("MERGE (low risk), round 1, commit 584808")],
     [says("MERGE, second review, round 1, commit 5848087")],
     [says("Not MERGE (low risk), round 1, commit 5848087")],
     [says("> MERGE (low risk), round 1, commit 5848087")],
@@ -178,6 +182,22 @@ def test_check_not_green(checks):
 def test_verdict_missing(comments):
     why = missing(**GOOD | {"comments": comments})
     assert len(why) == 1 and "newest comment" in why[0]
+
+
+@pytest.mark.parametrize("line", ["HOLD (high risk)", "HOLD (high risk), round 1, at 5848087", "## HOLD", "**YOUR DECISION** (high risk): which year?"])
+def test_a_no_counts_in_any_form(line):
+    old = verdict("MERGE high", 0), verdict("MERGE high", 1, second=True)
+    table = changed("open_map/counts.csv")
+    no, no2 = says(line, when="2026-12-28T13:02:00Z"), says(line + ", second review", when="2026-12-28T13:02:00Z")
+    for comments, who in (([*old, no], "first"), ([*old, no, verdict("MERGE high", 3, second=True)], "first"),
+                          ([*old, no2], "second"), ([*old, no2, verdict("MERGE high", 3)], "second")):
+        why = missing(**table | {"comments": comments})
+        assert len(why) == 1 and why[0].startswith(f"the {who} review says ")
+    assert missing(**table | {"comments": [*old, no, verdict("MERGE high", 3)]}) == []            # until the same review says yes
+
+
+def test_github_has_not_yet_worked_out_whether_it_conflicts():
+    assert missing(**GOOD | {"pr": GOOD["pr"] | {"mergeable": None}}) == []
 
 
 def test_the_newest_verdict_counts():
@@ -205,6 +225,8 @@ def run(monkeypatch, on_github="true", refused=None, **other):
         if path.startswith("compare/"):
             return {"files": lists[path]}
         if path in ("pulls/6", "pulls/7", "pulls/8"):
+            if lists[path + "/files"] is None:
+                raise subprocess.CalledProcessError(1, "gh")
             return GOOD["pr"] | {"changed_files": len(lists[path + "/files"])}
         page = int(re.search(r"per_page=100&page=(\d+)$", path)[1])
         part = lists[path.split("?")[0]][100 * page - 100:100 * page]
@@ -234,6 +256,20 @@ def test_a_refused_merge_is_a_fault_only_if_all_conditions_are_still_met(monkeyp
     assert "#7 stays open, GitHub refused the merge: the check is not green" in capsys.readouterr().out
 
 
+def test_goes_on_if_github_does_not_answer_for_one(monkeypatch, capsys):
+    assert run(monkeypatch, **{"pulls/6/files": None}) == (False, [MERGE_CALL])
+    assert re.match(r"#6 stays open: GitHub did not answer.+\n#7 merged", capsys.readouterr().out)
+
+
+def test_only_python_itself_is_loaded(tmp_path):
+    """The workflow starts the program with -I. Without it, a new file tools/json.py would run with the right to write to main."""
+    (tmp_path / "json.py").write_text("raise SystemExit('taken over')")
+    (tmp_path / "auto_merge.py").write_text((ROOT / "tools" / "auto_merge.py").read_text(encoding="utf-8").replace("sys.exit(", "print("))
+    for option, taken in (([], True), (["-I"], False)):
+        out = subprocess.run([sys.executable, *option, str(tmp_path / "auto_merge.py")], capture_output=True, text=True, env={"PATH": ""}).stderr
+        assert ("taken over" in out) == taken
+
+
 def test_goes_on_after_a_refused_merge(monkeypatch, capsys):
     three = {"pulls": [{"number": 6}, {"number": 7}, {"number": 8}]}
     assert run(monkeypatch, refused={"pulls": []}, **three) == (False, [MERGE_CALL, ("pulls/8/merge", *MERGE_CALL[1:])])
@@ -256,7 +292,7 @@ DOCS = [{"filename": f"docs/{i}.md", "status": "added"} for i in range(100)]
     {"pulls/7/comments": [WAIT]},
     {"issues/7/comments": [VERDICT] + OTHERS + [WAIT]},              # on the second page
     {"pulls/7/files": DOCS + [{"filename": "README.md", "status": "modified"}]},     # on the second page
-    {"issues/7/comments": [FIRST, SECOND], f"compare/{SHA}...main": [{"filename": "README.md", "status": "modified"}]},
+    {"issues/7/comments": [FIRST, SECOND], f"compare/{SHA}...main": [GOOD["files"][0], {"filename": "README.md", "status": "modified"}]},
 ])
 def test_does_not_merge(monkeypatch, other):
     assert run(monkeypatch, **other) == (True, [])
@@ -312,7 +348,7 @@ jobs:
         with:
           ref: main
           persist-credentials: false
-      - run: python3 tools/auto_merge.py
+      - run: python3 -I tools/auto_merge.py
         env:
           GH_TOKEN: ${{ github.token }}""".splitlines()
 
