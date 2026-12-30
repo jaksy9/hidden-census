@@ -41,6 +41,7 @@ Not decided. Add one line each.
 - The Papal States by diocese from 1656: Corridore 1906. First find out when the author died, and so whether the book is free of rights.
 - The Val Camonica belonged to the province of Bergamo in 1817 (Hassel), but the map puts the whole count into today's borders of Bergamo and Brescia. This was so before task 2b.
 - Slovakia, the Romanian Banat and Transylvania, western Ukraine and Burgenland in 1720 and 1787: the same table of Thirring 1938 has their old counties ([hungary_counties.csv](open_map/how_it_was_made/hungary_counties.csv)). For Slovakia also 1553 and 1598 (Acsády 1889 and 1906), because the Turks never held most of it.
+- The full map (`research/atlas`) still has the old numbers of Hungary in 1720 and France in 1700, and its README says that the table of 1720 by county is not openly online. Thirring 1938 prints it.
 - France by tax district around 1700: other reports of 1696 to 1699 than those of the three corrected provinces also differ from Vauban (Provence, Poitiers, the Three Bishoprics; [france_1700.csv](open_map/how_it_was_made/france_1700.csv)). Look up the printed reports.
 - A script for the list of map cells with their regions of today, and for the pictures of the full map. We have only the results.
 - Three names of Chinese regions are misspelt in `research/atlas/atlas_regions_free.csv` (Chengdufu, Lan Zhoufu, Suntian Fu). `open_map/regions.csv` has them right.

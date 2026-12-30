@@ -4346,13 +4346,13 @@ Switzerland,Swiss cantons 1798,Jura,CHE:Jura,1.0
 France,1700,Paris (city),FRA:Paris,1.0
 France,1700,"Paris (generality), in Seien-et-Marne",FRA:Seien-et-Marne,1.0
 France,1700,"Paris (generality), in Yonne",FRA:Yonne,0.609
-France,1700,"Paris (generality), in Oise",FRA:Oise,0.446
+France,1700,"Paris (generality), in Oise",FRA:Oise,0.447
 France,1700,"Paris (generality), in Yvelines",FRA:Yvelines,0.795
 France,1700,"Paris (generality), in Val-d'Oise",FRA:Val-d'Oise,0.886
 France,1700,"Paris (generality), in Essonne",FRA:Essonne,0.767
 France,1700,"Paris (generality), in Eure-et-Loir",FRA:Eure-et-Loir,0.121
 France,1700,"Paris (generality), in Seine-Saint-Denis",FRA:Seine-Saint-Denis,1.0
-France,1700,"Paris (generality), in Aube",FRA:Aube,0.15
+France,1700,"Paris (generality), in Aube",FRA:Aube,0.149
 France,1700,"Paris (generality), in Loiret",FRA:Loiret,0.1
 France,1700,"Paris (generality), in Hauts-de-Seine",FRA:Hauts-de-Seine,1.0
 France,1700,"Paris (generality), in Val-de-Marne",FRA:Val-de-Marne,1.0
@@ -4360,11 +4360,11 @@ France,1700,"Paris (generality), in Nièvre",FRA:Nièvre,0.109
 France,1700,"Orleans, in Loiret",FRA:Loiret,0.9
 France,1700,"Orleans, in Eure-et-Loir",FRA:Eure-et-Loir,0.726
 France,1700,"Orleans, in Loir-et-Cher",FRA:Loir-et-Cher,0.887
-France,1700,"Orleans, in Nièvre",FRA:Nièvre,0.314
+France,1700,"Orleans, in Nièvre",FRA:Nièvre,0.315
 France,1700,"Orleans, in Yonne",FRA:Yonne,0.112
 France,1700,"Orleans, in Essonne",FRA:Essonne,0.233
 France,1700,"Orleans, in Yvelines",FRA:Yvelines,0.128
-France,1700,"Orleans, in Indre",FRA:Indre,0.131
+France,1700,"Orleans, in Indre",FRA:Indre,0.13
 France,1700,"Orleans, in Cher",FRA:Cher,0.058
 France,1700,"Tours, in Maine-et-Loire",FRA:Maine-et-Loire,1.0
 France,1700,"Tours, in Sarthe",FRA:Sarthe,1.0
@@ -4390,7 +4390,7 @@ France,1700,"Normandy, in Yvelines",FRA:Yvelines,0.077
 France,1700,"Normandy, in Val-d'Oise",FRA:Val-d'Oise,0.114
 France,1700,"Picardy, in Somme",FRA:Somme,1.0
 France,1700,"Picardy, in Pas-de-Calais",FRA:Pas-de-Calais,0.278
-France,1700,"Picardy, in Oise",FRA:Oise,0.216
+France,1700,"Picardy, in Oise",FRA:Oise,0.215
 France,1700,"Picardy, in Aisne",FRA:Aisne,0.101
 France,1700,Artois,FRA:Pas-de-Calais,0.722
 France,1700,Flanders and Hainaut,FRA:Nord,1.0
@@ -4456,10 +4456,10 @@ France,1700,"Bordeaux, in Gers",FRA:Gers,0.105
 France,1700,"Bordeaux, in Tarn-et-Garonne",FRA:Tarn-et-Garonne,0.131
 France,1700,"Bordeaux, in Lot",FRA:Lot,0.06
 France,1700,Bearn,FRA:Pyrénées-Atlantiques,0.776
-France,1700,"Berry, in Indre",FRA:Indre,0.869
+France,1700,"Berry, in Indre",FRA:Indre,0.87
 France,1700,"Berry, in Cher",FRA:Cher,0.901
-France,1700,"Berry, in Nièvre",FRA:Nièvre,0.101
-France,1700,"Berry, in Creuse",FRA:Creuse,0.046
+France,1700,"Berry, in Nièvre",FRA:Nièvre,0.099
+France,1700,"Berry, in Creuse",FRA:Creuse,0.049
 France,1700,Montauban,FRA:Gers,0.895
 France,1700,Montauban,FRA:Aveyron,1.0
 France,1700,Montauban,FRA:Lot,0.94
@@ -4470,7 +4470,7 @@ France,1700,Montauban,FRA:Ariège,0.589
 France,1700,"Limoges, in Corrèze",FRA:Corrèze,1.0
 France,1700,"Limoges, in Charente",FRA:Charente,0.624
 France,1700,"Limoges, in Haute-Vienne",FRA:Haute-Vienne,0.881
-France,1700,"Limoges, in Creuse",FRA:Creuse,0.205
+France,1700,"Limoges, in Creuse",FRA:Creuse,0.204
 France,1700,"La Rochelle, in Charente-Maritime",FRA:Charente-Maritime,1.0
 France,1700,"La Rochelle, in Charente",FRA:Charente,0.276
 France,1700,"Poitiers, in Vendée",FRA:Vendée,1.0
@@ -4479,8 +4479,8 @@ France,1700,"Poitiers, in Vienne",FRA:Vienne,0.812
 France,1700,"Poitiers, in Charente",FRA:Charente,0.1
 France,1700,"Poitiers, in Haute-Vienne",FRA:Haute-Vienne,0.119
 France,1700,"Moulins, in Allier",FRA:Allier,1.0
-France,1700,"Moulins, in Creuse",FRA:Creuse,0.749
-France,1700,"Moulins, in Nièvre",FRA:Nièvre,0.476
+France,1700,"Moulins, in Creuse",FRA:Creuse,0.746
+France,1700,"Moulins, in Nièvre",FRA:Nièvre,0.477
 France,1700,"Moulins, in Puy-de-Dôme",FRA:Puy-de-Dôme,0.095
 France,1700,"Moulins, in Cher",FRA:Cher,0.041
 Hungary,counties 1720,Baranya,HUN:Baranya,0.914
