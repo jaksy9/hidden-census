@@ -47,8 +47,8 @@ def before() -> None:
     now = openmap.table
     old = {n: pd.read_csv(io.StringIO(subprocess.run(["git", "show", f"{BEFORE}:open_map/{n}.csv"], cwd=MAP, capture_output=True, text=True, check=True).stdout)) for n in ("counts", "places")}
     plain = None
-    if france_1700.CORRECT:   # the map now, but with Vauban's own numbers for the three provinces
-        c, p = france_1700.tables(correct=())
+    if france_1700.CORRECT or france_1700.LEFT_OUT:   # the map now, but with Vauban's own numbers for the three provinces
+        c, p = france_1700.tables(correct=(), left_out=())
         keep = lambda d: d[~((d.country == "France") & (d["count"] == france_1700.COUNT))]
         plain = {"counts": pd.concat([keep(now("counts")), c]), "places": pd.concat([keep(now("places")), p])}
 

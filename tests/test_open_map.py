@@ -107,8 +107,9 @@ def test_the_counts_of_france_1700_and_hungary_add_up_and_are_on_the_map():
     assert set(p.region) <= set(om.table("regions").query("country == 'France'").region) | {"Savoie", "Haute-Savoie"}
     assert set(p.kind) == {"parish", "town"} and p[p.kind == "town"].set_index("place").district.reindex(["Lyon", "Toulouse", "Montpellier"]).tolist() == ["Lyon: Lyon", "Toulouse: Toulouze", "Montpellier: Montpellier"]
     assert set((d.generality + ": " + d.unit)[d.regions == "parishes"].replace("Montpellier: Haut Vivarais", "Montpellier: Viviers")) <= set(p.district)
-    b = f.provinces(correct=["Burgundy with Bresse"])["Burgundy with Bresse"][0]
-    assert b == 4 * d.n[(d.generality == "Dijon") & (d.role == "total")].item()
+    b = "Burgundy with Bresse"
+    assert f.provinces([b], ())[b][0] == 4 * d.n[(d.generality == "Dijon") & (d.role == "total")].item() and f.provinces((), ())[b][0] == 1266359
+    assert not set(f.LEFT_OUT) & (set(f.CORRECT) | set(f.provinces())) and len(f.provinces()) + len(f.LEFT_OUT) == len(f.provinces((), ())) == 29
     # what the scripts make is what stands in the tables
     c, q, key = om.table("counts"), om.table("places"), ["country", "count", "unit"]
     for counts, places in (f.tables(), h.rows()):
