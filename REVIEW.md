@@ -17,12 +17,13 @@ At most three, in one line each. No remarks about style, names or things that `c
 ## Evidence
 - Every finding has a file and line, what is there, what should be there, and how you know it: a command with its output, or the page of the source. No guess from a name.
 - If the same mistake can be in other places, look for all of them and name them in one finding.
+- Look through all commits of the branch, not only the final difference: each of them enters the history of `main`, also a table that a later commit deleted.
 - An old mistake that the pull request did not make goes to "Ideas" in ROADMAP.md. It does not stop the merge.
 
 ## Risk
 - **Low:** only texts in `docs/` and `ROADMAP.md`.
-- **Normal:** code, comments in it, scripts, pictures, tests, all other texts, also `README.md` and `AGENTS.md` (others rely on them).
-- **High:** numbers in `open_map/`, the rule of the map, a new source, licences, deleted or moved files, a new or changed rule in `AGENTS.md`, `CLAUDE.md`, `REVIEW.md`, `.claude/`, `.github/`, `.mcp.json`, `tools/auto_merge.py`, `docs/release.md`, a new or changed task in `ROADMAP.md` (a finished task that moves to "Done" and a new idea are low).
+- **Normal:** code, comments in it, scripts, pictures, tests, all other texts, also `README.md` (others rely on it).
+- **High:** numbers in `open_map/`, the rule of the map, a new source, licences, deleted or moved files, `AGENTS.md` (every thread loads it), `CLAUDE.md`, `REVIEW.md`, `.claude/`, `.github/`, `.mcp.json`, `tools/auto_merge.py`, `docs/release.md`, a new or changed task in `ROADMAP.md` (a finished task that moves to "Done" and a new idea are low).
 
 The change decides about the risk, not its author. One file of a higher level lifts the whole pull request.
 
@@ -42,7 +43,7 @@ The first line of the review has exactly this form, with the verdict, the risk, 
 
 - `MERGE`: no Important finding is open. **GitHub merges after the last one, nobody reads it again.**
 - `HOLD`: something Important is open, or could not be checked.
-- `YOUR DECISION`: the work is right, but it needs a choice that only jaksy9 can make: anything under "Stop and ask jaksy9" in [CLAUDE.md](CLAUDE.md), a new or changed task in `ROADMAP.md`, the open questions of a plan. Say what has to be chosen, and what you recommend.
+- `YOUR DECISION`: the work is right, but it needs a choice that only jaksy9 can make: anything under "Stop and ask jaksy9" in [CLAUDE.md](CLAUDE.md), a new or changed task in `ROADMAP.md`, the open questions of a plan, and a new or changed rule about merging, reviewing or who decides, in whatever file it stands. Say what has to be chosen, and what you recommend.
 
 Then at most ten lines: what changes for users of the map, what was checked and how, what could not be checked, what is still open.
 
@@ -64,7 +65,7 @@ GitHub merges a pull request without jaksy9 if **all** of this is true (`tools/a
 - **low risk:** one `MERGE`, and only files in `docs/` and `ROADMAP.md` were added or changed
 - **normal risk:** one `MERGE`. Since the branch took in `main`, nothing but such texts has changed there
 - **high risk:** the same, but `MERGE (high risk)` from both reviews, the second one for the newest commit
-- the verdict does not say less than the files demand. Files other than such texts are at least normal risk. Deleted or moved files, everything in `open_map/` except texts and scripts, `hidden_census/openmap.py`, the licences, `docs/release.md` and `.mcp.json` are high risk
+- the verdict does not say less than the files demand. Files other than such texts are at least normal risk. Deleted or moved files, everything in `open_map/` except texts and scripts, `hidden_census/openmap.py`, the licences, `AGENTS.md`, `docs/release.md` and `.mcp.json` are high risk
 - it does not change the rules for merging and reviewing: `.github/`, `REVIEW.md`, `tools/auto_merge.py` and its test, and `CLAUDE.md`, `CLAUDE.local.md` and `.claude/` in any folder. **Only jaksy9 merges these**
 - jaksy9 wrote no comment in person. GitHub marks what Claude writes, so the program can tell
 
@@ -72,4 +73,4 @@ If something is missing, nothing happens, and the run of `auto-merge` names the 
 
 **To stop it:** jaksy9 writes any comment before the merge, also before the verdict. From then on only jaksy9 merges this pull request. **To undo it:** press "Revert" in the pull request. GitHub then opens a second pull request that jaksy9 merges. To bring the work back later, start a new branch from `main` and revert the revert first. Otherwise only the changes made after it arrive.
 
-**What the program cannot prove:** that a review really took place, and that the second one comes from another thread. Everything that Claude writes has the same account and the same mark. A thread that breaks these rules, or follows an instruction hidden in a web page, could write both verdicts itself.
+**What the program cannot prove:** that a review really took place, and that the second one comes from another thread. Everything that Claude writes has the same account and the same mark. A thread that breaks these rules, or follows an instruction hidden in a web page, could write both verdicts itself. And where only the content shows the risk, not the name of the file, the program takes the reviewer's word: a new task in `ROADMAP.md` with one `MERGE (low risk)` would be merged.

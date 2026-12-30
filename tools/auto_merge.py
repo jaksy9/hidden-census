@@ -15,10 +15,11 @@ import time
 REPO, OWNER = "jaksy9/hidden-census", "jaksy9"
 VERDICT = re.compile(r"(?P<word>MERGE|HOLD|YOUR DECISION) \((?P<risk>low|normal|high) risk\)(?P<second>, second review)?, "
                      r"round [1-3], commit (?P<commit>[0-9a-f]{7,40})")
-STOP = re.compile(r"\W*(HOLD|YOUR DECISION)\b.*")      # a no counts without the exact form, if the line begins with it
+# A no counts without the exact form too, if the line begins with it: "Hold (high risk)", "## Verdict: HOLD", "1. HOLD".
+STOP = re.compile(r"[\W\d]*(?:[\w -]{1,40}:\W*)?(HOLD|YOUR DECISION)\b.*", re.IGNORECASE)
 RISKS = ["low", "normal", "high", "jaksy9"]      # jaksy9: nobody else merges it, whatever the reviews say
 MERGE_RULES = {"review.md", "tools/auto_merge.py", "tests/test_auto_merge.py"}
-HIGH = {"docs/release.md", "data_licences.md", "license", "hidden_census/openmap.py", ".mcp.json"}
+HIGH = {"agents.md", "docs/release.md", "data_licences.md", "license", "hidden_census/openmap.py", ".mcp.json"}
 
 
 def least_risk(file: dict) -> str:
@@ -35,11 +36,11 @@ def least_risk(file: dict) -> str:
 
 def verdict(comment: dict) -> dict | None:
     """The verdict in the first line of a comment, or None."""
-    line = re.sub(r"[`*]", "", comment["body"].strip().splitlines()[0]).strip()
+    line = re.sub(r"[`*_]", "", comment["body"].strip().splitlines()[0]).strip()
     if said := VERDICT.fullmatch(line):
         return said.groupdict()
     said = STOP.fullmatch(line)
-    return said and {"word": said[1], "risk": "low", "second": "second review" in line, "commit": ""}
+    return said and {"word": said[1], "risk": "low", "second": bool(re.search(r"second\W+review", line, re.IGNORECASE)), "commit": ""}
 
 
 def missing(pr: dict, files: list, checks: list, comments: list, on_main: list) -> list[str]:

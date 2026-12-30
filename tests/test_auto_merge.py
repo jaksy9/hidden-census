@@ -1,4 +1,5 @@
 import re
+import runpy
 import subprocess
 import sys
 from pathlib import Path
@@ -69,7 +70,7 @@ def test_pull_request(change, reason):
 
 @pytest.mark.parametrize("name, risk", [
     ("ROADMAP.md", "low"), ("docs/log.md", "low"), ("docs/deep/er.csv", "low"),
-    ("README.md", "normal"), ("AGENTS.md", "normal"), ("tests/test_china.py", "normal"), ("tools/check_repo.py", "normal"),
+    ("README.md", "normal"), ("AGENTS.md", "high"), ("tests/test_china.py", "normal"), ("tools/check_repo.py", "normal"),
     ("docs.py", "normal"), ("research/docs/x.md", "normal"), ("research/ROADMAP.md", "normal"),
     ("open_map/README.md", "normal"), ("open_map/how_it_was_made/tests.py", "normal"), ("open_map/how_it_was_made/older_counts.csv", "high"),
     ("open_map/counts.csv", "high"), ("open_map/range.json", "high"), ("open_map/cells.csv.gz", "high"),
@@ -186,16 +187,24 @@ def test_verdict_missing(comments):
     assert len(why) == 1 and "newest comment" in why[0]
 
 
-@pytest.mark.parametrize("line", ["HOLD (high risk)", "HOLD (high risk), round 1, at 5848087", "## HOLD", "**YOUR DECISION** (high risk): which year?"])
-def test_a_no_counts_in_any_form(line):
+@pytest.mark.parametrize("line", ["HOLD (high risk)", "HOLD (high risk), round 1, at 5848087", "## HOLD", "**YOUR DECISION** (high risk): which year?",
+                                  "Hold (high risk)", "Verdict: HOLD", "Round 2: _HOLD_", "1. HOLD", "Your decision"])
+@pytest.mark.parametrize("second", [", second review", " (Second Review)", ", second-review"])
+def test_a_no_counts_in_any_form(line, second):
     old = verdict("MERGE high", 0), verdict("MERGE high", 1, second=True)
     table = changed("open_map/counts.csv")
-    no, no2 = says(line, when="2026-12-28T13:02:00Z"), says(line + ", second review", when="2026-12-28T13:02:00Z")
+    no, no2 = says(line, when="2026-12-28T13:02:00Z"), says(line + second, when="2026-12-28T13:02:00Z")
     for comments, who in (([*old, no], "first"), ([*old, no, verdict("MERGE high", 3, second=True)], "first"),
                           ([*old, no2], "second"), ([*old, no2, verdict("MERGE high", 3)], "second")):
         why = missing(**table | {"comments": comments})
         assert len(why) == 1 and why[0].startswith(f"the {who} review says ")
     assert missing(**table | {"comments": [*old, no, verdict("MERGE high", 3)]}) == []            # until the same review says yes
+
+
+def test_the_word_hold_inside_a_sentence_is_no_verdict():
+    for line in ("All rules hold.", "Holding on to the old numbers", "An answer to the HOLD of round 1"):
+        assert missing(**changed("open_map/counts.csv") | {"comments": [says(line, when=BEFORE), FIRST, SECOND]}) == []
+        assert auto_merge.verdict(says(line)) is None
 
 
 def test_github_has_not_yet_worked_out_whether_it_conflicts():
@@ -261,6 +270,19 @@ def test_a_refused_merge_is_a_fault_only_if_all_conditions_are_still_met(monkeyp
 def test_goes_on_if_github_does_not_answer_for_one(monkeypatch, capsys):
     assert run(monkeypatch, **{"pulls/6/files": None}) == (False, [MERGE_CALL])
     assert re.match(r"#6 stays open: GitHub did not answer.+\n#7 merged", capsys.readouterr().out)
+
+
+def test_the_run_turns_red_if_something_went_wrong(monkeypatch):
+    def gh(command, **options):
+        if "pulls?" not in command[2]:
+            raise subprocess.CalledProcessError(1, "gh")
+        return subprocess.CompletedProcess(command, 0, stdout=pulls)
+
+    monkeypatch.setattr(subprocess, "run", gh)
+    for pulls, red in (("[]", False), ('[{"number": 7}]', True)):
+        with pytest.raises(SystemExit) as end:
+            runpy.run_path(str(ROOT / "tools" / "auto_merge.py"), run_name="__main__")
+        assert end.value.code == red
 
 
 def test_only_python_itself_is_loaded(tmp_path):
