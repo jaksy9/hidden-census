@@ -24,7 +24,7 @@ nm=RG.set_index('region_id').region; YY=[1000,1100,1200,1300,1400,1500,1600,1700
 H=pd.DataFrame({str(y):M.hb(y) for y in YY}); extra=set(H.index)-set(sz.region); print('regions in HYDE sums but not in the map:',extra); H=H[H.index.isin(sz.region)]; H.index=[rid(b) for b in H.index]; H.round(1).rename_axis('region_id').reset_index().sort_values('region_id').to_csv(O/'hyde.csv',index=False)
 # ------------------------------------------------ sources
 A_='https://archive.org/details/'; PD_='public domain'; BYSA='CC BY-SA 4.0'; Q_='a few numbers quoted from the book, with its name'
-S={'hyde':('HYDE 3.5 for 1000, 1300, 1400, 1600, 1700 and 1800, HYDE 3.2 for the other years, Klein Goldewijk and others; paper: https://doi.org/10.5194/essd-9-927-2017','https://public.yoda.uu.nl/geo/UU01/F45D44.html','CC BY'),
+S={'hyde':('HYDE 3.5, baseline version, Klein Goldewijk and others; paper: https://doi.org/10.5194/essd-9-927-2017','https://public.yoda.uu.nl/geo/UU01/F45D44.html','CC BY'),
 'domesday':('Domesday Book 1086, counted by Henry Ellis 1833, in F. W. Maitland, Domesday Book and Beyond, 1897, table I','https://www.gutenberg.org/ebooks/43255',PD_),
 'polltax':('Poll tax of 1377, Exchequer accounts, in C. Oman, The Great Revolt of 1381, 1906, pages 163 to 165',A_+'greatrevoltof13800omanuoft',PD_),
 'rickman':('J. Rickman, estimated population by county 1570 to 1750, census report of 1841','https://pastplace.org/census/GB1841ABS_1/6',PD_),

@@ -8,6 +8,7 @@ The results of the last run of the map go to before/, apart from the inputs, so 
 Two old results go to first_night/out/, because scripts in research/experiments start from them: tune_england.json and england_total.csv."""
 import shutil, sys, zipfile
 from pathlib import Path
+import numpy as np
 from huggingface_hub import HfApi, hf_hub_download
 from where import WORK
 
@@ -27,7 +28,7 @@ ZIPS = {   # archive: {file or folder inside: place in the work folder}
     'tables/Wikipedia pages read for the atlas.zip': {'wiki/': 'atlas/wiki/'},
     'archive/past-populations.zip': {'past-populations/data/': 'first_night/data/', 'past-populations/results/tune_england.json': 'first_night/out/tune_england.json', 'past-populations/results/england_total.csv': 'first_night/out/england_total.csv'},
 }
-FILES = {f'maps/HYDE 3.2.1/popc_{y}.npz': f'data/hyde32/popc_{y}.npz' for y in (1100, 1200, 1500, 1720, 1750, 1780)}
+HYDE = {f'maps/HYDE 3.5/{y}AD_pop.zip': (f'popc_{y}AD.asc', f'data/hyde35/popc_{y}.npz') for y in (1100, 1200, 1500, 1720, 1750, 1780)}   # as HYDE gives them; the other years are arrays already
 
 
 def main(name, commit=None):
@@ -47,10 +48,13 @@ def main(name, commit=None):
                 for f in hit:
                     with a.open(f) as s: put(s, place+f[len(inside):] if inside.endswith('/') else place)
                 n += len(hit)
-    for f, place in FILES.items():
-        with open(get(f), 'rb') as s: put(s, place)
+    for z, (inside, place) in HYDE.items():
+        with zipfile.ZipFile(get(z)) as a: head, body = a.read(inside).split(b'NODATA_value -9999.0\n')
+        assert head.split()[:4] == [b'ncols', b'4320', b'nrows', b'2160'], z
+        g = np.array(body.split(), dtype='float32').reshape(2160, 4320); g[g < 0] = 0   # the sea is 0 in the arrays of the other years too
+        np.savez_compressed(Path(WORK, place), g=g)
     Path(WORK, 'commit.txt').write_text(commit+'\n')
-    print(n+len(FILES), 'files in', WORK, 'from commit', commit)
+    print(n+len(HYDE), 'files in', WORK, 'from commit', commit)
 
 
 if __name__ == '__main__':
