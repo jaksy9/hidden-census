@@ -11,6 +11,7 @@ import json
 import os
 import random
 import re
+import shutil
 import subprocess
 import sys
 from datetime import date
@@ -158,6 +159,8 @@ def data(years: list[int] = YEARS) -> dict:
 
 def commit() -> str:
     """The commit that a result was made with."""
+    if not shutil.which("git"):
+        return "unknown"
     run = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True).stdout.strip()
     return (run("rev-parse", "HEAD") or "unknown") + (" with changes that are not committed" if run("status", "--porcelain") else "")
 
