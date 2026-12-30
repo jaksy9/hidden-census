@@ -8,20 +8,20 @@
 - a game, or a simulation of single people
 - a new model where a simple rule does as well ([what we tried](docs/log.md))
 - numbers without a source, or ranges that we did not test
-- a website or an app, until researchers ask for one
+- a website or an app, until researchers ask for one. The one exception is the simple viewer of task 8, one file and nothing bigger
 
 ## Tasks
 Only one task is "now". Order and content are decided by jaksy9.
-
-### 3. A version that can replace HYDE in a program (Europe first)
-The same grid (5 arc minutes), units, names and file formats as HYDE 3.5, plus one file each for the low and the high end of the range.
-**Done when:** the cells of every region add up to the open map (0.1 %), a script that reads HYDE's people per cell reads our files without a change, and a side-by-side check with HYDE is in the repository.
-**To decide:** what stands outside Europe, HYDE's numbers or nothing.
 
 ### 7. Which theory of states fits best?
 A simulation of how states and their people rise, grow and collapse, with rules and without single people. Each theory becomes a set of rules, all start from the same borders and people, and the years after 1400 stay hidden. [Plan of one page](docs/plan-states.md)
 **Starts after** task 3 is done. The [mistakes in the China numbers](open_map/README.md#china-repaired-on-28-december-2026) are repaired.
 **Done when:** one command repeats a table with the miss of every theory and of the simple rule in each hidden century, and one sentence says which theory is closest, or that none beats the simple rule. If the data on old borders turn out too rough for this, a note says so and the task ends.
+
+### 8. A simple viewer for the map
+One file that opens in a browser, without a server and without an app. A slider from 1000 to 1800, the regions coloured by people per km², and a switch between our map, HYDE and the difference.
+**Starts after** task 3 is done, before task 7.
+**Done when:** the file works without internet and lies in a release on GitHub, the script that makes it in the repository; a click on a region shows the same number, range, old counts and sources as `people` and `counts`; one view shows where the map is only a rough guess; and China is left empty and says why, because its borders may not be passed on (task 4).
 
 ### 4. China with borders that everybody may use
 **Done when:** the cells of China can be published, or a note says why not.
@@ -54,9 +54,14 @@ Not decided. Add one line each.
 - The part of Frosinone in the Kingdom of Naples (.4, set by hand) looks too low. Its towns had 17 % of the hearths of Terra di Lavoro in 1561, the map gives it about 9 % of that province around 1800. The papal side has to be checked with it.
 - In the estimates by state (1550 to 1750), the full map still draws the border between the Kingdom of Naples and the Papal States in another way than the open map (half of Rieti in Naples instead of .4, nothing of Latina instead of .35, and all of Benevento instead of .89). In a trial, the open map's parts move Latina by up to 11 % and other regions by up to 5 %, and the hidden counts get no better (1550 from 6.3 to 6.5 % in the wrong region).
 - For 139 regions, `people` says in some century "There is no count of this region from this time or before", although an older count covers at least half of the region. In 126 of them because `_spread` in `hidden_census/openmap.py` also calls the time after the last count of a region "before the first count" (such as Dibër in 1700 with its count of 1525). In Zürich in 1700 because `_coverage` leaves out a unit with 60 % or more of a count, here that of 1678. We have not looked into the other 12. The people in `estimates.csv` do not hang on it, only the words, and for Zürich the width of the range.
+- **The open map mixes two versions of HYDE, and two regions of Russia jump because of it.** Its column for HYDE is version 3.5 in 1000, 1300, 1400, 1600, 1700 and 1800, and an older one in 1100, 1200, 1500, 1720, 1750 and 1780. [sources.csv](open_map/sources.csv) calls it 3.2, and the cells of 3.2.1 give the same sums in all 1,006 regions that have cells. Up to 1700 both versions have the same number of people in Russia, but in other places: Chelyabinsk in 1500 has 42,900 in 3.2.1 and 329,000 in 3.5, Murmansk 19,500 and 154,000. Our rule follows HYDE where counts are far away. So our own numbers for 1000, 1100, 1200 and 1300 are 21,600, 5,650, 7,100 and 33,000 in Chelyabinsk and 9,970, 5,210, 7,290 and 19,500 in Murmansk. HYDE's column also breaks after 1700 (Chelyabinsk 466,000 in 1700, 76,300 in 1720).
+  - One version takes the jumps away. In a trial with 3.5 in all nine centuries, Chelyabinsk gets 30,300 people in 1100 and 40,000 in 1200, Murmansk 14,800 and 21,200. With 3.2.1 in all years it is 22,700 and 31,400, and 12,500 and 18,300. No other region moves by more than 9 % in either trial. We do not have 1720, 1750 and 1780 of version 3.5, so they stayed 3.2.1 in the first trial.
+  - The old counts do not say which version is better, and there is none from the years with the jumps. HYDE alone, 3.2.1 first and then 3.5, has these shares of the people in the wrong old unit (map of the nearest century): 1678 23.2 and 23.3 %, 1719 23.4 and 27.2 %, 1782 16.7 and 20.5 %, 1795 20.7 and 22.2 %. For our rule it makes little difference. With each of these counts hidden alone it is 11.1, 6.7, 4.6 and 15.4 % with 3.2.1, and 11.7, 6.8, 4.5 and 14.9 % today. For Murmansk 3.2.1 is closer to the count of 1795, for Chelyabinsk today's mix is.
+  - Made with code `8ceb906` and the private data set `e93c3be`, `maps/HYDE 3.2.1/` and `maps/HYDE 3.5/`.
 
 ## Done
-- 29 December 2026: Hungary with all counties in 1720 and 1787, and France in 1700 in 112 pieces instead of 28, with Soissons and Flanders corrected and Burgundy left out, version 2026.12.29.3. [What was read and how it did](open_map/README.md#france-in-1700-and-hungary-in-1720-and-1787)
+- 29 December 2026: Hungary with all counties in 1720 and 1787, and France in 1700 in 112 pieces instead of 28, with Soissons and Flanders corrected and Burgundy left out, version 2026.12.29.3. This ends task 2c. [What was read and how it did](open_map/README.md#france-in-1700-and-hungary-in-1720-and-1787)
+- 29 December 2026: the open map in HYDE's own files, Europe ours, HYDE's own numbers everywhere else, as jaksy9 decided (task 3, [plan](docs/plan-hyde-format.md)). [What came out](research/hyde_format/README.md)
 - 29 December 2026: the old provinces of Naples have better borders in both maps, worked out from the towns of 1561, version 2026.12.29.2. [What was wrong and what moved](open_map/README.md#the-old-provinces-of-naples-repaired-on-29-december-2026)
 - 29 December 2026: Swiss counts from before 1800 (around 1678, 1749, 1768 and 1798), version 2026.12.29.1. This ends task 2b. [What was read and how it did](open_map/README.md#swiss-counts-before-1800)
 - 29 December 2026: the full map has the hearths of Naples under 1561 instead of 1595, like the open map. [What changed](docs/log.md#learned)
