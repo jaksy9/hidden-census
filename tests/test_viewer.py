@@ -107,6 +107,13 @@ def test_a_town_leads_to_its_region(d):
     assert where("Beijing") is None
 
 
+def test_a_name_in_china_does_not_lead_to_another_place(d):
+    """In the list of towns, Guangzhou is also a name of Gwangju in Korea, and Hanyang one of Seoul."""
+    for n in ("Guangzhou", "Hanyang", "Yunnan", "Hangzhou", "Beijing"):
+        assert om.find(n).country.eq("China").all() and om._key(n) in d["empty"]["names"]
+    assert not {om._key(n) for n in ("Vienna", "Florence", "Kyoto", "Seoul")} & set(d["empty"]["names"])
+
+
 def test_the_file_needs_no_internet(html):
     assert html.count("<script") == html.count("</script>") == 2   # so no text from a table ends the block with the data
     own = re.sub(r'<script id="data".*?</script>', "", html, flags=re.S)

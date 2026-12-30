@@ -15,7 +15,7 @@ Only one task is "now". Order and content are decided by jaksy9.
 
 ### 7. Which theory of states fits best?
 A simulation of how states and their people rise, grow and collapse, with rules and without single people. Each theory becomes a set of rules, all start from the same borders and people, and the years after 1400 stay hidden. [Plan of one page](docs/plan-states.md)
-**Starts after** task 8, the viewer, is done. The [mistakes in the China numbers](open_map/README.md#china-repaired-on-28-december-2026) are repaired.
+**Starts after** the viewer of task 8 is built and merged. It does not wait for the release of the viewer. The [mistakes in the China numbers](open_map/README.md#china-repaired-on-28-december-2026) are repaired.
 **Done when:** one command repeats a table with the miss of every theory and of the simple rule in each hidden century, and one sentence says which theory is closest, or that none beats the simple rule. If the data on old borders turn out too rough for this, a note says so and the task ends.
 
 ### 2c. Older counts for Hungary and France
@@ -25,7 +25,7 @@ Printed counts by region from before 1800 that we may pass on. In these two coun
 
 ### 8. A simple viewer for the map
 One file that opens in a browser, without a server and without an app. A slider from 1000 to 1800, the regions coloured by people per km², and a switch between our map, HYDE and the difference.
-**Built** on 30 December 2026: [the script](tools/build_viewer.py) and [a check](tools/check_viewer.py) that clicks through the finished file. **Still missing:** the release, which jaksy9 publishes. Then task 7 can start.
+**Built** on 30 December 2026: [the script](tools/build_viewer.py) and [a check](tools/check_viewer.py) that clicks through the finished file. **Still missing:** the release on GitHub, which jaksy9 publishes once the map reaches 2020 (decided on 30 December 2026). Task 7 does not wait for it.
 **Done when:** the file works without internet and lies in a release on GitHub, the script that makes it in the repository; a click on a region shows the same number, range, old counts and sources as `people` and `counts`; one view shows where the map is only a rough guess; and China is left empty and says why, because its borders may not be passed on (task 4).
 
 ### 4. China with borders that everybody may use

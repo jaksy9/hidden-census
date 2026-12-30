@@ -93,6 +93,16 @@ def towns(ids: list[str]) -> list[list]:
     return [[x.town, x.other_names if isinstance(x.other_names, str) else "", number[x.region_id]] for x in t.itertuples() if x.region_id in number]
 
 
+def left_out(ids: list[str]) -> list[str]:
+    """The names that the command line finds in a region that is left empty. Without them the page would go on to another place with that name."""
+    r, t = om.table("regions"), om.table("towns")
+    r, t = r[~r.region_id.isin(ids)], t[~t.region_id.isin(ids)]
+    names = {om._key(n) for col in (r.region, r.other_names, t.town, t.other_names) for s in col.dropna() for n in s.split(";")}
+    names |= {n[:-len(end)] for n in map(om._key, r.region) for end in ("fu", "zhou", "ting") if n.endswith(end)}   # Hangzhou means Hangzhou Fu
+    found = {n: om.find(n).region_id for n in names if n}
+    return sorted(n for n, hit in found.items() if len(hit) and not hit.isin(ids).any())
+
+
 def runs(v: list) -> list:
     """[index, value] wherever a value changes."""
     return [[i, x] for i, x in enumerate(v) if i == 0 or x != v[i - 1]]
@@ -154,7 +164,7 @@ def data(years: list[int] = YEARS) -> dict:
     return dict(version=__version__, commit=commit(), made=date.today().isoformat(), years=years, box=[ROWS[0], ROWS[1] - ROWS[0], COLS[0], COLS[1] - COLS[0]], regions=out, towns=towns(list(reg.region_id)), grid=grid(list(reg.region_id)),
                 held={n: held.get(n) for n in names}, sources=src, between=words, hyde=[hyde.source, hyde.link, hyde.licence], hydeYears=[y for y in om.HYDE_YEARS if y % 100],
                 disasters=[[d.disaster, d.start, d.end, d.source, d.link if isinstance(d.link, str) else None] for d in om.table("disasters").itertuples()],
-                empty=dict(regions=len(empty), china=int((empty.country == "China").sum()), around=sorted(set(empty.country) - {"China"})))
+                empty=dict(regions=len(empty), china=int((empty.country == "China").sum()), around=sorted(set(empty.country) - {"China"}), names=left_out(list(reg.region_id))))
 
 
 def commit() -> str:
@@ -528,20 +538,22 @@ $("slider").addEventListener("pointerdown", () => play(false));
 const label = r => `${r.name} (${r.where})`;
 const key = s => s.replace(/ł/g, "l").replace(/ø/g, "o").replace(/đ/g, "d").replace(/ß/g, "ss").normalize("NFD").toLowerCase().replace(/[^a-z0-9]/g, "");
 $("names").append(...R.map(r => el("option", {value: label(r)})));
-function find(text) {   // like the command line: a region, else a town of today, which stands for its region. Returns [region, town] or a sentence
+function find(text) {   // like the command line: a region, else a town of today, which stands for its region. Returns [region, town] or a sentence. [null, name]: it is in China
   const q = key(text), all = f => R.map((r, i) => f(r) ? i : -1).filter(i => i >= 0), named = s => s.split(";").some(x => key(x) === q);
+  if (D.empty.names.includes(q)) return [null, text.replace(/["\\\\$`]/g, "").trim()];
   for (const f of [r => r.id === text || key(label(r)) === q, r => key(r.name) === q, r => named(r.other)]) {
     const hit = all(f);
     if (hit.length === 1) return [hit[0], null];
     if (hit.length) return "Several regions have this name. Choose one from the list.";
   }
   const t = D.towns.find(t => key(t[0]) === q) || D.towns.find(t => named(t[1]));
-  return t ? [t[2], t[0]] : "No region or town of this name on the map. China cannot be searched here.";
+  return t ? [t[2], t[0]] : "No region or town of this name on the map.";
 }
 $("find").onchange = e => {
   if (!key(e.target.value)) return;
   const hit = find(e.target.value);
   if (typeof hit === "string") { e.target.setCustomValidity(hit); e.target.reportValidity(); e.target.setCustomValidity(""); return; }
+  if (hit[0] === null) { fit("asia"); return choose(null, true, hit[1]); }
   const r = R[hit[0]], [x, y] = pixel(r.lon, r.lat);
   if (x < 0 || y < 0 || x > W || y > H) fit(r.lon > 85 ? "asia" : "europe");
   choose(hit[0], false, hit[1]);
@@ -591,9 +603,10 @@ function about() {
 function panel() {
   const p = $("panel"), y = S.year, year = Y[y];
   if (S.china) return p.replaceChildren(el("h2", {}, "China is left empty"),
+    ...(S.town ? [el("p", {}, `${S.town} lies in the part of the map that is left empty here.`)] : []),
     el("p", {}, `The open map has numbers for ${D.empty.china} prefectures of China in the borders of 1820, and for ${D.empty.regions - D.empty.china} regions around them (${D.empty.around.join("; ")}). They are not drawn here, because the borders of the old prefectures may not be passed on.`),
     el("p", {}, "The striped area is the land of China and Taiwan in HYDE's grid of countries. It only shows where these regions lie."),
-    el("p", {}, "You can ask for a prefecture by name:"), el("p", {}, el("code", {}, `python -m hidden_census people "Hangzhou Fu" ${year}`)), ...about());
+    el("p", {}, "You can ask for a prefecture by name:"), el("p", {}, el("code", {}, `python -m hidden_census people "${S.town || "Hangzhou Fu"}" ${year}`)), ...about());
   if (S.region === null) return p.replaceChildren(el("h2", {}, "Click on a region"),
     el("p", {}, "You get its number, its range, the old counts behind it and their sources."),
     el("p", {}, el("b", {}, "Our map"), " and ", el("b", {}, "HYDE"), " show people per km². ", el("b", {}, "Difference"), " shows where the two disagree. ", el("b", {}, "Rough guesses"), " shows where our number has no old count near it."),

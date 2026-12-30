@@ -95,12 +95,18 @@ def main(file: Path, many: int) -> int:
         text = page.locator("#panel").inner_text()
         if "China is left empty" not in text or "may not be passed on" not in text or "about " in text.split("About")[0].lower():
             bad.append(f"China: {text[:200]!r}")
+        for name in ("Guangzhou", "Yunnan", "Vienna", "Seoul"):   # the find field leads where the command line leads
+            page.fill("#find", name)
+            page.press("#find", "Enter")
+            where = om.find(name).iloc[0]
+            if page.locator("#panel h2").first.inner_text() != ("China is left empty" if where.country == "China" else where.region):
+                bad.append(f"find {name}: {page.locator('#panel').inner_text()[:80]!r}, not {where.region}")
         if page.evaluate("R.some(r => r.id.startsWith('CHN') || r.country === 'China')"):
             bad.append("a region of China is in the file")
         print("China:", re.sub(r"\s+", " ", text[:260]))
         browser.close()
     bad += [f"the page asked for {u}" for u in asked if not u.startswith(("file:", "data:"))]
-    print("\n".join(bad) or f"{many} regions clicked, every number, count and source is that of the command line. Nothing was loaded from the internet. All good.")
+    print("\n".join(bad) or f"{many} regions clicked: number, range, HYDE's number, old counts and sources are those of the command line. Colours, hover texts, the curve and the disasters are not compared. Nothing was loaded from the internet. All good.")
     return bool(bad)
 
 

@@ -1,6 +1,6 @@
 # Plan: which theory of states fits best?
 
-Plan of 29 December 2026, nothing is built. It starts when the [China numbers](../open_map/README.md#what-is-weak) are repaired (under way) and task 3 of the [roadmap](../ROADMAP.md) is done.
+Plan of 29 December 2026, nothing is built. It starts when the [China numbers](../open_map/README.md#what-is-weak) are repaired (under way), task 3 of the [roadmap](../ROADMAP.md) is done and the viewer of its task 8 is built.
 
 **Goal.** A simulation in which states and their people rise, grow and collapse, to find out which theory comes closest to what really happened. Rules, no single people, not a game.
 
