@@ -4345,23 +4345,23 @@ Switzerland,Swiss cantons 1798,Genève,CHE:Genève,1.0
 Switzerland,Swiss cantons 1798,Jura,CHE:Jura,1.0
 France,1700,Paris (city),FRA:Paris,1.0
 France,1700,"Paris (generality), in Seien-et-Marne",FRA:Seien-et-Marne,1.0
-France,1700,"Paris (generality), in Yonne",FRA:Yonne,0.609
+France,1700,"Paris (generality), in Yonne",FRA:Yonne,0.51
 France,1700,"Paris (generality), in Oise",FRA:Oise,0.447
 France,1700,"Paris (generality), in Yvelines",FRA:Yvelines,0.795
 France,1700,"Paris (generality), in Val-d'Oise",FRA:Val-d'Oise,0.886
 France,1700,"Paris (generality), in Essonne",FRA:Essonne,0.767
 France,1700,"Paris (generality), in Eure-et-Loir",FRA:Eure-et-Loir,0.121
 France,1700,"Paris (generality), in Seine-Saint-Denis",FRA:Seine-Saint-Denis,1.0
-France,1700,"Paris (generality), in Aube",FRA:Aube,0.149
+France,1700,"Paris (generality), in Aube",FRA:Aube,0.143
 France,1700,"Paris (generality), in Loiret",FRA:Loiret,0.1
 France,1700,"Paris (generality), in Hauts-de-Seine",FRA:Hauts-de-Seine,1.0
 France,1700,"Paris (generality), in Val-de-Marne",FRA:Val-de-Marne,1.0
-France,1700,"Paris (generality), in Nièvre",FRA:Nièvre,0.109
+France,1700,"Paris (generality), in Nièvre",FRA:Nièvre,0.104
 France,1700,"Orleans, in Loiret",FRA:Loiret,0.9
 France,1700,"Orleans, in Eure-et-Loir",FRA:Eure-et-Loir,0.726
 France,1700,"Orleans, in Loir-et-Cher",FRA:Loir-et-Cher,0.887
-France,1700,"Orleans, in Nièvre",FRA:Nièvre,0.315
-France,1700,"Orleans, in Yonne",FRA:Yonne,0.112
+France,1700,"Orleans, in Nièvre",FRA:Nièvre,0.3
+France,1700,"Orleans, in Yonne",FRA:Yonne,0.094
 France,1700,"Orleans, in Essonne",FRA:Essonne,0.233
 France,1700,"Orleans, in Yvelines",FRA:Yvelines,0.128
 France,1700,"Orleans, in Indre",FRA:Indre,0.13
@@ -4395,28 +4395,18 @@ France,1700,"Picardy, in Aisne",FRA:Aisne,0.101
 France,1700,Artois,FRA:Pas-de-Calais,0.722
 France,1700,Flanders and Hainaut,FRA:Nord,1.0
 France,1700,Three Bishoprics,FRA:Moselle,0.4
-France,1700,Three Bishoprics,FRA:Meuse,0.328
+France,1700,Three Bishoprics,FRA:Meuse,0.327
 France,1700,Three Bishoprics,FRA:Meurthe-et-Moselle,0.1
 France,1700,"Champagne, in Marne",FRA:Marne,1.0
-France,1700,"Champagne, in Haute-Marne",FRA:Haute-Marne,0.951
+France,1700,"Champagne, in Haute-Marne",FRA:Haute-Marne,0.92
 France,1700,"Champagne, in Ardennes",FRA:Ardennes,1.0
-France,1700,"Champagne, in Aube",FRA:Aube,0.801
-France,1700,"Champagne, in Meuse",FRA:Meuse,0.122
-France,1700,"Champagne, in Côte-d'Or",FRA:Côte-d'Or,0.05
+France,1700,"Champagne, in Aube",FRA:Aube,0.777
+France,1700,"Champagne, in Meuse",FRA:Meuse,0.123
 France,1700,"Soissons, in Aisne",FRA:Aisne,0.899
 France,1700,"Soissons, in Oise",FRA:Oise,0.274
-France,1700,"Burgundy with Bresse, in Saône-et-Loire",FRA:Saône-et-Loire,0.953
-France,1700,"Burgundy with Bresse, in Côte-d'Or",FRA:Côte-d'Or,0.95
-France,1700,"Burgundy with Bresse, in Ain",FRA:Ain,1.0
-France,1700,"Burgundy with Bresse, in Yonne",FRA:Yonne,0.279
-France,1700,"Burgundy with Bresse, in Jura",FRA:Jura,0.056
-France,1700,"Burgundy with Bresse, in Haute-Marne",FRA:Haute-Marne,0.049
-France,1700,"Burgundy with Bresse, in Aube",FRA:Aube,0.049
-France,1700,"Burgundy with Bresse, in Rhône",FRA:Rhône,0.039
 France,1700,"Lyonnais, in Loire",FRA:Loire,1.0
-France,1700,"Lyonnais, in Rhône",FRA:Rhône,0.961
-France,1700,"Lyonnais, in Saône-et-Loire",FRA:Saône-et-Loire,0.047
-France,1700,"Franche-Comte, in Jura",FRA:Jura,0.944
+France,1700,"Lyonnais, in Rhône",FRA:Rhône,0.938
+France,1700,"Franche-Comte, in Jura",FRA:Jura,0.908
 France,1700,"Franche-Comte, in Doubs",FRA:Doubs,1.0
 France,1700,"Franche-Comte, in Haute-Saône",FRA:Haute-Saône,1.0
 France,1700,"Alsace, in Bas-Rhin",FRA:Bas-Rhin,1.0
@@ -4452,15 +4442,15 @@ France,1700,"Bordeaux, in Lot-et-Garonne",FRA:Lot-et-Garonne,1.0
 France,1700,"Bordeaux, in Landes",FRA:Landes,1.0
 France,1700,"Bordeaux, in Pyrénées-Atlantiques",FRA:Pyrénées-Atlantiques,0.224
 France,1700,"Bordeaux, in Hautes-Pyrénées",FRA:Hautes-Pyrénées,0.406
-France,1700,"Bordeaux, in Gers",FRA:Gers,0.105
+France,1700,"Bordeaux, in Gers",FRA:Gers,0.104
 France,1700,"Bordeaux, in Tarn-et-Garonne",FRA:Tarn-et-Garonne,0.131
 France,1700,"Bordeaux, in Lot",FRA:Lot,0.06
 France,1700,Bearn,FRA:Pyrénées-Atlantiques,0.776
 France,1700,"Berry, in Indre",FRA:Indre,0.87
 France,1700,"Berry, in Cher",FRA:Cher,0.901
-France,1700,"Berry, in Nièvre",FRA:Nièvre,0.099
+France,1700,"Berry, in Nièvre",FRA:Nièvre,0.094
 France,1700,"Berry, in Creuse",FRA:Creuse,0.049
-France,1700,Montauban,FRA:Gers,0.895
+France,1700,Montauban,FRA:Gers,0.896
 France,1700,Montauban,FRA:Aveyron,1.0
 France,1700,Montauban,FRA:Lot,0.94
 France,1700,Montauban,FRA:Haute-Garonne,0.374
@@ -4480,7 +4470,7 @@ France,1700,"Poitiers, in Charente",FRA:Charente,0.1
 France,1700,"Poitiers, in Haute-Vienne",FRA:Haute-Vienne,0.119
 France,1700,"Moulins, in Allier",FRA:Allier,1.0
 France,1700,"Moulins, in Creuse",FRA:Creuse,0.746
-France,1700,"Moulins, in Nièvre",FRA:Nièvre,0.477
+France,1700,"Moulins, in Nièvre",FRA:Nièvre,0.454
 France,1700,"Moulins, in Puy-de-Dôme",FRA:Puy-de-Dôme,0.095
 France,1700,"Moulins, in Cher",FRA:Cher,0.041
 Hungary,counties 1720,Baranya,HUN:Baranya,0.914
