@@ -15,7 +15,6 @@ import io
 import re
 import subprocess
 import sys
-import textwrap
 import zipfile
 from multiprocessing import Pool
 from pathlib import Path
@@ -177,18 +176,6 @@ def commit() -> str:
     return (run("rev-parse", "HEAD") or "unknown") + (" with changes that are not committed" if run("status", "--porcelain") else "")
 
 
-def jumps(e: pd.DataFrame, h: pd.DataFrame) -> str:
-    """A warning for the readme. In 1100, 1200 and 1500 the open map uses HYDE 3.2.1 and not 3.5 (open_map/sources.csv), so our own numbers jump where
-    the two versions differ much. Empty when they no longer do, so nobody has to think of it when the open map has one version for all years."""
-    bad = h.index[h["1100"] < h["1000"] / 2]
-    if not len(bad):
-        return ""
-    p = e.pivot(index="region_id", columns="year", values="people")
-    of = " and ".join(f"{e.region[e.region_id == r].iloc[0]} " + ", ".join(f"{p.loc[r, y]:,.0f}" for y in (1000, 1100, 1200, 1300)) for r in bad)
-    return textwrap.fill(f"6. SOME JUMPS ARE NOT HISTORY. Far from old counts our map follows HYDE, and for 1100, 1200 and 1500 it still uses the older version 3.2.1, which "
-                         f"has far fewer people in some regions. So our people in 1000, 1100, 1200 and 1300 are: {of}.", 118, subsequent_indent="   ") + "\n"
-
-
 README = """hidden-census: the open map in HYDE's own file format
 Version {version} of the open map, {years}
 https://github.com/jaksy9/hidden-census
@@ -220,7 +207,7 @@ PLEASE READ BEFORE YOU USE IT
 4. Many regions have no count near the year, above all before 1500. The column "evidence" in open_map/estimates.csv
    says what a number rests on.
 5. The map was made with an AI, and no historian has checked it.
-{jump}
+
 
 WHICH CELL IS WHOSE: cells.zip
   source.asc      1 = our number, 2 = HYDE's number, -9999 = sea
@@ -301,7 +288,7 @@ def main(hyde: Path, out: Path) -> None:
     lost = np.flatnonzero(to != np.arange(n))
     assert len({to[k] for k in lost}) == 1
     text = README.format(version=__version__, years=f"{YEARS[0]} to {YEARS[-1]}", n=n, fr=[fr.low.sum() / 1e6, fr.high.sum() / 1e6, a["low"] / 1e6, a["high"] / 1e6],
-                         merged="The regions " + " and ".join(f"{reg.region[k]} ({reg.country[k]})" for k in lost), host=reg.region[to[lost[0]]], given=int(given.sum()), jump=jumps(e, om.table("hyde").set_index("region_id")), commit=commit())
+                         merged="The regions " + " and ".join(f"{reg.region[k]} ({reg.country[k]})" for k in lost), host=reg.region[to[lost[0]]], given=int(given.sum()), commit=commit())
     (out / "README.txt").write_text(text, encoding="utf-8")
 
     # for the release: files there have no folders, so one archive for each folder
