@@ -6,9 +6,9 @@ Start with [ROADMAP.md](ROADMAP.md), then read what [docs/log.md](docs/log.md) s
 
 ## One task at a time
 - Take one task from ROADMAP.md. "Done when" decides if it is finished, not your impression.
-- Work on your own branch and open one draft pull request. Never push to `main`, never merge. jaksy9 merges, and GitHub merges low risk in `docs/` and `ROADMAP.md` by itself ([REVIEW.md](REVIEW.md)).
+- Work on your own branch and open one draft pull request. Never push to `main`, never merge. GitHub merges what the reviews recommend, and jaksy9 merges changed rules for merging and whatever GitHub leaves open ([REVIEW.md](REVIEW.md#what-github-merges-by-itself)).
 - Commit and push after every finished step. The cloud machine can disappear, unpushed work with it.
-- A big task (a new file format, a new rule, a new part of the world) starts with a plan of one page as a draft pull request: goal, steps, "done when", open questions. A fresh thread builds it after jaksy9's OK.
+- A big task (a new file format, a new rule, a new part of the world) starts with a plan of one page as a draft pull request: goal, steps, "done when", open questions. A fresh thread builds it after jaksy9's OK. That the plan was merged is not this OK.
 - No side work. Put ideas under "Ideas" in ROADMAP.md.
 
 ## Before you say that you are done
@@ -16,7 +16,8 @@ Start with [ROADMAP.md](ROADMAP.md), then read what [docs/log.md](docs/log.md) s
 2. New or changed numbers: let the sub-agent `checker` open the source and compare. Do not tell it what you expect.
 3. Changed rule of the map: hidden counts before and after, all countries, misses too. Never choose a setting on the count you test it on.
 4. Update ROADMAP.md, and add one line to docs/log.md if you learned something, above all if it failed.
-5. Let the sub-agent `reviewer` read the pull request ([REVIEW.md](REVIEW.md)). Fix what is Important and let it look again, **at most three rounds**. If you think a finding is wrong, answer it with proof. It writes its verdict into the pull request itself, do not reword it. After the last verdict `MERGE` mark the pull request as ready and write no comment there: any new comment stops the automatic merge. If jaksy9 commented there in person, answer that in the project first. High risk: ask for a second review in a separate thread. Still open after three rounds: stop and say why.
+5. Let the sub-agent `reviewer` read the pull request ([REVIEW.md](REVIEW.md)). Fix what is Important and let it look again, **at most three rounds**. If you think a finding is wrong, answer it with proof. It writes its verdict into the pull request itself, do not reword it. High risk: ask for a second review in a separate thread, and never write one yourself. Still open after three rounds: stop and say why.
+6. After the last verdict `MERGE` mark the pull request as ready and write no comment there: any new comment stops the automatic merge. If jaksy9 commented there in person, answer that in the project first. Then look whether GitHub merged it. If not, the run of `auto-merge` says why. If `main` has changed, take it in and let the last reviewer look at that merge.
 
 ## Stop and ask jaksy9
 - a source with unclear rights, a licence, or anything that costs money
@@ -61,4 +62,4 @@ Every new result (number, table, picture, test score) names the commits it was m
 Leave out the sites listed in docs/log.md. If a site refuses programs, do not go round it.
 
 ## Report
-The first line is the reviewer's verdict with the risk. Then at most 10 lines: what changed, the numbers that prove it, what did not work, what jaksy9 has to decide.
+The first line is the reviewer's verdict with the risk. Then at most 10 lines: what changed, the numbers that prove it, what did not work, what jaksy9 has to decide. A real choice has its own form and may be longer ([REVIEW.md](REVIEW.md#how-a-choice-is-put-to-jaksy9)).

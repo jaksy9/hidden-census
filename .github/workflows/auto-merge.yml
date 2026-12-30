@@ -1,4 +1,4 @@
-# Merges pull requests of low risk. The conditions stand in REVIEW.md and tools/auto_merge.py.
+# Merges the pull requests that the reviews recommend. The conditions stand in REVIEW.md and tools/auto_merge.py.
 # Both events use this file as it stands on main. The only code that is fetched and run is that of main:
 # never check out a pull request here, because this job may write to main.
 name: auto-merge
