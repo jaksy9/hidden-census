@@ -46,6 +46,7 @@ THEIR_NAME = {"Область Войска Донского": "Донского 
 NEVER = {"Ковенская губерния": ("LVA",), "Курляндская губерния": ("LTU",), "Бессарабская губерния": ("UKR:Khmel'nyts'kyy", "UKR:Vinnytsya"),
          "Гродненская губерния": ("POL:Lublin",), "Виленская губерния": ("LVA",),
          "Верросский": ("LVA", "RUS")}
+BEHIND_THE_BUG = ("UKR:Volyn", "BLR:Brest")                             # so nothing of Congress Poland lies in them
 # towns close to a border, with the 6 km round them. Narva was in the district of Yamburg (ru.wikipedia.org, Ямбургский уезд),
 # Sestroretsk was Russian again from 1864 on (en.wikipedia.org, Sestroretsk)
 TOWNS = [(28.19028, 59.37722, "Yamburgsky"), (29.96378, 60.09801, "Sankt-Peterburgsky")]
@@ -236,6 +237,8 @@ def main(folder):
     second, theirs = governorates(folder, p, at, gov)
     for i in range(len(names)):
         far[:, i] += second[:, gov.index(units[i][0]) if i < len(units) else -1]
+        if i >= len(units):
+            far[np.isin(who, BEHIND_THE_BUG), i] = 1e6
         if i < len(units) and units[i][1] not in KOLA:
             far[who == "RUS:Murmansk", i] = 1e6
         if i < len(units) and units[i][0] in ("Бессарабская губерния", "Подольская губерния", "Херсонская губерния"):
@@ -251,6 +254,8 @@ def main(folder):
     # the cell of a district town belongs to its district, wherever the rough line runs
     seat = cKDTree(at).query(flat(p, [t[0] for t in towns], [t[1] for t in towns]))[1]
     own = np.array([names.index(t[2]) for t in towns])
+    right = far[seat, own] < 1e6                      # not across a border that is kept: the cell of Yampol lies over the Dniester
+    seat, own = seat[right], own[right]
     lost = sum(cand[s][d[s].argmin()] != o for s, o in zip(seat, own))
     print(f"towns whose cell lies in another district on the drawing (we move the cell): {lost} of {len(towns)}")
     cand[seat, 0], d[seat, 0] = own, -1e4
