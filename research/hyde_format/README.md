@@ -12,11 +12,11 @@
 | `SHA256SUMS.txt` | to see if a download is complete |
 
 ## Read this before you use them
-- **Ours are Europe, Japan, Korea and Mongolia** (1,006 regions, 234,647 cells). **Everything else is HYDE 3.5, unchanged,** in all three folders, also China, because the old borders behind our numbers there may not be passed on. In and near Europe HYDE's are: Turkey except for its north-west, Russia east of 60° E and south of about 45.5° N, Cyprus, the Canary Islands, Madeira, the Isle of Man and Jersey.
+- **Ours are Europe, Japan, Korea and Mongolia** (1,006 regions, 234,647 cells). **Everything else is HYDE 3.5, unchanged,** in all three folders, also China, because the old borders behind our numbers there may not be passed on. (81 cells of our regions in Korea and Mongolia count as China in HYDE. They are ours, with 78,000 people in 1800, 51,000 in HYDE.) In and near Europe HYDE's are: Turkey except for its north-west, Russia east of 60° E and south of about 45.5° N, Cyprus, the Canary Islands, Madeira, the Isle of Man and Jersey.
 - **Never add up the cells of `lower` or `upper` over several regions.** For France in 1600 that gives 11.9 to 29.1 million, the right range is 15.7 to 21.8 million (`python -m hidden_census area France 1600`).
 - **A single cell is a guess,** only the region rests on counts. The people of a region are spread mostly evenly over the land where HYDE has people in 1800, and more like HYDE where the region is large. There are no towns.
-- **Korea has 1.3 to 2.3 times the people of HYDE,** see [below](#korea-has-many-more-people-than-in-hyde).
-- **Mongolia has HYDE's own total,** rounded. It is one region without any old count. Only its people are spread a little more evenly than in HYDE.
+- **Korea has 1.3 to 2.3 times the people of HYDE** in `baseline`, see [below](#korea-has-many-more-people-than-in-hyde).
+- **Mongolia has HYDE's own total** in `baseline`, rounded. It is one region without any old count. Only its people are spread a little more evenly than in HYDE.
 - Not in the files: `urbc`, `rurc`, `uopp`, farmland, and the years between the centuries.
 
 ## Do they do what they should?
@@ -41,7 +41,7 @@
 | | 1000 | 1100 | 1200 | 1300 | 1400 | 1500 | 1600 | 1700 | 1800 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Europe, ours, million | 36.0 | 43.6 | 57.0 | 80.7 | 60.6 | 74.9 | 98.8 | 113.4 | 185.2 |
-| The same cells in HYDE, million | 35.9 | 43.6 | 60.3 | 81.6 | 59.1 | 76.4 | 98.9 | 112.5 | 182.9 |
+| The same cells in HYDE, million | 35.8 | 43.6 | 60.3 | 81.6 | 59.1 | 76.4 | 98.9 | 112.4 | 182.9 |
 | People in another region than in HYDE | 13 % | 14 % | 16 % | 15 % | 16 % | 17 % | 15 % | 16 % | 13 % |
 | People in another cell than in HYDE | 19 % | 20 % | 21 % | 20 % | 21 % | 22 % | 20 % | 21 % | 23 % |
 
@@ -66,18 +66,20 @@
 
 ![Japan, Korea and Mongolia in 1600, and the total of Korea](east_asia_1600.png)
 
+*Ryukyu, which is ours too, lies south of the picture.*
+
 | | 1000 | 1100 | 1200 | 1300 | 1400 | 1500 | 1600 | 1700 | 1800 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Japan, ours, million | 5.0 | 5.9 | 6.4 | 6.4 | 9.4 | 12.6 | 15.0 | 28.3 | 30.6 |
 | Japan in HYDE, million | 6.0 | 6.2 | 6.4 | 7.3 | 9.3 | 12.3 | 17.0 | 26.7 | 28.0 |
-| Japan, people in another region | 22 % | 21 % | 20 % | 18 % | 17 % | 18 % | 20 % | 14 % | 12 % |
+| Japan, people in another region | 22 % | 21 % | 20 % | 18 % | 17 % | 18 % | 20 % | 14 % | 13 % |
 | Japan, people in another cell | 29 % | 29 % | 28 % | 27 % | 26 % | 27 % | 30 % | 25 % | 30 % |
-| Korea, ours, million | 3.2 | 3.8 | 5.1 | 3.8 | 5.7 | 9.4 | 11.7 | 14.3 | 18.2 |
+| Korea, ours, million | 3.2 | 3.8 | 5.1 | 3.8 | 5.7 | 9.4 | 11.7 | 14.4 | 18.2 |
 | Korea in HYDE, million | 2.5 | 3.0 | 4.0 | 3.0 | 3.5 | 4.0 | 5.0 | 6.3 | 12.2 |
 | Korea, people in another region | 8 % | 9 % | 9 % | 10 % | 11 % | 11 % | 12 % | 12 % | 9 % |
 | Korea, people in another cell | 21 % | 22 % | 22 % | 22 % | 22 % | 22 % | 23 % | 24 % | 25 % |
 
-- **The total is another choice of source.** From 1400 on ours is the estimate of Kwon and Shin (1977), 14.35 million in 1700 ([table 4](https://contents.nahf.or.kr/item/level.do?levelId=edeah.d_0004_0030_0020_0030)). HYDE has 6.3 million, close to the registers of the time: 5.2 million people in 1678 and 6.8 million in 1717. A study quoted by [Park and Kim (2010, page 99)](https://accesson.kr/rks/assets/pdf/7705/journal-13-3-89.pdf) finds that only 30 to 50 % of the people stood in these registers.
+- **The total is another choice of source.** From 1400 on ours is the estimate of Kwon and Shin (1977), 14.35 million in 1700, and in 1800 theirs of 1790 ([table 4](https://contents.nahf.or.kr/item/level.do?levelId=edeah.d_0004_0030_0020_0030)). HYDE has 6.3 million, close to the registers of the time: 5.2 million people in 1678 and 6.8 million in 1717. A study quoted by [Park and Kim (2010, page 99)](https://accesson.kr/rks/assets/pdf/7705/journal-13-3-89.pdf) finds that only 30 to 50 % of the people stood in these registers.
 - **Our tests do not show which total is right.** They hide where people lived, not how many there were. Our range is wide (9.5 to 16 million in 1700), and HYDE lies outside it from 1400 to 1700. Before 1400 our total is a rough guess.
 - **Where the people lived,** in the wrong region on hidden counts, ours against HYDE: Korea 1717 5.9 and 12.8 %, 1669 8.5 and 16.3 %, 1432 8.6 and 8.5 %, so no gain there. Japan 1600 12.4 and 20.4 %, 1150 18.6 and 19.2 % ([tests.csv](../../open_map/tests.csv)).
 - **Mongolia** is not in the table: the total is HYDE's, and 8 to 9 % of the people are in another cell.
@@ -86,7 +88,7 @@
 ```
 pip install numpy pandas scipy openpyxl rasterio shapely matplotlib
 python tools/build_hyde_format.py HYDE OUT             # one minute, 1.3 GB
-python tools/check_hyde_format.py HYDE OUT             # one minute, ends with "All good."
+python tools/check_hyde_format.py HYDE OUT --save      # one minute, ends with "All good.", writes edge_by_country.csv
 python research/hyde_format/compare.py HYDE OUT ATLAS  # the tables and the pictures on this page
 ```
 `HYDE` holds the nine files `1000AD_pop.zip` to `1800AD_pop.zip` and `general_files.zip` of [HYDE 3.5](https://public.yoda.uu.nl/geo/UU01/F45D44.html), baseline. That page refuses programs, so download them by hand. The script stops if a map is not that of version 3.5, baseline. After a change of the open map, run the same three commands with a new `OUT` and correct the numbers on this page. `ATLAS`: the [Historical Atlas of the Low Countries](https://doi.org/10.34894/BTKFHV). [trial.py](trial.py) is the first trial for the plan.
@@ -95,4 +97,4 @@ python research/hyde_format/compare.py HYDE OUT ATLAS  # the tables and the pict
 Our cells: CC BY-SA 4.0, name hidden-census and HYDE, because our cells use HYDE's land and people for the pattern inside a region. All other cells: HYDE 3.5, Klein Goldewijk and others, CC BY 3.0. More in [DATA_LICENCES.md](../../DATA_LICENCES.md).
 
 ## Made with
-Code: commit `bc903c298096218e0cecde45b10d7e5a94184916`. Private data set: `b3dac065624d68a3eee273eda613093b5f1cafc1` (the public files of HYDE 3.5 and of the atlas, saved there).
+Code: commit `f545418983a5ae2bc3fb44f997d1584ef2331589`. Private data set: `b3dac065624d68a3eee273eda613093b5f1cafc1` (the public files of HYDE 3.5 and of the atlas, saved there).

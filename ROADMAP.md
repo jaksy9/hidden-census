@@ -50,6 +50,7 @@ Not decided. Add one line each.
 - The full map (`research/atlas`) still has the old numbers of Hungary in 1720 and France in 1700, and its README says that the table of 1720 by county is not openly online. Thirring 1938 prints it.
 - France by tax district around 1700: the reports of 1696 to 1699 also differ from Vauban in Provence, Poitiers and the Three Bishoprics ([france_1700.csv](open_map/how_it_was_made/france_1700.csv)). Boulainvilliers 1752 (8 volumes, free of rights) prints long extracts of them, often with people by district or town. With it Flanders could be counted inside the borders of today, Soissons by its seven districts, and Burgundy perhaps too.
 - `research/england/england_ground.py` and `research/china/china_maps.py` read HYDE 3.2.1 from a folder `hyde32`. `get_private_files.py` no longer fetches it, because both maps have HYDE 3.5 in all years.
+- The sources of the country totals (`research/atlas/totals.py`, such as Kwon and Shin 1977 for Korea) stand in [docs/sources.md](docs/sources.md), but not in `open_map/sources.csv`, which names only those of the counts. [DATA_LICENCES.md](DATA_LICENCES.md) says that every source stands there.
 - A script for the list of map cells with their regions of today, and for the pictures of the full map. We have only the results.
 - Three names of Chinese regions are misspelt in `research/atlas/atlas_regions_free.csv` (Chengdufu, Lan Zhoufu, Suntian Fu). `open_map/regions.csv` has them right.
 
