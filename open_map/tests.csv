@@ -1,7 +1,11 @@
 country,hidden_year,also_hidden,units,years_to_closest_count,our_rule,straight_line,closest_count_copied,background_only,HYDE,can_be_repeated
-France,1328,,21,372,8.8,10.3,10.3,8.9,9.2,yes: python -m hidden_census hide
+France,1328,,21,372,9.9,11.4,11.4,8.9,9.2,yes: python -m hidden_census hide
 France,1328,1700,21,473,8.9,9.2,9.2,8.9,9.2,yes: python -m hidden_census hide
-France,1700,,28,101,8.8,8.5,8.3,8.8,8.5,yes: python -m hidden_census hide
+France,1700,,112,101,9.5,9.3,9.1,9.0,9.1,yes: python -m hidden_census hide
+Hungary,1495,,17,225,24.4,28.0,28.0,19.6,20.8,yes: python -m hidden_census hide
+Hungary,1720,,19,67,17.3,17.2,14.6,20.4,19.6,yes: python -m hidden_census hide
+Hungary,1787,,19,18,3.1,3.1,2.4,10.6,11.0,yes: python -m hidden_census hide
+Hungary,1787,1805,19,67,12.3,14.6,14.6,10.6,11.0,yes: python -m hidden_census hide
 Spain,1510,,23,84,10.4,10.2,10.2,20.5,23.2,yes: python -m hidden_census hide
 Spain,1594,,20,84,6.8,6.9,8.7,17.8,20.7,yes: python -m hidden_census hide
 Portugal,1527,,6,173,4.2,5.3,5.3,9.0,13.0,yes: python -m hidden_census hide
@@ -46,7 +50,6 @@ Poland,1578,,9,72,8.6,8.7,8.7,9.8,10.9,yes: python -m hidden_census hide
 Poland,1662,1650,8,84,9.9,10.0,12.4,9.3,9.9,yes: python -m hidden_census hide
 Norway,1665,,18,104,10.6,11.0,11.0,13.0,12.2,yes: python -m hidden_census hide
 Denmark,1769,1787,3,32,2.3,2.7,2.7,1.8,4.3,yes: python -m hidden_census hide
-Hungary,1495,,17,225,20.4,21.2,21.2,19.6,20.8,yes: python -m hidden_census hide
 Czech lands and Slovakia,1702,,9,98,4.6,4.6,4.6,4.7,5.8,yes: python -m hidden_census hide
 "Russia, Ukraine, Belarus, Baltic",1795,,117,10,14.9,14.7,22.6,22.6,22.2,yes: python -m hidden_census hide
 Romania,1844,1772,23,44,11.1,11.1,11.1,11.1,12.0,yes: python -m hidden_census hide

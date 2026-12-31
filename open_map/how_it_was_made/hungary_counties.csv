@@ -1,0 +1,64 @@
+page,region,unit,people_1720,people_1787,role,remark
+35,Duna jobbpartja,Baranya,36538,183952,unit,
+35,Duna jobbpartja,Fejér,20702,110938,unit,
+35,Duna jobbpartja,Győr,30561,,unit,"1787: one printed number for Győr and Moson together (brace), see the joint row."
+35,Duna jobbpartja,Moson,35054,,unit,"1787: one printed number for Győr and Moson together (brace), see the joint row."
+35,Duna jobbpartja,Győr + Moson,,128584,unit,"Joint row: the book prints one number of 1787 for Győr and Moson together (brace); 1720 is printed separately, see their own rows."
+35,Duna jobbpartja,Komárom,30736,,unit,"1787: one printed number for Komárom and Esztergom together (brace), see the joint row."
+35,Duna jobbpartja,Esztergom,15135,,unit,"1787: one printed number for Komárom and Esztergom together (brace), see the joint row. Footnote 1: 'Esztergom vármegyét a Duna jobbpartjához kellett vennünk, mivel 1787-ben Komárommal együtt mutattatott ki.' = We had to put Esztergom county under the right bank of the Danube, because in 1787 it was shown together with Komárom."
+35,Duna jobbpartja,Komárom + Esztergom,,150159,unit,"Joint row: the book prints one number of 1787 for Komárom and Esztergom together (brace); 1720 is printed separately, see their own rows. Footnote 1: 'Esztergom vármegyét a Duna jobbpartjához kellett vennünk, mivel 1787-ben Komárommal együtt mutattatott ki.' = We had to put Esztergom county under the right bank of the Danube, because in 1787 it was shown together with Komárom."
+35,Duna jobbpartja,Somogy,29429,166124,unit,
+35,Duna jobbpartja,Sopron,83277,158919,unit,
+35,Duna jobbpartja,Tolna,13552,133557,unit,
+35,Duna jobbpartja,Vas,118606,224899,unit,
+35,Duna jobbpartja,Veszprém,35999,143406,unit,
+35,Duna jobbpartja,Zala,58332,226069,unit,
+35,Duna jobbpartja,Együtt,507921,1626607,subtotal,
+35,Duna balpartja,Árva,22758,74144,unit,
+35,Duna balpartja,Bars,52814,107289,unit,
+35,Duna balpartja,Hont,63278,103405,unit,
+35,Duna balpartja,Liptó,14626,56968,unit,
+35,Duna balpartja,Nógrád,30423,148084,unit,
+35,Duna balpartja,Nyitra,125833,294968,unit,
+35,Duna balpartja,Pozsony,88768,233972,unit,
+35,Duna balpartja,Trencsén,65767,220073,unit,
+35,Duna balpartja,Túróc,17715,37190,unit,
+35,Duna balpartja,Zólyom,26711,67722,unit,
+35,Duna balpartja,Együtt,508693,1343815,subtotal,
+35,Duna-Tisza köze,Bács-Bodrog,32608,227491,unit,"Footnote 2 (at the number of 1720): 'Bács-Bodrog vármegyéhez számítottuk 1720-ban a dunai és tiszai határőrséget, melynek területe nagyrészt a mai Bács-Bodrog vármegye területéből került ki.' = To Bács-Bodrog county we counted in 1720 the Danube and Tisza military frontier, whose territory came mostly from the area of today's Bács-Bodrog county."
+35,Duna-Tisza köze,Békés,6230,,unit,"1787: one printed number for Békés, Csanád and Csongrád together (brace), see the joint row. Footnote 3: 'Békés és Csanád vármegyét a Duna-Tisza közéhez kellett számítanunk, mivel az 1787. évi népszámlálás Csongráddal együtt mutatta ki.' = We had to count Békés and Csanád counties to the Danube-Tisza region, because the census of 1787 showed them together with Csongrád."
+35,Duna-Tisza köze,Csanád,2508,,unit,"1787: one printed number for Békés, Csanád and Csongrád together (brace), see the joint row. Footnote 3: 'Békés és Csanád vármegyét a Duna-Tisza közéhez kellett számítanunk, mivel az 1787. évi népszámlálás Csongráddal együtt mutatta ki.' = We had to count Békés and Csanád counties to the Danube-Tisza region, because the census of 1787 showed them together with Csongrád."
+35,Duna-Tisza köze,Csongrád,9701,,unit,"1787: one printed number for Békés, Csanád and Csongrád together (brace), see the joint row."
+35,Duna-Tisza köze,Békés + Csanád + Csongrád,,167607,unit,"Joint row: the book prints one number of 1787 for Békés, Csanád and Csongrád together (brace); 1720 is printed separately, see their own rows. Footnote 3: 'Békés és Csanád vármegyét a Duna-Tisza közéhez kellett számítanunk, mivel az 1787. évi népszámlálás Csongráddal együtt mutatta ki.' = We had to count Békés and Csanád counties to the Danube-Tisza region, because the census of 1787 showed them together with Csongrád."
+35,Duna-Tisza köze,Heves,40490,180801,unit,
+35,Duna-Tisza köze,Jász-Kunság,20580,93823,unit,
+35,Duna-Tisza köze,Pest,88213,323119,unit,
+35,Duna-Tisza köze,Együtt,200330,992841,subtotal,
+35,Tisza jobbpartja,Abaúj-Torna,21759,140692,unit,
+35,Tisza jobbpartja,Bereg,22480,,unit,"1787: one printed number for Bereg and Ugocsa together (brace), see the joint row."
+35,Tisza jobbpartja,Ugocsa,8607,,unit,"1787: one printed number for Bereg and Ugocsa together (brace), see the joint row. Footnote 6: 'Ugocsa vármegyét ide kellett számítani, mivel az 1787. évi népszámlálás Bereggel együtt mutatta ki.' = Ugocsa county had to be counted here, because the census of 1787 showed it together with Bereg."
+35,Tisza jobbpartja,Bereg + Ugocsa,,90490,unit,"Joint row: the book prints one number of 1787 for Bereg and Ugocsa together (brace); 1720 is printed separately, see their own rows. Footnote 6: 'Ugocsa vármegyét ide kellett számítani, mivel az 1787. évi népszámlálás Bereggel együtt mutatta ki.' = Ugocsa county had to be counted here, because the census of 1787 showed it together with Bereg."
+35,Tisza jobbpartja,Borsod,20009,136685,unit,
+35,Tisza jobbpartja,Gömör-Kishont,28927,135019,unit,
+35,Tisza jobbpartja,Sáros,41885,142762,unit,
+35,Tisza jobbpartja,Szepes,28881,151647,unit,
+35,Tisza jobbpartja,Ung,22056,58073,unit,
+35,Tisza jobbpartja,Zemplén,60348,209184,unit,
+35,Tisza jobbpartja,Együtt,254952,1064552,subtotal,
+36,Tisza balpartja,Bihar,86654,347649,unit,
+36,Tisza balpartja,Hajdú,4731,28225,unit,Footnote 7 (at the number of 1720): 'Hajdú kerület.' = Hajdú district. Footnote 8 (at the number of 1787): 'Hajdú városok.' = Hajdú towns.
+36,Tisza balpartja,Máramaros,36983,85814,unit,
+36,Tisza balpartja,Szabolcs,26324,108749,unit,
+36,Tisza balpartja,Szatmár,47694,150543,unit,Footnote 9 (at the number of 1720): 'Kővár vidékével együtt.' = Together with the Kővár district.
+36,Tisza balpartja,Együtt,202386,720980,subtotal,
+36,Tisza-Maros szöge,Arad,5255,153433,unit,
+36,Tisza-Maros szöge,Krassó,,188469,unit,"1720: one printed number for Krassó, Temes and Torontál together (brace), see the joint row."
+36,Tisza-Maros szöge,Temes,,225044,unit,"1720: one printed number for Krassó, Temes and Torontál together (brace), see the joint row."
+36,Tisza-Maros szöge,Torontál,,152088,unit,"1720: one printed number for Krassó, Temes and Torontál together (brace), see the joint row."
+36,Tisza-Maros szöge,Krassó + Temes + Torontál,38324,,unit,"Joint row: the book prints one number of 1720 for Krassó, Temes and Torontál together (brace); 1787 is printed separately, see their own rows."
+36,Tisza-Maros szöge,Együtt,43579,719034,subtotal,
+36,Összefoglalás,Magyarország,1717861,6467829,subtotal,"Line of the summary: Hungary, the six regions above together."
+36,Összefoglalás,Erdély,864737,1440986,unit,"Line of the summary, no counties given. Footnote 11 (at the number of 1720): 'Hozzászámítva Közép-Szolnok, Kraszna és Zaránd vármegyéket.' = Including the counties Közép-Szolnok, Kraszna and Zaránd."
+36,Összefoglalás,Horvátország,,647017,unit,"Line of the summary, no counties given. 1720: only a dot is printed, no number."
+36,Összefoglalás,Határőrvidék,,709353,unit,"Line of the summary (Military Frontier), no parts given. 1720: only a dot is printed, no number."
+36,Összefoglalás,Mindössze,,9265185,total,"1720: only a dot is printed, no number."

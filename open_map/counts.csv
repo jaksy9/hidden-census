@@ -428,34 +428,6 @@ France,1801,1811,Yonne,325994.0,people,count,insee
 France,1801,1821,Yonne,332905.0,people,count,insee
 France,1801,1831,Yonne,352487.0,people,count,insee
 France,1801,1836,Yonne,355237.0,people,count,insee
-France,1700,1700,Paris (city),720000.0,people,count,vauban
-France,1700,1700,Paris (generality),856938.0,people,count,vauban
-France,1700,1700,Orleans,607165.0,people,count,vauban
-France,1700,1700,Tours,1069616.0,people,count,vauban
-France,1700,1700,Brittany,1655000.0,people,count,vauban
-France,1700,1700,Normandy,1540000.0,people,count,vauban
-France,1700,1700,Picardy,519500.0,people,count,vauban
-France,1700,1700,Artois,211869.0,people,count,vauban
-France,1700,1700,Flanders and Hainaut,582241.0,people,count,vauban
-France,1700,1700,Three Bishoprics,156599.0,people,count,vauban
-France,1700,1700,Champagne,693244.0,people,count,vauban
-France,1700,1700,Soissons,611004.0,people,count,vauban
-France,1700,1700,Burgundy with Bresse,1266359.0,people,count,vauban
-France,1700,1700,Lyonnais,363000.0,people,count,vauban
-France,1700,1700,Franche-Comte,340720.0,people,count,vauban
-France,1700,1700,Alsace,245000.0,people,count,vauban
-France,1700,1700,Dauphine,543585.0,people,count,vauban
-France,1700,1700,Provence,639895.0,people,count,vauban
-France,1700,1700,Languedoc,1441000.0,people,count,vauban
-France,1700,1700,Roussillon,80369.0,people,count,vauban
-France,1700,1700,Auvergne,557068.0,people,count,vauban
-France,1700,1700,Bordeaux,1482304.0,people,count,vauban
-France,1700,1700,Bearn,241094.0,people,count,vauban
-France,1700,1700,Montauban,788600.0,people,count,vauban
-France,1700,1700,Limoges,585000.0,people,count,vauban
-France,1700,1700,La Rochelle,360000.0,people,count,vauban
-France,1700,1700,Poitiers,612621.0,people,count,vauban
-France,1700,1700,Moulins,324332.0,people,count,vauban
 France,1328,1328,"Normandy, Rouen and the Vexin",307379.0,hearths,tax list,lot
 France,1328,1328,Paris,116986.0,hearths,tax list,lot
 France,1328,1328,Senlis and Valois,74998.0,hearths,tax list,lot
@@ -3128,10 +3100,6 @@ Germany,part 1283,1283,Schleswig-Holstein,453907.1,"people, estimated",estimate,
 Germany,part 1283,1283,rest,7923751.3,"people, estimated",rest of the country total,territories
 Germany,part 1353,1353,Schleswig-Holstein,248568.2,"people, estimated",estimate,territories
 Germany,part 1353,1353,rest,7316154.6,"people, estimated",rest of the country total,territories
-Hungary,part 1720,1720,Fejér,34476.6,"people, raised for those left out",estimate,kovacs
-Hungary,part 1720,1720,Tolna,22569.2,"people, raised for those left out",estimate,kovacs
-Hungary,part 1720,1720,Békés and Csongrád,33605.6,"people, raised for those left out",estimate,kovacs
-Hungary,part 1720,1720,rest,1643733.0,"people, raised for those left out",rest of the country total,kovacs
 Romania,part 1720,1720,Banat,48712.2,"people, raised for those left out",estimate,kovacs
 Romania,part 1720,1720,rest,2878300.0,"people, raised for those left out",rest of the country total,kovacs
 Balkans,part 1720,1720,Bačka,41125.5,"people, raised for those left out",estimate,kovacs
@@ -4317,3 +4285,153 @@ Switzerland,Swiss cantons 1798,1798,Valais,60528.0,people,count,schuler
 Switzerland,Swiss cantons 1798,1798,Neuchâtel,46615.0,people,count,schuler
 Switzerland,Swiss cantons 1798,1798,Genève,47174.0,people,count,schuler
 Switzerland,Swiss cantons 1798,1798,Jura,31439.0,people,count,schuler
+France,1700,1700,Paris (city),720000.0,people,count,vauban
+France,1700,1700,"Paris (generality), in Seien-et-Marne",194512.4,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Paris (generality), in Yonne",157376.4,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Paris (generality), in Oise",133234.7,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Paris (generality), in Yvelines",102714.5,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Paris (generality), in Val-d'Oise",70732.5,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Paris (generality), in Essonne",54772.9,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Paris (generality), in Eure-et-Loir",24873.8,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Paris (generality), in Seine-Saint-Denis",23435.8,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Paris (generality), in Aube",23170.0,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Paris (generality), in Loiret",20377.0,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Paris (generality), in Hauts-de-Seine",19247.8,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Paris (generality), in Val-de-Marne",17709.4,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Paris (generality), in Nièvre",14780.7,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Orleans, in Loiret",184280.6,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Orleans, in Eure-et-Loir",149727.2,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Orleans, in Loir-et-Cher",148576.7,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Orleans, in Nièvre",42568.8,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Orleans, in Yonne",28940.0,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Orleans, in Essonne",16643.3,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Orleans, in Yvelines",16499.9,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Orleans, in Indre",14401.5,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Orleans, in Cher",5527.0,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Tours, in Maine-et-Loire",321370.7,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Tours, in Sarthe",254556.9,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Tours, in Indre-et-Loire",208008.0,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Tours, in Mayenne",205399.9,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Tours, in Vienne",37922.4,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Tours, in Loir-et-Cher",18963.0,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Tours, in Orne",12779.9,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Tours, in Deux-Sèvres",10615.3,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,Brittany,1655000.0,people,count,vauban
+France,1700,1700,"Normandy, in Seine-Maritime",322893.6,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Normandy, in Manche",321130.9,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Normandy, in Calvados",308008.4,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Normandy, in Eure",272354.3,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Normandy, in Orne",245841.7,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Normandy, in Eure-et-Loir",31524.3,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Normandy, in Oise",19188.3,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Normandy, in Yvelines",9943.4,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Normandy, in Val-d'Oise",9115.1,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Picardy, in Somme",346689.7,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Picardy, in Pas-de-Calais",81710.5,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Picardy, in Oise",64121.4,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Picardy, in Aisne",26978.4,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,Artois,211869.0,people,count,vauban
+France,1700,1700,Flanders and Hainaut,405222.0,people; Walloon Flanders as in the report that Vauban used,count,levasseur
+France,1700,1700,Three Bishoprics,156599.0,people,count,vauban
+France,1700,1700,"Champagne, in Marne",243233.4,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Champagne, in Haute-Marne",155941.2,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Champagne, in Ardennes",148560.0,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Champagne, in Aube",125781.7,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Champagne, in Meuse",19727.7,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Soissons, in Aisne",240918.6,"people, as in the report that Vauban used, province divided by hearths",count,levasseur_doisy
+France,1700,1700,"Soissons, in Oise",81581.4,"people, as in the report that Vauban used, province divided by hearths",count,levasseur_doisy
+France,1700,1700,"Lyonnais, in Loire",200411.0,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Lyonnais, in Rhône",162589.0,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Franche-Comte, in Jura",137572.7,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Franche-Comte, in Doubs",105432.4,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Franche-Comte, in Haute-Saône",97714.9,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Alsace, in Bas-Rhin",143097.8,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Alsace, in Haute-Rhin",81258.9,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Alsace, in Territoire de Belfort",13636.8,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,Dauphine,543585.0,people,count,vauban
+France,1700,1700,Provence,639895.0,people,count,vauban
+France,1700,1700,"Languedoc, in Gard",227301.2,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Languedoc, in Hérault",220036.4,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Languedoc, in Tarn",200882.8,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Languedoc, in Ardèche",180082.2,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Languedoc, in Aude",178085.5,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Languedoc, in Haute-Garonne",153835.1,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Languedoc, in Haute-Loire",103683.0,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Languedoc, in Lozère",99165.2,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Languedoc, in Ariège",38492.9,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Languedoc, in Tarn-et-Garonne",30882.6,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Languedoc, in Pyrénées-Orientales",8552.9,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,Roussillon,80369.0,people,count,vauban
+France,1700,1700,"Auvergne, in Puy-de-Dôme",310041.3,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Auvergne, in Cantal",166755.6,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Auvergne, in Haute-Loire",74435.4,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Auvergne, in Lozère",5835.7,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Bordeaux, in Gironde",460117.4,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Bordeaux, in Dordogne",457569.3,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Bordeaux, in Lot-et-Garonne",231746.2,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Bordeaux, in Landes",167525.6,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Bordeaux, in Pyrénées-Atlantiques",69566.2,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Bordeaux, in Hautes-Pyrénées",47984.7,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Bordeaux, in Gers",21960.6,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Bordeaux, in Tarn-et-Garonne",17254.6,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Bordeaux, in Lot",8579.3,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,Bearn,241094.0,people,count,vauban
+France,1700,1700,"Berry, in Indre",96149.9,"people, as in the report; not in Vauban, province divided by hearths",count,levasseur_doisy
+France,1700,1700,"Berry, in Cher",85439.9,"people, as in the report; not in Vauban, province divided by hearths",count,levasseur_doisy
+France,1700,1700,"Berry, in Nièvre",13395.3,"people, as in the report; not in Vauban, province divided by hearths",count,levasseur_doisy
+France,1700,1700,"Berry, in Creuse",6246.9,"people, as in the report; not in Vauban, province divided by hearths",count,levasseur_doisy
+France,1700,1700,Montauban,788600.0,people,count,vauban
+France,1700,1700,"Limoges, in Corrèze",191432.0,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Limoges, in Charente",187725.1,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Limoges, in Haute-Vienne",179944.8,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Limoges, in Creuse",25898.1,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"La Rochelle, in Charente-Maritime",277068.9,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"La Rochelle, in Charente",82931.1,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Poitiers, in Vendée",203905.4,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Poitiers, in Deux-Sèvres",190773.9,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Poitiers, in Vienne",163667.2,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Poitiers, in Charente",30052.6,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Poitiers, in Haute-Vienne",24221.9,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Moulins, in Allier",128947.4,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Moulins, in Creuse",94522.0,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Moulins, in Nièvre",64472.2,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Moulins, in Puy-de-Dôme",32496.7,"people, province divided by hearths",count,vauban_doisy
+France,1700,1700,"Moulins, in Cher",3893.6,"people, province divided by hearths",count,vauban_doisy
+Hungary,counties 1720,1720,Baranya,35409.1,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Borsod-Abaúj-Zemplén,54343.6,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Bács-Kiskun,36784.6,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Békés,11214.7,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Csongrád,11430.5,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Fejér,25883.9,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Gyor-Moson-Sopron,82224.9,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Hajdú-Bihar,35611.0,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Heves,19344.2,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Jász-Nagykun-Szolnok,24558.5,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Komárom-Esztergom,29142.3,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Nógrád,26494.6,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Pest,85023.8,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Somogy,27102.3,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Szabolcs-Szatmár-Bereg,43718.9,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Tolna,12581.2,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Vas,68269.6,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Veszprém,50842.3,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1720,1720,Zala,33048.6,"people, worked out from taxed households, shared out over counties of today",tax list,thirring
+Hungary,counties 1787,1787,Baranya,185322.8,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Borsod-Abaúj-Zemplén,291475.2,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Bács-Kiskun,170893.0,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Békés,96225.6,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Csongrád,84431.8,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Fejér,134235.5,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Gyor-Moson-Sopron,163074.9,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Hajdú-Bihar,154462.6,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Heves,86530.5,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Jász-Nagykun-Szolnok,111565.5,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Komárom-Esztergom,91098.7,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Nógrád,110339.6,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Pest,288997.4,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Somogy,148383.0,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Szabolcs-Szatmár-Bereg,156645.5,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Tolna,110447.1,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Vas,130860.5,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Veszprém,191032.5,"people, shared out over counties of today",count,thirring
+Hungary,counties 1787,1787,Zala,122970.5,"people, shared out over counties of today",count,thirring
