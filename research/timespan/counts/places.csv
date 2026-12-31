@@ -8,24 +8,24 @@ Balkans,Turkey 1950,TUR:Edirne,TUR:Edirne,1
 Balkans,Turkey 1950,TUR:Kirklareli,TUR:Kirklareli,1
 Balkans,Turkey 1950,TUR:Tekirdag,TUR:Tekirdag,1
 Denmark,Faroe Islands,Faroe Islands,FRO:Eysturoyar,1
-Poland,districts 1858,POL:Podlachian,POL:Podlachian,0.475
-Poland,districts 1897,POL:Podlachian,POL:Podlachian,0.638
+Poland,districts 1858,POL:Podlachian,POL:Podlachian,0.425
+Poland,districts 1897,POL:Podlachian,POL:Podlachian,0.607
 "Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,MDA:Cahul,MDA:Cahul,1
-"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,MDA:Causeni,MDA:Causeni,0.915
+"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,MDA:Causeni,MDA:Causeni,0.857
 "Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,MDA:Cimişlia,MDA:Cimişlia,1
 "Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,MDA:Comrat,MDA:Comrat,1
 "Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,MDA:Edineţ,MDA:Edineţ,1
 "Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,MDA:Făleşti,MDA:Făleşti,1
 "Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,MDA:Hîncesti,MDA:Hîncesti,1
 "Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,MDA:Orhei,MDA:Orhei,0.873
-"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,MDA:Rezina,MDA:Rezina,0.598
+"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,MDA:Rezina,MDA:Rezina,0.641
 "Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,MDA:Rîşcani,MDA:Rîşcani,1
 "Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,MDA:Sîngerei,MDA:Sîngerei,0.956
 "Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,MDA:Teleneşti,MDA:Teleneşti,1
 "Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,MDA:Ungheni,MDA:Ungheni,1
 "Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,MDA:Ștefan Vodă,MDA:Ștefan Vodă,0.41
-"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,UKR:Chernivtsi,UKR:Chernivtsi,0.212
-"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,UKR:Odessa,UKR:Odessa,0.363
+"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,UKR:Chernivtsi,UKR:Chernivtsi,0.335
+"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,UKR:Odessa,UKR:Odessa,0.35
 "Russia, Ukraine, Belarus, Baltic",East Prussia 1846,RUS:Kaliningrad,RUS:Kaliningrad,1
 "Russia, Ukraine, Belarus, Baltic",East Prussia 1933,RUS:Kaliningrad,RUS:Kaliningrad,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,BLR:Brest,BLR:Brest,1
@@ -49,14 +49,14 @@ Poland,districts 1897,POL:Podlachian,POL:Podlachian,0.638
 "Russia, Ukraine, Belarus, Baltic",districts 1858,EST:Valga,EST:Valga,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,EST:Viljandi,EST:Viljandi,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,EST:Võru,EST:Võru,1
-"Russia, Ukraine, Belarus, Baltic",districts 1858,LTU:Alytaus,LTU:Alytaus,0.569
-"Russia, Ukraine, Belarus, Baltic",districts 1858,LTU:Kauno,LTU:Kauno,0.864
-"Russia, Ukraine, Belarus, Baltic",districts 1858,LTU:Klaipedos,LTU:Klaipedos,0.373
-"Russia, Ukraine, Belarus, Baltic",districts 1858,LTU:Panevezio,LTU:Panevezio,0.782
-"Russia, Ukraine, Belarus, Baltic",districts 1858,LTU:Taurages,LTU:Taurages,0.786
+"Russia, Ukraine, Belarus, Baltic",districts 1858,LTU:Alytaus,LTU:Alytaus,0.614
+"Russia, Ukraine, Belarus, Baltic",districts 1858,LTU:Kauno,LTU:Kauno,0.897
+"Russia, Ukraine, Belarus, Baltic",districts 1858,LTU:Klaipedos,LTU:Klaipedos,0.519
+"Russia, Ukraine, Belarus, Baltic",districts 1858,LTU:Panevezio,LTU:Panevezio,1
+"Russia, Ukraine, Belarus, Baltic",districts 1858,LTU:Taurages,LTU:Taurages,0.792
 "Russia, Ukraine, Belarus, Baltic",districts 1858,LTU:Telšiai,LTU:Telšiai,1
-"Russia, Ukraine, Belarus, Baltic",districts 1858,LTU:Utenos,LTU:Utenos,0.892
-"Russia, Ukraine, Belarus, Baltic",districts 1858,LTU:Vilniaus,LTU:Vilniaus,0.954
+"Russia, Ukraine, Belarus, Baltic",districts 1858,LTU:Utenos,LTU:Utenos,1
+"Russia, Ukraine, Belarus, Baltic",districts 1858,LTU:Vilniaus,LTU:Vilniaus,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,LTU:Šiauliai,LTU:Šiauliai,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,LVA:all,LVA:all,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,MDA:Causeni,MDA:Causeni,1
@@ -73,24 +73,24 @@ Poland,districts 1897,POL:Podlachian,POL:Podlachian,0.638
 "Russia, Ukraine, Belarus, Baltic",districts 1858,MDA:Ungheni,MDA:Ungheni,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,MDA:Ștefan Vodă,MDA:Ștefan Vodă,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Arkhangel'sk,RUS:Arkhangel'sk,1
-"Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Astrakhan',RUS:Astrakhan',1
+"Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Astrakhan',RUS:Astrakhan',0.923
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Bashkortostan,RUS:Bashkortostan,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Belgorod,RUS:Belgorod,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Bryansk,RUS:Bryansk,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Chelyabinsk,RUS:Chelyabinsk,1
-"Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Chuvash,RUS:Chuvash,0.839
-"Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Crimea,RUS:Crimea,0.921
+"Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Chuvash,RUS:Chuvash,1
+"Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Crimea,RUS:Crimea,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Ivanovo,RUS:Ivanovo,1
-"Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Kalmyk,RUS:Kalmyk,0.74
+"Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Kalmyk,RUS:Kalmyk,0.835
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Kaluga,RUS:Kaluga,1
-"Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Karelia,RUS:Karelia,0.77
+"Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Karelia,RUS:Karelia,0.784
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Khanty-Mansiy,RUS:Khanty-Mansiy,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Kirov,RUS:Kirov,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Komi,RUS:Komi,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Kostroma,RUS:Kostroma,1
-"Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Krasnodar,RUS:Krasnodar,0.682
+"Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Krasnodar,RUS:Krasnodar,0.674
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Kursk,RUS:Kursk,1
-"Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Leningrad,RUS:Leningrad,0.952
+"Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Leningrad,RUS:Leningrad,0.935
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Lipetsk,RUS:Lipetsk,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Mariy-El,RUS:Mariy-El,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Mordovia,RUS:Mordovia,1
@@ -100,11 +100,11 @@ Poland,districts 1897,POL:Podlachian,POL:Podlachian,0.638
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Nizhegorod,RUS:Nizhegorod,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Novgorod,RUS:Novgorod,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Orel,RUS:Orel,1
-"Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Orenburg,RUS:Orenburg,0.761
+"Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Orenburg,RUS:Orenburg,0.766
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Penza,RUS:Penza,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Perm',RUS:Perm',1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Pskov,RUS:Pskov,1
-"Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Rostov,RUS:Rostov,0.949
+"Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Rostov,RUS:Rostov,0.961
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Ryazan',RUS:Ryazan',1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Samara,RUS:Samara,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Saratov,RUS:Saratov,1
@@ -123,23 +123,23 @@ Poland,districts 1897,POL:Podlachian,POL:Podlachian,0.638
 "Russia, Ukraine, Belarus, Baltic",districts 1858,RUS:Yaroslavl',RUS:Yaroslavl',1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Cherkasy,UKR:Cherkasy,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Chernihiv,UKR:Chernihiv,1
-"Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Chernivtsi,UKR:Chernivtsi,0.212
+"Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Chernivtsi,UKR:Chernivtsi,0.335
 "Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Dnipropetrovs'k,UKR:Dnipropetrovs'k,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Donets'k,UKR:Donets'k,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Kharkiv,UKR:Kharkiv,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Kherson,UKR:Kherson,1
-"Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Khmel'nyts'kyy,UKR:Khmel'nyts'kyy,0.952
+"Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Khmel'nyts'kyy,UKR:Khmel'nyts'kyy,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Kiev,UKR:Kiev,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Kirovohrad,UKR:Kirovohrad,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Luhans'k,UKR:Luhans'k,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Mykolayiv,UKR:Mykolayiv,1
-"Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Odessa,UKR:Odessa,0.855
+"Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Odessa,UKR:Odessa,0.86
 "Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Poltava,UKR:Poltava,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Rivne,UKR:Rivne,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Sumy,UKR:Sumy,1
-"Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Ternopil',UKR:Ternopil',0.105
+"Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Ternopil',UKR:Ternopil',0.171
 "Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Vinnytsya,UKR:Vinnytsya,1
-"Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Volyn,UKR:Volyn,0.955
+"Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Volyn,UKR:Volyn,0.94
 "Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Zaporizhzhya,UKR:Zaporizhzhya,1
 "Russia, Ukraine, Belarus, Baltic",districts 1858,UKR:Zhytomyr,UKR:Zhytomyr,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,BLR:Brest,BLR:Brest,1
@@ -164,14 +164,14 @@ Poland,districts 1897,POL:Podlachian,POL:Podlachian,0.638
 "Russia, Ukraine, Belarus, Baltic",districts 1897,EST:Viljandi,EST:Viljandi,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,EST:Võru,EST:Võru,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,LTU:Alytaus,LTU:Alytaus,1
-"Russia, Ukraine, Belarus, Baltic",districts 1897,LTU:Kauno,LTU:Kauno,0.953
-"Russia, Ukraine, Belarus, Baltic",districts 1897,LTU:Klaipedos,LTU:Klaipedos,0.373
-"Russia, Ukraine, Belarus, Baltic",districts 1897,LTU:Marijampoles,LTU:Marijampoles,0.927
-"Russia, Ukraine, Belarus, Baltic",districts 1897,LTU:Panevezio,LTU:Panevezio,0.782
-"Russia, Ukraine, Belarus, Baltic",districts 1897,LTU:Taurages,LTU:Taurages,0.961
+"Russia, Ukraine, Belarus, Baltic",districts 1897,LTU:Kauno,LTU:Kauno,1
+"Russia, Ukraine, Belarus, Baltic",districts 1897,LTU:Klaipedos,LTU:Klaipedos,0.519
+"Russia, Ukraine, Belarus, Baltic",districts 1897,LTU:Marijampoles,LTU:Marijampoles,0.964
+"Russia, Ukraine, Belarus, Baltic",districts 1897,LTU:Panevezio,LTU:Panevezio,1
+"Russia, Ukraine, Belarus, Baltic",districts 1897,LTU:Taurages,LTU:Taurages,0.967
 "Russia, Ukraine, Belarus, Baltic",districts 1897,LTU:Telšiai,LTU:Telšiai,1
-"Russia, Ukraine, Belarus, Baltic",districts 1897,LTU:Utenos,LTU:Utenos,0.892
-"Russia, Ukraine, Belarus, Baltic",districts 1897,LTU:Vilniaus,LTU:Vilniaus,0.954
+"Russia, Ukraine, Belarus, Baltic",districts 1897,LTU:Utenos,LTU:Utenos,1
+"Russia, Ukraine, Belarus, Baltic",districts 1897,LTU:Vilniaus,LTU:Vilniaus,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,LTU:Šiauliai,LTU:Šiauliai,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,LVA:all,LVA:all,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,MDA:Cahul,MDA:Cahul,1
@@ -195,18 +195,18 @@ Poland,districts 1897,POL:Podlachian,POL:Podlachian,0.638
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Bryansk,RUS:Bryansk,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Chelyabinsk,RUS:Chelyabinsk,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Chuvash,RUS:Chuvash,1
-"Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Crimea,RUS:Crimea,0.921
+"Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Crimea,RUS:Crimea,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Ivanovo,RUS:Ivanovo,1
-"Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Kalmyk,RUS:Kalmyk,0.777
+"Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Kalmyk,RUS:Kalmyk,0.926
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Kaluga,RUS:Kaluga,1
-"Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Karelia,RUS:Karelia,0.77
+"Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Karelia,RUS:Karelia,0.784
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Khanty-Mansiy,RUS:Khanty-Mansiy,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Kirov,RUS:Kirov,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Komi,RUS:Komi,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Kostroma,RUS:Kostroma,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Krasnodar,RUS:Krasnodar,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Kursk,RUS:Kursk,1
-"Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Leningrad,RUS:Leningrad,0.952
+"Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Leningrad,RUS:Leningrad,0.935
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Lipetsk,RUS:Lipetsk,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Mariy-El,RUS:Mariy-El,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Mordovia,RUS:Mordovia,1
@@ -216,7 +216,7 @@ Poland,districts 1897,POL:Podlachian,POL:Podlachian,0.638
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Nizhegorod,RUS:Nizhegorod,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Novgorod,RUS:Novgorod,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Orel,RUS:Orel,1
-"Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Orenburg,RUS:Orenburg,0.761
+"Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Orenburg,RUS:Orenburg,0.766
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Penza,RUS:Penza,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Perm',RUS:Perm',1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Pskov,RUS:Pskov,1
@@ -225,7 +225,7 @@ Poland,districts 1897,POL:Podlachian,POL:Podlachian,0.638
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Samara,RUS:Samara,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Saratov,RUS:Saratov,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Smolensk,RUS:Smolensk,1
-"Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Stavropol',RUS:Stavropol',0.7
+"Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Stavropol',RUS:Stavropol',0.9
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Sverdlovsk,RUS:Sverdlovsk,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Tambov,RUS:Tambov,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Tatarstan,RUS:Tatarstan,1
@@ -240,12 +240,12 @@ Poland,districts 1897,POL:Podlachian,POL:Podlachian,0.638
 "Russia, Ukraine, Belarus, Baltic",districts 1897,RUS:Yaroslavl',RUS:Yaroslavl',1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Cherkasy,UKR:Cherkasy,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Chernihiv,UKR:Chernihiv,1
-"Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Chernivtsi,UKR:Chernivtsi,0.212
+"Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Chernivtsi,UKR:Chernivtsi,0.335
 "Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Dnipropetrovs'k,UKR:Dnipropetrovs'k,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Donets'k,UKR:Donets'k,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Kharkiv,UKR:Kharkiv,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Kherson,UKR:Kherson,1
-"Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Khmel'nyts'kyy,UKR:Khmel'nyts'kyy,0.952
+"Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Khmel'nyts'kyy,UKR:Khmel'nyts'kyy,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Kiev,UKR:Kiev,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Kirovohrad,UKR:Kirovohrad,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Luhans'k,UKR:Luhans'k,1
@@ -254,9 +254,9 @@ Poland,districts 1897,POL:Podlachian,POL:Podlachian,0.638
 "Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Poltava,UKR:Poltava,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Rivne,UKR:Rivne,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Sumy,UKR:Sumy,1
-"Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Ternopil',UKR:Ternopil',0.105
+"Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Ternopil',UKR:Ternopil',0.171
 "Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Vinnytsya,UKR:Vinnytsya,1
-"Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Volyn,UKR:Volyn,0.955
+"Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Volyn,UKR:Volyn,0.94
 "Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Zaporizhzhya,UKR:Zaporizhzhya,1
 "Russia, Ukraine, Belarus, Baltic",districts 1897,UKR:Zhytomyr,UKR:Zhytomyr,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,BLR:Brest,BLR:Brest,1
@@ -334,9 +334,9 @@ Poland,districts 1897,POL:Podlachian,POL:Podlachian,0.638
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,UKR:Zaporizhzhya,UKR:Zaporizhzhya,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,UKR:Zhytomyr,UKR:Zhytomyr,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,BLR:Gomel,BLR:Gomel,1
-"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,BLR:Minsk,BLR:Minsk,0.796
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,BLR:Minsk,BLR:Minsk,0.795
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,BLR:Mogilev,BLR:Mogilev,1
-"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,BLR:Vitebsk,BLR:Vitebsk,0.783
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,BLR:Vitebsk,BLR:Vitebsk,0.765
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Arkhangel'sk,RUS:Arkhangel'sk,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Astrakhan',RUS:Astrakhan',1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Bashkortostan,RUS:Bashkortostan,1
@@ -346,11 +346,11 @@ Poland,districts 1897,POL:Podlachian,POL:Podlachian,0.638
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Crimea,RUS:Crimea,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Ivanovo,RUS:Ivanovo,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Kaluga,RUS:Kaluga,1
-"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Karelia,RUS:Karelia,0.77
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Karelia,RUS:Karelia,0.784
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Kirov,RUS:Kirov,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Kostroma,RUS:Kostroma,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Kursk,RUS:Kursk,1
-"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Leningrad,RUS:Leningrad,0.952
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Leningrad,RUS:Leningrad,0.935
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Lipetsk,RUS:Lipetsk,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Mariy-El,RUS:Mariy-El,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Mordovia,RUS:Mordovia,1
@@ -363,7 +363,7 @@ Poland,districts 1897,POL:Podlachian,POL:Podlachian,0.638
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Orenburg,RUS:Orenburg,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Penza,RUS:Penza,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Perm',RUS:Perm',1
-"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Pskov,RUS:Pskov,1
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Pskov,RUS:Pskov,0.939
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Rostov,RUS:Rostov,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Ryazan',RUS:Ryazan',1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,RUS:Samara,RUS:Samara,1
@@ -391,7 +391,7 @@ Poland,districts 1897,POL:Podlachian,POL:Podlachian,0.638
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,UKR:Kirovohrad,UKR:Kirovohrad,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,UKR:Luhans'k,UKR:Luhans'k,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,UKR:Mykolayiv,UKR:Mykolayiv,1
-"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,UKR:Odessa,UKR:Odessa,0.637
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,UKR:Odessa,UKR:Odessa,0.65
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,UKR:Poltava,UKR:Poltava,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,UKR:Sumy,UKR:Sumy,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1926,UKR:Vinnytsya,UKR:Vinnytsya,1
@@ -412,11 +412,11 @@ Poland,districts 1897,POL:Podlachian,POL:Podlachian,0.638
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1939,RUS:Crimea,RUS:Crimea,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1939,RUS:Ivanovo,RUS:Ivanovo,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1939,RUS:Kaluga,RUS:Kaluga,1
-"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1939,RUS:Karelia,RUS:Karelia,0.77
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1939,RUS:Karelia,RUS:Karelia,0.784
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1939,RUS:Kirov,RUS:Kirov,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1939,RUS:Kostroma,RUS:Kostroma,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1939,RUS:Kursk,RUS:Kursk,1
-"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1939,RUS:Leningrad,RUS:Leningrad,0.952
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1939,RUS:Leningrad,RUS:Leningrad,0.935
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1939,RUS:Lipetsk,RUS:Lipetsk,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1939,RUS:Mariy-El,RUS:Mariy-El,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1939,RUS:Mordovia,RUS:Mordovia,1
@@ -429,7 +429,7 @@ Poland,districts 1897,POL:Podlachian,POL:Podlachian,0.638
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1939,RUS:Orenburg,RUS:Orenburg,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1939,RUS:Penza,RUS:Penza,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1939,RUS:Perm',RUS:Perm',1
-"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1939,RUS:Pskov,RUS:Pskov,1
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1939,RUS:Pskov,RUS:Pskov,0.939
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1939,RUS:Rostov,RUS:Rostov,1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1939,RUS:Ryazan',RUS:Ryazan',1
 "Russia, Ukraine, Belarus, Baltic",oblasts of the USSR 1939,RUS:Samara,RUS:Samara,1

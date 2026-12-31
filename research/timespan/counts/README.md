@@ -13,7 +13,7 @@ Made on 31 December 2026 with an AI model, Claude. No historian has checked it.
 | Russia, "present people" | 1858 | 115 | 504 districts in 52 governorates |
 | Russia, first census | 1897 | 118 | 541 districts in 56 governorates |
 | Soviet Union, [volume of 1975](https://istmat.org/node/31648) | 1926, 1939, 1959, 1970 | 64, 72, 74, 74 | oblasts, in thousands. 1974 is there too, but worked out by the office and not counted |
-| Romania | 1930 | 16 | 37 rural districts and 18 towns of Bessarabia |
+| Romania | 1930 | 16 | 37 rural districts and 17 towns of Bessarabia |
 | Turkey | 1927 and 1950 | 5 and 3 | districts in 1927, provinces in 1950 |
 | Prussia | 1846 and 1933 | 1 (Kaliningrad) | districts in 1846, two larger districts in 1933 |
 | Faroe Islands | 1850, 1900, 1950 | 1 | one total |
@@ -31,57 +31,71 @@ Of the 104 regions, 91 have a number near 1850, 92 near 1900 and 78 near 1950. F
 
 ## How well do the tables add up?
 
-- **1897:** men and women give the people in all rows. The districts give the printed total in 54 of 56 governorates. In the other two the difference is printed apart: the towns of Sevastopol and Kerch (we add them to Crimea) and 47,780 nomads near Stavropol (left out). All numbers were read on Demoscope and compared with the print of 1905.
-- **1858:** 14 rows have a misprint. Row and column miss by the same number, so it is clear which cell is wrong. Six of these cells are the number of people itself; there we use men plus women. After that 50 of 52 governorates add up. Arkhangelsk misses 100 people, and nobody says why. In Tobolsk 36,865 Siberian Cossacks stand only in the total.
-- **1926 to 1974, 1927, 1930, 1950:** every sum is right.
+- **1897:** men and women give the people in all rows. The districts give the printed total in 54 of 56 governorates. In the other two the difference is printed apart: the towns of Sevastopol and Kerch (we add them to Crimea) and 47,780 nomads near Stavropol (left out). All numbers were read on Demoscope. The print of 1905 has only the people, not men, women and area, and there we compared the people.
+- **1858:** 14 rows have a misprint. In 13 of them row and column miss by the same number, so it is clear which cell is wrong. In one (Сорокскій) two cells are wrong. In six rows it is the number of people itself; there we use men plus women. After that 50 of 52 governorates add up. Arkhangelsk misses 100 people, and nobody says why. In Tobolsk 36,865 Siberian Cossacks stand only in the total.
+- **1926 to 1974, 1927, 1930, 1950:** every sum of people is right. Town and country alone miss by 220,000 in one part of Russia in 1959 and by 1 in Çanakkale in 1927. We do not use them.
 - **Not checked by a printed total:** the districts of East Prussia in 1846, the Faroe Islands.
+
+`make.py` stops when a sum misses its printed total by anything else than these differences.
 
 ## How the old districts were placed
 
-The borders of the districts of 1897 come from a [free drawing](https://commons.wikimedia.org/wiki/File:Subdivisions_of_the_Russian_Empire_in_1897_(uyezd_level).svg) by Altes (Wikimedia Commons, CC BY-SA 4.0). It names all districts, but it is rough and has no coordinates. We fitted it to the coast (3 km off in the middle) and let each district grow or shrink until it has the area that the census prints. 499 of 541 come within 5 % of it. A district that a border of today cuts is divided by the people of 1800 in HYDE 3.5. For the small regions of Moldova we divide by the villages of 1930 instead. The districts of 1858 were linked to those of 1897 by name.
+The borders of the districts of 1897 come from a [free drawing](https://commons.wikimedia.org/wiki/File:Subdivisions_of_the_Russian_Empire_in_1897_(uyezd_level).svg) by Altes (Wikimedia Commons, CC BY-SA 4.0, after a drawing by Hellerick). It names all districts, but it is rough and has no coordinates. We fitted it to the coast (3 km off in the middle). A second map, the governorates of [Sablin and others](https://doi.org/10.11588/data/10064) (CC BY 4.0), has coordinates but no districts, and is about as rough. Where the two disagree, the border runs in the middle. Three old borders that still stand are kept: Kovno and Courland end at the border between Lithuania and Latvia, and Bessarabia ends at the Dniester. Then each district grows or shrinks until it has the area that the census prints. 502 of 541 come within 5 % of it.
 
-**So the numbers of 1858 and 1897 are not exact, and most of them rest on cut districts.** A test with numbers that we did not use: the volume of 1975 prints the people of 1897 inside the later borders.
+A district that a border of today cuts is divided by the people of 1800 in HYDE 3.5. For the small regions of Moldova we divide by the villages of 1930 instead. The districts of 1858 were linked to those of 1897 by name.
+
+**So the numbers of 1858 and 1897 are not exact: 62 % of the people of 1897 live in districts that are cut.** Two tests:
+
+- **Whole countries.** The volume of 1975 prints the people of 1897 inside the later borders. These numbers went into no step, but we had seen them before we added the second map, so this is not a blind test.
 
 | 1897 | Volume of 1975 | Our regions together | Difference |
 |---|---|---|---|
-| Belarus | 6,673,000 | 6,433,000 | -3.6 % |
-| Latvia | 1,929,000 | 1,999,000 | +3.6 % |
-| Moldova | 1,615,000 | 1,578,000 | -2.3 % |
-| Estonia | 975,000 | 951,000 | -2.4 % |
+| Belarus | 6,673,000 | 6,427,000 | -3.7 % |
+| Estonia | 975,000 | 940,000 | -3.6 % |
+| Moldova | 1,615,000 | 1,572,000 | -2.7 % |
+| Lithuania | 2,536,000 | 2,486,000 | -2.0 %, but the land around Klaipėda was German and is missing in ours |
+| Latvia | 1,929,000 | 1,902,000 | -1.4 % |
 
-These are whole countries. A single region can be further off, above all the small ones in Estonia, Lithuania and Moldova.
+- **Small regions.** In Bessarabia we know where the villages of 1930 lie. Divided with the drawing and HYDE, as everywhere else, 10 % of its people would be in the wrong region of today. That was 13 % before we added the second map. Dividing by land is no better (10 %).
+
+A single region can be further off than 10 %, above all the small ones in Estonia and Lithuania and those with much steppe or tundra. There HYDE's people of 1800 stand far from the empty land: more than half of the people of the district of Orsk go to Chelyabinsk with only 7 % of its land.
 
 ## What does not fit: our map of 1800 in the east of Russia
 
-Beside the numbers of 1858 the map of 1800 looks wrong in these regions. The map is not changed here.
+Beside the numbers of 1858 the map of 1800 looks wrong in these regions. The map is not changed here. Where only a part of a region was counted, the number of 1800 is that part too.
 
 | Region | Our map, 1800 | 1858 | 1897 |
 |---|---|---|---|
-| Bashkortostan | 164,000 | 941,000 | 1,797,000 |
-| Orenburg | 104,000 | 446,000 | 888,000 |
-| Chelyabinsk (the part on our map) | 581,000 | 302,000 | 559,000 |
-| Sverdlovsk (the part on our map) | 419,000 | 160,000 | 242,000 |
-| Komi | 285,000 | 95,000 | 127,000 |
-| Karelia (without the Finnish part) | 299,000 | 138,000 | 167,000 |
-| Murmansk | 52,000 | 17,000 | 24,000 |
+| Bashkortostan | 164,000 | 951,000 | 1,819,000 |
+| Orenburg (77 % of it) | 80,000 | 430,000 | 858,000 |
+| Chelyabinsk (the part on our map) | 581,000 | 321,000 | 594,000 |
+| Sverdlovsk (the part on our map) | 419,000 | 155,000 | 232,000 |
+| Komi (the part on our map) | 285,000 | 98,000 | 132,000 |
+| Karelia (78 %, the rest was Finnish) | 234,000 | 153,000 | 186,000 |
+| Murmansk | 52,000 | 9,000 | 12,000 |
+| Nenets | 37,000 | 3,000 | 4,000 |
+| Khanty-Mansiysk (a corner) | 3,000 | 100 | 100 |
+| Kalmykia (84 %, in 1897 93 %) | 126,000 | 32,000 | 71,000 |
+| Kaliningrad, Prussian | 187,000 | 628,000 in 1846 | |
 
-Bashkortostan, Orenburg and Chelyabinsk together had 849,000 people in our map of 1800 and 1,689,000 in 1858, which is possible. So the likely fault is how the old governorates of 1795 were divided, not how many people they had. This is a guess; nobody has looked into it yet.
+Bashkortostan, Orenburg and Chelyabinsk together had 825,000 people in our map of 1800 and 1,702,000 in 1858, which is possible. So the likely fault in the east is how the old governorates of 1795 were divided, not how many people they had. This is a guess; nobody has looked into it yet. In the south (Rostov, Crimea, Zaporizhzhya) the numbers of 1858 are three to four times those of 1800, but there settlers came.
 
 ## What is missing
 
-- **Near 1850:** the Turkish regions, the four regions of Ukraine that were Austrian (only a tenth of Ternopil was Russian), Stavropol (its districts of 1858 cannot be placed safely), Cahul in Moldova (not Russian in 1858).
+- **Near 1850:** the Turkish regions, three regions of Ukraine that were Austrian (Lviv, Ivano-Frankivsk, Transcarpathia). Of Ternopil only 17 % and of Chernivtsi 34 % were Russian and have a number, Stavropol (its districts of 1858 cannot be placed safely), Cahul in Moldova (not Russian in 1858).
 - **Near 1900:** the Turkish regions and the Austrian ones again, and Kaliningrad. German Wikipedia has its districts in 1900, but after a private site whose terms we could not open.
-- **Near 1950:** Moldova by region. Chelyabinsk, Sverdlovsk, Krasnodar, Stavropol, Kalmykia, Komi and the corner of Khanty-Mansiysk: our map cuts these oblasts, and their part has to come from a grid of people (GHS-POP). Istanbul and Çanakkale in 1950: only the whole province is printed, and it reaches into Asia.
+- **Near 1950:** Moldova by region. Chelyabinsk, Sverdlovsk, Krasnodar, Stavropol, Kalmykia, Komi and the corner of Khanty-Mansiysk: our map cuts these oblasts, and their part has to come from a grid of people (GHS-POP). It also cuts a little of Orenburg and Nenets, where hardly anybody lives; they have the whole number. Istanbul and Çanakkale in 1950: only the whole province is printed, and it reaches into Asia.
 - **Three tiny pieces of Turkey** (Balıkesir, Bursa, Yalova) have no number at all.
 - **2000 and 2020** come for all countries together from GHS-POP.
 
 ## Read with care
 
-- 1858 is not a census: the book lists the "people present" (наличное населеніе) by district, and the first census came in 1897. 748,362 people of the governorate of Stavropol and of the Ural Cossacks were left out, because their land cannot be placed.
-- 1926 and 1939 are printed inside the borders of those years. So parts of Minsk, Vitebsk, Odessa, Leningrad and Karelia are missing (`part` below 1). For the lands joined in 1939 and 1940 the number of 1939 is an estimate of the office.
+- 1858 is not a census: the book lists the "people present" (наличное населеніе) by district, and the first census came in 1897. 638,843 people of the governorate of Stavropol and of the Ural Cossacks were left out, because their land cannot be placed. The 133,795 nomads of the Inner Horde, on the lower Volga, stand only in a footnote and are left out too; in 1897 they are in.
+- 1926 and 1939 are printed inside the borders of those years. So parts of Minsk, Vitebsk and Odessa (1926) and of Leningrad, Karelia and Pskov (both years) are missing (`part` below 1). For Pskov that is about 6 %, by the people of [Petseri](https://en.wikipedia.org/wiki/Petseri_County) and [Abrene](https://en.wikipedia.org/wiki/Abrene_District). For the lands joined in 1939 and 1940 the number of 1939 is an estimate of the office.
 - The book does not say inside which borders its oblasts are. All years have one list, so probably those of about 1974.
-- Kaliningrad in 1846 is the sum of eleven whole districts, and of six that are cut today, by their land. For 1933 we have only the city and an even part of the land around it. Both are rough.
-- The numbers of the Faroe Islands stand in Wikipedia without a source. The statistics office there refuses programs.
+- Kaliningrad in 1846 is the sum of eleven whole districts, and of six that are cut today, by their land. For 1933 we have only the city and an even part of the land around it. Both are rough. The areas are those of 1939 on the pages of the German Wikipedia for [Gumbinnen](https://de.wikipedia.org/wiki/Regierungsbezirk_Gumbinnen) and [Königsberg](https://de.wikipedia.org/wiki/Regierungsbezirk_Königsberg), read on 31 December 2026, and of 1910 for Tilsit and Ragnit.
+- In Bessarabia we found 595 of 639 villages. Of the rural districts of Hotin (9 of 19) and Cotiugenii-Mari (12 of 16) too few are found for a good division.
+- The numbers of the Faroe Islands stand in Wikipedia with "ca." and without a source. The statistics office there refuses programs.
 
 ## Pages of the German Wikipedia for East Prussia in 1846
 
@@ -93,4 +107,4 @@ Bashkortostan, Orenburg and Chelyabinsk together had 849,000 people in our map o
 python research/timespan/counts/make.py
 ```
 
-Made with: code `b2967ecbe17540e051fe3c437c9ba03c9b657d41`, private data set `03c7dcf746f9a509674a817af4ef6e011377e6fb` (`c1d3b197300b5f16dcc6012dc0e84db8ba927b5b` before we saved the drawing of 1897, the lists of GeoNames and the pages of Wikipedia there).
+Made with: code `d6f66213175fddab8c144335d31be5113374a8f8`, private data set `03c7dcf746f9a509674a817af4ef6e011377e6fb` (`c1d3b197300b5f16dcc6012dc0e84db8ba927b5b` before we saved the drawing of 1897, the lists of GeoNames and the pages of Wikipedia there).
