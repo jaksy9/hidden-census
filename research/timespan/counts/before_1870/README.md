@@ -39,7 +39,7 @@ The sources and their licences stand in [sources.csv](../sources.csv).
 
 ## How the old districts were divided
 
-When these numbers were made, we knew no map of the Austrian districts of 1857 that we may use. The [HistoGIS](https://arche.acdh.oeaw.ac.at/browser/metadata/105578) of the Austrian Academy of Sciences has the counties of 1850 and the districts of 1868. Its archive marks the files CC BY 4.0, but names borders of the project Mosaic among its sources, which only research without profit may use. jaksy9 decided on the evening of 31 December 2026 to use it and to name the Academy. That comes next. The numbers here do not rest on it yet. We know the town of each district, and tried two ways:
+When these numbers were made, we knew no map of the Austrian districts of 1857 that we may use. The [HistoGIS](https://arche.acdh.oeaw.ac.at/browser/metadata/105578) of the Austrian Academy of Sciences has the counties of 1850 and the districts of 1868. Its archive marks the files CC BY 4.0, but names borders of the project Mosaic among its sources, which only research without profit may use. jaksy9 decided on the evening of 31 December 2026 to use it and to name the Academy. The archive refuses AI programs, so he downloads the maps by hand, and then the districts are divided again. The numbers here do not rest on it yet. We know the town of each district, and tried two ways:
 
 - **By town:** the whole district goes to the region where its town lies today.
 - **By cells:** every cell of our map goes to the nearest of these towns, and the people of the district are spread like those of HYDE 3.5 in 1800.

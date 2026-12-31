@@ -53,7 +53,7 @@ The Polish districts of 1897 were read on [Demoscope](https://www.demoscope.ru/w
 
 ## How the old districts were divided
 
-When these numbers were made, we had no map of these districts that we may use, only a small printed one of Serbia. The Austrian Academy of Sciences has maps of old districts between 1815 and 1919, [HistoGIS](https://arche.acdh.oeaw.ac.at/browser/metadata/105578). jaksy9 decided on the evening of 31 December 2026 to use them, and that comes next. So there are three ways here:
+When these numbers were made, we had no map of these districts that we may use, only a small printed one of Serbia. The Austrian Academy of Sciences has maps of old districts between 1815 and 1919, [HistoGIS](https://arche.acdh.oeaw.ac.at/browser/metadata/105578). jaksy9 decided on the evening of 31 December 2026 to use them. The archive refuses AI programs, so he downloads them by hand, and then the districts are divided again. So there are three ways here:
 
 - **Serbia 1900:** the census has a drawing of its 81 districts. The script bends it onto the borders of today until all 51 towns that we know lie in their district, and then moves the borders until every district has its printed area.
 - **Kingdom of Romania 1899:** its districts kept nearly the same borders until 1930, and the census of 1930 lists every village. We found 8,578 towns and villages and their county of today. The program misreads some numbers, so they only serve as weights, and are corrected as the next paragraph says.
