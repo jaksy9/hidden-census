@@ -6,8 +6,8 @@
 Some of our regions have older borders than the units: Heby lies in Västmanland on our map and in Uppsala in HANZE.
 SHAPES: a folder with the provinces of today of the countries below (geoBoundaries, open licences, see LANDS).
 HYDE: a folder with popc_1890.npz and so on (HYDE 3.2.1, CC BY 3.0). Its pattern says how many people live in the piece.
-The countries were found by laying the borders of NUTS 2010 from Eurostat over our cells: in all others that they show the
-pieces are smaller, about 5 % at most. Those borders have terms of their own, so no number here is made from them.
+The countries were found by laying the borders of NUTS 2010 from Eurostat over our cells: by the same rule the pieces in all
+others have about 5 % at most. Those borders have terms of their own, so no number here is made from them.
 Needs numpy and shapely.
 """
 import csv

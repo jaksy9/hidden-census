@@ -5,7 +5,7 @@
 
 Regions: printed_1900.csv, copied from the Encyclopaedia Britannica of 1911 (free of rights by age), and Sweden from ../censuses/. France 1901 is the middle of 1896
 and 1906. Countries: World Population Prospects 2024, United Nations, CC BY 3.0 IGO, https://population.un.org/wpp/.
-odd_1800.csv: every region whose people of 1870 are at least 2.5 times those of our map in 1800, or at most three quarters of them.
+odd_1800.csv: every region whose people of 1870 (HANZE, Sweden from ../censuses/) are at least 2.5 times those of our map in 1800, or at most three quarters of them.
 """
 import csv
 import gzip
@@ -26,15 +26,16 @@ def read(name):
 def odd(parts_of):
     with open(HERE.parents[3] / "open_map" / "estimates.csv", encoding="utf-8") as f:
         old = {r["region_id"]: float(r["people"]) for r in csv.DictReader(f) if r["year"] == "1800"}
-    rows = []
-    for r in read("counts.csv"):
-        if r["year"] != "1870":
-            continue
-        regions, n = parts_of[r["count"], r["unit"]], int(r["number"])
+    rows, found = [], [(parts_of[r["count"], r["unit"]], int(r["number"])) for r in read("counts.csv") if r["year"] == "1870"]
+    sweden = defaultdict(int)
+    for r in read("../censuses/printed/sweden.csv"):
+        if r["year"] == "1870" and r["region_id"]:
+            sweden[r["region_id"]] += int(r["people"])
+    for regions, n in found + [({region: 1}, n) for region, n in sweden.items()]:
         before = sum(old[r] * part for r, part in regions.items())
         if n >= 2.5 * before or n <= 0.75 * before:
             rows.append(["; ".join(sorted(regions)), round(before), n, f"{n / before:.2f}"])
-    return [["region_id", "map_1800", "hanze_1870", "times"]] + sorted(rows, key=lambda r: -float(r[3]))
+    return [["region_id", "map_1800", "count_1870", "times"]] + sorted(rows, key=lambda r: -float(r[3]))
 
 
 def main(args):

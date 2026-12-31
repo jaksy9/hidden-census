@@ -56,7 +56,7 @@ For France we compare with the middle of 1896 and 1906. In Spain all other provi
 - **North Macedonia in 2020: +10.5 %.** The last census that HANZE knows was in 2002. Be careful with this number.
 - **Bosnia and Herzegovina in 2000: -10 %, Kosovo in 2000: +8 %.** Bosnia had no census between 1991 and 2013, Kosovo none between 1991 and 2011, so both sides are estimates.
 
-**Sweden is wrong by county.** HANZE has the right total, but it moved the old counties to the borders of today, and gives Uppsala 19 % too many people and Västmanland 7 % too few in 1870, 1900 and 1950. The piece around Heby, which lies in Uppsala today, explains only about half of that. Our regions have the old borders, so we take the counties themselves from the [statistics office](../censuses/printed/sweden.csv) (Historisk statistik för Sverige 1, 1969, table 5), and HANZE only for 2000 and 2020.
+**Sweden is wrong by county.** HANZE has the right total, but it moved the old counties to the borders of today, and gives Uppsala 19 % too many people and Västmanland 7 % too few in 1870, 1900 and 1950. The piece around Heby, which lies in Uppsala today, explains only about half of that. So we take the counties themselves from the [statistics office](../censuses/printed/sweden.csv) (Historisk statistik för Sverige 1, 1969, table 5), and HANZE only for 2000 and 2020. They do not fit our regions exactly either: until the 1970s [Knivsta](https://sv.wikipedia.org/wiki/Knivsta_landskommun) belonged to Stockholm's county and not to Uppsala's, [Bro and Kungsängen](https://sv.wikipedia.org/wiki/Upplands-Bro_kommun) the other way round, and [Hyltebruk](https://sv.wikipedia.org/wiki/Hylte_kommun) to Jönköping's and not to Halland's. We have not measured how many people that moves. The numbers of 1950 have the borders of 1952.
 
 **Greece in 1900 is wrong in HANZE.** Its units in the Greece of that time together have 2,778,000 people. The census found 2,434,000 in 1896 and 2,632,000 in 1907. We leave it out and take the census of 1907. The numbers of 1870 stay, but we have not compared them with a printed census.
 
@@ -74,12 +74,12 @@ For France we compare with the middle of 1896 and 1906. In Spain all other provi
 
 ## Where the borders differ
 
-Our regions have the borders of a map that is older than HANZE's units. We laid the cells of our map over the provinces of today and found 15 pieces in Croatia, Bulgaria, Sweden, Hungary and Lithuania with at least 5 % of the people of one of the two regions. The largest: a sixth of the people of Zadar (1870) is counted in Lika-Senj and another sixth in Šibenik-Knin, 28 % of Yambol in Haskovo and Burgas, 14 % of Vratsa in Pleven, 14 % of Razgrad in Ruse, and 5 % of Västmanland in Uppsala (2000).
+Our regions have the borders of a map that is older than HANZE's units. We laid the cells of our map over the provinces of today and found 15 pieces in Croatia, Bulgaria, Sweden, Hungary and Lithuania with at least 5 % of the people of one of the two regions. A piece counts only if at least two cells of about 9 by 6 km lie wholly in the other unit, because the edge of a cell says little. The largest: a sixth of the people of Zadar (1870) is counted in Lika-Senj and another sixth in Šibenik-Knin, 27 % of Yambol (1950) in Haskovo and Burgas, 25 % of Sisak-Moslavina (1870) in Zagreb and Karlovac, 15 % of Razgrad in Ruse and 14 % of Vratsa in Pleven (both 1950).
 
-- **The numbers are HANZE's,** only the parts are ours. They follow HYDE's pattern of people inside a region, so they are rough. One of them we can check: in Heby they put 13,900 people in 2000 and 14,900 in 2020, and [Statistics Sweden](https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101/BE0101A/BefolkningNy) has 13,653 and 14,101.
-- **Smaller pieces are not marked,** the largest have about 5 %, such as in Călărași in Romania, Pirkanmaa in Finland and Masovian in Poland.
+- **The numbers are HANZE's,** only the parts are ours. They follow HYDE's pattern of people inside a region, so they are rough. [Statistics Sweden](https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101/BE0101A/BefolkningNy) lets us check two: in Heby they put 13,900 people in 2000, where 13,653 lived, but in Habo and Mullsjö 21,200, where 16,649 lived, 27 % too many.
+- **Not marked:** pieces below 5 %, such as in Pirkanmaa in Finland and Masovian in Poland, and strips without two whole cells. Some of these strips would hold more by our coarse cells, such as 12 % of Călărași in Ialomița and 12 % of La Rioja in Navarra. We cannot say whether the borders really differ there.
 - **Not looked at with borders:** Albania, Andorra, Bosnia, Kosovo, San Marino and Serbia, which the borders of 2010 do not have.
-- The provinces are from [geoBoundaries](https://www.geoboundaries.org/): Croatia, Lithuania and Hungary CC BY 4.0, Sweden CC BY 3.0 (Erik Frohne), Bulgaria public domain. The pattern is from HYDE 3.2.1, Klein Goldewijk and others, CC BY 3.0. To find the countries we also looked at the NUTS regions of 2010 (© EuroGeographics for the administrative boundaries), but no number here comes from them.
+- The provinces are from [geoBoundaries](https://www.geoboundaries.org/): Croatia (World Bank Group), Lithuania (State Enterprise Centre of Registers) and Hungary (based on geospatial data provided by Lechner Knowledge Center, modified by geoBoundaries) CC BY 4.0, Sweden (Erik Frohne) CC BY 3.0, Bulgaria public domain. The pattern is from HYDE 3.2.1, Klein Goldewijk and others, CC BY 3.0. To find the countries we also looked at the NUTS regions of 2010 (© EuroGeographics for the administrative boundaries), but no number here comes from them.
 
 ## What is missing
 
@@ -90,15 +90,15 @@ Our regions have the borders of a map that is older than HANZE's units. We laid 
 
 ## Our map of 1800 beside these counts
 
-[odd_1800.csv](odd_1800.csv) lists the 39 numbers of 1870 that are at least 2.5 times those of our map in 1800, or at most three quarters of them. In the middle of all regions the factor is 1.5. Large cities and coal lands in it, such as Paris, Edinburgh, Basel, South Wales and the Saar, may really have grown like that. For the places in the table a fault of the map is more likely. They join the [list from Russia](../README.md#what-does-not-fit-our-map-of-1800-in-the-east-of-russia), which is repaired once all counts are there. Nobody has looked into the reasons yet.
+[odd_1800.csv](odd_1800.csv) lists the 43 numbers of 1870 (Sweden from its statistics office) that are at least 2.5 times those of our map in 1800, or at most three quarters of them. In the middle of all regions the factor is 1.5. Large cities and coal lands in it, such as Paris, Edinburgh, Basel, South Wales and the Saar, may really have grown like that. For the places in the table a fault of the map is more likely. They join the [list from Russia](../README.md#what-does-not-fit-our-map-of-1800-in-the-east-of-russia), which is repaired once all counts are there. Nobody has looked into the reasons yet.
 
-| Where | Our map, 1800 | HANZE, 1870 | What we see |
+| Where | Our map, 1800 | Count, 1870 | What we see |
 |---|---|---|---|
 | Slovenia | 388,000 | 1,134,000 | 2.9 times |
 | Croatia | 1,138,000 | 2,408,000 | 2.1 times as a whole, but Sisak-Moslavina 4.8, Krapina-Zagorje 4.6, Karlovac 4.2, and Lika-Senj, Zadar and Šibenik-Knin together 3.7 times |
 | Greece | Stereá Elláda with Athens 683,000, Peloponnese 170,000 | 366,000 and 491,000 | both together stay the same, so the map divides them wrongly. The Ionian Islands grow 3.8 times |
 | Finland | Central Finland 16,000 | 113,000 | 6.9 times, the whole country 1.8 times |
-| Sweden | Västernorrland 31,000, Västerbotten 30,000 | 100,000 and 68,000, count of 1850 | 3.3 and 2.2 times in 50 years, the whole country 1.5 times |
+| Sweden | Västernorrland 31,000, Västerbotten 30,000, Örebro 62,000, Gävleborg 58,000, Jämtland 75,000 | 135,000, 92,000, 168,000, 147,000 and 70,000 | 4.4, 3.0, 2.7 and 2.5 times, while Jämtland loses 6 %. The whole country grows 1.8 times. The same book has 95,000 people in Örebro and 83,000 in Gävleborg in 1800, so our map divides joined counts wrongly |
 | Norway | Troms 15,000, Finnmark 7,000 | 49,000 and 22,000 | 3.2 and 3.0 times, the whole country 2.0 times |
 | Scotland | Glasgow 24,000, Falkirk 9,000 | 631,000 and 62,000 | 27 and 6.9 times |
 | Lot in France | 388,000 | 283,000 | our own counts fall from 377,000 (1801) to 268,000 (1811). It may have become smaller in between |

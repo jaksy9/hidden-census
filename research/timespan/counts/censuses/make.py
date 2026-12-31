@@ -60,7 +60,9 @@ def greece():
 
 
 def sweden():
-    """Every county at the end of 1850, 1900 and 1950. HANZE has moved them to the borders of today, our regions have the old ones."""
+    """Every county at the end of 1850, 1900 and 1950. HANZE has moved them to the borders of today, and badly.
+
+    Neither fits our regions exactly: Knivsta, Bro and Hyltebruk were in another county until the 1970s than on our map."""
     for year in (1850, 1870, 1900, 1950):
         people = {}
         rows = [r for r in read("sweden.csv") if int(r["year"]) == year]

@@ -171,7 +171,7 @@ def test_units_with_other_borders_than_our_regions():
     # Heby lies in our Västmanland, HANZE has it in Uppsala, and so for Knin, which lies in our Zadar
     assert part["2000", "SWE:Uppsala", "SWE:Västmanland"] == .054 and part["2000", "SWE:Västmanland", "SWE:Västmanland"] == .946
     assert .6 < part["1870", "HRV:Zadarska", "HRV:Zadarska"] < .7
-    # the one part that a printed number can test: Heby had 13,653 people in 2000 (Statistics Sweden)
+    # Heby had 13,653 people in 2000 (Statistics Sweden)
     west = next(int(r["number"]) for r in table("hanze/counts.csv") if r["year"] == "2000" and r["unit"] == "SWE:Västmanland")
     assert abs(west * .054 / .946 / 13653 - 1) < .05
 
