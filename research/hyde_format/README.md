@@ -2,7 +2,7 @@
 
 29 December 2026, open map version 2026.12.29.2. **Whoever reads HYDE's people per cell today changes the folder and nothing else, and has our people in Europe, with a low and a high end.**
 
-The open map has a newer version since then, 2026.12.29.3. In it only the regions of [France and Hungary](../../open_map/README.md#france-in-1700-and-hungary-in-1720-and-1787) have other numbers. The files and the numbers on this page do not know it yet.
+The open map is newer, version 2026.12.31.1. Since then it has other numbers for [France and Hungary](../../open_map/README.md#france-in-1700-and-hungary-in-1720-and-1787), and [HYDE 3.5 in all years](../../open_map/README.md#hyde-35-in-all-years-since-31-december-2026), which changes Russia most. The files and the numbers on this page do not know it yet.
 
 **The files** (664 MB) are too large for this repository. They will lie in the [releases](https://github.com/jaksy9/hidden-census/releases) as soon as jaksy9 publishes them, or you make them yourself in about a minute, see below.
 
@@ -17,7 +17,7 @@ The open map has a newer version since then, 2026.12.29.3. In it only the region
 - **Europe is ours** (926 regions, 198,244 cells). **Everything else is HYDE 3.5, unchanged,** also China, Japan and Korea, in all three folders. In and near Europe HYDE's are: Turkey except for its north-west, Russia east of 60° E and south of about 45.5° N, Cyprus, the Canary Islands, Madeira, the Isle of Man and Jersey.
 - **Never add up the cells of `lower` or `upper` over several regions.** For France in 1600 that gives 10.9 to 31.9 million, the right range is 15.7 to 21.8 million (`python -m hidden_census area France 1600`).
 - **A single cell is a guess,** only the region rests on counts. The people of a region are spread mostly evenly over the land where HYDE has people in 1800, and more like HYDE where the region is large. There are no towns.
-- **Some jumps are not history.** Far from old counts our map follows HYDE, and it still uses the older version 3.2.1 for 1100, 1200 and 1500. The two versions spread the people of Russia differently. So Chelyabinsk goes from 21,600 people in 1000 to 5,650, 7,100 and then 33,000 in 1300, and Murmansk from 9,970 to 5,210, 7,290 and 19,500. In two trials without this mix in the nine centuries, no other region moved by more than 9 % ([Ideas](../../ROADMAP.md#ideas)).
+- **Some jumps are not history.** Far from old counts our map follows HYDE, and version 2026.12.29.2 still used the older HYDE 3.2.1 for 1100, 1200 and 1500. The two versions spread the people of Russia differently. So Chelyabinsk goes from 21,600 people in 1000 to 5,650, 7,100 and then 33,000 in 1300, and Murmansk from 9,970 to 5,210, 7,290 and 19,500. The newest map no longer has these two jumps.
 - Not in the files: `urbc`, `rurc`, `uopp`, farmland, and the years between the centuries.
 
 ## Do they do what they should?
@@ -46,7 +46,7 @@ The open map has a newer version since then, 2026.12.29.3. In it only the region
 | People in another region than in HYDE | 13 % | 14 % | 16 % | 15 % | 16 % | 17 % | 15 % | 16 % | 13 % |
 | People in another cell than in HYDE | 19 % | 20 % | 21 % | 20 % | 21 % | 22 % | 21 % | 21 % | 23 % |
 
-- **The totals are close, the places are not.** HYDE lies inside our range of the country in 194 of 216 cases (24 countries, nine years). It lies outside in all four years from 1500 to 1800 in Norway, and in 1500, 1600 and 1800 in Finland. All totals: [totals.csv](totals.csv), shares: [moved.csv](moved.csv). HYDE's totals are added up from HYDE's own cells here. In [countries.csv](../../open_map/countries.csv) most are lower, because the 5,120 cells on the coast are not in: Malta by 18 to 19 %, Iceland, Norway, Denmark and Scotland by 5 to 12 %, the others by at most 4 %. Russia, Ukraine, Belarus and the Baltic are the exception in 1100, 1200 and 1500. There the open map's column for HYDE is 3.6 % higher, because for these years it comes from the older HYDE 3.2.1, which has as many people in Russia, but more of them in our part of it.
+- **The totals are close, the places are not.** HYDE lies inside our range of the country in 194 of 216 cases (24 countries, nine years). It lies outside in all four years from 1500 to 1800 in Norway, and in 1500, 1600 and 1800 in Finland. All totals: [totals.csv](totals.csv), shares: [moved.csv](moved.csv). HYDE's totals are added up from HYDE's own cells here. In [countries.csv](../../open_map/countries.csv) most are lower, because the 5,120 cells on the coast are not in: Malta by 18 to 19 %, Iceland, Norway, Denmark and Scotland by 5 to 12 %, the others by at most 4 %. Russia, Ukraine, Belarus and the Baltic were the exception in 1100, 1200 and 1500. There the column for HYDE of version 2026.12.29.2 was 3.6 % higher, because for these years it came from the older HYDE 3.2.1, which has as many people in Russia, but more of them in our part of it.
 - This says how different the two maps are, not which one is right. For that we have the [hidden counts](../../open_map/README.md#check-it).
 
 **How far are the cells off in the Low Countries around 1470?** 5,656 areas with 1.91 million people that stand in a list of the time, and 81 towns with 0.45 million whose size is an estimate for 1450 ([map of 1470](../map_1470/README.md)). People in the wrong place, for our files and for HYDE:

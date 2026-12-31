@@ -4,7 +4,7 @@ import numpy as np, pandas as pd
 from where import A, B, HY
 C=pd.read_pickle(B+'cells2.pkl'); CO=pd.read_csv(B+'counts.csv',dtype={'scheme':str}); PA=pd.read_csv(B+'parts.csv',dtype={'scheme':str})
 def hyde(y):
-    f=f'hyde35/popc_{y}.npz' if y in (1000,1300,1400,1600,1700,1800) else f'hyde32/popc_{y}.npz'; v=np.nan_to_num(np.load(HY+f)['g'][C.row.values,C.col.values].astype(float)); v[v<0]=0; return v
+    v=np.nan_to_num(np.load(HY+f'hyde35/popc_{y}.npz')['g'][C.row.values,C.col.values].astype(float)); v[v<0]=0; return v
 Hy={}
 def hb(y,yy=(1000,1100,1200,1300,1400,1500,1600,1700,1720,1750,1780,1800)):
     y=min(yy,key=lambda a:abs(a-y))

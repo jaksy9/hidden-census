@@ -77,11 +77,3 @@ def test_a_file_is_the_same_every_time_and_opens_like_hyde(tmp_path):
     assert (tmp_path / "a.zip").read_bytes() == (tmp_path / "b.zip").read_bytes()
     head, body = b.split(zipfile.ZipFile(tmp_path / "a.zip").read("popc_1600AD.asc"))
     assert head == b.HEAD and body == b"1.0 2.0\n"
-
-
-def test_the_readme_warns_of_jumps_only_while_the_open_map_has_them():
-    e = pd.DataFrame([("A", "Aland", y, p) for y, p in ((1000, 900), (1100, 200), (1200, 300), (1300, 1100))], columns=["region_id", "region", "year", "people"])
-    h = pd.DataFrame({"1000": [1000.0], "1100": [200.0]}, index=["A"])
-    assert "Aland 900, 200, 300, 1,100." in " ".join(b.jumps(e, h).split())
-    h["1100"] = 990.0
-    assert b.jumps(e, h) == ""

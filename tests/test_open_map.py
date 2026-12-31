@@ -28,6 +28,18 @@ def test_every_number_can_be_worked_out_again():
     assert (m.evidence == m.evidence_file).all()
 
 
+def test_the_column_of_hyde_fits_hydes_own_table():
+    h = om.table("hyde").set_index("region_id")
+    for r in om.table("estimates").itertuples():
+        assert r.hyde_people == round(float(f"{h.at[r.region_id, str(r.year)]:.3g}")), (r.region_id, r.year)
+
+
+def test_the_hidden_counts_of_china_are_those_of_the_open_map():
+    units = om.table("counts").query("country == 'China'").groupby("count").size()
+    t = om.table("tests").query("country == 'China' and hidden_year < 1393")
+    assert len(t) == 5 and all(r.units == units[str(r.hidden_year)] for r in t.itertuples())   # the full map has 319 units in 1102
+
+
 def test_regions_add_up_to_the_country_and_ranges_hold_the_estimate():
     e, t = om.table("estimates"), om.table("countries").set_index(["country", "year"])
     s = e.groupby(["country", "year"]).people.sum()
