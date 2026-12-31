@@ -98,32 +98,32 @@ Portugal,1527,1,Beira,23.946,23.292,21.363,27.534
 Portugal,1527,1,Estremadura,23.174,23.505,23.55,28.899
 Portugal,1527,1,Alentejo,17.309,16.567,18.456,9.708
 Portugal,1527,1,Algarve,3.508,3.194,2.861,4.809
-Korea,1432,1,Gyeonggi,8.642,10.443,11.318,8.34
-Korea,1432,1,Chungcheong,14.34,12.122,12.334,11.331
-Korea,1432,1,Jeolla,13.409,18.637,20.17,13.515
-Korea,1432,1,Gyeongsang,24.721,23.288,24.337,21.448
-Korea,1432,1,Gangwon,4.127,4.316,3.856,7.332
-Korea,1432,1,Hwanghae,10.229,7.926,7.483,8.447
-Korea,1432,1,Pyeongan,15.002,16.485,14.925,20.18
-Korea,1432,1,Hamgyeong,9.529,6.783,5.576,9.407
-Korea,1669,1,Seoul,3.866,2.488,2.384,10.003
-Korea,1669,1,Gyeonggi,10.881,8.652,8.796,7.512
-Korea,1669,1,Chungcheong,11.857,12.373,12.755,10.206
-Korea,1669,1,Jeolla,19.39,15.854,16.345,12.173
-Korea,1669,1,Gyeongsang,23.396,22.09,22.77,19.318
-Korea,1669,1,Gangwon,3.707,5.482,5.357,6.604
-Korea,1669,1,Hwanghae,7.194,7.694,7.398,7.608
-Korea,1669,1,Pyeongan,14.348,18.041,17.372,18.138
-Korea,1669,1,Hamgyeong,5.361,7.326,6.823,8.439
-Korea,1717,1,Seoul,3.48,3.017,3.183,10.056
-Korea,1717,1,Gyeonggi,8.202,9.684,10.558,7.555
-Korea,1717,1,Chungcheong,14.24,13.005,13.608,10.288
-Korea,1717,1,Jeolla,16.228,18.004,19.059,12.305
-Korea,1717,1,Gyeongsang,23.816,20.185,19.154,19.501
-Korea,1717,1,Gangwon,4.123,5.052,5.165,6.561
-Korea,1717,1,Hwanghae,6.696,8.264,8.672,7.517
-Korea,1717,1,Pyeongan,15.76,14.985,13.474,17.888
-Korea,1717,1,Hamgyeong,7.456,7.804,7.128,8.33
+Korea,1432,1,Gyeonggi,8.642,10.435,11.318,8.34
+Korea,1432,1,Chungcheong,14.34,12.112,12.334,11.331
+Korea,1432,1,Jeolla,13.409,18.622,20.17,13.515
+Korea,1432,1,Gyeongsang,24.721,23.269,24.337,21.448
+Korea,1432,1,Gangwon,4.127,4.314,3.856,7.332
+Korea,1432,1,Hwanghae,10.229,7.94,7.483,8.447
+Korea,1432,1,Pyeongan,15.002,16.515,14.925,20.18
+Korea,1432,1,Hamgyeong,9.529,6.793,5.576,9.407
+Korea,1669,1,Seoul,3.866,2.495,2.384,10.003
+Korea,1669,1,Gyeonggi,10.881,8.67,8.796,7.512
+Korea,1669,1,Chungcheong,11.857,12.398,12.755,10.206
+Korea,1669,1,Jeolla,19.39,15.886,16.345,12.173
+Korea,1669,1,Gyeongsang,23.396,22.135,22.77,19.318
+Korea,1669,1,Gangwon,3.707,5.49,5.357,6.604
+Korea,1669,1,Hwanghae,7.194,7.66,7.398,7.608
+Korea,1669,1,Pyeongan,14.348,17.963,17.372,18.138
+Korea,1669,1,Hamgyeong,5.361,7.301,6.823,8.439
+Korea,1717,1,Seoul,3.48,3.014,3.183,10.056
+Korea,1717,1,Gyeonggi,8.202,9.677,10.558,7.555
+Korea,1717,1,Chungcheong,14.24,12.995,13.608,10.288
+Korea,1717,1,Jeolla,16.228,17.992,19.059,12.305
+Korea,1717,1,Gyeongsang,23.816,20.17,19.154,19.501
+Korea,1717,1,Gangwon,4.123,5.049,5.165,6.561
+Korea,1717,1,Hwanghae,6.696,8.278,8.672,7.517
+Korea,1717,1,Pyeongan,15.76,15.011,13.474,17.888
+Korea,1717,1,Hamgyeong,7.456,7.814,7.128,8.33
 Japan,1150,1,Mutsu,4.78,6.583,5.987,8.125
 Japan,1150,1,Dewa,4.097,3.174,2.76,3.725
 Japan,1150,1,Hitachi,4.458,2.189,2.138,2.058
@@ -330,25 +330,25 @@ Japan,1600,2,Satsuma,0.633,0.61,0.572,1.329
 Japan,1600,2,Iki,0.076,0.081,0.077,0.078
 Japan,1600,2,Tsushima,0.048,0.07,0.063,0.223
 Japan,1600,2,Ezo,0.058,0.083,0.072,3.27
-Russia,1678,1,"Centre, industrial",35.718,24.706,25.72,18.456
-Russia,1678,1,"Centre, farming",16.253,22.332,23.028,15.668
-Russia,1678,1,North,6.251,3.608,3.246,5.269
-Russia,1678,1,Lakes,8.93,8.265,8.519,6.601
-Russia,1678,1,Middle Volga,8.042,8.489,8.877,7.056
-Russia,1678,1,North Urals,2.679,7.31,7.157,10.58
-Russia,1678,1,"Belarus, Lithuania and Smolensk",18.529,19.862,19.729,14.159
-Russia,1678,1,New Russia and the Don,3.598,5.428,3.724,22.212
-Russia,1719,1,"Centre, industrial",25.663,20.977,21.436,16.553
-Russia,1719,1,"Centre, farming",17.117,18.882,19.192,13.917
-Russia,1719,1,North,3.095,2.821,2.706,2.823
-Russia,1719,1,Lakes,6.5,6.972,7.1,5.902
-Russia,1719,1,Middle Volga,8.659,7.29,7.398,6.476
-Russia,1719,1,Lower Volga,1.675,3.401,3.295,5.257
-Russia,1719,1,North Urals,3.416,6.002,5.965,7.051
-Russia,1719,1,South Urals,1.0,1.788,1.597,5.561
-Russia,1719,1,"Belarus, Lithuania and Smolensk",20.272,15.517,16.443,11.36
-Russia,1719,1,Ukraine left of the Dnieper,10.052,12.669,11.766,8.221
-Russia,1719,1,New Russia and the Don,2.552,3.681,3.103,16.88
+Russia,1678,1,"Centre, industrial",35.718,24.827,25.72,18.456
+Russia,1678,1,"Centre, farming",16.253,22.444,23.028,15.668
+Russia,1678,1,North,6.251,3.519,3.246,5.269
+Russia,1678,1,Lakes,8.93,8.29,8.519,6.601
+Russia,1678,1,Middle Volga,8.042,8.586,8.877,7.056
+Russia,1678,1,North Urals,2.679,7.23,7.157,10.58
+Russia,1678,1,"Belarus, Lithuania and Smolensk",18.529,19.746,19.729,14.159
+Russia,1678,1,New Russia and the Don,3.598,5.357,3.724,22.212
+Russia,1719,1,"Centre, industrial",25.663,20.621,21.436,14.149
+Russia,1719,1,"Centre, farming",17.117,18.591,19.192,11.936
+Russia,1719,1,North,3.095,2.791,2.706,4.033
+Russia,1719,1,Lakes,6.5,6.863,7.1,5.047
+Russia,1719,1,Middle Volga,8.659,7.124,7.398,5.406
+Russia,1719,1,Lower Volga,1.675,3.354,3.295,4.493
+Russia,1719,1,North Urals,3.416,5.898,5.965,8.106
+Russia,1719,1,South Urals,1.0,1.69,1.597,13.209
+Russia,1719,1,"Belarus, Lithuania and Smolensk",20.272,15.986,16.443,10.489
+Russia,1719,1,Ukraine left of the Dnieper,10.052,13.252,11.766,7.678
+Russia,1719,1,New Russia and the Don,2.552,3.829,3.103,15.453
 China,1102,1,"1 Qiong Zhou, Changhua Jun, Wan'an Jun, Zh",0.056,0.499,0.442,1.239
 China,1102,1,2 Lei Zhou,0.078,0.423,0.431,0.396
 China,1102,1,3 Hua Zhou,0.053,0.094,0.074,0.301
@@ -1774,32 +1774,32 @@ Romania,1772,1,Bacau,8.184,11.775,11.766,13.121
 Romania,1772,1,Putna and Vrancea,8.115,9.919,9.912,9.265
 Romania,1772,1,Covurlui and Tecuci,11.223,9.597,9.6,10.943
 Romania,1772,1,"Falciu, Vaslui and Tutova",14.341,16.838,16.853,11.154
-Balkans,1525,1,"Thrace, Macedonia and southern Bulgaria",36.586,30.739,30.739,30.196
-Balkans,1525,1,"Northern Bulgaria, Sofia and the Dobruja",11.279,15.008,15.008,15.021
-Balkans,1525,1,Serbia,13.744,16.175,16.175,17.524
-Balkans,1525,1,Kosovo and Prizren,3.88,3.208,3.208,3.35
-Balkans,1525,1,Bosnia and Herzegovina,6.979,11.294,11.294,10.768
+Balkans,1525,1,"Thrace, Macedonia and southern Bulgaria",36.586,30.741,30.741,30.196
+Balkans,1525,1,"Northern Bulgaria, Sofia and the Dobruja",11.279,15.006,15.006,15.021
+Balkans,1525,1,Serbia,13.744,16.173,16.173,17.524
+Balkans,1525,1,Kosovo and Prizren,3.88,3.207,3.207,3.35
+Balkans,1525,1,Bosnia and Herzegovina,6.979,11.295,11.295,10.768
 Balkans,1525,1,Albania and Ohrid,7.393,6.486,6.486,6.171
 Balkans,1525,1,Epirus and Aetolia,4.462,2.792,2.792,2.4
-Balkans,1525,1,Thessaly and central Greece,10.533,11.203,11.203,11.912
+Balkans,1525,1,Thessaly and central Greece,10.533,11.205,11.205,11.912
 Balkans,1525,1,Morea,5.143,3.094,3.094,2.659
-Scotland,1755,1,North-east,16.462,14.216,13.205,18.881
-Scotland,1755,1,Angus,5.444,6.473,6.158,5.259
+Scotland,1755,1,North-east,16.462,14.215,13.205,18.881
+Scotland,1755,1,Angus,5.444,6.472,6.158,5.259
 Scotland,1755,1,Argyll and Bute,5.801,6.327,5.786,4.21
 Scotland,1755,1,Ayr,4.663,4.953,5.235,4.956
-Scotland,1755,1,Highlands,12.354,13.807,11.38,15.42
+Scotland,1755,1,Highlands,12.354,13.806,11.38,15.42
 Scotland,1755,1,Orkney,1.848,1.642,1.52,0.804
-Scotland,1755,1,Shetland,1.202,1.435,1.391,0.591
-Scotland,1755,1,Perth and Kinross,9.879,9.293,8.226,9.746
+Scotland,1755,1,Shetland,1.202,1.438,1.391,0.591
+Scotland,1755,1,Perth and Kinross,9.879,9.292,8.226,9.746
 Scotland,1755,1,"Stirling, Clackmannan and Dunbarton",4.732,4.537,5.123,5.421
 Scotland,1755,1,Fife,6.446,5.137,5.828,4.672
-Scotland,1755,1,Lanark,6.459,7.387,9.182,6.288
-Scotland,1755,1,Renfrew,2.106,3.559,4.881,1.554
+Scotland,1755,1,Lanark,6.459,7.386,9.182,6.288
+Scotland,1755,1,Renfrew,2.106,3.561,4.881,1.554
 Scotland,1755,1,East Lothian,2.348,1.755,1.864,1.447
-Scotland,1755,1,Midlothian,7.145,5.364,7.622,2.166
+Scotland,1755,1,Midlothian,7.145,5.363,7.622,2.166
 Scotland,1755,1,West Lothian,1.33,0.881,1.109,1.273
 Scotland,1755,1,Borders,5.66,5.648,4.853,8.005
-Scotland,1755,1,Dumfries and Galloway,6.121,7.588,6.635,9.308
+Scotland,1755,1,Dumfries and Galloway,6.121,7.587,6.635,9.308
 Poland,1000,1,Greater Poland,41.583,35.354,37.277,33.818
 Poland,1000,1,Lesser Poland,40.147,42.047,37.357,44.262
 Poland,1000,1,Mazovia,18.271,22.599,25.366,21.92
@@ -1811,7 +1811,7 @@ Poland,1578,1,Sieradz and Leczyca,9.958,11.01,10.653,10.525
 Poland,1578,1,Kuyavia and Dobrzyn,6.019,3.605,3.504,3.831
 Poland,1578,1,Krakow,13.041,15.784,16.397,20.407
 Poland,1578,1,Sandomierz,14.155,14.697,15.266,11.316
-Poland,1578,1,Lublin,5.039,4.043,4.162,5.694
+Poland,1578,1,Lublin,5.039,4.042,4.162,5.694
 Poland,1578,1,Mazovia,21.888,16.892,16.866,18.538
 Poland,1578,1,Podlasie,5.573,5.322,5.326,4.985
 Poland,1578,1,Royal Prussia,8.135,8.86,8.715,10.462
@@ -1823,91 +1823,91 @@ Poland,1662,1,Sandomierz,18.402,15.17,15.409,12.642
 Poland,1662,1,Lublin,5.154,6.451,5.486,6.364
 Poland,1662,1,Mazovia,15.395,21.408,23.827,20.71
 Poland,1662,1,Podlasie,5.276,6.071,6.067,5.569
-Norway,1665,1,Akershus,5.984,7.559,7.626,7.48
-Norway,1665,1,Smaalenene,5.612,5.815,5.959,6.001
-Norway,1665,1,Hedemarken,4.491,6.649,6.687,7.363
-Norway,1665,1,Kristians,5.936,7.576,7.775,8.12
-Norway,1665,1,Buskerud,4.585,7.522,7.794,7.4
-Norway,1665,1,Jarlsberg and Larvik,4.388,4.334,4.338,4.344
-Norway,1665,1,Bratsberg,3.973,5.355,5.26,5.817
-Norway,1665,1,Nedenes,4.754,4.238,4.211,4.313
-Norway,1665,1,Lister and Mandal,6.495,4.762,4.622,5.299
-Norway,1665,1,Stavanger,5.952,4.848,4.927,4.905
-Norway,1665,1,Søndre Bergenhus,9.557,9.06,8.881,7.976
-Norway,1665,1,Nordre Bergenhus,7.695,6.129,6.092,6.186
-Norway,1665,1,Romsdal,8.433,7.041,6.817,5.677
-Norway,1665,1,Søndre Trondhjem,7.645,6.421,6.513,6.905
-Norway,1665,1,Nordre Trondhjem,5.693,4.278,4.266,4.771
-Norway,1665,1,Nordland,6.711,5.743,5.663,4.704
-Norway,1665,1,Tromsø,1.414,1.813,1.743,1.765
-Norway,1665,1,Finmarken,0.682,0.856,0.827,0.975
-Bohemia,1702,1,Jihočeský,11.028,9.431,9.454,7.527
+Norway,1665,1,Akershus,5.984,7.55,7.626,7.48
+Norway,1665,1,Smaalenene,5.612,5.809,5.959,6.001
+Norway,1665,1,Hedemarken,4.491,6.642,6.687,7.363
+Norway,1665,1,Kristians,5.936,7.568,7.775,8.12
+Norway,1665,1,Buskerud,4.585,7.514,7.794,7.4
+Norway,1665,1,Jarlsberg and Larvik,4.388,4.336,4.338,4.344
+Norway,1665,1,Bratsberg,3.973,5.368,5.26,5.817
+Norway,1665,1,Nedenes,4.754,4.235,4.211,4.313
+Norway,1665,1,Lister and Mandal,6.495,4.775,4.622,5.299
+Norway,1665,1,Stavanger,5.952,4.843,4.927,4.905
+Norway,1665,1,Søndre Bergenhus,9.557,9.066,8.881,7.976
+Norway,1665,1,Nordre Bergenhus,7.695,6.125,6.092,6.186
+Norway,1665,1,Romsdal,8.433,7.058,6.817,5.677
+Norway,1665,1,Søndre Trondhjem,7.645,6.415,6.513,6.905
+Norway,1665,1,Nordre Trondhjem,5.693,4.274,4.266,4.771
+Norway,1665,1,Nordland,6.711,5.75,5.663,4.704
+Norway,1665,1,Tromsø,1.414,1.816,1.743,1.765
+Norway,1665,1,Finmarken,0.682,0.855,0.827,0.975
+Bohemia,1702,1,Jihočeský,11.028,9.43,9.454,7.527
 Bohemia,1702,1,Karlovarský,7.082,7.519,7.516,8.026
 Bohemia,1702,1,Královéhradecký,13.952,13.939,13.967,13.141
 Bohemia,1702,1,Liberecký,11.242,12.544,12.509,12.117
 Bohemia,1702,1,Pardubický,9.085,10.253,10.313,9.148
-Bohemia,1702,1,Plzeňský,11.152,11.438,11.46,11.444
+Bohemia,1702,1,Plzeňský,11.152,11.437,11.46,11.444
 Bohemia,1702,1,Středočeský,15.258,16.664,16.639,18.286
 Bohemia,1702,1,Vysočina,5.982,4.952,4.968,4.498
 Bohemia,1702,1,Ústecký,15.219,13.262,13.174,15.813
-Russia,1795,1,Moskwa,2.961,6.675,6.738,5.119
-Russia,1795,1,Riaesan,2.539,2.074,2.113,1.386
-Russia,1795,1,Tula,2.558,1.876,1.913,1.288
-Russia,1795,1,Petersburg,1.803,2.888,2.924,2.323
-Russia,1795,1,Nowgorod,1.824,1.75,1.762,1.336
-Russia,1795,1,Olonez,0.524,0.413,0.407,0.42
-Russia,1795,1,Wiburg,0.563,0.207,0.208,0.175
-Russia,1795,1,Archangelsk,0.395,1.103,0.911,2.137
-Russia,1795,1,Wologda,1.203,1.029,1.015,1.113
-Russia,1795,1,Pskow,1.827,1.423,1.438,0.934
-Russia,1795,1,Witebsk,2.085,1.708,1.629,1.08
-Russia,1795,1,Twer,2.501,2.325,2.345,1.495
-Russia,1795,1,Iaroslaw,2.118,1.454,1.464,1.005
-Russia,1795,1,Kostroma,2.257,1.888,1.899,1.235
-Russia,1795,1,Wladimir,2.411,1.983,2.002,1.381
-Russia,1795,1,Nishnij,2.259,2.872,2.892,1.969
-Russia,1795,1,Tambow,2.577,3.024,3.077,1.99
-Russia,1795,1,Simbirsk,2.034,1.97,1.999,1.547
-Russia,1795,1,Kaluga,2.135,1.137,1.147,0.755
-Russia,1795,1,Smolensk,2.997,1.77,1.796,1.209
-Russia,1795,1,Orel,2.828,3.268,3.328,2.082
-Russia,1795,1,Mohilew,2.224,2.492,2.44,1.696
-Russia,1795,1,Tschernigow,2.871,3.176,3.267,1.572
-Russia,1795,1,Woronesh,2.363,3.103,3.161,2.171
-Russia,1795,1,Pensa,1.798,2.001,2.027,1.417
-Russia,1795,1,Saratow,2.101,1.578,1.6,2.389
-Russia,1795,1,Kasan,2.034,2.279,2.355,1.976
-Russia,1795,1,Wjaetka,2.565,2.011,2.05,2.292
-Russia,1795,1,Orenburg,1.65,1.663,1.377,12.088
-Russia,1795,1,Don,0.366,0.706,0.711,2.668
-Russia,1795,1,Astrachan,1.433,1.227,1.241,1.686
-Russia,1795,1,BlackSea,0.11,0.288,0.287,1.261
-Russia,1795,1,Iekaterinoslaw,1.256,1.006,1.024,4.031
-Russia,1795,1,Kursk,2.857,2.897,2.959,1.869
-Russia,1795,1,Perm,2.51,3.128,3.094,5.13
-Russia,1795,1,Taurien,0.549,0.188,0.191,1.473
-Russia,1795,1,Slobodsk,3.084,3.731,3.86,2.315
-Russia,1795,1,Poltawa,2.868,2.917,3.02,1.579
-Russia,1795,1,Nikolajew,1.947,0.45,0.463,2.239
-Russia,1795,1,Kiew,2.544,2.806,2.897,2.377
-Russia,1795,1,Podolsk,3.009,1.566,1.617,1.755
-Russia,1795,1,Bessarabia,1.213,1.739,1.85,2.451
-Russia,1795,1,Wolhynien,2.911,2.496,2.563,2.068
-Russia,1795,1,Minsk,2.49,4.08,3.987,2.822
-Russia,1795,1,Grodno,1.528,1.748,1.71,1.185
-Russia,1795,1,Zloczow,0.456,0.287,0.298,0.269
-Russia,1795,1,Brzezan,0.413,0.286,0.296,0.27
-Russia,1795,1,Tarnopol,0.387,0.159,0.164,0.149
-Russia,1795,1,Czortkow,0.371,0.159,0.164,0.149
-Russia,1795,1,Stanislawow,0.458,0.272,0.28,0.264
-Russia,1795,1,Lemberg,0.344,0.128,0.133,0.119
-Russia,1795,1,Sambor,0.566,0.255,0.266,0.239
-Russia,1795,1,Stry,0.427,0.293,0.303,0.278
-Russia,1795,1,Kolomea,0.402,0.19,0.195,0.184
-Russia,1795,1,Wilno,2.283,2.933,2.618,1.772
-Russia,1795,1,Kurland,1.018,0.874,0.756,0.524
-Russia,1795,1,Riga,1.589,1.267,1.101,0.759
-Russia,1795,1,Reval,0.603,0.782,0.669,0.534
+Russia,1795,1,Moskwa,2.961,6.787,6.738,5.119
+Russia,1795,1,Riaesan,2.539,2.102,2.113,1.386
+Russia,1795,1,Tula,2.558,1.904,1.913,1.288
+Russia,1795,1,Petersburg,1.803,2.927,2.924,2.323
+Russia,1795,1,Nowgorod,1.824,1.763,1.762,1.336
+Russia,1795,1,Olonez,0.524,0.41,0.407,0.42
+Russia,1795,1,Wiburg,0.563,0.209,0.208,0.175
+Russia,1795,1,Archangelsk,0.395,0.927,0.911,2.137
+Russia,1795,1,Wologda,1.203,1.027,1.015,1.113
+Russia,1795,1,Pskow,1.827,1.437,1.438,0.934
+Russia,1795,1,Witebsk,2.085,1.706,1.629,1.08
+Russia,1795,1,Twer,2.501,2.348,2.345,1.495
+Russia,1795,1,Iaroslaw,2.118,1.472,1.464,1.005
+Russia,1795,1,Kostroma,2.257,1.906,1.899,1.235
+Russia,1795,1,Wladimir,2.411,2.008,2.002,1.381
+Russia,1795,1,Nishnij,2.259,2.908,2.892,1.969
+Russia,1795,1,Tambow,2.577,3.063,3.077,1.99
+Russia,1795,1,Simbirsk,2.034,1.998,1.999,1.547
+Russia,1795,1,Kaluga,2.135,1.15,1.147,0.755
+Russia,1795,1,Smolensk,2.997,1.791,1.796,1.209
+Russia,1795,1,Orel,2.828,3.312,3.328,2.082
+Russia,1795,1,Mohilew,2.224,2.486,2.44,1.696
+Russia,1795,1,Tschernigow,2.871,3.165,3.267,1.572
+Russia,1795,1,Woronesh,2.363,3.141,3.161,2.171
+Russia,1795,1,Pensa,1.798,2.024,2.027,1.417
+Russia,1795,1,Saratow,2.101,1.591,1.6,2.389
+Russia,1795,1,Kasan,2.034,2.356,2.355,1.976
+Russia,1795,1,Wjaetka,2.565,2.031,2.05,2.292
+Russia,1795,1,Orenburg,1.65,1.381,1.377,12.088
+Russia,1795,1,Don,0.366,0.708,0.711,2.668
+Russia,1795,1,Astrachan,1.433,1.23,1.241,1.686
+Russia,1795,1,BlackSea,0.11,0.291,0.287,1.261
+Russia,1795,1,Iekaterinoslaw,1.256,1.002,1.024,4.031
+Russia,1795,1,Kursk,2.857,2.929,2.959,1.869
+Russia,1795,1,Perm,2.51,3.067,3.094,5.13
+Russia,1795,1,Taurien,0.549,0.186,0.191,1.473
+Russia,1795,1,Slobodsk,3.084,3.707,3.86,2.315
+Russia,1795,1,Poltawa,2.868,2.897,3.02,1.579
+Russia,1795,1,Nikolajew,1.947,0.447,0.463,2.239
+Russia,1795,1,Kiew,2.544,2.789,2.897,2.377
+Russia,1795,1,Podolsk,3.009,1.556,1.617,1.755
+Russia,1795,1,Bessarabia,1.213,1.729,1.85,2.451
+Russia,1795,1,Wolhynien,2.911,2.478,2.563,2.068
+Russia,1795,1,Minsk,2.49,4.068,3.987,2.822
+Russia,1795,1,Grodno,1.528,1.742,1.71,1.185
+Russia,1795,1,Zloczow,0.456,0.285,0.298,0.269
+Russia,1795,1,Brzezan,0.413,0.285,0.296,0.27
+Russia,1795,1,Tarnopol,0.387,0.158,0.164,0.149
+Russia,1795,1,Czortkow,0.371,0.158,0.164,0.149
+Russia,1795,1,Stanislawow,0.458,0.271,0.28,0.264
+Russia,1795,1,Lemberg,0.344,0.127,0.133,0.119
+Russia,1795,1,Sambor,0.566,0.254,0.266,0.239
+Russia,1795,1,Stry,0.427,0.291,0.303,0.278
+Russia,1795,1,Kolomea,0.402,0.189,0.195,0.184
+Russia,1795,1,Wilno,2.283,2.92,2.618,1.772
+Russia,1795,1,Kurland,1.018,0.869,0.756,0.524
+Russia,1795,1,Riga,1.589,1.259,1.101,0.759
+Russia,1795,1,Reval,0.603,0.779,0.669,0.534
 Romania,1844,1,Putna,4.295,2.746,2.738,2.677
 Romania,1844,1,Ramnic,2.264,3.326,3.321,3.223
 Romania,1844,1,Buzau,2.448,2.957,2.957,2.949
@@ -1938,11 +1938,11 @@ Romania,1844,1,Tecuci,2.942,2.506,2.508,2.534
 Romania,1844,1,Covurlui,2.139,2.0,2.003,2.043
 Romania,1844,1,Falciu,2.672,1.072,1.073,1.041
 Romania,1844,1,Tutova,2.907,1.501,1.503,1.458
-Finland,1754,1,Turku and Pori with Aland,26.795,22.608,23.872,17.14
-Finland,1754,1,Uusimaa and Hame,21.174,22.409,22.774,37.97
-Finland,1754,1,"Kymmenegard, Savo and Karelia",21.455,19.328,19.281,12.65
-Finland,1754,1,Ostrobothnia,17.836,22.723,22.255,21.893
-Finland,1754,1,Old Finland,12.74,12.931,11.817,10.347
+Finland,1754,1,Turku and Pori with Aland,26.795,22.608,23.872,17.139
+Finland,1754,1,Uusimaa and Hame,21.174,22.408,22.774,37.968
+Finland,1754,1,"Kymmenegard, Savo and Karelia",21.455,19.328,19.281,12.649
+Finland,1754,1,Ostrobothnia,17.836,22.725,22.255,21.898
+Finland,1754,1,Old Finland,12.74,12.931,11.817,10.346
 Finland,1800,1,Turku and Pori with Aland,10.253,9.153,9.219,7.495
 Finland,1800,1,Uusimaa and Hame,9.43,8.988,8.912,13.674
 Finland,1800,1,Kymmenegard,5.991,4.899,4.884,6.174
