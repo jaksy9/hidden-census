@@ -82,7 +82,7 @@ The sources and their licences stand in [sources.csv](../sources.csv).
 - **China between 1919 and 1975,** but for the north-east. Tables of 1912, 1928, 1936/37 and 1947 exist, and their owner is asked. The censuses of 1953 and 1964 may not be passed on ([why](../../README.md)).
 - **About 1919:** Heilongjiang (only its south-east is in the book), Inner Mongolia, Xinjiang, Qinghai and Tibet, and the three prefectures beyond the Great Wall (Chengde, Koubei Santing, Guisui Liuting).
 - **Korea near 1850,** and its north after 1938. **Mongolia before 1935. Taiwan** in all years.
-- **2000 and 2020 for Korea and China:** they come with GHS-POP in part 7.
+- **2000 and 2020 for Korea and China:** they are in [part 7](../rest/README.md), from a grid of people.
 
 ## Our map of 1800 beside these counts
 

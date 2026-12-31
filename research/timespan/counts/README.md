@@ -2,7 +2,7 @@
 
 Step 2 of the [plan](../../../docs/plan-timespan.md): old counts by region for the years nearest to 1850, 1900 and 1950. This part holds Russia, Ukraine, Belarus, Moldova, the north-west of Turkey and the Faroe Islands, 104 regions. HANZE 2 has none of them ([why that matters](../README.md)). The Baltic states and one region of Poland come with it, because the same Russian tables have them.
 
-[Part 2](hanze/README.md) holds most of the rest of Europe: HANZE 2, with Ireland, Greece and Sweden from their own censuses. [Part 3](censuses/README.md) holds Great Britain and Portugal. [Part 4](before_1870/README.md) holds Europe before 1870. [Part 5](eastern_1900/README.md) holds eastern and south-eastern Europe near 1900. [Part 6](east_asia/README.md) holds Japan, Korea, Mongolia and China.
+[Part 2](hanze/README.md) holds most of the rest of Europe: HANZE 2, with Ireland, Greece and Sweden from their own censuses. [Part 3](censuses/README.md) holds Great Britain and Portugal. [Part 4](before_1870/README.md) holds Europe before 1870. [Part 5](eastern_1900/README.md) holds eastern and south-eastern Europe near 1900. [Part 6](east_asia/README.md) holds Japan, Korea, Mongolia and China. [Part 7](rest/README.md) holds 2000 and 2020 for every region that the other parts leave open.
 
 **Nothing here changes the map.** `open_map/` still ends in 1800. These files wait for step 3.
 
@@ -86,9 +86,9 @@ Bashkortostan, Orenburg and Chelyabinsk together had 825,000 people in our map o
 
 - **Near 1850:** the Turkish regions, Stavropol (its districts of 1858 cannot be placed safely), Cahul in Moldova (not Russian in 1858). The regions of Ukraine that were Austrian (Lviv, Ivano-Frankivsk, Transcarpathia, and most of Ternopil and Chernivtsi) are in [part 4](before_1870/README.md).
 - **Near 1900:** Kaliningrad, and Balıkesir, Bursa and Yalova. The other Turkish regions and those that were Austrian or Hungarian are in [part 5](eastern_1900/README.md). German Wikipedia has its districts in 1900, but after a private site whose terms we could not open.
-- **Near 1950:** Moldova by region. Chelyabinsk, Sverdlovsk, Krasnodar, Stavropol, Kalmykia, Komi and the corner of Khanty-Mansiysk: our map cuts these oblasts, and their part has to come from a grid of people (GHS-POP). It also cuts a little of Orenburg and Nenets, where hardly anybody lives; they have the whole number. Istanbul and Çanakkale in 1950: only the whole province is printed, and it reaches into Asia.
-- **Three tiny pieces of Turkey** (Balıkesir, Bursa, Yalova) have no number in any year.
-- **2000 and 2020** come for all countries together from GHS-POP.
+- **Near 1950:** Moldova by region. Chelyabinsk, Sverdlovsk, Krasnodar, Stavropol, Kalmykia, Komi and the corner of Khanty-Mansiysk: our map cuts these oblasts, so their part comes from a grid of people, in [part 7](rest/README.md). It also cuts a little of Orenburg and Nenets, where hardly anybody lives; they have the whole number. Istanbul and Çanakkale in 1950 are in part 7 too, by district.
+- **Three tiny pieces of Turkey** (Balıkesir, Bursa, Yalova) have only estimates, from 1950 on, in part 7.
+- **2000 and 2020** are in [part 7](rest/README.md).
 
 ## Read with care
 

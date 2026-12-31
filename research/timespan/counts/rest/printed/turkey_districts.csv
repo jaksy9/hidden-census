@@ -1,0 +1,55 @@
+province,district,side,people_1950,people_2000,people_2020,remark
+İstanbul,TOTAL,,1166477,10018735,15462452,
+İstanbul,Adalar,Asia,15405,17760,16033,
+İstanbul,Arnavutköy,Europe,,,296709,"no district of its own in 1950 and 2000, its people are in others"
+İstanbul,Ataşehir,Asia,,,422594,"no district of its own in 1950 and 2000, its people are in others"
+İstanbul,Avcılar,Europe,,233749,436897,"no district of its own in 1950, its people are in others"
+İstanbul,Bahçelievler,Europe,,478623,592371,"no district of its own in 1950, its people are in others"
+İstanbul,Bakırköy,Europe,42596,208398,226229,
+İstanbul,Bayrampaşa,Europe,,246006,269950,"no district of its own in 1950, its people are in others"
+İstanbul,Bağcılar,Europe,,556519,737206,"no district of its own in 1950, its people are in others"
+İstanbul,Başakşehir,Europe,,,469924,"no district of its own in 1950 and 2000, its people are in others"
+İstanbul,Beykoz,Asia,37152,210832,246110,
+İstanbul,Beylikdüzü,Europe,,,365572,"no district of its own in 1950 and 2000, its people are in others"
+İstanbul,Beyoğlu,Europe,279238,231900,226396,
+İstanbul,Beşiktaş,Europe,73432,190813,176513,
+İstanbul,Büyükçekmece,Europe,,384089,257362,"no district of its own in 1950, its people are in others"
+İstanbul,Esenler,Europe,,380709,446276,"no district of its own in 1950, its people are in others"
+İstanbul,Esenyurt,Europe,,,957398,"no district of its own in 1950 and 2000, its people are in others"
+İstanbul,Eyüpsultan,Europe,44938,255912,405845,
+İstanbul,Fatih,Europe,349909,459143,396594,"with Eminönü, a district of its own in 1950 and 2000"
+İstanbul,Gaziosmanpaşa,Europe,,752389,,the page has no number for 2020
+İstanbul,Güngören,Europe,,272950,280299,"no district of its own in 1950, its people are in others"
+İstanbul,Kadıköy,Asia,77993,663299,481983,
+İstanbul,Kartal,Asia,26150,407865,474514,
+İstanbul,Kağıthane,Europe,,345239,442415,"no district of its own in 1950, its people are in others"
+İstanbul,Küçükçekmece,Europe,,594524,789633,"no district of its own in 1950, its people are in others"
+İstanbul,Maltepe,Asia,,355384,515021,"no district of its own in 1950, its people are in others"
+İstanbul,Pendik,Asia,,389657,726481,"no district of its own in 1950, its people are in others"
+İstanbul,Sancaktepe,Asia,,,456861,"no district of its own in 1950 and 2000, its people are in others"
+İstanbul,Sarıyer,Europe,32114,242543,335298,
+İstanbul,Silivri,Europe,28328,108155,200215,
+İstanbul,Sultanbeyli,Asia,,175700,343318,"no district of its own in 1950, its people are in others"
+İstanbul,Sultangazi,Europe,,,537488,"no district of its own in 1950 and 2000, its people are in others"
+İstanbul,Tuzla,Asia,,123225,273608,"no district of its own in 1950, its people are in others"
+İstanbul,Zeytinburnu,Europe,,247669,283657,"no district of its own in 1950, its people are in others"
+İstanbul,Çatalca,Europe,48346,81589,74975,
+İstanbul,Çekmeköy,Asia,,,273658,"no district of its own in 1950 and 2000, its people are in others"
+İstanbul,Ümraniye,Asia,,605855,713803,"no district of its own in 1950, its people are in others"
+İstanbul,Üsküdar,Asia,72425,495118,520771,
+İstanbul,Şile,Asia,16196,32447,37904,
+İstanbul,Şişli,Europe,,270674,266793,"no district of its own in 1950, its people are in others"
+İstanbul,Yalova,Asia,22255,,,a province of its own since 1995
+Çanakkale,TOTAL,,289429,464975,541548,
+Çanakkale,Ayvacık,Asia,21610,30502,33751,
+Çanakkale,Bayramiç,Asia,26453,32314,29302,
+Çanakkale,Biga,Asia,65595,77169,90274,
+Çanakkale,Bozcaada,Asia,1781,2427,3052,
+Çanakkale,Eceabat,Europe,10048,9929,8863,
+Çanakkale,Ezine,Asia,18776,35301,30723,
+Çanakkale,Gelibolu,Europe,31197,46226,43581,
+Çanakkale,Gökçeada,Europe,6326,8875,10106,
+Çanakkale,Lapseki,Asia,20746,26034,28313,
+Çanakkale,Yenice,Asia,29819,39064,31023,
+Çanakkale,merkez,Asia,29131,104205,184184,
+Çanakkale,Çan,Asia,27947,52929,48376,

@@ -3,6 +3,7 @@ import ast
 import csv
 import hashlib
 import importlib.util
+import re
 import subprocess
 import sys
 from collections import defaultdict
@@ -58,7 +59,7 @@ def test_every_unit_has_a_source_and_a_place():
         assert p["region_id"] in regions and 0 < float(p["part"]) <= 1, p
         places[p["count"], p["unit"]].append(p)
     counts = read(HERE / "counts.csv")
-    part_2 = {r["source_id"] for f in ("hanze", "censuses", "before_1870", "eastern_1900", "east_asia") for r in read(HERE / f / "counts.csv")}
+    part_2 = {r["source_id"] for f in ("hanze", "censuses", "before_1870", "eastern_1900", "east_asia", "rest") for r in read(HERE / f / "counts.csv")}
     assert {c["source_id"] for c in counts} | part_2 | {"un_wpp2024", "geoboundaries2026", "hyde321", "ipn2024", "lau2010", "hcbp2026", "hyde35", "geonames2026", "sablin2015",
                                                        "naturalearth2026", "hungarycounties2026", "korea1935", "qingshigao1928", "zhwiki2026",
                                                        "geoboundaries_china2017"} == sources
@@ -558,6 +559,58 @@ def test_part_6_the_south_of_kyushu_in_1872():
     south = {n: int(ours[n]["number"]) for n in ("Hyuga", "Osumi", "Satsuma", "Ryukyu")}
     assert sum(south.values()) == 376527 + 256816 + 549440 + 166789 and south["Ryukyu"] == 166789 + 108426
     assert [ours[n]["kind"] for n in south] == ["estimate"] * 3 + ["count"]
+
+
+CHECKED_7 = {"printed/faroe.csv": "4cad3f116ba6aacf", "printed/melilla.csv": "731510e464d616c7", "printed/russia_2002_2021.csv": "6380322cee6f0844",
+             "printed/turkey_districts.csv": "e7db8315a530dae9", "printed/turkey_provinces.csv": "79bab853cc419475", "people.csv": "8a3bfc1d8ffa4c94"}
+
+
+def test_part_7_is_the_checked_one_and_up_to_date():
+    assert {n: hashlib.sha256((HERE / "rest" / n).read_bytes()).hexdigest()[:16] for n in CHECKED_7} == CHECKED_7
+    run = subprocess.run([sys.executable, str(HERE / "rest" / "make.py"), "--check"], capture_output=True, text=True, encoding="utf-8")
+    assert run.returncode == 0 and "1070 numbers for 390 regions" in run.stdout, run.stdout + run.stderr
+
+
+def test_part_7_leaves_no_region_open():
+    """Near 2000 and 2020 every region of the map has a number, and nowhere two parts of step 2 have one for the same region and year."""
+    regions = {r["region_id"] for r in table("../../../open_map/regions.csv")}
+    rest = table("rest/counts.csv")
+    assert len({(r["count"], r["unit"]) for r in rest}) == len(rest) == len(table("rest/places.csv"))
+    assert all(r["kind"] == ("estimate" if "estimate" in r["counted"] or "part of" in r["counted"] else "count") and int(r["number"]) > 0 for r in rest)
+    have = defaultdict(list)
+    for part in (".", "hanze", "censuses", "before_1870", "eastern_1900", "east_asia", "rest"):
+        year = {(r["count"], r["unit"]): int(r["year"]) for r in table(f"{part}/counts.csv")}
+        for r in table(f"{part}/places.csv"):
+            have[r["region_id"], year[r["count"], r["unit"]]].append(part)
+    for near in ((2000, 2001, 2002, 2003), (2020, 2021, 2022)):
+        assert {r for r in regions if not any((r, y) in have for y in near)} == set(), near
+    assert {k for k, parts in have.items() if "rest" in parts and len(parts) > 1} == set()
+
+
+def test_part_7_holds_no_sums_of_worldpop():
+    """Its terms are not clear yet, so nothing of it may stand here."""
+    assert not [c for c in table("rest/people.csv")[0] if not re.fullmatch("region_id|(cells|provinces)_(1975|2000|2020)", c)]
+    assert {r["source_id"] for r in table("rest/counts.csv") if "grid" in r["count"]} == {"ghs_pop"}
+
+
+def test_part_7_only_the_part_on_our_map():
+    """Seven Russian and three Turkish regions are cut by the edge of the map and never have the whole number of their province."""
+    people = {r["region_id"]: r for r in table("rest/people.csv")}
+    ours = {(r["unit"], r["year"]): r for r in table("rest/counts.csv")}
+    russia = {r["region"]: r for r in table("rest/printed/russia_2002_2021.csv")}
+    for region, name in (("RUS:Komi", "Республика Коми"), ("RUS:Sverdlovsk", "Свердловская область"), ("RUS:Krasnodar", "Краснодарский край")):
+        for year, grid in (("2002", "2000"), ("2021", "2020")):
+            part = int(people[region][f"cells_{grid}"]) / int(people[region][f"provinces_{grid}"])
+            assert ours[region, year]["kind"] == "estimate" and part < .9
+            assert int(ours[region, year]["number"]) == round(int(russia[name][f"people_{year}"]) * part)
+    # Karachay-Cherkessia lies south of our map, but the Soviet volume has it inside Stavropol
+    part = int(people["RUS:Stavropol'"]["cells_1975"]) / int(people["RUS:Stavropol'"]["provinces_1975"])
+    assert int(ours["RUS:Stavropol'", "1959"]["number"]) == round((1889000 - 285000) * part)
+    assert ours["RUS:Crimea", "2003"]["kind"] == "estimate" and ours["RUS:Crimea", "2021"]["kind"] == "count"
+    assert int(ours["RUS:Moskovskaya", "2021"]["number"]) == 13010112 + 8524665
+    districts = {(r["province"], r["district"]): r for r in table("rest/printed/turkey_districts.csv")}
+    asia = sum(int(r["people_2020"] or 0) for (p, d), r in districts.items() if p == "İstanbul" and r["side"] == "Asia")
+    assert int(ours["TUR:Istanbul", "2020"]["number"]) == 15462452 - asia
 
 
 def test_every_source_has_four_fields():
