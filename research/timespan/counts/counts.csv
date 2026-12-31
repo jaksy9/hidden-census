@@ -1,0 +1,637 @@
+country,count,year,unit,number,counted,kind,source_id,cut
+Balkans,Turkey 1927,1927,TUR:Edirne,150840,people,count,turkey1927,
+Balkans,Turkey 1927,1927,TUR:Istanbul,623186,people,count,turkey1927,
+Balkans,Turkey 1927,1927,TUR:Kirklareli,108989,people,count,turkey1927,
+Balkans,Turkey 1927,1927,TUR:Tekirdag,131446,people,count,turkey1927,
+Balkans,Turkey 1927,1927,TUR:Çanakkale,26208,people,count,turkey1927,
+Balkans,Turkey 1950,1950,TUR:Edirne,221268,people,count,turkey1950,
+Balkans,Turkey 1950,1950,TUR:Kirklareli,191376,people,count,turkey1950,
+Balkans,Turkey 1950,1950,TUR:Tekirdag,224821,people,count,turkey1950,
+Denmark,Faroe Islands,1850,Faroe Islands,8137,people,count,faroe,
+Denmark,Faroe Islands,1900,Faroe Islands,15230,people,count,faroe,
+Denmark,Faroe Islands,1950,Faroe Islands,31781,people,count,faroe,
+Poland,districts 1858,1858,POL:Podlachian,295648,"people, districts added up to the region of today",count,russia1863,0.32
+Poland,districts 1897,1897,POL:Podlachian,715927,"people, districts added up to the region of today",count,russia1897,0.36
+"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,1930,MDA:Cahul,62166,"people, districts added up to the region of today",count,romania1930,0.82
+"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,1930,MDA:Causeni,131552,"people, districts added up to the region of today",count,romania1930,0.76
+"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,1930,MDA:Cimişlia,87135,"people, districts added up to the region of today",count,romania1930,1.0
+"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,1930,MDA:Comrat,149339,"people, districts added up to the region of today",count,romania1930,0.63
+"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,1930,MDA:Edineţ,282561,"people, districts added up to the region of today",count,romania1930,1.0
+"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,1930,MDA:Făleşti,48323,"people, districts added up to the region of today",count,romania1930,1.0
+"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,1930,MDA:Hîncesti,301779,"people, districts added up to the region of today",count,romania1930,0.6
+"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,1930,MDA:Orhei,215707,"people, districts added up to the region of today",count,romania1930,0.61
+"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,1930,MDA:Rezina,106119,"people, districts added up to the region of today",count,romania1930,1.0
+"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,1930,MDA:Rîşcani,201548,"people, districts added up to the region of today",count,romania1930,1.0
+"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,1930,MDA:Sîngerei,187088,"people, districts added up to the region of today",count,romania1930,0.43
+"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,1930,MDA:Teleneşti,133689,"people, districts added up to the region of today",count,romania1930,0.96
+"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,1930,MDA:Ungheni,98948,"people, districts added up to the region of today",count,romania1930,1.0
+"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,1930,MDA:Ștefan Vodă,68210,"people, districts added up to the region of today",count,romania1930,1.0
+"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,1930,UKR:Chernivtsi,243699,"people, districts added up to the region of today",count,romania1930,0.94
+"Russia, Ukraine, Belarus, Baltic",Bessarabia 1930,1930,UKR:Odessa,546538,"people, districts added up to the region of today",count,romania1930,0.3
+"Russia, Ukraine, Belarus, Baltic",East Prussia 1846,1846,RUS:Kaliningrad,628088,"people, districts cut by the borders of today by their land",count,prussia1849,0.21
+"Russia, Ukraine, Belarus, Baltic",East Prussia 1933,1933,RUS:Kaliningrad,987082,"people, the city and an even part of the land round it",count,germany1935,0.68
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,BLR:Brest,478427,"people, districts added up to the region of today",count,russia1863,0.78
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,BLR:Gomel,402820,"people, districts added up to the region of today",count,russia1863,0.77
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,BLR:Grodno,551948,"people, districts added up to the region of today",count,russia1863,0.78
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,BLR:Minsk,664465,"people, districts added up to the region of today",count,russia1863,0.81
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,BLR:Mogilev,469639,"people, districts added up to the region of today",count,russia1863,0.66
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,BLR:Vitebsk,706504,"people, districts added up to the region of today",count,russia1863,0.64
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,EST:Harju,120792,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,EST:Hiiu,10948,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,EST:Ida-Viru,69701,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,EST:Järva,27324,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,EST:Jõgeva,36452,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,EST:Lääne,28844,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,EST:Lääne-Viru,27547,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,EST:Pärnu,81328,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,EST:Põlva,29892,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,EST:Rapla,23888,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,EST:Saare,46839,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,EST:Tartu,96507,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,EST:Valga,37621,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,EST:Viljandi,65984,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,EST:Võru,28172,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,LTU:Alytaus,40121,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,LTU:Kauno,238934,"people, districts added up to the region of today",count,russia1863,0.49
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,LTU:Klaipedos,81753,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,LTU:Panevezio,133021,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,LTU:Taurages,59149,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,LTU:Telšiai,90391,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,LTU:Utenos,82308,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,LTU:Vilniaus,272009,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,LTU:Šiauliai,185540,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,LVA:all,1315522,"people, districts added up to the region of today",count,russia1863,0.1
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,MDA:Causeni,50337,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,MDA:Cimişlia,31264,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,MDA:Comrat,16651,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,MDA:Edineţ,99698,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,MDA:Făleşti,13886,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,MDA:Hîncesti,117696,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,MDA:Orhei,96919,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,MDA:Rezina,85862,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,MDA:Rîşcani,61669,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,MDA:Sîngerei,67281,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,MDA:Teleneşti,51284,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,MDA:Ungheni,31492,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,MDA:Ștefan Vodă,60640,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Arkhangel'sk,435333,"people, districts added up to the region of today",count,russia1863,0.47
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Astrakhan',199721,"people, districts added up to the region of today",count,russia1863,0.49
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Bashkortostan,941489,"people, districts added up to the region of today",count,russia1863,0.59
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Belgorod,1019722,"people, districts added up to the region of today",count,russia1863,0.63
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Bryansk,833985,"people, districts added up to the region of today",count,russia1863,0.77
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Chelyabinsk,302164,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Chuvash,476439,"people, districts added up to the region of today",count,russia1863,0.77
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Crimea,326898,"people, districts added up to the region of today",count,russia1863,0.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Ivanovo,710923,"people, districts added up to the region of today",count,russia1863,0.86
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Kalmyk,28186,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Kaluga,829909,"people, districts added up to the region of today",count,russia1863,0.63
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Karelia,137654,"people, districts added up to the region of today",count,russia1863,0.83
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Khanty-Mansiy,133,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Kirov,1426531,"people, districts added up to the region of today",count,russia1863,0.37
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Komi,94945,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Kostroma,641862,"people, districts added up to the region of today",count,russia1863,0.5
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Krasnodar,117418,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Kursk,1078497,"people, districts added up to the region of today",count,russia1863,0.55
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Leningrad,1085178,"people, districts added up to the region of today",count,russia1863,0.68
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Lipetsk,951005,"people, districts added up to the region of today",count,russia1863,0.68
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Mariy-El,278115,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Mordovia,817835,"people, districts added up to the region of today",count,russia1863,0.84
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Moskovskaya,2198641,"people, districts added up to the region of today",count,russia1863,0.22
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Murmansk,16992,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Nenets,2439,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Nizhegorod,1600002,"people, districts added up to the region of today",count,russia1863,0.46
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Novgorod,613074,"people, districts added up to the region of today",count,russia1863,0.62
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Orel,1028729,"people, districts added up to the region of today",count,russia1863,0.61
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Orenburg,446206,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Penza,1168631,"people, districts added up to the region of today",count,russia1863,0.5
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Perm',878878,"people, districts added up to the region of today",count,russia1863,0.34
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Pskov,875432,"people, districts added up to the region of today",count,russia1863,0.42
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Rostov,505252,"people, districts added up to the region of today",count,russia1863,0.67
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Ryazan',1286314,"people, districts added up to the region of today",count,russia1863,0.56
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Samara,772498,"people, districts added up to the region of today",count,russia1863,0.78
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Saratov,1247491,"people, districts added up to the region of today",count,russia1863,0.73
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Smolensk,1048038,"people, districts added up to the region of today",count,russia1863,0.64
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Sverdlovsk,159933,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Tambov,1020201,"people, districts added up to the region of today",count,russia1863,0.52
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Tatarstan,1535195,"people, districts added up to the region of today",count,russia1863,0.69
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Tula,976810,"people, districts added up to the region of today",count,russia1863,0.41
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Tver',1633900,"people, districts added up to the region of today",count,russia1863,0.37
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Udmurt,555207,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Ul'yanovsk,740171,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Vladimir,635460,"people, districts added up to the region of today",count,russia1863,0.54
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Volgograd,781230,"people, districts added up to the region of today",count,russia1863,0.76
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Vologda,945840,"people, districts added up to the region of today",count,russia1863,0.43
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Voronezh,1399905,"people, districts added up to the region of today",count,russia1863,0.63
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,RUS:Yaroslavl',991068,"people, districts added up to the region of today",count,russia1863,0.4
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,UKR:Cherkasy,948299,"people, districts added up to the region of today",count,russia1863,0.83
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,UKR:Chernihiv,883139,"people, districts added up to the region of today",count,russia1863,0.43
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,UKR:Chernivtsi,90261,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,UKR:Dnipropetrovs'k,508906,"people, districts added up to the region of today",count,russia1863,0.61
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,UKR:Donets'k,454561,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,UKR:Kharkiv,831287,"people, districts added up to the region of today",count,russia1863,0.58
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,UKR:Kherson,205519,"people, districts added up to the region of today",count,russia1863,0.65
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,UKR:Khmel'nyts'kyy,871434,"people, districts added up to the region of today",count,russia1863,0.36
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,UKR:Kiev,873167,"people, districts added up to the region of today",count,russia1863,0.57
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,UKR:Kirovohrad,407686,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,UKR:Luhans'k,497363,"people, districts added up to the region of today",count,russia1863,0.31
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,UKR:Mykolayiv,296951,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,UKR:Odessa,518255,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,UKR:Poltava,1005876,"people, districts added up to the region of today",count,russia1863,0.42
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,UKR:Rivne,355092,"people, districts added up to the region of today",count,russia1863,0.68
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,UKR:Sumy,942003,"people, districts added up to the region of today",count,russia1863,0.71
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,UKR:Ternopil',72135,"people, districts added up to the region of today",count,russia1863,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,UKR:Vinnytsya,1115219,"people, districts added up to the region of today",count,russia1863,0.51
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,UKR:Volyn,325639,"people, districts added up to the region of today",count,russia1863,0.6
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,UKR:Zaporizhzhya,353581,"people, districts added up to the region of today",count,russia1863,0.62
+"Russia, Ukraine, Belarus, Baltic",districts 1858,1858,UKR:Zhytomyr,661069,"people, districts added up to the region of today",count,russia1863,0.71
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,BLR:Brest,904999,"people, districts added up to the region of today",count,russia1897,0.8
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,BLR:Gomel,894241,"people, districts added up to the region of today",count,russia1897,0.75
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,BLR:Grodno,1033397,"people, districts added up to the region of today",count,russia1897,0.8
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,BLR:Minsk,1367520,"people, districts added up to the region of today",count,russia1897,0.8
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,BLR:Mogilev,896190,"people, districts added up to the region of today",count,russia1897,0.69
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,BLR:Vitebsk,1336829,"people, districts added up to the region of today",count,russia1897,0.66
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,EST:Harju,177591,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,EST:Hiiu,11696,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,EST:Ida-Viru,103270,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,EST:Järva,32599,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,EST:Jõgeva,46917,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,EST:Lääne,31008,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,EST:Lääne-Viru,39287,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,EST:Pärnu,94406,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,EST:Põlva,40817,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,EST:Rapla,29030,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,EST:Saare,53327,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,EST:Tartu,129779,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,EST:Valga,47714,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,EST:Viljandi,76165,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,EST:Võru,37832,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,LTU:Alytaus,156208,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,LTU:Kauno,467654,"people, districts added up to the region of today",count,russia1897,0.53
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,LTU:Klaipedos,112346,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,LTU:Marijampoles,208941,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,LTU:Panevezio,217199,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,LTU:Taurages,109384,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,LTU:Telšiai,126152,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,LTU:Utenos,132403,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,LTU:Vilniaus,505976,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,LTU:Šiauliai,291066,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,LVA:all,1998564,"people, districts added up to the region of today",count,russia1897,0.16
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,MDA:Cahul,35967,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,MDA:Causeni,94993,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,MDA:Cimişlia,55934,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,MDA:Comrat,89243,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,MDA:Edineţ,204289,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,MDA:Făleşti,26421,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,MDA:Hîncesti,197463,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,MDA:Orhei,180285,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,MDA:Rezina,168229,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,MDA:Rîşcani,119079,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,MDA:Sîngerei,129794,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,MDA:Teleneşti,97758,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,MDA:Ungheni,56318,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,MDA:Ștefan Vodă,121986,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Arkhangel'sk,560548,"people, districts added up to the region of today",count,russia1897,0.5
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Astrakhan',525227,"people, districts added up to the region of today",count,russia1897,0.45
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Bashkortostan,1797392,"people, districts added up to the region of today",count,russia1897,0.58
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Belgorod,1305071,"people, districts added up to the region of today",count,russia1897,0.63
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Bryansk,1284318,"people, districts added up to the region of today",count,russia1897,0.78
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Chelyabinsk,559198,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Chuvash,808564,"people, districts added up to the region of today",count,russia1897,0.81
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Crimea,540540,"people, districts added up to the region of today",count,russia1897,0.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Ivanovo,861162,"people, districts added up to the region of today",count,russia1897,0.82
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Kalmyk,55118,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Kaluga,957569,"people, districts added up to the region of today",count,russia1897,0.61
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Karelia,167269,"people, districts added up to the region of today",count,russia1897,0.84
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Khanty-Mansiy,162,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Kirov,1888041,"people, districts added up to the region of today",count,russia1897,0.43
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Komi,127429,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Kostroma,830502,"people, districts added up to the region of today",count,russia1897,0.52
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Krasnodar,566951,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Kursk,1422421,"people, districts added up to the region of today",count,russia1897,0.54
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Leningrad,2038302,"people, districts added up to the region of today",count,russia1897,0.75
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Lipetsk,1210155,"people, districts added up to the region of today",count,russia1897,0.67
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Mariy-El,401380,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Mordovia,994268,"people, districts added up to the region of today",count,russia1897,0.83
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Moskovskaya,3070122,"people, districts added up to the region of today",count,russia1897,0.17
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Murmansk,24320,"people, districts added up to the region of today",count,russia1897,0.63
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Nenets,3684,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Nizhegorod,2055578,"people, districts added up to the region of today",count,russia1897,0.46
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Novgorod,849670,"people, districts added up to the region of today",count,russia1897,0.57
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Orel,1265913,"people, districts added up to the region of today",count,russia1897,0.61
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Orenburg,887726,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Penza,1509525,"people, districts added up to the region of today",count,russia1897,0.5
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Perm',1367034,"people, districts added up to the region of today",count,russia1897,0.37
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Pskov,1407678,"people, districts added up to the region of today",count,russia1897,0.41
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Rostov,1540248,"people, districts added up to the region of today",count,russia1897,0.63
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Ryazan',1646470,"people, districts added up to the region of today",count,russia1897,0.55
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Samara,1310813,"people, districts added up to the region of today",count,russia1897,0.73
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Saratov,2050436,"people, districts added up to the region of today",count,russia1897,0.75
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Smolensk,1522200,"people, districts added up to the region of today",count,russia1897,0.62
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Stavropol',168031,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Sverdlovsk,241880,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Tambov,1501299,"people, districts added up to the region of today",count,russia1897,0.5
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Tatarstan,2294890,"people, districts added up to the region of today",count,russia1897,0.72
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Tula,1212134,"people, districts added up to the region of today",count,russia1897,0.39
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Tver',2011362,"people, districts added up to the region of today",count,russia1897,0.38
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Udmurt,912361,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Ul'yanovsk,1023962,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Vladimir,817796,"people, districts added up to the region of today",count,russia1897,0.5
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Volgograd,1407408,"people, districts added up to the region of today",count,russia1897,0.71
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Vologda,1335526,"people, districts added up to the region of today",count,russia1897,0.44
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Voronezh,1924065,"people, districts added up to the region of today",count,russia1897,0.63
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,RUS:Yaroslavl',1093243,"people, districts added up to the region of today",count,russia1897,0.4
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,UKR:Cherkasy,1613504,"people, districts added up to the region of today",count,russia1897,0.81
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,UKR:Chernihiv,1355180,"people, districts added up to the region of today",count,russia1897,0.42
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,UKR:Chernivtsi,190977,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,UKR:Dnipropetrovs'k,1285599,"people, districts added up to the region of today",count,russia1897,0.64
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,UKR:Donets'k,1046955,"people, districts added up to the region of today",count,russia1897,0.77
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,UKR:Kharkiv,1433527,"people, districts added up to the region of today",count,russia1897,0.63
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,UKR:Kherson,554893,"people, districts added up to the region of today",count,russia1897,0.63
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,UKR:Khmel'nyts'kyy,1408287,"people, districts added up to the region of today",count,russia1897,0.37
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,UKR:Kiev,1710319,"people, districts added up to the region of today",count,russia1897,0.5
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,UKR:Kirovohrad,966096,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,UKR:Luhans'k,851490,"people, districts added up to the region of today",count,russia1897,0.38
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,UKR:Mykolayiv,728092,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,UKR:Odessa,1313525,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,UKR:Poltava,1561428,"people, districts added up to the region of today",count,russia1897,0.4
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,UKR:Rivne,717114,"people, districts added up to the region of today",count,russia1897,0.63
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,UKR:Sumy,1382572,"people, districts added up to the region of today",count,russia1897,0.74
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,UKR:Ternopil',113618,"people, districts added up to the region of today",count,russia1897,1.0
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,UKR:Vinnytsya,1880603,"people, districts added up to the region of today",count,russia1897,0.49
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,UKR:Volyn,681741,"people, districts added up to the region of today",count,russia1897,0.61
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,UKR:Zaporizhzhya,852693,"people, districts added up to the region of today",count,russia1897,0.66
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,UKR:Zhytomyr,1344356,"people, districts added up to the region of today",count,russia1897,0.68
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,BLR:Gomel,1320000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,BLR:Minsk,1133000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,BLR:Mogilev,1252000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,BLR:Vitebsk,1281000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Arkhangel'sk,847000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Astrakhan',615000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Bashkortostan,2546000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Belgorod,1677000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Bryansk,1709000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Chuvash,891000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Crimea,712000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Ivanovo,1064000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Kaluga,1324000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Karelia,261000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Kirov,2209000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Kostroma,1081000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Kursk,1846000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Leningrad,2660000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Lipetsk,1478000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Mariy-El,489000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Mordovia,1259000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Moskovskaya,4688000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Murmansk,32000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Nenets,14000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Nizhegorod,2754000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Novgorod,1092000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Orel,1537000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Orenburg,1498000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Penza,1997000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Perm',1734000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Pskov,1678000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Rostov,2450000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Ryazan',2079000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Samara,1454000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Saratov,2541000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Smolensk,2166000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Tambov,2016000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Tatarstan,2588000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Tula,1523000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Tver',2667000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Udmurt,1025000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Ul'yanovsk,1276000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Vladimir,1211000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Volgograd,1724000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Vologda,1728000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Voronezh,2525000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,RUS:Yaroslavl',1423000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,UKR:Cherkasy,1825000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,UKR:Chernihiv,1863000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,UKR:Dnipropetrovs'k,1790000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,UKR:Donets'k,1645000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,UKR:Kharkiv,2325000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,UKR:Kherson,736000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,UKR:Khmel'nyts'kyy,1788000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,UKR:Kiev,2445000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,UKR:Kirovohrad,1522000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,UKR:Luhans'k,1322000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,UKR:Mykolayiv,940000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,UKR:Odessa,1277000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,UKR:Poltava,2199000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,UKR:Sumy,1824000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,UKR:Vinnytsya,2434000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,UKR:Zaporizhzhya,1108000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1926,UKR:Zhytomyr,1760000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,BLR:Brest,1209000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,BLR:Gomel,1529000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,BLR:Grodno,1239000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,BLR:Minsk,1836000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,BLR:Mogilev,1397000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,BLR:Vitebsk,1702000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Arkhangel'sk,1063000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Astrakhan',683000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Bashkortostan,3157000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Belgorod,1440000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Bryansk,1802000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Chuvash,1078000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Crimea,1124000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Ivanovo,1385000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Kaluga,1183000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Karelia,469000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Kirov,2284000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Kostroma,1077000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Kursk,1773000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Leningrad,4680000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Lipetsk,1353000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Mariy-El,581000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Mordovia,1187000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Moskovskaya,8798000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Murmansk,291000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Nenets,46000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Nizhegorod,3565000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Novgorod,1153000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Orel,1286000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Orenburg,1675000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Penza,1648000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Perm',2084000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Pskov,1551000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Rostov,2893000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Ryazan',1925000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Samara,1644000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Saratov,2273000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Smolensk,1980000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Tambov,1878000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Tatarstan,2914000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Tula,1726000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Tver',2487000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Udmurt,1223000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Ul'yanovsk,1183000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Vladimir,1344000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Volgograd,1775000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Vologda,1601000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Voronezh,2709000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,RUS:Yaroslavl',1602000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Cherkasy,1556000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Chernihiv,1799000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Chernivtsi,812000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Dnipropetrovs'k,2273000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Donets'k,3104000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Ivano-Frankivs'k,1282000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Kharkiv,2554000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Kherson,743000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Khmel'nyts'kyy,1732000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Kiev,2567000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Kirovohrad,1222000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:L'viv,2457000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Luhans'k,1837000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Mykolayiv,917000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Odessa,2079000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Poltava,1890000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Rivne,1052000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Sumy,1673000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Ternopil',1413000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Vinnytsya,2268000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Volyn,1034000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Zaporizhzhya,1389000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1939,UKR:Zhytomyr,1692000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,BLR:Brest,1182000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,BLR:Gomel,1364000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,BLR:Grodno,1077000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,BLR:Minsk,1980000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,BLR:Mogilev,1177000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,BLR:Vitebsk,1276000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Arkhangel'sk,1230000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Astrakhan',702000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Bashkortostan,3340000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Belgorod,1226000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Bryansk,1550000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Chuvash,1098000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Crimea,1201000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Ivanovo,1320000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Kaliningrad,611000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Kaluga,938000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Karelia,651000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Kirov,1886000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Kostroma,921000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Kursk,1483000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Leningrad,4566000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Lipetsk,1142000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Mariy-El,648000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Mordovia,1002000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Moskovskaya,10950000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Murmansk,568000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Nenets,37000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Nizhegorod,3618000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Novgorod,736000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Orel,929000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Orenburg,1832000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Penza,1508000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Perm',2991000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Pskov,953000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Rostov,3312000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Ryazan',1445000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Samara,2256000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Saratov,2163000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Smolensk,1141000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Tambov,1549000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Tatarstan,2850000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Tula,1918000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Tver',1805000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Udmurt,1338000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Ul'yanovsk,1117000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Vladimir,1405000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Volgograd,1854000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Vologda,1309000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Voronezh,2369000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,RUS:Yaroslavl',1396000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Cherkasy,1484000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Chernihiv,1573000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Chernivtsi,774000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Dnipropetrovs'k,2705000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Donets'k,4263000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Ivano-Frankivs'k,1095000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Kharkiv,2519000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Kherson,824000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Khmel'nyts'kyy,1606000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Kiev,2827000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Kirovohrad,1250000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:L'viv,2111000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Luhans'k,2452000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Mykolayiv,1012000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Odessa,2038000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Poltava,1627000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Rivne,921000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Sumy,1486000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Ternopil',1086000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Transcarpathia,920000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Vinnytsya,2132000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Volyn,893000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Zaporizhzhya,1464000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1959,UKR:Zhytomyr,1606000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,BLR:Brest,1295000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,BLR:Gomel,1533000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,BLR:Grodno,1120000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,BLR:Minsk,2457000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,BLR:Mogilev,1227000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,BLR:Vitebsk,1370000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Arkhangel'sk,1362000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Astrakhan',868000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Bashkortostan,3818000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Belgorod,1261000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Bryansk,1582000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Chuvash,1224000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Crimea,1813000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Ivanovo,1339000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Kaliningrad,732000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Kaluga,995000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Karelia,713000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Kirov,1727000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Kostroma,871000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Kursk,1474000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Leningrad,5386000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Lipetsk,1224000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Mariy-El,685000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Mordovia,1029000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Moskovskaya,12836000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Murmansk,799000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Nenets,39000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Nizhegorod,3683000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Novgorod,722000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Orel,931000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Orenburg,2050000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Penza,1536000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Perm',3023000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Pskov,875000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Rostov,3831000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Ryazan',1412000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Samara,2751000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Saratov,2454000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Smolensk,1106000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Tambov,1512000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Tatarstan,3131000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Tula,1952000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Tver',1717000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Udmurt,1418000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Ul'yanovsk,1225000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Vladimir,1511000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Volgograd,2323000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Vologda,1296000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Voronezh,2527000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,RUS:Yaroslavl',1400000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Cherkasy,1535000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Chernihiv,1560000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Chernivtsi,845000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Dnipropetrovs'k,3343000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Donets'k,4892000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Ivano-Frankivs'k,1249000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Kharkiv,2826000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Kherson,1030000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Khmel'nyts'kyy,1615000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Kiev,3466000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Kirovohrad,1259000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:L'viv,2429000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Luhans'k,2751000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Mykolayiv,1148000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Odessa,2389000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Poltava,1706000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Rivne,1048000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Sumy,1505000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Ternopil',1153000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Transcarpathia,1057000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Vinnytsya,2132000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Volyn,974000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Zaporizhzhya,1775000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1970,UKR:Zhytomyr,1626000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,BLR:Brest,1324000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,BLR:Gomel,1560000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,BLR:Grodno,1132000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,BLR:Minsk,2622000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,BLR:Mogilev,1239000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,BLR:Vitebsk,1391000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Arkhangel'sk,1382000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Astrakhan',899000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Bashkortostan,3825000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Belgorod,1257000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Bryansk,1540000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Chuvash,1257000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Crimea,1982000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Ivanovo,1323000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Kaliningrad,771000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Kaluga,986000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Karelia,722000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Kirov,1666000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Kostroma,814000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Kursk,1423000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Leningrad,5714000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Lipetsk,1215000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Mariy-El,690000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Mordovia,1002000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Moskovskaya,13543000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Murmansk,881000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Nenets,39000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Nizhegorod,3656000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Novgorod,718000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Orel,897000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Orenburg,2057000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Penza,1504000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Perm',2974000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Pskov,860000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Rostov,3967000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Ryazan',1375000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Samara,2956000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Saratov,2495000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Smolensk,1090000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Tambov,1430000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Tatarstan,3268000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Tula,1938000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Tver',1693000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Udmurt,1436000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Ul'yanovsk,1230000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Vladimir,1537000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Volgograd,2399000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Vologda,1283000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Voronezh,2498000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,RUS:Yaroslavl',1400000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Cherkasy,1553000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Chernihiv,1524000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Chernivtsi,869000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Dnipropetrovs'k,3505000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Donets'k,5061000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Ivano-Frankivs'k,1295000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Kharkiv,2930000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Kherson,1081000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Khmel'nyts'kyy,1602000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Kiev,3750000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Kirovohrad,1266000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:L'viv,2501000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Luhans'k,2802000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Mykolayiv,1189000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Odessa,2491000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Poltava,1730000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Rivne,1084000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Sumy,1465000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Ternopil',1173000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Transcarpathia,1112000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Vinnytsya,2104000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Volyn,1002000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Zaporizhzhya,1861000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",oblasts of the USSR,1974,UKR:Zhytomyr,1589000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",republics of the USSR,1939,Латвийская ССР,1885000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",republics of the USSR,1939,Литовская ССР,2880000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",republics of the USSR,1939,Молдавская ССР,2452000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",republics of the USSR,1939,Эстонская ССР,1052000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",republics of the USSR,1959,Латвийская ССР,2093000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",republics of the USSR,1959,Литовская ССР,2711000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",republics of the USSR,1959,Молдавская ССР,2885000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",republics of the USSR,1959,Эстонская ССР,1197000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",republics of the USSR,1970,Латвийская ССР,2364000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",republics of the USSR,1970,Литовская ССР,3128000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",republics of the USSR,1970,Молдавская ССР,3569000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",republics of the USSR,1970,Эстонская ССР,1356000,"people, in thousands",count,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",republics of the USSR,1974,Латвийская ССР,2454000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",republics of the USSR,1974,Литовская ССР,3262000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",republics of the USSR,1974,Молдавская ССР,3764000,"people, in thousands",estimate,ussr1975,
+"Russia, Ukraine, Belarus, Baltic",republics of the USSR,1974,Эстонская ССР,1418000,"people, in thousands",estimate,ussr1975,

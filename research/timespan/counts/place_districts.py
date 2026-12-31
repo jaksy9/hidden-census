@@ -1,140 +1,192 @@
-"""Which part of every old Russian district lies in which region of today?
+"""Which part of every Russian district of 1897 lies in which region of today?
 
-The borders of the districts of 1897 are not free, those of the governorates are (Sablin and others 2015). So inside
-each governorate the cells of the map go to the district towns: every cell to its nearest town, with a handicap for each
-town that is moved until each district has the area that the census prints. The part of a district in a region is the
-part of its people there, by the people per cell of HYDE 3.5 in 1800.
+The borders come from a free drawing, "Subdivisions of the Russian Empire in 1897 (uyezd level)" by Altes, Wikimedia
+Commons, CC BY-SA 4.0. It has every district as a named shape, but no coordinates, and it is drawn roughly. So
+  1. its projection is fitted: first the middle of the districts on the district towns, then its coast on the coast of
+     Natural Earth;
+  2. every cell of the map goes to a district by the distance to its shape, and the shapes grow or shrink until each
+     district has the area that the census prints.
+The part of a district in a region is the part of its people there, by the people per cell of HYDE 3.5 in 1800.
 
   python research/timespan/counts/place_districts.py FOLDER     FOLDER holds the files of the private data set
 
-Writes districts_1897.csv: governorate, unit, region_id (empty: outside our map), part (by people), part_land.
+Writes districts_1897.csv: governorate, unit, region_id (empty: outside our map), part (by people), part_land,
+of_region (which part of the region's people of 1800 lived in this district).
 """
+import collections
 import csv
 import gzip
+import re
 import sys
+import xml.etree.ElementTree as ET
 import zipfile
 from pathlib import Path
 
 import numpy as np
+import shapefile
+from matplotlib.path import Path as Line
+from scipy.optimize import least_squares
+from scipy.spatial import cKDTree
 
 HERE = Path(__file__).parent
 ROOT = HERE.parents[2]
-OTHER_NAME = {"Донского Войска область": "Область Войска Донского", "Петербургская губерния": "Санкт-Петербургская губерния",
-              "Ревельская губерния": "Эстляндская губерния", "Ставропольская область": "Ставропольская губерния"}
-LAND_OF_NOMADS = {"Калмыцкая степь": (44.3, 46.3), "Внутренняя Киргизская орда": (47.4, 48.8)}      # middle of the land
-ABROAD = {"ROU", "SWE", "NOR", "HUN", "SVK", "DEU", "CZE", "RUS:Kaliningrad", "UKR:L'viv", "UKR:Ivano-Frankivs'k",
-          "UKR:Transcarpathia", "UKR:Ternopil'", "UKR:Chernivtsi"}
-NEAR = 24           # each cell looks at this many nearest towns
-ROUGH = 4           # weight of the governorate's border, which the free map draws only roughly
-
-
-def conic(lon, lat):
-    """Flat map in km, equal areas (Albers, 45 and 62 degrees north), so that areas and near distances fit."""
-    a, b, l = np.radians(45), np.radians(62), np.radians(lon - 45)
-    n = (np.sin(a) + np.sin(b)) / 2
-    c = np.cos(a) ** 2 + 2 * n * np.sin(a)
-    r = 6371 * np.sqrt(c - 2 * n * np.sin(np.radians(lat))) / n
-    return np.c_[r * np.sin(n * l), -r * np.cos(n * l)]
+DRAWING = "borders/Altes 2019 - Subdivisions of the Russian Empire in 1897 (uyezd level).svg"
+# regions that belonged wholly or partly to Austria, Prussia, Romania, Sweden or Norway
+ABROAD = ("ROU", "SWE", "NOR", "HUN", "SVK", "DEU", "CZE", "RUS:Kaliningrad", "POL:Warmian-Masurian", "UKR:L'viv",
+          "UKR:Ivano-Frankivs'k", "UKR:Transcarpathia")
+PARTLY = ("UKR:Ternopil'", "UKR:Chernivtsi", "LTU", "POL")
+KM = 111.2 / 3.889          # km per unit of the drawing, on the meridian of Moscow
 
 
 def read(path):
     return list(csv.DictReader(open(path, encoding="utf-8")))
 
 
-def inside(shape, lon, lat):
-    from matplotlib.path import Path as Line
-    hit = np.zeros(len(lon), bool)
-    ends = list(shape.parts) + [len(shape.points)]
-    for a, b in zip(ends, ends[1:]):
-        hit ^= Line(shape.points[a:b]).contains_points(np.c_[lon, lat])
-    return hit
+def rings(d):
+    """The closed lines of an SVG path."""
+    out, cur, t, i, cmd = [], np.zeros(2), re.findall(r"[a-zA-Z]|-?\d*\.?\d+(?:e-?\d+)?", d), 0, None
+    while i < len(t):
+        if t[i].isalpha():
+            cmd, i = t[i], i + 1
+        if cmd in "zZ":
+            cur = np.array(out[-1][0])
+        elif cmd in "mMlLcC":
+            step = 3 if cmd in "cC" else 1          # of a curve only the end
+            v = np.array([float(t[i + 2 * step - 2]), float(t[i + 2 * step - 1])])
+            i += 2 * step
+            cur = cur + v if cmd.islower() else v
+            if cmd in "mM":
+                out.append([])
+                cmd = "l" if cmd == "m" else "L"
+            out[-1].append(tuple(cur))
+        elif cmd in "hHvV":
+            k, v = "hv".index(cmd.lower()), float(t[i])
+            i, cur = i + 1, cur.copy()
+            cur[k] = cur[k] + v if cmd.islower() else v
+            out[-1].append(tuple(cur))
+        else:
+            raise ValueError("unknown command " + cmd)
+    return [np.array(r) for r in out if len(r) > 2]
 
 
-def share_out(at, km2, home, town, area, own):
-    """The district of each cell. at, town: places in km. home[c, g]: how far cell c lies outside governorate g, in km.
-
-    A cell goes to the district with the smallest (distance to its town)2 + ROUGH x (distance to its governorate)2 - w.
-    w is moved until every district has its printed area."""
-    from scipy.spatial import cKDTree
-    n = len(town)
-    k = min(NEAR, n)
-    d, cand = cKDTree(town).query(at, k)
-    d = d ** 2 + ROUGH * home[np.arange(len(at))[:, None], own[cand]] ** 2
-    seat = cKDTree(at).query(town)[1]                    # the cell of a town belongs to its district
-    d[seat] = np.where(cand[seat] == np.arange(n)[:, None], -1e9, d[seat])
-    goal = area / area.sum() * km2.sum()
-    w, best = np.zeros(n), None
-    for i in range(4000):
-        who = cand[np.arange(len(at)), (d - w[cand]).argmin(1)]
-        miss = np.bincount(who, km2, n) - goal
-        if best is None or abs(miss).sum() < best[0]:
-            best = abs(miss).sum(), who, miss
-        w -= 400 * .9992 ** i * np.clip(miss / goal, -1, 1)
-    return best[1], best[2] / goal
+def middle(shape):
+    x, y = np.vstack(shape).T if len(shape) == 1 else max(shape, key=len).T
+    a, b = np.roll(x, -1), np.roll(y, -1)
+    k = x * b - a * y
+    return np.array([((x + a) * k).sum(), ((y + b) * k).sum()]) / 3 / k.sum()
 
 
-def main(folder):
-    import shapefile
-    folder = Path(folder)
+def flat(p, lon, lat):
+    """The projection of the drawing: a cone whose circles of latitude may stand unevenly, turned and moved."""
+    n, lon0, a, b, c, d, right, up, turn = p
+    q = (np.asarray(lat) - 55) / 10
+    r, t = (a + b * q + c * q ** 2 + d * q ** 3) * 20, n * np.radians(np.asarray(lon) - lon0)
+    x, y = r * np.sin(t), r * np.cos(t)
+    return np.c_[right + x * np.cos(turn) - y * np.sin(turn), up + x * np.sin(turn) + y * np.cos(turn)]
+
+
+def fit(shapes, towns, sea, coast):
+    lon, lat, names = np.array([t[0] for t in towns]), np.array([t[1] for t in towns]), [t[2] for t in towns]
+    mid = np.array([middle(shapes[n]) for n in names])
+    p = min((least_squares(lambda p: (flat(p, lon, lat) - mid).ravel(), [.8, 100, 8, -1.2, 0, 0, 250, -80, turn],
+                           loss="soft_l1", f_scale=.5, max_nfev=3000) for turn in (0, .4, -.4)), key=lambda f: f.cost).x
+    for i in range(12):
+        far, k = cKDTree(flat(p, *coast.T)).query(sea)
+        u = far < max(3 * .75 ** i, .6)
+        p = least_squares(lambda q: (flat(q, *coast[k[u]].T) - sea[u]).ravel(), p, loss="soft_l1", f_scale=.15,
+                          x_scale=np.maximum(abs(p), .05), max_nfev=300).x
+    print(f"projection: coast of the drawing {np.median(far[u]) * KM:.1f} km from the true one (median of {u.sum()} points)")
+    return p
+
+
+def distance(shape, at):
+    """How far each place lies outside the shape, in km; inside it is negative."""
+    line = np.vstack([np.linspace(a, b, max(2, int(np.hypot(*(b - a)) / .1))) for r in shape for a, b in zip(r, np.roll(r, -1, 0))])
+    d = cKDTree(line).query(at)[0] * KM
+    hit = np.zeros(len(at), bool)
+    for r in shape:
+        hit ^= Line(r).contains_points(at)
+    return np.where(hit, -d, d)
+
+
+def cells(folder):
     with zipfile.ZipFile(folder / "maps/HYDE 3.5/1800AD_pop.zip") as z, z.open("popc_1800AD.asc") as f:
         head = [f.readline().split() for _ in range(6)]
         people = np.loadtxt(f, dtype=np.float32)
-    land = people != float(head[5][1])
-    region = np.full(people.shape, "", object)
+    region = np.full(people.shape, "", "U40")
     for r in csv.DictReader(gzip.open(ROOT / "open_map/cells.csv.gz", "rt")):
         region[int(r["row"]), int(r["first_col"]):int(r["last_col"]) + 1] = r["region_id"]
-    land |= region != ""
-    row, col = np.nonzero(land)
+    row, col = np.nonzero((people != float(head[5][1])) | (region != ""))
     lat, lon = 90 - (row + .5) / 12, (col + .5) / 12 - 180
-    near = (lat > 39) & (lat < 78) & (lon > 16) & (lon < 90)
+    near = (lat > 39) & (lat < 73) & (lon > 16) & (lon < 90)
     row, col, lat, lon = row[near], col[near], lat[near], lon[near]
-    who, folk, km2 = region[row, col], np.maximum(people[row, col], 0), np.cos(np.radians(lat)) * (111.2 / 12) ** 2
-    who = who.astype(str)
+    who = region[row, col]
+    keep = ~np.char.startswith(who[:, None], np.array(ABROAD)).any(1)
+    return lon[keep], lat[keep], who[keep], np.maximum(people[row, col], 0)[keep], (np.cos(np.radians(lat)) * (111.2 / 12) ** 2)[keep]
 
-    towns = {(r["governorate"], r["unit"]): (float(r["lon"]), float(r["lat"])) for r in read(HERE / "printed/seats_1897.csv")}
-    units = [(r["governorate"], r["unit"], float(r["area_sq_verst"].replace(" ", ""))) for r in read(HERE / "printed/russia_1897.csv") if r["unit"] != "TOTAL"]
-    names = sorted({g for g, _, _ in units})
-    shapes = {OTHER_NAME.get(s.record["NAMERUS"], s.record["NAMERUS"]): s.shape
-              for s in shapefile.Reader(str(folder / "borders/Sablin/1897RussianEmpire"), encoding="utf-8").shapeRecords()}
-    home = np.full(len(lon), "", object)
-    for g, s in shapes.items():
-        a, b, c, d = s.bbox
-        box = np.nonzero((lon > a) & (lon < c) & (lat > b) & (lat < d) & (home == ""))[0]
-        home[box[inside(s, lon[box], lat[box])]] = g
-    # flat map in km
-    km = lambda lon, lat: conic(np.asarray(lon, float), np.asarray(lat, float))
-    at = km(lon, lat)
-    # the coasts are drawn roughly: cells in no governorate go to the nearest one, if it is within 60 km and they did not
-    # lie in another state then (Austria's Galicia and Bukovina, Prussia, Romania, Sweden and Norway)
-    from scipy.spatial import cKDTree
-    foreign = np.array([w[:3] in ABROAD or w in ABROAD for w in who])
-    home[foreign & ~np.isin(who, ["UKR:Ternopil'", "UKR:Chernivtsi"])] = ""
-    empty = np.nonzero((home == "") & ~foreign & (who != ""))[0]
-    known = np.nonzero(home != "")[0]
-    far, i = cKDTree(at[known]).query(at[empty])
-    home[empty[far < 60]] = home[known[i[far < 60]]]
-    use = np.isin(home, names)
-    at, home, who, folk, km2 = at[use], home[use], who[use], folk[use], km2[use]
-    out_by = np.stack([cKDTree(at[home == g]).query(at)[0] for g in names], 1)
-    out_by[out_by < 10] = 0
-    own = np.array([names.index(g) for g, _, _ in units])
-    town = km(*np.array([towns.get((g, u), LAND_OF_NOMADS.get(u)) for g, u, _ in units]).T)
-    got, miss = share_out(at, km2, out_by, town, np.array([a for _, _, a in units]), own)
-    print(f"{len(units)} districts, {use.sum()} cells, map/print area {km2.sum() / sum(a for _, _, a in units) / 1.13806:.3f}")
-    print("area off by more than 5 %:", [(g[:8], u, f"{m:+.0%}") for (g, u, _), m in zip(units, miss) if abs(m) > .05])
-    print(f"land in another governorate than on the free map: {km2[np.array(names)[own[got]] != home].sum() / km2.sum():.1%}")
 
-    out = []
-    for i, (g, u, _) in enumerate(units):
-        c = np.nonzero(got == i)[0]
-        for r in sorted(set(who[c])):
-            here = c[who[c] == r]
-            part = folk[here].sum() / folk[c].sum() if folk[c].sum() else km2[here].sum() / km2[c].sum()
-            out.append([g, u, r, round(float(part), 4), round(float(km2[here].sum() / km2[c].sum()), 4)])
+def main(folder):
+    folder = Path(folder)
+    svg = ET.parse(folder / DRAWING).getroot()
+    layer = {g.get("id"): g for g in svg.iter() if g.tag.endswith("}g")}
+    shapes = {next(v for k, v in p.attrib.items() if k.endswith("}label")): rings(p.get("d")) for p in layer["layer1"]}
+    seats = read(HERE / "printed/seats_1897.csv")
+    shape_of = {(r["governorate"], r["unit"]): r["shape"] for r in seats}
+    towns = [(float(r["lon"]), float(r["lat"]), r["shape"]) for r in seats if r["lat"]]
+
+    border = collections.Counter()
+    for s in shapefile.Reader(str(folder / "borders/Natural Earth/ne_10m_admin_1_states_provinces"), encoding="utf-8").iterShapes():
+        if s.bbox[2] > 12 and s.bbox[0] < 75 and s.bbox[3] > 40 and s.bbox[1] < 72:
+            border.update({(round(x, 4), round(y, 4)) for x, y in s.points if 12 < x < 75 and 40 < y < 72})
+    coast = np.array([q for q, n in border.items() if n == 1])          # points of one province only
+    p = fit(shapes, towns, np.vstack(rings(layer["layer12"][0].get("d"))), coast)
+
+    lon, lat, who, folk, km2 = cells(folder)
+    at = flat(p, lon, lat)
+    units = [(r["governorate"], r["unit"], float(r["area_sq_verst"].replace(" ", "")) * 1.13806)
+             for r in read(HERE / "printed/russia_1897.csv") if r["unit"] != "TOTAL"]
+    names = [shape_of[g, u] for g, u, _ in units]
+    names += [n for n in shapes if n not in names]                       # the neighbours: Poland, Finland, Caucasus, Asia
+    goal = np.array([a for _, _, a in units] + [np.nan] * (len(names) - len(units)))
+    far = np.full((len(at), len(names)), 1e6, np.float32)
+    for i, n in enumerate(names):
+        a, b = np.vstack(shapes[n]).min(0) - 2.5, np.vstack(shapes[n]).max(0) + 2.5          # 70 km around it
+        k = np.nonzero(((at > a) & (at < b)).all(1))[0]
+        if len(k):
+            far[k, i] = distance(shapes[n], at[k])
+    near = far.min(1)
+    partly = np.char.startswith(who[:, None], np.array(PARTLY)).any(1)
+    abroad = np.where(partly, -near, 1e5)
+    cand = np.argpartition(far, 8, 1)[:, :8]
+    d = np.take_along_axis(far, cand, 1)
+    # the cell of a district town belongs to its district, wherever the rough line runs
+    seat = cKDTree(at).query(flat(p, [t[0] for t in towns], [t[1] for t in towns]))[1]
+    own = np.array([names.index(t[2]) for t in towns])
+    lost = sum(cand[s][d[s].argmin()] != o for s, o in zip(seat, own))
+    print(f"towns whose cell lies in another district on the drawing (we move the cell): {lost} of {len(towns)}")
+    cand[seat, 0], d[seat, 0] = own, -1e4
+    w, n = np.zeros(len(names)), len(units)
+    for i in range(400):
+        cost = d - w[cand]
+        best = cost.argmin(1)
+        got = np.where(cost[np.arange(len(at)), best] < np.minimum(abroad, 70), cand[np.arange(len(at)), best], len(names))
+        miss = np.bincount(got, km2, len(names) + 1)[:n] - goal[:n]
+        if i < 399:
+            w[:n] = np.clip(w[:n] - .3 * .995 ** i * miss / (2 * np.sqrt(np.pi * goal[:n])), -25, 25)
+    off = miss / goal[:n]
+    print(f"{n} districts, area as printed within 5 %: {(abs(off) < .05).sum()}, border moved by {np.median(abs(w[:n])):.1f} km (median)")
+    print("area off by more than 10 %:", [(names[i], f"{off[i]:+.0%}") for i in np.nonzero(abs(off) > .1)[0]])
     with open(HERE / "districts_1897.csv", "w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f, lineterminator="\n")
-        w.writerow("governorate unit region_id part part_land".split())
-        w.writerows(out)
+        out = csv.writer(f, lineterminator="\n")
+        out.writerow("governorate unit region_id part part_land of_region".split())
+        for i, (g, u, _) in enumerate(units):
+            c = np.nonzero(got == i)[0]
+            for r in sorted(set(who[c])):
+                here = c[who[c] == r]
+                land = km2[here].sum() / km2[c].sum()
+                part = folk[here].sum() / folk[c].sum() if folk[c].sum() else land
+                of = folk[here].sum() / folk[who == r].sum() if r and folk[who == r].sum() else 0
+                out.writerow([g, u, r, round(float(part), 4), round(float(land), 4), round(float(of), 4)])
 
 
 if __name__ == "__main__":

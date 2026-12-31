@@ -1,0 +1,60 @@
+province,unit,people,urban,rural
+Balıkesir,Balıkesir (merkez),135473,25740,109733
+Balıkesir,Ayvalık,16873,13549,3324
+Balıkesir,Balya,31508,5424,26084
+Balıkesir,Bandırma,61772,11127,50645
+Balıkesir,Burhaniye,23386,5355,18031
+Balıkesir,Edremit,39673,12161,27512
+Balıkesir,Gönan,42673,9376,33297
+Balıkesir,Sındırğı,29720,2286,27434
+Balıkesir,Susığırlık,23108,5510,17598
+Balıkesir,Dursunbey,16880,3066,13814
+Balıkesir,TOTAL,421066,93594,327472
+Bursa,Bursa (merkez),127251,61690,65561
+Bursa,Gemlik,19014,6050,12964
+Bursa,İnegöl,59161,11882,47279
+Bursa,Karacabey,29746,7427,22319
+Bursa,Mudanya,13866,4989,8877
+Bursa,Mustafakemalpaşa,53243,13072,40171
+Bursa,Orhaneli,40304,992,39312
+Bursa,Orhangazi,16326,2128,14198
+Bursa,Yenişehir,42684,6511,36173
+Bursa,TOTAL,401595,114741,286854
+Çanakkale,Çanakkale (merkez),18756,8515,10241
+Çanakkale,Bayramiç,24929,2760,22169
+Çanakkale,Biga,62891,7924,54967
+Çanakkale,Bozcaada,1632,1631,
+Çanakkale,Eceabat,5857,837,5020
+Çanakkale,Ezine,28861,4143,24718
+Çanakkale,Gelibolu,13632,5445,8187
+Çanakkale,İmroz (Gökçeada),6719,2099,4620
+Çanakkale,Lapseki,18458,2328,16130
+Çanakkale,TOTAL,181735,35682,146053
+Edirne,Edirne (merkez),68279,34528,33751
+Edirne,Kavaklı (Meriç),12395,546,11849
+Edirne,Keşan,36101,4934,31167
+Edirne,Uzunköprü,34065,8368,25697
+Edirne,TOTAL,150840,48376,102464
+İstanbul,İstanbul (merkez),245982,245982,
+İstanbul,Adalar,12310,12310,
+İstanbul,Bakırköy,23732,13419,10313
+İstanbul,Beyoğlu,302887,294790,8097
+İstanbul,Çatalca,50585,3142,47443
+İstanbul,Şile,13525,1814,11711
+İstanbul,Üsküdar,145423,124356,21067
+İstanbul,TOTAL,794444,695813,98631
+Kırklareli,Kırklareli (merkez),47402,12844,34558
+Kırklareli,Babaeski,20785,3047,17738
+Kırklareli,Demirköy,3399,476,2923
+Kırklareli,Lüleburgaz,21773,5323,16450
+Kırklareli,Vize,15630,3046,12584
+Kırklareli,TOTAL,108989,24736,84253
+Tekirdağ,Tekirdağ (merkez),33747,14569,19178
+Tekirdağ,Çorlu,19466,7939,11527
+Tekirdağ,Hayrabolu,21334,3757,17577
+Tekirdağ,Malkara,26095,3891,22204
+Tekirdağ,Saray,18790,2480,16310
+Tekirdağ,Şarköy,12014,2357,9657
+Tekirdağ,TOTAL,131446,34993,96453
+Türkiye,sum of the 63 provinces,13648270,,
+Türkiye,TOTAL,13648270,,
