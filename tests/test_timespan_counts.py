@@ -366,10 +366,10 @@ CHECKED_5 = {"printed/bosnia_1895.csv": "78de5977ea8c7420", "printed/bukovina_19
              "printed/herta_1930.csv": "efc158cf186a8378",
              "printed/hungary_1900.csv": "b2f05ddaca8ae8cd", "printed/hungary_borders.csv": "c0d92767fa4de25b",
              "printed/poland_1897.csv": "e0c6e174f16722b1",
-             "printed/romania_villages_1930.csv": "f0d0206fe064f036", "printed/romania_1930.csv": "c7b569f021780965", "printed/serbia_1854.csv": "6ec2ba511c35232b",
+             "printed/romania_villages_1930.csv": "b92ea15daeec02c5", "printed/romania_1930.csv": "c7b569f021780965", "printed/serbia_1854.csv": "6ec2ba511c35232b",
              "printed/serbia_1900.csv": "e8f00b3ffe74ba2e", "printed/syrmia_1901.csv": "ceb341907ed09a98",
-             "printed/tyrol_1900.csv": "344c5cf9f4c5e5e3", "seats.csv": "e709d3539ddf5677", "romania_villages.csv": "aeefc621326cf1bf",
-             "serbia_places.csv": "6a9a0d9531108aa7", "serbia_parts.csv": "cdc454e8d93b1481", "divided.csv": "3e3ebede9fef3c9b",
+             "printed/tyrol_1900.csv": "344c5cf9f4c5e5e3", "seats.csv": "e709d3539ddf5677", "romania_villages.csv": "0882e130c285e915",
+             "serbia_places.csv": "6a9a0d9531108aa7", "serbia_parts.csv": "cdc454e8d93b1481", "divided.csv": "d30a3af9d97ca156",
              "covered.csv": "c7b3f26f53231ec8"}
 
 

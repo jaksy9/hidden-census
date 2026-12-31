@@ -6,7 +6,7 @@ county town. Of several places with one name we take the one next to the other v
 Nobody has checked these numbers against the print. They only serve as weights, scaled to the printed number of people in all villages
 of the county. That one and the people of the towns stand in printed/romania_1930.csv, copied by hand. Village numbers above 12,000 are
 misread and left out. Where the border to Ukraine cuts Dorohoi and Rădăuți, the villages of Herța and the mountain district around Putyla were
-copied by hand (printed/herta_1930.csv, printed/bukovina_1930.csv), and so were 23 villages whose number the program misread or could not
+copied by hand (printed/herta_1930.csv, printed/bukovina_1930.csv), and so were 24 villages whose number the program misread or could not
 be sure of (printed/romania_villages_1930.csv). Then fit() corrects what the program missed or misread: every county keeps
 its printed total, and every region of today gets its number in HANZE 2 in 1930, which is a count.
 
@@ -60,7 +60,7 @@ def plain(name):
 
 def villages(pages, county):
     """The names and numbers that the program reads. Beside the people stand the men and the women. Where these do not fit to a number of more
-    than 3,000, the program has mostly read the line of the whole Plasa above the village: then only what was copied by hand counts."""
+    than 3,000, the program has mostly read the line of the whole Plasa above the village, and the number is dropped. What was copied by hand wins."""
     with open(HERE / "printed" / "romania_villages_1930.csv", encoding="utf-8") as f:
         by_hand = {plain(r["village"]): int(r["people"]) for r in csv.DictReader(f) if r["county"] == county}
     for line in (line for page in pages for line in page.splitlines()):
@@ -73,7 +73,8 @@ def villages(pages, county):
                 if people > 3000:
                     beside = [int(n.replace(" ", "")) for n in re.findall(r"\d{1,2} \d{3}\b|\d+", line[m.start(2):])][1:3]
                     if not (beside and .4 < beside[0] / people < .6 or len(beside) == 2 and abs(sum(beside) / people - 1) < .02):
-                        people = by_hand.get(plain(name))
+                        people = None
+                people = by_hand.get(plain(name), people)
                 if people:
                     yield name, people
 

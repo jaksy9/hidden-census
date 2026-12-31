@@ -356,7 +356,7 @@ Galicia,Łańcut,POL:Subcarpathian,1.0,1.0
 Galicia,Żolkiew,UKR:L'viv,1.0,1.0
 Galicia,Żydaczów,UKR:Ivano-Frankivs'k,0.108,0.151
 Galicia,Żydaczów,UKR:L'viv,0.892,0.849
-Hungary,Arad,HUN:Békés,0.079,0.084
+Hungary,Arad,HUN:Békés,0.078,0.084
 Hungary,Arad,ROU:Arad,0.906,0.891
 Hungary,Arad,ROU:Hunedoara,0.0,0.013
 Hungary,Arad,ROU:Timis,0.016,0.012
@@ -366,8 +366,8 @@ Hungary,Bereg,HUN:Szabolcs-Szatmár-Bereg,0.225,0.193
 Hungary,Bereg,UKR:Transcarpathia,0.775,0.807
 Hungary,Bihar,HUN:Békés,0.047,0.022
 Hungary,Bihar,HUN:Hajdú-Bihar,0.175,0.17
-Hungary,Bihar,ROU:Arad,0.038,0.073
-Hungary,Bihar,ROU:Bihor,0.74,0.717
+Hungary,Bihar,ROU:Arad,0.038,0.072
+Hungary,Bihar,ROU:Bihor,0.741,0.719
 Hungary,Bihar,ROU:Satu Mare,0.0,0.018
 Hungary,Bistritz-Naszód (Besztercze-N.),ROU:Bistrita-Nasaud,1.0,1.0
 Hungary,Bács-Bodrog,HUN:Bács-Kiskun,0.166,0.22
@@ -414,15 +414,15 @@ Hungary,"Klausenburg (Kolozs, Komitat)",ROU:Bihor,0.023,0.0
 Hungary,"Klausenburg (Kolozs, Komitat)",ROU:Bistrita-Nasaud,0.058,0.089
 Hungary,"Klausenburg (Kolozs, Komitat)",ROU:Cluj,0.704,0.669
 Hungary,"Klausenburg (Kolozs, Komitat)",ROU:Mures,0.057,0.098
-Hungary,"Klausenburg (Kolozs, Komitat)",ROU:Salaj,0.157,0.145
+Hungary,"Klausenburg (Kolozs, Komitat)",ROU:Salaj,0.157,0.144
 Hungary,"Klausenburg (Kolozsvár, Stadt)",ROU:Cluj,1,1
 Hungary,Kleinkokelburg (Kis-Küküllö),ROU:Alba,0.247,0.19
 Hungary,Kleinkokelburg (Kis-Küküllö),ROU:Mures,0.51,0.579
 Hungary,Kleinkokelburg (Kis-Küküllö),ROU:Sibiu,0.243,0.231
-Hungary,Krassó-Szörény,ROU:Arad,0.046,0.059
-Hungary,Krassó-Szörény,ROU:Caras-Severin,0.672,0.652
+Hungary,Krassó-Szörény,ROU:Arad,0.046,0.058
+Hungary,Krassó-Szörény,ROU:Caras-Severin,0.672,0.653
 Hungary,Krassó-Szörény,ROU:Mehedinti,0.031,0.029
-Hungary,Krassó-Szörény,ROU:Timis,0.251,0.26
+Hungary,Krassó-Szörény,ROU:Timis,0.251,0.261
 Hungary,Kronstadt (Brassó),ROU:Brasov,0.982,0.945
 Hungary,Kronstadt (Brassó),ROU:Covasna,0.018,0.055
 Hungary,"Maria Theresiopel (Szabadka, Stadt)",SRB:Severno-Bački,1,1
@@ -458,7 +458,7 @@ Hungary,Temes,ROU:Caras-Severin,0.087,0.049
 Hungary,Temes,ROU:Timis,0.704,0.717
 Hungary,Temes,SRB:Južno-Banatski,0.167,0.187
 Hungary,Temesvár (Stadt),ROU:Timis,1,1
-Hungary,Torda-Aranyos,ROU:Alba,0.31,0.295
+Hungary,Torda-Aranyos,ROU:Alba,0.311,0.296
 Hungary,Torda-Aranyos,ROU:Cluj,0.543,0.558
 Hungary,Torda-Aranyos,ROU:Hunedoara,0.027,0.0
 Hungary,Torda-Aranyos,ROU:Mures,0.12,0.147
