@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 HERE = ROOT / "research" / "timespan" / "counts"
 # the copied tables, the links of 1858 and the parts of the old districts as they were when they had been checked: who changes one changes its line here too
 CHECKED = {
-    "districts_1897.csv": "8a0d06f025c48802",
+    "districts_1897.csv": "689d794b64ec883f",
     "plase_1930.csv": "22e1459e099566ff",
     "districts_1858.csv": "f6e420fdaaa255ff",
     "printed/bessarabia_1930.csv": "19462912b804921c",
@@ -96,6 +96,20 @@ def test_nobody_is_lost_on_the_coast():
     # one district that is a region of today
     old = {y: next(int(r["people"]) for r in read(HERE / f"printed/russia_{y}.csv") if r["unit"].startswith("Эзельск")) for y in (1858, 1897)}
     assert old == {int(c["year"]): int(c["number"]) for c in read(HERE / "counts.csv") if c["unit"] == "EST:Saare"}
+
+
+def test_no_district_crosses_a_border_that_is_kept():
+    lies = defaultdict(set)
+    for r in read(HERE / "districts_1897.csv"):
+        lies[r["governorate"].split()[0]].add(r["region_id"])
+        lies[r["unit"]].add(r["region_id"])
+    of = lambda name, *countries: {r for r in lies[name] if r.startswith(countries)}
+    assert not of("Ковенская", "LVA") and not of("Виленская", "LVA") and not of("Курляндская", "LTU")
+    assert not of("Верросский", "LVA", "RUS")
+    assert {r for r in lies["Бессарабская"] if not r.startswith("MDA")} == {"UKR:Odessa", "UKR:Chernivtsi"}
+    assert {u for u in ("Хотинский", "Сорокский", "Бельцский", "Оргеевский", "Кишиневский") if "UKR:Odessa" in lies[u]} == set()
+    assert not of("Ямпольский", "MDA") and not of("Гродненская", "POL:Lublin") and not of("Волынская", "POL")
+    assert of("Мезенский", "RUS:Murmansk") == set()
 
 
 def test_as_many_people_come_out_as_go_in():

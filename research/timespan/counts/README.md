@@ -40,11 +40,11 @@ Of the 104 regions, 91 have a number near 1850, 92 near 1900 and 78 near 1950. F
 
 ## How the old districts were placed
 
-The borders of the districts of 1897 come from a [free drawing](https://commons.wikimedia.org/wiki/File:Subdivisions_of_the_Russian_Empire_in_1897_(uyezd_level).svg) by Altes (Wikimedia Commons, CC BY-SA 4.0, after a drawing by Hellerick). It names all districts, but it is rough and has no coordinates. We fitted it to the coast (3 km off in the middle). A second map, the governorates of [Sablin and others](https://doi.org/10.11588/data/10064) (CC BY 4.0), has coordinates but no districts, and is about as rough. Where the two disagree, the border runs in the middle. Old borders that still stand are kept: Kovno and Courland end at the border between Lithuania and Latvia, Vilna at the border of Latvia too, Bessarabia at the Dniester, Grodno and Volhynia at the Bug, and the district of Werro at the borders of Latvia and Russia. Then each district grows or shrinks until it has the area that the census prints. 502 of 541 come within 5 % of it, 28 miss it by more than 10 %, many of them on a coast.
+The borders of the districts of 1897 come from a [free drawing](https://commons.wikimedia.org/wiki/File:Subdivisions_of_the_Russian_Empire_in_1897_(uyezd_level).svg) by Altes (Wikimedia Commons, CC BY-SA 4.0, after a drawing by Hellerick). It names all districts, but it is rough and has no coordinates. We fitted it to the coast (3 km off in the middle). A second map, the governorates of [Sablin and others](https://doi.org/10.11588/data/10064) (CC BY 4.0), has coordinates but no districts, and is about as rough. Where the two disagree, the border runs in the middle. Old borders that still stand are kept: Kovno and Courland end at the border between Lithuania and Latvia, Vilna at the border of Latvia too, Bessarabia at the Dniester, Grodno and Volhynia at the Bug, and the district of Werro at the borders of Latvia and Russia. Then each district grows or shrinks until it has the area that the census prints. 502 of 541 come within 5 % of it, 29 miss it by more than 10 %, many of them on a coast.
 
 Many cells on the coast have people but no region on our map, because they are mostly water. Their people go to the nearest region. A district that a border of today cuts is divided by the people of 1800 in HYDE 3.5. For the small regions of Moldova we divide by the villages of 1930 instead. The districts of 1858 were linked to those of 1897 by name.
 
-**So the numbers of 1858 and 1897 are not exact: 60 % of the people of 1897 live in districts that are cut.** Two tests:
+**So the numbers of 1858 and 1897 are not exact: 61 % of the people of 1897 live in districts that are cut.** Two tests:
 
 - **Whole countries.** The volume of 1975 prints the people of 1897 inside the later borders. These numbers went into no step, but we had seen them before we corrected the borders, so this is not a blind test. Without the corrections, Lithuania missed by 8 % and Latvia had 4 % too many, because people of Lithuania had landed in Latvia, and Estonia missed by 2 to 4 %, because the people on its coast were lost.
 
@@ -54,9 +54,9 @@ Many cells on the coast have people but no region on our map, because they are m
 | Lithuania | 2,536,000 | 2,471,000 | -2.6 %, but the land around Klaipėda was German and is missing in ours |
 | Latvia | 1,929,000 | 1,918,000 | -0.6 % |
 | Estonia | 975,000 | 980,000 | +0.5 % |
-| Moldova | 1,615,000 | 1,618,000 | +0.2 % |
+| Moldova | 1,615,000 | 1,617,000 | +0.1 % |
 
-- **Small regions.** In Bessarabia we know where the villages of 1930 lie. Divided with the drawing and HYDE, as everywhere else, 12 % of its people would be in the wrong region of today (13 % before we corrected the borders, 10 % in one version between). Dividing by land is about as good (11 %).
+- **Small regions.** In Bessarabia we know where the villages of 1930 lie. Divided with the drawing and HYDE, as everywhere else, 11 % of its people would be in the wrong region of today (13 % before we corrected the borders, 10 % in one version between). Dividing by land is about as good.
 
 A single region can be further off than that, above all the small ones in Estonia and Lithuania and those with much steppe or tundra. There HYDE's people of 1800 stand far from the empty land: more than half of the people of the district of Orsk go to Chelyabinsk with only 7 % of its land.
 
@@ -82,7 +82,7 @@ Bashkortostan, Orenburg and Chelyabinsk together had 825,000 people in our map o
 
 ## What is missing
 
-- **Near 1850:** the Turkish regions, three regions of Ukraine that were Austrian (Lviv, Ivano-Frankivsk, Transcarpathia). Of Ternopil only 17 % and of Chernivtsi 36 % were Russian and have a number, Stavropol (its districts of 1858 cannot be placed safely), Cahul in Moldova (not Russian in 1858).
+- **Near 1850:** the Turkish regions, three regions of Ukraine that were Austrian (Lviv, Ivano-Frankivsk, Transcarpathia). Of Ternopil only 17 % and of Chernivtsi 38 % were Russian and have a number, Stavropol (its districts of 1858 cannot be placed safely), Cahul in Moldova (not Russian in 1858).
 - **Near 1900:** the Turkish regions and the Austrian ones again, and Kaliningrad. German Wikipedia has its districts in 1900, but after a private site whose terms we could not open.
 - **Near 1950:** Moldova by region. Chelyabinsk, Sverdlovsk, Krasnodar, Stavropol, Kalmykia, Komi and the corner of Khanty-Mansiysk: our map cuts these oblasts, and their part has to come from a grid of people (GHS-POP). It also cuts a little of Orenburg and Nenets, where hardly anybody lives; they have the whole number. Istanbul and Çanakkale in 1950: only the whole province is printed, and it reaches into Asia.
 - **Three tiny pieces of Turkey** (Balıkesir, Bursa, Yalova) have no number at all.
@@ -107,4 +107,4 @@ Bashkortostan, Orenburg and Chelyabinsk together had 825,000 people in our map o
 python research/timespan/counts/make.py
 ```
 
-Made with: code `ff3e8e8315fed100bc6f5cf488a41b994cbc2546`, private data set `03c7dcf746f9a509674a817af4ef6e011377e6fb` (`c1d3b197300b5f16dcc6012dc0e84db8ba927b5b` before we saved the drawing of 1897, the lists of GeoNames and the pages of Wikipedia there).
+Made with: code `f805acdfd92532b44e33a57823b8e5f9d326d107`, private data set `03c7dcf746f9a509674a817af4ef6e011377e6fb` (`c1d3b197300b5f16dcc6012dc0e84db8ba927b5b` before we saved the drawing of 1897, the lists of GeoNames and the pages of Wikipedia there).
