@@ -1,5 +1,6 @@
 """The counts after 1800 in research/timespan/counts: up to date, complete, and equal to the printed totals."""
 import csv
+import hashlib
 import subprocess
 import sys
 from collections import defaultdict
@@ -7,14 +8,22 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 HERE = ROOT / "research" / "timespan" / "counts"
-# sums of the copied tables after they were checked against the books: a changed number must be changed here too, on purpose
-SUMS = {
-    ("printed/russia_1858.csv", "people"): 181101017, ("printed/russia_1858.csv", "men"): 89675631, ("printed/russia_1858.csv", "women"): 91436162,
-    ("printed/russia_1897.csv", "people"): 198335899, ("printed/bessarabia_1930.csv", "people"): 8607261,
-    ("printed/ussr_1975.csv", "people_1926"): 544677, ("printed/ussr_1975.csv", "people_1939"): 696280, ("printed/ussr_1975.csv", "people_1959"): 753941,
-    ("printed/ussr_1975.csv", "people_1970"): 858036, ("printed/ussr_1975.csv", "people_1974"): 885717,
-    ("printed/turkey_1927.csv", "people"): 31676770, ("printed/turkey_1950.csv", "people"): 41894376,
-    ("printed/east_prussia.csv", "people"): 2566911, ("printed/faroe.csv", "people"): 55148}
+# the copied tables and the links of 1858 as they were when they had been checked against the books: who changes a number changes its line here too
+CHECKED = {
+    "districts_1858.csv": "f6e420fdaaa255ff",
+    "printed/bessarabia_1930.csv": "19462912b804921c",
+    "printed/bessarabia_1930_villages.csv": "1e91035e7a59cb1b",
+    "printed/east_prussia.csv": "387e2282d50ef66b",
+    "printed/faroe.csv": "f3b9fd0995106c54",
+    "printed/russia_1858.csv": "786ba4af77f72236",
+    "printed/russia_1897.csv": "cbf3e1776f5ed91c",
+    "printed/seats_1897.csv": "7a6ee6bd1c5fa428",
+    "printed/turkey_1927.csv": "ca628e4c27c39a0a",
+    "printed/turkey_1950.csv": "9aad538479eea6e6",
+    "printed/ussr_1975.csv": "6b688734964e955b",
+}
+# people of 1897 inside later borders, in thousands: Население СССР 1973 (Moscow 1975), pages 10 to 13. Lithuania there with the German land round Klaipėda
+IN_1897 = {"BLR": 6673, "EST": 975, "MDA": 1615, "LTU": 2536, "LVA": 1929}
 
 
 def read(path):
@@ -27,8 +36,14 @@ def test_the_tables_are_up_to_date():
 
 
 def test_the_copied_numbers_are_the_checked_ones():
-    for (name, column), total in SUMS.items():
-        assert sum(int(r[column]) for r in read(HERE / name) if r[column].isdigit()) == total, (name, column)
+    for name, code in CHECKED.items():
+        assert hashlib.sha256((HERE / name).read_text(encoding="utf-8").encode()).hexdigest()[:16] == code, name
+
+
+def test_the_districts_of_1897_lie_in_the_right_country():
+    for country, printed in IN_1897.items():
+        ours = sum(int(c["number"]) for c in read(HERE / "counts.csv") if c["count"] == "districts 1897" and c["unit"].startswith(country))
+        assert abs(ours / printed / 1000 - 1) < .04, (country, ours)
 
 
 def test_every_unit_has_a_source_and_a_place():

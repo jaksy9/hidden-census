@@ -40,23 +40,23 @@ Of the 104 regions, 91 have a number near 1850, 92 near 1900 and 78 near 1950. F
 
 ## How the old districts were placed
 
-The borders of the districts of 1897 come from a [free drawing](https://commons.wikimedia.org/wiki/File:Subdivisions_of_the_Russian_Empire_in_1897_(uyezd_level).svg) by Altes (Wikimedia Commons, CC BY-SA 4.0, after a drawing by Hellerick). It names all districts, but it is rough and has no coordinates. We fitted it to the coast (3 km off in the middle). A second map, the governorates of [Sablin and others](https://doi.org/10.11588/data/10064) (CC BY 4.0), has coordinates but no districts, and is about as rough. Where the two disagree, the border runs in the middle. Three old borders that still stand are kept: Kovno and Courland end at the border between Lithuania and Latvia, and Bessarabia ends at the Dniester. Then each district grows or shrinks until it has the area that the census prints. 502 of 541 come within 5 % of it.
+The borders of the districts of 1897 come from a [free drawing](https://commons.wikimedia.org/wiki/File:Subdivisions_of_the_Russian_Empire_in_1897_(uyezd_level).svg) by Altes (Wikimedia Commons, CC BY-SA 4.0, after a drawing by Hellerick). It names all districts, but it is rough and has no coordinates. We fitted it to the coast (3 km off in the middle). A second map, the governorates of [Sablin and others](https://doi.org/10.11588/data/10064) (CC BY 4.0), has coordinates but no districts, and is about as rough. Where the two disagree, the border runs in the middle. Old borders that still stand are kept: Kovno and Courland end at the border between Lithuania and Latvia, Bessarabia at the Dniester, Grodno at the Bug, and the district of Werro at the border of Latvia. Then each district grows or shrinks until it has the area that the census prints. 500 of 541 come within 5 % of it, 27 miss it by more than 10 %, many of them on a coast.
 
 A district that a border of today cuts is divided by the people of 1800 in HYDE 3.5. For the small regions of Moldova we divide by the villages of 1930 instead. The districts of 1858 were linked to those of 1897 by name.
 
 **So the numbers of 1858 and 1897 are not exact: 62 % of the people of 1897 live in districts that are cut.** Two tests:
 
-- **Whole countries.** The volume of 1975 prints the people of 1897 inside the later borders. These numbers went into no step, but we had seen them before we added the second map, so this is not a blind test.
+- **Whole countries.** The volume of 1975 prints the people of 1897 inside the later borders. These numbers went into no step, but we had seen them before we corrected the borders, so this is not a blind test. Without the corrections, Lithuania missed by 8 % and Latvia had 4 % too many, because people of Lithuania had landed in Latvia. Estonia was closer then (-2.4 %).
 
 | 1897 | Volume of 1975 | Our regions together | Difference |
 |---|---|---|---|
-| Belarus | 6,673,000 | 6,427,000 | -3.7 % |
-| Estonia | 975,000 | 940,000 | -3.6 % |
+| Belarus | 6,673,000 | 6,436,000 | -3.6 % |
+| Estonia | 975,000 | 945,000 | -3.1 % |
 | Moldova | 1,615,000 | 1,572,000 | -2.7 % |
-| Lithuania | 2,536,000 | 2,486,000 | -2.0 %, but the land around Klaipėda was German and is missing in ours |
-| Latvia | 1,929,000 | 1,902,000 | -1.4 % |
+| Lithuania | 2,536,000 | 2,483,000 | -2.1 %, but the land around Klaipėda was German and is missing in ours |
+| Latvia | 1,929,000 | 1,903,000 | -1.3 % |
 
-- **Small regions.** In Bessarabia we know where the villages of 1930 lie. Divided with the drawing and HYDE, as everywhere else, 10 % of its people would be in the wrong region of today. That was 13 % before we added the second map. Dividing by land is no better (10 %).
+- **Small regions.** In Bessarabia we know where the villages of 1930 lie. Divided with the drawing and HYDE, as everywhere else, 10 % of its people would be in the wrong region of today. That was 13 % before we kept its border at the Dniester; the second map changes nothing here. Dividing by land is no better (10 %).
 
 A single region can be further off than 10 %, above all the small ones in Estonia and Lithuania and those with much steppe or tundra. There HYDE's people of 1800 stand far from the empty land: more than half of the people of the district of Orsk go to Chelyabinsk with only 7 % of its land.
 
@@ -107,4 +107,4 @@ Bashkortostan, Orenburg and Chelyabinsk together had 825,000 people in our map o
 python research/timespan/counts/make.py
 ```
 
-Made with: code `d6f66213175fddab8c144335d31be5113374a8f8`, private data set `03c7dcf746f9a509674a817af4ef6e011377e6fb` (`c1d3b197300b5f16dcc6012dc0e84db8ba927b5b` before we saved the drawing of 1897, the lists of GeoNames and the pages of Wikipedia there).
+Made with: code `d8963f7676bfa2866837f49d96c4400af7806471`, private data set `03c7dcf746f9a509674a817af4ef6e011377e6fb` (`c1d3b197300b5f16dcc6012dc0e84db8ba927b5b` before we saved the drawing of 1897, the lists of GeoNames and the pages of Wikipedia there).
