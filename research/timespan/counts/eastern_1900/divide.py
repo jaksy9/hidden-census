@@ -205,7 +205,8 @@ def main(folder):
                 t = sum(share.values())
                 for r in [r for r, m in share.items() if m < .01 * t]:
                     del share[r]
-            t = [sum(s.values()) or 1 for s in found]
+            found = [found[0] or found[1], found[1] or found[0]]        # a town smaller than a cell (Lemberg, 32 km2) can end without one
+            t = [sum(s.values()) for s in found]
             parts += [[*u, r, round(found[0].get(r, 0) / t[0], 3), round(found[1].get(r, 0) / t[1], 3)] for r in sorted({*found[0], *found[1]})]
         for i, r, m in zip(home, reg, n):                               # the Ottoman provinces one by one, the other lands whole
             if year == "1900" or units[i][0] in ("Bulgaria 1881", "Serbia 1854"):

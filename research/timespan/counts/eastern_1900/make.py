@@ -64,15 +64,18 @@ def gotha(country):
 def divided(land, people):
     """The people of the districts of a land by region of today, the same without the step with the areas, and only from districts of
     which at least two thirds lie in the region (not Temes and Torontál, whose border divide.py takes from 1857)."""
-    ours, plain, safe, done = defaultdict(float), defaultdict(float), defaultdict(float), set()
+    ours, plain, safe, done = defaultdict(float), defaultdict(float), defaultdict(float), defaultdict(lambda: [0, 0])
     for r in table(HERE / "divided.csv"):
         if r["land"] == land:
-            done.add(r["unit"])
+            done[r["unit"]] = [a + float(r[k]) for a, k in zip(done[r["unit"]], ("part", "part_before"))]
             ours[r["region_id"]] += people[r["unit"]] * float(r["part"])
             plain[r["region_id"]] += people[r["unit"]] * float(r["part_before"])
             safe[r["region_id"]] += people[r["unit"]] * float(r["part"]) * (float(r["part"]) >= .66 and r["unit"] not in ("Temes", "Torontál"))
-    if land != "Hungary" and done != set(people):
-        raise SystemExit(f"{land}: no region for {set(people) ^ done}")
+    if land != "Hungary" and set(done) != set(people):
+        raise SystemExit(f"{land}: no region for {set(people) ^ set(done)}")
+    lost = [u for u, sums in done.items() if max(abs(x - 1) for x in sums) > .005]
+    if lost:
+        raise SystemExit(f"{land}: not divided completely: {lost}")
     return ours, plain, safe
 
 

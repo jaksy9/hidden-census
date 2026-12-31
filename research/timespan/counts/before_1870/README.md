@@ -87,7 +87,7 @@ Only by town: Lombardy, Venetia, Tyrol, Carniola and the coast around Trieste, w
 ## What is missing
 
 - **Already on the open map,** so not repeated here: the Netherlands in 1849, Finland in 1850, and the 23 regions of Wallachia, Moldavia and the Dobruja in 1844, worked out from families.
-- **The south-east:** the Principality of Serbia (one total), Bosnia, Bulgaria and Albania (one rough number each). They come with the next part.
+- **The south-east:** Serbia in 1854 and Bulgaria in 1880 and 1881 are in [part 5](../eastern_1900/README.md). For Bosnia, Albania, Kosovo and North Macedonia we have nothing by region before 1895.
 - **Iceland, Liechtenstein, Malta and San Marino:** for these 1870 is the first number we take.
 - **The Greek islands and the north of Greece.** The Ionian Islands have 1870. The Cyclades had 138,621 people in 1852, but our region holds them together with the Dodecanese, which were Ottoman like Thessaly, Crete and the north.
 

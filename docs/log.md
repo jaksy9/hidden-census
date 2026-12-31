@@ -55,6 +55,9 @@ One or two lines each. Newest first. Numbers and details are behind the links.
 - **AI helpers copy old tables well, but not perfectly:** 827 of 839 numbers right, 11 of the 12 mistakes came from empty cells. So every table needs its printed total. [Check](number-check.md)
 - **Compare totals before you trust a new rule.** The first version with disasters gave Italy 15.9 million people in 1347, although its test scores were fine.
 
+- **31 Dec 2026: three helps to place old districts when no map of them may be used.** (1) A census that lists every village a generation later: Romania's of 1930 shows where the districts of 1899 lay. (2) The printed area: let every district grow or shrink from its nearest town until it has it. In three regions of Hungary the mean miss fell from 7.2 to 4.7 %. (3) A small printed map without coordinates can be bent onto the borders of today with 51 towns. HYDE's people of 1800 as weights put too much of the Banat into Romania, only the older census of 1857 showed that. [Part 5](../research/timespan/counts/eastern_1900/README.md)
+- **31 Dec 2026: check that every old district is divided completely, not only that the printed table adds up.** The city of Lemberg (32 km2, smaller than a cell of our map) ended without a cell and its 159,877 people were lost, while every printed sum was right and no region looked odd. Test the sum after the last step too.
+
 ## Sites that we do not fetch with a program
 They refuse it, or their terms do not allow it. Ask jaksy9 to download by hand.
 
