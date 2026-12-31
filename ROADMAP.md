@@ -25,7 +25,7 @@ One file that opens in a browser, without a server and without an app. A slider 
 
 ### 9. The map up to 2020
 Every country gets the same years: 1000 to 1800 as today, then 1850, 1900, 1950, 2000 and 2020. [Plan of one page](docs/plan-timespan.md)
-**Starts after** jaksy9 has merged the plan. It may run next to task 7. The first release on GitHub, with the files in HYDE's format and the viewer, waits for this task, as jaksy9 decided on 30 December 2026. Task 7 does not wait for the release.
+**State:** step 1, the [table of sources](research/timespan/README.md), is done. Step 2, the counts, needs jaksy9's OK and the file of HANZE 2 from the list there. The task may run next to task 7. The first release on GitHub, with the files in HYDE's format and the viewer, waits for this task, as jaksy9 decided on 30 December 2026. Task 7 does not wait for the release.
 **Done when:** `people`, `area` and `time` answer every year from 1000 to 2020 for all 1,282 regions, with range, evidence and sources; the hidden counts after 1800 are shown beside HYDE for all countries, misses too, and the countries with too few counts for this test are named; the files in HYDE's format and the viewer reach 2020; and the numbers up to 1800 stay as they are, or a table shows what moved and why.
 
 ### 4. China with borders that everybody may use
@@ -49,6 +49,7 @@ Not decided. Add one line each.
 - Slovakia, the Romanian Banat and Transylvania, western Ukraine and Burgenland in 1720 and 1787: the same table of Thirring 1938 has their old counties ([hungary_counties.csv](open_map/how_it_was_made/hungary_counties.csv)). For Slovakia also 1553 and 1598 (Acsády 1889 and 1906), because the Turks never held most of it.
 - The full map (`research/atlas`) still has the old numbers of Hungary in 1720 and France in 1700, and its README says that the table of 1720 by county is not openly online. Thirring 1938 prints it.
 - France by tax district around 1700: the reports of 1696 to 1699 also differ from Vauban in Provence, Poitiers and the Three Bishoprics ([france_1700.csv](open_map/how_it_was_made/france_1700.csv)). Boulainvilliers 1752 (8 volumes, free of rights) prints long extracts of them, often with people by district or town. With it Flanders could be counted inside the borders of today, Soissons by its seven districts, and Burgundy perhaps too.
+- The full map takes the Swiss cantons in 1798 from [hsso.ch](https://hsso.ch/de/impressum), which is CC BY-NC-SA. `DATA_LICENCES.md` does not name Switzerland among the numbers with a non-commercial licence in `research/atlas/`.
 - `research/england/england_ground.py`, `research/china/ground.py` and `research/china/china_maps.py` read HYDE 3.2.1 from a folder `hyde32`. `get_private_files.py` no longer fetches it, because both maps have HYDE 3.5 in all years.
 - The sources of the country totals (`research/atlas/totals.py`, such as Kwon and Shin 1977 for Korea) stand in [docs/sources.md](docs/sources.md), but not in `open_map/sources.csv`, which names only those of the counts. [DATA_LICENCES.md](DATA_LICENCES.md) says that every source stands there.
 - A script for the list of map cells with their regions of today, and for the pictures of the full map. We have only the results.
