@@ -44,7 +44,7 @@ The numbers of HANZE are not the printed ones: it moves the censuses to the same
 
 For France we compare with the middle of 1896 and 1906. The other countries have no such test yet, so there we know only that HANZE names its censuses.
 
-**1950, 1960, 2000 and 2020, against the [United Nations](https://population.un.org/wpp/)** (2024, estimates and not counts): 96 of 116 totals of countries are within 2 %. More than 4 % off are Malta in 1950 (+6 %), Montenegro in 1960 (+5 %) and 2000 (-4 %), Andorra in 1960 (-12 %) and 2020 (+7 %), and three that matter more:
+**1950, 1960, 2000 and 2020, against the [United Nations](https://population.un.org/wpp/)** (2024, CC BY 3.0 IGO, estimates and not counts): 96 of 116 totals of countries are within 2 %. More than 4 % off are Malta in 1950 (+6 %), Montenegro in 1960 (+5 %) and 2000 (-4 %), Andorra in 1960 (-12 %) and 2020 (+7 %), and three that matter more:
 
 - **North Macedonia in 2020: +10.5 %.** Be careful with this number.
 - **Bosnia and Herzegovina in 2000: -10 %, Kosovo in 2000: +8 %.** There was no census between 1991 and 2011, so both sides are estimates.
@@ -96,4 +96,4 @@ python research/timespan/counts/censuses/make.py
 
 All three files lie in the private data set too.
 
-Made with: code `CODE`, private data set `DATA`.
+Made with: code `716caf59f9e02fa11b5b61a9e5a035de740f8784`, private data set `f484f2fd0df312f00da874aeabbc6d79e76d5490`.
