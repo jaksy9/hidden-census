@@ -195,10 +195,10 @@ and the format of HYDE 3.5: popc_1600AD.asc (people per cell) and popd_1600AD.as
   upper     the high end of the range of every region
 
 Ours are Europe from Iceland to the Urals, Japan, Korea and Mongolia: {n:,} regions. EVERYTHING ELSE IS HYDE 3.5
-(baseline), UNCHANGED, also China, because the old borders behind our numbers there may not be passed on. (HYDE counts
-{chinese} cells of our regions in Korea and Mongolia as China. They are ours.) In and near Europe these are HYDE's: Turkey except for its north-west, Russia east of 60 degrees east and south of about 45.5 degrees
-north, Cyprus, the Canary Islands, Madeira, the Isle of Man and Jersey. HYDE's numbers are the same in all three folders:
-there they are no range.
+(baseline), UNCHANGED, also China, because the old borders behind our numbers there may not be passed on. ({chinese} cells of
+our regions in Korea and Mongolia count as China in HYDE. They are ours.) In and near Europe these are HYDE's: Turkey
+except for its north-west, Russia east of 60 degrees east and south of about 45.5 degrees north, Cyprus, the Canary
+Islands, Madeira, the Isle of Man and Jersey. HYDE's numbers are the same in all three folders: there they are no range.
 
 
 PLEASE READ BEFORE YOU USE IT
