@@ -8,8 +8,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 HERE = ROOT / "research" / "timespan" / "counts"
-# the copied tables and the links of 1858 as they were when they had been checked against the books: who changes a number changes its line here too
+# the copied tables, the links of 1858 and the parts of the old districts as they were when they had been checked: who changes one changes its line here too
 CHECKED = {
+    "districts_1897.csv": "8a0d06f025c48802",
+    "plase_1930.csv": "22e1459e099566ff",
     "districts_1858.csv": "f6e420fdaaa255ff",
     "printed/bessarabia_1930.csv": "19462912b804921c",
     "printed/bessarabia_1930_villages.csv": "1e91035e7a59cb1b",
