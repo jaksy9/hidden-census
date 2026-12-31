@@ -1,6 +1,7 @@
 """The counts after 1800 in research/timespan/counts: up to date, complete, and equal to the printed totals."""
 import csv
 import hashlib
+import importlib.util
 import subprocess
 import sys
 from collections import defaultdict
@@ -362,12 +363,14 @@ def test_part_4_draws_the_old_borders_of_poland_right():
 # part 5: eastern and south-eastern Europe near 1900
 CHECKED_5 = {"printed/bosnia_1895.csv": "78de5977ea8c7420", "printed/bukovina_1930.csv": "a6b46cbbc3bfe9ae", "printed/bulgaria_1881.csv": "4b39a20f01b6c937",
              "printed/galicia_1900.csv": "67e6e5c147b3c304", "printed/gotha_1900.csv": "2cc8c1cc74375a66",
-             "printed/hungary_1900.csv": "b2f05ddaca8ae8cd", "printed/poland_1897.csv": "e0c6e174f16722b1",
+             "printed/herta_1930.csv": "efc158cf186a8378",
+             "printed/hungary_1900.csv": "b2f05ddaca8ae8cd", "printed/hungary_borders.csv": "f02e2cb56b4c420b",
+             "printed/poland_1897.csv": "e0c6e174f16722b1",
              "printed/romania_1930.csv": "c7b569f021780965", "printed/serbia_1854.csv": "6ec2ba511c35232b",
              "printed/serbia_1900.csv": "e8f00b3ffe74ba2e", "printed/syrmia_1901.csv": "ceb341907ed09a98",
-             "printed/tyrol_1900.csv": "344c5cf9f4c5e5e3", "seats.csv": "9e287da7a5b3f54f", "romania_villages.csv": "a8f31c13a8f023be",
-             "serbia_places.csv": "6a9a0d9531108aa7", "serbia_parts.csv": "cdc454e8d93b1481", "divided.csv": "402fe66f2e0d8bfb",
-             "covered.csv": "75fb7d78774afdf1"}
+             "printed/tyrol_1900.csv": "344c5cf9f4c5e5e3", "seats.csv": "e709d3539ddf5677", "romania_villages.csv": "1efb7524a301d74a",
+             "serbia_places.csv": "6a9a0d9531108aa7", "serbia_parts.csv": "cdc454e8d93b1481", "divided.csv": "8eec68f3c2400b3a",
+             "covered.csv": "1014395f9f215372"}
 
 
 def test_part_5_is_the_checked_one_and_up_to_date():
@@ -380,7 +383,7 @@ def test_part_5_fits_the_map():
     regions = {r["region_id"] for r in table("../../../open_map/regions.csv")}
     counts, places = table("eastern_1900/counts.csv"), table("eastern_1900/places.csv")
     unit = {(r["count"], r["unit"]): r for r in counts}
-    assert len(unit) == len(counts) == 185 and set(unit) == {(r["count"], r["unit"]) for r in places}
+    assert len(unit) == len(counts) == 184 and set(unit) == {(r["count"], r["unit"]) for r in places}
     assert len({r["region_id"] for r in places}) == 186 and {r["region_id"] for r in places} <= regions
     assert all(r["kind"] == ("estimate" if "estimate" in r["counted"] else "count") and int(r["number"]) > 0 for r in counts)
     # nobody is counted twice: near 1900 and before it no region is held more than once
@@ -409,7 +412,7 @@ def test_part_5_loses_nobody():
     hungary = sum(people[r["unit"]] * float(r["part"]) for r in table("eastern_1900/divided.csv") if r["land"] == "Hungary" and r["region_id"][:3] in ("ROU", "SRB", "UKR"))
     syrmia = int(table("eastern_1900/printed/syrmia_1901.csv")[0]["people"])
     vukovar, = (int(r["number"]) for r in table("hanze/counts.csv") if (r["count"], r["unit"]) == ("HANZE 2, 1900", "HRV:Vukovarsko-Srijemska"))
-    left_out = {"Romania 1899": 13714, "Bulgaria 1900": 5835, "Bulgaria 1880 and 1881": 4077, "Serbia 1854": 1323, "Kingdom of Poland 1897": 34056}
+    left_out = {"Hungary 1900": 13733, "Romania 1899": 20411, "Bulgaria 1900": 5835, "Bulgaria 1880 and 1881": 4077, "Serbia 1854": 1323, "Kingdom of Poland 1897": 34056}
     printed = {"Hungary 1900": hungary + syrmia - vukovar, "Romania 1899": 5956690, "Bulgaria 1900": 3744283, "Bulgaria 1880 and 1881": 2004023 + 815513,
                "Serbia 1854": next(int(r["people"]) for r in table("eastern_1900/printed/serbia_1854.csv") if r["district"] == "Total"),
                "Kingdom of Poland 1897": 8819340, "Bosnia 1895": 1591036, "Serbia 1900": 2492882, "Crete 1900": 310362, "Galicia 1900": 7315489}
@@ -426,7 +429,31 @@ def test_part_5_the_way_of_dividing_beside_hanze_in_hungary():
     hanze = {r["unit"]: int(r["number"]) for r in table("hanze/counts.csv") if r["count"] == "HANZE 2, 1900"}
     assert {"HUN:Hajdú-Bihar", "HUN:Szabolcs-Szatmár-Bereg", "HUN:Békés"} <= set(hanze) and len(people) > 80
     run = subprocess.run([sys.executable, str(HERE / "eastern_1900" / "compare.py")], capture_output=True, text=True, encoding="utf-8")
-    assert run.returncode == 0 and "mean miss: with the areas 5.0%, only the nearest town 8.7%" in run.stdout, run.stdout + run.stderr
+    assert run.returncode == 0 and "mean miss: with the areas 2.1%, only the nearest town 8.7%" in run.stdout, run.stdout + run.stderr
+
+
+def test_part_5_the_counties_of_hungary_stop_at_the_borders_of_today():
+    """What Wikipedia says about their area in each country adds up to the area that Meyers printed in 1908, cities included."""
+    cities = {"Arad": 1, "Bihar": 1, "Szatmár": 1, "Temes": 2, "Torontál": 1, "Bács-Bodrog": 4}
+    printed = {r["unit"]: float(r["km2"] or 0) for r in table("eastern_1900/printed/hungary_1900.csv")}
+    spec = importlib.util.spec_from_file_location("divide_part_5", HERE / "eastern_1900" / "divide.py")
+    divide = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(divide)
+    assert {c: len(x) for c, x in divide.CITIES.items() if c != "Csongrád"} == cities
+    borders, lands = defaultdict(float), defaultdict(set)
+    for r in table("eastern_1900/printed/hungary_borders.csv"):
+        borders[r["county"]] += float(r["km2"] or "nan")
+        lands[r["county"]].add(r["country"])
+    for county, km2 in borders.items():
+        if km2 == km2:                                                  # not where one part has no number
+            assert abs(km2 / (printed[county] + sum(printed[c] for c in divide.CITIES.get(county, ()))) - 1) < .015, county
+    for r in table("eastern_1900/divided.csv"):
+        if r["land"] == "Hungary" and r["unit"] in lands and float(r["part"]) > 0:
+            assert r["region_id"][:3] in lands[r["unit"]], r
+    # Herța: 19 villages copied by hand, all in Ukraine today, keep their printed numbers
+    herta = {r["geonames_id"]: r["people"] for r in table("eastern_1900/printed/herta_1930.csv")}
+    ours = {r["geonames_id"]: r["people"] for r in table("eastern_1900/romania_villages.csv") if r["kind"] == "by hand" and r["county"] == "Dorohoi"}
+    assert ours == herta and sum(map(int, herta.values())) == 18513
 
 
 def test_part_5_the_polish_districts_keep_their_old_border():
