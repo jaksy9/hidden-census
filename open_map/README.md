@@ -257,7 +257,7 @@ Where no old count is near, our rule follows HYDE's pattern, and the totals of a
 | Murmansk, before | 9,970 | 5,210 | 7,290 | 19,500 | 16,600 | 22,300 | 30,100 |
 | Murmansk, now | 9,790 | 14,500 | 20,700 | 19,900 | 18,500 | 21,900 | 27,600 |
 
-- **These are still rough guesses.** The first count of both regions is from 1678 or later, and the ranges are wide (Chelyabinsk in 1200: 16,000 to 95,300).
+- **These are still rough guesses.** The first count of both regions is from 1678 or later, and the ranges are wide (Chelyabinsk in 1200: 16,000 to 95,300). From 1700 to 1800 Chelyabinsk grows 10.5 times, before it was 9.4 times.
 - **What else moved:** Tatarstan has 8.6 % fewer people in 1300 and 6.7 % fewer in 1100, the other regions of Russia and its neighbours move by at most about 5 %. Their total is 1.8 % lower in 1100, 1200 and 1500, because it rests on HYDE there. Finnmark has up to 2.8 % more people and North Macedonia up to 1.3 % fewer. The rest moves by about 1 % at most, much of it rounding: our rule takes the share of a region in HYDE's people of the whole map, so a change in Russia reaches every country a little.
 - **The hidden counts hardly notice it.** All 72 together: 9.1 % of the people in the wrong region before and now, HYDE 14.0 before and 14.1 % now. We are closer than HYDE in the same 65. A little better: Russia 1678 (1719 hidden too, 14.0 to 13.8 %) and 1795 (14.9 to 14.8 %). A little worse: Korea 1669 (1432, 1678 and 1717 hidden too, 8.4 to 8.5 %) and Italy 1788 (seven others hidden too, 9.0 to 9.1 %). Russia 1719 stays at 9.6 %, but HYDE goes from 22.9 to 26.7 % there ([all tests](how_it_was_made/hyde_rows_tests.csv)).
 - **So this does not show that 3.5 is the better version.** HYDE alone fits the old counts of Russia worse in 3.5 than in 3.2.1. Share of the people in the wrong old unit, 3.2.1 first: 1678 23.2 and 23.3 %, 1719 23.4 and 27.2 %, 1782 16.7 and 20.5 %, 1795 20.7 and 22.2 % (map of the nearest century, code `8ceb906`, private data set `e93c3be`). HYDE 3.5 has 582,000 people in Murmansk in 1800, our map 51,500. The gain is one version in all years, and the one that HYDE gives out today.
@@ -265,7 +265,7 @@ Where no old count is near, our rule follows HYDE's pattern, and the totals of a
 
 To repeat it: `bash research/atlas/all.sh open`, then [hyde_rows.py](how_it_was_made/hyde_rows.py), which says the other steps. The first step needs our private data set.
 
-Made with the code of commit `4193fb6f28c4a1551556a01ed0183a218a0181f3`. Private data set: `a7df91297a65bc918b03930f7be342b26dcc7423` (HYDE's own files, `maps/HYDE 3.5/`).
+Made with the code of commit `6cd8dd153d9ecdd241d28f155717b6bd3e5fa26e`. Private data set: `a7df91297a65bc918b03930f7be342b26dcc7423` (HYDE's own files, `maps/HYDE 3.5/`).
 
 ## How it differs from the full map
 
