@@ -37,7 +37,7 @@ A number in brackets says how many regions are covered, if not all. `?` means th
 | Estonia | 15 | 1795 | 1851, 1858 | HANZE |
 | Faroe Islands | 1 | none | 1850 | 1900 to 1980 |
 | Finland | 24 | 1850 |  | HANZE |
-| France | 96 | 1836 (93) | 1851, 1856, 1866 (93) | HANZE |
+| France | 96 | 1836 (93) | 1841 to 1856 (93), 1861, 1866 | HANZE |
 | Germany | 13 | 1816 | 1849 to 1861 | HANZE |
 | Greece | 12 | 1525 (8) | 1852 (3), about 1854 (1), 1861 (3) | HANZE |
 | Hungary | 19 | 1805 | 1857 | HANZE |
@@ -103,7 +103,7 @@ A region is covered when at least half of its land lay inside the state that the
 
 ## Traps
 
-- **A title can promise more than the table holds.** Table T117 of Insee is called "1800-1890" but has people only up to 1836. The counts of 1851, 1856 and 1866 are in table T01.
+- **A title can promise more than the table holds.** Table T117 of Insee is called "1800-1890" but has people only up to 1836. The counts from 1836 to 1866 are in table T01, and that title names only three of them.
 - In 1858 a strip in the south of Moldova did not belong to Russia, so the table of that year leaves out two regions.
 - Ukraine and Belarus: their west belonged to Poland, Romania and Czechoslovakia between the wars, so it is missing in 1926.
 - Japan's prefectures are not the old provinces of our map. They need a table by district to be joined.
