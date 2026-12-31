@@ -18,6 +18,7 @@ HERE = Path(__file__).parent
 OPEN = HERE.parents[3] / "open_map"
 counts = [["country", "count", "year", "unit", "number", "counted", "kind", "source_id"]]
 places = [["country", "count", "unit", "region_id", "part"]]
+EUPEN = 53356                                               # the people of Eupen and Malmedy in 1849, Prussian then, in our Liège now
 BORDER = "people, estimate where a border of today cuts old districts"
 
 
@@ -153,14 +154,14 @@ def poland():
 
 
 def germany():
-    """Prussia at the end of 1849 by Kreis, the other states as the Almanach de Gotha of 1855 has them: 1849 to 1853, only Schleswig-Holstein 1845."""
+    """Prussia at the end of 1849 by Kreis, the other states as the Almanach de Gotha of 1855 has them: 1849 to 1853, only Holstein and Lauenburg 1845."""
     kreise, district = {}, {}
     for r in read("prussia_1849.csv"):
         (district if r["kreis"] == "Total" else kreise)["Prussia", r["district"], r["kreis"]] = int(r["people"])
     for (_, d, _), n in district.items():
         adds_up("Prussia 1849, " + d, [v for (_, a, _), v in kreise.items() if a == d], n)
     adds_up("Prussia 1849", district.values(), 16285013)
-    done, east = divided("Prussia", kreise, "Prussia 1849", 1849, "prussia1851", ("DEU", "CZE", "LTU:Taur"))
+    done, east = divided("Prussia", kreise, "Prussia 1849", 1849, "prussia1851", ("DEU",))
     west = {k[1:]: n for k, n in kreise.items() if k not in done}
 
     def prussia(*names):
@@ -174,7 +175,8 @@ def germany():
 
     state, units = {}, defaultdict(dict)
     for r in read("gotha_1855.csv"):
-        units[r["land"], r["year"]][r["unit"]] = int(r["people"])
+        year = r["year"] if r["land"] == "Hesse-Kassel" else ""                             # two counts there, the later one counts
+        units[r["land"], year][r["unit"]] = int(r["people"])
     for (land, year), parts in units.items():
         if "Total" in parts:
             adds_up(land, [n for u, n in parts.items() if u != "Total"], parts["Total"])
@@ -208,13 +210,13 @@ def germany():
         "Holstein, Lauenburg, Hamburg and Lübeck")
     if west:
         raise SystemExit(f"Prussia 1849: no region for {west}")
-    if belgian != 53356:
+    if belgian != EUPEN:
         raise SystemExit("Prussia 1849: Eupen and Malmedy")
     return state
 
 
 def neighbours(state):
-    """Denmark without Schleswig, Norway, Switzerland, Belgium, Luxembourg and Greece, from the same almanac."""
+    """Denmark without Schleswig, Norway, Switzerland, Belgium, Luxembourg and Greece, from the same almanac. The Cyclades (138,621) are left out: our region also holds islands that were Ottoman."""
     d = state["Denmark"]
     add("Denmark 1850", 1850, d["Copenhague"] + d["Sélande et Moeen"] + d["Bornholm"] + d["Lolland-Falster"], ["DNK:Hovedstaden", "DNK:Sjælland"], "people", "gotha1855")
     add("Denmark 1850", 1850, d["Fuhnen et Langeland"] + d["Jutland"], {"DNK:Midtjylland": 1, "DNK:Nordjylland": 1, "DNK:Syddanmark": .75}, "people", "gotha1855")
@@ -228,9 +230,11 @@ def neighbours(state):
     for region, unit in zip(swiss, [u for u in state["Switzerland"] if u != "Total"], strict=True):
         add("Switzerland 1850", 1850, state["Switzerland"][unit], ["CHE:" + region.replace("+", " ")] + ["CHE:Jura"] * (region == "Bern"), "people", "gotha1855")
     belgian = {"Anvers": ["Antwerp"], "Brabant": ["Flemish Brabant", "Walloon Brabant"], "Flandre occidentale": ["West Flanders"], "Flandre orientale": ["East Flanders"],
-               "Hainaut": ["Hainaut"], "Liège": ["Liege"], "Limbourg": ["Limburg"], "Luxembourg": ["Luxembourg"], "Namur": ["Namur"]}
+               "Hainaut": ["Hainaut"], "Limbourg": ["Limburg"], "Luxembourg": ["Luxembourg"], "Namur": ["Namur"]}
     for unit, regions in belgian.items():
         add("Belgium 1849", 1849, state["Belgium"][unit], ["BEL:" + r for r in regions], "people", "gotha1855")
+    liege = state["Belgium"]["Liège"]
+    add("Belgium 1849", 1849, liege, {"BEL:Liege": round(liege / (liege + EUPEN), 3)}, "people", "gotha1855")
     add("Luxembourg 1851", 1851, whole_of(state["Luxembourg"]), ["LUX:Diekirch", "LUX:Grevenmacher", "LUX:Luxembourg"], "people", "gotha1855")
     greek = {"Stereá Elláda": ["Attique et Béotie", "Eubée", "Phthiotide et Phocide"], "Dytiki Ellada": ["Acarnanie et Etolie", "Achaïe et Elide"],
              "Peloponnisos": ["Argolide et Corinthe", "Arcadie", "Messénie", "Laconie"]}
@@ -243,9 +247,9 @@ def whole_of(parts):
 
 
 def spain():
-    """The census of 1857 by province. The Canaries are not on our map, Ceuta and Melilla were counted with the garrisons."""
+    """The census of 1857 by province. The Canaries are not on our map, so the people added for them do not matter either."""
     people = {r["province"]: int(r["people"]) for r in read("spain_1857.csv")}
-    total, elsewhere, provinces = people.pop("Total"), people.pop("Not in a province"), people.pop("Total of the provinces")
+    total, elsewhere, provinces = people.pop("Total"), people.pop("More people of the Canaries, not placed"), people.pop("Total of the provinces")
     adds_up("Spain 1857", people.values(), provinces)
     adds_up("Spain 1857", [provinces, elsewhere], total)
     ours = {letters(r[4:]): r for r in COUNTRY if r[:3] == "ESP"}

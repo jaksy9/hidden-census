@@ -15,7 +15,7 @@ from collections import defaultdict
 from pathlib import Path
 
 HERE = Path(__file__).parent
-COUNTIES = {"HRV:Krapinsko-Zagorska": ["Krapinsko-zagorska"], "HRV:Varaždinska": ["Varaždinska", "Međimurska"], "HRV:Šibensko-Kninska": ["Šibensko-kninska"],
+COUNTIES = {"HRV:Krapinsko-Zagorska": ["Krapinsko-zagorska"], "HRV:Varaždinska": ["Varaždinska", "Međimurska"], "HRV:Istarska": ["Istarska"], "HRV:Šibensko-Kninska": ["Šibensko-kninska"],
             "HRV:Splitsko-Dalmatinska": ["Splitsko-dalmatinska"], "HRV:Dubrovacko-Neretvanska": ["Dubrovačko-neretvanska"]}
 
 

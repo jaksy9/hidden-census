@@ -116,8 +116,8 @@ Bohemia,Jičín,Trautenau,CZE:Královéhradecký,1.0,1.0,1.0
 Bohemia,Königgrätz,Adler-Kostelec,CZE:Královéhradecký,1.0,1.0,1.0
 Bohemia,Königgrätz,Braunau,CZE:Královéhradecký,1.0,1.0,1.0
 Bohemia,Königgrätz,Dobruška,CZE:Královéhradecký,1.0,1.0,1.0
-Bohemia,Königgrätz,Grulich,CZE:Olomoucký,0.0,0.194,0.097
-Bohemia,Königgrätz,Grulich,CZE:Pardubický,1.0,0.806,0.903
+Bohemia,Königgrätz,Grulich,CZE:Olomoucký,0.0,0.147,0.074
+Bohemia,Königgrätz,Grulich,CZE:Pardubický,1.0,0.853,0.926
 Bohemia,Königgrätz,Jaroměř,CZE:Královéhradecký,1.0,1.0,1.0
 Bohemia,Königgrätz,Königgrätz,CZE:Královéhradecký,1.0,0.94,0.97
 Bohemia,Königgrätz,Königgrätz,CZE:Pardubický,0.0,0.06,0.03
@@ -382,9 +382,10 @@ Eastern Galicia,Złoczów,Kamionka strumiłowa,UKR:L'viv,1.0,1.0,1.0
 Eastern Galicia,Złoczów,Łopatyn,UKR:L'viv,1.0,1.0,1.0
 Eastern Galicia,Złoczów,Olesko,UKR:L'viv,1.0,1.0,1.0
 Eastern Galicia,Złoczów,Radziechow,UKR:L'viv,1.0,1.0,1.0
-Eastern Galicia,Złoczów,Załosce,UKR:Ternopil',1.0,1.0,1.0
-Eastern Galicia,Złoczów,Zborow,UKR:L'viv,0.0,0.405,0.202
-Eastern Galicia,Złoczów,Zborow,UKR:Ternopil',1.0,0.595,0.798
+Eastern Galicia,Złoczów,Załosce,UKR:L'viv,0.0,0.463,0.232
+Eastern Galicia,Złoczów,Załosce,UKR:Ternopil',1.0,0.537,0.768
+Eastern Galicia,Złoczów,Zborow,UKR:L'viv,0.0,0.085,0.042
+Eastern Galicia,Złoczów,Zborow,UKR:Ternopil',1.0,0.915,0.958
 Eastern Galicia,Złoczów,Złoczow,UKR:L'viv,1.0,1.0,1.0
 Eastern Galicia,Żołkiew,Belz,UKR:L'viv,1.0,1.0,1.0
 Eastern Galicia,Żołkiew,Cieszanów,POL:Subcarpathian,1.0,1.0,1.0
@@ -422,8 +423,7 @@ Western Galicia,Jasło,Krosno,POL:Subcarpathian,1.0,1.0,1.0
 Western Galicia,Jasło,Strzyzow,POL:Subcarpathian,1.0,1.0,1.0
 Western Galicia,Jasło,Zmigrod,POL:Lesser Poland,0.0,0.627,0.314
 Western Galicia,Jasło,Zmigrod,POL:Subcarpathian,1.0,0.373,0.686
-Western Galicia,Krakau,Chrzanow,POL:Lesser Poland,1.0,0.802,0.901
-Western Galicia,Krakau,Chrzanow,POL:Silesian,0.0,0.198,0.099
+Western Galicia,Krakau,Chrzanow,POL:Lesser Poland,1.0,1.0,1.0
 Western Galicia,Krakau,Jaworzno,POL:Silesian,1.0,1.0,1.0
 Western Galicia,Krakau,Krzeszowice,POL:Lesser Poland,1.0,1.0,1.0
 Western Galicia,Krakau,Liszki,POL:Lesser Poland,1.0,1.0,1.0
@@ -471,8 +471,8 @@ Western Galicia,Wadowice,Kenty,POL:Silesian,0.0,0.67,0.335
 Western Galicia,Wadowice,Maków,POL:Lesser Poland,1.0,1.0,1.0
 Western Galicia,Wadowice,Miłowka,POL:Silesian,1.0,1.0,1.0
 Western Galicia,Wadowice,Myślenice,POL:Lesser Poland,1.0,1.0,1.0
-Western Galicia,Wadowice,Oswięcim,POL:Lesser Poland,1.0,0.174,0.587
-Western Galicia,Wadowice,Oswięcim,POL:Silesian,0.0,0.826,0.413
+Western Galicia,Wadowice,Oswięcim,POL:Lesser Poland,1.0,0.575,0.787
+Western Galicia,Wadowice,Oswięcim,POL:Silesian,0.0,0.425,0.213
 Western Galicia,Wadowice,Saybusch,POL:Silesian,1.0,1.0,1.0
 Western Galicia,Wadowice,Skawina,POL:Lesser Poland,1.0,1.0,1.0
 Western Galicia,Wadowice,Slemien,POL:Lesser Poland,0.0,0.281,0.14
@@ -641,8 +641,7 @@ Moravia,Neutitschein,"Ostrau, Mährisch-",CZE:Moravskoslezský,1.0,1.0,1.0
 Moravia,Neutitschein,Rožnau,CZE:Zlínský,1.0,1.0,1.0
 Moravia,Neutitschein,Weisskirchen,CZE:Olomoucký,1.0,1.0,1.0
 Moravia,Neutitschein,Wsetin,CZE:Zlínský,1.0,1.0,1.0
-Moravia,Olmütz,Altstadt,CZE:Olomoucký,0.0,0.227,0.113
-Moravia,Olmütz,Altstadt,CZE:Pardubický,1.0,0.773,0.887
+Moravia,Olmütz,Altstadt,CZE:Olomoucký,1.0,1.0,1.0
 Moravia,Olmütz,Hof,CZE:Moravskoslezský,1.0,1.0,1.0
 Moravia,Olmütz,Hohenstadt,CZE:Olomoucký,1.0,1.0,1.0
 Moravia,Olmütz,Kojetein,CZE:Olomoucký,1.0,0.39,0.695
@@ -664,8 +663,8 @@ Moravia,Olmütz,Schildberg,CZE:Pardubický,0.0,0.45,0.225
 Moravia,Olmütz,Schönberg,CZE:Olomoucký,1.0,1.0,1.0
 Moravia,Olmütz,Sternberg,CZE:Moravskoslezský,0.0,0.283,0.142
 Moravia,Olmütz,Sternberg,CZE:Olomoucký,1.0,0.717,0.858
-Moravia,Olmütz,Wiesenberg,CZE:Moravskoslezský,0.0,0.019,0.01
-Moravia,Olmütz,Wiesenberg,CZE:Olomoucký,1.0,0.981,0.99
+Moravia,Olmütz,Wiesenberg,CZE:Moravskoslezský,0.0,0.027,0.014
+Moravia,Olmütz,Wiesenberg,CZE:Olomoucký,1.0,0.973,0.986
 Moravia,Znaim,"Budwitz, Mährisch-",CZE:Vysočina,1.0,1.0,1.0
 Moravia,Znaim,Frain,CZE:Jihomoravský,1.0,1.0,1.0
 Moravia,Znaim,Hrotowitz,CZE:Jihomoravský,0.0,0.445,0.222
@@ -959,10 +958,10 @@ Silesia,Silesia,"Troppau, Stadt",CZE:Moravskoslezský,1.0,1.0,1.0
 Silesia,Silesia,"Troppau, Umgebung",CZE:Moravskoslezský,1.0,1.0,1.0
 Silesia,Silesia,Benisch,CZE:Moravskoslezský,1.0,1.0,1.0
 Silesia,Silesia,Bielitz,POL:Silesian,1.0,1.0,1.0
-Silesia,Silesia,Freistadt,CZE:Moravskoslezský,1.0,0.679,0.839
-Silesia,Silesia,Freistadt,POL:Silesian,0.0,0.321,0.161
-Silesia,Silesia,Freiwaldau,CZE:Moravskoslezský,0.0,0.018,0.009
-Silesia,Silesia,Freiwaldau,CZE:Olomoucký,1.0,0.982,0.991
+Silesia,Silesia,Freistadt,CZE:Moravskoslezský,1.0,0.847,0.923
+Silesia,Silesia,Freistadt,POL:Silesian,0.0,0.153,0.077
+Silesia,Silesia,Freiwaldau,CZE:Moravskoslezský,0.0,0.019,0.01
+Silesia,Silesia,Freiwaldau,CZE:Olomoucký,1.0,0.981,0.99
 Silesia,Silesia,Freudenthal,CZE:Moravskoslezský,1.0,1.0,1.0
 Silesia,Silesia,Friedek,CZE:Moravskoslezský,1.0,1.0,1.0
 Silesia,Silesia,Hotzenplotz,CZE:Moravskoslezský,1.0,1.0,1.0
@@ -971,8 +970,7 @@ Silesia,Silesia,Jablunkau,POL:Silesian,0.0,0.319,0.159
 Silesia,Silesia,Jägerndorf,CZE:Moravskoslezský,1.0,1.0,1.0
 Silesia,Silesia,Jauernig,CZE:Olomoucký,1.0,1.0,1.0
 Silesia,Silesia,Königsberg,CZE:Moravskoslezský,1.0,1.0,1.0
-Silesia,Silesia,Oderberg,CZE:Moravskoslezský,1.0,0.32,0.66
-Silesia,Silesia,Oderberg,POL:Silesian,0.0,0.68,0.34
+Silesia,Silesia,Oderberg,CZE:Moravskoslezský,1.0,1.0,1.0
 Silesia,Silesia,Odrau,CZE:Moravskoslezský,1.0,1.0,1.0
 Silesia,Silesia,Olbersdorf,CZE:Moravskoslezský,1.0,1.0,1.0
 Silesia,Silesia,Schwarzwasser,POL:Silesian,1.0,1.0,1.0
@@ -1061,8 +1059,8 @@ Transylvania,"Hermannstadt, Stadt","Hermannstadt, Stadt",ROU:Sibiu,1.0,1.0,1.0
 Transylvania,Hermannstadt,"Hermannstadt, Umgebung",ROU:Sibiu,1.0,1.0,1.0
 Transylvania,Bistritz,Bethlen,ROU:Bistrita-Nasaud,1.0,1.0,1.0
 Transylvania,Bistritz,Bistritz,ROU:Bistrita-Nasaud,1.0,1.0,1.0
-Transylvania,Bistritz,Borgoprund,ROU:Bistrita-Nasaud,1.0,0.923,0.962
-Transylvania,Bistritz,Borgoprund,ROU:Mures,0.0,0.06,0.03
+Transylvania,Bistritz,Borgoprund,ROU:Bistrita-Nasaud,1.0,0.927,0.964
+Transylvania,Bistritz,Borgoprund,ROU:Mures,0.0,0.056,0.028
 Transylvania,Bistritz,Borgoprund,ROU:Suceava,0.0,0.017,0.008
 Transylvania,Bistritz,Görgeny Szt. Imre,ROU:Mures,1.0,1.0,1.0
 Transylvania,Bistritz,Lechnitz,ROU:Bistrita-Nasaud,1.0,1.0,1.0
@@ -1071,9 +1069,10 @@ Transylvania,Bistritz,"Regen, Sächsisch-",ROU:Mures,1.0,1.0,1.0
 Transylvania,Bistritz,"Rodna, Alt-",ROU:Bistrita-Nasaud,1.0,0.716,0.858
 Transylvania,Bistritz,"Rodna, Alt-",ROU:Maramures,0.0,0.139,0.069
 Transylvania,Bistritz,"Rodna, Alt-",ROU:Suceava,0.0,0.145,0.073
-Transylvania,Bistritz,"Schogen, Gross-",ROU:Bistrita-Nasaud,1.0,1.0,1.0
-Transylvania,Bistritz,Teckendorf,ROU:Bistrita-Nasaud,1.0,0.817,0.908
-Transylvania,Bistritz,Teckendorf,ROU:Mures,0.0,0.183,0.092
+Transylvania,Bistritz,"Schogen, Gross-",ROU:Bistrita-Nasaud,1.0,0.797,0.899
+Transylvania,Bistritz,"Schogen, Gross-",ROU:Mures,0.0,0.203,0.101
+Transylvania,Bistritz,Teckendorf,ROU:Bistrita-Nasaud,1.0,0.884,0.942
+Transylvania,Bistritz,Teckendorf,ROU:Mures,0.0,0.116,0.058
 Transylvania,Broos,Broos,ROU:Alba,0.0,0.436,0.218
 Transylvania,Broos,Broos,ROU:Hunedoara,1.0,0.564,0.782
 Transylvania,Broos,Déva,ROU:Hunedoara,1.0,1.0,1.0
@@ -2134,9 +2133,11 @@ Prussia,Posen,Birnbaum,POL:Greater Poland,1.0,0.782,0.891
 Prussia,Posen,Birnbaum,POL:Lubusz,0.0,0.218,0.109
 Prussia,Posen,Meseritz,POL:Lubusz,1.0,1.0,1.0
 Prussia,Posen,Schildberg,POL:Greater Poland,1.0,1.0,1.0
-Prussia,Posen,Bomst,POL:Greater Poland,1.0,0.919,0.959
-Prussia,Posen,Bomst,POL:Lubusz,0.0,0.081,0.041
-Prussia,Posen,Fraustadt,POL:Greater Poland,1.0,1.0,1.0
+Prussia,Posen,Bomst,POL:Greater Poland,1.0,0.912,0.956
+Prussia,Posen,Bomst,POL:Lubusz,0.0,0.088,0.044
+Prussia,Posen,Fraustadt,POL:Greater Poland,0.0,0.686,0.343
+Prussia,Posen,Fraustadt,POL:Lower Silesian,0.0,0.059,0.03
+Prussia,Posen,Fraustadt,POL:Lubusz,1.0,0.255,0.627
 Prussia,Posen,Kröben,POL:Greater Poland,1.0,1.0,1.0
 Prussia,Posen,Krotoschin,POL:Greater Poland,1.0,1.0,1.0
 Prussia,Posen,Adelnau,POL:Greater Poland,1.0,1.0,1.0
@@ -2219,8 +2220,8 @@ Prussia,Breslau,Oels,POL:Lower Silesian,1.0,1.0,1.0
 Prussia,Breslau,Trebnitz,POL:Lower Silesian,1.0,1.0,1.0
 Prussia,Breslau,Militsch,POL:Greater Poland,0.0,0.435,0.217
 Prussia,Breslau,Militsch,POL:Lower Silesian,1.0,0.565,0.783
-Prussia,Breslau,Gurau,POL:Greater Poland,0.0,0.33,0.165
-Prussia,Breslau,Gurau,POL:Lower Silesian,1.0,0.67,0.835
+Prussia,Breslau,Gurau,POL:Greater Poland,0.0,0.437,0.219
+Prussia,Breslau,Gurau,POL:Lower Silesian,1.0,0.563,0.781
 Prussia,Breslau,Steinau,POL:Lower Silesian,1.0,1.0,1.0
 Prussia,Breslau,Wolau,POL:Lower Silesian,1.0,1.0,1.0
 Prussia,Breslau,Neumarkt,POL:Lower Silesian,1.0,1.0,1.0
@@ -2241,20 +2242,19 @@ Prussia,Breslau,Glatz,POL:Lower Silesian,1.0,1.0,1.0
 Prussia,Breslau,Habelschwerdt,POL:Lower Silesian,1.0,1.0,1.0
 Prussia,Oppeln,Creutzburg,POL:Greater Poland,0.0,0.118,0.059
 Prussia,Oppeln,Creutzburg,POL:Opole,1.0,0.882,0.941
-Prussia,Oppeln,Rosenberg,POL:Opole,1.0,0.497,0.748
-Prussia,Oppeln,Rosenberg,POL:Silesian,0.0,0.503,0.252
+Prussia,Oppeln,Rosenberg,POL:Opole,1.0,1.0,1.0
 Prussia,Oppeln,Oppeln,POL:Opole,1.0,1.0,1.0
 Prussia,Oppeln,Gross-Strelitz,POL:Opole,1.0,0.776,0.888
 Prussia,Oppeln,Gross-Strelitz,POL:Silesian,0.0,0.224,0.112
-Prussia,Oppeln,Lublinitz,POL:Opole,0.0,0.032,0.016
-Prussia,Oppeln,Lublinitz,POL:Silesian,1.0,0.968,0.984
+Prussia,Oppeln,Lublinitz,POL:Opole,0.0,0.049,0.024
+Prussia,Oppeln,Lublinitz,POL:Silesian,1.0,0.951,0.976
 Prussia,Oppeln,Tost,POL:Silesian,1.0,1.0,1.0
 Prussia,Oppeln,Beuthen,POL:Silesian,1.0,1.0,1.0
 Prussia,Oppeln,Pless,POL:Silesian,1.0,1.0,1.0
 Prussia,Oppeln,Riebnick,POL:Silesian,1.0,1.0,1.0
-Prussia,Oppeln,Ratibor,CZE:Moravskoslezský,0.0,0.36,0.18
-Prussia,Oppeln,Ratibor,POL:Opole,0.0,0.106,0.053
-Prussia,Oppeln,Ratibor,POL:Silesian,1.0,0.534,0.767
+Prussia,Oppeln,Ratibor,CZE:Moravskoslezský,0.0,0.33,0.33
+Prussia,Oppeln,Ratibor,POL:Opole,0.0,0.098,0.098
+Prussia,Oppeln,Ratibor,POL:Silesian,1.0,0.572,0.572
 Prussia,Oppeln,Cosel,POL:Opole,1.0,0.98,0.99
 Prussia,Oppeln,Cosel,POL:Silesian,0.0,0.02,0.01
 Prussia,Oppeln,Leobschütz,POL:Opole,1.0,1.0,1.0
@@ -2269,9 +2269,8 @@ Prussia,Liegnitz,Sagan,POL:Lower Silesian,0.0,0.027,0.013
 Prussia,Liegnitz,Sagan,POL:Lubusz,1.0,0.973,0.987
 Prussia,Liegnitz,Sprottau,POL:Lower Silesian,0.0,0.559,0.279
 Prussia,Liegnitz,Sprottau,POL:Lubusz,1.0,0.441,0.721
-Prussia,Liegnitz,Glogau,POL:Greater Poland,0.0,0.037,0.019
-Prussia,Liegnitz,Glogau,POL:Lower Silesian,1.0,0.745,0.872
-Prussia,Liegnitz,Glogau,POL:Lubusz,0.0,0.218,0.109
+Prussia,Liegnitz,Glogau,POL:Lower Silesian,1.0,0.891,0.946
+Prussia,Liegnitz,Glogau,POL:Lubusz,0.0,0.109,0.054
 Prussia,Liegnitz,Lüben,POL:Lower Silesian,1.0,1.0,1.0
 Prussia,Liegnitz,Bunzlau,POL:Lower Silesian,1.0,1.0,1.0
 Prussia,Liegnitz,Hainau-Goldberg,POL:Lower Silesian,1.0,1.0,1.0

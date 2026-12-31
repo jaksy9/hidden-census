@@ -544,7 +544,7 @@ Moravia,Neutitschein,"Ostrau, Mährisch-",Ostrava,3068799,18.282,49.8347,CZE:Mor
 Moravia,Neutitschein,Rožnau,Rožnov pod Radhoštěm,3066651,18.143,49.4585,CZE:Zlínský
 Moravia,Neutitschein,Weisskirchen,Hranice,3074893,17.7347,49.548,CZE:Olomoucký
 Moravia,Neutitschein,Wsetin,Vsetín,3062339,17.9962,49.3387,CZE:Zlínský
-Moravia,Olmütz,Altstadt,Staré Město,3065333,16.6749,49.794,CZE:Pardubický
+Moravia,Olmütz,Altstadt,Staré Město,3065330,16.9473,50.1617,CZE:Olomoucký
 Moravia,Olmütz,Hof,Dvorce,3076284,17.5476,49.8333,CZE:Moravskoslezský
 Moravia,Olmütz,Hohenstadt,Zábřeh,3062111,16.8722,49.8826,CZE:Olomoucký
 Moravia,Olmütz,Kojetein,Kojetín,3073407,17.3021,49.3518,CZE:Olomoucký
@@ -880,7 +880,7 @@ Transylvania,Bistritz,Lechnitz,Lechinţa,674933,24.35,47.0167,ROU:Bistrita-Nasau
 Transylvania,Bistritz,Naszód,Năsăud,672497,24.4,47.2833,ROU:Bistrita-Nasaud
 Transylvania,Bistritz,"Regen, Sächsisch-",Reghin,668997,24.7022,46.7742,ROU:Mures
 Transylvania,Bistritz,"Rodna, Alt-",Rodna,668772,24.8167,47.4167,ROU:Bistrita-Nasaud
-Transylvania,Bistritz,"Schogen, Gross-",Şieu-Măgheruş,667238,24.3833,47.0833,ROU:Bistrita-Nasaud
+Transylvania,Bistritz,"Schogen, Gross-",Şieu,667242,24.6,47.0167,ROU:Bistrita-Nasaud
 Transylvania,Bistritz,Teckendorf,Teaca,665371,24.5167,46.9167,ROU:Bistrita-Nasaud
 Transylvania,Broos,Broos,Orăştie,671757,23.2,45.8333,ROU:Hunedoara
 Transylvania,Broos,Déva,Deva,679452,22.9,45.8833,ROU:Hunedoara
@@ -989,7 +989,7 @@ Styria,Gratz,Kirchbach,Kirchbach in Steiermark,2774423,15.6619,46.9317,AUT:Steie
 Styria,Gratz,"Landsberg, Deutsch-",Deutschlandsberg,2781023,15.215,46.816,AUT:Steiermark
 Styria,Gratz,Leibnitz,Leibnitz,2772753,15.5384,46.7816,AUT:Steiermark
 Styria,Gratz,Mureck,Mureck,2771010,15.7747,46.7081,AUT:Steiermark
-Styria,Gratz,Pöllau,Pöllau bei Gleisdorf,2768579,15.8,47.0667,AUT:Steiermark
+Styria,Gratz,Pöllau,Pöllau,2768582,15.8333,47.3,AUT:Steiermark
 Styria,Gratz,Radkersburg,Bad Radkersburg,2768119,15.9881,46.6881,AUT:Steiermark
 Styria,Gratz,Stainz,Stainz,2764706,15.2672,46.8944,AUT:Steiermark
 Styria,Gratz,Voitsberg,Voitsberg,2762327,15.1531,47.0444,AUT:Steiermark
@@ -1633,7 +1633,7 @@ Prussia,Posen,Birnbaum,Międzychód,3091983,15.897,52.5988,POL:Greater Poland
 Prussia,Posen,Meseritz,Międzyrzecz,3091969,15.578,52.4446,POL:Lubusz
 Prussia,Posen,Schildberg,Ostrzeszów,3089670,17.9336,51.4264,POL:Greater Poland
 Prussia,Posen,Bomst,Wolsztyn,3081419,16.1171,52.1155,POL:Greater Poland
-Prussia,Posen,Fraustadt,Leszno,3093524,16.5749,51.8403,POL:Greater Poland
+Prussia,Posen,Fraustadt,Wschowa,3081300,16.3166,51.807,POL:Lubusz
 Prussia,Posen,Kröben,Gostyń,3098625,17.0123,51.8825,POL:Greater Poland
 Prussia,Posen,Krotoschin,Krotoszyn,3094625,17.4374,51.6987,POL:Greater Poland
 Prussia,Posen,Adelnau,Odolanów,3090315,17.6743,51.5742,POL:Greater Poland

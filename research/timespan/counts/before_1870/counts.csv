@@ -12,9 +12,9 @@ Czech lands and Slovakia,Austria 1857,1857,CZE:Jihočeský,620021,people,count,a
 Czech lands and Slovakia,Austria 1857,1857,CZE:Karlovarský,288161,people,count,austria1857
 Czech lands and Slovakia,Austria 1857,1857,CZE:Královéhradecký,550091,people,count,austria1857
 Czech lands and Slovakia,Austria 1857,1857,CZE:Liberecký,438621,people,count,austria1857
-Czech lands and Slovakia,Austria 1857,1857,CZE:Moravskoslezský,429693,people,count,austria1857
-Czech lands and Slovakia,Austria 1857,1857,CZE:Olomoucký,492507,people,count,austria1857
-Czech lands and Slovakia,Austria 1857,1857,CZE:Pardubický,463640,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Moravskoslezský,437096,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Olomoucký,504220,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Pardubický,451843,people,count,austria1857
 Czech lands and Slovakia,Austria 1857,1857,CZE:Plzeňský,519957,people,count,austria1857
 Czech lands and Slovakia,Austria 1857,1857,CZE:Středočeský,1126729,people,count,austria1857
 Czech lands and Slovakia,Austria 1857,1857,CZE:Vysočina,495437,people,count,austria1857
@@ -63,13 +63,13 @@ Italy,Austria 1857,1857,ITA:Varese,246587,people,count,austria1857
 Italy,Austria 1857,1857,ITA:Venezia,298950,people,count,austria1857
 Italy,Austria 1857,1857,ITA:Verona,314933,people,count,austria1857
 Italy,Austria 1857,1857,ITA:Vicenza,318137,people,count,austria1857
-Poland,Austria 1857,1857,POL:Lesser Poland,899941,people,count,austria1857
-Poland,Austria 1857,1857,POL:Silesian,230254,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Poland,Austria 1857,1857,POL:Lesser Poland,906076,people,count,austria1857
+Poland,Austria 1857,1857,POL:Silesian,216799,"people, estimate where a border of today cuts old districts",estimate,austria1857
 Poland,Austria 1857,1857,POL:Subcarpathian,961077,people,count,austria1857
 Romania,Austria 1857,1857,ROU:Alba,219796,"people, estimate where a border of today cuts old districts",estimate,austria1857
 Romania,Austria 1857,1857,ROU:Arad,385406,people,count,austria1857
 Romania,Austria 1857,1857,ROU:Bihor,345367,people,count,austria1857
-Romania,Austria 1857,1857,ROU:Bistrita-Nasaud,161004,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Bistrita-Nasaud,160215,people,count,austria1857
 Romania,Austria 1857,1857,ROU:Brasov,191989,people,count,austria1857
 Romania,Austria 1857,1857,ROU:Caras-Severin,219520,"people, estimate where a border of today cuts old districts",estimate,austria1857
 Romania,Austria 1857,1857,ROU:Cluj,277868,people,count,austria1857
@@ -78,7 +78,7 @@ Romania,Austria 1857,1857,ROU:Harghita,160655,people,count,austria1857
 Romania,Austria 1857,1857,ROU:Hunedoara,220487,people,count,austria1857
 Romania,Austria 1857,1857,ROU:Maramures,207949,"people, estimate where a border of today cuts old districts",estimate,austria1857
 Romania,Austria 1857,1857,ROU:Mehedinti,13620,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Romania,Austria 1857,1857,ROU:Mures,283455,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Mures,284244,people,count,austria1857
 Romania,Austria 1857,1857,ROU:Salaj,151304,"people, estimate where a border of today cuts old districts",estimate,austria1857
 Romania,Austria 1857,1857,ROU:Satu Mare,196055,people,count,austria1857
 Romania,Austria 1857,1857,ROU:Sibiu,243823,people,count,austria1857
@@ -102,8 +102,8 @@ Czech lands and Slovakia,Austria 1857,1857,SVK:Trnavský,235174,people,count,aus
 Czech lands and Slovakia,Austria 1857,1857,SVK:Žilinský,311138,people,count,austria1857
 "Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:Chernivtsi,281828,people,count,austria1857
 "Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:Ivano-Frankivs'k,703023,people,count,austria1857
-"Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:L'viv,1172372,people,count,austria1857
-"Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:Ternopil',741639,people,count,austria1857
+"Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:L'viv,1174099,people,count,austria1857
+"Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:Ternopil',739912,people,count,austria1857
 "Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:Transcarpathia,303304,people,count,austria1857
 Balkans,Croatia 1857,1857,HRV:Bjelovarsko-bilogorska,84893,"people, moved to the counties of today by the statistics office",count,dzs2005
 Balkans,Croatia 1857,1857,HRV:Brodsko-Posavska,122013,"people, moved to the counties of today by the statistics office",count,dzs2005
@@ -128,14 +128,15 @@ Poland,Poland 1851,1851,Warsaw and Radom,2648249,people,count,gotha1855
 Poland,Poland 1851,1851,Lublin,1028383,people,count,gotha1855
 Poland,Poland 1851,1851,Plock and Augustów,984773,"people, estimate where a border of today cuts old districts",estimate,gotha1855
 "Russia, Ukraine, Belarus, Baltic",Poland 1851,1851,"Augustów, the part in Lithuania",190234,"people, estimate where a border of today cuts old districts",estimate,gotha1855
+Czech lands and Slovakia,Prussia 1849,1849,CZE:Moravskoslezský,29048,"people, estimate where a border of today cuts old districts",estimate,prussia1851
 "Russia, Ukraine, Belarus, Baltic",Prussia 1849,1849,LTU:Klaipedos,88552,"people, estimate where a border of today cuts old districts",estimate,prussia1851
-Poland,Prussia 1849,1849,POL:Greater Poland,1189749,people,count,prussia1851
+Poland,Prussia 1849,1849,POL:Greater Poland,1152135,people,count,prussia1851
 Poland,Prussia 1849,1849,POL:Kuyavian-Pomeranian,469659,people,count,prussia1851
-Poland,Prussia 1849,1849,POL:Lower Silesian,1676628,people,count,prussia1851
-Poland,Prussia 1849,1849,POL:Lubusz,595902,people,count,prussia1851
-Poland,Prussia 1849,1849,POL:Opole,634191,people,count,prussia1851
+Poland,Prussia 1849,1849,POL:Lower Silesian,1681702,people,count,prussia1851
+Poland,Prussia 1849,1849,POL:Lubusz,628442,people,count,prussia1851
+Poland,Prussia 1849,1849,POL:Opole,649261,people,count,prussia1851
 Poland,Prussia 1849,1849,POL:Pomeranian,700204,people,count,prussia1851
-Poland,Prussia 1849,1849,POL:Silesian,390762,people,count,prussia1851
+Poland,Prussia 1849,1849,POL:Silesian,362488,people,count,prussia1851
 Poland,Prussia 1849,1849,POL:Warmian-Masurian,807867,people,count,prussia1851
 Poland,Prussia 1849,1849,POL:West Pomeranian,930311,people,count,prussia1851
 "Russia, Ukraine, Belarus, Baltic",Prussia 1849,1849,RUS:Kaliningrad,681772,"people, estimate where a border of today cuts old districts",estimate,prussia1851
@@ -201,10 +202,10 @@ Belgium and Luxembourg,Belgium 1849,1849,BEL:Flemish Brabant and BEL:Walloon Bra
 Belgium and Luxembourg,Belgium 1849,1849,BEL:West Flanders,626847,people,count,gotha1855
 Belgium and Luxembourg,Belgium 1849,1849,BEL:East Flanders,781143,people,count,gotha1855
 Belgium and Luxembourg,Belgium 1849,1849,BEL:Hainaut,723539,people,count,gotha1855
-Belgium and Luxembourg,Belgium 1849,1849,BEL:Liege,460663,people,count,gotha1855
 Belgium and Luxembourg,Belgium 1849,1849,BEL:Limburg,185621,people,count,gotha1855
 Belgium and Luxembourg,Belgium 1849,1849,BEL:Luxembourg,187978,people,count,gotha1855
 Belgium and Luxembourg,Belgium 1849,1849,BEL:Namur,268143,people,count,gotha1855
+Belgium and Luxembourg,Belgium 1849,1849,BEL:Liege,460663,people,count,gotha1855
 Belgium and Luxembourg,Luxembourg 1851,1851,LUX:Diekirch and LUX:Grevenmacher and LUX:Luxembourg,194619,people,count,gotha1855
 Balkans,Greece 1852,1852,GRC:Stereá Elláda,234180,people,count,gotha1855
 Balkans,Greece 1852,1852,GRC:Dytiki Ellada,216590,people,count,gotha1855

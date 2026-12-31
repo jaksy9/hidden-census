@@ -288,11 +288,11 @@ def test_portugal_is_divided_well_enough():
 
 
 # part 4: Europe before 1870
-CHECKED_4 = {"printed/austria_1857.csv": "d013cfc63bfcf9d9", "printed/croatia_1857.csv": "af469974c10e9fa5", "printed/france_1851.csv": "0b91f52f632b83b0",
-             "printed/gotha_1855.csv": "7cd3fda3a431e6f0", "printed/italy_1861.csv": "db1ff3e023165f65", "printed/kolb_prussia_1849.csv": "6bf9ce2fdb4feedc",
-             "printed/papal_state_1853.csv": "a85a814c634515af", "printed/prussia_1849.csv": "66b61158c8c5ab96", "printed/slovenia.csv": "666b001a1c369eea",
-             "printed/spain_1857.csv": "7d7415124fc1e52a", "seats.csv": "9864e6a34166a4cb", "divided.csv": "106746cfaea002b2",
-             "covered.csv": "700e1d033f72ebe5"}
+CHECKED_4 = {"printed/austria_1857.csv": "d221ae9ac1f7faa7", "printed/croatia_1857.csv": "af469974c10e9fa5", "printed/france_1851.csv": "e269e2bbb9cf65aa",
+             "printed/gotha_1855.csv": "f9631ce758cd755e", "printed/italy_1861.csv": "db1ff3e023165f65", "printed/kolb_prussia_1849.csv": "a3b1ea4b809ffa25",
+             "printed/papal_state_1853.csv": "a85a814c634515af", "printed/prussia_1849.csv": "91ce2f31b820bdc5", "printed/slovenia.csv": "666b001a1c369eea",
+             "printed/spain_1857.csv": "6be163089273c6d6", "seats.csv": "7950ceca9a26507b", "divided.csv": "f2c2ef427033d282",
+             "covered.csv": "3bbaa71a080cf5c1"}
 
 
 def test_part_4_is_the_checked_one_and_up_to_date():
@@ -308,10 +308,12 @@ def test_part_4_fits_the_map():
         assert r["region_id"] in regions and 0 < float(r["part"]) <= 1, r
         held[r["region_id"]] += float(r["part"])
         places[r["count"], r["unit"]].add(r["region_id"])
-    assert {(r["count"], r["unit"]) for r in counts} == set(places) and len(counts) == len(places) == 412 and len(held) == 450
+    assert {(r["count"], r["unit"]) for r in counts} == set(places) and len(counts) == len(places) == 413 and len(held) == 450
     assert max(held.values()) < 1.02, max(held, key=held.get)
     assert all(r["kind"] == ("estimate" if "estimate" in r["counted"] else "count") and 1845 <= int(r["year"]) <= 1861 for r in counts)
-    # every region of these countries has a number, only the islands and the south of Greece are missing elsewhere
+    # Polish Silesia lay in three states, and together they hold all of it
+    assert abs(held["POL:Silesian"] - 1) < .01
+    # every region of these countries has a number
     for land in ("AUT", "BEL", "CHE", "CZE", "DEU", "DNK", "FRA", "HRV", "HUN", "ITA", "LUX", "NOR", "POL", "SVK", "SVN"):
         assert {r for r in regions if r.startswith(land + ":")} <= set(held), land
 

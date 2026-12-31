@@ -7,7 +7,9 @@ every district, with its number in GeoNames (CC BY 4.0) and its region of today.
             The part of a district in a region is the part of its people there, by the people per cell of HYDE 3.5 in 1800.
 We take the middle of the two. README.md says how far each way is off where a statistics office has the right answer. Only by_town:
 Italy, Tyrol, Carniola and the Littoral, where the borders of today follow the old districts and the cells near the sea are rough
-(but not the land around Gorizia, which is Slovenian today), towns that were counted alone, and Kreise wholly in Germany.
+(but not the land around Gorizia, which is Slovenian today), towns that were counted alone, and Kreise wholly in Germany. Only by_cells:
+Ratibor, because its land of Hlučín, Czech today, is drawn on the map by hand. Where a region of today lay in two old states, the
+districts of today (powiat, raion) say on which side each cell was (SIDES).
 
   python research/timespan/counts/before_1870/divide.py FOLDER     FOLDER holds the files of the private data set
 
@@ -54,6 +56,10 @@ AUSTRIAN_SERBIA = "Severno-Banatski Srednje-Banatski Južno-Banatski Severno-Ba�
 POLAND = {"Warsaw and Radom": "Варшавская Калишская Петроковская Радомская Келецкая", "Lublin": "Люблинская Седлецкая",
           "Plock and Augustów": "Плоцкая Ломжинская Сувалкская"}
 RUSSIAN = "POL:Łódź", "POL:Masovian", "POL:Lublin", "POL:Podl", "POL:Święt"         # Congress Poland, apart from strips that the borders of the time leave open
+# regions of today that lay in several old states, by their districts of today (codes of GeoNames, admin1 and admin2). All others there: Prussia, or Austria in Ternopil
+SIDES = {"POL:Silesian": ("PL", "83", {"Austria": "2402 2403 2417 2461 2468",                       # Bielsko, Cieszyn, Żywiec, Jaworzno
+                                       "Russia": "2401 2404 2406 2409 2416 2464 2465 2475"}),     # Będzin, Częstochowa, Kłobuck, Myszków, Zawiercie, Dąbrowa, Sosnowiec
+         "UKR:Ternopil'": ("UA", "22", {"Russia": "6102"})}                                          # Kremenets
 CUT = "Usedom-Wollin", "Randow", "Guben", "Sorau", "Görlitz", "Rothenburg"          # Kreise on both sides of the Oder and the Neisse
 # German towns behind them, whose Kreise are not in seats.csv: Prenzlau, Angermünde, Bad Freienwalde, Beeskow, Löbau, Zittau
 BEHIND = (13.864, 53.317), (13.999, 53.015), (14.030, 52.787), (14.246, 52.173), (14.667, 51.095), (14.807, 50.896)
@@ -97,6 +103,20 @@ def russian(folder, lon, lat):
     return hit
 
 
+def sides(folder, lon, lat, region):
+    """In which old state each cell of the regions in SIDES lay: that of the district of today of the nearest place in GeoNames."""
+    out = np.full(len(lon), "", "U40")
+    for name, (country, admin1, states) in SIDES.items():
+        with zipfile.ZipFile(folder / f"datasets/GeoNames/{country} 2026-12-31.zip") as z, z.open(country + ".txt") as f:
+            rows = [r for r in (line.decode("utf-8").split("\t") for line in f) if r[6] == "P" and r[10] == admin1 and r[11]]
+        x, y = np.array([float(r[5]) for r in rows]), np.array([float(r[4]) for r in rows])
+        of = {code: state for state, codes in states.items() for code in codes.split()}
+        for i in np.nonzero(region == name)[0]:
+            near = np.hypot((x - lon[i]) * np.cos(np.radians(lat[i])), y - lat[i]).argmin()
+            out[i] = of.get(rows[near][11], "Prussia" if country == "PL" else "Austria")
+    return out
+
+
 def main(folder):
     lon, lat, region, people = cells(folder)
     starts = {}
@@ -111,7 +131,10 @@ def main(folder):
             out |= starts[p]
         return out
 
-    empire = russian(folder, lon, lat)
+    empire, side = russian(folder, lon, lat), sides(folder, lon, lat, region)
+    empire[(side != "") & (side != "Russia") | at(["UKR:L'viv"])] = ""                          # the drawing of the empire reaches too far west there
+    empire[(side == "Russia") & at(["POL:Silesian"])] = "Петроковская губерния"
+    empire[(side == "Russia") & at(["UKR:Ternopil'"])] = "Волынская губерния"
     outside = (empire != "") | at(RUSSIAN)
     outside |= at(["ROU"]) & ~at("ROU:" + r for r in AUSTRIAN_ROMANIA.split())
     outside |= at(["ROU:Mehedinti"]) & ~((lon < 22.55) & (lat > 44.6))                          # only Orșova was Austrian
@@ -138,6 +161,7 @@ def main(folder):
                     allowed &= at(["DEU"])
             elif land in ("Moravia", "Silesia"):
                 allowed &= ~hlucin
+        allowed &= (side == "") | (side == ("Prussia" if land == "Prussia" else "Austria"))
         d = np.hypot((lon - x) * 111.2 * np.cos(np.radians(lat)), (lat - y) * 111.2)
         k = allowed & ~outside & (d < best)
         best[k], owner[k] = d[k], i
@@ -162,7 +186,7 @@ def main(folder):
         town = land in BY_TOWN and unit != "Görz, Umgebung" or kreis == "Towns" or "Stadt" in unit or land == "Prussia" and homes[0][:3] == "DEU" and unit not in CUT
         for r in sorted({*found, *homes}):
             a, b = homes.count(r) / len(homes), found.get(r, 0) / total
-            table.append([land, kreis, unit, r, round(a, 3), round(b, 3), round(a if town else (a + b) / 2, 3)])
+            table.append([land, kreis, unit, r, round(a, 3), round(b, 3), round(a if town else b if unit == "Ratibor" else (a + b) / 2, 3)])
     write("divided.csv", table)
 
     whole, state = defaultdict(float), defaultdict(float)
