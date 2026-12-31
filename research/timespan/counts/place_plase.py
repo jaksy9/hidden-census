@@ -4,7 +4,7 @@ The census volume lists the villages of each plasă, the largest first (printed/
 20 of each). Each name is looked for in GeoNames (CC BY 4.0), and of several places with one name we take the one next
 to the other villages of its plasă. The part of a plasă in a region is the part of its found villages there.
 
-  python research/timespan/counts/place_plase.py FOLDER     FOLDER holds MD.txt and UA.txt of download.geonames.org
+  python research/timespan/counts/place_plase.py FOLDER     FOLDER holds the files of the private data set
 
 Writes plase_1930.csv: county, unit, region_id, part, found (villages found), of (villages looked for).
 """
@@ -14,6 +14,7 @@ import gzip
 import re
 import sys
 import unicodedata
+import zipfile
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -44,7 +45,9 @@ def main(folder):
     spots, where = np.array([((c + .5) / 12 - 180, 90 - (r + .5) / 12) for r, c in region]), list(region.values())
     places, by_name = [], defaultdict(set)
     for f in ("MD", "UA"):
-        for line in open(Path(folder) / f / f"{f}.txt", encoding="utf-8"):
+        with zipfile.ZipFile(Path(folder) / f"datasets/GeoNames/{f} 2026-12-31.zip") as z:
+            lines = z.read(f"{f}.txt").decode("utf-8").splitlines()
+        for line in lines:
             x = line.split("\t")
             lat, lon = float(x[4]), float(x[5])
             if x[6] == "P" and 45 < lat < 48.7 and 26.4 < lon < 30.8 and x[10] not in ("24", "09"):
