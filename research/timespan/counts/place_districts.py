@@ -43,7 +43,7 @@ THEIR_NAME = {"Область Войска Донского": "Донского 
 # from the line between these governorates, only Palanga with its coast and the land around Aknīste changed sides, together
 # under 500 km2 (Latvia–Lithuania relations). Vilna lay south of it. Bessarabia ended at the Dniester (Bessarabia), Russia proper at the Bug (Bug
 # (river)). The district of Werro is Võru, most of Põlva and parts of Valga today (Kreis Werro).
-NEVER = {"Ковенская губерния": ("LVA",), "Курляндская губерния": ("LTU",), "Бессарабская губерния": ("UKR:Khmel'nyts'kyy", "UKR:Vinnytsya"),
+NEVER = {"Ковенская губерния": ("LVA",), "Курляндская губерния": ("LTU",), "Бессарабская губерния": ("UKR:Khmel'nyts'kyy", "UKR:Vinnytsya", "UKR:Ternopil'"),
          "Гродненская губерния": ("POL:Lublin",), "Виленская губерния": ("LVA",),
          "Верросский": ("LVA", "RUS")}
 BEHIND_THE_BUG = ("UKR:Volyn", "BLR:Brest")                             # so nothing of Congress Poland lies in them
@@ -244,6 +244,8 @@ def main(folder):
         if i < len(units) and units[i][0] in ("Бессарабская губерния", "Подольская губерния", "Херсонская губерния"):
             for piece in banks[units[i][0] == "Бессарабская губерния"]:
                 far[piece.contains_points(np.c_[lon, lat]), i] = 1e6
+            if units[i][0] == "Бессарабская губерния":           # north of Moldova's southern tip the Odessa oblast lies on the left bank
+                far[(who == "UKR:Odessa") & (lat > 46.6), i] = 1e6
         for region in NEVER.get(units[i][0], ()) + NEVER.get(units[i][1], ()) if i < len(units) else ():
             far[np.char.startswith(who, region), i] = 1e6
     partly = np.char.startswith(who[:, None], np.array(PARTLY)).any(1)
@@ -272,7 +274,7 @@ def main(folder):
             w[:n] = np.clip(w[:n] - .3 * .995 ** i * miss / (2 * np.sqrt(np.pi * goal[:n])), -45, 45)
     off = miss / goal[:n]
     print(f"{n} districts, area as printed within 5 %: {(abs(off) < .05).sum()}, border moved by {np.median(abs(w[:n])):.1f} km (median)")
-    print("area off by more than 10 %:", [(names[i], f"{off[i]:+.0%}") for i in np.nonzero(abs(off) > .1)[0]])
+    print((abs(off) > .1).sum(), "with an area off by more than 10 %:", [(names[i], f"{off[i]:+.0%}") for i in np.nonzero(abs(off) > .1)[0]])
     with open(HERE / "districts_1897.csv", "w", encoding="utf-8", newline="") as f:
         out = csv.writer(f, lineterminator="\n")
         out.writerow("governorate unit region_id part part_land of_region".split())
