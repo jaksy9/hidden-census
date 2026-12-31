@@ -79,7 +79,7 @@ def divided(state, people, count, year, source, leave_out=()):
     parts, east = covered(state), russian()
     for region, n in sorted(total.items()):
         if n and not region.startswith(tuple(leave_out)):
-            rough = abs(towns[region] - near[region]) > .1 * n
+            rough = abs(towns[region] - near[region]) > .1 * n and (region[:3] != "ITA" or region == "ITA:Gorizia")   # Italy: by town alone
             part = parts.get(region, 1)
             if region[:3] in ("UKR", "LTU"):                    # the borders of part 1 are the better ones here
                 part = round(1 - east[region], 3)
@@ -100,9 +100,9 @@ def austria():
         if found != n + 2 * (k == "Chrudim"):                   # the book's own mistake
             raise SystemExit(f"Austria 1857: {k} gives {found}, printed {n}")
     adds_up("Austria 1857", kreis.values(), 37129867)
-    done, total = divided("Austria", people, "Austria 1857", 1857, "austria1857", ("HRV", "SVN", "ITA:Pavia"))
+    done, total = divided("Austria", people, "Austria 1857", 1857, "austria1857", ("HRV", "SVN", "MNE", "ITA:Pavia"))
     left = {land for land, *_ in set(people) - done}
-    if left != {"Croatia-Slavonia", "Dalmatia", "Croatian-Slavonian Military Frontier"}:
+    if left != {"Croatian-Slavonian Military Frontier"}:
         raise SystemExit(f"Austria 1857: no region for {left}")
 
 
@@ -127,10 +127,8 @@ def croatia():
 
 
 def slovenia():
-    """Every census in the borders of today, by the statistics office. The years nearest to 1850, 1900, 1950, 2000 and 2020."""
-    rows = {int(r["year"]): int(r["people"]) for r in read("slovenia.csv")}
-    for year in (1857, 1900, 1948, 2002, 2021):
-        add(f"Slovenia {year}", year, rows[year], ["SVN:all"], "people", "surs2021")
+    """The same census in the borders of today, by the statistics office. Its later censuses agree with HANZE 2 within 2 %."""
+    add("Slovenia 1857", 1857, {int(r["year"]): int(r["people"]) for r in read("slovenia.csv")}[1857], ["SVN:all"], "people", "surs2021")
 
 
 def poland():

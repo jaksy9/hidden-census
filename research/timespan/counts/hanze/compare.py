@@ -2,12 +2,13 @@
 
   python research/timespan/counts/hanze/compare.py                                              only the regions around 1900
   python research/timespan/counts/hanze/compare.py WPP2024_TotalPopulationBySex.csv.gz --write  the countries too, and saves compared.csv and odd_1800.csv
+  python research/timespan/counts/hanze/compare.py --odd                                        saves only odd_1800.csv
 
 Regions: printed_1900.csv, copied from the Encyclopaedia Britannica of 1911 (free of rights by age), and Sweden and Portugal from ../censuses/. France 1901 is the
 middle of 1896 and 1906. For Scotland, Wales, Sweden and Portugal in 1900 we did not take HANZE's numbers; the comparison shows why, and for Portugal how well
 portugal.py divides them. Countries: World Population Prospects 2024, United Nations, CC BY 3.0 IGO, https://population.un.org/wpp/.
 odd_1800.csv: every region whose people in the first count after 1850 are at least 2.5 times those of our map in 1800, or at most three quarters of them.
-That count is of 1870 (HANZE, Sweden), 1851 (Great Britain, Ireland) or 1864 (Portugal). "(9 %)" behind a region: only this part of its people was counted. "not taken": HANZE's estimates for parts of the old counties of Scotland and Wales.
+That count is of 1845 to 1861 (../before_1870/, Great Britain, Ireland), 1864 (Portugal), or 1870 (HANZE, Sweden) where we have none before. "(9 %)" behind a region: only this part of its people was counted. "not taken": HANZE's estimates for parts of the old counties of Scotland and Wales.
 """
 import csv
 import gzip
@@ -29,10 +30,15 @@ def read(name):
 def odd(parts_of):
     with open(HERE.parents[3] / "open_map" / "estimates.csv", encoding="utf-8") as f:
         old = {r["region_id"]: float(r["people"]) for r in csv.DictReader(f) if r["year"] == "1800"}
-    rows, found = [], [(1870, parts_of[r["count"], r["unit"]], int(r["number"])) for r in read("counts.csv") if r["year"] == "1870"]
+    first = defaultdict(dict)
+    for r in read("../before_1870/places.csv"):
+        first[r["count"], r["unit"]][r["region_id"]] = float(r["part"])
+    early = {region for regions in first.values() for region in regions}
+    rows, found = [], [(int(r["year"]), first[r["count"], r["unit"]], int(r["number"])) for r in read("../before_1870/counts.csv")]
+    found += [(1870, parts_of[r["count"], r["unit"]], int(r["number"])) for r in read("counts.csv")
+              if r["year"] == "1870" and not early.issuperset(parts_of[r["count"], r["unit"]])]
     found += [("1870, not taken", {x: 1 for x in r["region_id"].split("; ")}, int(r["number"])) for r in read("replaced.csv")
               if r["year"] == "1870" and r["region_id"][:3] in ("SCO", "WAL")]
-    first = defaultdict(dict)
     for r in read("../censuses/places.csv"):
         if r["count"] in FIRST:
             first[r["count"], r["unit"]][r["region_id"]] = float(r["part"])
@@ -120,8 +126,9 @@ def main(args):
         if "--write" in args:
             with open(HERE / "compared.csv", "w", encoding="utf-8", newline="") as f:
                 csv.writer(f, lineterminator="\n").writerows(out)
-            with open(HERE / "odd_1800.csv", "w", encoding="utf-8", newline="") as f:
-                csv.writer(f, lineterminator="\n").writerows(odd(parts_of))
+    if "--write" in args or "--odd" in args:
+        with open(HERE / "odd_1800.csv", "w", encoding="utf-8", newline="") as f:
+            csv.writer(f, lineterminator="\n").writerows(odd(parts_of))
 
 
 if __name__ == "__main__":

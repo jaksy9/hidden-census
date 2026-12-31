@@ -1476,6 +1476,93 @@ Serbian-Banat Military Frontier,Towns,Pancsova,Pančevo,787237,20.6417,44.8718,S
 Serbian-Banat Military Frontier,Towns,Peterwardein,Petrovaradin,3193406,19.8794,45.2467,SRB:Južno-Bački
 Serbian-Banat Military Frontier,Towns,Semlin,Zemun,783920,20.4012,44.8458,SRB:Grad Beograd
 Serbian-Banat Military Frontier,Towns,Weisskirchen,Bela Crkva,792794,21.4172,44.8975,SRB:Južno-Banatski
+Dalmatia,"Zara, Stadt","Zara, Stadt",Zadar,3186952,15.2251,44.1158,HRV:Zadarska
+Dalmatia,Cattaro,Budua,Budva,3203106,18.8392,42.2872,MNE:Cetinje
+Dalmatia,Cattaro,Castelnuovo,Herceg Novi,3199394,18.5375,42.4531,MNE:Cetinje
+Dalmatia,Cattaro,Cattaro,Kotor,3197538,18.7682,42.4207,MNE:Cetinje
+Dalmatia,Cattaro,Risano,Risan,3191631,18.6956,42.515,MNE:Cetinje
+Dalmatia,Ragusa,Curzola,Korčula,3197710,17.1352,42.9604,HRV:Dubrovacko-Neretvanska
+Dalmatia,Ragusa,Orebic,Orebić,3194029,17.1862,42.9767,HRV:Dubrovacko-Neretvanska
+Dalmatia,Ragusa,Ragusa,Dubrovnik,3201047,18.1091,42.6412,HRV:Dubrovacko-Neretvanska
+Dalmatia,Ragusa,Ragusa vecchia,Cavtat,3202825,18.2181,42.5811,HRV:Dubrovacko-Neretvanska
+Dalmatia,Ragusa,Stagno,Ston,3189810,17.6964,42.8386,HRV:Dubrovacko-Neretvanska
+Dalmatia,Spalato,Almissa,Omiš,3194114,16.6886,43.4447,HRV:Splitsko-Dalmatinska
+Dalmatia,Spalato,Brazza (San Pietro),Supetar,3189492,16.5508,43.3842,HRV:Splitsko-Dalmatinska
+Dalmatia,Spalato,Imoschi,Imotski,3199111,17.2167,43.4467,HRV:Splitsko-Dalmatinska
+Dalmatia,Spalato,Lessina,Hvar,3199180,16.4428,43.1725,HRV:Splitsko-Dalmatinska
+Dalmatia,Spalato,Lissa,Vis,3187685,16.1831,43.0619,HRV:Splitsko-Dalmatinska
+Dalmatia,Spalato,Macarsca,Makarska,3195890,17.0178,43.2969,HRV:Splitsko-Dalmatinska
+Dalmatia,Spalato,Metkovic,Metković,3195222,17.6483,43.0542,HRV:Dubrovacko-Neretvanska
+Dalmatia,Spalato,Sinj,Sinj,3190865,16.6394,43.7036,HRV:Splitsko-Dalmatinska
+Dalmatia,Spalato,Spalato,Split,3190261,16.4392,43.5089,HRV:Splitsko-Dalmatinska
+Dalmatia,Spalato,Traù,Trogir,3188763,16.2517,43.5125,HRV:Splitsko-Dalmatinska
+Dalmatia,Spalato,Vergorac,Vrgorac,3187230,17.3711,43.2058,HRV:Splitsko-Dalmatinska
+Dalmatia,Spalato,Verlika,Vrlika,3187169,16.3983,43.9083,HRV:Splitsko-Dalmatinska
+Dalmatia,Zara,Arbe,Rab,3192178,14.7608,44.7569,HRV:Primorsko-Goranska
+Dalmatia,Zara,Benkovac,Benkovac,3204293,15.6128,44.0344,HRV:Zadarska
+Dalmatia,Zara,Dernis,Drniš,3201162,16.1556,43.8625,HRV:Šibensko-Kninska
+Dalmatia,Zara,Kistanje,Kistanje,3198135,15.965,43.9828,HRV:Šibensko-Kninska
+Dalmatia,Zara,Knin,Knin,3197986,16.1966,44.0406,HRV:Šibensko-Kninska
+Dalmatia,Zara,Obbrovazzo,Obrovac,3194245,15.6822,44.2006,HRV:Zadarska
+Dalmatia,Zara,Pago,Pag,3193726,15.0575,44.445,HRV:Zadarska
+Dalmatia,Zara,Scardona,Skradin,3190692,15.9236,43.8203,HRV:Šibensko-Kninska
+Dalmatia,Zara,Sebenico,Šibenik,3190941,15.8942,43.7343,HRV:Šibensko-Kninska
+Dalmatia,Zara,Zara,Zadar,3186952,15.2251,44.1158,HRV:Zadarska
+Croatia-Slavonia,"Agram, Stadt","Agram, Stadt",Zagreb,3186886,15.978,45.8144,HRV:Zagrebacka
+Croatia-Slavonia,Agram,"Agram, Umgebung",Zagreb,3186886,15.978,45.8144,HRV:Zagrebacka
+Croatia-Slavonia,Agram,Bosiljevo,Bosiljevo Česmansko,3203638,16.5739,45.7422,HRV:Bjelovarsko-bilogorska
+Croatia-Slavonia,Agram,Dugoselo,Dugo Selo,3201009,16.2444,45.8061,HRV:Zagrebacka
+Croatia-Slavonia,Agram,Gorica velika,Velika Gorica,3188244,16.0756,45.7125,HRV:Zagrebacka
+Croatia-Slavonia,Agram,Jaska,Jastrebarsko,3198799,15.6486,45.6683,HRV:Zagrebacka
+Croatia-Slavonia,Agram,St. Ivan,Sveti Ivan Zelina,3186604,16.2433,45.9599,HRV:Zagrebacka
+Croatia-Slavonia,Agram,"Karlstadt, Stadt",Karlovac,3345300,15.55,45.4917,HRV:Karlovacka
+Croatia-Slavonia,Agram,"Karlstadt, Umgebung",Karlovac,3345300,15.55,45.4917,HRV:Karlovacka
+Croatia-Slavonia,Agram,Modruspotok,Duga Resa,3201030,15.4987,45.4461,HRV:Karlovacka
+Croatia-Slavonia,Agram,Moslavina,Popovača,3192724,16.625,45.5697,HRV:Sisacko-Moslavacka
+Croatia-Slavonia,Agram,Pisarovina,Pisarovina,3193325,15.8592,45.5864,HRV:Zagrebacka
+Croatia-Slavonia,Agram,Samobor,Samobor,3191316,15.7181,45.8031,HRV:Zagrebacka
+Croatia-Slavonia,Agram,Sissek,Sisak,3190813,16.3775,45.4661,HRV:Sisacko-Moslavacka
+Croatia-Slavonia,Agram,Stubica,Donja Stubica,3201621,15.9667,45.9833,HRV:Krapinsko-Zagorska
+Croatia-Slavonia,Agram,Verbovec,Vrbovec,3187265,16.4217,45.8833,HRV:Zagrebacka
+Croatia-Slavonia,Essek,Djakovar,Đakovo,3202220,18.4106,45.3083,HRV:Osjecko-Baranjska
+Croatia-Slavonia,Essek,"Essek, Stadt",Osijek,3193935,18.6942,45.5507,HRV:Osjecko-Baranjska
+Croatia-Slavonia,Essek,"Essek, Umgebung",Osijek,3193935,18.6942,45.5507,HRV:Osjecko-Baranjska
+Croatia-Slavonia,Essek,Miholjac,Donji Miholjac,3201432,18.1672,45.7608,HRV:Osjecko-Baranjska
+Croatia-Slavonia,Essek,Našice,Našice,3194581,18.0878,45.4886,HRV:Osjecko-Baranjska
+Croatia-Slavonia,Essek,Valpovo,Valpovo,3188395,18.4186,45.6608,HRV:Osjecko-Baranjska
+Croatia-Slavonia,Essek,Vukovar,Vukovar,3187047,19.0023,45.3516,HRV:Vukovarsko-Srijemska
+Croatia-Slavonia,Fiume,"Buccari, Stadt",Bakar,3204612,14.5303,45.3086,HRV:Primorsko-Goranska
+Croatia-Slavonia,Fiume,"Buccari, Umgebung",Bakar,3204612,14.5303,45.3086,HRV:Primorsko-Goranska
+Croatia-Slavonia,Fiume,Cirkvenica,Crikvenica,3202507,14.6928,45.1772,HRV:Primorsko-Goranska
+Croatia-Slavonia,Fiume,Cubar,Čabar,3202932,14.6463,45.5957,HRV:Primorsko-Goranska
+Croatia-Slavonia,Fiume,Delnice,Delnice,3202104,14.7997,45.4008,HRV:Primorsko-Goranska
+Croatia-Slavonia,Fiume,"Fiume, Stadt",Rijeka,3191648,14.4424,45.3267,HRV:Primorsko-Goranska
+Croatia-Slavonia,Fiume,"Fiume, Umgebung",Rijeka,3191648,14.4424,45.3267,HRV:Primorsko-Goranska
+Croatia-Slavonia,Fiume,Verbovsko,Vrbovsko,3187257,15.0783,45.3686,HRV:Primorsko-Goranska
+Croatia-Slavonia,Požega,Daruvar,Daruvar,3202184,17.225,45.5906,HRV:Bjelovarsko-bilogorska
+Croatia-Slavonia,Požega,Kutjevo,Kutjevo,3196855,17.8825,45.4261,HRV:Brodsko-Posavska
+Croatia-Slavonia,Požega,Pakrac,Pakrac,3193706,17.1889,45.4364,HRV:Brodsko-Posavska
+Croatia-Slavonia,Požega,"Požega, Stadt",Požega,3190589,17.6853,45.3403,HRV:Brodsko-Posavska
+Croatia-Slavonia,Požega,"Požega, Umgebung",Požega,3190589,17.6853,45.3403,HRV:Brodsko-Posavska
+Croatia-Slavonia,Požega,Slatina,Slatina,3192932,17.7028,45.7033,HRV:Viroviticko-Podravska
+Croatia-Slavonia,Požega,Verovitic,Virovitica,3187694,17.3855,45.8345,HRV:Viroviticko-Podravska
+Croatia-Slavonia,Požega,Vućin,Voćin,3187503,17.5478,45.6178,HRV:Viroviticko-Podravska
+Croatia-Slavonia,Warasdin,Čakathurn,Čakovec,3202888,16.4339,46.3844,HRV:Varaždinska
+Croatia-Slavonia,Warasdin,Ivance (Klenovnik),Klenovnik,3198078,16.07,46.2703,HRV:Varaždinska
+Croatia-Slavonia,Warasdin,Klanjec,Klanjec,3198103,15.7442,46.0498,HRV:Krapinsko-Zagorska
+Croatia-Slavonia,Warasdin,"Kopreinitz, Stadt",Koprivnica,3197728,16.8297,46.1636,HRV:Koprivničko-Križevačka
+Croatia-Slavonia,Warasdin,"Kopreinitz, Umgebung",Koprivnica,3197728,16.8297,46.1636,HRV:Koprivničko-Križevačka
+Croatia-Slavonia,Warasdin,Krapina,Krapina,3197369,15.8737,46.1608,HRV:Krapinsko-Zagorska
+Croatia-Slavonia,Warasdin,"Kreuz, Stadt",Križevci,3197230,16.5425,46.0219,HRV:Koprivničko-Križevačka
+Croatia-Slavonia,Warasdin,"Kreuz, Umgebung",Križevci,3197230,16.5425,46.0219,HRV:Koprivničko-Križevačka
+Croatia-Slavonia,Warasdin,Ludbreg,Ludbreg,3196120,16.6147,46.2519,HRV:Varaždinska
+Croatia-Slavonia,Warasdin,Pregada,Pregrada,3192545,15.7508,46.1642,HRV:Krapinsko-Zagorska
+Croatia-Slavonia,Warasdin,Prelog,Prelog,3192532,16.6156,46.335,HRV:Varaždinska
+Croatia-Slavonia,Warasdin,Strigovo,Štrigova,3189728,16.2883,46.5022,HRV:Varaždinska
+Croatia-Slavonia,Warasdin,Toplice,Varaždinske Toplice,3188380,16.4192,46.2092,HRV:Varaždinska
+Croatia-Slavonia,Warasdin,"Warasdin, Stadt",Varaždin,3188383,16.3378,46.3044,HRV:Varaždinska
+Croatia-Slavonia,Warasdin,"Warasdin, Umgebung",Varaždin,3188383,16.3378,46.3044,HRV:Varaždinska
+Croatia-Slavonia,Warasdin,Zlatar,Zlatar,3186406,16.0708,46.0942,HRV:Krapinsko-Zagorska
 Prussia,Königsberg,Memel,Klaipėda,598098,21.1391,55.7068,LTU:Klaipedos
 Prussia,Königsberg,Fischhausen,Primorsk,505270,20.0055,54.739,RUS:Kaliningrad
 Prussia,Königsberg,Königsberg Stadt,Kaliningrad,554234,20.511,54.7064,RUS:Kaliningrad

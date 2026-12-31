@@ -1,12 +1,13 @@
 """Which part of every Austrian district of 1857 and of every eastern Prussian Kreis of 1849 lies in which region of today?
 
-Nobody has drawn the districts of 1857 as a free map. So
-  1. seats.csv names the town of every district, with its number in GeoNames (CC BY 4.0) and its region of today;
-  2. every cell of our map belongs to the nearest of these towns, among the towns of the old land that it lay in (LANDS);
-  3. the part of a district in a region is the part of its people there, by the people per cell of HYDE 3.5 in 1800.
-In Italy, Tyrol, Carniola and the Littoral the borders of today follow the old districts, and near the sea the cells of HYDE are
-rough. There a district goes to the region of its town (BY_TOWN), only the land around Gorizia is Slovenian today. So do towns that were counted alone and the Prussian Kreise
-that lie wholly in Germany.
+Nobody has drawn the districts of 1857 as a free map. So there are two ways, and seats.csv helps in both. It names the town of
+every district, with its number in GeoNames (CC BY 4.0) and its region of today.
+  by_town: the whole district goes to the region of its town.
+  by_cells: every cell of our map belongs to the nearest of these towns, among the towns of the old land that it lay in (LANDS).
+            The part of a district in a region is the part of its people there, by the people per cell of HYDE 3.5 in 1800.
+We take the middle of the two. README.md says how far each way is off where a statistics office has the right answer. Only by_town:
+Italy, Tyrol, Carniola and the Littoral, where the borders of today follow the old districts and the cells near the sea are rough
+(but not the land around Gorizia, which is Slovenian today), towns that were counted alone, and Kreise wholly in Germany.
 
   python research/timespan/counts/before_1870/divide.py FOLDER     FOLDER holds the files of the private data set
 
@@ -30,7 +31,7 @@ from scipy.ndimage import distance_transform_edt, label
 HERE = Path(__file__).parent
 ROOT = HERE.parents[3]
 GOVERNORATES = "borders/Sablin and others 2015 - Transcultural Empire, governorates 1897 and provinces 1926.zip"
-BOX = 8, 33, 44, 57
+BOX = 8, 33, 42, 57
 # the regions of today that each old land can touch: the first letters of their region_id
 LANDS = {
     "Bohemia": "CZE", "Moravia": "CZE", "Silesia": "CZE:Moravsk CZE:Olom POL:Silesian", "Bukovina": "UKR:Chern ROU:Suceava",
@@ -43,6 +44,8 @@ LANDS = {
     "Serbia and Temeser Banat": "SRB ROU:Tim ROU:Car ROU:Arad ROU:Hun HUN HRV:Vuk", "Serbian-Banat Military Frontier": "SRB ROU:Car ROU:Mehed",
     "Hungary, Grosswardein": "HUN ROU UKR:Trans", "Hungary, Kaschau": "HUN SVK UKR:Trans ROU:Sat ROU:Mara",
     "Hungary, Oedenburg": "HUN AUT:Burg SVN HRV:Osj SVK:Brat", "Hungary, Pest-Ofen": "HUN", "Hungary, Pressburg": "SVK HUN",
+    "Dalmatia": "HRV:Zad HRV:Šib HRV:Spl HRV:Dub MNE:Cet",          # these two only to test the ways, see compare.py
+    "Croatia-Slavonia": "HRV:Bje HRV:Bro HRV:Kar HRV:Kop HRV:Kra HRV:Lic HRV:Osj HRV:Pri HRV:Sis HRV:Var HRV:Vir HRV:Vuk HRV:Zag",
     "Prussia": "POL RUS:Kal LTU:Klaip LTU:Taur DEU:Brand DEU:Meck DEU:Sachsen CZE:Moravsk"}
 BY_TOWN = "Carniola", "Littoral", "Lombardy", "Venetia", "Tyrol and Vorarlberg"
 AUSTRIAN_ROMANIA = "Alba Arad Bihor Bistrita-Nasaud Brasov Caras-Severin Cluj Covasna Harghita Hunedoara Maramures Mehedinti Mures Salaj Satu+Mare Sibiu Suceava Timis"
@@ -159,7 +162,7 @@ def main(folder):
         town = land in BY_TOWN and unit != "Görz, Umgebung" or kreis == "Towns" or "Stadt" in unit or land == "Prussia" and homes[0][:3] == "DEU" and unit not in CUT
         for r in sorted({*found, *homes}):
             a, b = homes.count(r) / len(homes), found.get(r, 0) / total
-            table.append([land, kreis, unit, r, round(a, 3), round(b, 3), round(a if town else b, 3)])
+            table.append([land, kreis, unit, r, round(a, 3), round(b, 3), round(a if town else (a + b) / 2, 3)])
     write("divided.csv", table)
 
     whole, state = defaultdict(float), defaultdict(float)
