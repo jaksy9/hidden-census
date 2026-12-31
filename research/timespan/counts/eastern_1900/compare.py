@@ -29,8 +29,6 @@ def hungary(hanze):
     rows = [r for r in make.read("hungary_1900.csv") if r["kind"] in ("county", "city") and r["people"]]
     people = {r["unit"]: int(r["people"]) for r in rows}
     ours, plain, _ = make.divided("Hungary", people)
-    for sums in (ours, plain):
-        sums["HUN:Hajdú-Bihar"] += next(n for u, n in people.items() if u.startswith("Debreczin"))
     misses = []
     for region in ("HUN:Hajdú-Bihar", "HUN:Szabolcs-Szatmár-Bereg", "HUN:Békés"):
         n = next(n for c, _, n, _, parts in hanze if c == "HANZE 2, 1900" and set(parts) == {region})

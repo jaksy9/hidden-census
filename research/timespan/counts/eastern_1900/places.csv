@@ -119,10 +119,10 @@ Balkans,Serbia 1900,SRB:Pcinjski,SRB:Pcinjski,0.671
 Balkans,Serbia 1900,SRB:Pirotski,SRB:Pirotski,0.698
 Balkans,Serbia 1900,SRB:Podunavski,SRB:Podunavski,1
 Balkans,Serbia 1900,SRB:Pomoravski,SRB:Pomoravski,1
-Balkans,Serbia 1900,SRB:Raški,SRB:Raški,0.479
+Balkans,Serbia 1900,SRB:Raški,SRB:Raški,0.609
 Balkans,Serbia 1900,SRB:Toplicki,SRB:Toplicki,1
 Balkans,Serbia 1900,SRB:Zajecarski,SRB:Zajecarski,1
-Balkans,Serbia 1900,SRB:Zlatiborski,SRB:Zlatiborski,0.597
+Balkans,Serbia 1900,SRB:Zlatiborski,SRB:Zlatiborski,0.584
 Balkans,Serbia 1900,SRB:Šumadijski,SRB:Šumadijski,1
 Balkans,Serbia 1854,SRB:Borski,SRB:Borski,1
 Balkans,Serbia 1854,SRB:Branicevski,SRB:Branicevski,1
@@ -133,9 +133,9 @@ Balkans,Serbia 1854,SRB:Moravicki,SRB:Moravicki,0.815
 Balkans,Serbia 1854,SRB:Nišavski,SRB:Nišavski,0.366
 Balkans,Serbia 1854,SRB:Podunavski,SRB:Podunavski,1
 Balkans,Serbia 1854,SRB:Pomoravski,SRB:Pomoravski,1
-Balkans,Serbia 1854,SRB:Raški,SRB:Raški,0.171
+Balkans,Serbia 1854,SRB:Raški,SRB:Raški,0.386
 Balkans,Serbia 1854,SRB:Zajecarski,SRB:Zajecarski,1
-Balkans,Serbia 1854,SRB:Zlatiborski,SRB:Zlatiborski,0.555
+Balkans,Serbia 1854,SRB:Zlatiborski,SRB:Zlatiborski,0.513
 Balkans,Serbia 1854,SRB:Šumadijski,SRB:Šumadijski,1
 Poland,Galicia 1900,POL:Lesser Poland,POL:Lesser Poland,0.85
 Poland,Galicia 1900,POL:Silesian,POL:Silesian,0.214
@@ -220,8 +220,8 @@ Balkans,Ottoman provinces 1904,Vil. de Kossovo,MNE:Kolašin,0.685
 Balkans,Ottoman provinces 1904,Vil. de Kossovo,MNE:Pljevlja,0.947
 Balkans,Ottoman provinces 1904,Vil. de Kossovo,MNE:Plužine,0.303
 Balkans,Ottoman provinces 1904,Vil. de Kossovo,SRB:Pcinjski,0.215
-Balkans,Ottoman provinces 1904,Vil. de Kossovo,SRB:Raški,0.521
-Balkans,Ottoman provinces 1904,Vil. de Kossovo,SRB:Zlatiborski,0.403
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,SRB:Raški,0.391
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,SRB:Zlatiborski,0.416
 Balkans,Ottoman provinces 1904,Vil. de Monastir,ALB:Berat,0.058
 Balkans,Ottoman provinces 1904,Vil. de Monastir,ALB:Dibër,0.853
 Balkans,Ottoman provinces 1904,Vil. de Monastir,ALB:Elbasan,0.85

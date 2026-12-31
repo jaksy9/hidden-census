@@ -1,155 +1,169 @@
 land,unit,town,geonames_id,lon,lat
-Bosnia,Banialouka,Banja Luka,3204541,17.2063,44.7788
-Bosnia,Banialouka,Gradiška,3203656,17.2545,45.1448
-Bosnia,Banialouka,Derventa,3202081,17.9078,44.9784
-Bosnia,Banialouka,Tešanj,3189146,17.9855,44.6119
+Bosnia,Banjaluka,Banja Luka,3204541,17.2063,44.7788
 Bosnia,Bihać,Bihać,3204222,15.8708,44.8169
-Bosnia,Bihać,Ključ,3198050,16.7768,44.5325
-Bosnia,Bihać,Cazin,3202822,15.9431,44.9669
-Bosnia,Bihać,Bosanska Krupa,3203653,16.1514,44.8825
-Bosnia,Bihać,Kostajnica,3203655,16.5393,45.2196
-Bosnia,Bihać,Prijedor,3192409,16.714,44.9799
-Bosnia,Dolnia Touzla,Tuzla,3188582,18.6671,44.5384
-Bosnia,Dolnia Touzla,Maglaj,3195946,18.1,44.5477
-Bosnia,Dolnia Touzla,Gračanica,3199779,18.3101,44.7031
-Bosnia,Dolnia Touzla,Gradačac,3199744,18.4276,44.8785
-Bosnia,Dolnia Touzla,Brčko,3203521,18.8163,44.8716
-Bosnia,Dolnia Touzla,Bijeljina,3204186,19.2144,44.7587
-Bosnia,Dolnia Touzla,Zvornik,3186246,19.1025,44.386
+Bosnia,Bilek,Bileća,3204161,18.4297,42.8764
+Bosnia,Bjelina,Bijeljina,3204186,19.2144,44.7587
+Bosnia,Bos. Gradiška,Gradiška,3203656,17.2545,45.1448
+Bosnia,Bos. Kostajnica,Kostajnica,3203655,16.5393,45.2196
+Bosnia,Brčka,Brčko,3203521,18.8163,44.8716
+Bosnia,Bugojno,Bugojno,3203099,17.4508,44.0572
+Bosnia,Cazin,Cazin,3202822,15.9431,44.9669
+Bosnia,Dervent,Derventa,3202081,17.9078,44.9784
+Bosnia,Dônja Tuzla,Tuzla,3188582,18.6671,44.5384
+Bosnia,Fojnica,Fojnica,3200829,17.9029,43.9595
+Bosnia,Foča,Foča,3200837,18.7785,43.5065
+Bosnia,Gacko,Gacko,3200768,18.5353,43.1672
+Bosnia,Glamoč,Glamoč,3200651,16.8486,44.0458
+Bosnia,Gradačac,Gradačac,3199744,18.4276,44.8785
+Bosnia,Gračanica,Gračanica,3199779,18.3101,44.7031
+Bosnia,Jajce,Jajce,3198934,17.2706,44.342
+Bosnia,Kladanj,Kladanj,3198126,18.6927,44.2267
+Bosnia,Ključ,Ključ,3198050,16.7768,44.5325
+Bosnia,Konjica (Konjic),Konjic,3337476,17.9608,43.6513
+Bosnia,Kotor-Varoš,Kotor Varoš,3197532,17.372,44.6183
+Bosnia,Krupa,Bosanska Krupa,3203653,16.1514,44.8825
+Bosnia,Livno,Livno,3196410,17.0075,43.8269
+Bosnia,Ljubinje,Ljubinje,3196364,18.087,42.9512
+Bosnia,Ljubuški,Ljubuški,3196324,17.545,43.1969
+Bosnia,Maglaj,Maglaj,3195946,18.1,44.5477
 Bosnia,Mostar,Mostar,3194828,17.8081,43.3433
-Bosnia,Mostar,Foča,3200837,18.7785,43.5065
-Bosnia,Mostar,Konjic,3337476,17.9608,43.6513
-Bosnia,Mostar,Tomislavgrad,3200930,17.2251,43.7185
-Bosnia,Mostar,Ljubuški,3196324,17.545,43.1969
-Bosnia,Mostar,Stolac,3189823,17.9599,43.084
-Bosnia,Mostar,Trebinje,3188893,18.3436,42.712
-Bosnia,Mostar,Bileća,3204161,18.4297,42.8764
-Bosnia,Mostar,Gacko,3200768,18.5353,43.1672
-Bosnia,Saraïévo,Sarajevo,3191281,18.3564,43.8486
-Bosnia,Saraïévo,Visoko,3187609,18.1781,43.9889
-Bosnia,Saraïévo,Fojnica,3200829,17.9029,43.9595
-Bosnia,Saraïévo,Čajniče,3202895,19.0719,43.5571
-Bosnia,Saraïévo,Višegrad,3187681,19.2926,43.7826
-Bosnia,Saraïévo,Rogatica,3191576,19.0036,43.7989
-Bosnia,Saraïévo,Kladanj,3198126,18.6927,44.2267
+Bosnia,Nevesinje,Nevesinje,3194510,18.1133,43.2586
+Bosnia,Petrovac,Bosanski Petrovac,3203646,16.369,44.5554
+Bosnia,Prijedor,Prijedor,3192409,16.714,44.9799
+Bosnia,Prnjavor,Prnjavor,3192327,17.6626,44.8702
+Bosnia,Prozor,Prozor,3192279,17.6092,43.8222
+Bosnia,Rogatica,Rogatica,3191576,19.0036,43.7989
+Bosnia,Sanski most,Sanski Most,3191297,16.667,44.7667
+Bosnia,Sarajevo,Sarajevo,3191281,18.3564,43.8486
+Bosnia,Srebrenica,Srebrenica,3190159,19.2967,44.1075
+Bosnia,Stadt Banjaluka,Banja Luka,3204541,17.2063,44.7788
+Bosnia,Stadt Mostar,Mostar,3194828,17.8081,43.3433
+Bosnia,Stadt Sarajevo,Sarajevo,3191281,18.3564,43.8486
+Bosnia,Stolac,Stolac,3189823,17.9599,43.084
+Bosnia,Tešanj,Tešanj,3189146,17.9855,44.6119
 Bosnia,Travnik,Travnik,3188924,17.6658,44.2264
-Bosnia,Travnik,Jajce,3198934,17.2706,44.342
-Bosnia,Travnik,Prusac,3192269,17.3818,44.0979
-Bosnia,Travnik,Glamoč,3200651,16.8486,44.0458
-Bosnia,Travnik,Livno,3196410,17.0075,43.8269
-Bulgaria 1881,Burgas,Бургас,732770,27.4689,42.5065
-Bulgaria 1881,Burgas,Поморие,728108,27.6299,42.5633
+Bosnia,Trebinje,Trebinje,3188893,18.3436,42.712
+Bosnia,Visoko,Visoko,3187609,18.1781,43.9889
+Bosnia,Višegrad,Višegrad,3187681,19.2926,43.7826
+Bosnia,Vlasenica,Vlasenica,3187524,18.941,44.1818
+Bosnia,Zenica,Zenica,3186573,17.904,44.2017
+Bosnia,Zvornik,Zvornik,3186246,19.1025,44.386
+Bosnia,Čajnica (Čajniče),Čajniče,3202895,19.0719,43.5571
+Bosnia,Žepče,Žepče,3186567,18.0378,44.4267
+Bosnia,Županjac,Tomislavgrad,3200930,17.2251,43.7185
 Bulgaria 1881,Burgas,Айтос,733579,27.2546,42.7032
+Bulgaria 1881,Burgas,Бургас,732770,27.4689,42.5065
 Bulgaria 1881,Burgas,Карнобат,730559,26.9833,42.65
-Bulgaria 1881,Eski Zara,Стара Загора,726848,25.6426,42.432
-Bulgaria 1881,Eski Zara,Чирпан,732452,25.3333,42.2
+Bulgaria 1881,Burgas,Поморие,728108,27.6299,42.5633
 Bulgaria 1881,Eski Zara,Казанлък,730496,25.4,42.6167
 Bulgaria 1881,Eski Zara,Нова Загора,728742,26.0167,42.4833
-Bulgaria 1881,Hasköj,Хасково,730435,25.5556,41.9342
-Bulgaria 1881,Hasköj,Харманли,730442,25.9017,41.9323
-Bulgaria 1881,Hasköj,Първомай,727886,25.2167,42.1
+Bulgaria 1881,Eski Zara,Стара Загора,726848,25.6426,42.432
+Bulgaria 1881,Eski Zara,Чирпан,732452,25.3333,42.2
 Bulgaria 1881,Hasköj,Кърджали,729794,25.3658,41.645
-Bulgaria 1881,Köstendil,Кюстендил,729730,22.6922,42.2831
-Bulgaria 1881,Köstendil,Дупница,726872,23.1172,42.2648
-Bulgaria 1881,Köstendil,Радомир,727832,22.9655,42.5457
+Bulgaria 1881,Hasköj,Първомай,727886,25.2167,42.1
+Bulgaria 1881,Hasköj,Харманли,730442,25.9017,41.9323
+Bulgaria 1881,Hasköj,Хасково,730435,25.5556,41.9342
 Bulgaria 1881,Köstendil,Босилеград,792421,22.4724,42.5011
-Bulgaria 1881,Lompalanka,Лом,729581,23.2379,43.8317
+Bulgaria 1881,Köstendil,Дупница,726872,23.1172,42.2648
+Bulgaria 1881,Köstendil,Кюстендил,729730,22.6922,42.2831
+Bulgaria 1881,Köstendil,Радомир,727832,22.9655,42.5457
 Bulgaria 1881,Lompalanka,Берковица,733264,23.1251,43.2374
 Bulgaria 1881,Lompalanka,Вълчедръм,725683,23.4452,43.6928
-Bulgaria 1881,Pleven,Плевен,728203,24.6167,43.4179
-Bulgaria 1881,Pleven,Луковит,729507,24.1667,43.2
+Bulgaria 1881,Lompalanka,Лом,729581,23.2379,43.8317
 Bulgaria 1881,Pleven,Ловеч,729559,24.7176,43.1323
+Bulgaria 1881,Pleven,Луковит,729507,24.1667,43.2
+Bulgaria 1881,Pleven,Плевен,728203,24.6167,43.4179
 Bulgaria 1881,Pleven,Тетевен,726464,24.2667,42.9167
-Bulgaria 1881,Plovdiv,Пловдив,728193,24.75,42.1539
 Bulgaria 1881,Plovdiv,Асеновград,733618,24.8667,42.0167
-Bulgaria 1881,Plovdiv,Съединение,726657,24.55,42.2667
 Bulgaria 1881,Plovdiv,Брезово,732874,25.0762,42.3467
 Bulgaria 1881,Plovdiv,Карлово,730565,24.8,42.6333
+Bulgaria 1881,Plovdiv,Пловдив,728193,24.75,42.1539
+Bulgaria 1881,Plovdiv,Съединение,726657,24.55,42.2667
 Bulgaria 1881,Plovdiv,Чепеларе,732627,24.6833,41.7333
-Bulgaria 1881,Rasgrad,Разград,727696,26.5185,43.5333
-Bulgaria 1881,Rasgrad,Попово,728075,26.2333,43.35
 Bulgaria 1881,Rasgrad,Исперих,730866,26.8333,43.7167
-Bulgaria 1881,Rusčuk,Русе,727523,25.9534,43.8487
+Bulgaria 1881,Rasgrad,Попово,728075,26.2333,43.35
+Bulgaria 1881,Rasgrad,Разград,727696,26.5185,43.5333
 Bulgaria 1881,Rusčuk,Бяла,732720,25.7333,43.45
 Bulgaria 1881,Rusčuk,Кубрат,729839,26.5006,43.7966
+Bulgaria 1881,Rusčuk,Русе,727523,25.9534,43.8487
 Bulgaria 1881,Rusčuk,Тутракан,726141,26.6121,44.0491
-Bulgaria 1881,Sevljevo,Севлиево,727337,25.1036,43.023
 Bulgaria 1881,Sevljevo,Габрово,731549,25.3182,42.8742
+Bulgaria 1881,Sevljevo,Севлиево,727337,25.1036,43.023
 Bulgaria 1881,Sevljevo,Троян,726320,24.7159,42.8943
-Bulgaria 1881,Silistra,Силистра,727221,27.2606,44.1171
 Bulgaria 1881,Silistra,Дулово,731818,27.15,43.8167
+Bulgaria 1881,Silistra,Силистра,727221,27.2606,44.1171
 Bulgaria 1881,Silistra,Тервел,726474,27.4091,43.7479
-Bulgaria 1881,Sliven,Сливен,727079,26.3256,42.6861
+Bulgaria 1881,Sliven,Елхово,731670,26.5667,42.1667
 Bulgaria 1881,Sliven,Котел,730073,26.45,42.8833
+Bulgaria 1881,Sliven,Сливен,727079,26.3256,42.6861
 Bulgaria 1881,Sliven,Тополовград,726384,26.3333,42.0833
 Bulgaria 1881,Sliven,Ямбол,725578,26.5001,42.4824
-Bulgaria 1881,Sliven,Елхово,731670,26.5667,42.1667
-Bulgaria 1881,Sofija,София,727011,23.3241,42.6975
-Bulgaria 1881,Sofija,Самоков,727462,23.5581,42.3385
-Bulgaria 1881,Sofija,Елин Пелин,731675,23.6,42.6667
-Bulgaria 1881,Sofija,Искрец,730878,23.25,42.9833
-Bulgaria 1881,Sofija,Златица,725283,24.1333,42.7167
-Bulgaria 1881,Sofija,Цариброд,791487,22.7756,43.0142
-Bulgaria 1881,Sofija,Трън,726307,22.6517,42.8353
 Bulgaria 1881,Sofija,Брезник,732883,22.9072,42.7409
-Bulgaria 1881,Svištov,Свищов,726534,25.3503,43.6187
+Bulgaria 1881,Sofija,Елин Пелин,731675,23.6,42.6667
+Bulgaria 1881,Sofija,Златица,725283,24.1333,42.7167
+Bulgaria 1881,Sofija,Искрец,730878,23.25,42.9833
+Bulgaria 1881,Sofija,Самоков,727462,23.5581,42.3385
+Bulgaria 1881,Sofija,София,727011,23.3241,42.6975
+Bulgaria 1881,Sofija,Трън,726307,22.6517,42.8353
+Bulgaria 1881,Sofija,Цариброд,791487,22.7756,43.0142
 Bulgaria 1881,Svištov,Никопол,728782,24.8952,43.7053
+Bulgaria 1881,Svištov,Свищов,726534,25.3503,43.6187
+Bulgaria 1881,Tatar-Bazardžik,Ихтиман,730919,23.8161,42.4382
+Bulgaria 1881,Tatar-Bazardžik,Копривщица,730159,24.35,42.6333
 Bulgaria 1881,Tatar-Bazardžik,Пазарджик,728378,24.3332,42.1993
 Bulgaria 1881,Tatar-Bazardžik,Панагюрище,728448,24.1902,42.4952
 Bulgaria 1881,Tatar-Bazardžik,Пещера,728317,24.2999,42.0337
-Bulgaria 1881,Tatar-Bazardžik,Ихтиман,730919,23.8161,42.4382
-Bulgaria 1881,Tatar-Bazardžik,Копривщица,730159,24.35,42.6333
 Bulgaria 1881,Tărnovo,Велико Търново,725993,25.629,43.0812
+Bulgaria 1881,Tărnovo,Горна Оряховица,731233,25.7017,43.1278
 Bulgaria 1881,Tărnovo,Елена,731696,25.8833,42.9333
 Bulgaria 1881,Tărnovo,Стражица,726727,25.9667,43.2333
 Bulgaria 1881,Tărnovo,Трявна,726287,25.5,42.8667
-Bulgaria 1881,Tărnovo,Горна Оряховица,731233,25.7017,43.1278
-Bulgaria 1881,Varna,Варна,726050,27.9102,43.2191
 Bulgaria 1881,Varna,Балчик,733515,28.1585,43.4217
+Bulgaria 1881,Varna,Варна,726050,27.9102,43.2191
 Bulgaria 1881,Varna,Добрич,726418,27.8314,43.5649
-Bulgaria 1881,Varna,Провадия,727921,27.442,43.179
 Bulgaria 1881,Varna,Дългопол,731822,27.35,43.05
+Bulgaria 1881,Varna,Провадия,727921,27.442,43.179
+Bulgaria 1881,Vidin,Белоградчик,733309,22.6836,43.6272
 Bulgaria 1881,Vidin,Видин,725905,22.8824,43.9916
 Bulgaria 1881,Vidin,Кула,729825,22.5224,43.8879
-Bulgaria 1881,Vidin,Белоградчик,733309,22.6836,43.6272
+Bulgaria 1881,Vraca,Ботевград,733014,23.7927,42.908
+Bulgaria 1881,Vraca,Бяла Слатина,732704,23.9333,43.4667
 Bulgaria 1881,Vraca,Враца,725712,23.5631,43.2105
 Bulgaria 1881,Vraca,Оряхово,728565,23.9587,43.7381
-Bulgaria 1881,Vraca,Бяла Слатина,732704,23.9333,43.4667
-Bulgaria 1881,Vraca,Ботевград,733014,23.7927,42.908
-Bulgaria 1881,Šumen,Шумен,727233,26.9229,43.2706
-Bulgaria 1881,Šumen,Нови пазар,728734,27.2,43.35
-Bulgaria 1881,Šumen,Търговище,726174,26.5722,43.2512
-Bulgaria 1881,Šumen,Омуртаг,728634,26.4167,43.1
 Bulgaria 1881,Šumen,Велики Преслав,727987,26.8167,43.1667
+Bulgaria 1881,Šumen,Нови пазар,728734,27.2,43.35
+Bulgaria 1881,Šumen,Омуртаг,728634,26.4167,43.1
+Bulgaria 1881,Šumen,Търговище,726174,26.5722,43.2512
+Bulgaria 1881,Šumen,Шумен,727233,26.9229,43.2706
 Bulgaria 1900,Bourgas,Айтос,733579,27.2546,42.7032
-Bulgaria 1900,Bourgas,Поморие,728108,27.6299,42.5633
 Bulgaria 1900,Bourgas,Бургас,732770,27.4689,42.5065
+Bulgaria 1900,Bourgas,Елхово,731670,26.5667,42.1667
 Bulgaria 1900,Bourgas,Карнобат,730559,26.9833,42.65
 Bulgaria 1900,Bourgas,Котел,730073,26.45,42.8833
-Bulgaria 1900,Bourgas,Елхово,731670,26.5667,42.1667
+Bulgaria 1900,Bourgas,Поморие,728108,27.6299,42.5633
 Bulgaria 1900,Bourgas,Сливен,727079,26.3256,42.6861
 Bulgaria 1900,Bourgas,Ямбол,725578,26.5001,42.4824
-Bulgaria 1900,Choumen,Търговище,726174,26.5722,43.2512
+Bulgaria 1900,Choumen,Велики Преслав,727987,26.8167,43.1667
 Bulgaria 1900,Choumen,Омуртаг,728634,26.4167,43.1
 Bulgaria 1900,Choumen,Попово,728075,26.2333,43.35
-Bulgaria 1900,Choumen,Велики Преслав,727987,26.8167,43.1667
+Bulgaria 1900,Choumen,Търговище,726174,26.5722,43.2512
 Bulgaria 1900,Choumen,Шумен,727233,26.9229,43.2706
+Bulgaria 1900,Kustendil,Босилеград,792421,22.4724,42.5011
 Bulgaria 1900,Kustendil,Дупница,726872,23.1172,42.2648
 Bulgaria 1900,Kustendil,Кюстендил,729730,22.6922,42.2831
 Bulgaria 1900,Kustendil,Радомир,727832,22.9655,42.5457
-Bulgaria 1900,Kustendil,Босилеград,792421,22.4724,42.5011
 Bulgaria 1900,Pleven,Ловеч,729559,24.7176,43.1323
 Bulgaria 1900,Pleven,Луковит,729507,24.1667,43.2
 Bulgaria 1900,Pleven,Никопол,728782,24.8952,43.7053
 Bulgaria 1900,Pleven,Плевен,728203,24.6167,43.4179
 Bulgaria 1900,Pleven,Тетевен,726464,24.2667,42.9167
 Bulgaria 1900,Pleven,Троян,726320,24.7159,42.8943
+Bulgaria 1900,Plodiv (Philippople),Асеновград,733618,24.8667,42.0167
 Bulgaria 1900,Plodiv (Philippople),Карлово,730565,24.8,42.6333
 Bulgaria 1900,Plodiv (Philippople),Пазарджик,728378,24.3332,42.1993
 Bulgaria 1900,Plodiv (Philippople),Панагюрище,728448,24.1902,42.4952
 Bulgaria 1900,Plodiv (Philippople),Пещера,728317,24.2999,42.0337
 Bulgaria 1900,Plodiv (Philippople),Пловдив,728193,24.75,42.1539
-Bulgaria 1900,Plodiv (Philippople),Асеновград,733618,24.8667,42.0167
 Bulgaria 1900,Routsé (Roustchouk),Бяла,732720,25.7333,43.45
 Bulgaria 1900,Routsé (Roustchouk),Разград,727696,26.5185,43.5333
 Bulgaria 1900,Routsé (Roustchouk),Русе,727523,25.9534,43.8487
@@ -161,25 +175,25 @@ Bulgaria 1900,Sophia,Самоков,727462,23.5581,42.3385
 Bulgaria 1900,Sophia,София,727011,23.3241,42.6975
 Bulgaria 1900,Sophia,Трън,726307,22.6517,42.8353
 Bulgaria 1900,Sophia,Цариброд,791487,22.7756,43.0142
-Bulgaria 1900,Stara-Zagora,Първомай,727886,25.2167,42.1
 Bulgaria 1900,Stara-Zagora,Казанлък,730496,25.4,42.6167
 Bulgaria 1900,Stara-Zagora,Нова Загора,728742,26.0167,42.4833
+Bulgaria 1900,Stara-Zagora,Първомай,727886,25.2167,42.1
 Bulgaria 1900,Stara-Zagora,Стара Загора,726848,25.6426,42.432
 Bulgaria 1900,Stara-Zagora,Харманли,730442,25.9017,41.9323
 Bulgaria 1900,Stara-Zagora,Хасково,730435,25.5556,41.9342
 Bulgaria 1900,Stara-Zagora,Чирпан,732452,25.3333,42.2
+Bulgaria 1900,Tirnovo,Велико Търново,725993,25.629,43.0812
 Bulgaria 1900,Tirnovo,Габрово,731549,25.3182,42.8742
 Bulgaria 1900,Tirnovo,Горна Оряховица,731233,25.7017,43.1278
 Bulgaria 1900,Tirnovo,Дряново,731882,25.4785,42.979
 Bulgaria 1900,Tirnovo,Елена,731696,25.8833,42.9333
 Bulgaria 1900,Tirnovo,Свищов,726534,25.3503,43.6187
 Bulgaria 1900,Tirnovo,Севлиево,727337,25.1036,43.023
-Bulgaria 1900,Tirnovo,Велико Търново,725993,25.629,43.0812
 Bulgaria 1900,Varna,Балчик,733515,28.1585,43.4217
 Bulgaria 1900,Varna,Варна,726050,27.9102,43.2191
 Bulgaria 1900,Varna,Добрич,726418,27.8314,43.5649
-Bulgaria 1900,Varna,Тервел,726474,27.4091,43.7479
 Bulgaria 1900,Varna,Провадия,727921,27.442,43.179
+Bulgaria 1900,Varna,Тервел,726474,27.4091,43.7479
 Bulgaria 1900,Vidin,Белоградчик,733309,22.6836,43.6272
 Bulgaria 1900,Vidin,Видин,725905,22.8824,43.9916
 Bulgaria 1900,Vidin,Кула,729825,22.5224,43.8879
@@ -187,11 +201,11 @@ Bulgaria 1900,Vidin,Лом,729581,23.2379,43.8317
 Bulgaria 1900,Vratza,Берковица,733264,23.1251,43.2374
 Bulgaria 1900,Vratza,Бяла Слатина,732704,23.9333,43.4667
 Bulgaria 1900,Vratza,Враца,725712,23.5631,43.2105
-Bulgaria 1900,Vratza,Оряхово,728565,23.9587,43.7381
 Bulgaria 1900,Vratza,Монтана,729114,23.2217,43.4128
-Dalmatia,Cattaro,Kotor,3197538,18.7682,42.4207
-Dalmatia,Cattaro,Herceg Novi,3199394,18.5375,42.4531
+Bulgaria 1900,Vratza,Оряхово,728565,23.9587,43.7381
 Dalmatia,Cattaro,Budva,3203106,18.8392,42.2872
+Dalmatia,Cattaro,Herceg Novi,3199394,18.5375,42.4531
+Dalmatia,Cattaro,Kotor,3197538,18.7682,42.4207
 Galicia,Biala,Biała,3103402,19.0469,49.8225
 Galicia,Biala,Kęty,3096328,19.2233,49.8821
 Galicia,Biala,Oświęcim,3089658,19.2104,50.0344
@@ -203,15 +217,14 @@ Galicia,Bohorodczany,Sołotwina,693178,24.4216,48.7063
 Galicia,Borszczów,Borszczów,711587,26.0317,48.8032
 Galicia,Borszczów,Mielnica,701383,26.1666,48.6082
 Galicia,Brody,Brody,711416,25.1461,50.0885
-Galicia,Brody,Łopatyn,702844,24.847,50.2196
 Galicia,Brody,Załośce,687787,25.3839,49.8007
+Galicia,Brody,Łopatyn,702844,24.847,50.2196
 Galicia,Brzesko,Brzesko,775183,20.6061,49.9691
 Galicia,Brzesko,Radłów,760783,20.8497,50.0842
 Galicia,Brzesko,Wojnicz,755390,20.8378,49.958
 Galicia,Brzezany,Brzeżany,712374,24.9369,49.4458
 Galicia,Brzezany,Kozowa,704525,25.1455,49.4321
 Galicia,Brzozów,Brzozów,775086,22.0193,49.695
-Galicia,Brzozów,Dubiecko,772897,22.3912,49.8261
 Galicia,Brzozów,Dynów,772772,22.2339,49.8151
 Galicia,Buczacz,Buczacz,711348,25.395,49.0623
 Galicia,Buczacz,Monasterzyska,700793,25.1715,49.0906
@@ -233,8 +246,8 @@ Galicia,Dolina,Rożniatów,695315,24.1563,48.9397
 Galicia,Drohobycz,Drohobycz,709611,23.5112,49.352
 Galicia,Drohobycz,Medenice,701466,23.7496,49.4269
 Galicia,Drohobycz,Podbuż,696989,23.2512,49.3319
-Galicia,Gorlice,Gorlice,771804,21.1604,49.6556
 Galicia,Gorlice,Biecz,776053,21.263,49.736
+Galicia,Gorlice,Gorlice,771804,21.1604,49.6556
 Galicia,Grodek,Gródek,708313,23.6481,49.7848
 Galicia,Grodek,Janów,686762,23.7249,49.9217
 Galicia,Grybów,Ciężkowice,774116,20.9732,49.7858
@@ -246,8 +259,8 @@ Galicia,Husiatyn,Kopyczyńce,705016,25.9116,49.103
 Galicia,Jaroslau,Jarosław,770380,22.6778,50.0162
 Galicia,Jaroslau,Radymno,760727,22.8238,49.9472
 Galicia,Jaroslau,Sieniawa,759301,22.6095,50.1779
-Galicia,Jaslo,Jasło,770293,21.4725,49.7451
 Galicia,Jaslo,Frysztak,772465,21.6094,49.8416
+Galicia,Jaslo,Jasło,770293,21.4725,49.7451
 Galicia,Jaslo,Żmigród,763519,21.5238,49.6035
 Galicia,Jaworów,Jaworów,688288,23.3835,49.9377
 Galicia,Jaworów,Krakowiec,704513,23.1591,49.9588
@@ -258,8 +271,8 @@ Galicia,Kamionka Strumilowa,Kamionka,707027,24.3445,50.1065
 Galicia,Kamionka Strumilowa,Radziechów,695935,24.6384,50.2809
 Galicia,Kolbuszówa,Kolbuszowa,768805,21.7761,50.2441
 Galicia,Kolbuszówa,Sokołów,758633,22.1197,50.2291
-Galicia,Kolomea,Kołomyja,705392,25.0371,48.525
 Galicia,Kolomea,Gwoździec,707769,25.2786,48.5786
+Galicia,Kolomea,Kołomyja,705392,25.0371,48.525
 Galicia,Kosów,Kossów,704764,25.0911,48.3205
 Galicia,Kosów,Kuty,703514,25.1794,48.2625
 Galicia,Krakau (Stadt),Kraków,3094802,19.9366,50.0614
@@ -289,9 +302,9 @@ Galicia,Nadwórna,Nadwórna,700507,24.5714,48.6366
 Galicia,Neu-Sandec,Muszyna,764241,20.8972,49.3566
 Galicia,Neu-Sandec,Nowy-Sącz,763534,20.6971,49.6218
 Galicia,Neu-Sandec,Stary-Sącz,758282,20.635,49.5636
-Galicia,Neumarkt,Nowy-Targ,763523,20.0323,49.4778
 Galicia,Neumarkt,Czarny-Dunajec,3101114,19.8516,49.4366
 Galicia,Neumarkt,Krościenko,6565267,20.4262,49.4408
+Galicia,Neumarkt,Nowy-Targ,763523,20.0323,49.4778
 Galicia,Nisko,Nisko,763829,22.1397,50.5199
 Galicia,Nisko,Ulanów,756377,22.2636,50.4903
 Galicia,Peczeniżyn,Peczeniżyn,697802,24.8832,48.5167
@@ -300,6 +313,7 @@ Galicia,Pilzno,Pilzno,762203,21.2923,49.9788
 Galicia,Podgórze,Podgórze,761908,20.2333,50.2667
 Galicia,Podhajce,Podhajce,696966,25.1277,49.2678
 Galicia,Podhajce,Wiśniowczyk,689501,25.3716,49.2314
+Galicia,Przemysl,Dubiecko,772897,22.3912,49.8261
 Galicia,Przemysl,Niżankowice,700033,22.8117,49.6797
 Galicia,Przemysl,Przemyśl,761168,22.7673,49.785
 Galicia,Przemyslany,Gliniany,708754,24.5139,49.8239
@@ -317,8 +331,8 @@ Galicia,Rudki,Rudki,695221,23.4867,49.6535
 Galicia,Rzeszów,Głogów,772086,21.9629,50.1512
 Galicia,Rzeszów,Rzeszów,759734,21.999,50.0413
 Galicia,Rzeszów,Tyczyn,756485,22.034,49.9638
-Galicia,Sambor,Łąka,702651,23.4993,49.5052
 Galicia,Sambor,Sambor,694864,23.2013,49.5162
+Galicia,Sambor,Łąka,702651,23.4993,49.5052
 Galicia,Sanok,Bukowsko,774776,22.0633,49.4804
 Galicia,Sanok,Rymanów,759843,21.8681,49.5765
 Galicia,Sanok,Sanok,759591,22.2056,49.5557
@@ -327,8 +341,8 @@ Galicia,Saybusch,Ślemień,3085584,19.3673,49.7183
 Galicia,Saybusch,Żywiec,3079855,19.1924,49.6853
 Galicia,Skalat,Grzymałów,708082,26.0139,49.3296
 Galicia,Skalat,Skałat,693700,25.976,49.4254
-Galicia,Sniatyn,Śniatyn,693365,25.5599,48.4488
 Galicia,Sniatyn,Zabłotów,687965,25.2852,48.467
+Galicia,Sniatyn,Śniatyn,693365,25.5599,48.4488
 Galicia,Sokal,Bełz,712471,24.0079,50.3826
 Galicia,Sokal,Sokal,693301,24.2809,50.4745
 Galicia,Stanislau,Halicz,709034,24.7275,49.1237
@@ -338,14 +352,14 @@ Galicia,Stary Sambor,Staremiasto,692702,23.0008,49.44
 Galicia,Stryj,Skole,693658,23.5136,49.0377
 Galicia,Stryj,Stryj,692372,23.8484,49.261
 Galicia,Strzyżów,Strzyżów,757957,21.7941,49.8707
-Galicia,Tarnobrzeg,Tarnobrzeg,757033,21.6794,50.573
 Galicia,Tarnobrzeg,Rozwadów,758445,22.0533,50.5829
+Galicia,Tarnobrzeg,Tarnobrzeg,757033,21.6794,50.573
 Galicia,Tarnopol,Mikulińce,701119,25.6069,49.3919
 Galicia,Tarnopol,Tarnopol,691650,25.5907,49.554
 Galicia,Tarnów,Tarnów,757026,20.987,50.0138
 Galicia,Tarnów,Tuchów,756634,21.0541,49.8948
-Galicia,Tlumacz,Tłumacz,691497,25.0038,48.8652
 Galicia,Tlumacz,Tyśmienica,690873,24.8469,48.9036
+Galicia,Tlumacz,Tłumacz,691497,25.0038,48.8652
 Galicia,Trembowla,Budzanów,711327,25.709,49.163
 Galicia,Trembowla,Trembowla,691693,25.6889,49.2997
 Galicia,Turka,Borynia,711672,23.0146,49.0662
@@ -363,27 +377,27 @@ Galicia,Zbaraż,Zbaraż,687455,25.7793,49.6616
 Galicia,Zloczów,Olesko,698598,24.8934,49.9623
 Galicia,Zloczów,Zborów,687449,25.1402,49.6649
 Galicia,Zloczów,Złoczów,686896,24.9038,49.8074
-Galicia,Łańcut,Łańcut,766810,22.2291,50.0687
 Galicia,Łańcut,Leżajsk,766332,22.4193,50.2626
+Galicia,Łańcut,Łańcut,766810,22.2291,50.0687
 Galicia,Żolkiew,Kulików,8468687,24.0782,49.9795
 Galicia,Żolkiew,Mosty,690155,24.14,50.2432
 Galicia,Żolkiew,Żółkiew,687093,23.9735,50.0575
 Galicia,Żydaczów,Mikołajów,700568,23.9779,49.5255
-Galicia,Żydaczów,Żórawno,686992,24.2819,49.26
 Galicia,Żydaczów,Żydaczów,618835,24.1392,49.3832
-Greece,Cyclades,Naxos,256632,25.3764,37.1056
+Galicia,Żydaczów,Żórawno,686992,24.2819,49.26
+Greece,Cyclades,Amorgos,265142,25.8982,36.8317
 Greece,Cyclades,Andros,265040,24.9367,37.8367
 Greece,Cyclades,Ermoupoli,262603,24.9429,37.4447
 Greece,Cyclades,Milos,256952,24.4265,36.7454
+Greece,Cyclades,Naxos,256632,25.3764,37.1056
 Greece,Cyclades,Thira,252920,25.4309,36.4211
-Greece,Cyclades,Amorgos,265142,25.8982,36.8317
 Greece,Greece,Arta,264559,20.9856,39.1601
 Greece,Greece,Karditsa,260989,21.9219,39.3648
-Greece,Greece,Trikala,252664,21.7684,39.5549
 Greece,Greece,Larisa,258576,22.4211,39.6285
+Greece,Greece,Trikala,252664,21.7684,39.5549
 Greece,Greece,Volos,251833,22.9477,39.3692
-Greece,Samos,Samos,254115,26.977,37.7543
 Greece,Samos,Karlovasi,256492,26.7049,37.7921
+Greece,Samos,Samos,254115,26.977,37.7543
 Hungary,Arad,Borosjenő,675606,21.8405,46.4337
 Hungary,Arad,Borossebes,667515,22.1167,46.3667
 Hungary,Arad,Elek,721189,21.25,46.5333
@@ -393,45 +407,47 @@ Hungary,Arad,Máriaradna,674733,21.6963,46.0909
 Hungary,Arad,Nagyhalmágy,676356,22.5833,46.2667
 Hungary,Arad,Tornova,664957,21.8,46.3167
 Hungary,Arad,Világos,666821,21.6333,46.2667
+Hungary,Arad (Stadt),Arad,686254,21.3167,46.1833
+Hungary,Baja (Stadt),Baja,3055685,18.9531,46.183
+Hungary,Bereg,Beregszász,712423,22.6445,48.2051
 Hungary,Bereg,Ilosva,707559,23.0406,48.3123
 Hungary,Bereg,Mezőkaszony,704778,22.4585,48.2541
 Hungary,Bereg,Munkács,700646,22.718,48.4425
 Hungary,Bereg,Szolyva,692129,22.9867,48.5474
-Hungary,Bereg,Beregszász,712423,22.6445,48.2051
-Hungary,Bihar,Bél,685129,21.9833,46.4833
 Hungary,Bihar,Belényes,685174,22.35,46.6667
 Hungary,Bihar,Berettyóújfalu,722324,21.5366,47.2236
 Hungary,Bihar,Biharkeresztes,722281,21.7167,47.1333
+Hungary,Bihar,Biharnagybajom,722278,21.2333,47.2167
+Hungary,Bihar,Bél,685129,21.9833,46.4833
 Hungary,Bihar,Cséffa,682452,21.7333,46.9167
 Hungary,Bihar,Derecske,721428,21.5667,47.35
-Hungary,Bihar,Élesd,686506,22.3969,47.0572
-Hungary,Bihar,Érmihályfalva,663692,22.15,47.5167
-Hungary,Bihar,Nagyvárad,671768,21.9183,47.0458
 Hungary,Bihar,Magyarcséke,682440,22.1833,46.85
 Hungary,Bihar,Margitta,673816,22.3333,47.35
 Hungary,Bihar,Nagyszalonta,668129,21.65,46.8
-Hungary,Bihar,Biharnagybajom,722278,21.2333,47.2167
+Hungary,Bihar,Nagyvárad,671768,21.9183,47.0458
 Hungary,Bihar,Szalárd,668243,22.05,47.2167
 Hungary,Bihar,Székelyhíd,668297,22.1,47.35
 Hungary,Bihar,Tenke,665072,21.933,46.7753
 Hungary,Bihar,Vaskoh,663135,22.4667,46.4667
+Hungary,Bihar,Élesd,686506,22.3969,47.0572
+Hungary,Bihar,Érmihályfalva,663692,22.15,47.5167
 Hungary,Bistritz-Naszód (Besztercze-N.),Beszterce,684657,24.5001,47.1332
 Hungary,Bistritz-Naszód (Besztercze-N.),Jád,674641,24.5667,47.1833
 Hungary,Bistritz-Naszód (Besztercze-N.),Naszód,8334783,24.4067,47.2833
 Hungary,Bistritz-Naszód (Besztercze-N.),Óradna,668772,24.8167,47.4167
 Hungary,Bács-Bodrog,Apatin,3204793,18.978,45.6726
-Hungary,Bács-Bodrog,Bácsalmás,3055760,19.3326,46.1265
 Hungary,Bács-Bodrog,Baja,3055685,18.9531,46.183
+Hungary,Bács-Bodrog,Bácsalmás,3055760,19.3326,46.1265
 Hungary,Bács-Bodrog,Hódság,3194209,19.2611,45.5067
 Hungary,Bács-Bodrog,Kula,3196973,19.5264,45.6089
-Hungary,Bács-Bodrog,Óbecse,792814,20.0333,45.6163
 Hungary,Bács-Bodrog,Palánka,3204674,19.3966,45.2497
 Hungary,Bács-Bodrog,Titel,785062,20.2944,45.2061
 Hungary,Bács-Bodrog,Topolya,3204672,19.6318,45.8152
-Hungary,Bács-Bodrog,Újvidék,3194360,19.8369,45.2517
 Hungary,Bács-Bodrog,Zenta,785965,20.0772,45.9275
 Hungary,Bács-Bodrog,Zombor,3190342,19.1122,45.7742
 Hungary,Bács-Bodrog,Zsablya,784068,20.0639,45.3722
+Hungary,Bács-Bodrog,Óbecse,792814,20.0333,45.6163
+Hungary,Bács-Bodrog,Újvidék,3194360,19.8369,45.2517
 Hungary,Békés,Békés,722439,21.1333,46.7667
 Hungary,Békés,Békéscsaba,722437,21.1,46.6833
 Hungary,Békés,Gyomaendrőd,720364,20.8333,46.9333
@@ -452,6 +468,7 @@ Hungary,Csongrád,Csongrád,721592,20.1424,46.7133
 Hungary,Csongrád,Kiskundorozsma,715429,20.1482,46.253
 Hungary,Csongrád,Mindszent,717591,20.1904,46.5236
 Hungary,Csongrád,Szentes,715337,20.2608,46.6583
+Hungary,Debreczin (Stadt),Debrecen,721472,21.6244,47.5317
 Hungary,Fogaras,Alsóárpás,686126,24.6167,45.7833
 Hungary,Fogaras,Fogaras,678499,24.9667,45.85
 Hungary,Fogaras,Sárkány,667350,25.1333,45.8333
@@ -461,19 +478,20 @@ Hungary,Großkokelburg (Nagy Küküllö),Medgyes,673634,24.35,46.1667
 Hungary,Großkokelburg (Nagy Küküllö),Nagysink,681827,24.8,45.9167
 Hungary,Großkokelburg (Nagy Küküllö),Segesvár,8436351,24.7928,46.2214
 Hungary,Großkokelburg (Nagy Küküllö),Szentágota,686616,24.6167,45.9667
-Hungary,Hajdu,Nádudvar,717449,21.1667,47.4167
+Hungary,"Großwardein (Nagyvárad, Stadt)",Nagyvárad,671768,21.9183,47.0458
 Hungary,Hajdu,Balmazújváros,722636,21.35,47.6167
+Hungary,Hajdu,Debrecen,721472,21.6244,47.5317
 Hungary,Hajdu,Hajdúböszörmény,720292,21.5167,47.6667
+Hungary,Hajdu,Hajdúhadház,720287,21.6667,47.6833
 Hungary,Hajdu,Hajdúnánás,720284,21.4333,47.85
 Hungary,Hajdu,Hajdúszoboszló,720276,21.4,47.45
-Hungary,Hajdu,Hajdúhadház,720287,21.6667,47.6833
+Hungary,Hajdu,Nádudvar,717449,21.1667,47.4167
 Hungary,Hajdu,Vámospércs,714265,21.9,47.5333
-Hungary,Hajdu,Debrecen,721472,21.6244,47.5317
 Hungary,Hermannstadt (Komitat Szeben),Nagydisznód,681502,24.15,45.7167
 Hungary,Hermannstadt (Komitat Szeben),Nagyszeben,667268,24.15,45.8
-Hungary,Hermannstadt (Komitat Szeben),Szászsebes,8299639,23.57,45.9547
 Hungary,Hermannstadt (Komitat Szeben),Szelistye,668153,23.8868,45.7963
 Hungary,Hermannstadt (Komitat Szeben),Szerdahely,8334657,23.7833,45.8833
+Hungary,Hermannstadt (Komitat Szeben),Szászsebes,8299639,23.57,45.9547
 Hungary,Hermannstadt (Komitat Szeben),Újegyház,672176,24.45,45.9
 Hungary,Hunyad,Algyógy,677520,23.2,45.9167
 Hungary,Hunyad,Brád,683974,22.7833,46.1333
@@ -485,15 +503,16 @@ Hungary,Hunyad,Petrozsény,670938,23.3667,45.4167
 Hungary,Hunyad,Puj,669501,23.1,45.5167
 Hungary,Hunyad,Szászváros,8334718,23.1994,45.8403
 Hungary,Hunyad,Vajdahunyad,675918,22.9,45.75
+Hungary,Háromszék,Kovászna,680430,26.1833,45.85
 Hungary,Háromszék,Kézdivásárhely,665000,26.1333,46.0
 Hungary,Háromszék,Nagyajta,686597,25.55,45.9667
-Hungary,Háromszék,Kovászna,680430,26.1833,45.85
 Hungary,Háromszék,Sepsiszentgyörgy,667303,25.7833,45.8667
-Hungary,Jazygien (Jász-Nagy-Kún-Szolnok),Kunszentmárton,718312,20.2888,46.8392
+Hungary,Hódmezö-Vásárhely (Stadt),Hódmezővásárhely,719965,20.3333,46.4167
 Hungary,Jazygien (Jász-Nagy-Kún-Szolnok),Karcag,719404,20.9333,47.3167
+Hungary,Jazygien (Jász-Nagy-Kún-Szolnok),Kunszentmárton,718312,20.2888,46.8392
 Hungary,Jazygien (Jász-Nagy-Kún-Szolnok),Mezőtúr,717635,20.6333,47.0
-Hungary,Jazygien (Jász-Nagy-Kún-Szolnok),Tiszafüred,714772,20.7667,47.6167
 Hungary,Jazygien (Jász-Nagy-Kún-Szolnok),Szolnok,715126,20.1984,47.1807
+Hungary,Jazygien (Jász-Nagy-Kún-Szolnok),Tiszafüred,714772,20.7667,47.6167
 Hungary,"Klausenburg (Kolozs, Komitat)",Bánffyhunyad,675937,23.05,46.8667
 Hungary,"Klausenburg (Kolozs, Komitat)",Gyalu,677283,23.3617,46.7325
 Hungary,"Klausenburg (Kolozs, Komitat)",Hídalmás,676212,23.2833,47.0667
@@ -502,55 +521,60 @@ Hungary,"Klausenburg (Kolozs, Komitat)",Mezőörményes,664127,24.3667,46.7667
 Hungary,"Klausenburg (Kolozs, Komitat)",Mócs,672983,24.0333,46.8
 Hungary,"Klausenburg (Kolozs, Komitat)",Nagysármás,667965,24.1667,46.7536
 Hungary,"Klausenburg (Kolozs, Komitat)",Teke,665371,24.5167,46.9167
+Hungary,"Klausenburg (Kolozsvár, Stadt)",Kolozsvár,681290,23.6,46.7667
 Hungary,Kleinkokelburg (Kis-Küküllö),Dicsőszentmárton,664963,24.2966,46.3319
 Hungary,Kleinkokelburg (Kis-Küküllö),Erzsébetváros,678704,24.5667,46.2333
 Hungary,Kleinkokelburg (Kis-Küküllö),Hosszúaszó,663677,24.0454,46.1259
 Hungary,Kleinkokelburg (Kis-Küküllö),Radnót,675726,24.2333,46.4533
-Hungary,Krassó-Szörény,Bálinc,685615,21.8536,45.8125
 Hungary,Krassó-Szörény,Boksánbánya,684490,21.7092,45.3733
 Hungary,Krassó-Szörény,Bozovics,683985,22.0017,44.9389
+Hungary,Krassó-Szörény,Bálinc,685615,21.8536,45.8125
 Hungary,Krassó-Szörény,Facsád,678490,22.1833,45.85
 Hungary,Krassó-Szörény,Jám,675845,21.3973,45.0093
 Hungary,Krassó-Szörény,Karánsebes,682729,22.2167,45.4167
 Hungary,Krassó-Szörény,Lugos,674531,21.9031,45.6886
 Hungary,Krassó-Szörény,Marosberkes,684822,22.1667,45.9667
 Hungary,Krassó-Szörény,Oravicabánya,671746,21.6894,45.0325
+Hungary,Krassó-Szörény,Orsova,671681,22.3962,44.723
 Hungary,Krassó-Szörény,Resicabánya,668954,21.8892,45.3008
 Hungary,Krassó-Szörény,Szákul,668300,22.1167,45.5667
 Hungary,Krassó-Szörény,Teregova,665235,22.2833,45.15
 Hungary,Krassó-Szörény,Újmoldova,672912,21.6669,44.7375
-Hungary,Krassó-Szörény,Orsova,671681,22.3962,44.723
 Hungary,Kronstadt (Brassó),Barcaföldvár,678361,25.6,45.8167
-Hungary,Kronstadt (Brassó),Feketehalom,681179,25.45,45.7
 Hungary,Kronstadt (Brassó),Brassó,683844,25.6061,45.6486
+Hungary,Kronstadt (Brassó),Feketehalom,681179,25.45,45.7
 Hungary,Kronstadt (Brassó),Hosszúfalu,668314,25.711,45.6167
+Hungary,"Maria Theresiopel (Szabadka, Stadt)",Szabadka,3189595,19.6667,46.1
+Hungary,Maros-Torda,Magyarrégen,668997,24.7022,46.7742
 Hungary,Maros-Torda,Marosvásárhely,665004,24.5575,46.5425
 Hungary,Maros-Torda,Nyárádszereda,673439,24.8,46.53
 Hungary,Maros-Torda,Szászrégen,668997,24.7022,46.7742
-Hungary,Maros-Torda,Magyarrégen,668997,24.7022,46.7742
-Hungary,Máramaros,Huszt,706165,23.2979,48.1719
+Hungary,Maros-Vásárhely (Stadt),Marosvásárhely,665004,24.5575,46.5425
+Hungary,Máramaros,Aknasugatag,672021,23.9333,47.7833
+Hungary,Máramaros,Dolha,709808,23.2811,48.3665
 Hungary,Máramaros,Dragomérfalva,678917,24.2914,47.6669
-Hungary,Máramaros,Ökörmező,701299,23.5009,48.5243
+Hungary,Máramaros,Felsővisó,8334765,24.4264,47.7111
+Hungary,Máramaros,Huszt,706165,23.2979,48.1719
 Hungary,Máramaros,Máramarossziget,667227,23.886,47.932
 Hungary,Máramaros,Taracköz,691663,23.699,47.9977
 Hungary,Máramaros,Técső,690906,23.5717,48.0109
-Hungary,Máramaros,Felsővisó,8334765,24.4264,47.7111
-Hungary,Máramaros,Aknasugatag,672021,23.9333,47.7833
-Hungary,Máramaros,Dolha,709808,23.2811,48.3665
+Hungary,Máramaros,Ökörmező,701299,23.5009,48.5243
 Hungary,Máramaros,Рахів,695859,24.2031,48.0547
+Hungary,"Neusatz (Ujvidék, Stadt)",Újvidék,3194360,19.8369,45.2517
+Hungary,Pancsova (Stadt),Pancsova,787237,20.6417,44.8718
+Hungary,Pest (Pest-Pilis-Solt-Kis-Kún),Dunavecse,3053432,18.9713,46.9148
 Hungary,Pest (Pest-Pilis-Solt-Kis-Kún),Kalocsa,3050719,18.9728,46.5298
-Hungary,Pest (Pest-Pilis-Solt-Kis-Kún),Kiskőrös,3049896,19.2853,46.6214
 Hungary,Pest (Pest-Pilis-Solt-Kis-Kún),Kiskunfélegyháza,3049885,19.8446,46.7121
 Hungary,Pest (Pest-Pilis-Solt-Kis-Kún),Kiskunhalas,3049880,19.4848,46.434
+Hungary,Pest (Pest-Pilis-Solt-Kis-Kún),Kiskőrös,3049896,19.2853,46.6214
 Hungary,Pest (Pest-Pilis-Solt-Kis-Kún),Kunszentmiklós,3049100,19.1258,47.027
-Hungary,Pest (Pest-Pilis-Solt-Kis-Kún),Dunavecse,3053432,18.9713,46.9148
-Hungary,Szabolcs,Tiszalök,714742,21.3833,48.0167
 Hungary,Szabolcs,Gávavencsellő,720581,21.5737,48.1667
+Hungary,Szabolcs,Kemecse,719260,21.8062,48.0753
 Hungary,Szabolcs,Kisvárda,718739,22.0833,48.2167
+Hungary,Szabolcs,Mándok,717853,22.1911,48.3215
 Hungary,Szabolcs,Nagykálló,717281,21.8408,47.8749
 Hungary,Szabolcs,Nyírbátor,716948,22.1333,47.8333
-Hungary,Szabolcs,Kemecse,719260,21.8062,48.0753
-Hungary,Szabolcs,Mándok,717853,22.1911,48.3215
+Hungary,Szabolcs,Tiszalök,714742,21.3833,48.0167
 Hungary,Szatmár,Csenger,721789,22.681,47.8358
 Hungary,Szatmár,Erdőd,686206,22.8833,47.6333
 Hungary,Szatmár,Fehérgyarmat,720988,22.5167,47.9833
@@ -560,6 +584,8 @@ Hungary,Szatmár,Nagykároly,682685,22.4667,47.6833
 Hungary,Szatmár,Nagysomkút,666474,23.4667,47.5167
 Hungary,Szatmár,Szatmárnémeti,667873,22.8625,47.7993
 Hungary,Szatmár,Szinérváralja,667436,23.2853,47.7478
+Hungary,Szatmár-Németi (Stadt),Szatmárnémeti,667873,22.8625,47.7993
+Hungary,"Szegedin (Szeged, Stadt)",Szeged,715429,20.1482,46.253
 Hungary,Szilágy,Kraszna,11808619,22.871,47.1628
 Hungary,Szilágy,Szilágycseh,682442,23.1749,47.4118
 Hungary,Szilágy,Szilágysomlyó,667101,22.8,47.2333
@@ -578,11 +604,12 @@ Hungary,Temes,Csák,681971,21.1286,45.5081
 Hungary,Temes,Detta,679456,21.2244,45.3889
 Hungary,Temes,Fehértemplom,792794,21.4172,44.8975
 Hungary,Temes,Kevevára,789168,20.9761,44.7475
-Hungary,Temes,Temesvár,665087,21.2257,45.7537
 Hungary,Temes,Lippa,674733,21.6963,46.0909
 Hungary,Temes,Temesrékás,669058,21.5008,45.7989
+Hungary,Temes,Temesvár,665087,21.2257,45.7537
 Hungary,Temes,Versec,784136,21.3036,45.1167
 Hungary,Temes,Vinga,662811,21.2,46.0167
+Hungary,Temesvár (Stadt),Temesvár,665087,21.2257,45.7537
 Hungary,Torda-Aranyos,Alsójára,675817,23.5167,46.55
 Hungary,Torda-Aranyos,Felvinc,664200,23.8131,46.4039
 Hungary,Torda-Aranyos,Marosludas,674539,24.0961,46.4778
@@ -598,8 +625,8 @@ Hungary,Torontál,Nagybecskerek,783814,20.3819,45.3836
 Hungary,Torontál,Nagykikinda,789518,20.4653,45.8297
 Hungary,Torontál,Nagyszentmiklós,666973,20.6333,46.0833
 Hungary,Torontál,Pancsova,787237,20.6417,44.8718
-Hungary,Torontál,Párdány,788073,20.8068,45.5382
 Hungary,Torontál,Perjámos,671138,20.8667,46.05
+Hungary,Torontál,Párdány,788073,20.8068,45.5382
 Hungary,Torontál,Törökbecse,787610,20.1356,45.5986
 Hungary,Torontál,Törökkanizsa,787600,20.1,46.05
 Hungary,Torontál,Zsombolya,675223,20.7172,45.7914
@@ -607,31 +634,33 @@ Hungary,Udvarhely,Oklánd,672031,25.4167,46.1667
 Hungary,Udvarhely,Parajd,669735,25.1333,46.55
 Hungary,Udvarhely,Székelykeresztúr,680148,25.0333,46.2833
 Hungary,Udvarhely,Székelyudvarhely,671964,25.3,46.3
-Hungary,Ugocsa,Nagyszőlős,688746,23.0362,48.1413
 Hungary,Ugocsa,Halmi,676351,23.0167,47.9667
+Hungary,Ugocsa,Nagyszőlős,688746,23.0362,48.1413
 Hungary,Ung,Nagyberezna,690197,22.4612,48.8934
 Hungary,Ung,Nagykapos,723265,22.0804,48.552
 Hungary,Ung,Szobránc,723554,22.1814,48.7445
 Hungary,Ung,Ungvár,690548,22.2947,48.6242
 Hungary,Unter-Weißenburg (Alsó-Fehér),Alvinc,10861430,23.4861,45.9946
 Hungary,Unter-Weißenburg (Alsó-Fehér),Balázsfalva,684612,23.9158,46.1751
-Hungary,Unter-Weißenburg (Alsó-Fehér),Vízakna,672023,24.05,45.8833
 Hungary,Unter-Weißenburg (Alsó-Fehér),Magyarigen,675703,23.5167,46.15
 Hungary,Unter-Weißenburg (Alsó-Fehér),Marosújvár,672024,23.85,46.3833
 Hungary,Unter-Weißenburg (Alsó-Fehér),Nagyenyed,686590,23.7213,46.3101
 Hungary,Unter-Weißenburg (Alsó-Fehér),Tövis,665316,23.68,46.2
 Hungary,Unter-Weißenburg (Alsó-Fehér),Verespatak,668639,23.1337,46.3067
-Hungary,Zemplin (Zemplén),Királyhelmec,724411,21.9794,48.4234
+Hungary,Unter-Weißenburg (Alsó-Fehér),Vízakna,672023,24.05,45.8833
+Hungary,Versecz (Stadt),Versec,784136,21.3036,45.1167
 Hungary,Zemplin (Zemplén),Gálszécs,723637,21.661,48.7007
 Hungary,Zemplin (Zemplén),Homonna,724627,21.9163,48.9371
+Hungary,Zemplin (Zemplén),Királyhelmec,724411,21.9794,48.4234
+Hungary,Zemplin (Zemplén),Mezőlaborc,724156,21.9007,49.2719
 Hungary,Zemplin (Zemplén),Nagymihály,724144,21.9195,48.7543
-Hungary,Zemplin (Zemplén),Sátoraljaújhely,715839,21.6587,48.3949
 Hungary,Zemplin (Zemplén),Szerencs,715302,21.2097,48.1599
+Hungary,Zemplin (Zemplén),Szinna,723559,22.151,48.9886
 Hungary,Zemplin (Zemplén),Sztropkó,723455,21.6522,49.2021
+Hungary,Zemplin (Zemplén),Sátoraljaújhely,715839,21.6587,48.3949
 Hungary,Zemplin (Zemplén),Tokaj,714659,21.4092,48.1172
 Hungary,Zemplin (Zemplén),Varannó,723195,21.6848,48.8884
-Hungary,Zemplin (Zemplén),Szinna,723559,22.151,48.9886
-Hungary,Zemplin (Zemplén),Mezőlaborc,724156,21.9007,49.2719
+Hungary,Zombor (Stadt),Zombor,3190342,19.1122,45.7742
 Kingdom of Poland,Варшавская: Блонский,Błonie,775820,20.6171,52.1985
 Kingdom of Poland,Варшавская: Варшавский,Warsaw,756135,21.0118,52.2298
 Kingdom of Poland,Варшавская: Влоцлавский,Włocławek,3081741,19.0678,52.6482
@@ -709,240 +738,239 @@ Kingdom of Poland,Седлецкая: Луковский,Łuków,765749,22.3796,
 Kingdom of Poland,Седлецкая: Радинский,Radzyń Podlaski,760680,22.6167,51.7833
 Kingdom of Poland,Седлецкая: Седлецкий,Siedlce,759412,22.2901,52.1677
 Kingdom of Poland,Седлецкая: Соколовский,Sokołów Podlaski,758626,22.2531,52.4068
-Montenegro,Total,Cetinje,3202641,18.9142,42.3906
-Montenegro,Total,Podgorica,3193044,19.2631,42.4412
-Montenegro,Total,Nikšić,3194494,18.9445,42.7731
-Montenegro,Total,Kolašin,3197896,19.5165,42.8223
-Montenegro,Total,Bar,3204509,19.0984,42.0937
-Montenegro,Total,Ulcinj,3188516,19.2244,41.9294
-Montenegro,Total,Danilovgrad,3202194,19.1461,42.5538
 Montenegro,Total,Andrijevica,3204816,19.7919,42.7339
-Ottoman Empire,Mut. Tchataldja,Çatalca,749644,28.4597,41.1407
+Montenegro,Total,Bar,3204509,19.0984,42.0937
+Montenegro,Total,Cetinje,3202641,18.9142,42.3906
+Montenegro,Total,Danilovgrad,3202194,19.1461,42.5538
+Montenegro,Total,Kolašin,3197896,19.5165,42.8223
+Montenegro,Total,Nikšić,3194494,18.9445,42.7731
+Montenegro,Total,Podgorica,3193044,19.2631,42.4412
+Montenegro,Total,Ulcinj,3188516,19.2244,41.9294
 Ottoman Empire,Mut. Tchataldja,Büyükçekmece,6947641,28.585,41.0207
 Ottoman Empire,Mut. Tchataldja,Silivri,739634,28.2464,41.0739
-Ottoman Empire,Vil. d'Andrinople,Edirne,747712,26.556,41.6772
-Ottoman Empire,Vil. d'Andrinople,Svilengrad,726546,26.1977,41.7684
-Ottoman Empire,Vil. d'Andrinople,Didymoteicho,736447,26.4938,41.349
-Ottoman Empire,Vil. d'Andrinople,Ivaylovgrad,730837,26.1249,41.5267
-Ottoman Empire,Vil. d'Andrinople,Uzunköprü,738251,26.686,41.2691
-Ottoman Empire,Vil. d'Andrinople,Havsa,745719,26.8221,41.549
-Ottoman Empire,Vil. d'Andrinople,Kırklareli,743166,27.2252,41.7351
-Ottoman Empire,Vil. d'Andrinople,Malko Tarnovo,729322,27.5248,41.9796
-Ottoman Empire,Vil. d'Andrinople,Lüleburgaz,741855,27.3575,41.4017
-Ottoman Empire,Vil. d'Andrinople,Vize,738154,27.7673,41.5763
+Ottoman Empire,Mut. Tchataldja,Çatalca,749644,28.4597,41.1407
 Ottoman Empire,Vil. d'Andrinople,Ahtopol,733722,27.9436,42.1001
-Ottoman Empire,Vil. d'Andrinople,Kıyıköy,743093,28.0948,41.6337
-Ottoman Empire,Vil. d'Andrinople,Babaeski,751371,27.0966,41.4281
-Ottoman Empire,Vil. d'Andrinople,Tekirdağ,738927,27.511,40.9781
-Ottoman Empire,Vil. d'Andrinople,Çorlu,748893,27.8009,41.1607
-Ottoman Empire,Vil. d'Andrinople,Malkara,741771,26.902,40.891
-Ottoman Empire,Vil. d'Andrinople,Hayrabolu,745697,27.1069,41.2131
-Ottoman Empire,Vil. d'Andrinople,Gelibolu,746983,26.6717,40.4084
-Ottoman Empire,Vil. d'Andrinople,Eceabat,747728,26.3574,40.1842
-Ottoman Empire,Vil. d'Andrinople,Şarköy,740000,27.1156,40.614
-Ottoman Empire,Vil. d'Andrinople,Mürefte,741433,27.2464,40.6681
-Ottoman Empire,Vil. d'Andrinople,Keşan,743439,26.6327,40.8552
 Ottoman Empire,Vil. d'Andrinople,Alexandroupoli,736928,25.8764,40.8499
-Ottoman Empire,Vil. d'Andrinople,Soufli,734187,26.2994,41.1919
-Ottoman Empire,Vil. d'Andrinople,Enez,747503,26.0825,40.7247
-Ottoman Empire,Vil. d'Andrinople,Komotini,735640,25.4059,41.1176
-Ottoman Empire,Vil. d'Andrinople,Xanthi,733840,24.888,41.1349
-Ottoman Empire,Vil. d'Andrinople,Krumovgrad,729896,25.6548,41.4713
-Ottoman Empire,Vil. d'Andrinople,Smolyan,727030,24.712,41.5744
 Ottoman Empire,Vil. d'Andrinople,Ardino,733638,25.1337,41.5832
+Ottoman Empire,Vil. d'Andrinople,Babaeski,751371,27.0966,41.4281
+Ottoman Empire,Vil. d'Andrinople,Didymoteicho,736447,26.4938,41.349
+Ottoman Empire,Vil. d'Andrinople,Eceabat,747728,26.3574,40.1842
+Ottoman Empire,Vil. d'Andrinople,Edirne,747712,26.556,41.6772
+Ottoman Empire,Vil. d'Andrinople,Enez,747503,26.0825,40.7247
+Ottoman Empire,Vil. d'Andrinople,Gelibolu,746983,26.6717,40.4084
+Ottoman Empire,Vil. d'Andrinople,Havsa,745719,26.8221,41.549
+Ottoman Empire,Vil. d'Andrinople,Hayrabolu,745697,27.1069,41.2131
+Ottoman Empire,Vil. d'Andrinople,Ivaylovgrad,730837,26.1249,41.5267
+Ottoman Empire,Vil. d'Andrinople,Keşan,743439,26.6327,40.8552
+Ottoman Empire,Vil. d'Andrinople,Komotini,735640,25.4059,41.1176
+Ottoman Empire,Vil. d'Andrinople,Krumovgrad,729896,25.6548,41.4713
+Ottoman Empire,Vil. d'Andrinople,Kırklareli,743166,27.2252,41.7351
+Ottoman Empire,Vil. d'Andrinople,Kıyıköy,743093,28.0948,41.6337
+Ottoman Empire,Vil. d'Andrinople,Lüleburgaz,741855,27.3575,41.4017
+Ottoman Empire,Vil. d'Andrinople,Malkara,741771,26.902,40.891
+Ottoman Empire,Vil. d'Andrinople,Malko Tarnovo,729322,27.5248,41.9796
+Ottoman Empire,Vil. d'Andrinople,Mürefte,741433,27.2464,40.6681
+Ottoman Empire,Vil. d'Andrinople,Smolyan,727030,24.712,41.5744
+Ottoman Empire,Vil. d'Andrinople,Soufli,734187,26.2994,41.1919
+Ottoman Empire,Vil. d'Andrinople,Svilengrad,726546,26.1977,41.7684
+Ottoman Empire,Vil. d'Andrinople,Tekirdağ,738927,27.511,40.9781
+Ottoman Empire,Vil. d'Andrinople,Uzunköprü,738251,26.686,41.2691
+Ottoman Empire,Vil. d'Andrinople,Vize,738154,27.7673,41.5763
+Ottoman Empire,Vil. d'Andrinople,Xanthi,733840,24.888,41.1349
 Ottoman Empire,Vil. d'Andrinople,Zlatograd,725271,25.0961,41.3795
+Ottoman Empire,Vil. d'Andrinople,Çorlu,748893,27.8009,41.1607
+Ottoman Empire,Vil. d'Andrinople,Şarköy,740000,27.1156,40.614
 Ottoman Empire,Vil. d'Andrinople,Кърджали,729794,25.3658,41.645
-Ottoman Empire,Vil. d'Janina,Ioannina,261779,20.8519,39.6634
-Ottoman Empire,Vil. d'Janina,Paramythia,255760,20.5111,39.4711
-Ottoman Empire,Vil. d'Janina,Filiates,262420,20.3119,39.6011
-Ottoman Empire,Vil. d'Janina,Leskovik,782535,20.5972,40.1514
-Ottoman Empire,Vil. d'Janina,Konitsa,735636,20.7567,40.0486
-Ottoman Empire,Vil. d'Janina,Gjirokastër,783148,20.1389,40.0758
-Ottoman Empire,Vil. d'Janina,Delvinë,363383,20.0978,39.9511
-Ottoman Empire,Vil. d'Janina,Sarandë,363243,20.0048,39.8753
-Ottoman Empire,Vil. d'Janina,Përmet,782070,20.3517,40.2336
-Ottoman Empire,Vil. d'Janina,Tepelenë,781443,20.0192,40.2958
-Ottoman Empire,Vil. d'Janina,Himarë,3185377,19.7447,40.1017
-Ottoman Empire,Vil. d'Janina,Preveza,254698,20.7505,38.9562
-Ottoman Empire,Vil. d'Janina,Louros,258091,20.7561,39.166
-Ottoman Empire,Vil. d'Janina,Margariti,257695,20.4389,39.3582
 Ottoman Empire,Vil. d'Janina,Berat,3186084,19.9522,40.7058
-Ottoman Empire,Vil. d'Janina,Vlorë,3183719,19.4838,40.4696
-Ottoman Empire,Vil. d'Janina,Lushnjë,3184862,19.705,40.9419
+Ottoman Empire,Vil. d'Janina,Delvinë,363383,20.0978,39.9511
 Ottoman Empire,Vil. d'Janina,Fier,3185672,19.5582,40.7251
-Ottoman Empire,Vil. de Constantinople,Istanbul,745044,28.9497,41.0138
-Ottoman Empire,Vil. de Constantinople,Üsküdar,738329,29.0137,41.0227
+Ottoman Empire,Vil. d'Janina,Filiates,262420,20.3119,39.6011
+Ottoman Empire,Vil. d'Janina,Gjirokastër,783148,20.1389,40.0758
+Ottoman Empire,Vil. d'Janina,Himarë,3185377,19.7447,40.1017
+Ottoman Empire,Vil. d'Janina,Ioannina,261779,20.8519,39.6634
+Ottoman Empire,Vil. d'Janina,Konitsa,735636,20.7567,40.0486
+Ottoman Empire,Vil. d'Janina,Leskovik,782535,20.5972,40.1514
+Ottoman Empire,Vil. d'Janina,Louros,258091,20.7561,39.166
+Ottoman Empire,Vil. d'Janina,Lushnjë,3184862,19.705,40.9419
+Ottoman Empire,Vil. d'Janina,Margariti,257695,20.4389,39.3582
+Ottoman Empire,Vil. d'Janina,Paramythia,255760,20.5111,39.4711
+Ottoman Empire,Vil. d'Janina,Preveza,254698,20.7505,38.9562
+Ottoman Empire,Vil. d'Janina,Përmet,782070,20.3517,40.2336
+Ottoman Empire,Vil. d'Janina,Sarandë,363243,20.0048,39.8753
+Ottoman Empire,Vil. d'Janina,Tepelenë,781443,20.0192,40.2958
+Ottoman Empire,Vil. d'Janina,Vlorë,3183719,19.4838,40.4696
 Ottoman Empire,Vil. de Constantinople,Beykoz,750662,29.0906,41.1439
-Ottoman Empire,Vil. de Constantinople,Kartal,743932,29.1886,40.9049
 Ottoman Empire,Vil. de Constantinople,Gebze,747014,29.4307,40.8028
+Ottoman Empire,Vil. de Constantinople,Istanbul,745044,28.9497,41.0138
+Ottoman Empire,Vil. de Constantinople,Kartal,743932,29.1886,40.9049
+Ottoman Empire,Vil. de Constantinople,Üsküdar,738329,29.0137,41.0227
 Ottoman Empire,Vil. de Constantinople,Şile,739636,29.6108,41.1789
-Ottoman Empire,Vil. de Kossovo,Skopje,785842,21.4314,41.9965
-Ottoman Empire,Vil. de Kossovo,Štip,785482,22.1958,41.7458
-Ottoman Empire,Vil. de Kossovo,Kratovo,789091,22.1817,42.0791
-Ottoman Empire,Vil. de Kossovo,Pehčevo,787147,22.8898,41.7625
-Ottoman Empire,Vil. de Kossovo,Kumanovo,788886,21.7158,42.1328
-Ottoman Empire,Vil. de Kossovo,Kriva Palanka,789045,22.3339,42.202
-Ottoman Empire,Vil. de Kossovo,Kačanik,789721,21.2594,42.2319
-Ottoman Empire,Vil. de Kossovo,Priština,786714,21.1669,42.6727
-Ottoman Empire,Vil. de Kossovo,Vučitrn,784097,20.9675,42.8231
-Ottoman Empire,Vil. de Kossovo,Gnjilane,790674,21.4699,42.4605
-Ottoman Empire,Vil. de Kossovo,Preševo,786772,21.6492,42.3092
-Ottoman Empire,Vil. de Kossovo,Kosovska Mitrovica,789225,20.8667,42.8833
-Ottoman Empire,Vil. de Kossovo,Novi Pazar,787595,20.5122,43.1367
-Ottoman Empire,Vil. de Kossovo,Peć,787157,20.2883,42.6591
-Ottoman Empire,Vil. de Kossovo,Đakovica,791646,20.4308,42.3803
-Ottoman Empire,Vil. de Kossovo,Gusinje,3199463,19.8339,42.5619
 Ottoman Empire,Vil. de Kossovo,Berane,3199071,19.8728,42.8433
-Ottoman Empire,Vil. de Kossovo,Rožaje,786234,20.1665,42.833
-Ottoman Empire,Vil. de Kossovo,Prizren,786712,20.7397,42.2139
-Ottoman Empire,Vil. de Kossovo,Tetovo,785082,20.9714,42.0099
-Ottoman Empire,Vil. de Kossovo,Gostivar,790295,20.908,41.7963
-Ottoman Empire,Vil. de Kossovo,Sjenica,3190776,19.9994,43.2731
-Ottoman Empire,Vil. de Kossovo,Nova Varoš,3194407,19.8114,43.4606
 Ottoman Empire,Vil. de Kossovo,Bijelo Polje,3204176,19.7476,43.0383
-Ottoman Empire,Vil. de Kossovo,Pljevlja,3193161,19.3584,43.3567
-Ottoman Empire,Vil. de Kossovo,Prijepolje,3192404,19.6487,43.39
-Ottoman Empire,Vil. de Kossovo,Priboj,835919,20.7004,43.4012
+Ottoman Empire,Vil. de Kossovo,Gnjilane,790674,21.4699,42.4605
+Ottoman Empire,Vil. de Kossovo,Gostivar,790295,20.908,41.7963
+Ottoman Empire,Vil. de Kossovo,Gusinje,3199463,19.8339,42.5619
+Ottoman Empire,Vil. de Kossovo,Kačanik,789721,21.2594,42.2319
+Ottoman Empire,Vil. de Kossovo,Kosovska Mitrovica,789225,20.8667,42.8833
+Ottoman Empire,Vil. de Kossovo,Kratovo,789091,22.1817,42.0791
+Ottoman Empire,Vil. de Kossovo,Kriva Palanka,789045,22.3339,42.202
 Ottoman Empire,Vil. de Kossovo,Kukës,782661,20.4219,42.0769
+Ottoman Empire,Vil. de Kossovo,Kumanovo,788886,21.7158,42.1328
+Ottoman Empire,Vil. de Kossovo,Nova Varoš,3194407,19.8114,43.4606
+Ottoman Empire,Vil. de Kossovo,Novi Pazar,787595,20.5122,43.1367
+Ottoman Empire,Vil. de Kossovo,Pehčevo,787147,22.8898,41.7625
+Ottoman Empire,Vil. de Kossovo,Peć,787157,20.2883,42.6591
+Ottoman Empire,Vil. de Kossovo,Pljevlja,3193161,19.3584,43.3567
+Ottoman Empire,Vil. de Kossovo,Preševo,786772,21.6492,42.3092
+Ottoman Empire,Vil. de Kossovo,Priboj,3192450,19.5252,43.5831
+Ottoman Empire,Vil. de Kossovo,Prijepolje,3192404,19.6487,43.39
+Ottoman Empire,Vil. de Kossovo,Prizren,786712,20.7397,42.2139
+Ottoman Empire,Vil. de Kossovo,Priština,786714,21.1669,42.6727
 Ottoman Empire,Vil. de Kossovo,Radoviš,786565,22.4647,41.6383
-Ottoman Empire,Vil. de Kossovo,Radovish,786565,22.4647,41.6383
+Ottoman Empire,Vil. de Kossovo,Rožaje,786234,20.1665,42.833
+Ottoman Empire,Vil. de Kossovo,Sjenica,3190776,19.9994,43.2731
+Ottoman Empire,Vil. de Kossovo,Skopje,785842,21.4314,41.9965
+Ottoman Empire,Vil. de Kossovo,Tetovo,785082,20.9714,42.0099
+Ottoman Empire,Vil. de Kossovo,Vučitrn,784097,20.9675,42.8231
+Ottoman Empire,Vil. de Kossovo,Đakovica,791646,20.4308,42.3803
+Ottoman Empire,Vil. de Kossovo,Štip,785482,22.1958,41.7458
 Ottoman Empire,Vil. de Monastir,Bitola,792578,21.3355,41.0323
-Ottoman Empire,Vil. de Monastir,Prilep,786735,21.5537,41.3456
-Ottoman Empire,Vil. de Monastir,Florina,736229,21.4098,40.782
-Ottoman Empire,Vil. de Monastir,Kičevo,789527,20.9587,41.5127
-Ottoman Empire,Vil. de Monastir,Ohrid,787487,20.8017,41.117
-Ottoman Empire,Vil. de Monastir,Servia,734328,21.9944,40.1797
-Ottoman Empire,Vil. de Monastir,Kozani,735563,21.7898,40.2993
-Ottoman Empire,Vil. de Monastir,Ptolemaida,734426,21.6786,40.5147
-Ottoman Empire,Vil. de Monastir,Neapoli,734991,21.3877,40.3127
-Ottoman Empire,Vil. de Monastir,Grevena,736151,21.4274,40.0845
-Ottoman Empire,Vil. de Monastir,Debar,791606,20.522,41.5229
 Ottoman Empire,Vil. de Monastir,Burrel,783493,20.0089,41.6103
-Ottoman Empire,Vil. de Monastir,Peshkopi,782061,20.4286,41.685
-Ottoman Empire,Vil. de Monastir,Rostuša,786238,20.6,41.61
-Ottoman Empire,Vil. de Monastir,Elbasan,783263,20.0822,41.1114
-Ottoman Empire,Vil. de Monastir,Gramsh,783059,20.1844,40.8697
-Ottoman Empire,Vil. de Monastir,Përrenjas,781920,20.5489,41.0731
-Ottoman Empire,Vil. de Monastir,Korçë,782756,20.7808,40.6186
-Ottoman Empire,Vil. de Monastir,Pogradec,781988,20.6525,40.9025
-Ottoman Empire,Vil. de Monastir,Ersekë,783259,20.6789,40.3378
-Ottoman Empire,Vil. de Monastir,Kastoria,735927,21.2634,40.5217
+Ottoman Empire,Vil. de Monastir,Debar,791606,20.522,41.5229
 Ottoman Empire,Vil. de Monastir,Elassona,262784,22.1886,39.8947
-Ottoman Empire,Vil. de Salonique,Thessaloniki,734077,22.9349,40.6407
-Ottoman Empire,Vil. de Salonique,Kassandreia,735948,23.4136,40.0483
-Ottoman Empire,Vil. de Salonique,Veroia,733905,22.2024,40.5244
+Ottoman Empire,Vil. de Monastir,Elbasan,783263,20.0822,41.1114
+Ottoman Empire,Vil. de Monastir,Ersekë,783259,20.6789,40.3378
+Ottoman Empire,Vil. de Monastir,Florina,736229,21.4098,40.782
+Ottoman Empire,Vil. de Monastir,Gramsh,783059,20.1844,40.8697
+Ottoman Empire,Vil. de Monastir,Grevena,736151,21.4274,40.0845
+Ottoman Empire,Vil. de Monastir,Kastoria,735927,21.2634,40.5217
+Ottoman Empire,Vil. de Monastir,Kičevo,789527,20.9587,41.5127
+Ottoman Empire,Vil. de Monastir,Korçë,782756,20.7808,40.6186
+Ottoman Empire,Vil. de Monastir,Kozani,735563,21.7898,40.2993
+Ottoman Empire,Vil. de Monastir,Neapoli,734991,21.3877,40.3127
+Ottoman Empire,Vil. de Monastir,Ohrid,787487,20.8017,41.117
+Ottoman Empire,Vil. de Monastir,Peshkopi,782061,20.4286,41.685
+Ottoman Empire,Vil. de Monastir,Pogradec,781988,20.6525,40.9025
+Ottoman Empire,Vil. de Monastir,Prilep,786735,21.5537,41.3456
+Ottoman Empire,Vil. de Monastir,Ptolemaida,734426,21.6786,40.5147
+Ottoman Empire,Vil. de Monastir,Përrenjas,781920,20.5489,41.0731
+Ottoman Empire,Vil. de Monastir,Rostuša,786238,20.6,41.61
+Ottoman Empire,Vil. de Monastir,Servia,734328,21.9944,40.1797
+Ottoman Empire,Vil. de Salonique,Blagoevgrad,733191,23.098,42.0146
+Ottoman Empire,Vil. de Salonique,Chrysoupoli,735747,24.6939,40.9856
+Ottoman Empire,Vil. de Salonique,Devin,732285,24.4,41.7433
+Ottoman Empire,Vil. de Salonique,Drama,736364,24.1473,41.1528
 Ottoman Empire,Vil. de Salonique,Edessa,736357,22.0475,40.8026
+Ottoman Empire,Vil. de Salonique,Eleftheroupoli,736330,24.2514,40.9139
+Ottoman Empire,Vil. de Salonique,Gevgelija,790744,22.5011,41.1429
 Ottoman Empire,Vil. de Salonique,Giannitsa,733776,22.4075,40.7919
-Ottoman Empire,Vil. de Salonique,Langadas,735481,23.0667,40.75
-Ottoman Empire,Vil. de Salonique,Kilkis,735736,22.8743,40.993
-Ottoman Empire,Vil. de Salonique,Katerini,735914,22.5061,40.2696
+Ottoman Empire,Vil. de Salonique,Gotse Delchev,731108,23.7333,41.5667
 Ottoman Empire,Vil. de Salonique,Karyes,735972,24.245,40.2572
+Ottoman Empire,Vil. de Salonique,Kassandreia,735948,23.4136,40.0483
+Ottoman Empire,Vil. de Salonique,Katerini,735914,22.5061,40.2696
+Ottoman Empire,Vil. de Salonique,Kavadarci,789541,22.0122,41.4334
+Ottoman Empire,Vil. de Salonique,Kavala,735861,24.4069,40.9396
+Ottoman Empire,Vil. de Salonique,Kilkis,735736,22.8743,40.993
+Ottoman Empire,Vil. de Salonique,Langadas,735481,23.0667,40.75
+Ottoman Empire,Vil. de Salonique,Melnik,729159,23.3933,41.523
+Ottoman Empire,Vil. de Salonique,Nea Zichni,734977,23.8287,41.032
+Ottoman Empire,Vil. de Salonique,Razlog,727689,23.4671,41.8863
+Ottoman Empire,Vil. de Salonique,Serres,734330,23.5476,41.085
+Ottoman Empire,Vil. de Salonique,Sidirokastro,734310,23.389,41.235
 Ottoman Empire,Vil. de Salonique,Star Dojran,785537,22.7186,41.1869
 Ottoman Empire,Vil. de Salonique,Strumica,785380,22.6429,41.4376
-Ottoman Empire,Vil. de Salonique,Kavadarci,789541,22.0122,41.4334
-Ottoman Empire,Vil. de Salonique,Gevgelija,790744,22.5011,41.1429
-Ottoman Empire,Vil. de Salonique,Serres,734330,23.5476,41.085
-Ottoman Empire,Vil. de Salonique,Nea Zichni,734977,23.8287,41.032
-Ottoman Empire,Vil. de Salonique,Sidirokastro,734310,23.389,41.235
-Ottoman Empire,Vil. de Salonique,Razlog,727689,23.4671,41.8863
-Ottoman Empire,Vil. de Salonique,Blagoevgrad,733191,23.098,42.0146
-Ottoman Empire,Vil. de Salonique,Melnik,729159,23.3933,41.523
-Ottoman Empire,Vil. de Salonique,Gotse Delchev,731108,23.7333,41.5667
-Ottoman Empire,Vil. de Salonique,Drama,736364,24.1473,41.1528
-Ottoman Empire,Vil. de Salonique,Kavala,735861,24.4069,40.9396
-Ottoman Empire,Vil. de Salonique,Chrysoupoli,735747,24.6939,40.9856
 Ottoman Empire,Vil. de Salonique,Thasos,734094,24.7094,40.7781
-Ottoman Empire,Vil. de Salonique,Eleftheroupoli,736330,24.2514,40.9139
-Ottoman Empire,Vil. de Salonique,Devin,732285,24.4,41.7433
+Ottoman Empire,Vil. de Salonique,Thessaloniki,734077,22.9349,40.6407
 Ottoman Empire,Vil. de Salonique,Veles,785058,21.772,41.7172
-Ottoman Empire,Vil. de Scutari,Shkodër,3184081,19.5126,42.0683
+Ottoman Empire,Vil. de Salonique,Veroia,733905,22.2024,40.5244
+Ottoman Empire,Vil. de Scutari,Durrës,3185728,19.4547,41.3235
+Ottoman Empire,Vil. de Scutari,Kavajë,3185211,19.5569,41.1856
+Ottoman Empire,Vil. de Scutari,Krujë,3185082,19.7928,41.5092
 Ottoman Empire,Vil. de Scutari,Lezhë,3184935,19.6436,41.7836
 Ottoman Empire,Vil. de Scutari,Orosh,782131,20.0833,41.8333
 Ottoman Empire,Vil. de Scutari,Pukë,3184388,19.8997,42.0444
-Ottoman Empire,Vil. de Scutari,Tuzi,3188584,19.3297,42.3658
-Ottoman Empire,Vil. de Scutari,Durrës,3185728,19.4547,41.3235
-Ottoman Empire,Vil. de Scutari,Tirana,3183875,19.8187,41.3274
-Ottoman Empire,Vil. de Scutari,Krujë,3185082,19.7928,41.5092
-Ottoman Empire,Vil. de Scutari,Kavajë,3185211,19.5569,41.1856
 Ottoman Empire,Vil. de Scutari,Shijak,3184099,19.5672,41.3456
-Ottoman Empire,Vil. de l'Archipel,Rhodes,400666,28.222,36.4356
-Ottoman Empire,Vil. de l'Archipel,Mytilene,256866,26.5553,39.1077
+Ottoman Empire,Vil. de Scutari,Shkodër,3184081,19.5126,42.0683
+Ottoman Empire,Vil. de Scutari,Tirana,3183875,19.8187,41.3274
+Ottoman Empire,Vil. de Scutari,Tuzi,3188584,19.3297,42.3658
 Ottoman Empire,Vil. de l'Archipel,Chios,259973,26.1372,38.3687
-Ottoman Empire,Vil. de l'Archipel,Myrina,256930,25.0636,39.8748
-Ottoman Empire,Vil. de l'Archipel,Kos,259245,27.2877,36.8929
 Ottoman Empire,Vil. de l'Archipel,Kalymnos,261507,26.9839,36.9503
 Ottoman Empire,Vil. de l'Archipel,Karpathos,260895,27.2132,35.507
-Serbia,Kingdom,Bogatić,3203840,19.4806,44.8375
-Serbia,Kingdom,Pocerina,3193103,19.6267,44.6003
-Serbia,Kingdom,Loznica,3196153,19.2427,44.5312
-Serbia,Kingdom,Obrenovac,787516,20.2002,44.6549
-Serbia,Kingdom,Krupanj,3197111,19.3619,44.3656
-Serbia,Kingdom,Azbukovica,3204751,19.4294,44.2732
-Serbia,Kingdom,Valjevo,3188402,19.8982,44.2751
-Serbia,Kingdom,Ub,784795,20.0739,44.4561
-Serbia,Kingdom,Mionica,787935,20.0817,44.2519
-Serbia,Kingdom,Grocka,790132,20.7165,44.6715
-Serbia,Kingdom,Smederevo,785756,20.9276,44.6644
-Serbia,Kingdom,Kosmaj,789238,20.5639,44.4661
-Serbia,Kingdom,Veliko Orašje,784530,21.0879,44.3711
-Serbia,Kingdom,Požarevac,786827,21.1878,44.6213
-Serbia,Kingdom,Ram,786494,21.3303,44.8128
-Serbia,Kingdom,Golubac,790560,21.632,44.653
-Serbia,Kingdom,Kučevo,788937,21.67,44.4775
-Serbia,Kingdom,Pomoravlje,786900,21.1667,44.5
-Serbia,Kingdom,Mlava,787888,21.4103,44.3658
-Serbia,Kingdom,Donji Milanovac,791175,22.1517,44.4659
-Serbia,Kingdom,Kladovo,789485,22.6095,44.6115
-Serbia,Kingdom,Brza Palanka,792217,22.4468,44.4709
-Serbia,Kingdom,Krajina,789125,22.5,44.1667
-Serbia,Kingdom,Negotin,787718,22.5308,44.2264
-Serbia,Kingdom,Žagubica,784031,21.7884,44.1968
-Serbia,Kingdom,Rudnik,786203,20.494,44.1398
-Serbia,Kingdom,Jasenica,789869,20.8375,44.2708
-Serbia,Kingdom,Lepenica,788739,21.0349,44.1826
-Serbia,Kingdom,Gornji Milanovac,790367,20.4615,44.026
-Serbia,Kingdom,Kragujevac,789128,20.9167,44.0167
-Serbia,Kingdom,Gruža,790116,20.7,44.0
-Serbia,Kingdom,Despotovac,791516,21.4469,44.0925
-Serbia,Kingdom,Jagodina,789923,21.2612,43.9771
-Serbia,Kingdom,Paraćin,787215,21.4078,43.8608
-Serbia,Kingdom,Temnić,785100,21.2458,43.6736
-Serbia,Kingdom,Ražanj,786390,21.5494,43.6722
-Serbia,Kingdom,Boljevac,792470,21.9531,43.8303
-Serbia,Kingdom,Zaječar,784024,22.2641,43.9036
-Serbia,Kingdom,Zaglavak,784044,22.3657,43.5568
-Serbia,Kingdom,Sokobanja,785704,21.8711,43.6433
-Serbia,Kingdom,Svrljig,785164,22.1211,43.4133
-Serbia,Kingdom,Aleksinac,793138,21.7078,43.5417
-Serbia,Kingdom,Prćilovica,786809,21.6711,43.5163
-Serbia,Kingdom,Niš,787657,21.9033,43.3247
-Serbia,Kingdom,Pirot,787050,22.5861,43.1531
-Serbia,Kingdom,Bela Palanka,792784,22.3111,43.2183
-Serbia,Kingdom,Lužnica,788398,22.3333,43.0167
-Serbia,Kingdom,Vlasotince,784318,22.134,42.967
-Serbia,Kingdom,Leskovac,788709,21.9461,42.9981
-Serbia,Kingdom,Lebane,788762,21.7375,42.9239
-Serbia,Kingdom,Poljanica,786912,21.8333,42.75
-Serbia,Kingdom,Surdulica,785285,22.1708,42.6906
-Serbia,Kingdom,Vranje,784227,21.9003,42.5514
-Serbia,Kingdom,Dobrič,791453,21.7333,43.25
-Serbia,Kingdom,Prokuplje,786690,21.5881,43.2342
-Serbia,Kingdom,Blace,792564,21.2858,43.2953
-Serbia,Kingdom,Kruševac,788975,21.3339,43.58
-Serbia,Kingdom,Trstenik,784873,21.0025,43.6169
+Ottoman Empire,Vil. de l'Archipel,Kos,259245,27.2877,36.8929
+Ottoman Empire,Vil. de l'Archipel,Myrina,256930,25.0636,39.8748
+Ottoman Empire,Vil. de l'Archipel,Mytilene,256866,26.5553,39.1077
+Ottoman Empire,Vil. de l'Archipel,Rhodes,400666,28.222,36.4356
 Serbia,Kingdom,Aleksandrovac,793142,21.0525,43.4586
-Serbia,Kingdom,Raška,793790,20.6153,43.2872
-Serbia,Kingdom,Kraljevo,789107,20.6894,43.7258
-Serbia,Kingdom,Guča,790106,20.2256,43.779
-Serbia,Kingdom,Čačak,792078,20.3497,43.8914
-Serbia,Kingdom,Preljina,862735,20.4068,43.9145
-Serbia,Kingdom,Crna Gora,3202468,19.8217,44.0397
-Serbia,Kingdom,Užice,3188434,19.8488,43.8586
-Serbia,Kingdom,Požega,786824,20.0363,43.8489
-Serbia,Kingdom,Zlatibor,3302765,19.7003,43.729
+Serbia,Kingdom,Aleksinac,793138,21.7078,43.5417
 Serbia,Kingdom,Arilje,793093,20.0956,43.7531
-Serbia,Kingdom,Moravica,837369,20.1667,43.5869
+Serbia,Kingdom,Azbukovica,3204751,19.4294,44.2732
+Serbia,Kingdom,Bela Palanka,792784,22.3111,43.2183
 Serbia,Kingdom,Belgrade,792680,20.4651,44.804
+Serbia,Kingdom,Blace,792564,21.2858,43.2953
+Serbia,Kingdom,Bogatić,3203840,19.4806,44.8375
+Serbia,Kingdom,Boljevac,792470,21.9531,43.8303
+Serbia,Kingdom,Brza Palanka,792217,22.4468,44.4709
+Serbia,Kingdom,Crna Gora,3202468,19.8217,44.0397
+Serbia,Kingdom,Despotovac,791516,21.4469,44.0925
+Serbia,Kingdom,Dobrič,791453,21.7333,43.25
+Serbia,Kingdom,Donji Milanovac,791175,22.1517,44.4659
+Serbia,Kingdom,Golubac,790560,21.632,44.653
+Serbia,Kingdom,Gornji Milanovac,790367,20.4615,44.026
+Serbia,Kingdom,Grocka,790132,20.7165,44.6715
+Serbia,Kingdom,Gruža,790116,20.7,44.0
+Serbia,Kingdom,Guča,790106,20.2256,43.779
+Serbia,Kingdom,Jagodina,789923,21.2612,43.9771
+Serbia,Kingdom,Jasenica,789869,20.8375,44.2708
+Serbia,Kingdom,Kladovo,789485,22.6095,44.6115
+Serbia,Kingdom,Kosmaj,789238,20.5639,44.4661
+Serbia,Kingdom,Kragujevac,789128,20.9167,44.0167
+Serbia,Kingdom,Krajina,789125,22.5,44.1667
+Serbia,Kingdom,Kraljevo,789107,20.6894,43.7258
+Serbia,Kingdom,Krupanj,3197111,19.3619,44.3656
+Serbia,Kingdom,Kruševac,788975,21.3339,43.58
+Serbia,Kingdom,Kučevo,788937,21.67,44.4775
+Serbia,Kingdom,Lebane,788762,21.7375,42.9239
+Serbia,Kingdom,Lepenica,788739,21.0349,44.1826
+Serbia,Kingdom,Leskovac,788709,21.9461,42.9981
+Serbia,Kingdom,Loznica,3196153,19.2427,44.5312
+Serbia,Kingdom,Lužnica,788398,22.3333,43.0167
+Serbia,Kingdom,Mionica,787935,20.0817,44.2519
+Serbia,Kingdom,Mlava,787888,21.4103,44.3658
+Serbia,Kingdom,Moravica,837369,20.1667,43.5869
+Serbia,Kingdom,Negotin,787718,22.5308,44.2264
+Serbia,Kingdom,Niš,787657,21.9033,43.3247
+Serbia,Kingdom,Obrenovac,787516,20.2002,44.6549
+Serbia,Kingdom,Paraćin,787215,21.4078,43.8608
+Serbia,Kingdom,Pirot,787050,22.5861,43.1531
+Serbia,Kingdom,Pocerina,3193103,19.6267,44.6003
+Serbia,Kingdom,Poljanica,786912,21.8333,42.75
+Serbia,Kingdom,Pomoravlje,786900,21.1667,44.5
+Serbia,Kingdom,Požarevac,786827,21.1878,44.6213
+Serbia,Kingdom,Požega,786824,20.0363,43.8489
+Serbia,Kingdom,Preljina,862735,20.4068,43.9145
+Serbia,Kingdom,Prokuplje,786690,21.5881,43.2342
+Serbia,Kingdom,Prćilovica,786809,21.6711,43.5163
+Serbia,Kingdom,Ram,786494,21.3303,44.8128
+Serbia,Kingdom,Raška,793790,20.6153,43.2872
+Serbia,Kingdom,Ražanj,786390,21.5494,43.6722
+Serbia,Kingdom,Rudnik,786203,20.494,44.1398
+Serbia,Kingdom,Smederevo,785756,20.9276,44.6644
+Serbia,Kingdom,Sokobanja,785704,21.8711,43.6433
+Serbia,Kingdom,Surdulica,785285,22.1708,42.6906
+Serbia,Kingdom,Svrljig,785164,22.1211,43.4133
+Serbia,Kingdom,Temnić,785100,21.2458,43.6736
+Serbia,Kingdom,Trstenik,784873,21.0025,43.6169
+Serbia,Kingdom,Ub,784795,20.0739,44.4561
+Serbia,Kingdom,Užice,3188434,19.8488,43.8586
+Serbia,Kingdom,Valjevo,3188402,19.8982,44.2751
+Serbia,Kingdom,Veliko Orašje,784530,21.0879,44.3711
+Serbia,Kingdom,Vlasotince,784318,22.134,42.967
+Serbia,Kingdom,Vranje,784227,21.9003,42.5514
+Serbia,Kingdom,Zaglavak,784044,22.3657,43.5568
+Serbia,Kingdom,Zaječar,784024,22.2641,43.9036
+Serbia,Kingdom,Zlatibor,3302765,19.7003,43.729
+Serbia,Kingdom,Čačak,792078,20.3497,43.8914
+Serbia,Kingdom,Žagubica,784031,21.7884,44.1968
 Serbia 1854,Aleksinac,Aleksinac,793138,21.7078,43.5417
 Serbia 1854,Belgrade,Belgrade,792680,20.4651,44.804
 Serbia 1854,Crna Reka,Zaječar,784024,22.2641,43.9036
@@ -960,11 +988,11 @@ Serbia 1854,Valjevo,Valjevo,3188402,19.8982,44.2751
 Serbia 1854,Ćuprija,Ćuprija,791678,21.37,43.9275
 Serbia 1854,Čačak,Čačak,792078,20.3497,43.8914
 Serbia 1854,Šabac,Šabac,3191376,19.69,44.7467
-Serbia after 1878,not Serbian in 1854,Niš,787657,21.9033,43.3247
+Serbia after 1878,not Serbian in 1854,Bela Palanka,792784,22.3111,43.2183
+Serbia after 1878,not Serbian in 1854,Kuršumlija,788852,21.2734,43.1383
 Serbia after 1878,not Serbian in 1854,Leskovac,788709,21.9461,42.9981
-Serbia after 1878,not Serbian in 1854,Vranje,784227,21.9003,42.5514
+Serbia after 1878,not Serbian in 1854,Niš,787657,21.9033,43.3247
 Serbia after 1878,not Serbian in 1854,Pirot,787050,22.5861,43.1531
 Serbia after 1878,not Serbian in 1854,Prokuplje,786690,21.5881,43.2342
-Serbia after 1878,not Serbian in 1854,Kuršumlija,788852,21.2734,43.1383
 Serbia after 1878,not Serbian in 1854,Vlasotince,784318,22.134,42.967
-Serbia after 1878,not Serbian in 1854,Bela Palanka,792784,22.3111,43.2183
+Serbia after 1878,not Serbian in 1854,Vranje,784227,21.9003,42.5514

@@ -18,10 +18,7 @@ OPEN = HERE.parents[3] / "open_map"
 counts = [["country", "count", "year", "unit", "number", "counted", "kind", "source_id"]]
 places = [["country", "count", "unit", "region_id", "part"]]
 BORDER = "people, estimate where a border of today cuts old districts"
-# the towns that Hungary counted apart from their counties, in regions that we need or test
-CITIES = {"Großwardein": "ROU:Bihor", "Szatmár-Németi": "ROU:Satu Mare", "Arad (Stadt)": "ROU:Arad", "Temesvár": "ROU:Timis", "Klausenburg (Kol": "ROU:Cluj",
-          "Maros-Vásárhely": "ROU:Mures", "Versecz": "SRB:Južno-Banatski", "Pancsova": "SRB:Južno-Banatski", "Maria": "SRB:Severno-Bački", "Neusatz": "SRB:Južno-Bački",
-          "Zombor": "SRB:Zapadno-Bački", "Debreczin": "HUN:Hajdú-Bihar"}
+LOST = []                                                               # pieces of less than 5 % of a region: count, region, people
 
 
 def table(path):
@@ -41,6 +38,13 @@ for row in table(HERE / "covered.csv"):
 def part(p):
     """More than 95 % of a region is all of it."""
     return 1 if p > .95 else round(p, 3)
+
+
+def holds(count, inside, region, n):
+    """Does the unit hold at least 5 % of the region? If not, its people there are left out, and LOST keeps them."""
+    if inside.get(region, 0) < .05:
+        LOST.append((count, region, round(n)))
+    return inside.get(region, 0) >= .05
 
 
 def add(count, year, number, regions, counted, source, unit=None):
@@ -88,7 +92,7 @@ def by_region(land, people, count, year, source, regions="", more=None, covered=
             sums[region] += n
     inside = covered or COVERED[land]
     for region, n in sorted(ours.items()):
-        if region.startswith(tuple(regions.split()) or "") and inside.get(region, 0) >= .05:
+        if region.startswith(tuple(regions.split()) or "") and holds(count, inside, region, n):
             guess = abs(plain[region] - n) > .1 * n or safe[region] < .5 * n and land != "Kingdom of Romania"
             add(count, year, n, {region: part(inside[region])}, BORDER if guess else "people", source)
     return ours
@@ -106,10 +110,6 @@ def hungary():
         elif r["kind"] == "subtotal":
             adds_up("Hungary 1900, " + r["division"], [division[r["division"]]], int(r["people"]))
     adds_up("Hungary 1900", people.values(), next(int(r["people"]) for r in rows if r["unit"] == "Ungarn (allein)"), -38955)       # Fiume has a dash
-    more = defaultdict(float)
-    for begin, region in CITIES.items():
-        name, = [u for u in people if u.startswith(begin) and "Komitat" not in u and u != "Arad"]
-        more[region] += people[name]
     syrmia = int(read("syrmia_1901.csv")[0]["people"]) - next(int(r["number"]) for r in table(HERE.parent / "hanze" / "counts.csv")
                                                              if (r["count"], r["unit"]) == ("HANZE 2, 1900", "HRV:Vukovarsko-Srijemska"))
     then, old = defaultdict(float), {(r["land"], r["kreis"], r["district"]): int(r["people"]) for r in table(HERE.parent / "before_1870" / "printed" / "austria_1857.csv")}
@@ -117,8 +117,7 @@ def hungary():
         if r["unit"] in ("Illok", "Ruma", "Peterwardeiner", "Karlowitz", "Semlin") and r["region_id"][:3] == "SRB":
             then[r["region_id"]] += old[r["land"], r["kreis"], r["unit"]] * float(r["part"])
     shares = {r: syrmia * n / sum(then.values()) for r, n in then.items()}
-    more["SRB:Južno-Bački"] += shares["SRB:Južno-Bački"]
-    ours = by_region("Hungary", people, "Hungary 1900", 1900, "meyers1908", "ROU SRB UKR", more)
+    ours = by_region("Hungary", people, "Hungary 1900", 1900, "meyers1908", "ROU SRB UKR", {"SRB:Južno-Bački": shares["SRB:Južno-Bački"]})
     add("Hungary 1900", 1900, shares["SRB:Sremski"], {"SRB:Sremski": 1}, BORDER, "meyers1908")
     belgrade = 1 - next(float(r["part"]) for r in table(HERE.parent / "before_1870" / "places.csv") if r["region_id"] == "SRB:Grad Beograd")
     add("Hungary 1900", 1900, shares["SRB:Grad Beograd"], {"SRB:Grad Beograd": round(1 - belgrade, 3)}, BORDER, "meyers1908", "Zemun and the land around it")
@@ -130,7 +129,7 @@ def romania():
     people = gotha("Romania")
     total = people.pop("Total")
     adds_up("Romania 1899", people.values(), total)
-    by_region("Kingdom of Romania", people, "Romania 1899", 1899, "gotha1904", "ROU")
+    by_region("Kingdom of Romania", people, "Romania 1899", 1899, "gotha1905")
     county = {(r["county"], r["place"]): int(r["people"]) for r in read("romania_1930.csv")}
     for c in {c for c, _ in county}:
         adds_up("Romania 1930, " + c, [n for (a, p), n in county.items() if a == c and p != "all"], county[c, "all"])
@@ -158,9 +157,8 @@ def bulgaria():
         people.update(rows)
     ours, *_ = divided("Bulgaria 1881", people)
     for region, n in sorted(ours.items()):                                            # no areas are printed, so a second way is missing
-        p = COVERED["Bulgaria 1881"].get(region, 0)
-        if p >= .05:
-            add("Bulgaria 1880 and 1881", 1881, n, {region: part(p)}, BORDER, "gopcevic1886")
+        if holds("Bulgaria 1880 and 1881", COVERED["Bulgaria 1881"], region, n):
+            add("Bulgaria 1880 and 1881", 1881, n, {region: part(COVERED["Bulgaria 1881"][region])}, BORDER, "gopcevic1886")
 
 
 def serbia(belgrade):
@@ -177,20 +175,20 @@ def serbia(belgrade):
         raise SystemExit("Serbia 1900: a district is missing")
     for sums in (ours, plain):
         sums["SRB:Grad Beograd"] += city
+    inside = {**COVERED["Serbia"], "SRB:Grad Beograd": belgrade}
     for region, n in sorted(ours.items()):
-        p = belgrade if region == "SRB:Grad Beograd" else COVERED["Serbia"].get(region, 0)
-        if p >= .05:
-            add("Serbia 1900", 1900, n, {region: part(p)}, BORDER if abs(plain[region] - n) > .1 * n else "people", "serbia1905")
+        if holds("Serbia 1900", inside, region, n):
+            add("Serbia 1900", 1900, n, {region: part(inside[region])}, BORDER if abs(plain[region] - n) > .1 * n else "people", "serbia1905")
     people = {r["district"]: int(r["people"]) for r in read("serbia_1854.csv")}
     total = people.pop("Total")
     adds_up("Serbia 1854", people.values(), total)
     city = people.pop("Belgrade (city)")
     ours, *_ = divided("Serbia 1854", people)
     ours["SRB:Grad Beograd"] += city
+    inside = {**COVERED["Serbia 1854"], "SRB:Grad Beograd": belgrade}
     for region, n in sorted(ours.items()):
-        p = belgrade if region == "SRB:Grad Beograd" else COVERED["Serbia 1854"].get(region, 0)
-        if p >= .05:
-            add("Serbia 1854", 1854, n, {region: part(p)}, BORDER, "jaksic1855")
+        if holds("Serbia 1854", inside, region, n):
+            add("Serbia 1854", 1854, n, {region: part(inside[region])}, BORDER, "jaksic1855")
 
 
 KINGDOM = "Kingdom", "Београд", "Total"                               # total, city of Belgrade, the 81 districts together
@@ -216,11 +214,18 @@ def poland():
 
 
 def bosnia():
-    people = gotha("Bosnia and Herzegovina")
-    total, soldiers = people.pop("Total"), people.pop("Militaires")
-    people = {u: n for u, n in people.items() if "subtotal" not in u}
-    adds_up("Bosnia 1895", [*people.values(), soldiers], total)
-    by_region("Bosnia", people, "Bosnia 1895", 1895, "gotha1904")
+    """The census of 22 April 1895 by 52 districts, with the soldiers, like the other Austrian tables."""
+    rows, people, sums = read("bosnia_1895.csv"), {}, defaultdict(int)
+    for r in rows:
+        if int(r["soldiers"]) + int(r["civilians"]) != int(r["people"]):
+            raise SystemExit("Bosnia 1895: " + r["district"])
+        if r["district"] != "Total":
+            people[r["district"]] = int(r["people"])
+            sums[r["kreis"]] += int(r["people"])
+        elif r["kreis"] in sums:
+            adds_up("Bosnia 1895, " + r["kreis"], [sums[r["kreis"]]], int(r["people"]))
+    adds_up("Bosnia 1895", people.values(), next(int(r["people"]) for r in rows if r["kreis"] == "Bosnia and Herzegovina"))
+    by_region("Bosnia", people, "Bosnia 1895", 1895, "bosnia1896")
 
 
 def ottoman():
@@ -276,6 +281,7 @@ def main(check):
             (HERE / name).write_text(text.getvalue(), encoding="utf-8")
         elif (HERE / name).read_text(encoding="utf-8") != text.getvalue():
             raise SystemExit("not up to date: " + name)
+    print("left out, because the unit holds less than 5 % of the region:", "; ".join(f"{c}: {n:,} in {r}" for c, r, n in LOST if n))
     print(f"{len(counts) - 1} numbers in {len({p[3] for p in places[1:]})} regions, every table adds up to its printed total")
 
 

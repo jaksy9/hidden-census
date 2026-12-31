@@ -1,7 +1,8 @@
 """Which part of every old district near 1900 lies in which region of today?
 
 No free map has these districts, so their towns stand for them (seats.csv, with the numbers of GeoNames, CC BY 4.0). Every cell of our map
-goes to the district with the nearest town. Then districts that come out too small grow and those too large shrink, until each has about
+goes to the district with the nearest town. A city that was counted apart first gets the cells around it, as many as its printed area fills
+(at least one). Then districts that come out too small grow and those too large shrink, until each has about
 its printed area: the distance to each district gets an addition, the same everywhere. AREAS lists the lands where this is not done.
 The part of a district in a region is the part of its people there: by the towns and villages of the census of 1930 in Romania
 (romania_villages.csv, made by romania.py), else by the people per cell of HYDE 3.5 in 1800. The 32 districts of the Kingdom of Romania
@@ -40,6 +41,9 @@ LANDS = {
     "Serbia": "SRB:Borski SRB:Branicevski SRB:Grad SRB:Jablanicki SRB:Kolubarski SRB:Macvanski SRB:Moravicki SRB:Nišavski SRB:Pcinjski SRB:Pirotski SRB:Podunavski SRB:Pomoravski "
               "SRB:Raški SRB:Toplicki SRB:Zajecarski SRB:Zlatiborski SRB:Šumadijski"}
 LANDS["Serbia 1854"] = LANDS["Serbia after 1878"] = LANDS["Serbia"]
+# and what single counties cannot touch: the Tisza is the border between the Banat and the Bačka
+NOT = {**dict.fromkeys(("Temes", "Torontál", "Krassó-Szörény"), ("SRB:Severno-Bački", "SRB:Zapadno-Bački", "SRB:Južno-Bački")),
+       "Bács-Bodrog": ("SRB:Srednje-Banatski", "SRB:Južno-Banatski")}
 YEARS = {"1900": [x for x in LANDS if x not in ("Bulgaria 1881", "Serbia 1854", "Serbia after 1878")], "1881": ["Bulgaria 1881", "Ottoman Empire", "Serbia"],
          "1854": ["Serbia 1854", "Serbia after 1878", "Ottoman Empire"]}
 # lands whose districts get their printed areas. Of Hungary only the counties that lie whole in the regions above.
@@ -61,17 +65,18 @@ def table(path):
     return list(csv.DictReader(open(path, encoding="utf-8")))
 
 
+def city(unit):
+    """A city that was counted apart from the district around it."""
+    return "Stadt" in unit
+
+
 def areas():
-    out = {}
-    cities = {"Bihar": ["Großwardein"], "Hajdu": ["Debreczin"], "Szatmár": ["Szatmár-Németi"], "Arad": ["Arad (Stadt)"], "Temes": ["Temesvár", "Versecz"], "Torontál": ["Pancsova"],
-              "Klausenburg (Kolozs, Komitat)": ["Klausenburg (Kol"], "Maros-Torda": ["Maros-Vásárhely"], "Bács-Bodrog": ["Baja", "Maria", "Neusatz", "Zombor"], "Csongrád": ["Hódmezö", "Szegedin"]}
-    hungary = {r["unit"]: float(r["km2"] or 0) for r in table(HERE / "printed" / "hungary_1900.csv")}
-    for unit, km2 in hungary.items():                                   # the cities were counted apart, but lie in these counties
-        out["Hungary", unit] = km2 + sum(v for u, v in hungary.items() if any(u.startswith(c) and u != unit and "Komitat" not in u for c in cities.get(unit, [])))
+    out = {("Hungary", r["unit"]): float(r["km2"] or 0) for r in table(HERE / "printed" / "hungary_1900.csv")}
+    out.update({("Bosnia", r["district"]): float(r["km2"]) for r in table(HERE / "printed" / "bosnia_1895.csv")})
     for r in table(HERE / "printed" / "galicia_1900.csv"):
         out["Galicia", r["district"]] = float(r["km2"])
     for r in table(HERE / "printed" / "gotha_1900.csv"):
-        out[{"Bulgaria": "Bulgaria 1900", "Bosnia and Herzegovina": "Bosnia"}.get(r["country"], r["country"]), r["unit"]] = float(r["km2"] or 0)
+        out[{"Bulgaria": "Bulgaria 1900"}.get(r["country"], r["country"]), r["unit"]] = float(r["km2"] or 0)
     for r in table(HERE / "printed" / "poland_1897.csv"):
         out["Kingdom of Poland", f"{r['governorate']}: {r['unit']}"] = float(r["area_sq_verst"]) * VERST
     return out
@@ -132,7 +137,7 @@ def main(folder):
             for r in seats:
                 if (r["land"], r["unit"]) == u:
                     d = np.hypot((lon - float(r["lon"])) * np.cos(np.radians(lat)), lat - float(r["lat"])) * 111.2
-                    out[:, k] = np.minimum(out[:, k], np.where(can[u[0]], d, np.inf))
+                    out[:, k] = np.minimum(out[:, k], np.where(can[u[0]] & ~np.isin(region, NOT.get(u[1], ())), d, np.inf))
         return out
 
     parts, covered = [["land", "unit", "region_id", "part", "part_before"]], defaultdict(float)
@@ -154,8 +159,17 @@ def main(folder):
         total[str(r)] += n
     for year, lands in YEARS.items():
         units = sorted({(r["land"], r["unit"]) for r in seats if r["land"] in lands})
+        cities, units = [u for u in units if city(u[1])], [u for u in units if not city(u[1])]
+        free = np.ones(len(lon), bool)
+        for (land, unit), away in zip(cities, far(lon, lat, region, cities, np.arange(len(lon))).T):
+            size = (111.2 / 12) ** 2 * np.cos(np.radians(lat[away.argmin()]))
+            mine = np.argsort(np.where(free, away, np.inf))[:max(1, round(printed[land, unit] / size))]
+            free[mine] = False
+            for k in mine:
+                covered[land, str(region[k])] += people[k]
+            parts.append([land, unit, str(region[mine[0]]), 1, 1])
         d = far(lon, lat, region, units, np.arange(len(lon)))
-        near = d.min(1) < 100
+        near = free & (d.min(1) < 100)
         d, x, y, reg, n = d[near], lon[near], lat[near], region[near], people[near]
         km2 = (111.2 / 12) ** 2 * np.cos(np.radians(y))
         want = np.array([printed[u] if u[0] in AREAS and u[0] != "Hungary" or u[0] == "Hungary" and u[1] not in PARTLY else 0 for u in units])
@@ -205,14 +219,14 @@ def main(folder):
                 t = sum(share.values())
                 for r in [r for r, m in share.items() if m < .01 * t]:
                     del share[r]
-            found = [found[0] or found[1], found[1] or found[0]]        # a town smaller than a cell (Lemberg, 32 km2) can end without one
+            found = [found[0] or found[1], found[1] or found[0]]        # Podgórze lies in the same cell as Kraków, so its town alone wins nothing
             t = [sum(s.values()) for s in found]
             parts += [[*u, r, round(found[0].get(r, 0) / t[0], 3), round(found[1].get(r, 0) / t[1], 3)] for r in sorted({*found[0], *found[1]})]
         for i, r, m in zip(home, reg, n):                               # the Ottoman provinces one by one, the other lands whole
             if year == "1900" or units[i][0] in ("Bulgaria 1881", "Serbia 1854"):
                 covered[units[i][1] if units[i][0] == "Ottoman Empire" else units[i][0], str(r)] += m
     banat(parts)
-    write("divided.csv", parts)
+    write("divided.csv", parts[:1] + sorted(parts[1:], key=lambda r: r[:3]))
     for a, r in [k for k in covered if k[1][:3] == "ROU"]:              # Romania by the people of 1930
         del covered[a, r]
     for (land, _, r), n in romania.items():
