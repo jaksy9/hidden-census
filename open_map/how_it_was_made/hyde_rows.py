@@ -21,7 +21,7 @@ os.environ["HIDDEN_CENSUS_MAP"] = "open"
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE.parents[1]), str(HERE.parents[1] / "research/atlas")]
 MAP = HERE.parent
-BEFORE = "0e36d45"
+BEFORE = "4b8db1f"
 RUSSIA = "Russia, Ukraine, Belarus, Baltic"
 KEY = ["country", "count", "year", "unit"]
 
