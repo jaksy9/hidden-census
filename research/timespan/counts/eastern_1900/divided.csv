@@ -243,8 +243,8 @@ Bulgaria 1900,Vratza,BGR:Pleven,0.026,0.031
 Bulgaria 1900,Vratza,BGR:Sofia,0.031,0.036
 Bulgaria 1900,Vratza,BGR:Vratsa,0.646,0.669
 Bulgaria 1900,Vratza,SRB:Pirotski,0.0,0.01
-Galicia,Biala,POL:Lesser Poland,0.0,0.095
-Galicia,Biala,POL:Silesian,1.0,0.905
+Galicia,Biala,POL:Lesser Poland,0.224,0.213
+Galicia,Biala,POL:Silesian,0.776,0.787
 Galicia,Bochnia,POL:Lesser Poland,1.0,1.0
 Galicia,Bohorodczany,UKR:Ivano-Frankivs'k,1.0,1.0
 Galicia,Borszczów,UKR:Ternopil',1.0,1.0
@@ -252,122 +252,120 @@ Galicia,Brody,UKR:L'viv,0.793,0.762
 Galicia,Brody,UKR:Ternopil',0.207,0.238
 Galicia,Brzesko,POL:Lesser Poland,1.0,1.0
 Galicia,Brzezany,UKR:Ivano-Frankivs'k,0.0,0.034
-Galicia,Brzezany,UKR:L'viv,0.082,0.0
-Galicia,Brzezany,UKR:Ternopil',0.918,0.966
+Galicia,Brzezany,UKR:L'viv,0.044,0.0
+Galicia,Brzezany,UKR:Ternopil',0.956,0.966
 Galicia,Brzozów,POL:Subcarpathian,1.0,1.0
-Galicia,Buczacz,UKR:Ivano-Frankivs'k,0.097,0.079
-Galicia,Buczacz,UKR:Ternopil',0.903,0.921
+Galicia,Buczacz,UKR:Ivano-Frankivs'k,0.103,0.079
+Galicia,Buczacz,UKR:Ternopil',0.897,0.921
 Galicia,Bóbrka,UKR:Ivano-Frankivs'k,0.0,0.098
 Galicia,Bóbrka,UKR:L'viv,1.0,0.902
-Galicia,Chrzanów,POL:Lesser Poland,0.7,0.705
-Galicia,Chrzanów,POL:Silesian,0.3,0.295
+Galicia,Chrzanów,POL:Lesser Poland,0.705,0.705
+Galicia,Chrzanów,POL:Silesian,0.295,0.295
 Galicia,Cieszanów,POL:Subcarpathian,1.0,1.0
 Galicia,Czortków,UKR:Ternopil',1.0,1.0
 Galicia,Dabrowa,POL:Lesser Poland,1.0,1.0
-Galicia,Dobromil,POL:Subcarpathian,0.858,0.608
-Galicia,Dobromil,UKR:L'viv,0.142,0.392
-Galicia,Dolina,UKR:Ivano-Frankivs'k,0.787,0.889
-Galicia,Dolina,UKR:L'viv,0.213,0.111
+Galicia,Dobromil,POL:Subcarpathian,0.837,0.608
+Galicia,Dobromil,UKR:L'viv,0.163,0.392
+Galicia,Dolina,UKR:Ivano-Frankivs'k,0.822,0.889
+Galicia,Dolina,UKR:L'viv,0.178,0.111
 Galicia,Drohobycz,UKR:L'viv,1.0,1.0
-Galicia,Gorlice,POL:Lesser Poland,1.0,0.926
-Galicia,Gorlice,POL:Subcarpathian,0.0,0.074
+Galicia,Gorlice,POL:Lesser Poland,0.945,0.926
+Galicia,Gorlice,POL:Subcarpathian,0.055,0.074
 Galicia,Grodek,UKR:L'viv,1.0,1.0
 Galicia,Grybów,POL:Lesser Poland,1.0,1.0
-Galicia,Horodenka,UKR:Ivano-Frankivs'k,0.95,1.0
-Galicia,Horodenka,UKR:Ternopil',0.05,0.0
+Galicia,Horodenka,UKR:Ivano-Frankivs'k,0.945,1.0
+Galicia,Horodenka,UKR:Ternopil',0.055,0.0
 Galicia,Husiatyn,UKR:Ternopil',1.0,1.0
 Galicia,Jaroslau,POL:Subcarpathian,1.0,1.0
-Galicia,Jaslo,POL:Lesser Poland,0.43,0.304
-Galicia,Jaslo,POL:Subcarpathian,0.57,0.696
-Galicia,Jaworów,POL:Subcarpathian,0.461,0.292
-Galicia,Jaworów,UKR:L'viv,0.539,0.708
-Galicia,Kalusz,UKR:Ivano-Frankivs'k,0.887,1.0
-Galicia,Kalusz,UKR:L'viv,0.113,0.0
+Galicia,Jaslo,POL:Lesser Poland,0.381,0.304
+Galicia,Jaslo,POL:Subcarpathian,0.619,0.696
+Galicia,Jaworów,POL:Subcarpathian,0.385,0.292
+Galicia,Jaworów,UKR:L'viv,0.615,0.708
+Galicia,Kalusz,UKR:Ivano-Frankivs'k,0.94,1.0
+Galicia,Kalusz,UKR:L'viv,0.06,0.0
 Galicia,Kamionka Strumilowa,UKR:L'viv,1.0,1.0
 Galicia,Kolbuszówa,POL:Subcarpathian,1.0,1.0
 Galicia,Kolomea,UKR:Ivano-Frankivs'k,1.0,1.0
 Galicia,Kosów,UKR:Ivano-Frankivs'k,1.0,1.0
 Galicia,Krakau (Stadt),POL:Lesser Poland,1,1
 Galicia,Krakau (Umgebung),POL:Lesser Poland,1.0,1.0
-Galicia,Krosno,POL:Lesser Poland,0.384,0.0
-Galicia,Krosno,POL:Subcarpathian,0.616,1.0
+Galicia,Krosno,POL:Lesser Poland,0.075,0.0
+Galicia,Krosno,POL:Subcarpathian,0.925,1.0
 Galicia,Lemberg (Stadt),UKR:L'viv,1,1
 Galicia,Lemberg (Umgebung),UKR:L'viv,1.0,1.0
 Galicia,Limanova,POL:Lesser Poland,1.0,1.0
-Galicia,Lisko,POL:Subcarpathian,0.973,0.841
-Galicia,Lisko,UKR:L'viv,0.027,0.159
-Galicia,Mielec,POL:Lesser Poland,0.466,0.175
-Galicia,Mielec,POL:Subcarpathian,0.534,0.825
-Galicia,Mościska,POL:Subcarpathian,0.114,0.0
-Galicia,Mościska,UKR:L'viv,0.886,1.0
-Galicia,Myślenice,POL:Lesser Poland,0.918,1.0
-Galicia,Myślenice,POL:Silesian,0.082,0.0
+Galicia,Lisko,POL:Subcarpathian,0.94,0.841
+Galicia,Lisko,UKR:L'viv,0.06,0.159
+Galicia,Mielec,POL:Lesser Poland,0.275,0.175
+Galicia,Mielec,POL:Subcarpathian,0.725,0.825
+Galicia,Mościska,UKR:L'viv,1.0,1.0
+Galicia,Myślenice,POL:Lesser Poland,1.0,1.0
 Galicia,Nadwórna,UKR:Ivano-Frankivs'k,1.0,1.0
 Galicia,Neu-Sandec,POL:Lesser Poland,1.0,1.0
 Galicia,Neumarkt,POL:Lesser Poland,1.0,1.0
 Galicia,Nisko,POL:Subcarpathian,1.0,1.0
 Galicia,Peczeniżyn,UKR:Ivano-Frankivs'k,1.0,1.0
-Galicia,Pilzno,POL:Lesser Poland,0.696,0.326
-Galicia,Pilzno,POL:Subcarpathian,0.304,0.674
+Galicia,Pilzno,POL:Lesser Poland,0.478,0.326
+Galicia,Pilzno,POL:Subcarpathian,0.522,0.674
 Galicia,Podgórze,POL:Lesser Poland,1.0,1.0
 Galicia,Podhajce,UKR:Ternopil',1.0,1.0
-Galicia,Przemysl,POL:Subcarpathian,0.963,0.807
-Galicia,Przemysl,UKR:L'viv,0.037,0.193
+Galicia,Przemysl,POL:Subcarpathian,0.902,0.807
+Galicia,Przemysl,UKR:L'viv,0.098,0.193
 Galicia,Przemyslany,UKR:L'viv,1.0,1.0
 Galicia,Przeworsk,POL:Subcarpathian,1.0,1.0
-Galicia,Rawa Ruska,POL:Subcarpathian,0.43,0.337
-Galicia,Rawa Ruska,UKR:L'viv,0.57,0.663
-Galicia,Rohatyn,UKR:Ivano-Frankivs'k,0.846,0.904
-Galicia,Rohatyn,UKR:L'viv,0.154,0.096
-Galicia,Ropczyce,POL:Lesser Poland,0.098,0.0
-Galicia,Ropczyce,POL:Subcarpathian,0.902,1.0
+Galicia,Rawa Ruska,POL:Subcarpathian,0.38,0.337
+Galicia,Rawa Ruska,UKR:L'viv,0.62,0.663
+Galicia,Rohatyn,UKR:Ivano-Frankivs'k,0.855,0.904
+Galicia,Rohatyn,UKR:L'viv,0.145,0.096
+Galicia,Ropczyce,POL:Subcarpathian,1.0,1.0
 Galicia,Rudki,UKR:L'viv,1.0,1.0
 Galicia,Rzeszów,POL:Subcarpathian,1.0,1.0
 Galicia,Sambor,UKR:L'viv,1.0,1.0
 Galicia,Sanok,POL:Subcarpathian,1.0,1.0
-Galicia,Saybusch,POL:Lesser Poland,0.0,0.048
-Galicia,Saybusch,POL:Silesian,1.0,0.952
+Galicia,Saybusch,POL:Lesser Poland,0.087,0.061
+Galicia,Saybusch,POL:Silesian,0.913,0.939
 Galicia,Skalat,UKR:Ternopil',1.0,1.0
 Galicia,Sniatyn,UKR:Ivano-Frankivs'k,1.0,1.0
 Galicia,Sokal,UKR:L'viv,1.0,1.0
-Galicia,Stanislau,UKR:Ivano-Frankivs'k,0.951,0.95
-Galicia,Stanislau,UKR:Ternopil',0.049,0.05
-Galicia,Stary Sambor,POL:Subcarpathian,0.058,0.0
-Galicia,Stary Sambor,UKR:L'viv,0.942,1.0
-Galicia,Stryj,UKR:Ivano-Frankivs'k,0.013,0.047
-Galicia,Stryj,UKR:L'viv,0.987,0.953
+Galicia,Stanislau,UKR:Ivano-Frankivs'k,0.898,0.95
+Galicia,Stanislau,UKR:Ternopil',0.102,0.05
+Galicia,Stary Sambor,POL:Subcarpathian,0.068,0.0
+Galicia,Stary Sambor,UKR:L'viv,0.932,1.0
+Galicia,Stryj,UKR:Ivano-Frankivs'k,0.015,0.047
+Galicia,Stryj,UKR:L'viv,0.985,0.953
 Galicia,Strzyżów,POL:Subcarpathian,1.0,1.0
 Galicia,Tarnobrzeg,POL:Subcarpathian,1.0,1.0
 Galicia,Tarnopol,UKR:Ternopil',1.0,1.0
 Galicia,Tarnów,POL:Lesser Poland,1.0,1.0
-Galicia,Tlumacz,UKR:Ivano-Frankivs'k,0.862,0.949
-Galicia,Tlumacz,UKR:Ternopil',0.138,0.051
+Galicia,Tlumacz,UKR:Ivano-Frankivs'k,0.873,0.949
+Galicia,Tlumacz,UKR:Ternopil',0.127,0.051
 Galicia,Trembowla,UKR:Ternopil',1.0,1.0
-Galicia,Turka,POL:Subcarpathian,0.09,0.025
-Galicia,Turka,UKR:L'viv,0.91,0.975
-Galicia,Wadowice,POL:Lesser Poland,0.389,1.0
-Galicia,Wadowice,POL:Silesian,0.611,0.0
+Galicia,Turka,POL:Subcarpathian,0.051,0.025
+Galicia,Turka,UKR:L'viv,0.949,0.975
+Galicia,Wadowice,POL:Lesser Poland,1.0,1.0
 Galicia,Wieliczka,POL:Lesser Poland,1.0,1.0
-Galicia,Zaleszczyki,UKR:Ternopil',1.0,1.0
+Galicia,Zaleszczyki,UKR:Ivano-Frankivs'k,0.12,0.0
+Galicia,Zaleszczyki,UKR:Ternopil',0.88,1.0
 Galicia,Zbaraż,UKR:Ternopil',1.0,1.0
 Galicia,Zloczów,UKR:L'viv,0.772,0.776
 Galicia,Zloczów,UKR:Ternopil',0.228,0.224
 Galicia,Łańcut,POL:Subcarpathian,1.0,1.0
 Galicia,Żolkiew,UKR:L'viv,1.0,1.0
-Galicia,Żydaczów,UKR:Ivano-Frankivs'k,0.108,0.151
-Galicia,Żydaczów,UKR:L'viv,0.892,0.849
-Hungary,Arad,HUN:Békés,0.078,0.084
-Hungary,Arad,ROU:Arad,0.906,0.891
-Hungary,Arad,ROU:Hunedoara,0.0,0.013
-Hungary,Arad,ROU:Timis,0.016,0.012
+Galicia,Żydaczów,UKR:Ivano-Frankivs'k,0.107,0.151
+Galicia,Żydaczów,UKR:L'viv,0.893,0.849
+Hungary,Arad,HUN:Békés,0.066,0.087
+Hungary,Arad,ROU:Alba,0.0,0.011
+Hungary,Arad,ROU:Arad,0.902,0.876
+Hungary,Arad,ROU:Bihor,0.01,0.011
+Hungary,Arad,ROU:Hunedoara,0.022,0.015
 Hungary,Arad (Stadt),ROU:Arad,1,1
 Hungary,Baja (Stadt),HUN:Bács-Kiskun,1,1
 Hungary,Bereg,HUN:Szabolcs-Szatmár-Bereg,0.225,0.193
 Hungary,Bereg,UKR:Transcarpathia,0.775,0.807
-Hungary,Bihar,HUN:Békés,0.047,0.022
+Hungary,Bihar,HUN:Békés,0.045,0.022
 Hungary,Bihar,HUN:Hajdú-Bihar,0.175,0.17
-Hungary,Bihar,ROU:Arad,0.038,0.072
-Hungary,Bihar,ROU:Bihor,0.741,0.719
+Hungary,Bihar,ROU:Arad,0.034,0.067
+Hungary,Bihar,ROU:Bihor,0.747,0.723
 Hungary,Bihar,ROU:Satu Mare,0.0,0.018
 Hungary,Bistritz-Naszód (Besztercze-N.),ROU:Bistrita-Nasaud,1.0,1.0
 Hungary,Bács-Bodrog,HUN:Bács-Kiskun,0.166,0.22
@@ -379,9 +377,9 @@ Hungary,Békés,HUN:Békés,0.952,0.922
 Hungary,Békés,HUN:Csongrád,0.031,0.049
 Hungary,Békés,HUN:Hajdú-Bihar,0.017,0.015
 Hungary,Békés,HUN:Jász-Nagykun-Szolnok,0.0,0.014
-Hungary,Csanád,HUN:Békés,0.591,0.452
-Hungary,Csanád,HUN:Csongrád,0.264,0.353
-Hungary,Csanád,ROU:Timis,0.145,0.195
+Hungary,Csanád,HUN:Békés,0.511,0.482
+Hungary,Csanád,HUN:Csongrád,0.376,0.376
+Hungary,Csanád,ROU:Arad,0.113,0.142
 Hungary,Csik,ROU:Harghita,1.0,1.0
 Hungary,Csongrád,HUN:Bács-Kiskun,0.11,0.061
 Hungary,Csongrád,HUN:Csongrád,0.754,0.868
@@ -390,96 +388,97 @@ Hungary,Csongrád,SRB:Severno-Banatski,0.039,0.028
 Hungary,Debreczin (Stadt),HUN:Hajdú-Bihar,1,1
 Hungary,Fogaras,ROU:Brasov,0.834,0.838
 Hungary,Fogaras,ROU:Sibiu,0.166,0.162
-Hungary,Großkokelburg (Nagy Küküllö),ROU:Alba,0.019,0.0
-Hungary,Großkokelburg (Nagy Küküllö),ROU:Brasov,0.321,0.26
-Hungary,Großkokelburg (Nagy Küküllö),ROU:Mures,0.152,0.204
-Hungary,Großkokelburg (Nagy Küküllö),ROU:Sibiu,0.508,0.536
+Hungary,Großkokelburg (Nagy Küküllö),ROU:Alba,0.018,0.0
+Hungary,Großkokelburg (Nagy Küküllö),ROU:Brasov,0.318,0.26
+Hungary,Großkokelburg (Nagy Küküllö),ROU:Mures,0.151,0.204
+Hungary,Großkokelburg (Nagy Küküllö),ROU:Sibiu,0.512,0.536
 Hungary,"Großwardein (Nagyvárad, Stadt)",ROU:Bihor,1,1
 Hungary,Hajdu,HUN:Borsod-Abaúj-Zemplén,0.0,0.048
 Hungary,Hajdu,HUN:Hajdú-Bihar,1.0,0.868
 Hungary,Hajdu,HUN:Szabolcs-Szatmár-Bereg,0.0,0.084
 Hungary,Hermannstadt (Komitat Szeben),ROU:Alba,0.222,0.239
 Hungary,Hermannstadt (Komitat Szeben),ROU:Sibiu,0.778,0.761
-Hungary,Hunyad,ROU:Alba,0.01,0.047
-Hungary,Hunyad,ROU:Hunedoara,0.99,0.953
+Hungary,Hunyad,ROU:Alba,0.01,0.046
+Hungary,Hunyad,ROU:Arad,0.011,0.011
+Hungary,Hunyad,ROU:Hunedoara,0.968,0.943
+Hungary,Hunyad,ROU:Timis,0.011,0.0
 Hungary,Háromszék,ROU:Brasov,0.137,0.085
 Hungary,Háromszék,ROU:Covasna,0.863,0.915
 Hungary,Hódmezö-Vásárhely (Stadt),HUN:Csongrád,1,1
-Hungary,Jazygien (Jász-Nagy-Kún-Szolnok),HUN:Borsod-Abaúj-Zemplén,0.211,0.219
+Hungary,Jazygien (Jász-Nagy-Kún-Szolnok),HUN:Borsod-Abaúj-Zemplén,0.208,0.219
 Hungary,Jazygien (Jász-Nagy-Kún-Szolnok),HUN:Bács-Kiskun,0.0,0.014
-Hungary,Jazygien (Jász-Nagy-Kún-Szolnok),HUN:Békés,0.014,0.0
-Hungary,Jazygien (Jász-Nagy-Kún-Szolnok),HUN:Hajdú-Bihar,0.079,0.077
-Hungary,Jazygien (Jász-Nagy-Kún-Szolnok),HUN:Jász-Nagykun-Szolnok,0.696,0.689
-Hungary,"Klausenburg (Kolozs, Komitat)",ROU:Bihor,0.023,0.0
-Hungary,"Klausenburg (Kolozs, Komitat)",ROU:Bistrita-Nasaud,0.058,0.089
-Hungary,"Klausenburg (Kolozs, Komitat)",ROU:Cluj,0.704,0.669
-Hungary,"Klausenburg (Kolozs, Komitat)",ROU:Mures,0.057,0.098
-Hungary,"Klausenburg (Kolozs, Komitat)",ROU:Salaj,0.157,0.144
+Hungary,Jazygien (Jász-Nagy-Kún-Szolnok),HUN:Békés,0.028,0.0
+Hungary,Jazygien (Jász-Nagy-Kún-Szolnok),HUN:Hajdú-Bihar,0.078,0.077
+Hungary,Jazygien (Jász-Nagy-Kún-Szolnok),HUN:Jász-Nagykun-Szolnok,0.686,0.689
+Hungary,"Klausenburg (Kolozs, Komitat)",ROU:Bihor,0.024,0.0
+Hungary,"Klausenburg (Kolozs, Komitat)",ROU:Bistrita-Nasaud,0.059,0.089
+Hungary,"Klausenburg (Kolozs, Komitat)",ROU:Cluj,0.711,0.669
+Hungary,"Klausenburg (Kolozs, Komitat)",ROU:Mures,0.058,0.098
+Hungary,"Klausenburg (Kolozs, Komitat)",ROU:Salaj,0.147,0.144
 Hungary,"Klausenburg (Kolozsvár, Stadt)",ROU:Cluj,1,1
-Hungary,Kleinkokelburg (Kis-Küküllö),ROU:Alba,0.247,0.19
-Hungary,Kleinkokelburg (Kis-Küküllö),ROU:Mures,0.51,0.579
-Hungary,Kleinkokelburg (Kis-Küküllö),ROU:Sibiu,0.243,0.231
-Hungary,Krassó-Szörény,ROU:Arad,0.046,0.058
-Hungary,Krassó-Szörény,ROU:Caras-Severin,0.672,0.653
-Hungary,Krassó-Szörény,ROU:Mehedinti,0.031,0.029
-Hungary,Krassó-Szörény,ROU:Timis,0.251,0.261
+Hungary,Kleinkokelburg (Kis-Küküllö),ROU:Alba,0.254,0.19
+Hungary,Kleinkokelburg (Kis-Küküllö),ROU:Mures,0.508,0.579
+Hungary,Kleinkokelburg (Kis-Küküllö),ROU:Sibiu,0.238,0.231
+Hungary,Krassó-Szörény,ROU:Arad,0.031,0.031
+Hungary,Krassó-Szörény,ROU:Caras-Severin,0.675,0.672
+Hungary,Krassó-Szörény,ROU:Mehedinti,0.03,0.03
+Hungary,Krassó-Szörény,ROU:Timis,0.264,0.268
 Hungary,Kronstadt (Brassó),ROU:Brasov,0.982,0.945
 Hungary,Kronstadt (Brassó),ROU:Covasna,0.018,0.055
 Hungary,"Maria Theresiopel (Szabadka, Stadt)",SRB:Severno-Bački,1,1
 Hungary,Maros-Torda,ROU:Bistrita-Nasaud,0.011,0.0
 Hungary,Maros-Torda,ROU:Mures,0.989,1.0
 Hungary,Maros-Vásárhely (Stadt),ROU:Mures,1,1
-Hungary,Máramaros,ROU:Maramures,0.445,0.448
-Hungary,Máramaros,ROU:Satu Mare,0.031,0.026
-Hungary,Máramaros,UKR:Transcarpathia,0.525,0.527
+Hungary,Máramaros,ROU:Maramures,0.456,0.448
+Hungary,Máramaros,ROU:Satu Mare,0.029,0.026
+Hungary,Máramaros,UKR:Transcarpathia,0.514,0.527
 Hungary,"Neusatz (Ujvidék, Stadt)",SRB:Južno-Bački,1,1
 Hungary,Pancsova (Stadt),SRB:Južno-Banatski,1,1
-Hungary,Pest (Pest-Pilis-Solt-Kis-Kún),HUN:Bács-Kiskun,0.978,0.978
-Hungary,Pest (Pest-Pilis-Solt-Kis-Kún),HUN:Csongrád,0.022,0.022
+Hungary,Pest (Pest-Pilis-Solt-Kis-Kún),HUN:Bács-Kiskun,1.0,0.978
+Hungary,Pest (Pest-Pilis-Solt-Kis-Kún),HUN:Csongrád,0.0,0.022
 Hungary,Szabolcs,HUN:Borsod-Abaúj-Zemplén,0.235,0.137
 Hungary,Szabolcs,HUN:Hajdú-Bihar,0.073,0.024
 Hungary,Szabolcs,HUN:Szabolcs-Szatmár-Bereg,0.691,0.829
 Hungary,Szabolcs,UKR:Transcarpathia,0.0,0.01
-Hungary,Szatmár,HUN:Szabolcs-Szatmár-Bereg,0.388,0.375
-Hungary,Szatmár,ROU:Maramures,0.22,0.235
-Hungary,Szatmár,ROU:Satu Mare,0.392,0.39
+Hungary,Szatmár,HUN:Szabolcs-Szatmár-Bereg,0.392,0.375
+Hungary,Szatmár,ROU:Maramures,0.226,0.235
+Hungary,Szatmár,ROU:Satu Mare,0.382,0.39
 Hungary,Szatmár-Németi (Stadt),ROU:Satu Mare,1,1
 Hungary,"Szegedin (Szeged, Stadt)",HUN:Csongrád,1,1
-Hungary,Szilágy,ROU:Bihor,0.07,0.0
-Hungary,Szilágy,ROU:Maramures,0.069,0.079
-Hungary,Szilágy,ROU:Salaj,0.683,0.716
-Hungary,Szilágy,ROU:Satu Mare,0.177,0.205
-Hungary,Szolnok-Doboka,ROU:Bistrita-Nasaud,0.251,0.314
-Hungary,Szolnok-Doboka,ROU:Cluj,0.437,0.395
-Hungary,Szolnok-Doboka,ROU:Maramures,0.13,0.124
-Hungary,Szolnok-Doboka,ROU:Salaj,0.182,0.167
-Hungary,Temes,ROU:Arad,0.041,0.047
-Hungary,Temes,ROU:Caras-Severin,0.087,0.049
-Hungary,Temes,ROU:Timis,0.704,0.717
-Hungary,Temes,SRB:Južno-Banatski,0.167,0.187
+Hungary,Szilágy,ROU:Bihor,0.064,0.0
+Hungary,Szilágy,ROU:Maramures,0.066,0.079
+Hungary,Szilágy,ROU:Salaj,0.663,0.716
+Hungary,Szilágy,ROU:Satu Mare,0.208,0.205
+Hungary,Szolnok-Doboka,ROU:Bistrita-Nasaud,0.275,0.314
+Hungary,Szolnok-Doboka,ROU:Cluj,0.426,0.395
+Hungary,Szolnok-Doboka,ROU:Maramures,0.125,0.124
+Hungary,Szolnok-Doboka,ROU:Salaj,0.173,0.167
+Hungary,Temes,ROU:Arad,0.106,0.111
+Hungary,Temes,ROU:Caras-Severin,0.043,0.045
+Hungary,Temes,ROU:Timis,0.694,0.673
+Hungary,Temes,SRB:Južno-Banatski,0.158,0.171
 Hungary,Temesvár (Stadt),ROU:Timis,1,1
-Hungary,Torda-Aranyos,ROU:Alba,0.311,0.296
-Hungary,Torda-Aranyos,ROU:Cluj,0.543,0.558
-Hungary,Torda-Aranyos,ROU:Hunedoara,0.027,0.0
-Hungary,Torda-Aranyos,ROU:Mures,0.12,0.147
-Hungary,Torontál,HUN:Csongrád,0.045,0.0
-Hungary,Torontál,ROU:Arad,0.0,0.01
-Hungary,Torontál,ROU:Timis,0.225,0.388
-Hungary,Torontál,SRB:Južno-Banatski,0.203,0.217
-Hungary,Torontál,SRB:Severno-Banatski,0.179,0.134
-Hungary,Torontál,SRB:Srednje-Banatski,0.349,0.251
+Hungary,Torda-Aranyos,ROU:Alba,0.318,0.296
+Hungary,Torda-Aranyos,ROU:Cluj,0.529,0.557
+Hungary,Torda-Aranyos,ROU:Hunedoara,0.026,0.0
+Hungary,Torda-Aranyos,ROU:Mures,0.127,0.147
+Hungary,Torontál,HUN:Csongrád,0.026,0.0
+Hungary,Torontál,ROU:Timis,0.237,0.412
+Hungary,Torontál,SRB:Južno-Banatski,0.209,0.211
+Hungary,Torontál,SRB:Severno-Banatski,0.179,0.131
+Hungary,Torontál,SRB:Srednje-Banatski,0.349,0.245
 Hungary,Udvarhely,ROU:Brasov,0.0,0.015
 Hungary,Udvarhely,ROU:Covasna,0.042,0.04
 Hungary,Udvarhely,ROU:Harghita,0.84,0.786
 Hungary,Udvarhely,ROU:Mures,0.118,0.159
-Hungary,Ugocsa,ROU:Satu Mare,0.319,0.418
-Hungary,Ugocsa,UKR:Transcarpathia,0.681,0.582
+Hungary,Ugocsa,ROU:Satu Mare,0.29,0.418
+Hungary,Ugocsa,UKR:Transcarpathia,0.71,0.582
 Hungary,Ung,SVK:Košický,0.212,0.454
 Hungary,Ung,SVK:Prešov,0.021,0.062
 Hungary,Ung,UKR:Transcarpathia,0.766,0.484
-Hungary,Unter-Weißenburg (Alsó-Fehér),ROU:Alba,0.883,0.888
-Hungary,Unter-Weißenburg (Alsó-Fehér),ROU:Hunedoara,0.024,0.013
-Hungary,Unter-Weißenburg (Alsó-Fehér),ROU:Sibiu,0.093,0.099
+Hungary,Unter-Weißenburg (Alsó-Fehér),ROU:Alba,0.882,0.888
+Hungary,Unter-Weißenburg (Alsó-Fehér),ROU:Hunedoara,0.025,0.013
+Hungary,Unter-Weißenburg (Alsó-Fehér),ROU:Sibiu,0.094,0.099
 Hungary,Versecz (Stadt),SRB:Južno-Banatski,1,1
 Hungary,Zemplin (Zemplén),HUN:Borsod-Abaúj-Zemplén,0.295,0.321
 Hungary,Zemplin (Zemplén),SVK:Košický,0.363,0.339

@@ -5,8 +5,8 @@ a program, line by line: a name and the first number after it. Each name is look
 county town. Of several places with one name we take the one next to the other villages of its county.
 Nobody has checked these numbers against the print. They only serve as weights, scaled to the printed number of people in all villages
 of the county. That one and the people of the towns stand in printed/romania_1930.csv, copied by hand. Village numbers above 12,000 are
-misread and left out. Where the border to Ukraine cuts Dorohoi and Rădăuți, the villages of Herța and the mountain district around Putyla were
-copied by hand (printed/herta_1930.csv, printed/bukovina_1930.csv), and so were 24 villages whose number the program misread or could not
+left out, nearly all are misread. Where the border to Ukraine cuts Dorohoi and Rădăuți, the villages of Herța and the mountain district around Putyla were
+copied by hand (printed/herta_1930.csv, printed/bukovina_1930.csv), and so were 25 villages whose number the program misread or could not
 be sure of (printed/romania_villages_1930.csv). Then fit() corrects what the program missed or misread: every county keeps
 its printed total, and every region of today gets its number in HANZE 2 in 1930, which is a count.
 
@@ -60,7 +60,7 @@ def plain(name):
 
 def villages(pages, county):
     """The names and numbers that the program reads. Beside the people stand the men and the women. Where these do not fit to a number of more
-    than 3,000, the program has mostly read the line of the whole Plasa above the village, and the number is dropped. What was copied by hand wins."""
+    than 3,000, the program has mostly read the line of the whole Plasa above the village, and the number is dropped. What was copied by hand comes last."""
     with open(HERE / "printed" / "romania_villages_1930.csv", encoding="utf-8") as f:
         by_hand = {plain(r["village"]): int(r["people"]) for r in csv.DictReader(f) if r["county"] == county}
     for line in (line for page in pages for line in page.splitlines()):
@@ -74,9 +74,9 @@ def villages(pages, county):
                     beside = [int(n.replace(" ", "")) for n in re.findall(r"\d{1,2} \d{3}\b|\d+", line[m.start(2):])][1:3]
                     if not (beside and .4 < beside[0] / people < .6 or len(beside) == 2 and abs(sum(beside) / people - 1) < .02):
                         people = None
-                people = by_hand.get(plain(name), people)
-                if people:
-                    yield name, people
+                if people and people <= 12000 and plain(name) not in by_hand:
+                    yield name, people, 15
+    yield from ((name, people, 40) for name, people in by_hand.items())      # these may lie farther from the next village
 
 
 def home(places, lonlat):
@@ -161,18 +161,18 @@ def main(folder):
         round_it = set(np.flatnonzero(np.hypot(*(km - km[seat]).T) < 115).tolist())
         local = {n: ks & round_it for n, ks in named.items() if ks & round_it}
         found = []
-        for name, people in villages(pages[page - 1:end - 1], county):
+        for name, people, far in villages(pages[page - 1:end - 1], county):
             ks, sure = local.get(plain(name)), True
             if not ks:
                 like, sure = difflib.get_close_matches(plain(name), local, 1, .85), False
                 ks = local[like[0]] if like else ()
-            if ks and people <= 12000:
-                found.append((people, sorted(ks), sure))
+            if ks:
+                found.append((people, sorted(ks), sure, far))
         by_hand = {}
         if county == "Dorohoi":
             with open(HERE / "printed" / "herta_1930.csv", encoding="utf-8") as f:
                 by_hand = {r["geonames_id"]: int(r["people"]) for r in csv.DictReader(f)}
-        one = cKDTree(km[[ks[0] for _, ks, sure in found if sure and len(ks) == 1]])
+        one = cKDTree(km[[ks[0] for _, ks, sure, _ in found if sure and len(ks) == 1]])
         done = {k for k, r in enumerate(places) if r[0] in by_hand}
         for k in sorted(done):
             rows.append([county, places[k][1], places[k][0], places[k][5], places[k][4], region[k], by_hand[places[k][0]], "by hand"])
@@ -180,10 +180,10 @@ def main(folder):
         for r in towns:                                                 # a town that the program also took for a village
             if r["county"] == county and r["place"] not in ("all", "villages") and local.get(plain(r["place"])):
                 done.add(max(local[plain(r["place"])], key=lambda k: int(places[k][14] or 0)))
-        for people, ks, _ in found:
+        for people, ks, _, far in found:
             d = one.query(km[ks], 6)[0][:, 1:].mean(1)                  # to the next villages that are sure
             k = ks[int(d.argmin())]
-            if d.min() < 15 and k not in done and (county != "Dorohoi" or region[k][:3] == "ROU"):
+            if d.min() < far and k not in done and (county != "Dorohoi" or region[k][:3] == "ROU"):
                 done.add(k)
                 near[county, places[k][0]] = d.min()
                 rows.append([county, places[k][1], places[k][0], places[k][5], places[k][4], region[k], people, "village"])

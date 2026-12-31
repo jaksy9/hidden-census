@@ -20,11 +20,14 @@ Writes divided.csv: land, unit, region_id, part, part_before (without the step w
 of each region of today (HYDE 3.5, 1800) lived in each old land.
 """
 import csv
+import io
 import sys
+import zipfile
 from collections import defaultdict
 from pathlib import Path
 
 import numpy as np
+import shapefile
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "before_1870"))
@@ -43,7 +46,7 @@ LANDS = {
     "Serbia": "SRB:Borski SRB:Branicevski SRB:Grad SRB:Jablanicki SRB:Kolubarski SRB:Macvanski SRB:Moravicki SRB:Nišavski SRB:Pcinjski SRB:Pirotski SRB:Podunavski SRB:Pomoravski "
               "SRB:Raški SRB:Toplicki SRB:Zajecarski SRB:Zlatiborski SRB:Šumadijski"}
 LANDS["Serbia 1854"] = LANDS["Serbia after 1878"] = LANDS["Serbia"]
-BANAT, BACKA = ("Temes", "Torontál", "Krassó-Szörény"), ("Bács-Bodrog",)
+BANAT, BACKA, NORTH = ("Temes", "Torontál", "Krassó-Szörény"), ("Bács-Bodrog",), ("Csanád", "Arad", "Arad (Stadt)")
 YEARS = {"1900": [x for x in LANDS if x not in ("Bulgaria 1881", "Serbia 1854", "Serbia after 1878")], "1881": ["Bulgaria 1881", "Ottoman Empire", "Serbia"],
          "1854": ["Serbia 1854", "Serbia after 1878", "Ottoman Empire"]}
 # lands whose districts get their printed areas. Of Hungary only the counties that lie whole in the regions above.
@@ -99,12 +102,25 @@ def pieces(printed):
     return out
 
 
-def across(unit, lon, region):
-    """Is a point on the other side of the Tisza? It is the border between the Banat and the Bačka, and cuts our region Severno-Banatski, there at about 20.1 degrees east."""
+def across(unit, lon, lat, region):
+    """Is a point on the other side of a river that was the border of this county? The Tisza lies between the Banat and the Bačka, and cuts our
+    region Severno-Banatski, there at about 20.1 degrees east. The Mureș lies between the Banat and the counties of Csanád and Arad (MURES),
+    until it reaches Hunyad. Our region Timiș lies south of it."""
     cut = region == "SRB:Severno-Banatski"
     west = np.isin(region, ["SRB:Severno-Bački", "SRB:Zapadno-Bački", "SRB:Južno-Bački"]) | cut & (lon < 20.1)
     east = np.isin(region, ["SRB:Srednje-Banatski", "SRB:Južno-Banatski"]) | cut & (lon >= 20.1)
-    return west if unit in BANAT else east if unit in BACKA else np.zeros(len(region), bool)
+    north = (lat > np.interp(lon, *MURES)) & (region != "ROU:Timis")
+    along = (lon > MURES[0][0]) & (lon < 22.4) | (region == "ROU:Timis")
+    return west | along & north if unit in BANAT else east if unit in BACKA else along & ~north if unit in NORTH else np.zeros(len(region), bool)
+
+
+def mures(folder):
+    """The course of the river from west to east, from Natural Earth. There it runs up to 1.6 km too far north, so it is moved south by .0155 degrees:
+    then it parts the villages of the counties of 1930, Arad in the north, Timiș-Torontal and Severin in the south, but for three."""
+    with zipfile.ZipFile(folder / "borders/Natural Earth/ne_10m_rivers_lake_centerlines.zip") as z:
+        files = {k: io.BytesIO(z.read(f"ne_10m_rivers_lake_centerlines.{k}")) for k in ("shp", "shx", "dbf")}
+    line, = (r.shape.points for r in shapefile.Reader(**files, encoding="utf-8").iterShapeRecords() if r.record["name"] == "Mureș")
+    return np.array(sorted(line)).T - [[0], [.0155]]
 
 
 def vojvodina(parts):
@@ -141,9 +157,14 @@ def vojvodina(parts):
 
 
 def main(folder):
+    global MURES
+    MURES = mures(folder)
     before.BOX = 8, 32, 34, 57                                          # part 4 ended at 42 degrees north
+    # Austrian Silesia was no part of Galicia: Cieszyn, and Czechowice, Jasienica, Jaworze and the city of Bielsko west of the Biała
+    before.SIDES["POL:Silesian"][3]["Austrian Silesia"] = "2403 240204 240205 240206"
     lon, lat, region, people = before.cells(folder)
     empire, side = before.russian(folder, lon, lat), before.sides(folder, lon, lat, region)
+    side[(side == "Austria") & (region == "POL:Silesian") & (lon < 19) & (lat > 49.75)] = "Austrian Silesia"          # Bielsko
     kingdom = [g + " губерния" for old in before.POLAND.values() for g in old.split()]
     drawn = np.where((side == "") | (side == "drawn"), np.isin(empire, kingdom[:-1]), np.isin(np.char.add(side, " губерния"), kingdom))
     whole = np.isin(np.char.partition(region, " ")[:, 0], ["POL:Łódź", "POL:Masovian", "POL:Lublin"]) | np.char.startswith(region, "POL:Święt")
@@ -169,7 +190,7 @@ def main(folder):
             for r in seats:
                 if (r["land"], r["unit"]) == u[:2]:
                     d = np.hypot((lon - float(r["lon"])) * np.cos(np.radians(lat)), lat - float(r["lat"])) * 111.2
-                    out[:, k] = np.minimum(out[:, k], np.where(can[u[0]] & ~across(u[1], lon, region) & np.char.startswith(region, "".join(u[2:])), d, np.inf))
+                    out[:, k] = np.minimum(out[:, k], np.where(can[u[0]] & ~across(u[1], lon, lat, region) & np.char.startswith(region, "".join(u[2:])), d, np.inf))
         return out
 
     parts, covered = [["land", "unit", "region_id", "part", "part_before"]], defaultdict(float)

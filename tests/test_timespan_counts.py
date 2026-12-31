@@ -366,11 +366,11 @@ CHECKED_5 = {"printed/bosnia_1895.csv": "78de5977ea8c7420", "printed/bukovina_19
              "printed/herta_1930.csv": "efc158cf186a8378",
              "printed/hungary_1900.csv": "b2f05ddaca8ae8cd", "printed/hungary_borders.csv": "c0d92767fa4de25b",
              "printed/poland_1897.csv": "e0c6e174f16722b1",
-             "printed/romania_villages_1930.csv": "b92ea15daeec02c5", "printed/romania_1930.csv": "c7b569f021780965", "printed/serbia_1854.csv": "6ec2ba511c35232b",
+             "printed/romania_villages_1930.csv": "425bb18a4059b5c5", "printed/romania_1930.csv": "c7b569f021780965", "printed/serbia_1854.csv": "6ec2ba511c35232b",
              "printed/serbia_1900.csv": "e8f00b3ffe74ba2e", "printed/syrmia_1901.csv": "ceb341907ed09a98",
-             "printed/tyrol_1900.csv": "344c5cf9f4c5e5e3", "seats.csv": "e709d3539ddf5677", "romania_villages.csv": "0882e130c285e915",
-             "serbia_places.csv": "6a9a0d9531108aa7", "serbia_parts.csv": "cdc454e8d93b1481", "divided.csv": "d30a3af9d97ca156",
-             "covered.csv": "c7b3f26f53231ec8"}
+             "printed/tyrol_1900.csv": "344c5cf9f4c5e5e3", "seats.csv": "e709d3539ddf5677", "romania_villages.csv": "8fcbd0b096a2c83a",
+             "serbia_places.csv": "6a9a0d9531108aa7", "serbia_parts.csv": "cdc454e8d93b1481", "divided.csv": "9061c24d73708b1f",
+             "covered.csv": "2efc0b569c068b52"}
 
 
 def test_part_5_is_the_checked_one_and_up_to_date():
@@ -412,7 +412,7 @@ def test_part_5_loses_nobody():
     hungary = sum(people[r["unit"]] * float(r["part"]) for r in table("eastern_1900/divided.csv") if r["land"] == "Hungary" and r["region_id"][:3] in ("ROU", "SRB", "UKR"))
     syrmia = int(table("eastern_1900/printed/syrmia_1901.csv")[0]["people"])
     vukovar, = (int(r["number"]) for r in table("hanze/counts.csv") if (r["count"], r["unit"]) == ("HANZE 2, 1900", "HRV:Vukovarsko-Srijemska"))
-    left_out = {"Hungary 1900": 13733, "Romania 1899": 20411, "Bulgaria 1900": 5835, "Bulgaria 1880 and 1881": 4077, "Serbia 1854": 1323, "Kingdom of Poland 1897": 34056}
+    left_out = {"Hungary 1900": 13290, "Romania 1899": 20411, "Bulgaria 1900": 5835, "Bulgaria 1880 and 1881": 4077, "Serbia 1854": 1323, "Kingdom of Poland 1897": 34056}
     printed = {"Hungary 1900": hungary + syrmia - vukovar, "Romania 1899": 5956690, "Bulgaria 1900": 3744283, "Bulgaria 1880 and 1881": 2004023 + 815513,
                "Serbia 1854": next(int(r["people"]) for r in table("eastern_1900/printed/serbia_1854.csv") if r["district"] == "Total"),
                "Kingdom of Poland 1897": 8819340, "Bosnia 1895": 1591036, "Serbia 1900": 2492882, "Crete 1900": 310362, "Galicia 1900": 7315489}
@@ -429,7 +429,7 @@ def test_part_5_the_way_of_dividing_beside_hanze_in_hungary():
     hanze = {r["unit"]: int(r["number"]) for r in table("hanze/counts.csv") if r["count"] == "HANZE 2, 1900"}
     assert {"HUN:Hajdú-Bihar", "HUN:Szabolcs-Szatmár-Bereg", "HUN:Békés"} <= set(hanze) and len(people) > 80
     run = subprocess.run([sys.executable, str(HERE / "eastern_1900" / "compare.py")], capture_output=True, text=True, encoding="utf-8")
-    assert run.returncode == 0 and "mean miss: with the areas 2.1%, only the nearest town 8.7%" in run.stdout, run.stdout + run.stderr
+    assert run.returncode == 0 and "mean miss: with the areas 1.0%, only the nearest town 8.2%" in run.stdout, run.stdout + run.stderr
 
 
 def test_part_5_the_counties_of_hungary_stop_at_the_borders_of_today():
@@ -450,6 +450,9 @@ def test_part_5_the_counties_of_hungary_stop_at_the_borders_of_today():
     for r in table("eastern_1900/divided.csv"):
         if r["land"] == "Hungary" and r["unit"] in lands and float(r["part"]) > 0:
             assert r["region_id"][:3] in lands[r["unit"]], r
+    # the Mureș was the border of the Banat: nothing of Csanád and Arad lies in Timiș. And Austrian Silesia was no part of Galicia
+    held = {(r["unit"], r["region_id"]) for r in table("eastern_1900/divided.csv") if r["land"] in ("Hungary", "Galicia") and float(r["part"]) > 0}
+    assert not held & {("Csanád", "ROU:Timis"), ("Arad", "ROU:Timis"), ("Wadowice", "POL:Silesian")}
     # Herța: 19 villages copied by hand, all in Ukraine today, keep their printed numbers
     herta = {r["geonames_id"]: r["people"] for r in table("eastern_1900/printed/herta_1930.csv")}
     ours = {r["geonames_id"]: r["people"] for r in table("eastern_1900/romania_villages.csv") if r["kind"] == "by hand" and r["county"] == "Dorohoi"}
