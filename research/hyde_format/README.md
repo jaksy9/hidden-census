@@ -82,6 +82,7 @@
 - **The total is another choice of source.** From 1400 on ours is the estimate of Kwon and Shin (1977), 14.35 million in 1700, and in 1800 theirs of 1790 ([table 4](https://contents.nahf.or.kr/item/level.do?levelId=edeah.d_0004_0030_0020_0030)). HYDE has 6.3 million, close to the registers of the time: 5.2 million people in 1678 and 6.8 million in 1717. A study quoted by [Park and Kim (2010, page 99)](https://accesson.kr/rks/assets/pdf/7705/journal-13-3-89.pdf) finds that only 30 to 50 % of the people stood in these registers.
 - **Our tests do not show which total is right.** They hide where people lived, not how many there were. Our range is wide (9.5 to 16 million in 1700), and HYDE lies outside it from 1400 to 1700. Before 1400 our total is a rough guess.
 - **Where the people lived,** in the wrong region on hidden counts, ours against HYDE: Korea 1717 5.9 and 12.8 %, 1669 8.5 and 16.3 %, 1432 8.6 and 8.5 %, so no gain there. Japan 1600 12.4 and 20.4 %, 1150 18.6 and 19.2 % ([tests.csv](../../open_map/tests.csv)).
+- **Japan:** the totals are close. Only in 1800 HYDE lies outside our range, with 28.0 million against 29 to 33 million.
 - **Mongolia** is not in the table: the total is HYDE's, and 8 to 9 % of the people are in another cell.
 
 ## Make them yourself
