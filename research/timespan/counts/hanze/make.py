@@ -24,18 +24,18 @@ HERE = Path(__file__).parent
 OPEN = HERE.parents[3] / "open_map"
 YEARS = [1870, 1900, 1930, 1950, 1960, 2000, 2020]
 SPARE = {1930: 1900, 1960: 1950}        # taken only for lands where some region has no number of its own in the other year
-STEPS = {1870: (1870, 1910), 1900: (1870, 1910), 1930: (1920, 1940), 1950: (1940, 1955)}
-SPECIAL = {("BGR", 1930): (1910, 1930),     # up to 1930 only 8 or 9 parts, from 1940 on every region
+STEPS = {1870: (1870, 1910), 1900: (1870, 1910), 1930: (1920, 1940), 1950: (1940, 1955), 1960: (1960, 1970)}
+SPECIAL = {("ALB", 1950): (1930, 1950),     # 1950 lies between 8 parts in 1927 and all regions in 1955
            ("ROU", 1930): (0, 0)}           # the census of 1930 has every region, the years before are moved back from it
-TIMES = [1870, 1880, 1890, 1900, 1910, 1920, 1930, 1940, 1950, 1955]
+TIMES = [1870, 1880, 1890, 1900, 1910, 1920, 1930, 1940, 1950, 1955, 1960, 1965, 1970]
 
 # what rests on no count: (regions, first year, last year, why), after the sheet "Sources" of HANZE
 LEAVE_OUT = [
-    ("ALB:|ROU:|BGR:|SRB:", 1870, 1900, "a later census moved back"),
+    ("ALB:|ROU:|BGR:", 1870, 1900, "a later census moved back"),
+    ("SRB:", 1870, 1900, "the census of 1948 moved back, with the growth of two parts of the smaller Serbia of that time"),
     ("KOS:|MKD:|MNE:", 1870, 1900, "even the total is only the growth of Yugoslavia"),
     ("BIH:", 1870, 1870, "moved back from the trend after 1880"),
     ("AND:", 1870, 1930, "no official number before 1947"),
-    ("ISL:", 1870, 1870, "the shares of 1901"),
     ("LTU:|LVA:|EST:", 1870, 1900, "the Russian census of 1897 has them by district, see ../counts.csv"),
     ("LTU:|LVA:|EST:", 1950, 1950, "the census of 1959 moved back"),
     ("LTU:", 1930, 1930, "the total is an estimate"),
@@ -47,8 +47,17 @@ LEAVE_OUT = [
     ("GRC:Thessalia", 1870, 1870, "not Greek yet"),
     ("GRC:", 1900, 1900, "too high: 2,778,000 people where the census found 2,434,000 in 1896 and 2,632,000 in 1907, see ../censuses/"),
 ]
-# one number between them, but not found by the growth, because a city or an island in them has numbers of its own
+# one number between them, but not found by the growth, because a city or an island in them has numbers of its own, or
+# because a few communes come from a neighbour. Beginnings of the names, first year, last year
 TOGETHER = [
+    ("ISL:", 1870, 1870),               # the capital grows like the south of the island, only the total is a count
+    ("ITA:Sassari|ITA:Olbia-Tempio", 1870, 1960),       # Italy: the provinces of 1991, new ones have a fixed share
+    ("ITA:Forlì-Cesena|ITA:Rimini", 1870, 1960),
+    ("ITA:Cagliari|ITA:Carbonia-Iglesias|ITA:Medio Campidano", 1870, 1960),
+    ("FIN:Finland Proper|FIN:Satakunta", 1870, 1950),   # Finland: the province of Turku and Pori, then Oulu, then Kuopio
+    ("FIN:Kainuu|FIN:Northern Ostrobothnia", 1870, 1950),
+    ("FIN:North Karelia|FIN:Northern Savonia", 1870, 1950),
+    ("WAL:Bridgend|WAL:Neath Port Talbot|WAL:Merthyr Tydfil|WAL:Rhondda", 1870, 1960),      # old Glamorgan without its cities
     ("DNK:Hovedstaden|DNK:Sjælland", 1870, 1950),
     ("DNK:Midtjylland|DNK:Syddanmark", 1900, 1950),
     ("DNK:Midtjylland|DNK:Syddanmark|DNK:Nordjylland", 1870, 1870),
@@ -59,10 +68,17 @@ ROUGH = [
     ("POL:Greater Poland|POL:Kuyavian-Pomeranian|POL:Silesian", 1870, 1900, "people, the part that was Russian or Austrian is estimated"),
     ("BIH:", 1900, 1900, "people, an official estimate between the censuses of 1895 and 1910"),
     ("BGR:", 1930, 1930, "people, 8 or 9 parts, divided as in 1934"),
-    ("ALB:", 1930, 1930, "people, 8 parts, divided as in 1955"),
+    ("ALB:", 1930, 1950, "people, 8 parts, divided as in 1955"),
+    ("DNK:Midtjylland", 1870, 1900, "people, the part that was German is estimated"),
+    ("BEL:Liège", 1870, 1900, "people, the part that was German is estimated"),
+    ("MNE:", 1950, 1960, "people, estimated by the United Nations"),
+    ("SMR:", 1950, 1950, "people, estimated by the United Nations"),
+    ("BIH:", 2000, 2000, "people, estimated between the censuses of 1991 and 2013"),
+    ("BIH:", 2020, 2020, "people, estimated from the census of 2013"),
+    ("KOS:", 2000, 2000, "people, estimated between the censuses of 1991 and 2011"),
+    ("MKD:", 2020, 2020, "people, estimated long after the last census of 2002"),
     ("FIN:", 1870, 1950, "people, 10 provinces, divided as around 1960"),
     ("SCO:|WAL:", 1870, 1960, "people, old counties divided by their land"),
-    ("POL:", 1950, 1950, "people, 17 provinces and 143 cities, divided as in 1960"),
 ]
 PLAIN = "people"
 
@@ -90,9 +106,9 @@ def groups(units, year):
     left, out = sorted(units), []
     while left:
         one = left.pop(0)
-        together = next((t for t in TOGETHER if t[1] <= year <= t[2] and one[0] in t[0].split("|")), None)
+        together = next((t for t in TOGETHER if t[1] <= year <= t[2] and one[0].startswith(tuple(t[0].split("|")))), None)
         if together:
-            block = [u for u in left if u[0] in together[0].split("|")]
+            block = [u for u in left if u[0].startswith(tuple(together[0].split("|")))]
         else:
             block = [u for u in left if times and same_growth(units[one], units[u], list(zip(times, times[1:])))]
         left = [u for u in left if u not in block]

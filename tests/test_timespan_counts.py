@@ -57,7 +57,7 @@ def test_every_unit_has_a_source_and_a_place():
         places[p["count"], p["unit"]].append(p)
     counts = read(HERE / "counts.csv")
     part_2 = {r["source_id"] for f in ("hanze", "censuses") for r in read(HERE / f / "counts.csv")}
-    assert {c["source_id"] for c in counts} | part_2 | {"britannica1911"} == sources
+    assert {c["source_id"] for c in counts} | part_2 | {"un_wpp2024"} == sources
     assert {(c["count"], c["unit"]) for c in counts} == set(places)
     assert all(int(c["number"]) > 0 for c in counts)
 
@@ -124,7 +124,7 @@ def test_as_many_people_come_out_as_go_in():
 
 
 # part 2: HANZE 2 and single censuses. compared.csv and printed_1900.csv as they were when they had been checked
-CHECKED_2 = {"hanze/printed_1900.csv": "134abab913a7045c", "hanze/units.csv": "7deb5071c6a19425", "hanze/counts.csv": "493f2e18bd4f0c2e", "hanze/places.csv": "9896cbfd794a7c9c",
+CHECKED_2 = {"hanze/printed_1900.csv": "134abab913a7045c", "hanze/units.csv": "7deb5071c6a19425", "hanze/counts.csv": "a545ce203419a39b", "hanze/places.csv": "69208e8f4ef66103",
              "censuses/printed/ireland.csv": "254cb90d42e5e5e8", "censuses/printed/greece_1907.csv": "1475c194cae5c506"}
 
 
@@ -164,6 +164,13 @@ def test_what_hanze_did_not_count_is_left_out():
     for region, year in {"ROU:Cluj": 1930, "BGR:Varna": 1930, "KOS:Prizren": 1930, "ALB:Shkodër": 1930, "LTU:Vilniaus": 1960, "GRC:Kriti": 1930,
                          "POL:Masovian": 1930, "ITA:Trento": 1930, "AND:Encamp": 1950, "FRA:Nord": 1870}.items():
         assert first[region] == year, region
+    # Italian provinces that are younger than 1991 have a fixed share in HANZE, so they never stand alone before 1980
+    alone = defaultdict(set)
+    for r in table("hanze/places.csv"):
+        alone[r["count"], r["unit"]].add(r["region_id"])
+    for new in ("Lodi", "Monza e Brianza", "Lecco", "Biella", "Verbano-Cusio-Ossola", "Prato", "Rimini", "Fermo", "Crotone", "Vibo Valentia",
+                "Barletta-Andria-Trani", "Olbia-Tempio", "Ogliastra", "Medio Campidano", "Carbonia-Iglesias"):
+        assert {c for (c, _), regions in alone.items() if regions == {"ITA:" + new}} == {"HANZE 2, 2000", "HANZE 2, 2020"}, new
     # one number for all of Slovakia before 1960, and none for Greece in 1900
     slovakia = [r for r in table("hanze/places.csv") if r["count"] == "HANZE 2, 1900" and r["region_id"].startswith("SVK:")]
     assert len(slovakia) == 8 and len({r["unit"] for r in slovakia}) == 1

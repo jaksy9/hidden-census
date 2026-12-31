@@ -1,10 +1,11 @@
 """How far is HANZE 2 from printed censuses?
 
   python research/timespan/counts/hanze/compare.py                                              only the regions around 1900
-  python research/timespan/counts/hanze/compare.py WPP2024_TotalPopulationBySex.csv.gz --write  the countries too, and saves compared.csv
+  python research/timespan/counts/hanze/compare.py WPP2024_TotalPopulationBySex.csv.gz --write  the countries too, and saves compared.csv and odd_1800.csv
 
 Regions: printed_1900.csv, copied from the Encyclopaedia Britannica of 1911 (free of rights by age). France 1901 is the middle of 1896
 and 1906. Countries: World Population Prospects 2024, United Nations, CC BY 3.0 IGO, https://population.un.org/wpp/.
+odd_1800.csv: every region whose people of 1870 are at least 2.5 times those of our map in 1800, or at most three quarters of them.
 """
 import csv
 import gzip
@@ -20,6 +21,17 @@ NOT_WHOLE = {"ESP": "without the Canary Islands and Ceuta", "SCO": "", "WAL": ""
 
 def read(name):
     return list(csv.DictReader(open(HERE / name, encoding="utf-8")))
+
+
+def odd(ours):
+    with open(HERE.parents[3] / "open_map" / "estimates.csv", encoding="utf-8") as f:
+        old = {r["region_id"]: float(r["people"]) for r in csv.DictReader(f) if r["year"] == "1800"}
+    rows = []
+    for regions, n in ours[1870]:
+        before = sum(old[r] for r in regions)
+        if n >= 2.5 * before or n <= 0.75 * before:
+            rows.append(["; ".join(sorted(regions)), round(before), n, f"{n / before:.2f}"])
+    return [["region_id", "map_1800", "hanze_1870", "times"]] + sorted(rows, key=lambda r: -float(r[3]))
 
 
 def main(args):
@@ -63,6 +75,8 @@ def main(args):
         if "--write" in args:
             with open(HERE / "compared.csv", "w", encoding="utf-8", newline="") as f:
                 csv.writer(f, lineterminator="\n").writerows(out)
+            with open(HERE / "odd_1800.csv", "w", encoding="utf-8", newline="") as f:
+                csv.writer(f, lineterminator="\n").writerows(odd(ours))
 
 
 if __name__ == "__main__":

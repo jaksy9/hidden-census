@@ -50,8 +50,8 @@ Its sheet "Sources" says for every country how the numbers were made. [hanze.py]
 - In 1870 France has one assumed growth rate for six departments around Paris, from 1876 on they are counted.
 - 1940 is often only an older census moved on, also in Czechia, France and Italy. It is not one of the years of our map.
 - For Estonia, Latvia, Lithuania and a part of Poland the Russian census of 1897 closes this gap. It is in the table now, by district.
-- HANZE is compared with printed censuses of about 1900 in four countries and fits [within about 5 %](counts/hanze/README.md#how-good-is-it).
-- Greece in 1900 is wrong in HANZE, about 9 % above the censuses of 1896 and 1907. We use the census of 1907. Bolzano and Trento are not counted by region in 1910 either.
+- HANZE is compared with printed censuses of about 1900 in four countries and fits [within 5.3 %](counts/hanze/README.md#how-good-is-it).
+- Greece in 1900 is wrong in HANZE, 14 % above the census of 1896 and still 6 % above that of 1907. We use the census of 1907. Bolzano and Trento are not counted by region in 1910 either.
 - Silesian in Poland is not among the 155: only its east was Russian or Austrian, for the larger Prussian part HANZE has the German censuses by district.
 - The article itself says how much is estimated: about 950 of 1,360 regions have data of their own in 1870 (read off its figure S3, see the plan).
 
@@ -81,7 +81,7 @@ A number in brackets says how many regions are covered, if not all. `?` means th
 | Greece | 12 | 1525 (8) | 1852 (3), 1861 (3), 1863 (1) | HANZE, 6 regions from 1920 |
 | Hungary | 19 | 1805 | 1857 | HANZE |
 | Iceland | 9 | none |  | HANZE |
-| Ireland | 31 | 1871 | 1851, 1861 | every census by county, 1841 to 2022 |
+| Ireland | 31 | 1871 | 1851, 1861 | every census by county, 1841 to 2022 (30) |
 | Italy | 110 | 1800 (108) | 1857 (24), 1861 (92), 1863 (4) | HANZE |
 | Japan | 70 | 1846 (69) |  | 1872 to 1898, 1903 to 1918, 1920 to 2025 |
 | Korea | 9 | 1807 | 1837, 1852 and 1864? | 1904, 1907 and 1910?, 1935 and 1938, 1944 (5) |
