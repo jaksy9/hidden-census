@@ -3,7 +3,8 @@
 No free map has these districts, so their towns stand for them (seats.csv, with the numbers of GeoNames, CC BY 4.0). Every cell of our map
 goes to the district with the nearest town. A city that was counted apart first gets the cells around it, as many as its printed area fills
 (at least one). Then districts that come out too small grow and those too large shrink, until each has about
-its printed area: the distance to each district gets an addition, the same everywhere. AREAS lists the lands where this is done.
+its printed area: the distance to each district gets an addition, the same everywhere. AREAS lists the lands where this is done. A county of
+Hungary that a border cuts today is one piece for each country, because we know the area of these pieces (printed/hungary_borders.csv).
 The part of a district in a region is the part of its people there: by the towns and villages of the census of 1930 in Romania
 (romania_villages.csv, made by romania.py), else by the people per cell of HYDE 3.5 in 1800. The 32 districts of the Kingdom of Romania
 kept their borders nearly unchanged until 1930 (OLD_KINGDOM), and so did Bukovina.
@@ -56,7 +57,12 @@ OLD_KINGDOM = {"Argeș": "Ardjech", "Bacău": "Bakeou", "Botoșani": "Botoşanĭ
                "Vaslui": "Vasloui", "Vâlcea": "Viltchea", "Vlașca": "Vlachka"}
 BUKOVINA = "Câmpulung", "Suceava", "Rădăuți"                            # and Cernăuți and Storojineț, in Ukraine today
 APART = "Oradea", "Satu Mare", "Arad", "Timişoara", "Cluj-Napoca", "Târgu Mureş"      # Hungary counted these towns apart from their counties
-PARTLY = "Pest (Pest-Pilis-Solt-Kis-Kún)", "Jazygien (Jász-Nagy-Kún-Szolnok)", "Zemplin (Zemplén)", "Ung"
+PARTLY = "Pest (Pest-Pilis-Solt-Kis-Kún)", "Jazygien (Jász-Nagy-Kún-Szolnok)", "Zemplin (Zemplén)"
+# the cities that Hungary counted apart from counties that a border cuts today
+CITIES = {"Arad": {"Arad (Stadt)": "ROU"}, "Bihar": {"Großwardein (Nagyvárad, Stadt)": "ROU"}, "Szatmár": {"Szatmár-Németi (Stadt)": "ROU"},
+          "Temes": {"Temesvár (Stadt)": "ROU", "Versecz (Stadt)": "SRB"}, "Torontál": {"Pancsova (Stadt)": "SRB"},
+          "Bács-Bodrog": {"Baja (Stadt)": "HUN", "Maria Theresiopel (Szabadka, Stadt)": "SRB", "Neusatz (Ujvidék, Stadt)": "SRB", "Zombor (Stadt)": "SRB"},
+          "Csongrád": {"Hódmezö-Vásárhely (Stadt)": "HUN", "Szegedin (Szeged, Stadt)": "HUN"}}
 VERST = 1.13806                                                         # km2 in a square verst
 
 
@@ -78,6 +84,18 @@ def areas():
         out[{"Bulgaria": "Bulgaria 1900"}.get(r["country"], r["country"]), r["unit"]] = float(r["km2"] or 0)
     for r in table(HERE / "printed" / "poland_1897.csv"):
         out["Kingdom of Poland", f"{r['governorate']}: {r['unit']}"] = float(r["area_sq_verst"]) * VERST
+    return out
+
+
+def pieces(printed):
+    """How many km2 of each county of Hungary that a border cuts today lie in which country, without its cities. The largest piece takes what is left of the printed area."""
+    out = defaultdict(dict)
+    for r in table(HERE / "printed" / "hungary_borders.csv"):
+        gone = sum(printed["Hungary", c] for c, land in CITIES.get(r["county"], {}).items() if land == r["country"])
+        out[r["county"]][r["country"]] = float(r["km2"]) - gone if r["km2"] else np.inf
+    for county, lands in out.items():
+        most = max(lands, key=lands.get)
+        lands[most] = printed["Hungary", county] - sum(v for c, v in lands.items() if c != most)
     return out
 
 
@@ -132,6 +150,7 @@ def main(folder):
     polish = drawn | whole
     austrian = (side == "Austria") | (side == "drawn") & (empire == "") | np.char.startswith(region, "UKR:Iv") | np.char.startswith(region, "POL:Subc") & (side == "")
     printed, seats = areas(), table(HERE / "seats.csv")
+    cut = pieces(printed)
 
     def allowed(land, lon, lat, region, cell=None):
         out = np.zeros(len(region), bool)
@@ -143,14 +162,14 @@ def main(folder):
         return out
 
     def far(lon, lat, region, units, cell=None):
-        """The distance in km from each point to the nearest town of each district. More than 100 km is too far."""
+        """The distance in km from each point to the nearest town of each district, or of its piece in one country of today. More than 100 km is too far."""
         out = np.full((len(lon), len(units)), np.inf)
         can = {land: allowed(land, lon, lat, region, cell) for land in {u[0] for u in units}}
         for k, u in enumerate(units):
             for r in seats:
-                if (r["land"], r["unit"]) == u:
+                if (r["land"], r["unit"]) == u[:2]:
                     d = np.hypot((lon - float(r["lon"])) * np.cos(np.radians(lat)), lat - float(r["lat"])) * 111.2
-                    out[:, k] = np.minimum(out[:, k], np.where(can[u[0]] & ~across(u[1], lon, region), d, np.inf))
+                    out[:, k] = np.minimum(out[:, k], np.where(can[u[0]] & ~across(u[1], lon, region) & np.char.startswith(region, "".join(u[2:])), d, np.inf))
         return out
 
     parts, covered = [["land", "unit", "region_id", "part", "part_before"]], defaultdict(float)
@@ -173,6 +192,7 @@ def main(folder):
     for year, lands in YEARS.items():
         units = sorted({(r["land"], r["unit"]) for r in seats if r["land"] in lands})
         cities, units = [u for u in units if city(u[1])], [u for u in units if not city(u[1])]
+        units = [(*u, country) for u in units for country in (cut[u[1]] if u[0] == "Hungary" and u[1] in cut else [""])]
         free = np.ones(len(lon), bool)
         for (land, unit), away in zip(cities, far(lon, lat, region, cities, np.arange(len(lon))).T):
             size = (111.2 / 12) ** 2 * np.cos(np.radians(lat[away.argmin()]))
@@ -185,7 +205,7 @@ def main(folder):
         near = free & (d.min(1) < 100)
         d, x, y, reg, n = d[near], lon[near], lat[near], region[near], people[near]
         km2 = (111.2 / 12) ** 2 * np.cos(np.radians(y))
-        want = np.array([printed[u] if u[0] in AREAS and u[0] != "Hungary" or u[0] == "Hungary" and u[1] not in PARTLY else 0 for u in units])
+        want = np.array([0 if u[1] in PARTLY else cut[u[1]][u[2]] if u[2] else printed[u[:2]] if u[0] in AREAS else 0 for u in units])
         if year == "1900":
             has = np.array([km2[np.isfinite(d[:, [i for i, u in enumerate(units) if u[0] == land]]).any(1)].sum() for land in AREAS])
             print("km2 that each land can have, printed:", {a: (round(b), round(sum(w for w, u in zip(want, units) if u[0] == a))) for a, b in zip(AREAS, has)})
@@ -204,21 +224,22 @@ def main(folder):
             if k.any():
                 was = np.bincount(first, km2, len(units))
                 print(f"{land}: areas miss by {abs(was - want)[k].sum() / want[k].sum():.0%} before and {abs(has - want)[k].sum() / want[k].sum():.0%} after")
-        for i, u in enumerate(units):
+        for u in dict.fromkeys(u[:2] for u in units):
+            mine_of = [i for i, w in enumerate(units) if w[:2] == u]
             if u[0] in ("Serbia", "Serbia after 1878", "Greece", "Dalmatia") or year != "1900" and u[0] == "Ottoman Empire":
                 continue
             found = []
             for of in (home, first):
                 share = defaultdict(float)
-                for r, m in zip(reg[of == i], n[of == i]):
+                for r, m in zip(reg[np.isin(of, mine_of)], n[np.isin(of, mine_of)]):
                     share[str(r)] += m
                 found.append(share)
             if u[0] == "Hungary":                                       # inside Romania by the villages, with the same additions
                 k = allowed("Hungary", v_lon, v_lat, v_region)
-                same = [j for j, w in enumerate(units) if w[0] == "Hungary"]
+                same = [j for j, w in enumerate(units) if w[0] == "Hungary" and w[2] in ("", "ROU")]
                 dv = far(v_lon[k], v_lat[k], v_region[k], [units[j] for j in same])
                 for share, plus in zip(found, (add[same], 0)):
-                    mine = (dv + plus).argmin(1) == same.index(i)
+                    mine = np.isin((dv + plus).argmin(1), [same.index(i) for i in mine_of if i in same])
                     inside = sum(v for r, v in share.items() if r[:3] == "ROU")
                     if mine.any() and inside:
                         share_v = defaultdict(float)

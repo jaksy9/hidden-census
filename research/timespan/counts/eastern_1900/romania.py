@@ -5,8 +5,9 @@ a program, line by line: a name and the first number after it. Each name is look
 county town. Of several places with one name we take the one next to the other villages of its county.
 Nobody has checked these numbers against the print. They only serve as weights, scaled to the printed number of people in all villages
 of the county. That one and the people of the towns stand in printed/romania_1930.csv, copied by hand. Village numbers above 12,000 are
-misread and left out. Then fit() corrects what the program missed or misread: every county keeps its printed total, and every region of
-today gets its number in HANZE 2 in 1930, which is a count.
+misread and left out. Where the border to Ukraine cuts Dorohoi and Rădăuți, the villages of Herța and the mountain district around Putyla were
+copied by hand (printed/herta_1930.csv, printed/bukovina_1930.csv). Then fit() corrects what the program missed or misread: every county keeps
+its printed total, and every region of today gets its number in HANZE 2 in 1930, which is a count.
 
   python research/timespan/counts/eastern_1900/romania.py FOLDER     FOLDER holds the files of the private data set
 
@@ -84,18 +85,23 @@ def home(places, lonlat):
 
 
 def fit(rows):
-    """Scale the villages of each county in each region until both totals are right. Free are Constanța, where the counties of Bulgaria today are
-    missing, and Ukraine. The towns move with their villages: only the sum of a county in a region counts later."""
+    """Scale the villages of each county in each region until both totals are right. What was copied by hand stays as it is: the towns, Herța and
+    Putyla. Free are Constanța, where the counties of Bulgaria today are missing, and Ukraine."""
     with open(HERE.parent / "hanze" / "counts.csv", encoding="utf-8") as f:
         want = {r["unit"]: int(r["number"]) for r in csv.DictReader(f) if r["count"] == "HANZE 2, 1930" and r["unit"][:4] == "ROU:"}
-    pieces = defaultdict(float)
-    for r in rows:
-        pieces[r[0], r[5]] += int(r[6])
-    first, county, region = dict(pieces), Counter(), Counter()
-    for (c, r), n in pieces.items():
-        county[c] += n
-        region[r] += n
-    off = {r: region[r] / n - 1 for r, n in want.items()}
+    pieces, county, region = defaultdict(float), Counter(), Counter()
+    for c, *_, r, n, kind in rows:
+        region[r] += int(n)
+        if kind == "village":
+            pieces[c, r] += int(n)
+            county[c] += int(n)
+        elif r in want:
+            want[r] -= int(n)                                           # what is left for the villages
+    first = dict(pieces)
+    now = Counter()
+    for (_, r), n in pieces.items():
+        now[r] += n
+    off = {r: (now[r] - n) / (n + region[r] - now[r]) for r, n in want.items()}
     print(f"\nbefore fit(): {sum(abs(x) > .1 for x in off.values())} of {len(off)} regions miss their number of 1930 by more than a tenth, the mean miss is",
           f"{np.mean([abs(x) for x in off.values()]):.1%}, the largest:", ", ".join(f"{r[4:]} {off[r]:+.1%}" for r in sorted(off, key=lambda r: -abs(off[r]))[:5]))
     del want["ROU:Constanta"]
@@ -110,9 +116,10 @@ def fit(rows):
     now = Counter()
     for (_, r), n in pieces.items():
         now[r] += n
-    print(f"after it the largest miss is {max(abs(now[r] / n - 1) for r, n in want.items()):.2%}")
+    print(f"after it the largest miss is {max(abs(now[r] - n) / (n + region[r] - now[r]) for r, n in want.items()):.2%}")
     for r in rows:
-        r[6] = round(int(r[6]) * pieces[r[0], r[5]] / first[r[0], r[5]], 1)
+        if r[7] == "village":
+            r[6] = round(int(r[6]) * pieces[r[0], r[5]] / first[r[0], r[5]], 1)
 
 
 def main(folder):
@@ -134,6 +141,7 @@ def main(folder):
         towns = list(csv.DictReader(f))
     villages_of = {r["county"]: int(r["people"]) for r in towns if r["place"] == "villages"}
     rows, first = [["county", "village", "geonames_id", "lon", "lat", "region_id", "people", "kind"]], [p for p, _ in COUNTIES.values()] + [END]
+    near = {}                                                           # how far each village is from the next ones of its county
     for (county, (page, town)), end in zip(COUNTIES.items(), first[1:]):
         if town is None:
             continue
@@ -144,17 +152,28 @@ def main(folder):
         for name, people in villages(pages[page - 1:end - 1]):
             ks, sure = local.get(plain(name)), True
             if not ks:
-                near, sure = difflib.get_close_matches(plain(name), local, 1, .85), False
-                ks = local[near[0]] if near else ()
+                like, sure = difflib.get_close_matches(plain(name), local, 1, .85), False
+                ks = local[like[0]] if like else ()
             if ks and people <= 12000:
                 found.append((people, sorted(ks), sure))
+        by_hand = {}
+        if county == "Dorohoi":
+            with open(HERE / "printed" / "herta_1930.csv", encoding="utf-8") as f:
+                by_hand = {r["geonames_id"]: int(r["people"]) for r in csv.DictReader(f)}
         one = cKDTree(km[[ks[0] for _, ks, sure in found if sure and len(ks) == 1]])
-        done = set()
+        done = {k for k, r in enumerate(places) if r[0] in by_hand}
+        for k in sorted(done):
+            rows.append([county, places[k][1], places[k][0], places[k][5], places[k][4], region[k], by_hand[places[k][0]], "by hand"])
+            villages_of[county] -= by_hand[places[k][0]]
+        for r in towns:                                                 # a town that the program also took for a village
+            if r["county"] == county and r["place"] not in ("all", "villages") and local.get(plain(r["place"])):
+                done.add(max(local[plain(r["place"])], key=lambda k: int(places[k][14] or 0)))
         for people, ks, _ in found:
             d = one.query(km[ks], 6)[0][:, 1:].mean(1)                  # to the next villages that are sure
             k = ks[int(d.argmin())]
-            if d.min() < 15 and k not in done:
+            if d.min() < 15 and k not in done and (county != "Dorohoi" or region[k][:3] == "ROU"):
                 done.add(k)
+                near[county, places[k][0]] = d.min()
                 rows.append([county, places[k][1], places[k][0], places[k][5], places[k][4], region[k], people, "village"])
         for r in towns:
             if r["county"] == county and r["place"] not in ("all", "villages"):
@@ -168,13 +187,19 @@ def main(folder):
             with open(HERE / "printed" / "bukovina_1930.csv", encoding="utf-8") as f:
                 n = next(int(r["people"]) for r in csv.DictReader(f) if r["unit"] == "Plasa Putilei")
             k = max(named["putyla"], key=lambda k: region[k][:3] == "UKR")
-            rows.append([county, places[k][1], places[k][0], places[k][5], places[k][4], region[k], n, "district"])
+            rows.append([county, places[k][1], places[k][0], places[k][5], places[k][4], region[k], n, "by hand"])
             villages_of[county] -= n
-        scale = villages_of[county] / sum(r[6] for r in rows if r[0] == county and r[7] == "village")
-        for r in rows:
-            if r[0] == county and r[7] == "village":
-                r[6] = round(r[6] * scale)
-        print(county, len(done), f"{1 / scale:.0%}", end="; ")
+        print(county, len(done), end="; ")
+    twice = Counter(r[2] for r in rows if r[7] == "village")            # a place that two counties claim belongs to the one with the nearer villages
+    closest = {g: min((c for c, h in near if h == g), key=lambda c: near[c, g]) for g, n in twice.items() if n > 1}
+    rows = [r for r in rows if r[7] != "village" or closest.get(r[2], r[0]) == r[0]]
+    found = Counter()
+    for r in rows[1:]:
+        found[r[0]] += r[6] if r[7] == "village" else 0
+    print(f"\n{len(closest)} places stood in two counties. The program read {sum(found.values()) / sum(villages_of[c] for c in found):.0%} of the people in the villages")
+    for r in rows[1:]:
+        if r[7] == "village":
+            r[6] = round(r[6] * villages_of[r[0]] / found[r[0]])
     fit(rows[1:])
     with open(HERE / "romania_villages.csv", "w", encoding="utf-8", newline="") as f:
         csv.writer(f, lineterminator="\n").writerows(rows)
