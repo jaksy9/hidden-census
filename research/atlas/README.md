@@ -66,8 +66,8 @@ The tables of Hungary 1495, Norway 1665 and 1769, Wales 1801 and Bohemia 1820 ad
 - **Slovakia held about 15 % of the people of the Czech lands and Slovakia in 1500, and 30 % in 1800.**
 - **Finland:** in 1800 HYDE puts almost twice as many people into the region of Helsinki as the counts, half as many into the region of Turku, and a third as many into Southern Savonia. The Åland islands have a fifth of their people in HYDE.
 - **The Finnish numbers.** The column of 1769 adds up to its printed total exactly, the one of 1754 is 100 people short. The Swedish half of the same table differs from the Swedish series we had by 1 to 2 %. For 1800 Rühs prints people per square mile. Multiplied by the area they give 838,000, his total is 837,000. His numbers by landscape are rounded to ten thousands. The two lists of 1800 do not fit each other exactly, so the map takes a middle way: it is within 6 % of the provinces and of the landscapes.
-- **Finland as a hidden count:** 1754 (four provinces and the Russian part), with 1769 hidden too, 6.5 % in the wrong place against 20.9 % for HYDE. 1800, from 1850 alone, 7.1 against 15.2 %.
-- **Hidden counts:** 1702 in Bohemia, 4.6 % in the wrong region against 5.8 % for HYDE. Norway 1665: 10.6 against 12.2 %. Hungary 1495: 15.0 against 16.4 %. The gain is small here, because we have only one later count to work from.
+- **Finland as a hidden count:** 1754 (four provinces and the Russian part), with 1769 hidden too, 6.3 % in the wrong place against 20.9 % for HYDE. 1800, from 1850 alone, 7.2 against 15.2 %.
+- **Hidden counts:** 1702 in Bohemia, 4.6 % in the wrong region against 5.8 % for HYDE. Norway 1665: 10.5 against 12.2 %. Hungary 1495: 14.9 against 16.4 %. The gain is small here, because we have only one later count to work from.
 
 ## Russia, Ukraine, the Baltic lands, Galicia and Romania
 
