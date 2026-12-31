@@ -7,4 +7,4 @@ When the numbers of the open map change. A normal change of code or text needs n
 3. New version number `year.month.day.n` in `hidden_census/__init__.py`, in the citation in `AGENTS.md` and in `CITATION.cff`.
 4. The one-click file `hidden-census.mcpb` is a zip. Take the last one from the private data set (`Claude extension/`), replace `hidden_census/`, `open_map/`, `DATA_LICENCES.md` and `pyproject.toml` in it, and set the new version and the number of old counts in its `manifest.json`. Start its `server.py` once before you save it there.
 5. The [files in HYDE's format](../research/hyde_format/README.md) name the version they were made from. Make them again only if jaksy9 wants a new release of them.
-6. One line under "Done" in `ROADMAP.md`. jaksy9 merges, and decides about a release on GitHub.
+6. One line under "Done" in `ROADMAP.md`. jaksy9 decides about a release on GitHub.

@@ -1,0 +1,549 @@
+page,generality,part,unit,parishes,hearths,role,remark,province_1700,regions
+9,Aix,,Aix,89,601,unit,fractions printed: 1/2 2/5 1/16; Compris le quart de Feu de Vitroles surcis.,,
+9,Aix,,Annot,7,15,unit,fraction printed: 1/3,,
+10,Aix,,Apt,48,180,unit,fraction printed: 1/2; Compris le Comté de Sault.,,
+10,Aix,,Aups,2,16,unit,fraction printed: 1/3,,
+10,Aix,,Barjoux,26,87,unit,fractions printed: 1/2 1/8 1/20,,
+10,Aix,,Barreme (Val de),6,14,unit,fraction printed: 1/2,,
+10,Aix,,Brignolle,17,111,unit,fraction printed: 1/6,,
+10,Aix,,Castellane,34,48,unit,fractions printed: 1/5 1/3 (first numerator blurred),,
+10,Aix,,Colmars,4,30,unit,fraction printed: 1/2,,
+10,Aix,,Digne,53,127,unit,fractions printed: 1/4 2/5 1/15,,
+10,Aix,,Draguignan,56,381,unit,fraction printed: 1/4; Compris S. Tropès.,,
+10,Aix,,Forcalquier,55,183,unit,fractions printed: 1/2 1/15,,
+10,Aix,,Grasse,33,209,unit,fractions printed: 1/3 1/4,,
+10,Aix,,Guillaumes,21,25,unit,fraction printed: 1/15; Compris Entrevaux.,,
+10,Aix,,Lorgues,2,28,unit,fraction printed: 1/2,,
+10,Aix,,Moustiers,17,114,unit,fractions printed: 1/6 1/8,,
+10,Aix,,Saint Maximin,18,84,unit,"fractions printed: 1/4 1/8 (first numerator blurred, 1 or 3)",,
+10,Aix,,Saint Paul,16,63,unit,fraction printed: 1/16,,
+10,Aix,,Seine,12,47,unit,fraction printed: 1/4 (numerator blurred),,
+10,Aix,,Sisteron,63,144,unit,fractions printed: 1/4 1/8 1/16,,
+10,Aix,,Tarascon,29,246,unit,"fraction printed: 1/4; Compris ce qui est surcis, Dorelle & de Fontville. (Dorelle blurred, perhaps Dotelle)",,
+10,Aix,,Terres adjacentes,11,284,unit,N'est point Viguerie.,,
+10,Aix,,Toulon,7,123,unit,,,
+10,Aix,,Yeres,12,151,unit,fractions printed: 1/16 1/20,,
+10,Aix,,,648,3320,total,fractions printed: 2/5 1/3 1/8,,
+10,Aix,,Total de l'Affouagement,,3036,subtotal,fractions printed: 2/5 1/3 1/8; non compris les Terres adjacentes,,
+10,Aix,,Terres adjacentes qui sont de,,284,subtotal,repeats the row Terres adjacentes,,
+10,Aix,,Total général,,3320,total,fractions printed: 2/5 1/3 1/8; same total printed a second time,,
+11,Alençon,,Alençon,121,16238,unit,,Normandy,parishes
+12,Alençon,,Argentan,170,14166,unit,,Normandy,parishes
+12,Alençon,,Bernay,130,9455,unit,,Normandy,parishes
+12,Alençon,,Conches,163,15998,unit,,Normandy,parishes
+13,Alençon,,Domfront (ne se divise),43,10797,unit,,Normandy,parishes
+13,Alençon,,Falaize,233,19634,unit,,Normandy,parishes
+13,Alençon,,Lizieux,147,17371,unit,,Normandy,parishes
+13,Alençon,,Mortagne,148,15807,unit,,Normandy,parishes
+14,Alençon,,Verneuil,137,13878,unit,,Normandy,parishes
+14,Alençon,,,1292,133344,total,,,
+14,Alsace,Haute Alsace,Haute Alsace,14,3989,unit,"heading: composée des Villes, Paroisses & Villages dépendans de la Ville & Vallée de Munster, ci-devant Impériales",Alsace,Haute-Rhin
+14,Alsace,Haute Alsace,Altkirck,51,1751,unit,,Alsace,Haute-Rhin
+15,Alsace,Haute Alsace,Betfort,75,2284,unit,,Alsace,Territoire de Belfort
+15,Alsace,Haute Alsace,Bollweiller,6,303,unit,,Alsace,Haute-Rhin
+15,Alsace,Haute Alsace,Delle,73,1161,unit,,Alsace,Territoire de Belfort
+15,Alsace,Haute Alsace,Ensishem & Ste Croix,29,2112,unit,,Alsace,Haute-Rhin
+15,Alsace,Haute Alsace,Ferrette,48,2172,unit,,Alsace,Haute-Rhin
+16,Alsace,Haute Alsace,Gebweiller,9,1218,unit,,Alsace,Haute-Rhin
+16,Alsace,Haute Alsace,Landser,47,2072,unit,,Alsace,Haute-Rhin
+16,Alsace,Haute Alsace,Marckolsheim,16,629,unit,,Alsace,Bas-Rhin
+16,Alsace,Haute Alsace,Ribauvillé,30,2020,unit,,Alsace,Haute-Rhin
+16,Alsace,Haute Alsace,Ruffach,13,1848,unit,,Alsace,Haute-Rhin
+16,Alsace,Haute Alsace,Thann,58,2269,unit,,Alsace,Haute-Rhin
+16,Alsace,Haute Alsace,Villé,18,939,unit,,Alsace,Bas-Rhin
+16,Alsace,Haute Alsace,Comté d'Horbourg,16,774,unit,,Alsace,Haute-Rhin
+17,Alsace,Basse Alsace / Villes ci-devant Impériales,Fort-Louis,1,352,unit,,Alsace,Bas-Rhin
+17,Alsace,Basse Alsace / Villes ci-devant Impériales,Hagueneau,1,551,unit,,Alsace,Bas-Rhin
+17,Alsace,Basse Alsace / Villes ci-devant Impériales,Landau,1,829,unit,,Alsace,outside
+17,Alsace,Basse Alsace / Villes ci-devant Impériales,Obernheim,1,738,unit,,Alsace,Bas-Rhin
+17,Alsace,Basse Alsace / Villes ci-devant Impériales,Rosheim,1,320,unit,,Alsace,Bas-Rhin
+17,Alsace,Basse Alsace / Villes ci-devant Impériales,Strasbourg,1,9118,unit,,Alsace,Bas-Rhin
+17,Alsace,Basse Alsace / Villes ci-devant Impériales,Veissembourg,1,485,unit,,Alsace,Bas-Rhin
+17,Alsace,Basse Alsace / Villes ci-devant Impériales,,7,12393,subtotal,,,
+17,Alsace,Basse Alsace / Bailliages,Benfeld,26,1645,unit,,Alsace,Bas-Rhin
+17,Alsace,Basse Alsace / Bailliages,Haestein,17,1076,unit,,Alsace,Bas-Rhin
+17,Alsace,Basse Alsace / Bailliages,Kockersberg,27,629,unit,,Alsace,Bas-Rhin
+17,Alsace,Basse Alsace / Bailliages,Multzig,13,634,unit,,Alsace,Bas-Rhin
+17,Alsace,Basse Alsace / Bailliages,Saverne,9,506,unit,,Alsace,Bas-Rhin
+17,Alsace,Basse Alsace / Bailliages,Wantzenau,6,810,unit,,Alsace,Bas-Rhin
+17,Alsace,Basse Alsace / Bailliages,,98,5300,subtotal,,,
+17,Alsace,Basse Alsace,Prevôté du Banc de Roche,8,85,unit,,Alsace,Bas-Rhin
+17,Alsace,Basse Alsace / Terres du grand Chapitre divisées par Bailliages,Berche,4,413,unit,,Alsace,Bas-Rhin
+17,Alsace,Basse Alsace / Terres du grand Chapitre divisées par Bailliages,Châtenois,8,417,unit,,Alsace,Bas-Rhin
+17,Alsace,Basse Alsace / Terres du grand Chapitre divisées par Bailliages,Erstein,1,226,unit,,Alsace,Bas-Rhin
+17,Alsace,Basse Alsace / Terres du grand Chapitre divisées par Bailliages,,13,1056,subtotal,,,
+17,Alsace,Basse Alsace,"Terres appartenantes à plusieurs Gentilshommes qui font corps, lequel est gouverné par un Tribunal appellé le Directoire de la Noblesse immatriculée de la Basse Alsace",78,3483,unit,"last digit of feux broken in print, read as 3 from what is left; 3483 also fits the carry 22317 printed clearly on page 18",Alsace,Bas-Rhin
+18,Alsace,Basse Alsace / Bailliages appartenans à la Ville de Strasbourg,Baar,6,776,unit,,Alsace,Bas-Rhin
+18,Alsace,Basse Alsace / Bailliages appartenans à la Ville de Strasbourg,Illkirek,8,731,unit,,Alsace,Bas-Rhin
+18,Alsace,Basse Alsace / Bailliages appartenans à la Ville de Strasbourg,Vasselonne,8,629,unit,,Alsace,Bas-Rhin
+18,Alsace,Basse Alsace / Bailliages appartenans à la Ville de Strasbourg,,22,2136,subtotal,,,
+18,Alsace,Basse Alsace,Principauté de la Petite Pierre,24,378,unit,se divise par la Ville du même nom & 4 Prevôtés,Alsace,Bas-Rhin
+18,Alsace,Basse Alsace,Comté de Dabo,5,151,unit,,Alsace,Bas-Rhin
+18,Alsace,Basse Alsace,Bailliage de Marmoutier,10,406,unit,,Alsace,Bas-Rhin
+18,Alsace,Basse Alsace / Prevôtés,Saint Jean des Choux,2,52,unit,,Alsace,Bas-Rhin
+18,Alsace,Basse Alsace / Prevôtés,Tettviller,3,190,unit,,Alsace,Bas-Rhin
+18,Alsace,Basse Alsace / Prevôtés,,5,242,subtotal,,,
+19,Alsace,Basse Alsace / Comté de Hanau / Bailliages,Bouxviller,27,1022,unit,,Alsace,Bas-Rhin
+19,Alsace,Basse Alsace / Comté de Hanau / Bailliages,Brumpt,11,673,unit,,Alsace,Bas-Rhin
+19,Alsace,Basse Alsace / Comté de Hanau / Bailliages,Haguenau,38,1461,unit,,Alsace,Bas-Rhin
+19,Alsace,Basse Alsace / Comté de Hanau / Bailliages,Hatten,8,356,unit,,Alsace,Bas-Rhin
+19,Alsace,Basse Alsace / Comté de Hanau / Bailliages,Niderbrom,5,131,unit,,Alsace,Bas-Rhin
+19,Alsace,Basse Alsace / Comté de Hanau / Bailliages,Oberbronne,13,586,unit,,Alsace,Bas-Rhin
+19,Alsace,Basse Alsace / Comté de Hanau / Bailliages,Pfaffenhoffen,17,884,unit,,Alsace,Bas-Rhin
+19,Alsace,Basse Alsace / Comté de Hanau / Bailliages,Wert,10,427,unit,,Alsace,Bas-Rhin
+19,Alsace,Basse Alsace / Comté de Hanau / Bailliages,Werthoffen,8,526,unit,,Alsace,Bas-Rhin
+19,Alsace,Basse Alsace / Prevôtés dépendantes du Comté de Hanau,Bischweiller,3,311,unit,,Alsace,Bas-Rhin
+20,Alsace,Basse Alsace / Prevôtés dépendantes du Comté de Hanau,Hochbarg,2,30,unit,,Alsace,Bas-Rhin
+20,Alsace,Basse Alsace / Prevôtés dépendantes du Comté de Hanau,Kutzenhausen,5,116,unit,,Alsace,Bas-Rhin
+20,Alsace,Basse Alsace / Prevôtés dépendantes du Comté de Hanau,Offendorff,5,393,unit,,Alsace,Bas-Rhin
+20,Alsace,Basse Alsace / Prevôtés dépendantes du Comté de Hanau,Schoneck,6,240,unit,,Alsace,Bas-Rhin
+20,Alsace,Basse Alsace,Baronie de Fleckenstein,28,907,unit,dépendante dudit Comté de Hanau,Alsace,Bas-Rhin
+20,Alsace,Basse Alsace,,456,33693,subtotal,Basse Alsace,,
+20,Alsace,Bailliages & Prevôtés dont la Souveraineté est contestée entre le Roy & l'Empereur / Bailliages,Altenstatt,7,377,unit,,Alsace,Bas-Rhin
+20,Alsace,Bailliages & Prevôtés dont la Souveraineté est contestée entre le Roy & l'Empereur / Bailliages,Dahn,6,84,unit,,Alsace,outside
+20,Alsace,Bailliages & Prevôtés dont la Souveraineté est contestée entre le Roy & l'Empereur / Bailliages,Guttemberg,8,660,unit,,Alsace,outside
+20,Alsace,Bailliages & Prevôtés dont la Souveraineté est contestée entre le Roy & l'Empereur / Bailliages,Lauterbourg,19,890,unit,,Alsace,Bas-Rhin
+20,Alsace,Bailliages & Prevôtés dont la Souveraineté est contestée entre le Roy & l'Empereur / Bailliages,Madebourg,5,135,unit,,Alsace,outside
+20,Alsace,Bailliages & Prevôtés dont la Souveraineté est contestée entre le Roy & l'Empereur / Bailliages,Saint Remy,2,130,unit,,Alsace,Bas-Rhin
+20,Alsace,Bailliages & Prevôtés dont la Souveraineté est contestée entre le Roy & l'Empereur / Bailliages,Seltz,5,219,unit,,Alsace,Bas-Rhin
+20,Alsace,Bailliages & Prevôtés dont la Souveraineté est contestée entre le Roy & l'Empereur / Bailliages,,52,2495,subtotal,,,
+21,Alsace,Bailliages & Prevôtés dont la Souveraineté est contestée entre le Roy & l'Empereur / Prevôtés faisant partie de ladite Souveraineté contestée,Barbelstein,3,62,unit,,Alsace,outside
+21,Alsace,Bailliages & Prevôtés dont la Souveraineté est contestée entre le Roy & l'Empereur / Prevôtés faisant partie de ladite Souveraineté contestée,Benhéim,3,102,unit,,Alsace,Bas-Rhin
+21,Alsace,Bailliages & Prevôtés dont la Souveraineté est contestée entre le Roy & l'Empereur / Prevôtés faisant partie de ladite Souveraineté contestée,,6,164,subtotal,,,
+21,Alsace,Bailliages & Prevôtés dont la Souveraineté est contestée entre le Roy & l'Empereur,,58,2659,subtotal,places of contested sovereignty,,
+21,Alsace,Récapitulation des Paroisses & Feux de l'Intendance d'Alsace,Haute Alsace,503,25241,subtotal,page 16 has 25541,,
+21,Alsace,Récapitulation des Paroisses & Feux de l'Intendance d'Alsace,Basse Alsace,456,33693,subtotal,,,
+21,Alsace,Récapitulation des Paroisses & Feux de l'Intendance d'Alsace,Souveraineté contestée entre le Roy & l'Emp.,58,2659,subtotal,,,
+21,Alsace,,Total,1017,61593,total,,,
+21,Amiens,,Abbeville,173,13110,unit,,Picardy,parishes
+22,Amiens,,Amiens,293,35099,unit,,Picardy,parishes
+22,Amiens,,Doullens,231,17014,unit,,Picardy,parishes
+22,Amiens,,Montdidier,223,20765,unit,,Picardy,parishes
+22,Amiens,,Peronne,213,17276,unit,,Picardy,parishes
+22,Amiens,,Saint Quentin,81,6876,unit,,Picardy,parishes
+22,Amiens,,,1214,110140,total,,,
+23,Arras,,Arras Gouvernance,182,33856,unit,,,
+23,Arras,Bailliages,Aire,73,15173,unit,,,
+23,Arras,Bailliages,Bapaume,71,21190,unit,,,
+23,Arras,Bailliages,Bethune,37,15456,unit,,,
+23,Arras,Bailliages,Hesdin,89,15048,unit,,,
+23,Arras,Bailliages,Lens,108,23861,unit,,,
+23,Arras,Bailliages,Lillers,22,6593,unit,,,
+23,Arras,Bailliages,Saint Omer,64,13628,unit,,,
+23,Arras,Bailliages,Saint Pol,129,21414,unit,,,
+23,Arras,,,775,166219,total,,,
+23,Auch,Elections,Armagnac ou Auch,322,1019,unit,ci-devant Montauban,,
+23,Auch,Elections,Astarac,118,534,unit,ci-devant Montauban,,
+23,Auch,Elections,Comenge,342,907,unit,ci-devant Montauban,,
+24,Auch,Elections,Les Lannes,272,35952,unit,ci-devant Bordeaux,Bordeaux,parishes
+24,Auch,Elections,Lomagne,165,814,unit,ci-devant Montauban,,
+24,Auch,Elections,Riviere-Verdun,134,860,unit,ci-devant Montauban,,
+24,Auch,Elections,,1353,40086,subtotal,,,
+24,Auch,Pays,Gabardan,15,675,unit,ci-devant Bordeaux,Bordeaux,Landes
+24,Auch,Pays,La Bourt ou Bayonne,32,9420,unit,ci-devant Bordeaux,Bordeaux,parishes
+24,Auch,Pays,Marsan,21,4119,unit,ci-devant Bordeaux,Bordeaux,Landes
+24,Auch,Pays,Nebouzan,58,,unit,ci-devant Montauban; Composé des Communautés des Pays d'Etats démembrés de la Généralité de Montauban au nombre de 58 Communautés.,,
+24,Auch,Pays,,126,14214,subtotal,,,
+24,Auch,Comté,Bigore (la Comté de),174,10662,unit,ci-devant Bordeaux,Bordeaux,parishes
+24,Auch,Les quatre Vallées,Aure,30,,unit,Communautés,,
+24,Auch,Les quatre Vallées,Barrouze,18,,unit,Communautés,,
+24,Auch,Les quatre Vallées,Manoac,38,,unit,Communautés,,
+24,Auch,Les quatre Vallées,Nestes,7,,unit,Communautés,,
+24,Auch,Les quatre Vallées,,93,,subtotal,,,
+24,Auch,,,1746,64962,total,,,
+25,Bordeaux,,Agen,546,45943,unit,Cette Election est de Taille réelle & est composée des Jurisdictions,Bordeaux,parishes
+29,Bordeaux,,Bordeaux,461,77097,unit,"Cette Election est de taille réelle, & chaque Paroisse est imposée à la Taille par un Mandement particulier, quoiqu'elle soit divisée par les Jurisdictions qui suivent (page 25 says Taille personnelle)",Bordeaux,parishes
+31,Bordeaux,,Condom,439,37738,unit,"Cette Election est de Taille réelle & est composée des Jurisdictions; the sum is printed higher up, beside the line Rions",Bordeaux,parishes
+36,Bordeaux,,Perigueux,393,66507,unit,situé dans le Perigord,Bordeaux,parishes
+36,Bordeaux,,Sarlat,255,34238,unit,"idem (situé dans le Perigord); Il y a dans cette Election de Sarlat trois Pays ou Jurisdictions franches, c'est à-dire qui ne payent point de Taille",Bordeaux,parishes
+36,Bordeaux,,,2094,261533,total,,,
+37,Bourges,En Berry,Bourges,181,16681,unit,,Berry,parishes
+37,Bourges,En Berry,Châteauroux,87,10059,unit,,Berry,parishes
+37,Bourges,En Berry,Issoudun,107,10172,unit,,Berry,parishes
+37,Bourges,En Nivernois,La Charité sur Loire,70,5889,unit,,Berry,parishes
+37,Bourges,En Berry,La Chastre,83,6567,unit,,Berry,parishes
+37,Bourges,En Berry,Le Blanc,98,12873,unit,,Berry,parishes
+37,Bourges,En Bourbonnois,Saint Amond,97,6044,unit,,Berry,parishes
+37,Bourges,,,723,68285,total,,,
+38,Caen,,Avranches,99,11243,unit,,Normandy,parishes
+38,Caen,,Bayeux,187,17901,unit,,Normandy,parishes
+39,Caen,,Caen,236,20361,unit,,Normandy,parishes
+39,Caen,,Carentan,94,10013,unit,,Normandy,parishes
+40,Caen,,Coutances,136,22615,unit,,Normandy,parishes
+41,Caen,,Mortain,584,14984,unit,the parts add up to 84 Paroisses; 584 is printed twice and carried into the total,Normandy,parishes
+41,Caen,,S. Lo,100,14250,unit,,Normandy,Manche
+41,Caen,,Vallognes,175,21989,unit,,Normandy,parishes
+42,Caen,,Vire,125,23349,unit,,Normandy,parishes
+42,Caen,,,1736,156705,total,,,
+42,Châlons,Elections,Bar sur Aube,184,13031,unit,,Champagne,parishes
+42,Châlons,Elections,Chaalons,177,14512,unit,,Champagne,parishes
+42,Châlons,Elections,Chaumont en Bassigny,133,7942,unit,,Champagne,parishes
+42,Châlons,Elections,Epernay,86,8957,unit,,Champagne,parishes
+42,Châlons,Elections,Joinville,101,8229,unit,,Champagne,parishes
+42,Châlons,Elections,,681,52671,subtotal,sum at the foot of the page,,
+43,Châlons,Elections,Langres,308,19402,unit,,Champagne,parishes
+43,Châlons,Elections,Reims,366,34604,unit,,Champagne,parishes
+43,Châlons,Elections,Rhetel,223,14690,unit,,Champagne,parishes
+43,Châlons,Elections,Sainte Manehould,120,9642,unit,,Champagne,parishes
+43,Châlons,Elections,Sezanne en Brie,73,5131,unit,,Champagne,parishes
+43,Châlons,Elections,Troyes,248,21789,unit,,Champagne,parishes
+43,Châlons,Elections,Vaucouleurs (Prevôté),20,1240,unit,,Champagne,Meuse
+43,Châlons,Elections,Vitry le François,159,12916,unit,,Champagne,parishes
+43,Châlons,Elections,,2198,172085,subtotal,,,
+43,Châlons,"FRONTIERE DE SEDAN, Souverainetés",Château Regnault,17,986,unit,,Champagne,Ardennes
+43,Châlons,"FRONTIERE DE SEDAN, Souverainetés","Sedan, Raucourt & Saint Manges",21,2491,unit,,Champagne,Ardennes
+43,Châlons,"FRONTIERE DE SEDAN, Prevôtés de",Mouzon,11,1053,unit,,Champagne,Ardennes
+43,Châlons,"FRONTIERE DE SEDAN, Prevôtés de",Laville franche,1,61,unit,,Champagne,Meuse
+43,Châlons,FRONTIERE DE SEDAN,Communautés non sujettes à la subvention,4,638,unit,,Champagne,Ardennes
+43,Châlons,FRONTIERE DE SEDAN,Total des Paroisses & Feux,54,5229,subtotal,,,
+43,Châlons,,Total des Paroisses & Feux de la Généralité de Champagne,2252,177314,total,,,
+44,Dijon,Bailliages,Arnay-le-Duc,120,3661,unit,,Burgundy with Bresse,parishes
+44,Dijon,Bailliages,Avalon,117,8608,unit,,Burgundy with Bresse,parishes
+44,Dijon,Bailliages,Autun,80,5648,unit,,Burgundy with Bresse,parishes
+44,Dijon,Bailliages,"Auxerre, Bailliage ou Comté",43,6674,unit,,Burgundy with Bresse,parishes
+44,Dijon,Bailliages,Auxonne,85,5633,unit,,Burgundy with Bresse,parishes
+44,Dijon,Bailliages,Bar sur Seine,31,2538,unit,,Burgundy with Bresse,parishes
+44,Dijon,Bailliages,Beaune,132,5811,unit,,Burgundy with Bresse,parishes
+44,Dijon,Bailliages,Bourbon Lancy,19,1223,unit,,Burgundy with Bresse,Saône-et-Loire
+44,Dijon,Bailliages,Chalon,156,8757,unit,,Burgundy with Bresse,parishes
+44,Dijon,Bailliages,Chalon ressort de S. Laurent,114,8184,unit,,Burgundy with Bresse,parishes
+44,Dijon,Bailliages,Charolles,84,4948,unit,,Burgundy with Bresse,parishes
+44,Dijon,Bailliages,Chatillon,164,6522,unit,,Burgundy with Bresse,parishes
+44,Dijon,Bailliages,Dijon,211,13809,unit,,Burgundy with Bresse,parishes
+44,Dijon,Bailliages,Macon,176,13183,unit,,Burgundy with Bresse,parishes
+44,Dijon,Bailliages,Montcenis,50,2392,unit,,Burgundy with Bresse,parishes
+44,Dijon,Bailliages,Noyers,32,1748,unit,,Burgundy with Bresse,Yonne
+44,Dijon,Bailliages,Nuits,75,2985,unit,,Burgundy with Bresse,parishes
+44,Dijon,Bailliages,Semur en Auxois,215,8748,unit,,Burgundy with Bresse,parishes
+44,Dijon,Bailliages,Semur en Brionnois,66,4851,unit,,Burgundy with Bresse,Saône-et-Loire
+44,Dijon,Elections,Bresse,243,11584,unit,,Burgundy with Bresse,parishes
+44,Dijon,Elections,Bugey,171,18548,unit,,Burgundy with Bresse,parishes
+44,Dijon,Bailliages & Elections,,2384,146055,subtotal,,,
+44,Dijon,Pays qui dépendent de l'Election de Bugey,Gex,25,2381,unit,,Burgundy with Bresse,Ain
+44,Dijon,Pays qui dépendent de l'Election de Bugey,Valromey,23,1767,unit,,Burgundy with Bresse,Ain
+44,Dijon,Pays qui dépendent de l'Election de Bugey,,48,4148,subtotal,,,
+44,Dijon,,Tot. des Parois. & Feux de la Gén. de Dijon,2432,150203,total,,,
+45,Flanders,FLANDRE WALLONNE,Bouchain & Condé,62,3185,unit,"Cette Subdélégation comprend la Ville & Châtellenie de Bouchain, la Ville de Condé & lieux dépendans de Condé.",,
+45,Flanders,FLANDRE WALLONNE,Cambray,101,7144,unit,"Comprend le Cambresis, le Cateau en Cambresis, ensemble les Lieux & Hameaux en dépendans.",,
+45,Flanders,FLANDRE WALLONNE,Doüay,42,5843,unit,Comprend les Villes & Lieux dépendans de la Gouvernance de Doüay.,,
+45,Flanders,FLANDRE WALLONNE,Lille,159,34541,unit,"Comprend la Gouvernance, Châtellenie de Lille, la Ville d'Orchie & quelques Terres franches.",,
+45,Flanders,FLANDRE WALLONNE,,364,50713,subtotal,sum at the foot of the page,,
+46,Flanders,FLANDRE WALLONNE,Saint Amand,12,1612,unit,"Comprend S. Amand & Lieux en dépendans du Pays de Peüile, ci-devant unis aux Etats de Tournesis, & qui en ont été désunis par le Traité d'Utreck : ensemble ce qui compose le Fief de Mortagne, que Sa Majesté s'est réservé par ledit Traité, à l'occasion duquel il y a quelques contestations à décider entre les deux Couronnes. Nota. Dans le nombre des feux ci énoncés, ceux du Fief de Mortagne n'y sont point compris, attendu la contestation à ce sujet.",,
+46,Flanders,FLANDRE FLAMINGANTE,Bailleul,19,2800,unit,"Comprend la Châtellenie de Bailleul & Seigneuries y enclavées, & qui en font partie.",,
+46,Flanders,FLANDRE FLAMINGANTE,Bergues Saint Winock,30,4048,unit,Comprend la Châtellenie de Bergues.,,
+46,Flanders,FLANDRE FLAMINGANTE,Bourbourg,12,1375,unit,"Comprend les Villes & Lieux de la Châtellenie de Bourbourg, & la Ville de Gravelines.",,
+46,Flanders,FLANDRE FLAMINGANTE,Cassel,55,7010,unit,"Comprend les Villes de la Châtellenie de Cassel, à la réserve de quelques Villes & Lieux, qui font partie des Subdélégations d'Hazebrouck & Merville.",,
+46,Flanders,FLANDRE FLAMINGANTE,Dunkerque,9,2124,unit,Comprend la Ville de Dunkerque & les Lieux dépendans du Territoire de ladite Ville.,,
+46,Flanders,,,501,69682,subtotal,sum at the foot of the page,,
+47,Flanders,FLANDRE FLAMINGANTE,Hazebrouck,1,961,unit,"Comprend la Ville d'Hazebrouck, dépendante de la Châtellenie de Cassel.",,
+47,Flanders,FLANDRE FLAMINGANTE,Merville,4,809,unit,"Comprend la Ville de Merville & Lieux en dépendans, & quelques Lieux dépendans de la Châtellenie de Cassel.",,
+47,Flanders,,Total général des Paroisses & Feux,506,71452,total,,,
+47,Franche-Comté,Bailliages,Arbois,21,1814,unit,,Franche-Comte,parishes
+47,Franche-Comté,Bailliages,Baume,223,6029,unit,,Franche-Comte,parishes
+47,Franche-Comté,Bailliages,,244,7843,subtotal,sum at the foot of the page,,
+48,Franche-Comté,Bailliages,Bezançon,100,6385,unit,,Franche-Comte,parishes
+48,Franche-Comté,Bailliages,Dole,183,8085,unit,,Franche-Comte,parishes
+48,Franche-Comté,Bailliages,Gray,181,9494,unit,,Franche-Comte,parishes
+48,Franche-Comté,Bailliages,Lons-le-Saunier,97,5886,unit,,Franche-Comte,parishes
+48,Franche-Comté,Bailliages,Orgelet,192,4756,unit,,Franche-Comte,parishes
+48,Franche-Comté,Bailliages,Poligny,103,4893,unit,,Franche-Comte,parishes
+48,Franche-Comté,Bailliages,Pontarlier,69,5364,unit,,Franche-Comte,parishes
+48,Franche-Comté,Bailliages,Salins,95,3355,unit,,Franche-Comte,parishes
+48,Franche-Comté,"Bailliages, Vesoul, Prevôtés",,414,15255,subtotal,sum of the six Prevôtés of Vesoul; the book puts it into its total column here and again inside the sum of Vesoul on page 49,,
+48,Franche-Comté,Bailliages,,1678,71316,subtotal,sum at the foot of the page; already holds the 414 / 15255 of Vesoul,,
+49,Franche-Comté,"Bailliages, Vesoul, TERRES",,22,1166,subtotal,,,
+49,Franche-Comté,Bailliages,Vesoul,460,17509,unit,"printed without a name: 414 + 22 + 24 and 15255 + 1166 + 1088, that is the whole Bailliage of Vesoul (page 48: ""Ce Bailliage se divise par les Prevôtés, Terres & Ressorts ci-après"")",Franche-Comte,parishes
+49,Franche-Comté,RESSORTS,Ornans,89,3948,unit,,Franche-Comte,parishes
+49,Franche-Comté,RESSORTS,Quingey,39,1407,unit,,Franche-Comte,parishes
+49,Franche-Comté,RESSORTS,Terres Saint Claude,86,3332,unit,,Franche-Comte,parishes
+49,Franche-Comté,"RESSORTS, Terres Saint Claude",,86,3332,subtotal,,,
+49,Franche-Comté,RESSORTS,Granges de Moussieres,47,3382,unit,,Franche-Comte,Jura
+49,Franche-Comté,,,2399,100894,total,counts the 414 / 15255 of Vesoul twice; the Récapitulation (page 72) prints 1985 / 85639,,
+50,Grenoble,,Gap,142,79,unit,column: Nombre des Feux pour les fonds Nobles ou Exempts; printed 79 1/384,,
+50,Grenoble,,Gap,,654,unit,column: Nombre des Feux pour les Fonds taillables & affranchis de tailles; printed 654 1/192 1/2304,,
+50,Grenoble,,Grenoble,234,329,unit,column: Nombre des Feux pour les fonds Nobles ou Exempts; printed 329 1/288 1/1152,,
+50,Grenoble,,Grenoble,,771,unit,column: Nombre des Feux pour les Fonds taillables & affranchis de tailles; printed 771 1/576 1/1152; Y compris 74 feux 1/4 1/192 & lesdits 576 & 1152 de feu pour les fonds affranchis.,,
+50,Grenoble,,Montelimart,237,131,unit,column: Nombre des Feux pour les fonds Nobles ou Exempts; printed 131 1/192,,
+50,Grenoble,,Montelimart,,500,unit,column: Nombre des Feux pour les Fonds taillables & affranchis de tailles; printed 500 1/192; Y compris 45 feux 1/4 1/16 & 1/192 de feu pour les fonds affranchis.,,
+50,Grenoble,,,613,539,subtotal,column: Nombre des Feux pour les fonds Nobles ou Exempts; printed 539 3/192 5/288,,
+50,Grenoble,,,,1925,subtotal,column: Nombre des Feux pour les Fonds taillables & affranchis de tailles; printed 1925 5/192 3/1152; sum at the foot of the page,,
+51,Grenoble,,Romans,103,267,unit,column: Nombre des Feux pour les fonds Nobles ou Exempts,,
+51,Grenoble,,Romans,,488,unit,column: Nombre des Feux pour les Fonds taillables & affranchis de tailles; printed 488 1/192; Y compris 52 feux 1/2 1/32 & ledit 1/192 de feu pour les fonds affranchis.,,
+51,Grenoble,,Valence,80,164,unit,column: Nombre des Feux pour les fonds Nobles ou Exempts; printed 164 1/1152 1/2304,,
+51,Grenoble,,Valence,,352,unit,column: Nombre des Feux pour les Fonds taillables & affranchis de tailles; printed 352 1/576; Y compris 38 feux 2/3 & ledit 576 pour les fonds affranchis.,,
+51,Grenoble,,Vienne,194,530,unit,column: Nombre des Feux pour les fonds Nobles ou Exempts; printed 530 1/192,,
+51,Grenoble,,Vienne,,735,unit,column: Nombre des Feux pour les Fonds taillables & affranchis de tailles; printed 735 1/576 1/2304; Y compris 52 feux & lesdits 576 & 2304 de feu pour les fonds affranchis.,,
+51,Grenoble,,,990,1500,total,column: Nombre des Feux pour les fonds Nobles ou Exempts; printed 1500 1/72 1/192 1/1152,,
+51,Grenoble,,,,3500,total,column: Nombre des Feux pour les Fonds taillables & affranchis de tailles; printed 3500 1/48 1/384,,
+51,Hainaut,,"Valenciennes, Ville",1,2641,unit,,,
+51,Hainaut,Prevôtés,Bavay,19,990,unit,,,
+51,Hainaut,,,20,3631,subtotal,sum at the foot of the page,,
+52,Hainaut,Prevôtés,Le Comte,29,3909,unit,,,
+52,Hainaut,Prevôtés,Mariembourg,2,179,unit,,,
+52,Hainaut,Gouvernemens,Avesnes,26,2538,unit,,,
+52,Hainaut,Gouvernemens,Charlemont,16,1275,unit,,,
+52,Hainaut,Gouvernemens,Landrecy,18,1670,unit,,,
+52,Hainaut,Gouvernemens,Maubeuge,74,3780,unit,,,
+52,Hainaut,Gouvernemens,Philippeville,2,372,unit,,,
+52,Hainaut,Gouvernemens,Quesnoy,45,2694,unit,,,
+52,Hainaut,,,232,20048,total,,,
+52,La Rochelle,En Angoumois,Cognac,139,16794,unit,,La Rochelle,parishes
+52,La Rochelle,Pays d'Aunis,La Rochelle,87,16415,unit,,La Rochelle,parishes
+52,La Rochelle,En Saintonge,Marennes,30,10079,unit,,La Rochelle,parishes
+52,La Rochelle,En Saintonge,Saintes,300,43098,unit,,La Rochelle,parishes
+52,La Rochelle,En Saintonge,Saint Jean d'Angely,164,16975,unit,,La Rochelle,parishes
+52,La Rochelle,,L'Isle de Ré près la Rochelle,8,3050,unit,,La Rochelle,Charente-Maritime
+52,La Rochelle,,,728,106411,total,,,
+53,Limoges,En Angoumois,Angoulesme,269,36787,unit,,Limoges,parishes
+53,Limoges,Dans la Marche,Bourganeuf,97,3626,unit,,Limoges,parishes
+53,Limoges,En Limosin,Brives,93,16973,unit,,Limoges,parishes
+53,Limoges,En Limosin,Limoges,280,38742,unit,,Limoges,parishes
+53,Limoges,En Limosin,Tulles,168,18168,unit,,Limoges,parishes
+53,Limoges,,,907,114296,total,,,
+53,Lyon,En Forets,Lyon,140,21893,unit,,Lyonnais,parishes
+53,Lyon,En Forets,Montbrison,203,18513,unit,,Lyonnais,parishes
+53,Lyon,En Forets,Roanne,141,15800,unit,,Lyonnais,parishes
+53,Lyon,En Forets,Saint Estienne,122,18620,unit,,Lyonnais,parishes
+53,Lyon,En Bojollois,Villefranche,133,15933,unit,,Lyonnais,parishes
+53,Lyon,,,739,90759,total,,,
+53,Metz,Pays Messin,Devant les Ponts,3,72,unit,,,
+53,Metz,Pays Messin,Franc-aleus,21,745,unit,,,
+53,Metz,Pays Messin,Hautchemin,60,1658,unit,,,
+53,Metz,Pays Messin,L'Isle,35,1037,unit,,,
+53,Metz,Pays Messin,Mas-la-Tour,1,108,unit,,,
+53,Metz,Pays Messin,Saulnoy,59,1664,unit,,,
+53,Metz,Pays Messin,Terre de Gorze,23,1235,unit,,,
+53,Metz,Pays Messin,Val-de-Metz,36,7184,unit,,,
+53,Metz,Pays Messin,,238,13703,subtotal,,,
+54,Metz,Evêché de Metz,France,109,4278,unit,,,
+54,Metz,Evêché de Metz,Albestroff (Châtellenie de),33,1422,unit,,,
+54,Metz,"Evêché de Metz, Prevôtés",Longwy,11,361,unit,,,
+54,Metz,"Evêché de Metz, Prevôtés",Sarrebourg & Phalsbourg (Route de Metz à Saverne),37,1274,unit,,,
+54,Metz,"Evêché de Metz, Prevôtés",Scierck,33,600,unit,,,
+54,Metz,"Evêché de Metz, Prevôtés",Thionville,88,2408,unit,,,
+54,Metz,"Evêché de Metz, Comté & Seigneuries",Rodemacker,20,299,unit,,,
+54,Metz,"Evêché de Metz, Comté & Seigneuries","Roussy, Comté & Seigneuries",12,135,unit,,,
+54,Metz,"Evêché de Metz, Comté & Seigneuries",Sarreloüis (Banlieux de),8,903,unit,,,
+54,Metz,Evêché de Metz,,351,11680,subtotal,,,
+54,Metz,Evêché de Toul,Evêché & Chap. de Toul,53,3874,unit,,,
+54,Metz,Evêché de Toul,Villages ou Paroisses non taillables,5,122,unit,,,
+54,Metz,Evêché de Toul,,58,3996,subtotal,,,
+54,Metz,Evêché de Verdun,Verdun (Ville),1,1806,unit,,,
+54,Metz,Evêché de Verdun,Evêché de Verdun,100,3809,unit,,,
+54,Metz,Evêché de Verdun,Chapitre de Verdun,45,1949,unit,,,
+54,Metz,Evêché de Verdun,,146,7564,subtotal,,,
+54,Metz,,,793,36943,subtotal,sum at the foot of the page,,
+55,Metz,Duché de Carignan,Duché de Carignan,29,1009,unit,,,
+55,Metz,"Duché de Carignan, Prevôtés",Dampvillers,7,407,unit,,,
+55,Metz,"Duché de Carignan, Prevôtés",Marville,7,749,unit,,,
+55,Metz,"Duché de Carignan, Prevôtés",Montmedy & Chauvancy,26,1158,unit,,,
+55,Metz,Duché de Carignan,,69,3323,subtotal,,,
+55,Metz,,,862,40266,total,,,
+55,Montauban,En Querey,Cahors,204,1323,unit,and 42 1/2 Bellugues (100 Bellugues = 1 feu),,
+55,Montauban,En Querey,Figeac,134,1097,unit,and 50 Bellugues (100 Bellugues = 1 feu),,
+55,Montauban,En Rouergue,Milhaud,157,1233,unit,and 79 1/4 Bellugues (100 Bellugues = 1 feu),,
+55,Montauban,En Querey,Montauban,83,1301,unit,and 5 Bellugues (100 Bellugues = 1 feu),,
+55,Montauban,En Rouergue,Rhodez,210,1057,unit,"and 79 ?/4 Bellugues (100 Bellugues = 1 feu); the upper figure of the fraction is a blot, 3 would fit the printed 58 1/2 of the sum",,
+55,Montauban,En Rouergue,Villefranche,216,1297,unit,and 2 Bellugues (100 Bellugues = 1 feu),,
+55,Montauban,,,1004,7318,total,and 58 1/2 Bellugues; the Récapitulation (page 72) prints 7310,,
+56,Montpellier,Diocèses,Agde,19,6510,unit,,Languedoc,Hérault
+56,Montpellier,Diocèses,Atais,95,15374,unit,,Languedoc,parishes
+56,Montpellier,Diocèses,Besiers,103,13763,unit,,Languedoc,parishes
+56,Montpellier,Diocèses,Le Puy,196,19974,unit,,Languedoc,parishes
+56,Montpellier,Diocèses,Lodeve,50,4862,unit,,Languedoc,parishes
+56,Montpellier,Diocèses,Mende,208,20979,unit,,Languedoc,parishes
+56,Montpellier,Diocèses,Montpellier,106,16616,unit,,Languedoc,parishes
+56,Montpellier,Diocèses,Narbonne,131,11207,unit,,Languedoc,parishes
+56,Montpellier,Diocèses,Nismes,91,16260,unit,,Languedoc,parishes
+56,Montpellier,Diocèses,Saint Pons,39,5583,unit,,Languedoc,parishes
+56,Montpellier,Diocèses,Viviers,205,23825,unit,,Languedoc,parishes
+56,Montpellier,Diocèses,Uzès,219,20753,unit,,Languedoc,parishes
+56,Montpellier,Diocèses,,1462,175706,subtotal,,,
+56,Montpellier,,Haut Vivarais,120,16729,unit,,Languedoc,parishes
+56,Montpellier,,Total,1582,192435,total,,,
+56,Moulins,En Nivernois,Château-Chinon,42,1593,unit,,Moulins,Nièvre
+56,Moulins,Sur les Confins de l'Auvergne,Combraille ou Hévaux,85,5853,unit,,Moulins,parishes
+56,Moulins,En Bourbonnois,Gannat,194,15740,unit,,Moulins,parishes
+56,Moulins,Dans la Marche,Guéret,305,19270,unit,,Moulins,parishes
+56,Moulins,En Bourbonnois,Montluçon,130,7703,unit,,Moulins,parishes
+56,Moulins,En Bourbonnois,Moulins,222,16224,unit,,Moulins,parishes
+56,Moulins,En Nivernois,Nevers,240,14317,unit,,Moulins,parishes
+56,Moulins,,,1218,80700,total,,,
+57,Orléans,Dans l'Orleanois,Beaugency,49,7186,unit,,Orleans,parishes
+57,Orléans,Dans le Blaisois,Blois,74,12030,unit,,Orleans,parishes
+57,Orléans,Dans la Beauce,Chartres,219,21892,unit,,Orleans,parishes
+57,Orléans,Dans la Beauce,Châteaudun,150,16244,unit,,Orleans,parishes
+57,Orléans,Dans le Nivernois,Clamecy,66,7468,unit,,Orleans,parishes
+57,Orléans,Dans la Beauce,Dourdan,65,5734,unit,,Orleans,parishes
+57,Orléans,Dans le Gatinois,Gien,74,12896,unit,,Orleans,parishes
+57,Orléans,Dans le Gatinois,Montargis,85,10593,unit,,Orleans,parishes
+57,Orléans,Dans l'Orleanois,Orleans,123,16998,unit,,Orleans,parishes
+57,Orléans,Dans l'Orleanois,Pithiviers,83,6502,unit,,Orleans,parishes
+57,Orléans,Dans le Blaisois,Romorantin,76,10158,unit,,Orleans,parishes
+57,Orléans,Dans la Beauce,Vandosme,89,9363,unit,,Orleans,parishes
+57,Orléans,,,1153,137064,total,,,
+57,Paris,En Picardie,Beauvais,162,19071,unit,,Paris (generality),parishes
+57,Paris,En Picardie,Compiegne,58,5959,unit,,Paris (generality),parishes
+57,Paris,En Brie,Coulomiers,34,3573,unit,,Paris (generality),parishes
+57,Paris,En Beauce,Dreux,72,6223,unit,,Paris (generality),parishes
+57,Paris,En Gatinois,Estampes,47,3854,unit,,Paris (generality),parishes
+57,Paris,En Champagne,Joigny,92,11444,unit,,Paris (generality),parishes
+57,Paris,En Beauce,Mantes,94,8566,unit,,Paris (generality),parishes
+57,Paris,En Brie,Meaux,140,14037,unit,,Paris (generality),parishes
+57,Paris,,,699,72727,subtotal,sum at the foot of the page,,
+58,Paris,En Gatinois,Melun,103,9838,unit,,Paris (generality),parishes
+58,Paris,En Beauce,Montfort-la-Maury,59,5328,unit,,Paris (generality),parishes
+58,Paris,En Brie,Montereaufaut-Yonne,54,4837,unit,,Paris (generality),parishes
+58,Paris,En Gatinois,Nemours,118,11225,unit,,Paris (generality),parishes
+58,Paris,,Nogent sur Seine,45,4225,unit,,Paris (generality),parishes
+58,Paris,En l'Isle de France,Paris,442,47685,unit,,Paris (generality),parishes
+58,Paris,Dans le Vexin en Normandie,Pontoise,63,5353,unit,,Paris (generality),parishes
+58,Paris,En Brie,Provins,59,4158,unit,,Paris (generality),parishes
+58,Paris,,Rozoy,61,4218,unit,,Paris (generality),parishes
+58,Paris,,Saint Florentin,39,4320,unit,,Paris (generality),parishes
+58,Paris,En Picardie,Senlis,78,8179,unit,,Paris (generality),parishes
+58,Paris,,Sens,99,9931,unit,,Paris (generality),parishes
+58,Paris,,Tonnerre,129,12565,unit,"third digit of the feux has lost its top, read as 5 from its shape; the printed total agrees with 5",Paris (generality),parishes
+58,Paris,Dans le Nivernois près la Bourgogne,Vezelay,55,5081,unit,,Paris (generality),parishes
+58,Paris,,,2103,209670,total,,,
+58,Pau,"Bearn, Sénéchaussées",Morlas (Sénéchaussée),151,2719,unit,,,
+59,Pau,"Bearn, Sénéchaussées",Oloron,32,1237,unit,,,
+59,Pau,"Bearn, Sénéchaussées",Orthez,36,1093,unit,,,
+59,Pau,"Bearn, Sénéchaussées",Pau,92,3043,unit,,,
+59,Pau,"Bearn, Sénéchaussées",Sauveterre,65,1355,unit,,,
+59,Pau,"Bearn, Sénéchaussées",,376,9447,subtotal,,,
+59,Pau,"Bearn, Vallées",Aspe,15,449,unit,,,
+59,Pau,"Bearn, Vallées",Baretous,6,148,unit,,,
+59,Pau,"Bearn, Vallées",Ossan,20,744,unit,,,
+59,Pau,"Bearn, Vallées",,41,1341,subtotal,"Nota, Ces Vallées sont chargées de 1341 feux qui sont partagés par les Vallées sur les Terres & le Détail qu'on appelle Vaccades Vives & Mortes",,
+59,Pau,Bearn,,417,10788,subtotal,la Vicomté de Soules dépendante du Diocèse d'Oloron & du Ressort de Navarre n'y est pas comprise,,
+60,Pau,BASSE NAVARRE,Pays de Mixe,29,600,unit,"column: Feux ou livres. ""Cette imposition se fait par livres & sols sur lesd. Paroisses""; la Baronie de Luxe & les Baronies de Gramont n'y contribuent pas (page 61)",,
+60,Pau,BASSE NAVARRE,,29,600,subtotal,sum at the foot of the page,,
+60,Pau,Bearn,,417,10788,subtotal,sum at the foot of the page,,
+61,Pau,"BASSE NAVARRE, Vallées",,20,,subtotal,,,
+61,Pau,"BASSE NAVARRE, Pays",,53,,subtotal,,,
+61,Pau,BASSE NAVARRE,la Vallée de Baygorry & autres Pays,73,1400,unit,"row has no name of its own, name taken from the text above it: ""Et les 1400 liv. pour faire les deux mille feux se partagent sur la Vallée de Baygorry & autres Pays""",,
+61,Pau,BASSE NAVARRE,,102,2000,subtotal,,,
+61,Pau,,,519,12788,total,,,
+62,Poitiers,Elections,Châtellerault,55,8321,unit,,Poitiers,Vienne
+62,Poitiers,Elections,Confolans,70,13878,unit,,Poitiers,parishes
+62,Poitiers,Elections,Fontenay,162,24412,unit,"first digit of the paroisses is smudged, read as 1 from its shape; the printed total agrees with 1",Poitiers,parishes
+62,Poitiers,Elections,Les Sables d'Olonne,96,17815,unit,,Poitiers,parishes
+62,Poitiers,Elections,Mauleon,75,11367,unit,,Poitiers,parishes
+62,Poitiers,Elections,Niort,125,14930,unit,,Poitiers,parishes
+62,Poitiers,Elections,Poitiers,258,41763,unit,,Poitiers,parishes
+62,Poitiers,Elections,Saint Maixant,61,9978,unit,,Poitiers,parishes
+62,Poitiers,Elections,Thouars,106,17557,unit,"first digit of the feux is an ink blot: by its height only 1 or 2, read as 1 from its narrow foot; the printed total agrees with 1",Poitiers,parishes
+62,Poitiers,,,1008,160021,total,,,
+63,Rennes,Diocèses & Evêchés,Dol,70,824,unit,,,
+63,Rennes,Diocèses & Evêchés,Leon,108,1885,unit,,,
+63,Rennes,Diocèses & Evêchés,Nantes,221,5680,unit,,,
+63,Rennes,Diocèses & Evêchés,Quimper,204,4024,unit,,,
+63,Rennes,Diocèses & Evêchés,Rennes,221,4080,unit,,,
+63,Rennes,Diocèses & Evêchés,Saint Brieuc,138,3598,unit,,,
+63,Rennes,Diocèses & Evêchés,Saint Malo,164,4316,unit,,,
+63,Rennes,Diocèses & Evêchés,Treguier,130,3519,unit,,,
+63,Rennes,Diocèses & Evêchés,Vannes,189,4501,unit,,,
+63,Rennes,,,1445,32427,total,,,
+63,Riom,Elections,Aurillac,94,15648,unit,,Auvergne,parishes
+63,Riom,Elections,Brioude,136,15705,unit,,Auvergne,parishes
+63,Riom,Elections,Clermont,252,43231,unit,,Auvergne,parishes
+63,Riom,Elections,Issoire,139,20399,unit,,Auvergne,parishes
+63,Riom,Elections,Riom,137,17393,unit,,Auvergne,parishes
+63,Riom,Elections,Saint Flour,184,25859,unit,,Auvergne,parishes
+63,Riom,,,942,138235,total,,,
+64,Rouen,"Andely, Sergenteries",,93,103,subtotal,column: Feux des Lieux Privilégiés,,
+64,Rouen,"Andely, Sergenteries",,,7659,subtotal,column: Feux des Lieux Taillables,,
+64,Rouen,Elections,Andely,116,140,unit,column: Feux des Lieux Privilégiés,Normandy,parishes
+64,Rouen,Elections,Andely,,8881,unit,column: Feux des Lieux Taillables,Normandy,parishes
+64,Rouen,"Arques, Sergenteries",,183,254,subtotal,column: Feux des Lieux Privilégiés; sum at the foot of the page,,
+64,Rouen,"Arques, Sergenteries",,,12439,subtotal,column: Feux des Lieux Taillables; sum at the foot of the page,,
+65,Rouen,Elections,Arques,225,2717,unit,column: Feux des Lieux Privilégiés,Normandy,parishes
+65,Rouen,Elections,Arques,,16597,unit,column: Feux des Lieux Taillables,Normandy,parishes
+65,Rouen,"Caudebec, Sergenteries",,185,617,subtotal,column: Feux des Lieux Privilégiés,,
+65,Rouen,"Caudebec, Sergenteries",,,16774,subtotal,column: Feux des Lieux Taillables,,
+65,Rouen,Elections,Caudebec,185,1144,unit,column: Feux des Lieux Privilégiés,Normandy,parishes
+65,Rouen,Elections,Caudebec,,16774,unit,column: Feux des Lieux Taillables,Normandy,parishes
+65,Rouen,Elections,,526,4001,subtotal,column: Feux des Lieux Privilégiés; sum at the foot of the page,,
+65,Rouen,Elections,,,42252,subtotal,column: Feux des Lieux Taillables; sum at the foot of the page,,
+66,Rouen,Elections,Chaumont & Magny,89,181,unit,column: Feux des Lieux Privilégiés,Normandy,parishes
+66,Rouen,Elections,Chaumont & Magny,,7044,unit,column: Feux des Lieux Taillables,Normandy,parishes
+66,Rouen,Elections,Eu,81,138,unit,column: Feux des Lieux Privilégiés,Normandy,Seine-Maritime
+66,Rouen,Elections,Eu,,6976,unit,column: Feux des Lieux Taillables,Normandy,Seine-Maritime
+66,Rouen,Elections,Evreux,165,677,unit,column: Feux des Lieux Privilégiés,Normandy,parishes
+66,Rouen,Elections,Evreux,,11414,unit,column: Feux des Lieux Taillables,Normandy,parishes
+66,Rouen,Elections,Gisors,86,274,unit,column: Feux des Lieux Privilégiés,Normandy,parishes
+66,Rouen,Elections,Gisors,,7397,unit,column: Feux des Lieux Taillables,Normandy,parishes
+66,Rouen,Elections,Lions,61,131,unit,column: Feux des Lieux Privilégiés,Normandy,parishes
+66,Rouen,Elections,Lions,,5317,unit,column: Feux des Lieux Taillables,Normandy,parishes
+66,Rouen,Montivilliers,,25,74,subtotal,column: Feux des Lieux Privilégiés; sum at the foot of the page,,
+66,Rouen,Montivilliers,,,3539,subtotal,column: Feux des Lieux Taillables; sum at the foot of the page,,
+66,Rouen,Elections,,1008,5402,subtotal,column: Feux des Lieux Privilégiés; sum at the foot of the page,,
+66,Rouen,Elections,,,80400,subtotal,column: Feux des Lieux Taillables; sum at the foot of the page,,
+67,Rouen,Montivilliers,,155,409,subtotal,column: Feux des Lieux Privilégiés,,
+67,Rouen,Montivilliers,,,16105,subtotal,column: Feux des Lieux Taillables,,
+67,Rouen,Elections,Montivilliers,156,1959,unit,column: Feux des Lieux Privilégiés,Normandy,parishes
+67,Rouen,Elections,Montivilliers,,16105,unit,column: Feux des Lieux Taillables,Normandy,parishes
+67,Rouen,"Neuf-Chatel, Sergenteries",,101,320,subtotal,column: Feux des Lieux Privilégiés,,
+67,Rouen,"Neuf-Chatel, Sergenteries",,,8372,subtotal,column: Feux des Lieux Taillables,,
+67,Rouen,Elections,Neuf-Chatel,112,355,unit,column: Feux des Lieux Privilégiés,Normandy,parishes
+67,Rouen,Elections,Neuf-Chatel,,9061,unit,column: Feux des Lieux Taillables,Normandy,parishes
+67,Rouen,Elections,,1276,7716,subtotal,column: Feux des Lieux Privilégiés; sum at the foot of the page,,
+67,Rouen,Elections,,,105566,subtotal,column: Feux des Lieux Taillables; sum at the foot of the page,,
+68,Rouen,Elections,Pont de l'Arche,76,193,unit,column: Feux des Lieux Privilégiés,Normandy,parishes
+68,Rouen,Elections,Pont de l'Arche,,9478,unit,column: Feux des Lieux Taillables,Normandy,parishes
+68,Rouen,Elections,Ponteau de Mer,157,510,unit,column: Feux des Lieux Privilégiés,Normandy,parishes
+68,Rouen,Elections,Ponteau de Mer,,18727,unit,column: Feux des Lieux Taillables,Normandy,parishes
+68,Rouen,Elections,,1509,8419,subtotal,column: Feux des Lieux Privilégiés; sum at the foot of the page,,
+68,Rouen,Elections,,,133771,subtotal,"column: Feux des Lieux Taillables; sum at the foot of the page; second digit damaged here, clear in the carried line on page 69",,
+69,Rouen,Elections,Pont-l'Evesque,133,415,unit,column: Feux des Lieux Privilégiés,Normandy,parishes
+69,Rouen,Elections,Pont-l'Evesque,,8276,unit,column: Feux des Lieux Taillables,Normandy,parishes
+69,Rouen,Elections,Roüen,223,4451,unit,column: Feux des Lieux Privilégiés,Normandy,parishes
+69,Rouen,Elections,Roüen,,13459,unit,column: Feux des Lieux Taillables,Normandy,parishes
+69,Rouen,,,1865,13285,total,column: Feux des Lieux Privilégiés,,
+69,Rouen,,,,155506,total,column: Feux des Lieux Taillables,,
+70,Roussillon and Foix,Vigueries,Conflent & Capsir,72,2991,unit,"number of places is printed in a column headed ""Vigueries""; feux = column Feux Allumans; La Taille n'ayant pas lieu en Roussillon, il n'y a point de Cadastre, & par consequent point de feux de Compoix.",,
+70,Roussillon and Foix,Vigueries,Roussillon & Valespire,108,18851,unit,"number of places is printed in a column headed ""Vigueries""; feux = column Feux Allumans; La Taille n'ayant pas lieu en Roussillon, il n'y a point de Cadastre, & par consequent point de feux de Compoix.",,
+70,Roussillon and Foix,Vigueries,Serdagne (Françoise),29,988,unit,"number of places is printed in a column headed ""Vigueries""; feux = column Feux Allumans; La Taille n'ayant pas lieu en Roussillon, il n'y a point de Cadastre, & par consequent point de feux de Compoix.",,
+70,Roussillon and Foix,Vigueries,,209,22830,subtotal,"number of places is printed in a column headed ""Vigueries""; feux = column Feux Allumans",,
+70,Roussillon and Foix,Pays,Donnezas,2,193,unit,"number of places is printed in a column headed ""Vigueries""; feux = column Feux Allumans; Feux Compoix: 24; C'est sur les feux de Compoix que se fait la répartition des impositions de la Taille.",,
+70,Roussillon and Foix,Pays,Foix,106,15980,unit,"number of places is printed in a column headed ""Vigueries""; feux = column Feux Allumans; Feux Compoix: 2556 1/2; C'est sur les feux de Compoix que se fait la répartition des impositions de la Taille.",,
+70,Roussillon and Foix,,,317,39003,total,"number of places is printed in a column headed ""Vigueries""; feux = column Feux Allumans; Feux Compoix: 2580 1/2; the Récapitulation (page 72) prints 41583, that is Compoix and Allumans added together",,
+70,Soissons,En Brie,Château-Thiery,109,10435,unit,,Soissons,parishes
+70,Soissons,Picardie,Crepy,99,7851,unit,,Soissons,parishes
+70,Soissons,Picardie,Clermont,103,8373,unit,,Soissons,parishes
+70,Soissons,Picardie,Guise,100,10614,unit,,Soissons,parishes
+70,Soissons,Picardie,Laon,334,26220,unit,,Soissons,parishes
+70,Soissons,Picardie,Noyon,135,12045,unit,,Soissons,parishes
+70,Soissons,Picardie,Soissons,229,17049,unit,,Soissons,parishes
+70,Soissons,,,1109,92587,total,,,
+71,Toulouse,Diocèses,Alby,197,20235,unit,,Languedoc,parishes
+71,Toulouse,Diocèses,Alet,102,7223,unit,,Languedoc,parishes
+71,Toulouse,Diocèses,Carcassonne,106,8712,unit,,Languedoc,parishes
+71,Toulouse,Diocèses,Castres,77,13059,unit,,Languedoc,parishes
+71,Toulouse,Diocèses,Commenge (partie de),11,975,unit,,Languedoc,Haute-Garonne
+71,Toulouse,Diocèses,Lavaur,87,10226,unit,,Languedoc,parishes
+71,Toulouse,Diocèses,Limoux,54,3590,unit,,Languedoc,parishes
+71,Toulouse,Diocèses,Mirepoix,146,11655,unit,,Languedoc,parishes
+71,Toulouse,Diocèses,Montauban (partie de),41,7260,unit,,Languedoc,parishes
+71,Toulouse,Diocèses,Rieux,60,7185,unit,,Languedoc,parishes
+71,Toulouse,Diocèses,Saint Papoul,44,4774,unit,,Languedoc,parishes
+71,Toulouse,Diocèses,Toulouze,205,26270,unit,,Languedoc,parishes
+71,Toulouse,,,1130,121164,total,,,
+71,Tours,Touraine,Amboise,47,7148,unit,,Tours,parishes
+71,Tours,Anjou,Angers,225,46654,unit,,Tours,parishes
+71,Tours,Anjou,Baugé,80,12707,unit,,Tours,parishes
+71,Tours,Le Maine,Château-du-Loir,83,13952,unit,,Tours,parishes
+71,Tours,Anjou,Château-Gontier,69,11823,unit,,Tours,parishes
+71,Tours,Touraine,Chinon,64,8432,unit,,Tours,parishes
+71,Tours,Anjou,La Fleche,102,19655,unit,,Tours,parishes
+71,Tours,Le Maine,Laval,65,16376,unit,,Tours,parishes
+71,Tours,Le Maine,Le Mans,344,48100,unit,,Tours,parishes
+71,Tours,Touraine,Loches,76,10421,unit,,Tours,parishes
+71,Tours,Poitou,Loudun,47,4705,unit,,Tours,parishes
+71,Tours,Le Maine,Mayenne,67,14162,unit,,Tours,parishes
+71,Tours,Anjou,Montreüil Bellay,56,9256,unit,,Tours,parishes
+71,Tours,Poitou,Richelieu,76,8499,unit,,Tours,parishes
+71,Tours,Anjou,Saumur,85,14071,unit,,Tours,parishes
+71,Tours,Touraine,Tours,90,22264,unit,,Tours,parishes
+71,Tours,,,1576,268225,total,,,
