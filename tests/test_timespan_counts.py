@@ -472,7 +472,7 @@ def test_part_5_the_polish_districts_keep_their_old_border():
 
 CHECKED_6 = {"printed/china_1919.csv": "9c8ad485b5a38476", "printed/china_1919_circuits.csv": "721453fa543d2477",
              "printed/china_provinces.csv": "e0f5b782cf770f47", "printed/japan_1872.csv": "7c34bc638291b15a",
-             "printed/japan_1898.csv": "351ebbb846dd85ad", "printed/japan_1898_kagoshima.csv": "b4c31829fe06ca81",
+             "printed/japan_1898.csv": "351ebbb846dd85ad", "printed/japan_1898_kagoshima.csv": "2c46a4f050464449",
              "printed/japan_1898_prefectures.csv": "7177c8faba1c6ccc", "printed/japan_1950.csv": "71f6fd9c9d0ec6a8",
              "printed/japan_2000.csv": "c2ff607fbb694e69", "printed/japan_2020.csv": "d8b568980e5e73ed",
              "printed/korea.csv": "786586ccf699a0f1", "printed/korea_1944.csv": "978c07cc8b9233f9",

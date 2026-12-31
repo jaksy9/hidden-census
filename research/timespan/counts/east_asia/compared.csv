@@ -377,8 +377,8 @@ Japan 1872,Bungo,Bungo,562318,count,,,,554000,1.02
 Japan 1872,Hizen,Hizen,1074460,count,,,,818000,1.31
 Japan 1872,Higo,Higo,953037,count,,,,793000,1.20
 Japan 1872,Hyuga,Hyuga,351279,estimate,,,,274000,1.28
-Japan 1872,Osumi,Osumi,273591,estimate,,,,138000,1.98
-Japan 1872,Satsuma,Satsuma,449487,estimate,,,,282000,1.59
+Japan 1872,Osumi,Osumi,260189,estimate,,,,138000,1.89
+Japan 1872,Satsuma,Satsuma,462889,estimate,,,,282000,1.64
 Japan 1872,Iki,Iki,33010,count,,,,29900,1.10
 Japan 1872,Tsushima,Tsushima,29684,count,,,,16500,1.80
 Japan 1872,Ryukyu,Ryukyu,275215,count,,,,192000,1.43
@@ -451,8 +451,8 @@ Japan 1898,Sanuki,Sanuki,676200,count,1872,559712,0.73,472000,1.43
 Japan 1898,Tosa,Tosa,604500,count,1872,524511,0.55,480000,1.26
 Japan 1898,Hoki,Hoki,232777,count,1872,194158,0.70,200000,1.16
 Japan 1898,Inaba,Inaba,175623,count,1872,162842,0.29,152000,1.16
-Japan 1898,Osumi,Osumi,312235,count,1872,273591,0.51,138000,2.26
-Japan 1898,Satsuma,Satsuma,618807,count,1872,449487,1.24,282000,2.19
+Japan 1898,Osumi,Osumi,312235,count,1872,260189,0.70,138000,2.26
+Japan 1898,Satsuma,Satsuma,618807,count,1872,462889,1.12,282000,2.19
 Japan 1950,Ezo,Ezo,4295567,count,1898,766900,3.37,47900,89.68
 Japan 1950,Mutsu,Mutsu,6429601,count,1898,3242990,1.32,1900000,3.38
 Japan 1950,Dewa,Dewa,2592208,count,1898,1539910,1.01,1020000,2.54

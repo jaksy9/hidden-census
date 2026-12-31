@@ -82,7 +82,7 @@ def japan():
     # In 1897 some villages of Kagoshima changed their province. Our regions have the borders after that
     villages = read("japan_1898_kagoshima.csv")
     for column in ("registered", "present"):
-        for district in ("伊佐", "囎唹"):
+        for district in ("鹿児島", "伊佐", "囎唹"):
             same(f"Japan 1898, {district}", *(sum(int(r[column]) for r in villages if r["district"] == district and (r["village"] == "total") == t) for t in (False, True)))
     amami = villages[-1]
     moved = Counter()
@@ -238,7 +238,7 @@ def china():
 
     # 1,704 counties about 1919, added up to the prefectures of 1820
     rows, printed = read("china_1919.csv"), read("china_1919_circuits.csv")
-    # two misprints. The rate of school children in the next column of the book fits only with the second number, and so does the sum of the circuit
+    # two misprints. The rate of school children in the next column of the book is near the second number, and the sums of circuit and province fit only with it
     right = {("Honan", "宜陽"): 198188, ("Shantung", "霑化"): 154787}
     slips = {("Kwangtung", "粵海道"): -72, ("Kirin", "依蘭道"): 1375}      # not explained, and the book leaves 寶清 out of its sum
     for r in rows:

@@ -53,6 +53,7 @@ Not decided. Add one line each.
 - `research/england/england_ground.py`, `research/china/ground.py` and `research/china/china_maps.py` read HYDE 3.2.1 from a folder `hyde32`. `get_private_files.py` no longer fetches it, because both maps have HYDE 3.5 in all years.
 - The sources of the country totals (`research/atlas/totals.py`, such as Kwon and Shin 1977 for Korea) stand in [docs/sources.md](docs/sources.md), but not in `open_map/sources.csv`, which names only those of the counts. [DATA_LICENCES.md](DATA_LICENCES.md) says that every source stands there.
 - A script for the list of map cells with their regions of today, and for the pictures of the full map. We have only the results.
+- The borders of the old provinces of Japan on our map are rough: the district of Aira (Kokubu, 114,216 people in 1898) lies in Satsuma instead of Osumi, and the Izu islands in Musashi instead of Izu.
 - Three names of Chinese regions are misspelt in `research/atlas/atlas_regions_free.csv` (Chengdufu, Lan Zhoufu, Suntian Fu). `open_map/regions.csv` has them right.
 
 - China in 1080 as a count of its own: 元豐九域志 has 283 prefectures and we have read them. Then the 45 older numbers in the count of 1102 can go there.
