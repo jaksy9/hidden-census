@@ -1,0 +1,110 @@
+# Sources for 1800 to 2020
+
+Step 1 of the [plan for 1000 to 2020](../../docs/plan-timespan.md), made on 31 December 2026. It is a list only: no number went into the map, and the map has not changed.
+
+**[sources.csv](sources.csv)** has one row for each source and country of today: years, units, rights, how many of our regions it covers, and how far we have read it. The rights stand in `may_we_use_it`: `yes`, or `ask` when nobody has told us the terms.
+
+## Result
+
+- **No country has to be filled with steady change alone.** The plan asks for every country without a number by region that we may use, from between 1800 and 1975 and newer than its last count. There is none, **if the file of HANZE 2 holds what its article says.** We have not seen that file, because its site refuses the cloud machine.
+- **Without that file eleven countries would be on the list:** Albania, Andorra, Bosnia and Herzegovina, Bulgaria, Finland, Iceland, Kosovo, Liechtenstein, Montenegro, the Netherlands and North Macedonia.
+- **The largest gap of the plan is closed.** Russia, Ukraine, Belarus, Moldova and the north-west of Turkey, a fifth of Europe, are not in HANZE. Now there are counts of 1851, 1858 and 1897, for Turkey of 1905/06, 1914, 1927 and 1950. For Russia and Ukraine free numbers go on after that. **For Belarus after 1897 and Moldova after 1930 they are only on a site without terms of use,** so its editors have to be asked.
+- **China has provinces in 1850, 1910 and 1953 and counties around 1919,** all free to use. By prefecture we know only a book whose rights are open.
+- **What stays thin:**
+  - 1850: 132 regions have no number of their own between the last count and 1870: Albania, Andorra, Bosnia and Herzegovina, Bulgaria, Iceland, Kosovo, Liechtenstein, Montenegro and North Macedonia as a whole, 17 regions of Serbia, 8 of Greece and 2 of Romania. For Serbia, Montenegro and Bosnia we found one total each. Turkey has none before 1905, Mongolia none before 1935, and Korea only registers whose terms we have not read.
+  - 1900: Mongolia and Korea have nothing free before 1935, the same Korean registers left aside.
+  - 1950: the north of Korea has its last number in 1938.
+  - HANZE itself is partly an estimate: about 950 of 1,360 regions have data of their own in 1870 (read off its figure S3, see the plan). In Andorra, Estonia, Finland, Iceland, Ireland, Liechtenstein, Luxembourg, Montenegro, Scotland and Wales its regions are larger than ours, so something else must divide them.
+
+## Country by country
+
+A number in brackets says how many regions are covered, if not all. `?` means that the rights are open. From 1975 on [GHS-POP](https://registry.opendata.aws/ghs-pop/) covers every country (CC BY 4.0). "Newest count" leaves out the row of 1805 that is only the rest of a total.
+
+| Country of today | Regions | Newest count on the map | 1800 to 1869 | 1870 to 1975 |
+|---|---|---|---|---|
+| Albania | 11 | 1525 (8) |  | HANZE |
+| Andorra | 4 | none |  | HANZE |
+| Austria | 8 | 1816 | 1857 | HANZE |
+| Belarus | 6 | 1795 | 1851, 1858 | 1897, 1926? (4), 1959?, 1970? |
+| Belgium | 10 | 1802 (9) | 1849 | HANZE |
+| Bosnia and Herzegovina | 15 | 1525 | about 1854, total only | HANZE |
+| Bulgaria | 27 | 1525 |  | HANZE |
+| China | 276 | 1820 (260) | 1850 | 1910 (264), about 1918 to 1920 (264), 1940 (3), 1953 |
+| Croatia | 18 | 1805 (7) | 1857 to 2001 | HANZE |
+| Czechia | 13 | 1800 | 1857 | HANZE |
+| Denmark | 5 | 1801 | 19th century, 1850 and 1860? | HANZE |
+| England | 39 | 1801 | 1851, 1861 | HANZE |
+| Estonia | 15 | 1795 | 1851, 1858 | HANZE |
+| Faroe Islands | 1 | none | 1850 | 1900 to 1980 |
+| Finland | 24 | 1850 |  | HANZE |
+| France | 96 | 1836 (93) | 1851, 1856, 1866 (93) | HANZE |
+| Germany | 13 | 1816 | 1849 to 1861 | HANZE |
+| Greece | 12 | 1525 (8) | 1852 (3), about 1854 (1), 1861 (3) | HANZE |
+| Hungary | 19 | 1805 | 1857 | HANZE |
+| Iceland | 9 | none |  | HANZE |
+| Ireland | 31 | 1871 | 1851, 1861 | HANZE |
+| Italy | 110 | 1800 (108) | 1857 (24), 1861 (92), 1863 (4) | HANZE |
+| Japan | 70 | 1846 (69) |  | 1872 and 1873, 1884 to 2025 |
+| Korea | 9 | 1807 | 1837, 1852 and 1864? | 1904, 1907 and 1910?, 1935 and 1938, 1944 (6) |
+| Kosovo | 30 | 1525 |  | HANZE |
+| Latvia | 1 | 1795 | 1851, 1858 | HANZE |
+| Liechtenstein | 2 | none |  | HANZE |
+| Lithuania | 10 | 1795 (9) | 1851, 1858 | HANZE |
+| Luxembourg | 3 | 1802 | 1821 to 2022 | HANZE |
+| Malta | 1 | none | about 1854 | HANZE |
+| Moldova | 14 | 1795 | 1851, 1858 (12) | 1897, 1930 (13), 1959?, 1970? |
+| Mongolia | 1 | none |  | 1935 to 1975 |
+| Montenegro | 6 | 1525 | about 1854, total only | HANZE |
+| Netherlands | 12 | 1849 |  | HANZE |
+| North Macedonia | 1 | 1525 |  | HANZE |
+| Norway | 18 | 1769 | 1845 | HANZE |
+| Poland | 16 | 1817 (10) | 1849 to 1861 (8), 1851 (5), 1857 (2) | HANZE |
+| Portugal | 18 | 1801 (17) | 1864 | HANZE |
+| Romania | 41 | 1844 (23) | about 1854 (22), 1857 (17) | HANZE |
+| Russia | 51 | 1795 (49) | 1849 to 1861 (1), 1851 (50), 1858 (50) | 1897 (50), 1925 and 1933 (1), 1926? (50), 1939? (50), 1959 to 2021 |
+| San Marino | 1 | none | 1854 | HANZE |
+| Scotland | 32 | 1801 | 1851, 1861 | HANZE |
+| Serbia | 24 | 1805 (7) | 1857 (7), 1861 (12), total only | HANZE |
+| Slovakia | 8 | 1800 | 1857 | HANZE |
+| Slovenia | 1 | none | 1857 | HANZE |
+| Spain | 49 | 1797 (48) | 1857 (48) | HANZE |
+| Sweden | 21 | 1860 | 1850 | HANZE |
+| Switzerland | 26 | 1822 | about 1854 | HANZE, 1850? |
+| Turkey | 8 | 1525 (4) |  | 1905/06 and 1914, 1927, 1950 |
+| Ukraine | 24 | 1805 (1) | 1851 (19), 1857 (5), 1858 (19) | 1897 (19), 1926 (17), 1939 (23), 1959 to 2014 |
+| Wales | 22 | 1801 | 1851, 1861 | HANZE |
+
+## For jaksy9: one list
+
+**Please download by hand** (all free, no login seen):
+
+| | What | Link | Why | How much it helps |
+|---|---|---|---|---|
+| 1 | HANZE 2, input data. The page has two ZIP files. We need the Excel file `Region_database_population_lu` and the shapefile `NUTS2010_final_100m`. If you do not want to unpack them, take both ZIP files. Their size stands on the page, we could not see it | https://doi.org/10.5281/zenodo.6783023 | 41 countries, 822 of our 1,282 regions, 1870 to 2020 | most of all, step 2 cannot start in Europe without it |
+| 2 | HYDE 3.5, people per cell: `1850AD_pop.zip`, `1900AD_pop.zip`, `1950AD_pop.zip`, `2000AD_pop.zip`, from the same folder as the files of 29 December, about 39 MB each | https://public.yoda.uu.nl/geo/UU01/F45D44.html | HYDE beside our map in the new years | needed for step 3 |
+| 3 | The Korean page, saved as PDF, and the page with its terms of use | https://contents.history.go.kr/mobile/nh/view.do?levelId=nh_033_0020_0010_0020 | provinces of Korea in 1837, 1852, 1864, 1904, 1907 and 1910. Also our eight counts of today come mostly from there | some: shares only |
+| 4 | Befolkningsforholdene i Danmark i det 19. Aarhundrede, 1905, the PDF | https://dst.dk/pubfile/19256/Befolk1905 | counties of Denmark around 1850 | little, 5 regions |
+
+**Questions to authors.** We write the mails, you send them.
+
+| | To | Question | How much it helps |
+|---|---|---|---|
+| 1 | The editors of Demoscope Weekly | May we pass on the numbers of the censuses of 1926, 1939, 1959 and 1970 by region and district under CC BY-SA 4.0, with their name? | much: Belarus and Moldova have no other number between 1897 or 1930 and 1975, and Russia gets 1926 and 1939 |
+| 2 | Cao Shuji, or the publisher of his book of 2001 | Does it have the people of each prefecture in 1851, 1910 and 1953, and may we pass these numbers on? | much: China has 276 regions, the free sources mostly have 18 provinces and some lands around them |
+| 3 | Christian Vedel, A perfect storm | Under which licence are the numbers of the Danish parishes, 1787 to 1901? | little, 5 regions |
+
+## How the regions are counted
+
+A region is covered when at least half of its land lay inside the state that the source counted. The old borders come from [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria) (CC BY 4.0), the land from [cells.csv.gz](../../open_map/cells.csv.gz). The column `borders` of the table names the state and the year. `python research/timespan/coverage.py cliopatria.geojson` counts again and stops if the table says something else.
+
+- It says nothing about how fine a source is. One unit of the source can hold several of our regions, see `units`.
+- The numbers of NUTS 3 regions are those of the [list of 2010](https://gisco-services.ec.europa.eu/distribution/v2/nuts/csv/NUTS_AT_2010.csv), without the lands overseas. Albania, Andorra, Bosnia and Herzegovina, Kosovo, San Marino and Serbia are not in that list, HANZE made its own units for them.
+- Close cases: Raški, Zlatiborski and Toplicki in Serbia, Notio Aigaio in Greece, Silesian in Poland, Comrat, Rezina and Ștefan Vodă in Moldova, Suceava in Romania, Pljevlja in Montenegro.
+
+## Traps
+
+- **A title can promise more than the table holds.** Table T117 of Insee is called "1800-1890" but has people only up to 1836. The counts of 1851, 1856 and 1866 are in table T01.
+- In 1858 a strip in the south of Moldova did not belong to Russia, so the table of that year leaves out two regions.
+- Ukraine and Belarus: their west belonged to Poland, Romania and Czechoslovakia between the wars, so it is missing in 1926.
+- Japan's prefectures are not the old provinces of our map. They need a table by district to be joined.
+- The text of the scans has reading errors. Every number must be read from the picture, with the printed total.

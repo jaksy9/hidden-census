@@ -25,7 +25,7 @@ One file that opens in a browser, without a server and without an app. A slider 
 
 ### 9. The map up to 2020
 Every country gets the same years: 1000 to 1800 as today, then 1850, 1900, 1950, 2000 and 2020. [Plan of one page](docs/plan-timespan.md)
-**Starts after** jaksy9 has merged the plan. It may run next to task 7. The first release on GitHub, with the files in HYDE's format and the viewer, waits for this task, as jaksy9 decided on 30 December 2026. Task 7 does not wait for the release.
+**State:** step 1, the [table of sources](research/timespan/README.md), is done. Step 2, the counts, needs jaksy9's OK and the file of HANZE 2 from the list there. The task may run next to task 7. The first release on GitHub, with the files in HYDE's format and the viewer, waits for this task, as jaksy9 decided on 30 December 2026. Task 7 does not wait for the release.
 **Done when:** `people`, `area` and `time` answer every year from 1000 to 2020 for all 1,282 regions, with range, evidence and sources; the hidden counts after 1800 are shown beside HYDE for all countries, misses too, and the countries with too few counts for this test are named; the files in HYDE's format and the viewer reach 2020; and the numbers up to 1800 stay as they are, or a table shows what moved and why.
 
 ### 4. China with borders that everybody may use
