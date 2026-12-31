@@ -211,12 +211,13 @@ PLEASE READ BEFORE YOU USE IT
    over the land where HYDE has people in 1800, and more like HYDE where a region is large. There are no towns.
 4. Many regions have no count near the year, above all before 1500. The column "evidence" in open_map/estimates.csv
    says what a number rests on.
-5. KOREA HAS {korea[0]:.1f} TO {korea[1]:.1f} TIMES THE PEOPLE OF HYDE in baseline, depending on the century. In 1700 it is {korea[2]:.1f} million here and {korea[3]:.1f}
-   million in HYDE. HYDE's number is close to the registers of the time ({korea[4]:.1f} million people in 1678, {korea[5]:.1f} million in
-   1717), but these left many people out. From 1400 on, our total is the estimate of Kwon and Shin (1977; in 1800 it
-   is theirs of 1790), and its range is wide. Before 1400 it is a rough guess. Our tests speak for where the people lived, not for this total.
-6. MONGOLIA HAS HYDE'S OWN TOTAL in baseline, rounded. It is one region without any old count. Only its people are spread a little
-   more evenly than in HYDE.
+5. KOREA HAS {korea[0]:.1f} TO {korea[1]:.1f} TIMES THE PEOPLE OF HYDE in baseline, depending on the century. In 1700 it is {korea[2]:.1f} million
+   here and {korea[3]:.1f} million in HYDE. HYDE's number is close to the registers of the time ({korea[4]:.1f} million people in 1678,
+   {korea[5]:.1f} million in 1717), but these left many people out. From 1400 on, our total is the estimate of Kwon and Shin
+   (1977; in 1800 it is theirs of 1790), and its range is wide. Before 1400 it is a rough guess. Our tests speak for
+   where the people lived, not for this total.
+6. MONGOLIA HAS HYDE'S OWN TOTAL in baseline, rounded. It is one region without any old count. Only its people are
+   spread a little more evenly than in HYDE.
 7. The map was made with an AI, and no historian has checked it.
 
 
