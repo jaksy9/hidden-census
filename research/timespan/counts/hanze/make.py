@@ -9,7 +9,7 @@ HANZE often moves one census in time with one growth rate for many units, or giv
 land. Regions that share every growth factor around a year have only one number between them. We write it down as one unit
 with several regions, and never as a number for each of them. LEAVE_OUT names what rests on no count at all.
 Where a unit reaches into a neighbour region (cuts.csv, made by cuts.py), `part` in places.csv says which part of that
-region's people it holds. The same for Portugal, where the units cut all districts (portugal.csv, made by portugal.py).
+region's people it holds. The same for Portugal, where the units cut 16 of the 18 districts (portugal.csv, made by portugal.py).
 replaced.csv keeps HANZE's numbers where a census of the country itself takes their place.
 Nothing here changes the map: that is step 3 of docs/plan-timespan.md.
 """
@@ -176,7 +176,7 @@ def main(path, check):
             if mine:
                 counts.append(["Portugal", f"HANZE 2, {year}", year, "PRT: " + name, round(numbers[year]), counted, "estimate" if "estimate" in counted else "count", "hanze2"])
                 places += [["Portugal", f"HANZE 2, {year}", "PRT: " + name, r["region_id"], float(r[f"part_{year}"])] for r in mine]
-    replaced = [["year", "region_id", "number"]] + [[y, "; ".join(r), round(numbers[y])] for y in (1870, 1900, 1950, 2000, 2020)
+    replaced = [["year", "region_id", "number"]] + [[y, "; ".join(r), round(numbers[y])] for y in YEARS
                                                        for r, numbers in sorted(people.items()) if "../censuses/" in (rule(LEAVE_OUT, r[0], y) or "")]
     files = {"units.csv": [["code", "name", "region_id", "placed_by"]] + [[c, n, "; ".join(placed[c][0]), placed[c][1]] for c, n, _ in table if c in placed],
              "counts.csv": [["country", "count", "year", "unit", "number", "counted", "kind", "source_id"]] + counts,

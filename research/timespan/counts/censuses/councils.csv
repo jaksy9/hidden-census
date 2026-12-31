@@ -8,21 +8,22 @@ year,council,region_id,people
 2001,Arun,ENG:Sussex,140998
 2001,Ashfield,ENG:Nottinghamshire,111477
 2001,Ashford,ENG:Kent,103024
-2001,Babergh,ENG:Essex,9829
-2001,Babergh,ENG:Suffolk,73709
+2001,Babergh,ENG:Essex,1407
+2001,Babergh,ENG:Suffolk,82131
 2001,Barking and Dagenham,ENG:Essex,165654
-2001,Barnet,ENG:Hertfordshire,60620
-2001,Barnet,ENG:Middlesex,258861
+2001,Barnet,ENG:Hertfordshire,59414
+2001,Barnet,ENG:Middlesex,260067
 2001,Barnsley,ENG:Yorkshire,218124
 2001,Basildon,ENG:Essex,165895
-2001,Basingstoke and Deane,ENG:Hampshire,152874
+2001,Basingstoke and Deane,ENG:Berkshire,1451
+2001,Basingstoke and Deane,ENG:Hampshire,151423
 2001,Bassetlaw,ENG:Nottinghamshire,107843
 2001,Bath and North East Somerset,ENG:Somerset,169158
 2001,Bedford,ENG:Bedfordshire,148113
 2001,Bexley,ENG:Kent,218757
-2001,Birmingham,ENG:Staffordshire,140163
-2001,Birmingham,ENG:Warwickshire,434827
-2001,Birmingham,ENG:Worcestershire,409652
+2001,Birmingham,ENG:Staffordshire,153432
+2001,Birmingham,ENG:Warwickshire,426808
+2001,Birmingham,ENG:Worcestershire,404402
 2001,Blaby,ENG:Leicestershire,90361
 2001,Blackburn with Darwen,ENG:Lancashire,138453
 2001,Blackpool,ENG:Lancashire,142270
@@ -30,34 +31,33 @@ year,council,region_id,people
 2001,Bolsover,ENG:Derbyshire,71887
 2001,Bolton,ENG:Lancashire,261302
 2001,Boston,ENG:Lincolnshire,55802
-2001,"Bournemouth, Christchurch and Poole",ENG:Dorset,166969
-2001,"Bournemouth, Christchurch and Poole",ENG:Hampshire,179860
+2001,"Bournemouth, Christchurch and Poole",ENG:Dorset,168538
+2001,"Bournemouth, Christchurch and Poole",ENG:Hampshire,178291
 2001,Bracknell Forest,ENG:Berkshire,109650
 2001,Bradford,ENG:Yorkshire,470753
 2001,Braintree,ENG:Essex,132482
-2001,Breckland,ENG:Norfolk,110590
-2001,Breckland,ENG:Suffolk,10995
+2001,Breckland,ENG:Norfolk,114337
+2001,Breckland,ENG:Suffolk,7248
 2001,Brent,ENG:Middlesex,269620
 2001,Brentwood,ENG:Essex,68483
 2001,Bridgend,WAL:Bridgend,128735
 2001,Brighton and Hove,ENG:Sussex,249949
-2001,"Bristol, City of",ENG:Gloucestershire,257792
-2001,"Bristol, City of",ENG:Somerset,132257
+2001,"Bristol, City of",ENG:Gloucestershire,257873
+2001,"Bristol, City of",ENG:Somerset,132176
 2001,Broadland,ENG:Norfolk,118814
-2001,Bromley,ENG:Kent,266554
-2001,Bromley,ENG:Surrey,29664
+2001,Bromley,ENG:Kent,274277
+2001,Bromley,ENG:Surrey,21941
 2001,Bromsgrove,ENG:Warwickshire,1559
 2001,Bromsgrove,ENG:Worcestershire,86345
 2001,Broxbourne,ENG:Hertfordshire,87203
 2001,Broxtowe,ENG:Nottinghamshire,107481
-2001,Buckinghamshire,ENG:Berkshire,2493
-2001,Buckinghamshire,ENG:Buckinghamshire,472511
+2001,Buckinghamshire,ENG:Buckinghamshire,475004
 2001,Buckinghamshire,ENG:Oxfordshire,4127
 2001,Burnley,ENG:Lancashire,89521
 2001,Bury,ENG:Lancashire,180655
 2001,Caerphilly,WAL:Caerphilly,169546
-2001,Calderdale,ENG:Lancashire,8097
-2001,Calderdale,ENG:Yorkshire,184282
+2001,Calderdale,ENG:Lancashire,5318
+2001,Calderdale,ENG:Yorkshire,187061
 2001,Cambridge,ENG:Cambridgeshire,109941
 2001,Camden,ENG:Middlesex,202567
 2001,Cannock Chase,ENG:Staffordshire,92165
@@ -65,9 +65,9 @@ year,council,region_id,people
 2001,Cardiff,WAL:Cardiff,310088
 2001,Carmarthenshire,WAL:Carmarthenshire,173652
 2001,Castle Point,ENG:Essex,86673
-2001,Central Bedfordshire,ENG:Bedfordshire,207666
-2001,Central Bedfordshire,ENG:Buckinghamshire,15499
-2001,Central Bedfordshire,ENG:Hertfordshire,10841
+2001,Central Bedfordshire,ENG:Bedfordshire,209647
+2001,Central Bedfordshire,ENG:Buckinghamshire,10544
+2001,Central Bedfordshire,ENG:Hertfordshire,13815
 2001,Ceredigion,WAL:Ceredigion,75417
 2001,Charnwood,ENG:Leicestershire,153554
 2001,Chelmsford,ENG:Essex,157269
@@ -94,19 +94,20 @@ year,council,region_id,people
 2001,Crawley,ENG:Sussex,100440
 2001,Croydon,ENG:Surrey,335112
 2001,Cumberland,ENG:Cumberland,263559
-2001,Dacorum,ENG:Hertfordshire,137843
+2001,Dacorum,ENG:Bedfordshire,1395
+2001,Dacorum,ENG:Hertfordshire,136448
 2001,Darlington,ENG:Durham,97894
 2001,Dartford,ENG:Kent,85956
 2001,Denbighshire,WAL:Denbighshire,93070
 2001,Derby,ENG:Derbyshire,230726
 2001,Derbyshire Dales,ENG:Derbyshire,69418
-2001,Doncaster,ENG:Nottinghamshire,1417
-2001,Doncaster,ENG:Yorkshire,285483
+2001,Doncaster,ENG:Nottinghamshire,3124
+2001,Doncaster,ENG:Yorkshire,283776
 2001,Dorset,ENG:Dorset,340098
 2001,Dorset,ENG:Hampshire,6498
 2001,Dover,ENG:Kent,104646
-2001,Dudley,ENG:Staffordshire,203361
-2001,Dudley,ENG:Worcestershire,101691
+2001,Dudley,ENG:Staffordshire,200460
+2001,Dudley,ENG:Worcestershire,104592
 2001,Dumfries and Galloway,SCO:Dumfries and Galloway,147780
 2001,Dundee City,SCO:Dundee,145460
 2001,Ealing,ENG:Middlesex,307276
@@ -115,8 +116,7 @@ year,council,region_id,people
 2001,East Devon,ENG:Devon,124707
 2001,East Devon,ENG:Dorset,1006
 2001,East Dunbartonshire,SCO:East Dunbartonshire,108250
-2001,East Hampshire,ENG:Hampshire,107769
-2001,East Hampshire,ENG:Sussex,1600
+2001,East Hampshire,ENG:Hampshire,109369
 2001,East Hertfordshire,ENG:Hertfordshire,129145
 2001,East Lindsey,ENG:Lincolnshire,130654
 2001,East Lothian,SCO:East Lothian,90180
@@ -136,8 +136,8 @@ year,council,region_id,people
 2001,Exeter,ENG:Devon,111180
 2001,Falkirk,SCO:Falkirk,145270
 2001,Fareham,ENG:Hampshire,108152
-2001,Fenland,ENG:Cambridgeshire,76440
-2001,Fenland,ENG:Norfolk,7247
+2001,Fenland,ENG:Cambridgeshire,74760
+2001,Fenland,ENG:Norfolk,8927
 2001,Fife,SCO:Fife,349770
 2001,Flintshire,WAL:Flintshire,148629
 2001,Folkestone and Hythe,ENG:Kent,96345
@@ -150,8 +150,8 @@ year,council,region_id,people
 2001,Gloucester,ENG:Gloucestershire,109947
 2001,Gosport,ENG:Hampshire,76676
 2001,Gravesham,ENG:Kent,95791
-2001,Great Yarmouth,ENG:Norfolk,40946
-2001,Great Yarmouth,ENG:Suffolk,49999
+2001,Great Yarmouth,ENG:Norfolk,44269
+2001,Great Yarmouth,ENG:Suffolk,46676
 2001,Greenwich,ENG:Kent,217460
 2001,Guildford,ENG:Surrey,129774
 2001,Gwynedd,WAL:Gwynedd,116844
@@ -159,8 +159,8 @@ year,council,region_id,people
 2001,Halton,ENG:Cheshire,60036
 2001,Halton,ENG:Lancashire,58523
 2001,Hammersmith and Fulham,ENG:Middlesex,169374
-2001,Harborough,ENG:Leicestershire,72263
-2001,Harborough,ENG:Northamptonshire,4555
+2001,Harborough,ENG:Leicestershire,66503
+2001,Harborough,ENG:Northamptonshire,10315
 2001,Haringey,ENG:Middlesex,221251
 2001,Harlow,ENG:Essex,78799
 2001,Harrow,ENG:Middlesex,210044
@@ -170,10 +170,10 @@ year,council,region_id,people
 2001,Havant,ENG:Hampshire,116886
 2001,Havering,ENG:Essex,224717
 2001,"Herefordshire, County of",ENG:Herefordshire,174885
-2001,Hertsmere,ENG:Hertfordshire,72844
-2001,Hertsmere,ENG:Middlesex,21622
-2001,High Peak,ENG:Cheshire,5114
-2001,High Peak,ENG:Derbyshire,84286
+2001,Hertsmere,ENG:Hertfordshire,71227
+2001,Hertsmere,ENG:Middlesex,23239
+2001,High Peak,ENG:Cheshire,6529
+2001,High Peak,ENG:Derbyshire,82871
 2001,Highland,SCO:Highland,208920
 2001,Hillingdon,ENG:Middlesex,245616
 2001,Hinckley and Bosworth,ENG:Leicestershire,100202
@@ -189,8 +189,8 @@ year,council,region_id,people
 2001,Isles of Scilly,ENG:Cornwall,2140
 2001,Islington,ENG:Middlesex,179387
 2001,Kensington and Chelsea,ENG:Middlesex,162199
-2001,King's Lynn and West Norfolk,ENG:Cambridgeshire,1442
-2001,King's Lynn and West Norfolk,ENG:Norfolk,134123
+2001,King's Lynn and West Norfolk,ENG:Cambridgeshire,1358
+2001,King's Lynn and West Norfolk,ENG:Norfolk,134207
 2001,"Kingston upon Hull, City of",ENG:Yorkshire,249913
 2001,Kingston upon Thames,ENG:Surrey,149045
 2001,Kirklees,ENG:Yorkshire,388980
@@ -200,17 +200,18 @@ year,council,region_id,people
 2001,Leeds,ENG:Yorkshire,715609
 2001,Leicester,ENG:Leicestershire,282757
 2001,Lewes,ENG:Sussex,92247
-2001,Lewisham,ENG:Kent,227413
-2001,Lewisham,ENG:Surrey,26923
+2001,Lewisham,ENG:Kent,230371
+2001,Lewisham,ENG:Surrey,23965
 2001,Lichfield,ENG:Staffordshire,93229
 2001,Lincoln,ENG:Lincolnshire,85584
 2001,Liverpool,ENG:Lancashire,441858
 2001,Luton,ENG:Bedfordshire,185889
 2001,Maidstone,ENG:Kent,139116
 2001,Maldon,ENG:Essex,59589
-2001,Malvern Hills,ENG:Worcestershire,72171
-2001,Manchester,ENG:Cheshire,64847
-2001,Manchester,ENG:Lancashire,358068
+2001,Malvern Hills,ENG:Gloucestershire,2050
+2001,Malvern Hills,ENG:Worcestershire,70121
+2001,Manchester,ENG:Cheshire,62332
+2001,Manchester,ENG:Lancashire,360583
 2001,Mansfield,ENG:Nottinghamshire,98065
 2001,Medway,ENG:Kent,249704
 2001,Melton,ENG:Leicestershire,47875
@@ -218,7 +219,8 @@ year,council,region_id,people
 2001,Merton,ENG:Surrey,191106
 2001,Mid Devon,ENG:Devon,69887
 2001,Mid Suffolk,ENG:Suffolk,87015
-2001,Mid Sussex,ENG:Sussex,127397
+2001,Mid Sussex,ENG:Surrey,1512
+2001,Mid Sussex,ENG:Sussex,125885
 2001,Middlesbrough,ENG:Yorkshire,141233
 2001,Midlothian,SCO:Midlothian,80950
 2001,Milton Keynes,ENG:Buckinghamshire,212707
@@ -232,19 +234,18 @@ year,council,region_id,people
 2001,Newark and Sherwood,ENG:Nottinghamshire,106351
 2001,Newcastle upon Tyne,ENG:Northumberland,266241
 2001,Newcastle-under-Lyme,ENG:Staffordshire,122015
-2001,Newham,ENG:Essex,242170
-2001,Newham,ENG:Kent,7241
+2001,Newham,ENG:Essex,245389
+2001,Newham,ENG:Kent,4022
 2001,Newport,WAL:Newport,137642
 2001,North Ayrshire,SCO:North Ayshire,135820
 2001,North Devon,ENG:Devon,87674
 2001,North East Derbyshire,ENG:Derbyshire,96927
 2001,North East Lincolnshire,ENG:Lincolnshire,157951
-2001,North Hertfordshire,ENG:Bedfordshire,2486
-2001,North Hertfordshire,ENG:Hertfordshire,114565
+2001,North Hertfordshire,ENG:Cambridgeshire,11906
+2001,North Hertfordshire,ENG:Hertfordshire,105145
 2001,North Kesteven,ENG:Lincolnshire,94378
 2001,North Lanarkshire,SCO:North Lanarkshire,321180
-2001,North Lincolnshire,ENG:Lincolnshire,151569
-2001,North Lincolnshire,ENG:Yorkshire,1395
+2001,North Lincolnshire,ENG:Lincolnshire,152964
 2001,North Norfolk,ENG:Norfolk,98495
 2001,North Northamptonshire,ENG:Northamptonshire,285093
 2001,North Somerset,ENG:Somerset,188840
@@ -260,25 +261,25 @@ year,council,region_id,people
 2001,Oldham,ENG:Lancashire,193828
 2001,Oldham,ENG:Yorkshire,24709
 2001,Orkney Islands,SCO:Orkney,19220
-2001,Oxford,ENG:Berkshire,9881
-2001,Oxford,ENG:Oxfordshire,125628
+2001,Oxford,ENG:Berkshire,5307
+2001,Oxford,ENG:Oxfordshire,130202
 2001,Pembrokeshire,WAL:Pembrokeshire,113058
 2001,Pendle,ENG:Lancashire,72139
 2001,Pendle,ENG:Yorkshire,17138
 2001,Perth and Kinross,SCO:Perthshire and Kinross,134950
-2001,Peterborough,ENG:Cambridgeshire,4679
-2001,Peterborough,ENG:Huntingdonshire,44856
-2001,Peterborough,ENG:Northamptonshire,107904
+2001,Peterborough,ENG:Cambridgeshire,2047
+2001,Peterborough,ENG:Huntingdonshire,47489
+2001,Peterborough,ENG:Northamptonshire,107903
 2001,Plymouth,ENG:Devon,240954
 2001,Portsmouth,ENG:Hampshire,188043
 2001,Powys,WAL:Powys,126398
 2001,Preston,ENG:Lancashire,130372
-2001,Reading,ENG:Berkshire,113272
-2001,Reading,ENG:Oxfordshire,31412
+2001,Reading,ENG:Berkshire,115200
+2001,Reading,ENG:Oxfordshire,29484
 2001,Redbridge,ENG:Essex,241893
 2001,Redcar and Cleveland,ENG:Yorkshire,139159
-2001,Redditch,ENG:Warwickshire,34941
-2001,Redditch,ENG:Worcestershire,43838
+2001,Redditch,ENG:Warwickshire,36107
+2001,Redditch,ENG:Worcestershire,42672
 2001,Reigate and Banstead,ENG:Surrey,126661
 2001,Renfrewshire,SCO:Renfrewshire,172850
 2001,Rhondda Cynon Taf,"WAL:Rhondda, Cynon, Taff",231910
@@ -297,13 +298,13 @@ year,council,region_id,people
 2001,Rushmoor,ENG:Hampshire,90892
 2001,Rutland,ENG:Rutland,34598
 2001,Salford,ENG:Lancashire,216978
-2001,Sandwell,ENG:Staffordshire,234228
-2001,Sandwell,ENG:Worcestershire,50366
+2001,Sandwell,ENG:Staffordshire,230425
+2001,Sandwell,ENG:Worcestershire,54169
 2001,Scottish Borders,SCO:Scottish Borders,106950
 2001,Sefton,ENG:Lancashire,282884
 2001,Sevenoaks,ENG:Kent,109242
-2001,Sheffield,ENG:Derbyshire,106105
-2001,Sheffield,ENG:Yorkshire,406997
+2001,Sheffield,ENG:Derbyshire,107387
+2001,Sheffield,ENG:Yorkshire,405715
 2001,Shetland Islands,SCO:Shetland Islands,21960
 2001,Shropshire,ENG:Shropshire,283254
 2001,Slough,ENG:Buckinghamshire,119084
@@ -312,8 +313,8 @@ year,council,region_id,people
 2001,Somerset,ENG:Somerset,498707
 2001,South Ayrshire,SCO:South Ayrshire,112160
 2001,South Cambridgeshire,ENG:Cambridgeshire,130476
-2001,South Derbyshire,ENG:Derbyshire,78724
-2001,South Derbyshire,ENG:Leicestershire,3014
+2001,South Derbyshire,ENG:Derbyshire,76233
+2001,South Derbyshire,ENG:Leicestershire,5505
 2001,South Gloucestershire,ENG:Gloucestershire,245985
 2001,South Hams,ENG:Devon,81929
 2001,South Holland,ENG:Lincolnshire,76714
@@ -327,7 +328,8 @@ year,council,region_id,people
 2001,South Tyneside,ENG:Durham,152793
 2001,Southampton,ENG:Hampshire,219539
 2001,Southend-on-Sea,ENG:Essex,160362
-2001,Southwark,ENG:Surrey,256712
+2001,Southwark,ENG:Kent,2072
+2001,Southwark,ENG:Surrey,254640
 2001,Spelthorne,ENG:Middlesex,90404
 2001,St Albans,ENG:Hertfordshire,129168
 2001,St. Helens,ENG:Lancashire,176826
@@ -335,11 +337,11 @@ year,council,region_id,people
 2001,Staffordshire Moorlands,ENG:Staffordshire,94555
 2001,Stevenage,ENG:Hertfordshire,79794
 2001,Stirling,SCO:Stirling,86200
-2001,Stockport,ENG:Cheshire,223804
+2001,Stockport,ENG:Cheshire,222510
 2001,Stockport,ENG:Derbyshire,4281
-2001,Stockport,ENG:Lancashire,56472
-2001,Stockton-on-Tees,ENG:Durham,131804
-2001,Stockton-on-Tees,ENG:Yorkshire,51991
+2001,Stockport,ENG:Lancashire,57766
+2001,Stockton-on-Tees,ENG:Durham,130480
+2001,Stockton-on-Tees,ENG:Yorkshire,53315
 2001,Stoke-on-Trent,ENG:Staffordshire,240422
 2001,Stratford-on-Avon,ENG:Gloucestershire,4483
 2001,Stratford-on-Avon,ENG:Warwickshire,107068
@@ -350,15 +352,15 @@ year,council,region_id,people
 2001,Swale,ENG:Kent,123123
 2001,Swansea,WAL:Swansea,223463
 2001,Swindon,ENG:Wiltshire,180129
-2001,Tameside,ENG:Cheshire,85072
-2001,Tameside,ENG:Lancashire,126667
+2001,Tameside,ENG:Cheshire,89466
+2001,Tameside,ENG:Lancashire,122273
 2001,Tameside,ENG:Yorkshire,1348
-2001,Tamworth,ENG:Staffordshire,17422
-2001,Tamworth,ENG:Warwickshire,57174
+2001,Tamworth,ENG:Staffordshire,15810
+2001,Tamworth,ENG:Warwickshire,58786
 2001,Tandridge,ENG:Surrey,79332
 2001,Teignbridge,ENG:Devon,121167
-2001,Telford and Wrekin,ENG:Shropshire,155702
-2001,Telford and Wrekin,ENG:Staffordshire,2871
+2001,Telford and Wrekin,ENG:Shropshire,157037
+2001,Telford and Wrekin,ENG:Staffordshire,1536
 2001,Tendring,ENG:Essex,138802
 2001,Test Valley,ENG:Hampshire,108446
 2001,Test Valley,ENG:Wiltshire,1519
@@ -384,14 +386,15 @@ year,council,region_id,people
 2001,Walsall,ENG:Staffordshire,253333
 2001,Waltham Forest,ENG:Essex,222015
 2001,Wandsworth,ENG:Surrey,271742
-2001,Warrington,ENG:Cheshire,54100
-2001,Warrington,ENG:Lancashire,137102
+2001,Warrington,ENG:Cheshire,50721
+2001,Warrington,ENG:Lancashire,140481
 2001,Warwick,ENG:Warwickshire,126095
 2001,Watford,ENG:Hertfordshire,80398
 2001,Waverley,ENG:Surrey,115668
 2001,Wealden,ENG:Sussex,140184
 2001,Welwyn Hatfield,ENG:Hertfordshire,97550
-2001,West Berkshire,ENG:Berkshire,144494
+2001,West Berkshire,ENG:Berkshire,143395
+2001,West Berkshire,ENG:Wiltshire,1099
 2001,West Devon,ENG:Devon,48889
 2001,West Dunbartonshire,SCO:West Dunbartonshire,93320
 2001,West Lancashire,ENG:Lancashire,108480
@@ -399,20 +402,20 @@ year,council,region_id,people
 2001,West Lothian,SCO:West Lothian,159030
 2001,West Northamptonshire,ENG:Northamptonshire,345893
 2001,West Oxfordshire,ENG:Oxfordshire,95701
-2001,West Suffolk,ENG:Essex,1460
-2001,West Suffolk,ENG:Suffolk,153008
+2001,West Suffolk,ENG:Cambridgeshire,3380
+2001,West Suffolk,ENG:Essex,3690
+2001,West Suffolk,ENG:Suffolk,147398
 2001,Westminster,ENG:Middlesex,203329
 2001,Westmorland and Furness,ENG:Cumberland,32018
 2001,Westmorland and Furness,ENG:Lancashire,100887
 2001,Westmorland and Furness,ENG:Westmorland,87621
 2001,Westmorland and Furness,ENG:Yorkshire,3710
 2001,Wigan,ENG:Lancashire,301453
-2001,Wiltshire,ENG:Berkshire,1682
 2001,Wiltshire,ENG:Hampshire,4116
-2001,Wiltshire,ENG:Wiltshire,427710
+2001,Wiltshire,ENG:Wiltshire,429392
 2001,Winchester,ENG:Hampshire,107264
-2001,Windsor and Maidenhead,ENG:Berkshire,119586
-2001,Windsor and Maidenhead,ENG:Buckinghamshire,12293
+2001,Windsor and Maidenhead,ENG:Berkshire,118053
+2001,Windsor and Maidenhead,ENG:Buckinghamshire,13826
 2001,Windsor and Maidenhead,ENG:Surrey,1662
 2001,Wirral,ENG:Cheshire,315004
 2001,Woking,ENG:Surrey,89893
@@ -421,8 +424,8 @@ year,council,region_id,people
 2001,Worcester,ENG:Worcestershire,93369
 2001,Worthing,ENG:Sussex,97661
 2001,Wrexham,WAL:Wrexham,128540
-2001,Wychavon,ENG:Gloucestershire,3279
-2001,Wychavon,ENG:Worcestershire,109802
+2001,Wychavon,ENG:Gloucestershire,3533
+2001,Wychavon,ENG:Worcestershire,109548
 2001,Wyre,ENG:Lancashire,105800
 2001,Wyre Forest,ENG:Shropshire,1657
 2001,Wyre Forest,ENG:Worcestershire,95272
@@ -436,21 +439,22 @@ year,council,region_id,people
 2020,Arun,ENG:Sussex,163661
 2020,Ashfield,ENG:Nottinghamshire,126687
 2020,Ashford,ENG:Kent,131431
-2020,Babergh,ENG:Essex,10969
-2020,Babergh,ENG:Suffolk,80522
+2020,Babergh,ENG:Essex,1587
+2020,Babergh,ENG:Suffolk,89904
 2020,Barking and Dagenham,ENG:Essex,219227
-2020,Barnet,ENG:Hertfordshire,72242
-2020,Barnet,ENG:Middlesex,318804
+2020,Barnet,ENG:Hertfordshire,70908
+2020,Barnet,ENG:Middlesex,320138
 2020,Barnsley,ENG:Yorkshire,244201
 2020,Basildon,ENG:Essex,187796
-2020,Basingstoke and Deane,ENG:Hampshire,183125
+2020,Basingstoke and Deane,ENG:Berkshire,1860
+2020,Basingstoke and Deane,ENG:Hampshire,181265
 2020,Bassetlaw,ENG:Nottinghamshire,117068
 2020,Bath and North East Somerset,ENG:Somerset,191974
 2020,Bedford,ENG:Bedfordshire,182346
 2020,Bexley,ENG:Kent,246924
-2020,Birmingham,ENG:Staffordshire,160822
-2020,Birmingham,ENG:Warwickshire,516495
-2020,Birmingham,ENG:Worcestershire,471375
+2020,Birmingham,ENG:Staffordshire,174920
+2020,Birmingham,ENG:Warwickshire,507898
+2020,Birmingham,ENG:Worcestershire,465874
 2020,Blaby,ENG:Leicestershire,102293
 2020,Blackburn with Darwen,ENG:Lancashire,154564
 2020,Blackpool,ENG:Lancashire,141560
@@ -458,34 +462,33 @@ year,council,region_id,people
 2020,Bolsover,ENG:Derbyshire,79647
 2020,Bolton,ENG:Lancashire,295712
 2020,Boston,ENG:Lincolnshire,70181
-2020,"Bournemouth, Christchurch and Poole",ENG:Dorset,189662
-2020,"Bournemouth, Christchurch and Poole",ENG:Hampshire,209902
+2020,"Bournemouth, Christchurch and Poole",ENG:Dorset,191063
+2020,"Bournemouth, Christchurch and Poole",ENG:Hampshire,208501
 2020,Bracknell Forest,ENG:Berkshire,123188
 2020,Bradford,ENG:Yorkshire,547141
 2020,Braintree,ENG:Essex,154107
-2020,Breckland,ENG:Norfolk,127681
-2020,Breckland,ENG:Suffolk,12727
+2020,Breckland,ENG:Norfolk,131838
+2020,Breckland,ENG:Suffolk,8570
 2020,Brent,ENG:Middlesex,343988
 2020,Brentwood,ENG:Essex,77339
 2020,Bridgend,WAL:Bridgend,145434
 2020,Brighton and Hove,ENG:Sussex,278496
-2020,"Bristol, City of",ENG:Gloucestershire,311121
-2020,"Bristol, City of",ENG:Somerset,160730
+2020,"Bristol, City of",ENG:Gloucestershire,311822
+2020,"Bristol, City of",ENG:Somerset,160029
 2020,Broadland,ENG:Norfolk,130760
-2020,Bromley,ENG:Kent,297710
-2020,Bromley,ENG:Surrey,33537
+2020,Bromley,ENG:Kent,306300
+2020,Bromley,ENG:Surrey,24947
 2020,Bromsgrove,ENG:Warwickshire,1667
 2020,Bromsgrove,ENG:Worcestershire,97170
 2020,Broxbourne,ENG:Hertfordshire,99311
 2020,Broxtowe,ENG:Nottinghamshire,111397
-2020,Buckinghamshire,ENG:Berkshire,2681
-2020,Buckinghamshire,ENG:Buckinghamshire,541705
+2020,Buckinghamshire,ENG:Buckinghamshire,544386
 2020,Buckinghamshire,ENG:Oxfordshire,4680
 2020,Burnley,ENG:Lancashire,93927
 2020,Bury,ENG:Lancashire,193604
 2020,Caerphilly,WAL:Caerphilly,176805
-2020,Calderdale,ENG:Lancashire,8763
-2020,Calderdale,ENG:Yorkshire,198213
+2020,Calderdale,ENG:Lancashire,5735
+2020,Calderdale,ENG:Yorkshire,201241
 2020,Cambridge,ENG:Cambridgeshire,143741
 2020,Camden,ENG:Middlesex,214768
 2020,Cannock Chase,ENG:Staffordshire,99565
@@ -493,9 +496,9 @@ year,council,region_id,people
 2020,Cardiff,WAL:Cardiff,360287
 2020,Carmarthenshire,WAL:Carmarthenshire,187391
 2020,Castle Point,ENG:Essex,89782
-2020,Central Bedfordshire,ENG:Bedfordshire,259986
-2020,Central Bedfordshire,ENG:Buckinghamshire,17374
-2020,Central Bedfordshire,ENG:Hertfordshire,11745
+2020,Central Bedfordshire,ENG:Bedfordshire,262569
+2020,Central Bedfordshire,ENG:Buckinghamshire,11522
+2020,Central Bedfordshire,ENG:Hertfordshire,15014
 2020,Ceredigion,WAL:Ceredigion,71421
 2020,Charnwood,ENG:Leicestershire,182108
 2020,Chelmsford,ENG:Essex,180488
@@ -522,19 +525,20 @@ year,council,region_id,people
 2020,Crawley,ENG:Sussex,117793
 2020,Croydon,ENG:Surrey,392101
 2020,Cumberland,ENG:Cumberland,272444
-2020,Dacorum,ENG:Hertfordshire,154815
+2020,Dacorum,ENG:Bedfordshire,1506
+2020,Dacorum,ENG:Hertfordshire,153309
 2020,Darlington,ENG:Durham,106827
 2020,Dartford,ENG:Kent,115572
 2020,Denbighshire,WAL:Denbighshire,95558
 2020,Derby,ENG:Derbyshire,261999
 2020,Derbyshire Dales,ENG:Derbyshire,70972
-2020,Doncaster,ENG:Nottinghamshire,1952
-2020,Doncaster,ENG:Yorkshire,306233
+2020,Doncaster,ENG:Nottinghamshire,3724
+2020,Doncaster,ENG:Yorkshire,304461
 2020,Dorset,ENG:Dorset,369993
 2020,Dorset,ENG:Hampshire,7677
 2020,Dover,ENG:Kent,116134
-2020,Dudley,ENG:Staffordshire,216031
-2020,Dudley,ENG:Worcestershire,106482
+2020,Dudley,ENG:Staffordshire,212924
+2020,Dudley,ENG:Worcestershire,109589
 2020,Dumfries and Galloway,SCO:Dumfries and Galloway,146090
 2020,Dundee City,SCO:Dundee,148070
 2020,Ealing,ENG:Middlesex,367936
@@ -543,8 +547,7 @@ year,council,region_id,people
 2020,East Devon,ENG:Devon,147530
 2020,East Devon,ENG:Dorset,1062
 2020,East Dunbartonshire,SCO:East Dunbartonshire,108880
-2020,East Hampshire,ENG:Hampshire,121767
-2020,East Hampshire,ENG:Sussex,1958
+2020,East Hampshire,ENG:Hampshire,123725
 2020,East Hertfordshire,ENG:Hertfordshire,149027
 2020,East Lindsey,ENG:Lincolnshire,141665
 2020,East Lothian,SCO:East Lothian,109510
@@ -564,8 +567,8 @@ year,council,region_id,people
 2020,Exeter,ENG:Devon,127345
 2020,Falkirk,SCO:Falkirk,158990
 2020,Fareham,ENG:Hampshire,114777
-2020,Fenland,ENG:Cambridgeshire,93425
-2020,Fenland,ENG:Norfolk,8803
+2020,Fenland,ENG:Cambridgeshire,91508
+2020,Fenland,ENG:Norfolk,10720
 2020,Fife,SCO:Fife,370760
 2020,Flintshire,WAL:Flintshire,155004
 2020,Folkestone and Hythe,ENG:Kent,109587
@@ -578,8 +581,8 @@ year,council,region_id,people
 2020,Gloucester,ENG:Gloucestershire,132112
 2020,Gosport,ENG:Hampshire,82588
 2020,Gravesham,ENG:Kent,107146
-2020,Great Yarmouth,ENG:Norfolk,45213
-2020,Great Yarmouth,ENG:Suffolk,54638
+2020,Great Yarmouth,ENG:Norfolk,48949
+2020,Great Yarmouth,ENG:Suffolk,50902
 2020,Greenwich,ENG:Kent,288384
 2020,Guildford,ENG:Surrey,142732
 2020,Gwynedd,WAL:Gwynedd,118180
@@ -587,8 +590,8 @@ year,council,region_id,people
 2020,Halton,ENG:Cheshire,64056
 2020,Halton,ENG:Lancashire,64452
 2020,Hammersmith and Fulham,ENG:Middlesex,186555
-2020,Harborough,ENG:Leicestershire,89236
-2020,Harborough,ENG:Northamptonshire,6052
+2020,Harborough,ENG:Leicestershire,81500
+2020,Harborough,ENG:Northamptonshire,13788
 2020,Haringey,ENG:Middlesex,269534
 2020,Harlow,ENG:Essex,92415
 2020,Harrow,ENG:Middlesex,262281
@@ -598,10 +601,10 @@ year,council,region_id,people
 2020,Havant,ENG:Hampshire,124018
 2020,Havering,ENG:Essex,261906
 2020,"Herefordshire, County of",ENG:Herefordshire,185886
-2020,Hertsmere,ENG:Hertfordshire,84138
-2020,Hertsmere,ENG:Middlesex,23474
-2020,High Peak,ENG:Cheshire,5198
-2020,High Peak,ENG:Derbyshire,85711
+2020,Hertsmere,ENG:Hertfordshire,82363
+2020,Hertsmere,ENG:Middlesex,25249
+2020,High Peak,ENG:Cheshire,6589
+2020,High Peak,ENG:Derbyshire,84320
 2020,Highland,SCO:Highland,233910
 2020,Hillingdon,ENG:Middlesex,306460
 2020,Hinckley and Bosworth,ENG:Leicestershire,113051
@@ -617,8 +620,8 @@ year,council,region_id,people
 2020,Isles of Scilly,ENG:Cornwall,2030
 2020,Islington,ENG:Middlesex,221018
 2020,Kensington and Chelsea,ENG:Middlesex,144874
-2020,King's Lynn and West Norfolk,ENG:Cambridgeshire,1669
-2020,King's Lynn and West Norfolk,ENG:Norfolk,151354
+2020,King's Lynn and West Norfolk,ENG:Cambridgeshire,1644
+2020,King's Lynn and West Norfolk,ENG:Norfolk,151379
 2020,"Kingston upon Hull, City of",ENG:Yorkshire,267591
 2020,Kingston upon Thames,ENG:Surrey,169770
 2020,Kirklees,ENG:Yorkshire,432878
@@ -628,17 +631,18 @@ year,council,region_id,people
 2020,Leeds,ENG:Yorkshire,808443
 2020,Leicester,ENG:Leicestershire,368922
 2020,Lewes,ENG:Sussex,100443
-2020,Lewisham,ENG:Kent,271434
-2020,Lewisham,ENG:Surrey,32735
+2020,Lewisham,ENG:Kent,274571
+2020,Lewisham,ENG:Surrey,29598
 2020,Lichfield,ENG:Staffordshire,105008
 2020,Lincoln,ENG:Lincolnshire,103531
 2020,Liverpool,ENG:Lancashire,483348
 2020,Luton,ENG:Bedfordshire,224132
 2020,Maidstone,ENG:Kent,173272
 2020,Maldon,ENG:Essex,65090
-2020,Malvern Hills,ENG:Worcestershire,78288
-2020,Manchester,ENG:Cheshire,81689
-2020,Manchester,ENG:Lancashire,465651
+2020,Malvern Hills,ENG:Gloucestershire,2137
+2020,Malvern Hills,ENG:Worcestershire,76151
+2020,Manchester,ENG:Cheshire,78719
+2020,Manchester,ENG:Lancashire,468621
 2020,Mansfield,ENG:Nottinghamshire,109964
 2020,Medway,ENG:Kent,280364
 2020,Melton,ENG:Leicestershire,51583
@@ -646,7 +650,8 @@ year,council,region_id,people
 2020,Merton,ENG:Surrey,217101
 2020,Mid Devon,ENG:Devon,82130
 2020,Mid Suffolk,ENG:Suffolk,101570
-2020,Mid Sussex,ENG:Sussex,150877
+2020,Mid Sussex,ENG:Surrey,1534
+2020,Mid Sussex,ENG:Sussex,149343
 2020,Middlesbrough,ENG:Yorkshire,142459
 2020,Midlothian,SCO:Midlothian,94180
 2020,Milton Keynes,ENG:Buckinghamshire,283707
@@ -660,19 +665,18 @@ year,council,region_id,people
 2020,Newark and Sherwood,ENG:Nottinghamshire,121831
 2020,Newcastle upon Tyne,ENG:Northumberland,298426
 2020,Newcastle-under-Lyme,ENG:Staffordshire,124567
-2020,Newham,ENG:Essex,339492
-2020,Newham,ENG:Kent,10533
+2020,Newham,ENG:Essex,343659
+2020,Newham,ENG:Kent,6366
 2020,Newport,WAL:Newport,158438
 2020,North Ayrshire,SCO:North Ayshire,134040
 2020,North Devon,ENG:Devon,97622
 2020,North East Derbyshire,ENG:Derbyshire,100978
 2020,North East Lincolnshire,ENG:Lincolnshire,157313
-2020,North Hertfordshire,ENG:Bedfordshire,2929
-2020,North Hertfordshire,ENG:Hertfordshire,130125
+2020,North Hertfordshire,ENG:Cambridgeshire,14411
+2020,North Hertfordshire,ENG:Hertfordshire,118643
 2020,North Kesteven,ENG:Lincolnshire,117057
 2020,North Lanarkshire,SCO:North Lanarkshire,341400
-2020,North Lincolnshire,ENG:Lincolnshire,168502
-2020,North Lincolnshire,ENG:Yorkshire,1532
+2020,North Lincolnshire,ENG:Lincolnshire,170034
 2020,North Norfolk,ENG:Norfolk,102064
 2020,North Northamptonshire,ENG:Northamptonshire,356437
 2020,North Somerset,ENG:Somerset,215850
@@ -688,25 +692,25 @@ year,council,region_id,people
 2020,Oldham,ENG:Lancashire,216461
 2020,Oldham,ENG:Yorkshire,25720
 2020,Orkney Islands,SCO:Orkney,21970
-2020,Oxford,ENG:Berkshire,11208
-2020,Oxford,ENG:Oxfordshire,148856
+2020,Oxford,ENG:Berkshire,5635
+2020,Oxford,ENG:Oxfordshire,154429
 2020,Pembrokeshire,WAL:Pembrokeshire,122572
 2020,Pendle,ENG:Lancashire,77708
 2020,Pendle,ENG:Yorkshire,17391
 2020,Perth and Kinross,SCO:Perthshire and Kinross,149410
-2020,Peterborough,ENG:Cambridgeshire,5829
-2020,Peterborough,ENG:Huntingdonshire,67015
+2020,Peterborough,ENG:Cambridgeshire,2724
+2020,Peterborough,ENG:Huntingdonshire,70120
 2020,Peterborough,ENG:Northamptonshire,140874
 2020,Plymouth,ENG:Devon,264830
 2020,Portsmouth,ENG:Hampshire,209142
 2020,Powys,WAL:Powys,132199
 2020,Preston,ENG:Lancashire,145912
-2020,Reading,ENG:Berkshire,138288
-2020,Reading,ENG:Oxfordshire,35591
+2020,Reading,ENG:Berkshire,140955
+2020,Reading,ENG:Oxfordshire,32924
 2020,Redbridge,ENG:Essex,311750
 2020,Redcar and Cleveland,ENG:Yorkshire,136571
-2020,Redditch,ENG:Warwickshire,37827
-2020,Redditch,ENG:Worcestershire,48734
+2020,Redditch,ENG:Warwickshire,38948
+2020,Redditch,ENG:Worcestershire,47613
 2020,Reigate and Banstead,ENG:Surrey,149545
 2020,Renfrewshire,SCO:Renfrewshire,181610
 2020,Rhondda Cynon Taf,"WAL:Rhondda, Cynon, Taff",238039
@@ -725,13 +729,13 @@ year,council,region_id,people
 2020,Rushmoor,ENG:Hampshire,100140
 2020,Rutland,ENG:Rutland,40633
 2020,Salford,ENG:Lancashire,266090
-2020,Sandwell,ENG:Staffordshire,282247
-2020,Sandwell,ENG:Worcestershire,59189
+2020,Sandwell,ENG:Staffordshire,277881
+2020,Sandwell,ENG:Worcestershire,63555
 2020,Scottish Borders,SCO:Scottish Borders,116380
 2020,Sefton,ENG:Lancashire,278621
 2020,Sevenoaks,ENG:Kent,120051
-2020,Sheffield,ENG:Derbyshire,113510
-2020,Sheffield,ENG:Yorkshire,441526
+2020,Sheffield,ENG:Derbyshire,114766
+2020,Sheffield,ENG:Yorkshire,440270
 2020,Shetland Islands,SCO:Shetland Islands,22890
 2020,Shropshire,ENG:Shropshire,321054
 2020,Slough,ENG:Buckinghamshire,156567
@@ -740,8 +744,8 @@ year,council,region_id,people
 2020,Somerset,ENG:Somerset,566310
 2020,South Ayrshire,SCO:South Ayrshire,111470
 2020,South Cambridgeshire,ENG:Cambridgeshire,160548
-2020,South Derbyshire,ENG:Derbyshire,101620
-2020,South Derbyshire,ENG:Leicestershire,3645
+2020,South Derbyshire,ENG:Derbyshire,98269
+2020,South Derbyshire,ENG:Leicestershire,6996
 2020,South Gloucestershire,ENG:Gloucestershire,287182
 2020,South Hams,ENG:Devon,87371
 2020,South Holland,ENG:Lincolnshire,94029
@@ -755,7 +759,8 @@ year,council,region_id,people
 2020,South Tyneside,ENG:Durham,147919
 2020,Southampton,ENG:Hampshire,248679
 2020,Southend-on-Sea,ENG:Essex,181276
-2020,Southwark,ENG:Surrey,312055
+2020,Southwark,ENG:Kent,2643
+2020,Southwark,ENG:Surrey,309412
 2020,Spelthorne,ENG:Middlesex,102304
 2020,St Albans,ENG:Hertfordshire,148555
 2020,St. Helens,ENG:Lancashire,182102
@@ -763,11 +768,11 @@ year,council,region_id,people
 2020,Staffordshire Moorlands,ENG:Staffordshire,95955
 2020,Stevenage,ENG:Hertfordshire,89755
 2020,Stirling,SCO:Stirling,92090
-2020,Stockport,ENG:Cheshire,231279
+2020,Stockport,ENG:Cheshire,230024
 2020,Stockport,ENG:Derbyshire,4344
-2020,Stockport,ENG:Lancashire,58228
-2020,Stockton-on-Tees,ENG:Durham,139957
-2020,Stockton-on-Tees,ENG:Yorkshire,56431
+2020,Stockport,ENG:Lancashire,59483
+2020,Stockton-on-Tees,ENG:Durham,137999
+2020,Stockton-on-Tees,ENG:Yorkshire,58389
 2020,Stoke-on-Trent,ENG:Staffordshire,258866
 2020,Stratford-on-Avon,ENG:Gloucestershire,6794
 2020,Stratford-on-Avon,ENG:Warwickshire,125185
@@ -778,15 +783,15 @@ year,council,region_id,people
 2020,Swale,ENG:Kent,150584
 2020,Swansea,WAL:Swansea,238992
 2020,Swindon,ENG:Wiltshire,232574
-2020,Tameside,ENG:Cheshire,91934
-2020,Tameside,ENG:Lancashire,137118
+2020,Tameside,ENG:Cheshire,96520
+2020,Tameside,ENG:Lancashire,132532
 2020,Tameside,ENG:Yorkshire,1469
-2020,Tamworth,ENG:Staffordshire,18300
-2020,Tamworth,ENG:Warwickshire,59668
+2020,Tamworth,ENG:Staffordshire,16632
+2020,Tamworth,ENG:Warwickshire,61336
 2020,Tandridge,ENG:Surrey,87248
 2020,Teignbridge,ENG:Devon,133869
-2020,Telford and Wrekin,ENG:Shropshire,180601
-2020,Telford and Wrekin,ENG:Staffordshire,2882
+2020,Telford and Wrekin,ENG:Shropshire,181933
+2020,Telford and Wrekin,ENG:Staffordshire,1550
 2020,Tendring,ENG:Essex,146255
 2020,Test Valley,ENG:Hampshire,127307
 2020,Test Valley,ENG:Wiltshire,1551
@@ -812,14 +817,15 @@ year,council,region_id,people
 2020,Walsall,ENG:Staffordshire,284578
 2020,Waltham Forest,ENG:Essex,279527
 2020,Wandsworth,ENG:Surrey,333678
-2020,Warrington,ENG:Cheshire,59948
-2020,Warrington,ENG:Lancashire,151679
+2020,Warrington,ENG:Cheshire,56030
+2020,Warrington,ENG:Lancashire,155597
 2020,Warwick,ENG:Warwickshire,146643
 2020,Watford,ENG:Hertfordshire,102322
 2020,Waverley,ENG:Surrey,126260
 2020,Wealden,ENG:Sussex,158291
 2020,Welwyn Hatfield,ENG:Hertfordshire,119806
-2020,West Berkshire,ENG:Berkshire,161026
+2020,West Berkshire,ENG:Berkshire,159809
+2020,West Berkshire,ENG:Wiltshire,1217
 2020,West Devon,ENG:Devon,56236
 2020,West Dunbartonshire,SCO:West Dunbartonshire,88990
 2020,West Lancashire,ENG:Lancashire,116198
@@ -827,20 +833,20 @@ year,council,region_id,people
 2020,West Lothian,SCO:West Lothian,179920
 2020,West Northamptonshire,ENG:Northamptonshire,422559
 2020,West Oxfordshire,ENG:Oxfordshire,112534
-2020,West Suffolk,ENG:Essex,1577
-2020,West Suffolk,ENG:Suffolk,176659
+2020,West Suffolk,ENG:Cambridgeshire,3772
+2020,West Suffolk,ENG:Essex,4063
+2020,West Suffolk,ENG:Suffolk,170401
 2020,Westminster,ENG:Middlesex,205624
 2020,Westmorland and Furness,ENG:Cumberland,33647
 2020,Westmorland and Furness,ENG:Lancashire,100033
 2020,Westmorland and Furness,ENG:Westmorland,88638
 2020,Westmorland and Furness,ENG:Yorkshire,3677
 2020,Wigan,ENG:Lancashire,327850
-2020,Wiltshire,ENG:Berkshire,2033
 2020,Wiltshire,ENG:Hampshire,3979
-2020,Wiltshire,ENG:Wiltshire,501035
+2020,Wiltshire,ENG:Wiltshire,503068
 2020,Winchester,ENG:Hampshire,125754
-2020,Windsor and Maidenhead,ENG:Berkshire,138027
-2020,Windsor and Maidenhead,ENG:Buckinghamshire,14221
+2020,Windsor and Maidenhead,ENG:Berkshire,136189
+2020,Windsor and Maidenhead,ENG:Buckinghamshire,16059
 2020,Windsor and Maidenhead,ENG:Surrey,1743
 2020,Wirral,ENG:Cheshire,320249
 2020,Woking,ENG:Surrey,103882
@@ -849,8 +855,8 @@ year,council,region_id,people
 2020,Worcester,ENG:Worcestershire,104399
 2020,Worthing,ENG:Sussex,111064
 2020,Wrexham,WAL:Wrexham,135980
-2020,Wychavon,ENG:Gloucestershire,3647
-2020,Wychavon,ENG:Worcestershire,126772
+2020,Wychavon,ENG:Gloucestershire,3985
+2020,Wychavon,ENG:Worcestershire,126434
 2020,Wyre,ENG:Lancashire,110409
 2020,Wyre Forest,ENG:Shropshire,1818
 2020,Wyre Forest,ENG:Worcestershire,99497

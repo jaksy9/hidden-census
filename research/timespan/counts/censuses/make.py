@@ -94,7 +94,8 @@ def england_and_wales():
     Wales by old county in 1851 and 1901, by council of today later. Which part of a council lay in which old county: by the
     people of the districts of 1951, so it is rough where the mines and steel works grew. Monmouthshire was printed under England.
     The town of Dudley, an island of Worcestershire inside Staffordshire, was printed with Worcestershire. On our map it lies in
-    Staffordshire, so a part of that region belongs to the unit Worcestershire (Dudley: table XIV of the same book)."""
+    Staffordshire, so a part of that region belongs to the unit Worcestershire (Dudley: table XIV of the same book).
+    Smaller islands, around Shipston-on-Stour and Blockley, are only named in README.md."""
     dudley = {"1851": 37962, "1901": 48733}
     rows = {r["county"]: r for r in read("england_wales_1901.csv")}
     order = list(rows)

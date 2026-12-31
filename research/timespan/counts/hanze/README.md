@@ -24,14 +24,14 @@ HANZE has a number for every unit in every year, but many of them were never cou
 | 1960 | 149 | 104 | only in countries where 1950 has gaps or shared numbers |
 | 2000 and 2020 | 603 | 77 | |
 
-The table is without Portugal, whose 28 units all cut our districts ([portugal.py](portugal.py), [part 3](../censuses/README.md)).
+The table is without Portugal. Only two of its 18 districts, Viana do Castelo and Faro, are units of HANZE. The others are cut by its borders ([portugal.py](portugal.py), [part 3](../censuses/README.md)).
 
 | File | Content |
 |---|---|
 | `units.csv` | which unit of HANZE lies in which region of ours, and how we know: by code, by name or by hand ([match.py](match.py)) |
 | `counts.csv`, `places.csv` | the numbers, in the form of `open_map/`. `part` is the part of a region's people that the unit holds, `counted` says where a number is rougher than a plain count, and `kind` is `estimate` where a part of it was not counted |
 | `printed_1900.csv`, `compared.csv` | printed numbers of about 1900 and what the comparison gave |
-| `replaced.csv` | HANZE's numbers for Sweden (1870, 1900, 1950), Greece (1900), and Scotland and Wales (all years), which we did not take |
+| `replaced.csv` | HANZE's numbers for Sweden (1870 to 1950), Greece (1900), and Scotland and Wales (all years), which we did not take |
 | `cuts.csv`, `portugal.csv` | the 15 pieces of our regions that HANZE counts next door ([cuts.py](cuts.py)), and which part of each Portuguese district lies in which unit |
 | `odd_1800.csv` | where our map of 1800 does not seem to fit, see [below](#our-map-of-1800-beside-these-counts) |
 | [`../censuses/`](../censuses/make.py) | Ireland by county from its [statistics office](https://data.cso.ie/table/FY001) (1851, 1901, 1951, 2002, 2022), Sweden by county from its own (1850, 1900, 1950), and Greece in 1907. Great Britain and Portugal are [part 3](../censuses/README.md) |

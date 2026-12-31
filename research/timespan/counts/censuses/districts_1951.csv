@@ -33,10 +33,10 @@ Berkshire,Easthampstead,Rural District,Berkshire,,12225,by name,0
 Berkshire,Easthampstead,Rural District,Berkshire,,11183,not found,754
 Berkshire,Faringdon,Rural District,Berkshire,,8966,by name,0
 Berkshire,Faringdon,Rural District,Berkshire,,3899,not found,190
+Berkshire,Hungerford,Rural District,Berkshire,,3020,by hand,0
 Berkshire,Hungerford,Rural District,Berkshire,,5551,by name,0
 Berkshire,Hungerford,Rural District,Berkshire,,792,not found,123
 Berkshire,Hungerford,Rural District,Hampshire,,54,by name,0
-Berkshire,Hungerford,Rural District,Wiltshire,,3020,by name,0
 Berkshire,Maidenhead,Municipal Borough,Berkshire,,27145,all places,0
 Berkshire,New Windsor,Municipal Borough,Berkshire,,23299,all places,0
 Berkshire,Newbury,Municipal Borough,Berkshire,,17783,all places,0
@@ -892,7 +892,8 @@ Lancashire,Upholland,Urban District,Lancashire,,6317,all places,0
 Lancashire,Urmston,Urban District,Lancashire,,39237,all places,0
 Lancashire,Walton le Dale,Urban District,Lancashire,,14709,all places,0
 Lancashire,Wardle,Urban District,Lancashire,,4892,all places,0
-Lancashire,Warrington,County Borough,Cheshire,,26135,by name,0
+Lancashire,Warrington,County Borough,Cheshire,,19266,by name,0
+Lancashire,Warrington,County Borough,Lancashire,,6869,by hand,0
 Lancashire,Warrington,County Borough,Lancashire,,41098,by name,0
 Lancashire,Warrington,County Borough,Lancashire,,13461,not found,1249
 Lancashire,Warrington,Rural District,Lancashire,,32619,by name,0
@@ -982,8 +983,8 @@ London,Camberwell,Metropolitan Borough,Surrey,,179777,all places,0
 London,Chelsea,Metropolitan Borough,Middlesex,,50957,all places,0
 London,City of London,County Corporate,Middlesex,,5324,all places,0
 London,Deptford,Metropolitan Borough,Kent,,12308,by name,0
-London,Deptford,Metropolitan Borough,Kent,,52017,not found,32511
-London,Deptford,Metropolitan Borough,Surrey,,6419,by hand,0
+London,Deptford,Metropolitan Borough,Kent,,44479,not found,27799
+London,Deptford,Metropolitan Borough,Surrey,,13957,by hand,0
 London,Deptford,Metropolitan Borough,Surrey,,4751,by name,0
 London,Finsbury,Metropolitan Borough,Middlesex,,35370,all places,0
 London,Fulham,Metropolitan Borough,Middlesex,,122064,all places,0
@@ -1533,9 +1534,10 @@ West Suffolk,Haverhill,Urban District,Suffolk,,4096,not divided,1170
 West Suffolk,Melford,Rural District,Suffolk,,12957,all places,0
 West Suffolk,Mildenhall,Rural District,Suffolk,,17877,by name,0
 West Suffolk,Mildenhall,Rural District,Suffolk,,687,not found,40
+West Suffolk,Newmarket,Urban District,Cambridgeshire,,2009,by hand,0
 West Suffolk,Newmarket,Urban District,Cambridgeshire,,1194,by name,0
 West Suffolk,Newmarket,Urban District,Suffolk,,4223,by name,0
-West Suffolk,Newmarket,Urban District,Suffolk,,4768,not found,1683
+West Suffolk,Newmarket,Urban District,Suffolk,,2759,not found,974
 West Suffolk,Sudbury,Municipal Borough,Suffolk,,6620,not divided,4729
 West Suffolk,Thedwastre,Rural District,Suffolk,,8870,all places,0
 West Suffolk,Thingoe,Rural District,Suffolk,,17201,by name,0
@@ -1789,7 +1791,8 @@ Worcester,"Worcester, City and County of",County Borough,Worcestershire,,59703,a
 "Yorkshire, West Riding",Thorne,Rural District,Yorkshire,,32165,all places,0
 "Yorkshire, West Riding",Tickhill,Urban District,Yorkshire,,2546,all places,0
 "Yorkshire, West Riding",Todmorden,Municipal Borough,Lancashire,,9079,by name,0
-"Yorkshire, West Riding",Todmorden,Municipal Borough,Lancashire,,5209,not found,2652
+"Yorkshire, West Riding",Todmorden,Municipal Borough,Lancashire,,2455,not found,1250
+"Yorkshire, West Riding",Todmorden,Municipal Borough,Yorkshire,,2754,by hand,0
 "Yorkshire, West Riding",Todmorden,Municipal Borough,Yorkshire,,4786,by name,0
 "Yorkshire, West Riding",Wakefield,Rural District,Yorkshire,,19199,all places,0
 "Yorkshire, West Riding","Wakefield, City of",County Borough,Yorkshire,,60371,all places,0

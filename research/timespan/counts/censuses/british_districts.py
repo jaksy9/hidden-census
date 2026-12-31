@@ -11,10 +11,10 @@ our map: Dudley stands under Staffordshire.
 1951: a district goes to the old county of its places. If they lie in several counties, its wards or parishes are looked up
 one by one. What has no place of its name goes to the county of the town itself (how = "not found"), or BY_HAND says where.
 2001 and 2020: the councils of England are divided by the people of small areas (LSOA). A small area belongs to the old
-county of the place that is nearest to its centre, within the same council. For 2001 we use the shares of 2011.
+county in whose borders its centre lies (Historic County Borders Project). For 2001 we use the shares of 2011.
 
-FOLDER holds these files of the private data set, all free under the Open Government Licence v3.0 (NAMES below).
-Needs openpyxl, numpy and scipy.
+FOLDER holds these files of the private data set (NAMES below): the borders are free for everybody, https://county-borders.co.uk,
+all others under the Open Government Licence v3.0. Needs openpyxl, numpy, scipy, shapely and pyshp.
 """
 import csv
 import difflib
@@ -28,13 +28,20 @@ from pathlib import Path
 
 import numpy as np
 import openpyxl
+import shapefile
+import shapely
 from scipy.spatial import cKDTree
+from shapely.geometry import shape
 
 HERE = Path(__file__).parent
 NAMES = {"people": "Nomis 1951 - Census of England and Wales, county report table 3.zip", "areas": "Nomis 1951 - Census metadata.xlsx",
          "places": "Office for National Statistics 2024 - Index of Place Names in Great Britain.zip",
          "councils": "Nomis 2026 - Population estimates by council, mid-2001 and mid-2020.csv",
-         "small": "Nomis 2026 - Population estimates by small area (LSOA 2021), mid-2011 and mid-2020, with centres.zip"}
+         "small": "Nomis 2026 - Population estimates by small area (LSOA 2021), mid-2011 and mid-2020, with centres.zip",
+         "borders": "Historic County Borders Project 2026 - counties, definition A.zip"}
+ENGLISH = set("""Bedfordshire Berkshire Buckinghamshire Cambridgeshire Cheshire Cornwall Cumberland Derbyshire Devon Dorset Durham Essex Gloucestershire
+    Hampshire Herefordshire Hertfordshire Huntingdonshire Kent Lancashire Leicestershire Lincolnshire Middlesex Norfolk Northamptonshire Northumberland
+    Nottinghamshire Oxfordshire Rutland Shropshire Somerset Staffordshire Suffolk Surrey Sussex Warwickshire Westmorland Wiltshire Worcestershire Yorkshire""".split())
 DISTRICTS = {"County Borough", "Municipal Borough", "Urban District", "Rural District", "Metropolitan Borough", "County Corporate"}
 # the names of the counties of 1951 in the census -> in the IPN
 COUNTY = {"Brecknockshire": "Breconshire", "Rutlandshire": "Rutland", "Southampton": "Hampshire", "Isle of Wight": "Wight, Isle of",
@@ -52,6 +59,11 @@ BY_HAND = {
     ("Bristol", "Somerset"): "Somerset",                    # south of the Avon
     ("Stockport", "Heaton Lane"): "Lancashire",             # north of the Mersey
     ("Deptford", "Hatcham"): "Surrey",                      # the old manor of Hatcham, today New Cross
+    ("Deptford", "St. Catherine's"): "Surrey",              # the church of St Catherine stands in Hatcham
+    ("Hungerford", "Hungerford"): "Berkshire",              # the IPN has only two cut-off pieces in Wiltshire, but not the town
+    ("Warrington", "Howley"): "Lancashire",                 # north of the Mersey; the point in the IPN lies just across the river
+    ("Newmarket", "All Saints"): "Cambridgeshire",          # the parish of All Saints; St Mary's is in Suffolk
+    ("Todmorden", "Langfield"): "Yorkshire",                # the old township of Langfield
     ("Great Yarmouth", "St. Andrew's"): "Suffolk",          # Gorleston, whose church is St Andrew's
     **{("Mossley", c): c for c in ("Cheshire", "Lancashire", "Yorkshire")},         # the wards have the names of the counties
 }
@@ -160,41 +172,41 @@ def census_1951(folder, places):
     return [["county_1951", "district", "kind", "old_county", "council_today", "people", "how", "doubt"]] + out
 
 
-def globe(lat, lon):
-    lat, lon = np.radians(np.array(lat, float)), np.radians(np.array(lon, float))
-    return np.stack([np.cos(lat) * np.cos(lon), np.cos(lat) * np.sin(lon), np.sin(lat)], 1)
+def county_of(folder, points):
+    """The old county of England for each point (lon, lat): in whose borders it lies, else the closest one."""
+    shapes = shapefile.Reader(str(folder / NAMES["borders"]))
+    names, borders = zip(*((r.record["NAME"], shapely.make_valid(shape(r.shape.__geo_interface__))) for r in shapes.shapeRecords() if r.record["NAME"] in ENGLISH))
+    if len(names) != 39:
+        raise SystemExit("not all 39 old counties of England are in the borders")
+    out = np.full(len(points), -1)
+    for i, border in enumerate(borders):
+        shapely.prepare(border)
+        out[shapely.contains_xy(border, points[:, 0], points[:, 1])] = i
+    for k in np.flatnonzero(out < 0):
+        out[k] = int(np.argmin(shapely.distance(np.array(borders), shapely.Point(points[k]))))
+    return [names[i] for i in out]
 
 
 def councils(folder, places):
     """Year, council, region and people. In Scotland and Wales the councils are our regions, in England they are divided."""
-    here = [r for r in places if r["descnm"] == "LOC" and r["ctry23nm"] == "England" and r["ctyhistnm"] != "Flintshire" and r["lat"]]
     rows = [r for r in csv.DictReader(open(folder / NAMES["councils"], encoding="utf-8-sig")) if r["GEOGRAPHY_CODE"][0] != "N"]     # not Northern Ireland
-    full = {r["GEOGRAPHY_NAME"][:28].strip(): r["GEOGRAPHY_NAME"] for r in rows}       # the IPN cuts "Bournemouth, Christchurch and Poole"
-    of_council = defaultdict(list)
-    for i, r in enumerate(here):
-        of_council[full.get(r["lad23nm"], r["lad23nm"])].append(i)
-    where = globe([r["lat"] for r in here], [r["long"] for r in here])
-    _, near = cKDTree(where).query(where, k=2)
-    same = np.mean([here[a]["ctyhistnm"] == here[b if b != i else a]["ctyhistnm"] for i, (a, b) in enumerate(near) for a in [i]])
-    print(f"{100 * same:.1f} % of {len(here)} places in England lie in the same old county as the place next to them")
-
+    today = {r["GEOGRAPHY_NAME"] for r in rows}
+    full = {name[:28].strip(): name for name in today}       # the IPN cuts "Bournemouth, Christchurch and Poole"
     with zipfile.ZipFile(folder / NAMES["small"]) as z:
-        centre = {r["code"]: (r["lat"], r["lon"]) for r in csv.DictReader(io.TextIOWrapper(z.open("centres.csv"), encoding="utf-8"))}
+        centre = {r["code"]: (float(r["lon"]), float(r["lat"])) for r in csv.DictReader(io.TextIOWrapper(z.open("centres.csv"), encoding="utf-8"))}
         small = [r for r in csv.DictReader(io.TextIOWrapper(z.open("people.csv"), encoding="utf-8")) if r["code"][0] == "E"]
     codes = sorted({r["code"] for r in small})
     label = {r["code"]: r["name"].rsplit(" ", 1)[0] for r in small}       # "Hartlepool 001A": the council of 2021
-    points = dict(zip(codes, globe([centre[c][0] for c in codes], [centre[c][1] for c in codes])))
-    _, first = cKDTree(where).query(np.array([points[c] for c in codes]))
+    points = np.array([centre[c] for c in codes])
+    county = dict(zip(codes, county_of(folder, points)))
+    # councils that were joined in 2023 or have a longer name: the council of today of the places around
+    here = [r for r in places if r["descnm"] == "LOC" and r["ctry23nm"] == "England" and r["lat"]]
+    flat = np.array([.6, 1])        # a degree of longitude is about .6 of a degree of latitude there
+    _, first = cKDTree(np.array([(float(r["long"]), float(r["lat"])) for r in here]) * flat).query(points * flat)
     votes = defaultdict(Counter)
     for c, i in zip(codes, first):
         votes[label[c]][full.get(here[i]["lad23nm"], here[i]["lad23nm"])] += 1
-    now = {old: old if old in of_council else v.most_common(1)[0][0] for old, v in votes.items()}     # councils that were joined in 2023
-    county = {}
-    for council, group in of_council.items():
-        mine = [c for c in codes if now[label[c]] == council]
-        if mine:
-            _, i = cKDTree(where[group]).query(np.array([points[c] for c in mine]))
-            county.update({c: here[group[k]]["ctyhistnm"] for c, k in zip(mine, i)})
+    now = {old: old if old in today else v.most_common(1)[0][0] for old, v in votes.items()}
     part = {"2011": defaultdict(Counter), "2020": defaultdict(Counter)}
     for r in small:
         part[r["year"]][now[label[r["code"]]]][county[r["code"]]] += int(r["people"])
