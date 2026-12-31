@@ -83,7 +83,7 @@ A number in brackets says how many regions are covered, if not all. `?` means th
 | Hungary | 19 | 1805 | 1857 | HANZE |
 | Iceland | 9 | none |  | HANZE |
 | Ireland | 31 | 1871 | 1851, 1861 | every census by county, 1841 to 2022 (30) |
-| Italy | 110 | 1800 (108) | 1857 (24), 1861 (92), 1863 (4) | HANZE |
+| Italy | 110 | 1800 (108) | 1857 (24), 1861 (92), 1853 (4) | HANZE |
 | Japan | 70 | 1846 (69) |  | 1872 to 1898, 1903 to 1918, 1920 to 2025 |
 | Korea | 9 | 1807 | 1837, 1852 and 1864? | 1904, 1907 and 1910?, 1935 and 1938, 1944 (5) |
 | Kosovo | 30 | 1525 |  | HANZE from 1948, 1948 to 1971? |

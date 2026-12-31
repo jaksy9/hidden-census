@@ -56,8 +56,8 @@ def test_every_unit_has_a_source_and_a_place():
         assert p["region_id"] in regions and 0 < float(p["part"]) <= 1, p
         places[p["count"], p["unit"]].append(p)
     counts = read(HERE / "counts.csv")
-    part_2 = {r["source_id"] for f in ("hanze", "censuses") for r in read(HERE / f / "counts.csv")}
-    assert {c["source_id"] for c in counts} | part_2 | {"un_wpp2024", "geoboundaries2026", "hyde321", "ipn2024", "lau2010", "hcbp2026"} == sources
+    part_2 = {r["source_id"] for f in ("hanze", "censuses", "before_1870") for r in read(HERE / f / "counts.csv")}
+    assert {c["source_id"] for c in counts} | part_2 | {"un_wpp2024", "geoboundaries2026", "hyde321", "ipn2024", "lau2010", "hcbp2026", "hyde35", "geonames2026", "sablin2015"} == sources
     assert {(c["count"], c["unit"]) for c in counts} == set(places)
     assert all(int(c["number"]) > 0 for c in counts)
 
@@ -285,3 +285,74 @@ def test_portugal_is_divided_well_enough():
     for r in table("hanze/portugal.csv"):
         divided[r["region_id"][4:].replace("Setúbal", "Lisboa")] += int(r["divided_1900"])
     assert set(divided) == set(printed) and max(abs(divided[d] / n - 1) for d, n in printed.items()) < .075
+
+
+# part 4: Europe before 1870
+CHECKED_4 = {"printed/austria_1857.csv": "d221ae9ac1f7faa7", "printed/croatia_1857.csv": "af469974c10e9fa5", "printed/france_1851.csv": "339c5715cb5b9993",
+             "printed/gotha_1855.csv": "f9631ce758cd755e", "printed/italy_1861.csv": "db1ff3e023165f65", "printed/kolb_prussia_1849.csv": "a3b1ea4b809ffa25",
+             "printed/papal_state_1853.csv": "a85a814c634515af", "printed/prussia_1849.csv": "91ce2f31b820bdc5", "printed/slovenia.csv": "666b001a1c369eea",
+             "printed/spain_1857.csv": "6be163089273c6d6", "seats.csv": "7950ceca9a26507b", "divided.csv": "e27fd82f31e3c4e4",
+             "covered.csv": "3749fca38ffc09f5"}
+
+
+def test_part_4_is_the_checked_one_and_up_to_date():
+    assert {n: hashlib.sha256((HERE / "before_1870" / n).read_bytes()).hexdigest()[:16] for n in CHECKED_4} == CHECKED_4
+    run = subprocess.run([sys.executable, str(HERE / "before_1870" / "make.py"), "--check"], capture_output=True, text=True, encoding="utf-8")
+    assert run.returncode == 0, run.stdout + run.stderr
+
+
+def test_part_4_fits_the_map():
+    regions = {r["region_id"] for r in table("../../../open_map/regions.csv")}
+    counts, held, places = table("before_1870/counts.csv"), defaultdict(float), defaultdict(set)
+    for r in table("before_1870/places.csv"):
+        assert r["region_id"] in regions and 0 < float(r["part"]) <= 1, r
+        held[r["region_id"]] += float(r["part"])
+        places[r["count"], r["unit"]].add(r["region_id"])
+    assert {(r["count"], r["unit"]) for r in counts} == set(places) and len(counts) == len(places) == 413 and len(held) == 450
+    assert max(held.values()) < 1.02, max(held, key=held.get)
+    assert all(r["kind"] == ("estimate" if "estimate" in r["counted"] else "count") and 1845 <= int(r["year"]) <= 1861 for r in counts)
+    # these regions lay in two or three states, and together they hold all of it
+    for region in ("Silesian", "Greater Poland", "Kuyavian-Pomeranian", "Lesser Poland", "Subcarpathian"):
+        assert abs(held["POL:" + region] - 1) < .01, region
+    # every region of these countries has a number
+    for land in ("AUT", "BEL", "CHE", "CZE", "DEU", "DNK", "FRA", "HRV", "HUN", "ITA", "LUX", "NOR", "POL", "SVK", "SVN"):
+        assert {r for r in regions if r.startswith(land + ":")} <= set(held), land
+
+
+def test_part_4_loses_nobody():
+    """The districts go into the regions completely: the regions of a land have the people that its districts had."""
+    people = {(r["land"], r["kreis"], r["district"]): int(r["people"]) for r in table("before_1870/printed/austria_1857.csv") if r["district"] != "Total"}
+    parts, inside = defaultdict(lambda: [0, 0, 0]), defaultdict(float)
+    for r in table("before_1870/divided.csv"):
+        for i, way in enumerate(("by_town", "by_cells", "part")):
+            parts[r["land"], r["kreis"], r["unit"]][i] += float(r[way])
+        if r["land"] != "Prussia":
+            inside[r["region_id"]] += people[r["land"], r["kreis"], r["unit"]] * float(r["part"])
+    assert all(abs(x - 1) < .005 for unit in parts.values() for x in unit)
+    ours = {r["unit"]: int(r["number"]) for r in table("before_1870/counts.csv") if r["count"] == "Austria 1857"}
+    assert all(abs(ours[region] - inside[region]) < 1 for region in ours)
+    left = {region[:3] for region in inside if region not in ours and inside[region] > 0}
+    assert left == {"HRV", "SVN", "MNE", "ITA"}          # tables of their own; Pavia is with Piacenza in 1861
+
+
+def test_part_4_the_two_ways_of_dividing_beside_the_offices():
+    office = {r["county"]: int(r["1857"]) for r in table("before_1870/printed/croatia_1857.csv")}
+    people = {(r["land"], r["kreis"], r["district"]): int(r["people"]) for r in table("before_1870/printed/austria_1857.csv")}
+    found = defaultdict(float)
+    for r in table("before_1870/divided.csv"):
+        if r["land"] != "Prussia":
+            found[r["region_id"]] += people[r["land"], r["kreis"], r["unit"]] * (float(r["by_town"]) + float(r["by_cells"])) / 2
+    for region, county, miss in (("HRV:Krapinsko-Zagorska", "Krapinsko-zagorska", .11), ("HRV:Splitsko-Dalmatinska", "Splitsko-dalmatinska", .03),
+                                 ("HRV:Šibensko-Kninska", "Šibensko-kninska", .20), ("HRV:Dubrovacko-Neretvanska", "Dubrovačko-neretvanska", .03)):
+        assert abs(found[region] / office[county] - 1) < miss, region
+
+
+def test_part_4_draws_the_old_borders_of_poland_right():
+    """Kalisz and Konin were Russian, a fifth to a quarter of Greater Poland. Subcarpathian was Austrian but for three communes. Ternopil fits part 1."""
+    part = {(r["count"], r["unit"], r["region_id"]): float(r["part"]) for r in table("before_1870/places.csv")}
+    assert .7 < part["Prussia 1849", "POL:Greater Poland", "POL:Greater Poland"] < .85
+    assert part["Austria 1857", "POL:Subcarpathian", "POL:Subcarpathian"] == 1            # less than 5 % elsewhere counts as nothing
+    russian = {(r["state"], r["region_id"]): float(r["of_region"]) for r in table("before_1870/covered.csv")}
+    assert .01 < russian["Lublin", "POL:Subcarpathian"] < .04 and .1 < russian["Plock and Augustów", "POL:Kuyavian-Pomeranian"] < .16
+    assert abs(part["Austria 1857", "UKR:Ternopil'", "UKR:Ternopil'"] + next(float(r["part"]) for r in table("places.csv") if (r["count"], r["region_id"]) == (
+        "districts 1897", "UKR:Ternopil'")) - 1) < .01

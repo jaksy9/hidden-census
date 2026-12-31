@@ -2,7 +2,7 @@
 
 Step 2 of the [plan](../../../docs/plan-timespan.md): old counts by region for the years nearest to 1850, 1900 and 1950. This part holds Russia, Ukraine, Belarus, Moldova, the north-west of Turkey and the Faroe Islands, 104 regions. HANZE 2 has none of them ([why that matters](../README.md)). The Baltic states and one region of Poland come with it, because the same Russian tables have them.
 
-[Part 2](hanze/README.md) holds most of the rest of Europe: HANZE 2, with Ireland, Greece and Sweden from their own censuses. [Part 3](censuses/README.md) holds Great Britain and Portugal.
+[Part 2](hanze/README.md) holds most of the rest of Europe: HANZE 2, with Ireland, Greece and Sweden from their own censuses. [Part 3](censuses/README.md) holds Great Britain and Portugal. [Part 4](before_1870/README.md) holds Europe before 1870.
 
 **Nothing here changes the map.** `open_map/` still ends in 1800. These files wait for step 3.
 
@@ -84,7 +84,7 @@ Bashkortostan, Orenburg and Chelyabinsk together had 825,000 people in our map o
 
 ## What is missing
 
-- **Near 1850:** the Turkish regions, three regions of Ukraine that were Austrian (Lviv, Ivano-Frankivsk, Transcarpathia). Of Ternopil only 17 % and of Chernivtsi 38 % were Russian and have a number, Stavropol (its districts of 1858 cannot be placed safely), Cahul in Moldova (not Russian in 1858).
+- **Near 1850:** the Turkish regions, Stavropol (its districts of 1858 cannot be placed safely), Cahul in Moldova (not Russian in 1858). The regions of Ukraine that were Austrian (Lviv, Ivano-Frankivsk, Transcarpathia, and most of Ternopil and Chernivtsi) are in [part 4](before_1870/README.md).
 - **Near 1900:** the Turkish regions and the Austrian ones again, and Kaliningrad. German Wikipedia has its districts in 1900, but after a private site whose terms we could not open.
 - **Near 1950:** Moldova by region. Chelyabinsk, Sverdlovsk, Krasnodar, Stavropol, Kalmykia, Komi and the corner of Khanty-Mansiysk: our map cuts these oblasts, and their part has to come from a grid of people (GHS-POP). It also cuts a little of Orenburg and Nenets, where hardly anybody lives; they have the whole number. Istanbul and Çanakkale in 1950: only the whole province is printed, and it reaches into Asia.
 - **Three tiny pieces of Turkey** (Balıkesir, Bursa, Yalova) have no number at all.
@@ -95,7 +95,7 @@ Bashkortostan, Orenburg and Chelyabinsk together had 825,000 people in our map o
 - 1858 is not a census: the book lists the "people present" (наличное населеніе) by district, and the first census came in 1897. 638,843 people of the governorate of Stavropol and of the Ural Cossacks were left out, because their land cannot be placed. The 133,795 nomads of the Inner Horde, on the lower Volga, stand only in a footnote and are left out too; in 1897 they are in.
 - 1926 and 1939 are printed inside the borders of those years. So parts of Minsk, Vitebsk and Odessa (1926) and of Leningrad, Karelia and Pskov (both years) are missing (`part` below 1). For Pskov that is about 6 %, by the people of [Petseri](https://en.wikipedia.org/wiki/Petseri_County) and [Abrene](https://en.wikipedia.org/wiki/Abrene_District). For the lands joined in 1939 and 1940 the number of 1939 is an estimate of the office.
 - The book does not say inside which borders its oblasts are. All years have one list, so probably those of about 1974.
-- Kaliningrad in 1846 is the sum of eleven whole districts, and of seven that are cut today, by their land. For 1933 we have only the city and an even part of the land around it. Both are rough. The areas are those of 1939 on the pages of the German Wikipedia for [Gumbinnen](https://de.wikipedia.org/wiki/Regierungsbezirk_Gumbinnen) and [Königsberg](https://de.wikipedia.org/wiki/Regierungsbezirk_Königsberg), read on 31 December 2026, and of 1910 for Tilsit and Ragnit.
+- [Part 4](before_1870/README.md) has a newer number for Kaliningrad, 682,000 in 1849, from a printed book. Kaliningrad in 1846 is the sum of eleven whole districts, and of seven that are cut today, by their land. For 1933 we have only the city and an even part of the land around it. Both are rough. The areas are those of 1939 on the pages of the German Wikipedia for [Gumbinnen](https://de.wikipedia.org/wiki/Regierungsbezirk_Gumbinnen) and [Königsberg](https://de.wikipedia.org/wiki/Regierungsbezirk_Königsberg), read on 31 December 2026, and of 1910 for Tilsit and Ragnit.
 - In Bessarabia we found 595 of 639 villages. Of the rural districts of Hotin (9 of 19) and Cotiugenii-Mari (12 of 16) too few are found for a good division.
 - The numbers of the Faroe Islands stand in Wikipedia with "ca." and without a source. The statistics office there refuses programs.
 

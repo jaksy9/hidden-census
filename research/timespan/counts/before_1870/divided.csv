@@ -1,0 +1,2292 @@
+land,kreis,unit,region_id,by_town,by_cells,part
+Bohemia,"Prag, Stadt","Prag, Stadt",CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Budweis,Neu-Bistritz,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Budweis,Budweis,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Budweis,Frauenberg,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Budweis,Gratzen,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Budweis,Hohenfurt,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Budweis,Kalsching,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Budweis,Kaplitz,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Budweis,Krumau,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Budweis,Lischau,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Budweis,Lomnitz,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Budweis,Moldautein,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Budweis,Neuhaus,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Budweis,Ober-Plan,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Budweis,Schweinitz,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Budweis,Wittingau,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Bunzlau,Böhmisch-Aicha,CZE:Liberecký,1.0,1.0,1.0
+Bohemia,Bunzlau,Benatek,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Bunzlau,Dauba,CZE:Liberecký,1.0,0.756,0.878
+Bohemia,Bunzlau,Dauba,CZE:Středočeský,0.0,0.244,0.122
+Bohemia,Bunzlau,Eisenbrod,CZE:Liberecký,1.0,1.0,1.0
+Bohemia,Bunzlau,Friedland,CZE:Liberecký,1.0,1.0,1.0
+Bohemia,Bunzlau,Gabel,CZE:Liberecký,1.0,1.0,1.0
+Bohemia,Bunzlau,Gablonz,CZE:Liberecký,1.0,1.0,1.0
+Bohemia,Bunzlau,Jung-Bunzlau,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Bunzlau,Kratzau,CZE:Liberecký,1.0,1.0,1.0
+Bohemia,Bunzlau,Münchengrätz,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Bunzlau,Niemes,CZE:Liberecký,1.0,1.0,1.0
+Bohemia,Bunzlau,Nimburg,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Bunzlau,"Reichenberg, Stadt",CZE:Liberecký,1.0,1.0,1.0
+Bohemia,Bunzlau,"Reichenberg, Umgebung",CZE:Liberecký,1.0,1.0,1.0
+Bohemia,Bunzlau,Sobotka,CZE:Královéhradecký,1.0,0.576,0.788
+Bohemia,Bunzlau,Sobotka,CZE:Středočeský,0.0,0.424,0.212
+Bohemia,Bunzlau,Tannwald,CZE:Liberecký,1.0,1.0,1.0
+Bohemia,Bunzlau,Turnau,CZE:Liberecký,1.0,1.0,1.0
+Bohemia,Bunzlau,Weisswasser,CZE:Liberecký,0.0,0.584,0.292
+Bohemia,Bunzlau,Weisswasser,CZE:Středočeský,1.0,0.416,0.708
+Bohemia,Časlau,Časlau,CZE:Pardubický,0.0,0.213,0.107
+Bohemia,Časlau,Časlau,CZE:Středočeský,1.0,0.787,0.893
+Bohemia,Časlau,Chotěboř,CZE:Vysočina,1.0,1.0,1.0
+Bohemia,Časlau,Deutschbrod,CZE:Vysočina,1.0,1.0,1.0
+Bohemia,Časlau,Habern,CZE:Středočeský,0.0,0.205,0.103
+Bohemia,Časlau,Habern,CZE:Vysočina,1.0,0.795,0.897
+Bohemia,Časlau,Humpolec,CZE:Vysočina,1.0,1.0,1.0
+Bohemia,Časlau,Kauřim,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Časlau,Kohljanowitz,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Časlau,Neu-Kolin,CZE:Pardubický,0.0,0.065,0.032
+Bohemia,Časlau,Neu-Kolin,CZE:Středočeský,1.0,0.935,0.968
+Bohemia,Časlau,Unter-Kralowic,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Časlau,Kuttenberg,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Časlau,Ledeč,CZE:Středočeský,0.0,0.308,0.154
+Bohemia,Časlau,Ledeč,CZE:Vysočina,1.0,0.692,0.846
+Bohemia,Časlau,Poděbrad,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Časlau,Polna,CZE:Vysočina,1.0,1.0,1.0
+Bohemia,Časlau,Přibislau,CZE:Vysočina,1.0,1.0,1.0
+Bohemia,Chrudim,Chrudim,CZE:Pardubický,1.0,1.0,1.0
+Bohemia,Chrudim,Hlinsko,CZE:Pardubický,1.0,0.826,0.913
+Bohemia,Chrudim,Hlinsko,CZE:Vysočina,0.0,0.174,0.087
+Bohemia,Chrudim,Hohenmaut,CZE:Pardubický,1.0,1.0,1.0
+Bohemia,Chrudim,Holič,CZE:Královéhradecký,0.0,0.272,0.136
+Bohemia,Chrudim,Holič,CZE:Pardubický,1.0,0.728,0.864
+Bohemia,Chrudim,Landskron,CZE:Pardubický,1.0,1.0,1.0
+Bohemia,Chrudim,Leitomischl,CZE:Pardubický,1.0,1.0,1.0
+Bohemia,Chrudim,Nassaberg,CZE:Pardubický,1.0,1.0,1.0
+Bohemia,Chrudim,Pardubic,CZE:Královéhradecký,0.0,0.1,0.05
+Bohemia,Chrudim,Pardubic,CZE:Pardubický,1.0,0.9,0.95
+Bohemia,Chrudim,Polička,CZE:Pardubický,1.0,0.806,0.903
+Bohemia,Chrudim,Polička,CZE:Vysočina,0.0,0.194,0.097
+Bohemia,Chrudim,Přelauč,CZE:Královéhradecký,0.0,0.135,0.068
+Bohemia,Chrudim,Přelauč,CZE:Pardubický,1.0,0.865,0.932
+Bohemia,Chrudim,Skuč,CZE:Pardubický,1.0,1.0,1.0
+Bohemia,Chrudim,Wildenschwert,CZE:Královéhradecký,0.0,0.186,0.093
+Bohemia,Chrudim,Wildenschwert,CZE:Pardubický,1.0,0.814,0.907
+Bohemia,Eger,Asch,CZE:Karlovarský,1.0,1.0,1.0
+Bohemia,Eger,Buchau,CZE:Karlovarský,1.0,1.0,1.0
+Bohemia,Eger,Eger,CZE:Karlovarský,1.0,1.0,1.0
+Bohemia,Eger,Elbogen,CZE:Karlovarský,1.0,1.0,1.0
+Bohemia,Eger,Falkenau,CZE:Karlovarský,1.0,1.0,1.0
+Bohemia,Eger,Graslitz,CZE:Karlovarský,1.0,1.0,1.0
+Bohemia,Eger,Joachimsthal,CZE:Karlovarský,1.0,1.0,1.0
+Bohemia,Eger,Karlsbad,CZE:Karlovarský,1.0,1.0,1.0
+Bohemia,Eger,Königswart,CZE:Karlovarský,1.0,1.0,1.0
+Bohemia,Eger,Luditz,CZE:Karlovarský,1.0,0.851,0.925
+Bohemia,Eger,Luditz,CZE:Ústecký,0.0,0.149,0.075
+Bohemia,Eger,Neudek,CZE:Karlovarský,1.0,1.0,1.0
+Bohemia,Eger,Petschau,CZE:Karlovarský,1.0,1.0,1.0
+Bohemia,Eger,Pfraumberg,CZE:Plzeňský,1.0,1.0,1.0
+Bohemia,Eger,Plan,CZE:Plzeňský,1.0,1.0,1.0
+Bohemia,Eger,Platten,CZE:Karlovarský,1.0,1.0,1.0
+Bohemia,Eger,Tachau,CZE:Plzeňský,1.0,1.0,1.0
+Bohemia,Eger,Tepl,CZE:Karlovarský,1.0,1.0,1.0
+Bohemia,Eger,Weseritz,CZE:Plzeňský,1.0,1.0,1.0
+Bohemia,Eger,Wildstein,CZE:Karlovarský,1.0,1.0,1.0
+Bohemia,Jičín,Arnau,CZE:Královéhradecký,1.0,1.0,1.0
+Bohemia,Jičín,Neu-Bidžow,CZE:Královéhradecký,1.0,1.0,1.0
+Bohemia,Jičín,Chlumec,CZE:Královéhradecký,1.0,0.466,0.733
+Bohemia,Jičín,Chlumec,CZE:Pardubický,0.0,0.245,0.123
+Bohemia,Jičín,Chlumec,CZE:Středočeský,0.0,0.289,0.144
+Bohemia,Jičín,Hohenelbe,CZE:Královéhradecký,1.0,1.0,1.0
+Bohemia,Jičín,Hořic,CZE:Královéhradecký,1.0,1.0,1.0
+Bohemia,Jičín,Jičin,CZE:Královéhradecký,1.0,1.0,1.0
+Bohemia,Jičín,Königstadtl,CZE:Královéhradecký,0.0,0.397,0.198
+Bohemia,Jičín,Königstadtl,CZE:Středočeský,1.0,0.603,0.802
+Bohemia,Jičín,Liban,CZE:Královéhradecký,1.0,0.803,0.901
+Bohemia,Jičín,Liban,CZE:Středočeský,0.0,0.197,0.099
+Bohemia,Jičín,Lomnic,CZE:Liberecký,1.0,1.0,1.0
+Bohemia,Jičín,Marschendorf,CZE:Královéhradecký,1.0,1.0,1.0
+Bohemia,Jičín,Neu-Paka,CZE:Královéhradecký,1.0,0.64,0.82
+Bohemia,Jičín,Neu-Paka,CZE:Liberecký,0.0,0.36,0.18
+Bohemia,Jičín,Rochlitz,CZE:Liberecký,1.0,1.0,1.0
+Bohemia,Jičín,Schatzlar,CZE:Královéhradecký,1.0,1.0,1.0
+Bohemia,Jičín,Semil,CZE:Liberecký,1.0,1.0,1.0
+Bohemia,Jičín,Starkenbach,CZE:Liberecký,1.0,1.0,1.0
+Bohemia,Jičín,Trautenau,CZE:Královéhradecký,1.0,1.0,1.0
+Bohemia,Königgrätz,Adler-Kostelec,CZE:Královéhradecký,1.0,1.0,1.0
+Bohemia,Königgrätz,Braunau,CZE:Královéhradecký,1.0,1.0,1.0
+Bohemia,Königgrätz,Dobruška,CZE:Královéhradecký,1.0,1.0,1.0
+Bohemia,Königgrätz,Grulich,CZE:Olomoucký,0.0,0.147,0.074
+Bohemia,Königgrätz,Grulich,CZE:Pardubický,1.0,0.853,0.926
+Bohemia,Königgrätz,Jaroměř,CZE:Královéhradecký,1.0,1.0,1.0
+Bohemia,Königgrätz,Königgrätz,CZE:Královéhradecký,1.0,0.94,0.97
+Bohemia,Königgrätz,Königgrätz,CZE:Pardubický,0.0,0.06,0.03
+Bohemia,Königgrätz,Königinhof,CZE:Královéhradecký,1.0,1.0,1.0
+Bohemia,Königgrätz,Nachod,CZE:Královéhradecký,1.0,1.0,1.0
+Bohemia,Königgrätz,Nechanic,CZE:Královéhradecký,1.0,1.0,1.0
+Bohemia,Königgrätz,Neustadt an der Mettau,CZE:Královéhradecký,1.0,1.0,1.0
+Bohemia,Königgrätz,Polic,CZE:Královéhradecký,1.0,1.0,1.0
+Bohemia,Königgrätz,Reichenau,CZE:Královéhradecký,1.0,1.0,1.0
+Bohemia,Königgrätz,Senftenberg,CZE:Královéhradecký,0.0,0.483,0.242
+Bohemia,Königgrätz,Senftenberg,CZE:Pardubický,1.0,0.517,0.758
+Bohemia,Leitmeritz,Auscha,CZE:Liberecký,0.0,0.346,0.173
+Bohemia,Leitmeritz,Auscha,CZE:Ústecký,1.0,0.654,0.827
+Bohemia,Leitmeritz,Aussig,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Leitmeritz,Bensen,CZE:Liberecký,0.0,0.318,0.159
+Bohemia,Leitmeritz,Bensen,CZE:Ústecký,1.0,0.682,0.841
+Bohemia,Leitmeritz,Haida,CZE:Liberecký,1.0,1.0,1.0
+Bohemia,Leitmeritz,Hainspach,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Leitmeritz,Böhmisch-Kamnitz,CZE:Liberecký,0.0,0.431,0.216
+Bohemia,Leitmeritz,Böhmisch-Kamnitz,CZE:Ústecký,1.0,0.569,0.784
+Bohemia,Leitmeritz,Karbitz,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Leitmeritz,Böhmisch-Leipa,CZE:Liberecký,1.0,1.0,1.0
+Bohemia,Leitmeritz,Leitmeritz,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Leitmeritz,Libochowitz,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Leitmeritz,Lobositz,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Leitmeritz,Raudnitz,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Leitmeritz,Rumburg,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Leitmeritz,Schlukenau,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Leitmeritz,Teplitz,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Leitmeritz,Tetschen,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Leitmeritz,Warnsdorf,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Leitmeritz,Wegstadtl,CZE:Středočeský,0.0,0.342,0.171
+Bohemia,Leitmeritz,Wegstadtl,CZE:Ústecký,1.0,0.658,0.829
+Bohemia,Leitmeritz,Zwickau,CZE:Liberecký,1.0,1.0,1.0
+Bohemia,Pilsen,Bischofteinitz,CZE:Plzeňský,1.0,1.0,1.0
+Bohemia,Pilsen,Blowic,CZE:Plzeňský,1.0,0.925,0.963
+Bohemia,Pilsen,Blowic,CZE:Středočeský,0.0,0.075,0.037
+Bohemia,Pilsen,Hostau,CZE:Plzeňský,1.0,1.0,1.0
+Bohemia,Pilsen,Klattau,CZE:Plzeňský,1.0,1.0,1.0
+Bohemia,Pilsen,Kralowic,CZE:Plzeňský,1.0,0.887,0.944
+Bohemia,Pilsen,Kralowic,CZE:Středočeský,0.0,0.113,0.056
+Bohemia,Pilsen,Manetin,CZE:Karlovarský,0.0,0.262,0.131
+Bohemia,Pilsen,Manetin,CZE:Plzeňský,1.0,0.738,0.869
+Bohemia,Pilsen,Mies,CZE:Plzeňský,1.0,1.0,1.0
+Bohemia,Pilsen,Nepomuk,CZE:Plzeňský,1.0,1.0,1.0
+Bohemia,Pilsen,Neuern,CZE:Plzeňský,1.0,1.0,1.0
+Bohemia,Pilsen,Neugedein,CZE:Plzeňský,1.0,1.0,1.0
+Bohemia,Pilsen,Pilsen,CZE:Plzeňský,1.0,1.0,1.0
+Bohemia,Pilsen,Planic,CZE:Plzeňský,1.0,1.0,1.0
+Bohemia,Pilsen,Přestic,CZE:Plzeňský,1.0,1.0,1.0
+Bohemia,Pilsen,Rokican,CZE:Plzeňský,1.0,0.896,0.948
+Bohemia,Pilsen,Rokican,CZE:Středočeský,0.0,0.104,0.052
+Bohemia,Pilsen,Ronsperg,CZE:Plzeňský,1.0,1.0,1.0
+Bohemia,Pilsen,Stab,CZE:Plzeňský,1.0,1.0,1.0
+Bohemia,Pilsen,Taus,CZE:Plzeňský,1.0,1.0,1.0
+Bohemia,Pilsen,Weiss-Tuschkau,CZE:Plzeňský,1.0,1.0,1.0
+Bohemia,Pisek,Bergreichenstein,CZE:Jihočeský,0.0,0.175,0.088
+Bohemia,Pisek,Bergreichenstein,CZE:Plzeňský,1.0,0.825,0.912
+Bohemia,Pisek,Blatna,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Pisek,Březnic,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Pisek,Horažďovic,CZE:Jihočeský,0.0,0.19,0.095
+Bohemia,Pisek,Horažďovic,CZE:Plzeňský,1.0,0.81,0.905
+Bohemia,Pisek,Mirovic,CZE:Jihočeský,1.0,0.602,0.801
+Bohemia,Pisek,Mirovic,CZE:Středočeský,0.0,0.398,0.199
+Bohemia,Pisek,Netolic,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Pisek,Pisek,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Pisek,Prachatic,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Pisek,Schüttenhofen,CZE:Plzeňský,1.0,1.0,1.0
+Bohemia,Pisek,Strakonic,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Pisek,Winterberg,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Pisek,Wodnian,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Pisek,Wolin,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Prag,Beraun,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Prag,Böhmisch-Brod,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Prag,Brandeis,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Prag,Dobřiš,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Prag,Eule,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Prag,Hořovic,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Prag,Karolinenthal,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Prag,Königsaal,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Prag,Melnik,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Prag,Přibram,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Prag,Pürglitz,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Prag,Rakonic,CZE:Středočeský,1.0,0.874,0.937
+Bohemia,Prag,Rakonic,CZE:Ústecký,0.0,0.126,0.063
+Bohemia,Prag,Říčan,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Prag,Schlan,CZE:Středočeský,1.0,0.861,0.93
+Bohemia,Prag,Schlan,CZE:Ústecký,0.0,0.139,0.07
+Bohemia,Prag,Schwarzkostelec,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Prag,Smichow,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Prag,Neu-Strašic,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Prag,Unhošt,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Prag,Welwarn,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Prag,Zbirow,CZE:Plzeňský,1.0,1.0,1.0
+Bohemia,Saaz,Bilin,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Saaz,Brüx,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Saaz,Duppau,CZE:Karlovarský,1.0,1.0,1.0
+Bohemia,Saaz,Dux,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Saaz,Görkau,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Saaz,Jechnitz,CZE:Plzeňský,0.0,0.237,0.119
+Bohemia,Saaz,Jechnitz,CZE:Středočeský,1.0,0.348,0.674
+Bohemia,Saaz,Jechnitz,CZE:Ústecký,0.0,0.415,0.208
+Bohemia,Saaz,Kaden,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Saaz,Katharinaberg,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Saaz,Komotau,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Saaz,Laun,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Saaz,Podersam,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Saaz,Postelberg,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Saaz,Pressnitz,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Saaz,Saaz,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Saaz,Sebastiansberg,CZE:Ústecký,1.0,1.0,1.0
+Bohemia,Tabor,Bechin,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Tabor,Beneschau,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Tabor,Jungwoschitz,CZE:Jihočeský,1.0,0.777,0.889
+Bohemia,Tabor,Jungwoschitz,CZE:Středočeský,0.0,0.223,0.111
+Bohemia,Tabor,Kamenic,CZE:Vysočina,1.0,1.0,1.0
+Bohemia,Tabor,Mühlhausen,CZE:Jihočeský,1.0,0.751,0.876
+Bohemia,Tabor,Mühlhausen,CZE:Středočeský,0.0,0.249,0.124
+Bohemia,Tabor,Neweklau,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Tabor,Patzau,CZE:Jihočeský,0.0,0.208,0.104
+Bohemia,Tabor,Patzau,CZE:Vysočina,1.0,0.792,0.896
+Bohemia,Tabor,Pilgram,CZE:Vysočina,1.0,1.0,1.0
+Bohemia,Tabor,Počatek,CZE:Jihočeský,0.0,0.431,0.215
+Bohemia,Tabor,Počatek,CZE:Vysočina,1.0,0.569,0.785
+Bohemia,Tabor,Sedlec,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Tabor,Selčan,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Tabor,Soběslau,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Tabor,Tabor,CZE:Jihočeský,1.0,1.0,1.0
+Bohemia,Tabor,Vlašim,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Tabor,Votic,CZE:Středočeský,1.0,1.0,1.0
+Bohemia,Tabor,Wessely,CZE:Jihočeský,1.0,1.0,1.0
+Bukovina,Bukovina,"Czernowitz, Stadt",UKR:Chernivtsi,1.0,1.0,1.0
+Bukovina,Bukovina,"Czernowitz, Umgebung",UKR:Chernivtsi,1.0,1.0,1.0
+Bukovina,Bukovina,Sadagóra,UKR:Chernivtsi,1.0,1.0,1.0
+Bukovina,Bukovina,Dorna watra,ROU:Suceava,1.0,1.0,1.0
+Bukovina,Bukovina,Gorahumora,ROU:Suceava,1.0,1.0,1.0
+Bukovina,Bukovina,Kimpolung Mold.,ROU:Suceava,1.0,1.0,1.0
+Bukovina,Bukovina,Kotzmann,UKR:Chernivtsi,1.0,1.0,1.0
+Bukovina,Bukovina,Putilla,ROU:Suceava,0.0,0.429,0.214
+Bukovina,Bukovina,Putilla,UKR:Chernivtsi,1.0,0.571,0.786
+Bukovina,Bukovina,Radautz,ROU:Suceava,1.0,0.885,0.943
+Bukovina,Bukovina,Radautz,UKR:Chernivtsi,0.0,0.115,0.057
+Bukovina,Bukovina,Sereth,ROU:Suceava,1.0,0.468,0.734
+Bukovina,Bukovina,Sereth,UKR:Chernivtsi,0.0,0.532,0.266
+Bukovina,Bukovina,Solka,ROU:Suceava,1.0,1.0,1.0
+Bukovina,Bukovina,Storożynec,UKR:Chernivtsi,1.0,1.0,1.0
+Bukovina,Bukovina,Suczawa,ROU:Suceava,1.0,1.0,1.0
+Bukovina,Bukovina,Waskouz am Czeremosz,UKR:Chernivtsi,1.0,1.0,1.0
+Bukovina,Bukovina,Wischnitz,UKR:Chernivtsi,1.0,1.0,1.0
+Bukovina,Bukovina,Zastawna,UKR:Chernivtsi,1.0,1.0,1.0
+Eastern Galicia,"Lemberg, Stadt","Lemberg, Stadt",UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Lemberg,"Lemberg, Umgebung",UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Brzeżan,Bóbrka,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Brzeżan,Brzeżan,UKR:Ivano-Frankivs'k,0.0,0.061,0.03
+Eastern Galicia,Brzeżan,Brzeżan,UKR:Ternopil',1.0,0.939,0.97
+Eastern Galicia,Brzeżan,Bursztyn,UKR:Ivano-Frankivs'k,1.0,1.0,1.0
+Eastern Galicia,Brzeżan,Chodorow,UKR:Ivano-Frankivs'k,0.0,0.139,0.069
+Eastern Galicia,Brzeżan,Chodorow,UKR:L'viv,1.0,0.861,0.931
+Eastern Galicia,Brzeżan,Kozowa,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Brzeżan,Podhajce,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Brzeżan,Przemyślany,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Brzeżan,Rohatyn,UKR:Ivano-Frankivs'k,1.0,0.791,0.896
+Eastern Galicia,Brzeżan,Rohatyn,UKR:L'viv,0.0,0.209,0.104
+Eastern Galicia,Czortków,Borszczów,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Czortków,Budzanów,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Czortków,Czortków,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Czortków,Hussiatyn,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Czortków,Jasłowiec,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Czortków,Kopeczyńce,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Czortków,Mielnica,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Czortków,Tłuste,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Czortków,Zaleszczyk,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Kołomea,Gwozdziec,UKR:Ivano-Frankivs'k,1.0,1.0,1.0
+Eastern Galicia,Kołomea,Horodenka,UKR:Ivano-Frankivs'k,1.0,1.0,1.0
+Eastern Galicia,Kołomea,Kołomea,UKR:Ivano-Frankivs'k,1.0,1.0,1.0
+Eastern Galicia,Kołomea,Kossow,UKR:Ivano-Frankivs'k,1.0,1.0,1.0
+Eastern Galicia,Kołomea,Kuty,UKR:Ivano-Frankivs'k,1.0,1.0,1.0
+Eastern Galicia,Kołomea,Obertyn,UKR:Ivano-Frankivs'k,1.0,0.901,0.95
+Eastern Galicia,Kołomea,Obertyn,UKR:Ternopil',0.0,0.099,0.05
+Eastern Galicia,Kołomea,Peczeniżyn,UKR:Ivano-Frankivs'k,1.0,1.0,1.0
+Eastern Galicia,Kołomea,Sniatyn,UKR:Ivano-Frankivs'k,1.0,1.0,1.0
+Eastern Galicia,Kołomea,Zabłatow,UKR:Ivano-Frankivs'k,1.0,1.0,1.0
+Eastern Galicia,Lemberg,Grodek,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Lemberg,Janow,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Lemberg,Szczerzec,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Lemberg,Winniki,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Przemyśl,Jaroslau,POL:Subcarpathian,1.0,1.0,1.0
+Eastern Galicia,Przemyśl,Jaworow,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Przemyśl,Krakowiec,POL:Subcarpathian,0.0,0.631,0.315
+Eastern Galicia,Przemyśl,Krakowiec,UKR:L'viv,1.0,0.369,0.685
+Eastern Galicia,Przemyśl,Mościska,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Przemyśl,Niżankowice,POL:Subcarpathian,0.0,0.398,0.199
+Eastern Galicia,Przemyśl,Niżankowice,UKR:L'viv,1.0,0.602,0.801
+Eastern Galicia,Przemyśl,Przemyśl,POL:Subcarpathian,1.0,0.871,0.936
+Eastern Galicia,Przemyśl,Przemyśl,UKR:L'viv,0.0,0.129,0.064
+Eastern Galicia,Przemyśl,Radymno,POL:Subcarpathian,1.0,1.0,1.0
+Eastern Galicia,Przemyśl,Sądowa Wisznia,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Przemyśl,Sieniawa,POL:Subcarpathian,1.0,1.0,1.0
+Eastern Galicia,Sambor,Borynia,POL:Subcarpathian,0.0,0.046,0.023
+Eastern Galicia,Sambor,Borynia,UKR:L'viv,1.0,0.954,0.977
+Eastern Galicia,Sambor,Drohobycz,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Sambor,Komarno,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Sambor,Łąka,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Sambor,Medenice,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Sambor,Podbusz,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Sambor,Rudki,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Sambor,Sambor,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Sambor,Starasol,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Sambor,Staremiasto,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Sambor,Turka,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Sanok,Baligrod,POL:Subcarpathian,1.0,1.0,1.0
+Eastern Galicia,Sanok,Bircza,POL:Subcarpathian,1.0,1.0,1.0
+Eastern Galicia,Sanok,Brzozow,POL:Subcarpathian,1.0,1.0,1.0
+Eastern Galicia,Sanok,Bukowsko,POL:Subcarpathian,1.0,1.0,1.0
+Eastern Galicia,Sanok,Dobromil,POL:Subcarpathian,0.0,0.276,0.138
+Eastern Galicia,Sanok,Dobromil,UKR:L'viv,1.0,0.724,0.862
+Eastern Galicia,Sanok,Dubiecko,POL:Subcarpathian,1.0,1.0,1.0
+Eastern Galicia,Sanok,Lisko,POL:Subcarpathian,1.0,1.0,1.0
+Eastern Galicia,Sanok,Lutowisko,POL:Subcarpathian,1.0,0.474,0.737
+Eastern Galicia,Sanok,Lutowisko,UKR:L'viv,0.0,0.526,0.263
+Eastern Galicia,Sanok,Rymanów,POL:Subcarpathian,1.0,1.0,1.0
+Eastern Galicia,Sanok,Sanok,POL:Subcarpathian,1.0,1.0,1.0
+Eastern Galicia,Sanok,Ustrzyki dolne,POL:Subcarpathian,1.0,0.96,0.98
+Eastern Galicia,Sanok,Ustrzyki dolne,UKR:L'viv,0.0,0.04,0.02
+Eastern Galicia,Stanislau,Bohorodczany,UKR:Ivano-Frankivs'k,1.0,1.0,1.0
+Eastern Galicia,Stanislau,Buczasz,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Stanislau,Delatyn,UKR:Ivano-Frankivs'k,1.0,1.0,1.0
+Eastern Galicia,Stanislau,Halicz,UKR:Ivano-Frankivs'k,1.0,0.912,0.956
+Eastern Galicia,Stanislau,Halicz,UKR:Ternopil',0.0,0.088,0.044
+Eastern Galicia,Stanislau,Monasterzyska,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Stanislau,Nadworna,UKR:Ivano-Frankivs'k,1.0,1.0,1.0
+Eastern Galicia,Stanislau,Sołotwina,UKR:Ivano-Frankivs'k,1.0,1.0,1.0
+Eastern Galicia,Stanislau,Stanislau,UKR:Ivano-Frankivs'k,1.0,1.0,1.0
+Eastern Galicia,Stanislau,Tłumacz,UKR:Ivano-Frankivs'k,1.0,0.923,0.961
+Eastern Galicia,Stanislau,Tłumacz,UKR:Ternopil',0.0,0.077,0.039
+Eastern Galicia,Stanislau,Tysmienice,UKR:Ivano-Frankivs'k,1.0,1.0,1.0
+Eastern Galicia,Stry,Bolechow,UKR:Ivano-Frankivs'k,1.0,0.639,0.819
+Eastern Galicia,Stry,Bolechow,UKR:L'viv,0.0,0.361,0.181
+Eastern Galicia,Stry,Dolina,UKR:Ivano-Frankivs'k,1.0,1.0,1.0
+Eastern Galicia,Stry,Kałusz,UKR:Ivano-Frankivs'k,1.0,1.0,1.0
+Eastern Galicia,Stry,Mikołajow,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Stry,Rożnyatow,UKR:Ivano-Frankivs'k,1.0,1.0,1.0
+Eastern Galicia,Stry,Skole,UKR:Ivano-Frankivs'k,0.0,0.085,0.043
+Eastern Galicia,Stry,Skole,UKR:L'viv,1.0,0.915,0.957
+Eastern Galicia,Stry,Stry,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Stry,Wojniłow,UKR:Ivano-Frankivs'k,1.0,1.0,1.0
+Eastern Galicia,Stry,Zurawno,UKR:Ivano-Frankivs'k,0.0,0.385,0.193
+Eastern Galicia,Stry,Zurawno,UKR:L'viv,1.0,0.615,0.807
+Eastern Galicia,Tarnopol,Grzymałow,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Tarnopol,Ihrowice,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Tarnopol,Medyn,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Tarnopol,Mikulince,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Tarnopol,Skałat,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Tarnopol,Tarnopol,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Tarnopol,Trembowla,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Tarnopol,Zbaraż,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Tarnopol,Złotniki,UKR:Ternopil',1.0,1.0,1.0
+Eastern Galicia,Złoczów,Brody,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Złoczów,Busk,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Złoczów,Gliniany,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Złoczów,Kamionka strumiłowa,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Złoczów,Łopatyn,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Złoczów,Olesko,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Złoczów,Radziechow,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Złoczów,Załosce,UKR:L'viv,0.0,0.463,0.232
+Eastern Galicia,Złoczów,Załosce,UKR:Ternopil',1.0,0.537,0.768
+Eastern Galicia,Złoczów,Zborow,UKR:L'viv,0.0,0.085,0.042
+Eastern Galicia,Złoczów,Zborow,UKR:Ternopil',1.0,0.915,0.958
+Eastern Galicia,Złoczów,Złoczow,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Żołkiew,Belz,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Żołkiew,Cieszanów,POL:Subcarpathian,1.0,1.0,1.0
+Eastern Galicia,Żołkiew,Kulikow,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Żołkiew,Lubaczow,POL:Subcarpathian,1.0,1.0,1.0
+Eastern Galicia,Żołkiew,Mosty wielki,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Żołkiew,Niemirow,POL:Subcarpathian,0.0,0.441,0.221
+Eastern Galicia,Żołkiew,Niemirow,UKR:L'viv,1.0,0.559,0.779
+Eastern Galicia,Żołkiew,Rawa,POL:Subcarpathian,0.0,0.325,0.162
+Eastern Galicia,Żołkiew,Rawa,UKR:L'viv,1.0,0.675,0.838
+Eastern Galicia,Żołkiew,Sokal,UKR:L'viv,1.0,1.0,1.0
+Eastern Galicia,Żołkiew,Uhnow,POL:Subcarpathian,0.0,0.232,0.116
+Eastern Galicia,Żołkiew,Uhnow,UKR:L'viv,1.0,0.768,0.884
+Eastern Galicia,Żołkiew,Żołkiew,UKR:L'viv,1.0,1.0,1.0
+Western Galicia,"Krakau, Stadt","Krakau, Stadt",POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Bochnia,Bochnia,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Bochnia,Brzesko,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Bochnia,Dobczyce,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Bochnia,Niepołomice,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Bochnia,Podgórze,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Bochnia,Radłów,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Bochnia,Wieliczka,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Bochnia,Wisnicz,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Bochnia,Wojnicz,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Jasło,Bięcz,POL:Lesser Poland,1.0,0.804,0.902
+Western Galicia,Jasło,Bięcz,POL:Subcarpathian,0.0,0.196,0.098
+Western Galicia,Jasło,Brzostek,POL:Lesser Poland,0.0,0.254,0.127
+Western Galicia,Jasło,Brzostek,POL:Subcarpathian,1.0,0.746,0.873
+Western Galicia,Jasło,Dukla,POL:Subcarpathian,1.0,1.0,1.0
+Western Galicia,Jasło,Frysztak,POL:Subcarpathian,1.0,1.0,1.0
+Western Galicia,Jasło,Gorlice,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Jasło,Jasło,POL:Lesser Poland,0.0,0.16,0.08
+Western Galicia,Jasło,Jasło,POL:Subcarpathian,1.0,0.84,0.92
+Western Galicia,Jasło,Krosno,POL:Subcarpathian,1.0,1.0,1.0
+Western Galicia,Jasło,Strzyzow,POL:Subcarpathian,1.0,1.0,1.0
+Western Galicia,Jasło,Zmigrod,POL:Lesser Poland,0.0,0.627,0.314
+Western Galicia,Jasło,Zmigrod,POL:Subcarpathian,1.0,0.373,0.686
+Western Galicia,Krakau,Chrzanow,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Krakau,Jaworzno,POL:Lesser Poland,0.0,0.223,0.112
+Western Galicia,Krakau,Jaworzno,POL:Silesian,1.0,0.777,0.888
+Western Galicia,Krakau,Krzeszowice,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Krakau,Liszki,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Krakau,Mogiła,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Rzeszów,Głogów,POL:Subcarpathian,1.0,1.0,1.0
+Western Galicia,Rzeszów,Łancut,POL:Subcarpathian,1.0,1.0,1.0
+Western Galicia,Rzeszów,Leżajsk,POL:Subcarpathian,1.0,1.0,1.0
+Western Galicia,Rzeszów,Nisko,POL:Subcarpathian,1.0,1.0,1.0
+Western Galicia,Rzeszów,Przeworsk,POL:Subcarpathian,1.0,1.0,1.0
+Western Galicia,Rzeszów,Rozwadów,POL:Subcarpathian,1.0,1.0,1.0
+Western Galicia,Rzeszów,Rzeszów,POL:Subcarpathian,1.0,1.0,1.0
+Western Galicia,Rzeszów,Sokołów,POL:Subcarpathian,1.0,1.0,1.0
+Western Galicia,Rzeszów,Tarnobrzeg,POL:Subcarpathian,1.0,1.0,1.0
+Western Galicia,Rzeszów,Tyczyn,POL:Subcarpathian,1.0,1.0,1.0
+Western Galicia,Rzeszów,Ułanów,POL:Subcarpathian,1.0,1.0,1.0
+Western Galicia,Sandec,Cięszkowice,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Sandec,Dunajec Czarny,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Sandec,Grybow,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Sandec,Kroscienko,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Sandec,Limanowa,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Sandec,Muszyna,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Sandec,Neumarkt,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Sandec,Alt-Sandec,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Sandec,Neu-Sandec,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Sandec,Tymbark,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Tarnów,Dąbrowa,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Tarnów,Dembica,POL:Subcarpathian,1.0,1.0,1.0
+Western Galicia,Tarnów,Kolbuszów,POL:Subcarpathian,1.0,1.0,1.0
+Western Galicia,Tarnów,Mielec,POL:Lesser Poland,0.0,0.068,0.034
+Western Galicia,Tarnów,Mielec,POL:Subcarpathian,1.0,0.932,0.966
+Western Galicia,Tarnów,Pilsno,POL:Lesser Poland,0.0,0.381,0.191
+Western Galicia,Tarnów,Pilsno,POL:Subcarpathian,1.0,0.619,0.809
+Western Galicia,Tarnów,Ropczyce,POL:Subcarpathian,1.0,1.0,1.0
+Western Galicia,Tarnów,Tarnów,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Tarnów,Tuchow,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Tarnów,Żabno,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Tarnów,Zassow,POL:Lesser Poland,0.0,0.244,0.122
+Western Galicia,Tarnów,Zassow,POL:Subcarpathian,1.0,0.756,0.878
+Western Galicia,Wadowice,Andrichau,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Wadowice,Biała,POL:Silesian,1.0,1.0,1.0
+Western Galicia,Wadowice,Jordanów,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Wadowice,Kalwarya,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Wadowice,Kenty,POL:Lesser Poland,1.0,0.33,0.665
+Western Galicia,Wadowice,Kenty,POL:Silesian,0.0,0.67,0.335
+Western Galicia,Wadowice,Maków,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Wadowice,Miłowka,POL:Silesian,1.0,1.0,1.0
+Western Galicia,Wadowice,Myślenice,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Wadowice,Oswięcim,POL:Lesser Poland,1.0,0.575,0.787
+Western Galicia,Wadowice,Oswięcim,POL:Silesian,0.0,0.425,0.213
+Western Galicia,Wadowice,Saybusch,POL:Silesian,1.0,1.0,1.0
+Western Galicia,Wadowice,Skawina,POL:Lesser Poland,1.0,1.0,1.0
+Western Galicia,Wadowice,Slemien,POL:Lesser Poland,0.0,0.281,0.14
+Western Galicia,Wadowice,Slemien,POL:Silesian,1.0,0.719,0.86
+Western Galicia,Wadowice,Wadowice,POL:Lesser Poland,1.0,1.0,1.0
+Carinthia,Carinthia,"Klagenfurt, Stadt",AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,"Klagenfurt, Umgebung",AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,Althofen,AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,Arnoldstein,AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,Bleiburg,AUT:Kärnten,1.0,0.753,0.877
+Carinthia,Carinthia,Bleiburg,SVN:all,0.0,0.247,0.123
+Carinthia,Carinthia,Eberndorf,AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,Eberstein,AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,Feldkirchen,AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,Ferlach,AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,Friesach,AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,Gmünd,AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,Greifenburg,AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,Gurk,AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,Hermagor,AUT:Kärnten,1.0,0.827,0.913
+Carinthia,Carinthia,Hermagor,ITA:Udine,0.0,0.173,0.087
+Carinthia,Carinthia,Kappel,AUT:Kärnten,1.0,0.879,0.94
+Carinthia,Carinthia,Kappel,SVN:all,0.0,0.121,0.06
+Carinthia,Carinthia,Kötschach,AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,St. Leonhard,AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,Millstatt,AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,Paternion,AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,St. Paul,AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,Roseck,AUT:Kärnten,1.0,0.881,0.941
+Carinthia,Carinthia,Roseck,SVN:all,0.0,0.119,0.059
+Carinthia,Carinthia,Spital,AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,Tarvis,AUT:Kärnten,0.0,0.327,0.164
+Carinthia,Carinthia,Tarvis,ITA:Udine,1.0,0.673,0.836
+Carinthia,Carinthia,St. Veit,AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,Ober-Vellach,AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,Villach,AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,Völkermarkt,AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,Winklern,AUT:Kärnten,1.0,1.0,1.0
+Carinthia,Carinthia,Wolfsberg,AUT:Kärnten,1.0,1.0,1.0
+Carniola,Carniola,"Laibach, Stadt",SVN:all,1.0,1.0,1.0
+Carniola,Carniola,"Laibach, Umgebung",SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Adelsberg,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Egg ob Podpezh,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Feistritz,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Gottschee,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Gurkfeld,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Idria,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Krainburg,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Kronau,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Laas,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Lak,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Ober-Laibach,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Landstrass,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Gross-Laschitz,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Littai,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Möttling,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Nassenfuss,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Neumarktl,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,"Neustadtl, Illyrisch",SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Planina,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Radmannsdorf,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Ratschach,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Reifnitz,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Seisenberg,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Senosetsch,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Stein,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Treffen,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Tschernembl,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Weixelburg,SVN:all,1.0,1.0,1.0
+Carniola,Carniola,Wippach,SVN:all,1.0,1.0,1.0
+Littoral,"Triest, Stadt","Triest, Stadt",ITA:Trieste,1.0,1.0,1.0
+Littoral,Görz,Canale,SVN:all,1.0,1.0,1.0
+Littoral,Görz,Cervignano,ITA:Udine,1.0,1.0,1.0
+Littoral,Görz,Comen,SVN:all,1.0,1.0,1.0
+Littoral,Görz,Cormans,ITA:Gorizia,1.0,0.688,1.0
+Littoral,Görz,Cormans,ITA:Udine,0.0,0.312,0.0
+Littoral,Görz,Flitsch,ITA:Udine,0.0,0.101,0.0
+Littoral,Görz,Flitsch,SVN:all,1.0,0.899,1.0
+Littoral,Görz,"Görz, Stadt",ITA:Gorizia,1.0,0.0,1.0
+Littoral,Görz,"Görz, Stadt",SVN:all,0.0,1.0,0.0
+Littoral,Görz,"Görz, Umgebung",ITA:Gorizia,1.0,0.0,0.5
+Littoral,Görz,"Görz, Umgebung",SVN:all,0.0,1.0,0.5
+Littoral,Görz,Gradisca,ITA:Gorizia,1.0,1.0,1.0
+Littoral,Görz,Heidenschaft,SVN:all,1.0,1.0,1.0
+Littoral,Görz,Kirchheim,SVN:all,1.0,1.0,1.0
+Littoral,Görz,Monfalcone,ITA:Gorizia,1.0,0.935,1.0
+Littoral,Görz,Monfalcone,ITA:Trieste,0.0,0.065,0.0
+Littoral,Görz,Sessana,ITA:Trieste,0.0,0.913,0.0
+Littoral,Görz,Sessana,SVN:all,1.0,0.087,1.0
+Littoral,Görz,Tolmein,SVN:all,1.0,1.0,1.0
+Littoral,Istria,Albona,HRV:Istarska,1.0,0.875,1.0
+Littoral,Istria,Albona,HRV:Primorsko-Goranska,0.0,0.125,0.0
+Littoral,Istria,Buje,HRV:Istarska,1.0,1.0,1.0
+Littoral,Istria,Capo d'Istria,SVN:all,1.0,1.0,1.0
+Littoral,Istria,Castelnuovo,HRV:Primorsko-Goranska,0.0,0.753,0.0
+Littoral,Istria,Castelnuovo,SVN:all,1.0,0.247,1.0
+Littoral,Istria,Cherso,HRV:Primorsko-Goranska,1.0,1.0,1.0
+Littoral,Istria,Dignano,HRV:Istarska,1.0,1.0,1.0
+Littoral,Istria,Lussin piccolo,HRV:Primorsko-Goranska,1.0,1.0,1.0
+Littoral,Istria,Montona,HRV:Istarska,1.0,1.0,1.0
+Littoral,Istria,Parenzo,HRV:Istarska,1.0,1.0,1.0
+Littoral,Istria,Pinguente,HRV:Istarska,1.0,0.721,1.0
+Littoral,Istria,Pinguente,SVN:all,0.0,0.279,0.0
+Littoral,Istria,Pirano,SVN:all,1.0,1.0,1.0
+Littoral,Istria,Pisino (Mitterburg),HRV:Istarska,1.0,1.0,1.0
+Littoral,Istria,Pola,HRV:Istarska,1.0,1.0,1.0
+Littoral,Istria,Rovigno,HRV:Istarska,1.0,1.0,1.0
+Littoral,Istria,Veglia,HRV:Primorsko-Goranska,1.0,1.0,1.0
+Littoral,Istria,Volosca,HRV:Primorsko-Goranska,1.0,1.0,1.0
+Moravia,"Brünn, Stadt","Brünn, Stadt",CZE:Jihomoravský,1.0,1.0,1.0
+Moravia,Brünn,"Brünn, Umgebung",CZE:Jihomoravský,1.0,1.0,1.0
+Moravia,Brünn,Auspitz,CZE:Jihomoravský,1.0,1.0,1.0
+Moravia,Brünn,Austerlitz,CZE:Jihomoravský,1.0,1.0,1.0
+Moravia,Brünn,Blansko,CZE:Jihomoravský,1.0,1.0,1.0
+Moravia,Brünn,Boskowitz,CZE:Jihomoravský,1.0,1.0,1.0
+Moravia,Brünn,Butschowitz,CZE:Jihomoravský,1.0,1.0,1.0
+Moravia,Brünn,Eibenschitz,CZE:Jihomoravský,1.0,1.0,1.0
+Moravia,Brünn,Gewitsch,CZE:Jihomoravský,0.0,0.433,0.217
+Moravia,Brünn,Gewitsch,CZE:Pardubický,1.0,0.567,0.783
+Moravia,Brünn,Klobauk (Brünn),CZE:Jihomoravský,1.0,1.0,1.0
+Moravia,Brünn,Kunstadt,CZE:Jihomoravský,1.0,0.828,0.914
+Moravia,Brünn,Kunstadt,CZE:Pardubický,0.0,0.172,0.086
+Moravia,Brünn,Lundenburg,CZE:Jihomoravský,1.0,1.0,1.0
+Moravia,Brünn,Selowitz,CZE:Jihomoravský,1.0,1.0,1.0
+Moravia,Brünn,Steinitz,CZE:Jihomoravský,1.0,1.0,1.0
+Moravia,Brünn,Tischnowitz,CZE:Jihomoravský,1.0,0.847,0.924
+Moravia,Brünn,Tischnowitz,CZE:Vysočina,0.0,0.153,0.076
+Moravia,Brünn,"Trübau, Mährisch-",CZE:Pardubický,1.0,1.0,1.0
+Moravia,Brünn,Wischau,CZE:Jihomoravský,1.0,1.0,1.0
+Moravia,Brünn,Zwittau,CZE:Pardubický,1.0,1.0,1.0
+Moravia,Hradisch,"Brod, Ungarisch-",CZE:Jihomoravský,0.0,0.032,0.016
+Moravia,Hradisch,"Brod, Ungarisch-",CZE:Zlínský,1.0,0.968,0.984
+Moravia,Hradisch,Gaya,CZE:Jihomoravský,1.0,1.0,1.0
+Moravia,Hradisch,Göding,CZE:Jihomoravský,1.0,1.0,1.0
+Moravia,Hradisch,Holleschau,CZE:Zlínský,1.0,1.0,1.0
+Moravia,Hradisch,"Hradisch, Ungarisch-",CZE:Zlínský,1.0,1.0,1.0
+Moravia,Hradisch,Klobauk (Hradisch),CZE:Zlínský,1.0,1.0,1.0
+Moravia,Hradisch,Kremsier,CZE:Zlínský,1.0,1.0,1.0
+Moravia,Hradisch,Napajedl,CZE:Zlínský,1.0,1.0,1.0
+Moravia,Hradisch,"Ostrau, Ungarisch-",CZE:Jihomoravský,0.0,0.384,0.192
+Moravia,Hradisch,"Ostrau, Ungarisch-",CZE:Zlínský,1.0,0.616,0.808
+Moravia,Hradisch,Stražnic,CZE:Jihomoravský,1.0,1.0,1.0
+Moravia,Hradisch,Wisowic,CZE:Zlínský,1.0,1.0,1.0
+Moravia,Hradisch,Zdaunek,CZE:Zlínský,1.0,1.0,1.0
+Moravia,Iglau,Bistřic (Iglau),CZE:Jihomoravský,0.0,0.149,0.075
+Moravia,Iglau,Bistřic (Iglau),CZE:Vysočina,1.0,0.851,0.925
+Moravia,Iglau,Dačic,CZE:Jihočeský,1.0,0.811,0.906
+Moravia,Iglau,Dačic,CZE:Vysočina,0.0,0.189,0.094
+Moravia,Iglau,Iglau,CZE:Vysočina,1.0,1.0,1.0
+Moravia,Iglau,"Meseřič, Gross-",CZE:Vysočina,1.0,1.0,1.0
+Moravia,Iglau,"Neustadtl, Mährisch-",CZE:Vysočina,1.0,1.0,1.0
+Moravia,Iglau,Saar,CZE:Vysočina,1.0,1.0,1.0
+Moravia,Iglau,Teltsch,CZE:Vysočina,1.0,1.0,1.0
+Moravia,Iglau,Trebitsch,CZE:Vysočina,1.0,1.0,1.0
+Moravia,Neutitschein,Bistřic (Neutitschein),CZE:Olomoucký,0.0,0.2,0.1
+Moravia,Neutitschein,Bistřic (Neutitschein),CZE:Zlínský,1.0,0.8,0.9
+Moravia,Neutitschein,Frankstadt,CZE:Moravskoslezský,1.0,1.0,1.0
+Moravia,Neutitschein,Freiberg,CZE:Moravskoslezský,1.0,1.0,1.0
+Moravia,Neutitschein,Fulnek,CZE:Moravskoslezský,1.0,1.0,1.0
+Moravia,Neutitschein,Leipnik,CZE:Olomoucký,1.0,1.0,1.0
+Moravia,Neutitschein,Liebau,CZE:Olomoucký,1.0,1.0,1.0
+Moravia,Neutitschein,"Meseřič, Walachisch-",CZE:Zlínský,1.0,1.0,1.0
+Moravia,Neutitschein,Mistek,CZE:Moravskoslezský,1.0,1.0,1.0
+Moravia,Neutitschein,Neutitschein,CZE:Moravskoslezský,1.0,1.0,1.0
+Moravia,Neutitschein,"Ostrau, Mährisch-",CZE:Moravskoslezský,1.0,1.0,1.0
+Moravia,Neutitschein,Rožnau,CZE:Zlínský,1.0,1.0,1.0
+Moravia,Neutitschein,Weisskirchen,CZE:Olomoucký,1.0,1.0,1.0
+Moravia,Neutitschein,Wsetin,CZE:Zlínský,1.0,1.0,1.0
+Moravia,Olmütz,Altstadt,CZE:Olomoucký,1.0,1.0,1.0
+Moravia,Olmütz,Hof,CZE:Moravskoslezský,1.0,1.0,1.0
+Moravia,Olmütz,Hohenstadt,CZE:Olomoucký,1.0,1.0,1.0
+Moravia,Olmütz,Kojetein,CZE:Olomoucký,1.0,0.39,0.695
+Moravia,Olmütz,Kojetein,CZE:Zlínský,0.0,0.61,0.305
+Moravia,Olmütz,Konitz,CZE:Olomoucký,1.0,1.0,1.0
+Moravia,Olmütz,Littau,CZE:Olomoucký,1.0,1.0,1.0
+Moravia,Olmütz,Müglitz,CZE:Olomoucký,1.0,1.0,1.0
+Moravia,Olmütz,"Neustadt, Mährisch-",CZE:Olomoucký,1.0,1.0,1.0
+Moravia,Olmütz,"Olmütz, Stadt",CZE:Olomoucký,1.0,1.0,1.0
+Moravia,Olmütz,"Olmütz, Umgebung",CZE:Olomoucký,1.0,1.0,1.0
+Moravia,Olmütz,Plumenau,CZE:Jihomoravský,0.0,0.175,0.088
+Moravia,Olmütz,Plumenau,CZE:Olomoucký,1.0,0.825,0.912
+Moravia,Olmütz,Prerau,CZE:Olomoucký,1.0,1.0,1.0
+Moravia,Olmütz,Prossnitz,CZE:Olomoucký,1.0,1.0,1.0
+Moravia,Olmütz,Römerstadt,CZE:Moravskoslezský,1.0,0.945,0.973
+Moravia,Olmütz,Römerstadt,CZE:Olomoucký,0.0,0.055,0.027
+Moravia,Olmütz,Schildberg,CZE:Olomoucký,1.0,0.55,0.775
+Moravia,Olmütz,Schildberg,CZE:Pardubický,0.0,0.45,0.225
+Moravia,Olmütz,Schönberg,CZE:Olomoucký,1.0,1.0,1.0
+Moravia,Olmütz,Sternberg,CZE:Moravskoslezský,0.0,0.283,0.142
+Moravia,Olmütz,Sternberg,CZE:Olomoucký,1.0,0.717,0.858
+Moravia,Olmütz,Wiesenberg,CZE:Moravskoslezský,0.0,0.027,0.014
+Moravia,Olmütz,Wiesenberg,CZE:Olomoucký,1.0,0.973,0.986
+Moravia,Znaim,"Budwitz, Mährisch-",CZE:Vysočina,1.0,1.0,1.0
+Moravia,Znaim,Frain,CZE:Jihomoravský,1.0,1.0,1.0
+Moravia,Znaim,Hrotowitz,CZE:Jihomoravský,0.0,0.445,0.222
+Moravia,Znaim,Hrotowitz,CZE:Vysočina,1.0,0.555,0.778
+Moravia,Znaim,Jamnitz,CZE:Jihočeský,0.0,0.249,0.125
+Moravia,Znaim,Jamnitz,CZE:Vysočina,1.0,0.751,0.875
+Moravia,Znaim,Joslowitz,CZE:Jihomoravský,1.0,1.0,1.0
+Moravia,Znaim,Kromau,CZE:Jihomoravský,1.0,1.0,1.0
+Moravia,Znaim,Namiest,CZE:Jihomoravský,0.0,0.247,0.123
+Moravia,Znaim,Namiest,CZE:Vysočina,1.0,0.753,0.877
+Moravia,Znaim,Nikolsburg,CZE:Jihomoravský,1.0,1.0,1.0
+Moravia,Znaim,Znaim,CZE:Jihomoravský,1.0,1.0,1.0
+Lombardy,"Mailand, Stadt","Mailand, Stadt",ITA:Milano,1.0,1.0,1.0
+Lombardy,Mailand,Mailand I,ITA:Milano,1.0,1.0,1.0
+Lombardy,Mailand,Mailand II,ITA:Milano,1.0,1.0,1.0
+Lombardy,Bergamo,Almeno S. Salvatore,ITA:Bergamo,1.0,1.0,1.0
+Lombardy,Bergamo,Bergamo I,ITA:Bergamo,1.0,1.0,1.0
+Lombardy,Bergamo,Bergamo II,ITA:Bergamo,1.0,1.0,1.0
+Lombardy,Bergamo,Breno,ITA:Bergamo,0.0,0.197,0.0
+Lombardy,Bergamo,Breno,ITA:Brescia,1.0,0.803,1.0
+Lombardy,Bergamo,Caprino,ITA:Bergamo,1.0,0.356,1.0
+Lombardy,Bergamo,Caprino,ITA:Lecco,0.0,0.644,0.0
+Lombardy,Bergamo,Clusone,ITA:Bergamo,1.0,1.0,1.0
+Lombardy,Bergamo,Edolo,ITA:Brescia,1.0,0.895,1.0
+Lombardy,Bergamo,Edolo,ITA:Sondrio,0.0,0.105,0.0
+Lombardy,Bergamo,Gandino,ITA:Bergamo,1.0,1.0,1.0
+Lombardy,Bergamo,Lovere,ITA:Bergamo,1.0,0.416,1.0
+Lombardy,Bergamo,Lovere,ITA:Brescia,0.0,0.584,0.0
+Lombardy,Bergamo,Piazza,ITA:Bergamo,1.0,1.0,1.0
+Lombardy,Bergamo,Ponte S. Pietro,ITA:Bergamo,1.0,1.0,1.0
+Lombardy,Bergamo,Romano,ITA:Bergamo,1.0,0.879,1.0
+Lombardy,Bergamo,Romano,ITA:Cremona,0.0,0.121,0.0
+Lombardy,Bergamo,Sarnico,ITA:Bergamo,1.0,0.455,1.0
+Lombardy,Bergamo,Sarnico,ITA:Brescia,0.0,0.545,0.0
+Lombardy,Bergamo,Trescorre,ITA:Bergamo,1.0,1.0,1.0
+Lombardy,Bergamo,Treviglio,ITA:Bergamo,1.0,0.722,1.0
+Lombardy,Bergamo,Treviglio,ITA:Cremona,0.0,0.278,0.0
+Lombardy,Bergamo,Zogno,ITA:Bergamo,1.0,1.0,1.0
+Lombardy,Brescia,Bagnolo,ITA:Brescia,1.0,1.0,1.0
+Lombardy,Brescia,Brescia,ITA:Brescia,1.0,1.0,1.0
+Lombardy,Brescia,Chiari,ITA:Brescia,1.0,1.0,1.0
+Lombardy,Brescia,Gardone,ITA:Brescia,1.0,1.0,1.0
+Lombardy,Brescia,Gargnano,ITA:Brescia,1.0,1.0,1.0
+Lombardy,Brescia,Iseo,ITA:Brescia,1.0,1.0,1.0
+Lombardy,Brescia,Leno,ITA:Brescia,1.0,1.0,1.0
+Lombardy,Brescia,Lonato,ITA:Brescia,1.0,1.0,1.0
+Lombardy,Brescia,Montechiaro,ITA:Brescia,1.0,1.0,1.0
+Lombardy,Brescia,Orzinuovi,ITA:Brescia,1.0,1.0,1.0
+Lombardy,Brescia,Ospedaletto,ITA:Brescia,1.0,1.0,1.0
+Lombardy,Brescia,Salo,ITA:Brescia,1.0,1.0,1.0
+Lombardy,Brescia,Verolanuova,ITA:Brescia,1.0,1.0,1.0
+Lombardy,Brescia,Vestone,ITA:Brescia,1.0,1.0,1.0
+Lombardy,Como,Angera,ITA:Varese,1.0,1.0,1.0
+Lombardy,Como,Appiano,ITA:Como,1.0,1.0,1.0
+Lombardy,Como,Arcisate,ITA:Varese,1.0,1.0,1.0
+Lombardy,Como,Bellagio,ITA:Como,1.0,0.0,1.0
+Lombardy,Como,Bellagio,ITA:Lecco,0.0,1.0,0.0
+Lombardy,Como,Bellano,ITA:Lecco,1.0,1.0,1.0
+Lombardy,Como,Brivio,ITA:Bergamo,0.0,1.0,0.0
+Lombardy,Como,Brivio,ITA:Lecco,1.0,0.0,1.0
+Lombardy,Como,Cantù,ITA:Como,1.0,1.0,1.0
+Lombardy,Como,Canzo,ITA:Como,1.0,1.0,1.0
+Lombardy,Como,Como I,ITA:Como,1.0,1.0,1.0
+Lombardy,Como,Como II,ITA:Como,1.0,1.0,1.0
+Lombardy,Como,S. Fedele,ITA:Como,1.0,1.0,1.0
+Lombardy,Como,Gavirate,ITA:Varese,1.0,1.0,1.0
+Lombardy,Como,Gravedona,ITA:Como,1.0,0.686,1.0
+Lombardy,Como,Gravedona,ITA:Lecco,0.0,0.314,0.0
+Lombardy,Como,Lecco,ITA:Bergamo,0.0,0.109,0.0
+Lombardy,Como,Lecco,ITA:Lecco,1.0,0.891,1.0
+Lombardy,Como,Luvino,ITA:Varese,1.0,1.0,1.0
+Lombardy,Como,Menaggio,ITA:Como,1.0,1.0,1.0
+Lombardy,Como,Missaglia,ITA:Lecco,1.0,0.543,1.0
+Lombardy,Como,Missaglia,ITA:Monza e Brianza,0.0,0.457,0.0
+Lombardy,Como,Oggiono,ITA:Lecco,1.0,1.0,1.0
+Lombardy,Como,Porlezza,ITA:Como,1.0,1.0,1.0
+Lombardy,Como,Tradate,ITA:Varese,1.0,1.0,1.0
+Lombardy,Como,Varese,ITA:Varese,1.0,1.0,1.0
+Lombardy,Cremona,Casalmaggiore,ITA:Cremona,1.0,1.0,1.0
+Lombardy,Cremona,Cremona,ITA:Cremona,1.0,1.0,1.0
+Lombardy,Cremona,Piadena,ITA:Cremona,1.0,1.0,1.0
+Lombardy,Cremona,Pizzighettone,ITA:Cremona,1.0,0.48,1.0
+Lombardy,Cremona,Pizzighettone,ITA:Lodi,0.0,0.52,0.0
+Lombardy,Cremona,Robecco,ITA:Brescia,0.0,0.605,0.0
+Lombardy,Cremona,Robecco,ITA:Cremona,1.0,0.395,1.0
+Lombardy,Cremona,Soncino,ITA:Bergamo,0.0,0.556,0.0
+Lombardy,Cremona,Soncino,ITA:Cremona,1.0,0.444,1.0
+Lombardy,Cremona,Soresina,ITA:Cremona,1.0,1.0,1.0
+Lombardy,Cremona,Sospiro,ITA:Cremona,1.0,1.0,1.0
+Lombardy,Lodi-Crema,S. Angelo,ITA:Lodi,1.0,0.855,1.0
+Lombardy,Lodi-Crema,S. Angelo,ITA:Pavia,0.0,0.145,0.0
+Lombardy,Lodi-Crema,Borghetto,ITA:Lodi,1.0,1.0,1.0
+Lombardy,Lodi-Crema,Casalpusterlengo,ITA:Lodi,1.0,1.0,1.0
+Lombardy,Lodi-Crema,Codogno,ITA:Lodi,1.0,1.0,1.0
+Lombardy,Lodi-Crema,Crema,ITA:Cremona,1.0,0.802,1.0
+Lombardy,Lodi-Crema,Crema,ITA:Lodi,0.0,0.198,0.0
+Lombardy,Lodi-Crema,Lodi,ITA:Lodi,1.0,1.0,1.0
+Lombardy,Lodi-Crema,Pandino,ITA:Cremona,1.0,1.0,1.0
+Lombardy,Mailand,Barlassina,ITA:Monza e Brianza,1.0,1.0,1.0
+Lombardy,Mailand,Bollate,ITA:Milano,1.0,1.0,1.0
+Lombardy,Mailand,Busto Arsizio,ITA:Varese,1.0,1.0,1.0
+Lombardy,Mailand,Carate,ITA:Monza e Brianza,1.0,1.0,1.0
+Lombardy,Mailand,Cuggiono,ITA:Milano,1.0,1.0,1.0
+Lombardy,Mailand,Gallarate,ITA:Varese,1.0,1.0,1.0
+Lombardy,Mailand,Gorgonzola,ITA:Lodi,0.0,0.163,0.0
+Lombardy,Mailand,Gorgonzola,ITA:Milano,1.0,0.837,1.0
+Lombardy,Mailand,Melegnano,ITA:Lodi,0.0,0.232,0.0
+Lombardy,Mailand,Melegnano,ITA:Milano,1.0,0.726,1.0
+Lombardy,Mailand,Melegnano,ITA:Pavia,0.0,0.042,0.0
+Lombardy,Mailand,Monza,ITA:Milano,0.0,0.726,0.0
+Lombardy,Mailand,Monza,ITA:Monza e Brianza,1.0,0.274,1.0
+Lombardy,Mailand,Saronno,ITA:Milano,0.0,0.624,0.0
+Lombardy,Mailand,Saronno,ITA:Varese,1.0,0.376,1.0
+Lombardy,Mailand,Somma,ITA:Varese,1.0,1.0,1.0
+Lombardy,Mailand,Vimercate,ITA:Monza e Brianza,1.0,1.0,1.0
+Lombardy,Mantua,Asola,ITA:Brescia,0.0,0.285,0.0
+Lombardy,Mantua,Asola,ITA:Cremona,0.0,0.181,0.0
+Lombardy,Mantua,Asola,ITA:Mantova,1.0,0.534,1.0
+Lombardy,Mantua,Bozzolo,ITA:Cremona,0.0,0.24,0.0
+Lombardy,Mantua,Bozzolo,ITA:Mantova,1.0,0.76,1.0
+Lombardy,Mantua,Canneto,ITA:Mantova,1.0,1.0,1.0
+Lombardy,Mantua,Castiglione delle Stiviere,ITA:Brescia,0.0,0.311,0.0
+Lombardy,Mantua,Castiglione delle Stiviere,ITA:Mantova,1.0,0.689,1.0
+Lombardy,Mantua,Gonzaga,ITA:Mantova,1.0,1.0,1.0
+Lombardy,Mantua,Mantua,ITA:Mantova,1.0,1.0,1.0
+Lombardy,Mantua,Ostiglia,ITA:Mantova,1.0,1.0,1.0
+Lombardy,Mantua,Revere,ITA:Mantova,1.0,1.0,1.0
+Lombardy,Mantua,Sermide,ITA:Mantova,1.0,1.0,1.0
+Lombardy,Mantua,Viadana,ITA:Mantova,1.0,1.0,1.0
+Lombardy,Mantua,Volta,ITA:Mantova,1.0,1.0,1.0
+Lombardy,Pavia,Abbiategrasso,ITA:Milano,1.0,0.77,1.0
+Lombardy,Pavia,Abbiategrasso,ITA:Pavia,0.0,0.23,0.0
+Lombardy,Pavia,Belgiojoso,ITA:Pavia,1.0,1.0,1.0
+Lombardy,Pavia,Bereguardo,ITA:Milano,0.0,0.259,0.0
+Lombardy,Pavia,Bereguardo,ITA:Pavia,1.0,0.741,1.0
+Lombardy,Pavia,Binasco,ITA:Milano,1.0,0.875,1.0
+Lombardy,Pavia,Binasco,ITA:Pavia,0.0,0.125,0.0
+Lombardy,Pavia,Corte Olona,ITA:Pavia,1.0,1.0,1.0
+Lombardy,Pavia,Pavia,ITA:Pavia,1.0,1.0,1.0
+Lombardy,Sondrio,Bormio,ITA:Sondrio,1.0,1.0,1.0
+Lombardy,Sondrio,Chiavenna,ITA:Sondrio,1.0,1.0,1.0
+Lombardy,Sondrio,Morbegno,ITA:Sondrio,1.0,1.0,1.0
+Lombardy,Sondrio,Sondrio,ITA:Bergamo,0.0,0.14,0.0
+Lombardy,Sondrio,Sondrio,ITA:Sondrio,1.0,0.86,1.0
+Lombardy,Sondrio,Tirano,ITA:Brescia,0.0,0.189,0.0
+Lombardy,Sondrio,Tirano,ITA:Sondrio,1.0,0.811,1.0
+Lower Austria,Wien,Wien,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Korneuburg,"Enzersdorf, Gross-",AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Korneuburg,Feldsberg,AUT:Niederösterreich,0.0,0.79,0.395
+Lower Austria,Korneuburg,Feldsberg,CZE:Jihomoravský,1.0,0.21,0.605
+Lower Austria,Korneuburg,Haugsdorf,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Korneuburg,"Hollabrunn, Ober-",AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Korneuburg,Kirchberg am Wagram,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Korneuburg,Korneuburg,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Korneuburg,Laa,AUT:Niederösterreich,1.0,0.818,0.909
+Lower Austria,Korneuburg,Laa,CZE:Jihomoravský,0.0,0.182,0.091
+Lower Austria,Korneuburg,Marchegg,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Korneuburg,Matzen,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Korneuburg,Mistelbach,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Korneuburg,Ravelsbach,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Korneuburg,Rötz,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Korneuburg,Stockerau,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Korneuburg,Wolkersdorf,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Korneuburg,Zistersdorf,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Krems,Allentsteig,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Krems,Dobersberg,AUT:Niederösterreich,1.0,0.842,0.921
+Lower Austria,Krems,Dobersberg,CZE:Jihočeský,0.0,0.158,0.079
+Lower Austria,Krems,Eggenburg,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Krems,Geras,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Krems,"Gerungs, Gross-",AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Krems,Gföhl,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Krems,Horn,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Krems,Krems,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Krems,Langenlois,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Krems,Litschau,AUT:Niederösterreich,1.0,0.719,0.859
+Lower Austria,Krems,Litschau,CZE:Jihočeský,0.0,0.281,0.141
+Lower Austria,Krems,Ottenschlag,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Krems,Persenbeug,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Krems,Pöggstall,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Krems,Raabs,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Krems,Schrems,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Krems,Spitz,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Krems,Waidhofen a. d. Thaya,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Krems,Weitra,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Krems,Zwettel,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Wiener Neustadt,Aspang,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Wiener Neustadt,Baden,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Wiener Neustadt,Bruck a. d. Leitha,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Wiener Neustadt,Ebreichsdorf,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Wiener Neustadt,Gloggnitz,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Wiener Neustadt,Gutenstein,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Wiener Neustadt,Hainburg,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Wiener Neustadt,Herrnals,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Wiener Neustadt,Hietzing,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Wiener Neustadt,Sechshaus,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Wiener Neustadt,Kirchschlag,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Wiener Neustadt,Klosterneuburg,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Wiener Neustadt,Mödling,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Wiener Neustadt,Neunkirchen,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Wiener Neustadt,Wiener Neustadt,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Wiener Neustadt,Pottenstein,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Wiener Neustadt,Purkersdorf,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,Wiener Neustadt,Schwechat,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,St. Pölten,Amstetten,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,St. Pölten,Atzenbrugg,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,St. Pölten,Gaming,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,St. Pölten,Haag,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,St. Pölten,Hainfeld,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,St. Pölten,Herzogenburg,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,St. Pölten,Kirchberg a. d. Pielach,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,St. Pölten,Lilienfeld,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,St. Pölten,Mank,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,St. Pölten,Mautern,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,St. Pölten,Melk,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,St. Pölten,Neulengbach,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,St. Pölten,St. Pölten,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,St. Pölten,Scheibbs,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,St. Pölten,Seitenstetten,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,St. Pölten,Tuln,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,St. Pölten,Waidhofen a. d. Ybbs,AUT:Niederösterreich,1.0,1.0,1.0
+Lower Austria,St. Pölten,Ybbs,AUT:Niederösterreich,1.0,1.0,1.0
+Upper Austria,"Linz, Stadt","Linz, Stadt",AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Linz,"Linz, Umgebung",AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Linz,Aigen,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Linz,Freistadt,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Linz,Grein,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Linz,Haslach,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Linz,Lembach,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Linz,Leonfelden,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Linz,Mauthhausen,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Linz,Neufelden,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Linz,Ottensheim,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Linz,Perg,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Linz,Pregarten,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Linz,Rohrbach,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Linz,Urfahr,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Linz,Weissenbach,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Ried,Braunau,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Ried,Engelszell,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Ried,Mattighofen,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Ried,Mauerkirchen,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Ried,Obernberg,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Ried,Raab,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Ried,Ried,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Ried,Schärding,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Ried,Wildshut,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Steyr,Enns,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Steyr,St. Florian,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Steyr,Grünburg,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Steyr,Kirchdorf,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Steyr,Kremsmünster,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Steyr,Neuhofen,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Steyr,Steyr,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Steyr,Weyer,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Steyr,Windischgarsten,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Wels,Efferding,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Wels,Frankenmarkt,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Wels,Gmunden,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Wels,Grieskirchen,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Wels,Haag,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Wels,Ischl,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Wels,Lambach,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Wels,Mondsee,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Wels,Peuerbach,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Wels,Schwanenstadt,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Wels,Vöklabruck,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Wels,Waizenkirchen,AUT:Oberösterreich,1.0,1.0,1.0
+Upper Austria,Wels,Wels,AUT:Oberösterreich,1.0,1.0,1.0
+Salzburg,Salzburg,"Salzburg, Stadt",AUT:Salzburg,1.0,1.0,1.0
+Salzburg,Salzburg,"Salzburg, Umgebung",AUT:Salzburg,1.0,1.0,1.0
+Salzburg,Salzburg,Abtenau,AUT:Salzburg,1.0,1.0,1.0
+Salzburg,Salzburg,Gastein,AUT:Salzburg,1.0,1.0,1.0
+Salzburg,Salzburg,St. Gilgen,AUT:Salzburg,1.0,1.0,1.0
+Salzburg,Salzburg,Golling,AUT:Salzburg,1.0,1.0,1.0
+Salzburg,Salzburg,Hallein,AUT:Salzburg,1.0,1.0,1.0
+Salzburg,Salzburg,St. Johann,AUT:Salzburg,1.0,1.0,1.0
+Salzburg,Salzburg,Lofer,AUT:Salzburg,1.0,1.0,1.0
+Salzburg,Salzburg,Mattsee,AUT:Salzburg,1.0,1.0,1.0
+Salzburg,Salzburg,St. Michael,AUT:Salzburg,1.0,1.0,1.0
+Salzburg,Salzburg,Mittersill,AUT:Salzburg,1.0,1.0,1.0
+Salzburg,Salzburg,Neumarkt,AUT:Salzburg,1.0,1.0,1.0
+Salzburg,Salzburg,Radstadt,AUT:Salzburg,1.0,1.0,1.0
+Salzburg,Salzburg,Saalfelden,AUT:Salzburg,1.0,1.0,1.0
+Salzburg,Salzburg,Tamsweg,AUT:Salzburg,1.0,1.0,1.0
+Salzburg,Salzburg,Taxenbach,AUT:Salzburg,1.0,1.0,1.0
+Salzburg,Salzburg,Thalgau,AUT:Salzburg,1.0,1.0,1.0
+Salzburg,Salzburg,Weitwörth,AUT:Salzburg,1.0,1.0,1.0
+Salzburg,Salzburg,Werfen,AUT:Salzburg,1.0,1.0,1.0
+Salzburg,Salzburg,Zell am See,AUT:Salzburg,1.0,1.0,1.0
+Silesia,Silesia,"Troppau, Stadt",CZE:Moravskoslezský,1.0,1.0,1.0
+Silesia,Silesia,"Troppau, Umgebung",CZE:Moravskoslezský,1.0,1.0,1.0
+Silesia,Silesia,Benisch,CZE:Moravskoslezský,1.0,1.0,1.0
+Silesia,Silesia,Bielitz,POL:Silesian,1.0,1.0,1.0
+Silesia,Silesia,Freistadt,CZE:Moravskoslezský,1.0,0.847,0.923
+Silesia,Silesia,Freistadt,POL:Silesian,0.0,0.153,0.077
+Silesia,Silesia,Freiwaldau,CZE:Moravskoslezský,0.0,0.019,0.01
+Silesia,Silesia,Freiwaldau,CZE:Olomoucký,1.0,0.981,0.99
+Silesia,Silesia,Freudenthal,CZE:Moravskoslezský,1.0,1.0,1.0
+Silesia,Silesia,Friedek,CZE:Moravskoslezský,1.0,1.0,1.0
+Silesia,Silesia,Hotzenplotz,CZE:Moravskoslezský,1.0,1.0,1.0
+Silesia,Silesia,Jablunkau,CZE:Moravskoslezský,1.0,0.681,0.841
+Silesia,Silesia,Jablunkau,POL:Silesian,0.0,0.319,0.159
+Silesia,Silesia,Jägerndorf,CZE:Moravskoslezský,1.0,1.0,1.0
+Silesia,Silesia,Jauernig,CZE:Olomoucký,1.0,1.0,1.0
+Silesia,Silesia,Königsberg,CZE:Moravskoslezský,1.0,1.0,1.0
+Silesia,Silesia,Oderberg,CZE:Moravskoslezský,1.0,1.0,1.0
+Silesia,Silesia,Odrau,CZE:Moravskoslezský,1.0,1.0,1.0
+Silesia,Silesia,Olbersdorf,CZE:Moravskoslezský,1.0,1.0,1.0
+Silesia,Silesia,Schwarzwasser,POL:Silesian,1.0,1.0,1.0
+Silesia,Silesia,Skotschau,POL:Silesian,1.0,1.0,1.0
+Silesia,Silesia,Teschen,CZE:Moravskoslezský,0.0,0.091,0.046
+Silesia,Silesia,Teschen,POL:Silesian,1.0,0.909,0.954
+Silesia,Silesia,Wagstadt,CZE:Moravskoslezský,1.0,1.0,1.0
+Silesia,Silesia,Weidenau,CZE:Olomoucký,1.0,1.0,1.0
+Silesia,Silesia,Wigstadtl,CZE:Moravskoslezský,1.0,1.0,1.0
+Silesia,Silesia,Zuckmantel,CZE:Moravskoslezský,0.0,0.292,0.146
+Silesia,Silesia,Zuckmantel,CZE:Olomoucký,1.0,0.708,0.854
+Serbia and Temeser Banat,"Temesvár, Stadt","Temesvár, Stadt",ROU:Timis,1.0,1.0,1.0
+Serbia and Temeser Banat,Temesvár,"Temesvár, Umgebung",ROU:Timis,1.0,1.0,1.0
+Serbia and Temeser Banat,Gross-Becskerek,"Becse, Neu- (Türkisch)",SRB:Severno-Banatski,0.0,0.1,0.05
+Serbia and Temeser Banat,Gross-Becskerek,"Becse, Neu- (Türkisch)",SRB:Srednje-Banatski,1.0,0.9,0.95
+Serbia and Temeser Banat,Gross-Becskerek,"Becskerek, Gross-, Stadt",SRB:Srednje-Banatski,1.0,1.0,1.0
+Serbia and Temeser Banat,Gross-Becskerek,"Becskerek, Gross-, Umgebung",SRB:Srednje-Banatski,1.0,1.0,1.0
+Serbia and Temeser Banat,Gross-Becskerek,Billet,ROU:Arad,0.0,0.203,0.102
+Serbia and Temeser Banat,Gross-Becskerek,Billet,ROU:Timis,1.0,0.797,0.898
+Serbia and Temeser Banat,Gross-Becskerek,Kanizsa (Türkisch),ROU:Timis,0.0,0.175,0.088
+Serbia and Temeser Banat,Gross-Becskerek,Kanizsa (Türkisch),SRB:Severno-Banatski,1.0,0.825,0.912
+Serbia and Temeser Banat,Gross-Becskerek,Hatzfeld,ROU:Timis,1.0,0.774,0.887
+Serbia and Temeser Banat,Gross-Becskerek,Hatzfeld,SRB:Severno-Banatski,0.0,0.044,0.022
+Serbia and Temeser Banat,Gross-Becskerek,Hatzfeld,SRB:Srednje-Banatski,0.0,0.182,0.091
+Serbia and Temeser Banat,Gross-Becskerek,"Kikinda, Gross-",ROU:Timis,0.0,0.25,0.125
+Serbia and Temeser Banat,Gross-Becskerek,"Kikinda, Gross-",SRB:Severno-Banatski,1.0,0.727,0.864
+Serbia and Temeser Banat,Gross-Becskerek,"Kikinda, Gross-",SRB:Srednje-Banatski,0.0,0.023,0.011
+Serbia and Temeser Banat,Gross-Becskerek,"Sz. Miklós, Gross-",HUN:Csongrád,0.0,0.097,0.048
+Serbia and Temeser Banat,Gross-Becskerek,"Sz. Miklós, Gross-",ROU:Arad,0.0,0.12,0.06
+Serbia and Temeser Banat,Gross-Becskerek,"Sz. Miklós, Gross-",ROU:Timis,1.0,0.783,0.891
+Serbia and Temeser Banat,Gross-Becskerek,Modos,ROU:Timis,0.0,0.533,0.267
+Serbia and Temeser Banat,Gross-Becskerek,Modos,SRB:Južno-Banatski,0.0,0.076,0.038
+Serbia and Temeser Banat,Gross-Becskerek,Modos,SRB:Srednje-Banatski,1.0,0.391,0.696
+Serbia and Temeser Banat,Lugos,Bogsán,ROU:Caras-Severin,1.0,0.888,0.944
+Serbia and Temeser Banat,Lugos,Bogsán,ROU:Timis,0.0,0.112,0.056
+Serbia and Temeser Banat,Lugos,Facset,ROU:Arad,0.0,0.364,0.182
+Serbia and Temeser Banat,Lugos,Facset,ROU:Hunedoara,0.0,0.036,0.018
+Serbia and Temeser Banat,Lugos,Facset,ROU:Timis,1.0,0.6,0.8
+Serbia and Temeser Banat,Lugos,Lugos,ROU:Caras-Severin,0.0,0.035,0.018
+Serbia and Temeser Banat,Lugos,Lugos,ROU:Timis,1.0,0.965,0.982
+Serbia and Temeser Banat,Lugos,Oravicza,ROU:Caras-Severin,1.0,1.0,1.0
+Serbia and Temeser Banat,Neusatz,"Becse, Alt-",SRB:Južno-Bački,1.0,1.0,1.0
+Serbia and Temeser Banat,Neusatz,Illok,HRV:Vukovarsko-Srijemska,1.0,0.475,0.737
+Serbia and Temeser Banat,Neusatz,Illok,SRB:Južno-Bački,0.0,0.178,0.089
+Serbia and Temeser Banat,Neusatz,Illok,SRB:Sremski,0.0,0.347,0.174
+Serbia and Temeser Banat,Neusatz,"Neusatz, Stadt",SRB:Južno-Bački,1.0,1.0,1.0
+Serbia and Temeser Banat,Neusatz,"Neusatz, Umgebung",SRB:Južno-Bački,1.0,1.0,1.0
+Serbia and Temeser Banat,Neusatz,"Palanka, Alt-",SRB:Južno-Bački,1.0,0.893,0.947
+Serbia and Temeser Banat,Neusatz,"Palanka, Alt-",SRB:Zapadno-Bački,0.0,0.107,0.053
+Serbia and Temeser Banat,Neusatz,Ruma,SRB:Sremski,1.0,1.0,1.0
+Serbia and Temeser Banat,Temesvár,"Arad, Neu-",ROU:Arad,1.0,0.965,0.983
+Serbia and Temeser Banat,Temesvár,"Arad, Neu-",ROU:Timis,0.0,0.035,0.017
+Serbia and Temeser Banat,Temesvár,Buziás,ROU:Caras-Severin,0.0,0.112,0.056
+Serbia and Temeser Banat,Temesvár,Buziás,ROU:Timis,1.0,0.888,0.944
+Serbia and Temeser Banat,Temesvár,Csakova,ROU:Timis,1.0,1.0,1.0
+Serbia and Temeser Banat,Temesvár,Lippa,ROU:Arad,1.0,0.751,0.875
+Serbia and Temeser Banat,Temesvár,Lippa,ROU:Timis,0.0,0.249,0.125
+Serbia and Temeser Banat,Temesvár,"Werschetz, Stadt",ROU:Caras-Severin,0.0,0.122,0.0
+Serbia and Temeser Banat,Temesvár,"Werschetz, Stadt",ROU:Timis,0.0,0.361,0.0
+Serbia and Temeser Banat,Temesvár,"Werschetz, Stadt",SRB:Južno-Banatski,1.0,0.517,1.0
+Serbia and Temeser Banat,Temesvár,"Werschetz, Umgebung",ROU:Caras-Severin,0.0,0.122,0.061
+Serbia and Temeser Banat,Temesvár,"Werschetz, Umgebung",ROU:Timis,0.0,0.361,0.181
+Serbia and Temeser Banat,Temesvár,"Werschetz, Umgebung",SRB:Južno-Banatski,1.0,0.517,0.759
+Serbia and Temeser Banat,Zombor,Apatin,SRB:Južno-Bački,0.0,0.053,0.027
+Serbia and Temeser Banat,Zombor,Apatin,SRB:Zapadno-Bački,1.0,0.947,0.973
+Serbia and Temeser Banat,Zombor,Baja,HUN:Bács-Kiskun,1.0,0.924,0.962
+Serbia and Temeser Banat,Zombor,Baja,HUN:Tolna,0.0,0.076,0.038
+Serbia and Temeser Banat,Zombor,Kula,SRB:Južno-Bački,0.0,0.347,0.173
+Serbia and Temeser Banat,Zombor,Kula,SRB:Severno-Bački,0.0,0.296,0.148
+Serbia and Temeser Banat,Zombor,Kula,SRB:Zapadno-Bački,1.0,0.357,0.679
+Serbia and Temeser Banat,Zombor,"Maria-Theresiopel, Stadt",HUN:Bács-Kiskun,0.0,0.255,0.0
+Serbia and Temeser Banat,Zombor,"Maria-Theresiopel, Stadt",HUN:Csongrád,0.0,0.205,0.0
+Serbia and Temeser Banat,Zombor,"Maria-Theresiopel, Stadt",SRB:Severno-Banatski,0.0,0.049,0.0
+Serbia and Temeser Banat,Zombor,"Maria-Theresiopel, Stadt",SRB:Severno-Bački,1.0,0.491,1.0
+Serbia and Temeser Banat,Zombor,"Maria-Theresiopel, Umgebung",HUN:Bács-Kiskun,0.0,0.255,0.128
+Serbia and Temeser Banat,Zombor,"Maria-Theresiopel, Umgebung",HUN:Csongrád,0.0,0.205,0.103
+Serbia and Temeser Banat,Zombor,"Maria-Theresiopel, Umgebung",SRB:Severno-Banatski,0.0,0.049,0.024
+Serbia and Temeser Banat,Zombor,"Maria-Theresiopel, Umgebung",SRB:Severno-Bački,1.0,0.491,0.746
+Serbia and Temeser Banat,Zombor,Zenta,SRB:Severno-Banatski,1.0,0.947,0.973
+Serbia and Temeser Banat,Zombor,Zenta,SRB:Severno-Bački,0.0,0.053,0.027
+Serbia and Temeser Banat,Zombor,"Zombor, Stadt",SRB:Severno-Bački,0.0,0.085,0.0
+Serbia and Temeser Banat,Zombor,"Zombor, Stadt",SRB:Zapadno-Bački,1.0,0.915,1.0
+Serbia and Temeser Banat,Zombor,"Zombor, Umgebung",SRB:Severno-Bački,0.0,0.085,0.042
+Serbia and Temeser Banat,Zombor,"Zombor, Umgebung",SRB:Zapadno-Bački,1.0,0.915,0.958
+Transylvania,"Hermannstadt, Stadt","Hermannstadt, Stadt",ROU:Sibiu,1.0,1.0,1.0
+Transylvania,Hermannstadt,"Hermannstadt, Umgebung",ROU:Sibiu,1.0,1.0,1.0
+Transylvania,Bistritz,Bethlen,ROU:Bistrita-Nasaud,1.0,1.0,1.0
+Transylvania,Bistritz,Bistritz,ROU:Bistrita-Nasaud,1.0,1.0,1.0
+Transylvania,Bistritz,Borgoprund,ROU:Bistrita-Nasaud,1.0,0.927,0.964
+Transylvania,Bistritz,Borgoprund,ROU:Mures,0.0,0.056,0.028
+Transylvania,Bistritz,Borgoprund,ROU:Suceava,0.0,0.017,0.008
+Transylvania,Bistritz,Görgeny Szt. Imre,ROU:Mures,1.0,1.0,1.0
+Transylvania,Bistritz,Lechnitz,ROU:Bistrita-Nasaud,1.0,1.0,1.0
+Transylvania,Bistritz,Naszód,ROU:Bistrita-Nasaud,1.0,1.0,1.0
+Transylvania,Bistritz,"Regen, Sächsisch-",ROU:Mures,1.0,1.0,1.0
+Transylvania,Bistritz,"Rodna, Alt-",ROU:Bistrita-Nasaud,1.0,0.716,0.858
+Transylvania,Bistritz,"Rodna, Alt-",ROU:Maramures,0.0,0.139,0.069
+Transylvania,Bistritz,"Rodna, Alt-",ROU:Suceava,0.0,0.145,0.073
+Transylvania,Bistritz,"Schogen, Gross-",ROU:Bistrita-Nasaud,1.0,0.797,0.899
+Transylvania,Bistritz,"Schogen, Gross-",ROU:Mures,0.0,0.203,0.101
+Transylvania,Bistritz,Teckendorf,ROU:Bistrita-Nasaud,1.0,0.884,0.942
+Transylvania,Bistritz,Teckendorf,ROU:Mures,0.0,0.116,0.058
+Transylvania,Broos,Broos,ROU:Alba,0.0,0.436,0.218
+Transylvania,Broos,Broos,ROU:Hunedoara,1.0,0.564,0.782
+Transylvania,Broos,Déva,ROU:Hunedoara,1.0,1.0,1.0
+Transylvania,Broos,Halmágy,ROU:Alba,0.0,0.089,0.044
+Transylvania,Broos,Halmágy,ROU:Arad,1.0,0.469,0.734
+Transylvania,Broos,Halmágy,ROU:Bihor,0.0,0.269,0.134
+Transylvania,Broos,Halmágy,ROU:Hunedoara,0.0,0.173,0.087
+Transylvania,Broos,Hatszeg,ROU:Caras-Severin,0.0,0.04,0.02
+Transylvania,Broos,Hatszeg,ROU:Hunedoara,1.0,0.96,0.98
+Transylvania,Broos,"Illye, Maros-",ROU:Arad,0.0,0.094,0.047
+Transylvania,Broos,"Illye, Maros-",ROU:Hunedoara,1.0,0.868,0.934
+Transylvania,Broos,"Illye, Maros-",ROU:Timis,0.0,0.038,0.019
+Transylvania,Broos,Körösbánya,ROU:Hunedoara,1.0,1.0,1.0
+Transylvania,Broos,Puj,ROU:Alba,0.0,0.034,0.017
+Transylvania,Broos,Puj,ROU:Hunedoara,1.0,0.966,0.983
+Transylvania,Broos,"Solymos, Maros-",ROU:Hunedoara,1.0,1.0,1.0
+Transylvania,Broos,Vajda-Hunyad,ROU:Hunedoara,1.0,1.0,1.0
+Transylvania,Déés,Dees,ROU:Cluj,1.0,1.0,1.0
+Transylvania,Déés,Kápolnak-Monostor,ROU:Maramures,1.0,1.0,1.0
+Transylvania,Déés,"Lápos, Magyar-",ROU:Bistrita-Nasaud,0.0,0.074,0.037
+Transylvania,Déés,"Lápos, Magyar-",ROU:Maramures,1.0,0.926,0.963
+Transylvania,Déés,Mocs,ROU:Bistrita-Nasaud,0.0,0.132,0.066
+Transylvania,Déés,Mocs,ROU:Cluj,1.0,0.868,0.934
+Transylvania,Déés,Retteg,ROU:Bistrita-Nasaud,1.0,0.685,0.842
+Transylvania,Déés,Retteg,ROU:Cluj,0.0,0.315,0.158
+Transylvania,Déés,Semesnye,ROU:Cluj,0.0,0.191,0.096
+Transylvania,Déés,Semesnye,ROU:Salaj,1.0,0.809,0.904
+Transylvania,Déés,"Somkut, Nagy-",ROU:Maramures,1.0,1.0,1.0
+Transylvania,Déés,Szamos-Ujvár,ROU:Cluj,1.0,1.0,1.0
+Transylvania,Hermannstadt,Agnethlen,ROU:Sibiu,1.0,1.0,1.0
+Transylvania,Hermannstadt,Elisabethstadt,ROU:Mures,0.0,0.434,0.217
+Transylvania,Hermannstadt,Elisabethstadt,ROU:Sibiu,1.0,0.566,0.783
+Transylvania,Hermannstadt,Frek,ROU:Sibiu,1.0,1.0,1.0
+Transylvania,Hermannstadt,Leschkirch,ROU:Sibiu,1.0,1.0,1.0
+Transylvania,Hermannstadt,Markt-Schelken,ROU:Alba,0.0,0.175,0.087
+Transylvania,Hermannstadt,Markt-Schelken,ROU:Sibiu,1.0,0.825,0.913
+Transylvania,Hermannstadt,Mediasch,ROU:Sibiu,1.0,1.0,1.0
+Transylvania,Hermannstadt,Mühlbach,ROU:Alba,1.0,1.0,1.0
+Transylvania,Hermannstadt,Orlath,ROU:Alba,0.0,0.015,0.007
+Transylvania,Hermannstadt,Orlath,ROU:Sibiu,1.0,0.985,0.993
+Transylvania,Hermannstadt,Reussmarkt,ROU:Alba,0.0,0.255,0.127
+Transylvania,Hermannstadt,Reussmarkt,ROU:Sibiu,1.0,0.745,0.873
+Transylvania,Hermannstadt,Schässburg,ROU:Mures,1.0,1.0,1.0
+Transylvania,Hermannstadt,"Schenk, Gross-",ROU:Brasov,1.0,0.563,0.781
+Transylvania,Hermannstadt,"Schenk, Gross-",ROU:Sibiu,0.0,0.437,0.219
+Transylvania,Karlsburg,Abrudbánya,ROU:Alba,1.0,0.802,0.901
+Transylvania,Karlsburg,Abrudbánya,ROU:Cluj,0.0,0.056,0.028
+Transylvania,Karlsburg,Abrudbánya,ROU:Hunedoara,0.0,0.143,0.071
+Transylvania,Karlsburg,Algyógy,ROU:Alba,0.0,0.59,0.295
+Transylvania,Karlsburg,Algyógy,ROU:Hunedoara,1.0,0.41,0.705
+Transylvania,Karlsburg,Blasendorf,ROU:Alba,1.0,1.0,1.0
+Transylvania,Karlsburg,"Enyed, Gross-",ROU:Alba,1.0,1.0,1.0
+Transylvania,Karlsburg,Karlsburg,ROU:Alba,1.0,1.0,1.0
+Transylvania,Karlsburg,Tövis,ROU:Alba,1.0,1.0,1.0
+Transylvania,Klausenburg,Bagyon,ROU:Alba,0.0,0.247,0.124
+Transylvania,Klausenburg,Bagyon,ROU:Cluj,1.0,0.753,0.876
+Transylvania,Klausenburg,Bánfy-Hunyad,ROU:Bihor,0.0,0.027,0.013
+Transylvania,Klausenburg,Bánfy-Hunyad,ROU:Cluj,1.0,0.864,0.932
+Transylvania,Klausenburg,Bánfy-Hunyad,ROU:Salaj,0.0,0.11,0.055
+Transylvania,Klausenburg,Gyalú,ROU:Cluj,1.0,1.0,1.0
+Transylvania,Klausenburg,Klausenburg,ROU:Cluj,1.0,1.0,1.0
+Transylvania,Klausenburg,Thorda (Thorenburg),ROU:Cluj,1.0,1.0,1.0
+Transylvania,Klausenburg,Válaszut,ROU:Cluj,1.0,1.0,1.0
+Transylvania,Kronstadt,Barátos,ROU:Covasna,1.0,1.0,1.0
+Transylvania,Kronstadt,Fogaras,ROU:Brasov,1.0,1.0,1.0
+Transylvania,Kronstadt,Hoszufalu,ROU:Brasov,1.0,1.0,1.0
+Transylvania,Kronstadt,Kronstadt,ROU:Brasov,1.0,1.0,1.0
+Transylvania,Kronstadt,Marienburg,ROU:Brasov,1.0,0.806,0.903
+Transylvania,Kronstadt,Marienburg,ROU:Covasna,0.0,0.194,0.097
+Transylvania,Kronstadt,Reps,ROU:Brasov,1.0,1.0,1.0
+Transylvania,Kronstadt,Sárkany,ROU:Brasov,1.0,1.0,1.0
+Transylvania,Kronstadt,Sepsi-Sz. György,ROU:Covasna,1.0,1.0,1.0
+Transylvania,Kronstadt,Törzburg,ROU:Brasov,1.0,1.0,1.0
+Transylvania,Kronstadt,"Vásárhely, Kézdi-",ROU:Covasna,1.0,1.0,1.0
+Transylvania,Szilágy-Somlyó,Hidalmás,ROU:Cluj,0.0,0.201,0.101
+Transylvania,Szilágy-Somlyó,Hidalmás,ROU:Salaj,1.0,0.799,0.899
+Transylvania,Szilágy-Somlyó,Szilágy-Cseh,ROU:Maramures,0.0,0.311,0.156
+Transylvania,Szilágy-Somlyó,Szilágy-Cseh,ROU:Salaj,1.0,0.453,0.727
+Transylvania,Szilágy-Somlyó,Szilágy-Cseh,ROU:Satu Mare,0.0,0.235,0.118
+Transylvania,Szilágy-Somlyó,Szilágy-Somlyó,ROU:Salaj,1.0,1.0,1.0
+Transylvania,Szilágy-Somlyó,Tasnád,ROU:Bihor,0.0,0.054,0.027
+Transylvania,Szilágy-Somlyó,Tasnád,ROU:Satu Mare,1.0,0.946,0.973
+Transylvania,Szilágy-Somlyó,Ziláh,ROU:Salaj,1.0,1.0,1.0
+Transylvania,Szilágy-Somlyó,Zovány,ROU:Bihor,0.0,0.227,0.114
+Transylvania,Szilágy-Somlyó,Zovány,ROU:Salaj,1.0,0.773,0.886
+Transylvania,Udvárhely,Barót,ROU:Brasov,0.0,0.291,0.146
+Transylvania,Udvárhely,Barót,ROU:Covasna,1.0,0.633,0.817
+Transylvania,Udvárhely,Barót,ROU:Harghita,0.0,0.076,0.038
+Transylvania,Udvárhely,Csik-Szereda,ROU:Harghita,1.0,1.0,1.0
+Transylvania,Udvárhely,Györgyó Sz. Miklós,ROU:Harghita,1.0,1.0,1.0
+Transylvania,Udvárhely,"Kereszt., Székely-",ROU:Harghita,1.0,0.609,0.805
+Transylvania,Udvárhely,"Kereszt., Székely-",ROU:Mures,0.0,0.391,0.195
+Transylvania,Udvárhely,Kozmás,ROU:Harghita,1.0,1.0,1.0
+Transylvania,Udvárhely,"Udvarhely, Székely-",ROU:Harghita,1.0,1.0,1.0
+Transylvania,Maros-Vásárhely,Dicsö-Sz. Marton,ROU:Alba,0.0,0.092,0.046
+Transylvania,Maros-Vásárhely,Dicsö-Sz. Marton,ROU:Mures,1.0,0.908,0.954
+Transylvania,Maros-Vásárhely,"Madaras, Mezö-",ROU:Mures,1.0,1.0,1.0
+Transylvania,Maros-Vásárhely,Makfalva,ROU:Harghita,0.0,0.135,0.068
+Transylvania,Maros-Vásárhely,Makfalva,ROU:Mures,1.0,0.865,0.932
+Transylvania,Maros-Vásárhely,Radnoth,ROU:Mures,1.0,1.0,1.0
+Transylvania,Maros-Vásárhely,"Vásárhely, Maros-",ROU:Mures,1.0,1.0,1.0
+Transylvania,Maros-Vásárhely,Zah,ROU:Cluj,0.0,0.207,0.104
+Transylvania,Maros-Vásárhely,Zah,ROU:Mures,1.0,0.793,0.896
+Styria,"Gratz, Stadt","Gratz, Stadt",AUT:Steiermark,1.0,1.0,1.0
+Styria,Gratz,"Gratz, Umgebung",AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,Aflenz,AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,Aussee,AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,Bruck a. d. Mur,AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,Eisenerz,AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,St. Gallen,AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,Gröbming,AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,Irdning,AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,Judenburg,AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,Kindberg,AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,Knittelfeld,AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,Leoben,AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,Liezen,AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,Mariazell,AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,Mautern,AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,Murau,AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,Mürzzuschlag,AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,Neumarkt,AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,Obdach,AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,Rottenmann,AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,Schladming,AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,"Wölz, Ober-",AUT:Steiermark,1.0,1.0,1.0
+Styria,Bruck,"Zeiring, Ober-",AUT:Steiermark,1.0,1.0,1.0
+Styria,Gratz,Arnfels,AUT:Steiermark,1.0,0.941,0.971
+Styria,Gratz,Arnfels,SVN:all,0.0,0.059,0.029
+Styria,Gratz,Birkfeld,AUT:Steiermark,1.0,1.0,1.0
+Styria,Gratz,Eibiswald,AUT:Steiermark,1.0,1.0,1.0
+Styria,Gratz,Fehring,AUT:Steiermark,1.0,1.0,1.0
+Styria,Gratz,Feldbach,AUT:Steiermark,1.0,1.0,1.0
+Styria,Gratz,Friedberg,AUT:Steiermark,1.0,1.0,1.0
+Styria,Gratz,Frohnleiten,AUT:Steiermark,1.0,1.0,1.0
+Styria,Gratz,Fürstenfeld,AUT:Steiermark,1.0,1.0,1.0
+Styria,Gratz,Gleisdorf,AUT:Steiermark,1.0,1.0,1.0
+Styria,Gratz,Hartberg,AUT:Steiermark,1.0,1.0,1.0
+Styria,Gratz,Kirchbach,AUT:Steiermark,1.0,1.0,1.0
+Styria,Gratz,"Landsberg, Deutsch-",AUT:Steiermark,1.0,1.0,1.0
+Styria,Gratz,Leibnitz,AUT:Steiermark,1.0,1.0,1.0
+Styria,Gratz,Mureck,AUT:Steiermark,1.0,0.619,0.809
+Styria,Gratz,Mureck,SVN:all,0.0,0.381,0.191
+Styria,Gratz,Pöllau,AUT:Steiermark,1.0,1.0,1.0
+Styria,Gratz,Radkersburg,AUT:Steiermark,1.0,0.663,0.831
+Styria,Gratz,Radkersburg,SVN:all,0.0,0.337,0.169
+Styria,Gratz,Stainz,AUT:Steiermark,1.0,1.0,1.0
+Styria,Gratz,Voitsberg,AUT:Steiermark,1.0,1.0,1.0
+Styria,Gratz,Vorau,AUT:Steiermark,1.0,1.0,1.0
+Styria,Gratz,Weiz,AUT:Steiermark,1.0,1.0,1.0
+Styria,Gratz,Wildon,AUT:Steiermark,1.0,1.0,1.0
+Styria,Marburg,Cilli,SVN:all,1.0,1.0,1.0
+Styria,Marburg,Drachenburg,SVN:all,1.0,1.0,1.0
+Styria,Marburg,Erlachstein,SVN:all,1.0,1.0,1.0
+Styria,Marburg,"Feistritz, Windisch-",SVN:all,1.0,1.0,1.0
+Styria,Marburg,Franz,SVN:all,1.0,1.0,1.0
+Styria,Marburg,Friedau,SVN:all,1.0,1.0,1.0
+Styria,Marburg,Gonobitz,SVN:all,1.0,1.0,1.0
+Styria,Marburg,St. Leonhard,SVN:all,1.0,1.0,1.0
+Styria,Marburg,Lichtenwald,SVN:all,1.0,1.0,1.0
+Styria,Marburg,Luttenberg,SVN:all,1.0,1.0,1.0
+Styria,Marburg,Mahrenberg,SVN:all,1.0,1.0,1.0
+Styria,Marburg,Marburg,SVN:all,1.0,1.0,1.0
+Styria,Marburg,Oberburg,SVN:all,1.0,1.0,1.0
+Styria,Marburg,Pettau,SVN:all,1.0,1.0,1.0
+Styria,Marburg,"Radkersburg, Ober-",SVN:all,1.0,1.0,1.0
+Styria,Marburg,Rann,SVN:all,1.0,1.0,1.0
+Styria,Marburg,Rohitsch,SVN:all,1.0,1.0,1.0
+Styria,Marburg,Schönstein,SVN:all,1.0,1.0,1.0
+Styria,Marburg,Tüffer,SVN:all,1.0,1.0,1.0
+Styria,Marburg,Windischgratz,SVN:all,1.0,1.0,1.0
+Tyrol and Vorarlberg,"Innsbruck, Stadt","Innsbruck, Stadt",AUT:Tirol,1.0,1.0,1.0
+Tyrol and Vorarlberg,Innsbruck,"Innsbruck, Umgebung",AUT:Tirol,1.0,1.0,1.0
+Tyrol and Vorarlberg,Bregenz,Bludenz,AUT:Vorarlberg,1.0,1.0,1.0
+Tyrol and Vorarlberg,Bregenz,Bregenz,AUT:Vorarlberg,1.0,1.0,1.0
+Tyrol and Vorarlberg,Bregenz,Bregenzerwald,AUT:Vorarlberg,1.0,1.0,1.0
+Tyrol and Vorarlberg,Bregenz,Dornbirn,AUT:Vorarlberg,1.0,1.0,1.0
+Tyrol and Vorarlberg,Bregenz,Felkirch,AUT:Vorarlberg,1.0,1.0,1.0
+Tyrol and Vorarlberg,Bregenz,Schruns,AUT:Tirol,0.0,0.165,0.0
+Tyrol and Vorarlberg,Bregenz,Schruns,AUT:Vorarlberg,1.0,0.835,1.0
+Tyrol and Vorarlberg,Brixen,Ampezzo,ITA:Belluno,1.0,0.846,1.0
+Tyrol and Vorarlberg,Brixen,Ampezzo,ITA:Bolzano,0.0,0.154,0.0
+Tyrol and Vorarlberg,Brixen,"Botzen, Stadt",ITA:Bolzano,1.0,1.0,1.0
+Tyrol and Vorarlberg,Brixen,"Botzen, Umgebung",ITA:Bolzano,1.0,1.0,1.0
+Tyrol and Vorarlberg,Brixen,Brixen,ITA:Bolzano,1.0,1.0,1.0
+Tyrol and Vorarlberg,Brixen,Bruneck,ITA:Bolzano,1.0,1.0,1.0
+Tyrol and Vorarlberg,Brixen,Buchenstein,ITA:Belluno,1.0,0.511,1.0
+Tyrol and Vorarlberg,Brixen,Buchenstein,ITA:Bolzano,0.0,0.41,0.0
+Tyrol and Vorarlberg,Brixen,Buchenstein,ITA:Trento,0.0,0.079,0.0
+Tyrol and Vorarlberg,Brixen,Enneberg,ITA:Bolzano,1.0,1.0,1.0
+Tyrol and Vorarlberg,Brixen,Glurns,ITA:Bolzano,1.0,1.0,1.0
+Tyrol and Vorarlberg,Brixen,Kaltern,ITA:Bolzano,1.0,0.768,1.0
+Tyrol and Vorarlberg,Brixen,Kaltern,ITA:Trento,0.0,0.232,0.0
+Tyrol and Vorarlberg,Brixen,Kastelruth,ITA:Bolzano,1.0,1.0,1.0
+Tyrol and Vorarlberg,Brixen,Klausen,ITA:Bolzano,1.0,1.0,1.0
+Tyrol and Vorarlberg,Brixen,Lana,ITA:Bolzano,1.0,1.0,1.0
+Tyrol and Vorarlberg,Brixen,Lienz,AUT:Tirol,1.0,1.0,1.0
+Tyrol and Vorarlberg,Brixen,Meran,AUT:Tirol,0.0,0.017,0.0
+Tyrol and Vorarlberg,Brixen,Meran,ITA:Bolzano,1.0,0.983,1.0
+Tyrol and Vorarlberg,Brixen,Neumarkt,ITA:Bolzano,1.0,1.0,1.0
+Tyrol and Vorarlberg,Brixen,Passeier,AUT:Tirol,0.0,0.29,0.0
+Tyrol and Vorarlberg,Brixen,Passeier,ITA:Bolzano,1.0,0.71,1.0
+Tyrol and Vorarlberg,Brixen,Sarnthal,ITA:Bolzano,1.0,1.0,1.0
+Tyrol and Vorarlberg,Brixen,Schlanders,ITA:Bolzano,1.0,0.989,1.0
+Tyrol and Vorarlberg,Brixen,Schlanders,ITA:Trento,0.0,0.011,0.0
+Tyrol and Vorarlberg,Brixen,Sillian,AUT:Tirol,1.0,0.702,1.0
+Tyrol and Vorarlberg,Brixen,Sillian,ITA:Bolzano,0.0,0.298,0.0
+Tyrol and Vorarlberg,Brixen,Sterzing,ITA:Bolzano,1.0,1.0,1.0
+Tyrol and Vorarlberg,Brixen,Taufers,AUT:Tirol,0.0,0.125,0.0
+Tyrol and Vorarlberg,Brixen,Taufers,ITA:Bolzano,1.0,0.875,1.0
+Tyrol and Vorarlberg,Brixen,Welsberg,ITA:Bolzano,1.0,1.0,1.0
+Tyrol and Vorarlberg,Brixen,Windisch-Matrei,AUT:Tirol,1.0,1.0,1.0
+Tyrol and Vorarlberg,Innsbruck,Fügen,AUT:Tirol,1.0,1.0,1.0
+Tyrol and Vorarlberg,Innsbruck,Hall,AUT:Tirol,1.0,1.0,1.0
+Tyrol and Vorarlberg,Innsbruck,Hopfgarten,AUT:Tirol,1.0,1.0,1.0
+Tyrol and Vorarlberg,Innsbruck,Imst,AUT:Tirol,1.0,1.0,1.0
+Tyrol and Vorarlberg,Innsbruck,Kitzbichl,AUT:Tirol,1.0,1.0,1.0
+Tyrol and Vorarlberg,Innsbruck,Kufstein,AUT:Tirol,1.0,1.0,1.0
+Tyrol and Vorarlberg,Innsbruck,Landek,AUT:Tirol,1.0,1.0,1.0
+Tyrol and Vorarlberg,Innsbruck,Mieders,AUT:Tirol,1.0,1.0,1.0
+Tyrol and Vorarlberg,Innsbruck,Nauders,AUT:Tirol,1.0,0.95,1.0
+Tyrol and Vorarlberg,Innsbruck,Nauders,ITA:Bolzano,0.0,0.05,0.0
+Tyrol and Vorarlberg,Innsbruck,Rattenberg,AUT:Tirol,1.0,1.0,1.0
+Tyrol and Vorarlberg,Innsbruck,Reutte,AUT:Tirol,1.0,1.0,1.0
+Tyrol and Vorarlberg,Innsbruck,Ried,AUT:Tirol,1.0,1.0,1.0
+Tyrol and Vorarlberg,Innsbruck,Schwaz,AUT:Tirol,1.0,1.0,1.0
+Tyrol and Vorarlberg,Innsbruck,Silz,AUT:Tirol,1.0,1.0,1.0
+Tyrol and Vorarlberg,Innsbruck,Steinach,AUT:Tirol,1.0,1.0,1.0
+Tyrol and Vorarlberg,Innsbruck,Telfs,AUT:Tirol,1.0,1.0,1.0
+Tyrol and Vorarlberg,Innsbruck,Zell im Zillerthal,AUT:Tirol,1.0,1.0,1.0
+Tyrol and Vorarlberg,Trient,Ala,ITA:Trento,1.0,1.0,1.0
+Tyrol and Vorarlberg,Trient,Arco,ITA:Trento,1.0,1.0,1.0
+Tyrol and Vorarlberg,Trient,Borgo,ITA:Trento,1.0,1.0,1.0
+Tyrol and Vorarlberg,Trient,Cavalese,ITA:Bolzano,0.0,0.325,0.0
+Tyrol and Vorarlberg,Trient,Cavalese,ITA:Trento,1.0,0.675,1.0
+Tyrol and Vorarlberg,Trient,Cembra,ITA:Trento,1.0,1.0,1.0
+Tyrol and Vorarlberg,Trient,Civezzano,ITA:Trento,1.0,1.0,1.0
+Tyrol and Vorarlberg,Trient,Cles,ITA:Trento,1.0,1.0,1.0
+Tyrol and Vorarlberg,Trient,Condino,ITA:Trento,1.0,1.0,1.0
+Tyrol and Vorarlberg,Trient,Fassa,ITA:Bolzano,0.0,0.288,0.0
+Tyrol and Vorarlberg,Trient,Fassa,ITA:Trento,1.0,0.712,1.0
+Tyrol and Vorarlberg,Trient,Fondo,ITA:Bolzano,0.0,0.257,0.0
+Tyrol and Vorarlberg,Trient,Fondo,ITA:Trento,1.0,0.743,1.0
+Tyrol and Vorarlberg,Trient,Lavis,ITA:Trento,1.0,1.0,1.0
+Tyrol and Vorarlberg,Trient,Levico,ITA:Trento,1.0,1.0,1.0
+Tyrol and Vorarlberg,Trient,Malè,ITA:Bolzano,0.0,0.081,0.0
+Tyrol and Vorarlberg,Trient,Malè,ITA:Trento,1.0,0.919,1.0
+Tyrol and Vorarlberg,Trient,Mezzolombardo,ITA:Trento,1.0,1.0,1.0
+Tyrol and Vorarlberg,Trient,Mori,ITA:Trento,1.0,1.0,1.0
+Tyrol and Vorarlberg,Trient,Nogaredo,ITA:Trento,1.0,1.0,1.0
+Tyrol and Vorarlberg,Trient,Pergine,ITA:Trento,1.0,1.0,1.0
+Tyrol and Vorarlberg,Trient,Primiero,ITA:Belluno,0.0,0.174,0.0
+Tyrol and Vorarlberg,Trient,Primiero,ITA:Trento,1.0,0.826,1.0
+Tyrol and Vorarlberg,Trient,Riva,ITA:Trento,1.0,1.0,1.0
+Tyrol and Vorarlberg,Trient,Roveredo,ITA:Trento,1.0,1.0,1.0
+Tyrol and Vorarlberg,Trient,Stenico,ITA:Trento,1.0,1.0,1.0
+Tyrol and Vorarlberg,Trient,Strigno,ITA:Trento,1.0,1.0,1.0
+Tyrol and Vorarlberg,Trient,Tione,ITA:Trento,1.0,1.0,1.0
+Tyrol and Vorarlberg,Trient,"Trient, Stadt",ITA:Trento,1.0,1.0,1.0
+Tyrol and Vorarlberg,Trient,"Trient, Umgebung",ITA:Trento,1.0,1.0,1.0
+Tyrol and Vorarlberg,Trient,Vezzano,ITA:Trento,1.0,1.0,1.0
+"Hungary, Grosswardein","Grosswardein, Stadt","Grosswardein, Stadt",ROU:Bihor,1.0,1.0,1.0
+"Hungary, Grosswardein",Süd-Bihar,"Grosswardein, Umgebung",ROU:Bihor,1.0,1.0,1.0
+"Hungary, Grosswardein",Arad,"Arad, Stadt",ROU:Arad,1.0,1.0,1.0
+"Hungary, Grosswardein",Arad,"Arad, Umgebung",ROU:Arad,1.0,1.0,1.0
+"Hungary, Grosswardein",Arad,Butyin,ROU:Arad,1.0,1.0,1.0
+"Hungary, Grosswardein",Arad,"Jenö, Boros-",ROU:Arad,1.0,1.0,1.0
+"Hungary, Grosswardein",Arad,"Jenö, Kis-",ROU:Arad,1.0,1.0,1.0
+"Hungary, Grosswardein",Arad,Pankota,ROU:Arad,1.0,1.0,1.0
+"Hungary, Grosswardein",Arad,Radna,ROU:Arad,1.0,0.757,0.879
+"Hungary, Grosswardein",Arad,Radna,ROU:Timis,0.0,0.243,0.121
+"Hungary, Grosswardein",Békés-Csanád,Batonya,HUN:Békés,1.0,0.744,0.872
+"Hungary, Grosswardein",Békés-Csanád,Batonya,ROU:Arad,0.0,0.256,0.128
+"Hungary, Grosswardein",Békés-Csanád,Békés,HUN:Békés,1.0,1.0,1.0
+"Hungary, Grosswardein",Békés-Csanád,Csaba,HUN:Békés,1.0,1.0,1.0
+"Hungary, Grosswardein",Békés-Csanád,Gyula,HUN:Békés,1.0,0.909,0.955
+"Hungary, Grosswardein",Békés-Csanád,Gyula,ROU:Arad,0.0,0.091,0.045
+"Hungary, Grosswardein",Békés-Csanád,Mako,HUN:Csongrád,1.0,0.892,0.946
+"Hungary, Grosswardein",Békés-Csanád,Mako,ROU:Timis,0.0,0.108,0.054
+"Hungary, Grosswardein",Békés-Csanád,Szarvas,HUN:Békés,1.0,0.61,0.805
+"Hungary, Grosswardein",Békés-Csanád,Szarvas,HUN:Csongrád,0.0,0.043,0.021
+"Hungary, Grosswardein",Békés-Csanád,Szarvas,HUN:Jász-Nagykun-Szolnok,0.0,0.347,0.174
+"Hungary, Grosswardein",Békés-Csanád,Szeghalom,HUN:Békés,1.0,0.77,0.885
+"Hungary, Grosswardein",Békés-Csanád,Szeghalom,HUN:Hajdú-Bihar,0.0,0.23,0.115
+"Hungary, Grosswardein",Nord-Bihar,"Debreczin, Stadt",HUN:Hajdú-Bihar,1.0,1.0,1.0
+"Hungary, Grosswardein",Nord-Bihar,"Debreczin, Umgebung",HUN:Hajdú-Bihar,1.0,1.0,1.0
+"Hungary, Grosswardein",Nord-Bihar,Derecske,HUN:Hajdú-Bihar,1.0,1.0,1.0
+"Hungary, Grosswardein",Nord-Bihar,Dioszeg,HUN:Hajdú-Bihar,0.0,0.447,0.224
+"Hungary, Grosswardein",Nord-Bihar,Dioszeg,ROU:Bihor,1.0,0.553,0.776
+"Hungary, Grosswardein",Nord-Bihar,"Dorog, Hajdú-",HUN:Hajdú-Bihar,1.0,0.9,0.95
+"Hungary, Grosswardein",Nord-Bihar,"Dorog, Hajdú-",HUN:Szabolcs-Szatmár-Bereg,0.0,0.1,0.05
+"Hungary, Grosswardein",Nord-Bihar,Püspök-Ladany,HUN:Békés,0.0,0.031,0.016
+"Hungary, Grosswardein",Nord-Bihar,Püspök-Ladany,HUN:Hajdú-Bihar,1.0,0.969,0.984
+"Hungary, Grosswardein",Süd-Bihar,Belényes,ROU:Arad,0.0,0.013,0.007
+"Hungary, Grosswardein",Süd-Bihar,Belényes,ROU:Bihor,1.0,0.987,0.993
+"Hungary, Grosswardein",Süd-Bihar,Elesd,ROU:Bihor,1.0,0.884,0.942
+"Hungary, Grosswardein",Süd-Bihar,Elesd,ROU:Cluj,0.0,0.03,0.015
+"Hungary, Grosswardein",Süd-Bihar,Elesd,ROU:Salaj,0.0,0.087,0.043
+"Hungary, Grosswardein",Süd-Bihar,"Keresztes, Mezö-",HUN:Hajdú-Bihar,1.0,0.832,0.916
+"Hungary, Grosswardein",Süd-Bihar,"Keresztes, Mezö-",ROU:Bihor,0.0,0.168,0.084
+"Hungary, Grosswardein",Süd-Bihar,Margita,ROU:Bihor,1.0,0.946,0.973
+"Hungary, Grosswardein",Süd-Bihar,Margita,ROU:Satu Mare,0.0,0.054,0.027
+"Hungary, Grosswardein",Süd-Bihar,"Szalonta, Nagy-",HUN:Békés,0.0,0.188,0.094
+"Hungary, Grosswardein",Süd-Bihar,"Szalonta, Nagy-",HUN:Hajdú-Bihar,0.0,0.039,0.02
+"Hungary, Grosswardein",Süd-Bihar,"Szalonta, Nagy-",ROU:Bihor,1.0,0.772,0.886
+"Hungary, Grosswardein",Süd-Bihar,Tenke,ROU:Arad,0.0,0.066,0.033
+"Hungary, Grosswardein",Süd-Bihar,Tenke,ROU:Bihor,1.0,0.934,0.967
+"Hungary, Grosswardein",Szabolcs,"Kalló, Nagy-",HUN:Hajdú-Bihar,0.0,0.225,0.113
+"Hungary, Grosswardein",Szabolcs,"Kalló, Nagy-",HUN:Szabolcs-Szatmár-Bereg,1.0,0.775,0.887
+"Hungary, Grosswardein",Szabolcs,Nyir-Bátor,HUN:Hajdú-Bihar,0.0,0.215,0.108
+"Hungary, Grosswardein",Szabolcs,Nyir-Bátor,HUN:Szabolcs-Szatmár-Bereg,1.0,0.785,0.892
+"Hungary, Grosswardein",Szabolcs,Nyir-Egyháza,HUN:Szabolcs-Szatmár-Bereg,1.0,1.0,1.0
+"Hungary, Grosswardein",Szabolcs,"Várda, Kis-",HUN:Borsod-Abaúj-Zemplén,0.0,0.099,0.049
+"Hungary, Grosswardein",Szabolcs,"Várda, Kis-",HUN:Szabolcs-Szatmár-Bereg,1.0,0.901,0.951
+"Hungary, Grosswardein",Szathmár,"Bánya, Nagy-, Stadt",ROU:Maramures,1.0,1.0,1.0
+"Hungary, Grosswardein",Szathmár,"Bánya, Nagy-, Umgebung",ROU:Maramures,1.0,1.0,1.0
+"Hungary, Grosswardein",Szathmár,Erdöd,ROU:Satu Mare,1.0,1.0,1.0
+"Hungary, Grosswardein",Szathmár,Fejer-Gyarmath,HUN:Szabolcs-Szatmár-Bereg,1.0,1.0,1.0
+"Hungary, Grosswardein",Szathmár,"Károly, Nagy-",HUN:Szabolcs-Szatmár-Bereg,0.0,0.27,0.135
+"Hungary, Grosswardein",Szathmár,"Károly, Nagy-",ROU:Satu Mare,1.0,0.73,0.865
+"Hungary, Grosswardein",Szathmár,Máté-Szalka,HUN:Szabolcs-Szatmár-Bereg,1.0,1.0,1.0
+"Hungary, Grosswardein",Szathmár,"Szathmár (Nemethi), Stadt",HUN:Szabolcs-Szatmár-Bereg,0.0,0.099,0.0
+"Hungary, Grosswardein",Szathmár,"Szathmár (Nemethi), Stadt",ROU:Satu Mare,1.0,0.901,1.0
+"Hungary, Grosswardein",Szathmár,"Szathmár (Nemethi), Umgebung",HUN:Szabolcs-Szatmár-Bereg,0.0,0.099,0.05
+"Hungary, Grosswardein",Szathmár,"Szathmár (Nemethi), Umgebung",ROU:Satu Mare,1.0,0.901,0.95
+"Hungary, Grosswardein",Szathmár,Szinyer-Varallya,ROU:Maramures,1.0,0.162,0.581
+"Hungary, Grosswardein",Szathmár,Szinyer-Varallya,ROU:Satu Mare,0.0,0.838,0.419
+"Hungary, Kaschau","Kaschau, Stadt","Kaschau, Stadt",SVK:Košický,1.0,1.0,1.0
+"Hungary, Kaschau",Abauj-Torna,"Kaschau, Umgebung",SVK:Košický,1.0,1.0,1.0
+"Hungary, Kaschau",Abauj-Torna,Mislye,HUN:Borsod-Abaúj-Zemplén,0.0,0.236,0.118
+"Hungary, Kaschau",Abauj-Torna,Mislye,SVK:Košický,1.0,0.764,0.882
+"Hungary, Kaschau",Abauj-Torna,Szántó,HUN:Borsod-Abaúj-Zemplén,1.0,1.0,1.0
+"Hungary, Kaschau",Abauj-Torna,Szepsi,HUN:Borsod-Abaúj-Zemplén,0.0,0.147,0.074
+"Hungary, Kaschau",Abauj-Torna,Szepsi,SVK:Košický,1.0,0.853,0.926
+"Hungary, Kaschau",Abauj-Torna,Szikszó,HUN:Borsod-Abaúj-Zemplén,1.0,1.0,1.0
+"Hungary, Kaschau",Abauj-Torna,Torna,HUN:Borsod-Abaúj-Zemplén,0.0,0.484,0.242
+"Hungary, Kaschau",Abauj-Torna,Torna,SVK:Košický,1.0,0.516,0.758
+"Hungary, Kaschau",Beregh-Ugocsa,"Almás, Kis-",UKR:Transcarpathia,1.0,1.0,1.0
+"Hungary, Kaschau",Beregh-Ugocsa,Beregszász,HUN:Szabolcs-Szatmár-Bereg,0.0,0.201,0.1
+"Hungary, Kaschau",Beregh-Ugocsa,Beregszász,UKR:Transcarpathia,1.0,0.799,0.9
+"Hungary, Kaschau",Beregh-Ugocsa,Halmi,HUN:Szabolcs-Szatmár-Bereg,0.0,0.174,0.087
+"Hungary, Kaschau",Beregh-Ugocsa,Halmi,ROU:Satu Mare,1.0,0.588,0.794
+"Hungary, Kaschau",Beregh-Ugocsa,Halmi,UKR:Transcarpathia,0.0,0.238,0.119
+"Hungary, Kaschau",Beregh-Ugocsa,Kászony,HUN:Szabolcs-Szatmár-Bereg,0.0,0.605,0.303
+"Hungary, Kaschau",Beregh-Ugocsa,Kászony,UKR:Transcarpathia,1.0,0.395,0.697
+"Hungary, Kaschau",Beregh-Ugocsa,Munkács,UKR:Transcarpathia,1.0,1.0,1.0
+"Hungary, Kaschau",Beregh-Ugocsa,"Szöllös, Nagy-",UKR:Transcarpathia,1.0,1.0,1.0
+"Hungary, Kaschau",Beregh-Ugocsa,"Vereczke, Unter-",UKR:Transcarpathia,1.0,1.0,1.0
+"Hungary, Kaschau",Gömör,Rima-Brezo,SVK:Banskobystrický,1.0,1.0,1.0
+"Hungary, Kaschau",Gömör,Rima-Szombath,HUN:Borsod-Abaúj-Zemplén,0.0,0.078,0.039
+"Hungary, Kaschau",Gömör,Rima-Szombath,SVK:Banskobystrický,1.0,0.922,0.961
+"Hungary, Kaschau",Gömör,"Röcze, Nagy-",SVK:Banskobystrický,1.0,0.764,0.882
+"Hungary, Kaschau",Gömör,"Röcze, Nagy-",SVK:Košický,0.0,0.236,0.118
+"Hungary, Kaschau",Gömör,Rosenau,HUN:Borsod-Abaúj-Zemplén,0.0,0.051,0.026
+"Hungary, Kaschau",Gömör,Rosenau,SVK:Košický,1.0,0.949,0.974
+"Hungary, Kaschau",Gömör,Tornallya,HUN:Borsod-Abaúj-Zemplén,0.0,0.447,0.223
+"Hungary, Kaschau",Gömör,Tornallya,SVK:Banskobystrický,1.0,0.483,0.741
+"Hungary, Kaschau",Gömör,Tornallya,SVK:Košický,0.0,0.07,0.035
+"Hungary, Kaschau",Marmaros,Huszt,ROU:Satu Mare,0.0,0.042,0.021
+"Hungary, Kaschau",Marmaros,Huszt,UKR:Transcarpathia,1.0,0.958,0.979
+"Hungary, Kaschau",Marmaros,Ökörmezö,UKR:Transcarpathia,1.0,1.0,1.0
+"Hungary, Kaschau",Marmaros,Rahó-Bocsko,ROU:Maramures,0.0,0.114,0.057
+"Hungary, Kaschau",Marmaros,Rahó-Bocsko,UKR:Transcarpathia,1.0,0.886,0.943
+"Hungary, Kaschau",Marmaros,Sugatág,ROU:Maramures,1.0,1.0,1.0
+"Hungary, Kaschau",Marmaros,Sziget,ROU:Maramures,1.0,0.3,0.65
+"Hungary, Kaschau",Marmaros,Sziget,UKR:Transcarpathia,0.0,0.7,0.35
+"Hungary, Kaschau",Marmaros,Técsö,ROU:Maramures,0.0,0.179,0.09
+"Hungary, Kaschau",Marmaros,Técsö,ROU:Satu Mare,0.0,0.233,0.116
+"Hungary, Kaschau",Marmaros,Técsö,UKR:Transcarpathia,1.0,0.588,0.794
+"Hungary, Kaschau",Marmaros,Vissó,ROU:Maramures,1.0,1.0,1.0
+"Hungary, Kaschau",Sáros,"Bartfeld, Stadt",SVK:Prešov,1.0,1.0,1.0
+"Hungary, Kaschau",Sáros,"Bartfeld, Umgebung",SVK:Prešov,1.0,1.0,1.0
+"Hungary, Kaschau",Sáros,"Eperies, Stadt",SVK:Košický,0.0,0.103,0.0
+"Hungary, Kaschau",Sáros,"Eperies, Stadt",SVK:Prešov,1.0,0.897,1.0
+"Hungary, Kaschau",Sáros,"Eperies, Umgebung",SVK:Košický,0.0,0.103,0.052
+"Hungary, Kaschau",Sáros,"Eperies, Umgebung",SVK:Prešov,1.0,0.897,0.948
+"Hungary, Kaschau",Sáros,Giralth,SVK:Prešov,1.0,1.0,1.0
+"Hungary, Kaschau",Sáros,Siroka,SVK:Prešov,1.0,1.0,1.0
+"Hungary, Kaschau",Sáros,Svidnik,SVK:Prešov,1.0,1.0,1.0
+"Hungary, Kaschau",Sáros,"Zeben, Stadt",SVK:Prešov,1.0,1.0,1.0
+"Hungary, Kaschau",Sáros,"Zeben, Umgebung",SVK:Prešov,1.0,1.0,1.0
+"Hungary, Kaschau",Unghvár,"Berezna, Gross-",SVK:Prešov,0.0,0.303,0.151
+"Hungary, Kaschau",Unghvár,"Berezna, Gross-",UKR:Transcarpathia,1.0,0.697,0.849
+"Hungary, Kaschau",Unghvár,"Kapos, Nagy-",SVK:Košický,1.0,0.857,0.929
+"Hungary, Kaschau",Unghvár,"Kapos, Nagy-",UKR:Transcarpathia,0.0,0.143,0.071
+"Hungary, Kaschau",Unghvár,Tiba,SVK:Košický,1.0,1.0,1.0
+"Hungary, Kaschau",Unghvár,Unghvár,SVK:Košický,0.0,0.138,0.069
+"Hungary, Kaschau",Unghvár,Unghvár,UKR:Transcarpathia,1.0,0.862,0.931
+"Hungary, Kaschau",Zemplin,Galszécs,SVK:Košický,1.0,0.83,0.915
+"Hungary, Kaschau",Zemplin,Galszécs,SVK:Prešov,0.0,0.17,0.085
+"Hungary, Kaschau",Zemplin,Helymecz-Király,HUN:Borsod-Abaúj-Zemplén,0.0,0.341,0.17
+"Hungary, Kaschau",Zemplin,Helymecz-Király,HUN:Szabolcs-Szatmár-Bereg,0.0,0.138,0.069
+"Hungary, Kaschau",Zemplin,Helymecz-Király,SVK:Košický,1.0,0.521,0.761
+"Hungary, Kaschau",Zemplin,Homonna,SVK:Košický,0.0,0.106,0.053
+"Hungary, Kaschau",Zemplin,Homonna,SVK:Prešov,1.0,0.894,0.947
+"Hungary, Kaschau",Zemplin,"Mihály, Nagy-",SVK:Košický,1.0,1.0,1.0
+"Hungary, Kaschau",Zemplin,Papina,SVK:Prešov,1.0,1.0,1.0
+"Hungary, Kaschau",Zemplin,Sátorallya-Ujhely,HUN:Borsod-Abaúj-Zemplén,1.0,0.586,0.793
+"Hungary, Kaschau",Zemplin,Sátorallya-Ujhely,SVK:Košický,0.0,0.414,0.207
+"Hungary, Kaschau",Zemplin,Szerencs,HUN:Borsod-Abaúj-Zemplén,1.0,1.0,1.0
+"Hungary, Kaschau",Zemplin,Sztropko,SVK:Prešov,1.0,1.0,1.0
+"Hungary, Kaschau",Zemplin,Tokaj,HUN:Borsod-Abaúj-Zemplén,1.0,0.433,0.716
+"Hungary, Kaschau",Zemplin,Tokaj,HUN:Szabolcs-Szatmár-Bereg,0.0,0.567,0.284
+"Hungary, Kaschau",Zemplin,Varannó,SVK:Košický,0.0,0.174,0.087
+"Hungary, Kaschau",Zemplin,Varannó,SVK:Prešov,1.0,0.826,0.913
+"Hungary, Kaschau",Zips,Altendorf,SVK:Prešov,1.0,1.0,1.0
+"Hungary, Kaschau",Zips,Göllnitz,SVK:Košický,1.0,1.0,1.0
+"Hungary, Kaschau",Zips,"Kesmark, Stadt",SVK:Prešov,1.0,1.0,1.0
+"Hungary, Kaschau",Zips,"Kesmark, Umgebung",SVK:Prešov,1.0,1.0,1.0
+"Hungary, Kaschau",Zips,"Leutschau, Stadt",SVK:Košický,0.0,0.485,0.0
+"Hungary, Kaschau",Zips,"Leutschau, Stadt",SVK:Prešov,1.0,0.515,1.0
+"Hungary, Kaschau",Zips,"Leutschau, Umgebung",SVK:Košický,0.0,0.485,0.243
+"Hungary, Kaschau",Zips,"Leutschau, Umgebung",SVK:Prešov,1.0,0.515,0.757
+"Hungary, Kaschau",Zips,Lublau,SVK:Prešov,1.0,1.0,1.0
+"Hungary, Kaschau",Zips,Poprad,SVK:Banskobystrický,0.0,0.04,0.02
+"Hungary, Kaschau",Zips,Poprad,SVK:Košický,0.0,0.145,0.072
+"Hungary, Kaschau",Zips,Poprad,SVK:Prešov,1.0,0.815,0.908
+"Hungary, Kaschau",Zips,Wallendorf,SVK:Košický,1.0,0.882,0.941
+"Hungary, Kaschau",Zips,Wallendorf,SVK:Prešov,0.0,0.118,0.059
+"Hungary, Oedenburg","Oedenburg, Stadt","Oedenburg, Stadt",AUT:Burgenland,0.0,0.207,0.0
+"Hungary, Oedenburg","Oedenburg, Stadt","Oedenburg, Stadt",HUN:Gyor-Moson-Sopron,1.0,0.793,1.0
+"Hungary, Oedenburg",Oedenburg,"Oedenburg, Umgebung",AUT:Burgenland,0.0,0.207,0.103
+"Hungary, Oedenburg",Oedenburg,"Oedenburg, Umgebung",HUN:Gyor-Moson-Sopron,1.0,0.793,0.897
+"Hungary, Oedenburg",Baranya,Darda,HRV:Osjecko-Baranjska,1.0,1.0,1.0
+"Hungary, Oedenburg",Baranya,"Fünfkirchen, Stadt",HUN:Baranya,1.0,1.0,1.0
+"Hungary, Oedenburg",Baranya,"Fünfkirchen, Umgebung",HUN:Baranya,1.0,1.0,1.0
+"Hungary, Oedenburg",Baranya,Sz. Lörincz,HUN:Baranya,1.0,1.0,1.0
+"Hungary, Oedenburg",Baranya,Mohács,HRV:Osjecko-Baranjska,0.0,0.087,0.044
+"Hungary, Oedenburg",Baranya,Mohács,HUN:Baranya,1.0,0.749,0.874
+"Hungary, Oedenburg",Baranya,Mohács,HUN:Bács-Kiskun,0.0,0.145,0.072
+"Hungary, Oedenburg",Baranya,Mohács,HUN:Tolna,0.0,0.019,0.01
+"Hungary, Oedenburg",Baranya,Pécsvárad,HUN:Baranya,1.0,1.0,1.0
+"Hungary, Oedenburg",Baranya,Sásd,HUN:Baranya,1.0,0.809,0.904
+"Hungary, Oedenburg",Baranya,Sásd,HUN:Somogy,0.0,0.064,0.032
+"Hungary, Oedenburg",Baranya,Sásd,HUN:Tolna,0.0,0.127,0.064
+"Hungary, Oedenburg",Baranya,Siklós,HUN:Baranya,1.0,1.0,1.0
+"Hungary, Oedenburg",Eisenburg,Eisenburg,HUN:Vas,1.0,0.847,0.923
+"Hungary, Oedenburg",Eisenburg,Eisenburg,HUN:Zala,0.0,0.153,0.077
+"Hungary, Oedenburg",Eisenburg,St. Gotthard,AUT:Burgenland,0.0,0.384,0.192
+"Hungary, Oedenburg",Eisenburg,St. Gotthard,HUN:Vas,1.0,0.616,0.808
+"Hungary, Oedenburg",Eisenburg,"Güns, Stadt",AUT:Burgenland,0.0,0.453,0.0
+"Hungary, Oedenburg",Eisenburg,"Güns, Stadt",HUN:Vas,1.0,0.547,1.0
+"Hungary, Oedenburg",Eisenburg,"Güns, Umgebung",AUT:Burgenland,0.0,0.453,0.227
+"Hungary, Oedenburg",Eisenburg,"Güns, Umgebung",HUN:Vas,1.0,0.547,0.773
+"Hungary, Oedenburg",Eisenburg,Güssing,AUT:Burgenland,1.0,1.0,1.0
+"Hungary, Oedenburg",Eisenburg,Kleinzell,HUN:Vas,1.0,0.746,0.873
+"Hungary, Oedenburg",Eisenburg,Kleinzell,HUN:Veszprém,0.0,0.254,0.127
+"Hungary, Oedenburg",Eisenburg,Körmend,HUN:Vas,1.0,0.867,0.934
+"Hungary, Oedenburg",Eisenburg,Körmend,HUN:Zala,0.0,0.133,0.066
+"Hungary, Oedenburg",Eisenburg,Oberwarth,AUT:Burgenland,1.0,1.0,1.0
+"Hungary, Oedenburg",Eisenburg,Olsnitz,HUN:Vas,0.0,0.086,0.043
+"Hungary, Oedenburg",Eisenburg,Olsnitz,SVN:all,1.0,0.914,0.957
+"Hungary, Oedenburg",Eisenburg,Sárvár,HUN:Vas,1.0,1.0,1.0
+"Hungary, Oedenburg",Eisenburg,"Steinamanger, Stadt",HUN:Vas,1.0,1.0,1.0
+"Hungary, Oedenburg",Eisenburg,"Steinamanger, Umgebung",HUN:Vas,1.0,1.0,1.0
+"Hungary, Oedenburg",Oedenburg,Csapring (Csepregh),HUN:Gyor-Moson-Sopron,0.0,0.489,0.244
+"Hungary, Oedenburg",Oedenburg,Csapring (Csepregh),HUN:Vas,1.0,0.511,0.756
+"Hungary, Oedenburg",Oedenburg,Csorna,HUN:Gyor-Moson-Sopron,1.0,1.0,1.0
+"Hungary, Oedenburg",Oedenburg,"Eisenstadt, Stadt",AUT:Burgenland,1.0,1.0,1.0
+"Hungary, Oedenburg",Oedenburg,"Eisenstadt, Umgebung",AUT:Burgenland,1.0,1.0,1.0
+"Hungary, Oedenburg",Oedenburg,Eszterház,AUT:Burgenland,0.0,0.455,0.227
+"Hungary, Oedenburg",Oedenburg,Eszterház,HUN:Gyor-Moson-Sopron,1.0,0.545,0.773
+"Hungary, Oedenburg",Oedenburg,Kapuvár,AUT:Burgenland,0.0,0.069,0.034
+"Hungary, Oedenburg",Oedenburg,Kapuvár,HUN:Gyor-Moson-Sopron,1.0,0.931,0.966
+"Hungary, Oedenburg",Oedenburg,Mattersdorf,AUT:Burgenland,1.0,1.0,1.0
+"Hungary, Oedenburg",Oedenburg,"Pullendorf, Unter-",AUT:Burgenland,1.0,0.931,0.965
+"Hungary, Oedenburg",Oedenburg,"Pullendorf, Unter-",HUN:Gyor-Moson-Sopron,0.0,0.069,0.035
+"Hungary, Oedenburg",Oedenburg,"Rust, Stadt",AUT:Burgenland,1.0,1.0,1.0
+"Hungary, Oedenburg",Raab,Martinsberg,HUN:Gyor-Moson-Sopron,1.0,0.524,0.762
+"Hungary, Oedenburg",Raab,Martinsberg,HUN:Komárom-Esztergom,0.0,0.245,0.123
+"Hungary, Oedenburg",Raab,Martinsberg,HUN:Veszprém,0.0,0.231,0.116
+"Hungary, Oedenburg",Raab,"Raab, Stadt",HUN:Gyor-Moson-Sopron,1.0,1.0,1.0
+"Hungary, Oedenburg",Raab,"Raab, Umgebung",HUN:Gyor-Moson-Sopron,1.0,1.0,1.0
+"Hungary, Oedenburg",Raab,Téth,HUN:Gyor-Moson-Sopron,1.0,1.0,1.0
+"Hungary, Oedenburg",Somogy,"Atád, Nagy-",HUN:Somogy,1.0,1.0,1.0
+"Hungary, Oedenburg",Somogy,Csurgó,HUN:Somogy,1.0,1.0,1.0
+"Hungary, Oedenburg",Somogy,Igal,HUN:Somogy,1.0,0.896,0.948
+"Hungary, Oedenburg",Somogy,Igal,HUN:Tolna,0.0,0.104,0.052
+"Hungary, Oedenburg",Somogy,Kaposvár,HUN:Baranya,0.0,0.058,0.029
+"Hungary, Oedenburg",Somogy,Kaposvár,HUN:Somogy,1.0,0.942,0.971
+"Hungary, Oedenburg",Somogy,Karád,HUN:Somogy,1.0,1.0,1.0
+"Hungary, Oedenburg",Somogy,Marczaly,HUN:Somogy,1.0,0.928,0.964
+"Hungary, Oedenburg",Somogy,Marczaly,HUN:Zala,0.0,0.072,0.036
+"Hungary, Oedenburg",Somogy,Szigetvár,HUN:Baranya,1.0,0.673,0.837
+"Hungary, Oedenburg",Somogy,Szigetvár,HUN:Somogy,0.0,0.327,0.163
+"Hungary, Oedenburg",Tolna,Bonyhád,HUN:Baranya,0.0,0.211,0.105
+"Hungary, Oedenburg",Tolna,Bonyhád,HUN:Tolna,1.0,0.789,0.895
+"Hungary, Oedenburg",Tolna,Duna-Földvár,HUN:Bács-Kiskun,0.0,0.268,0.134
+"Hungary, Oedenburg",Tolna,Duna-Földvár,HUN:Fejér,0.0,0.246,0.123
+"Hungary, Oedenburg",Tolna,Duna-Földvár,HUN:Tolna,1.0,0.486,0.743
+"Hungary, Oedenburg",Tolna,Högyész,HUN:Baranya,0.0,0.086,0.043
+"Hungary, Oedenburg",Tolna,Högyész,HUN:Tolna,1.0,0.914,0.957
+"Hungary, Oedenburg",Tolna,Szekszárd,HUN:Tolna,1.0,1.0,1.0
+"Hungary, Oedenburg",Tolna,Tamási,HUN:Tolna,1.0,1.0,1.0
+"Hungary, Oedenburg",Veszprim,Devecser,HUN:Veszprém,1.0,1.0,1.0
+"Hungary, Oedenburg",Veszprim,Enyéng,HUN:Fejér,1.0,0.373,0.687
+"Hungary, Oedenburg",Veszprim,Enyéng,HUN:Somogy,0.0,0.414,0.207
+"Hungary, Oedenburg",Veszprim,Enyéng,HUN:Tolna,0.0,0.039,0.019
+"Hungary, Oedenburg",Veszprim,Enyéng,HUN:Veszprém,0.0,0.175,0.087
+"Hungary, Oedenburg",Veszprim,Papa,HUN:Veszprém,1.0,1.0,1.0
+"Hungary, Oedenburg",Veszprim,Veszprim,HUN:Veszprém,1.0,1.0,1.0
+"Hungary, Oedenburg",Veszprim,Zircz,HUN:Komárom-Esztergom,0.0,0.057,0.029
+"Hungary, Oedenburg",Veszprim,Zircz,HUN:Veszprém,1.0,0.943,0.971
+"Hungary, Oedenburg",Wieselburg,"Altenburg, Ungarisch-",HUN:Gyor-Moson-Sopron,1.0,1.0,1.0
+"Hungary, Oedenburg",Wieselburg,Neusiedl am See,AUT:Burgenland,1.0,1.0,1.0
+"Hungary, Oedenburg",Wieselburg,Ragendorf,AUT:Burgenland,0.0,0.328,0.164
+"Hungary, Oedenburg",Wieselburg,Ragendorf,HUN:Gyor-Moson-Sopron,1.0,0.182,0.591
+"Hungary, Oedenburg",Wieselburg,Ragendorf,SVK:Bratislavský,0.0,0.49,0.245
+"Hungary, Oedenburg",Zala,"Kanizsa, Gross-",HUN:Somogy,0.0,0.09,0.045
+"Hungary, Oedenburg",Zala,"Kanizsa, Gross-",HUN:Zala,1.0,0.91,0.955
+"Hungary, Oedenburg",Zala,Keszthely,HUN:Veszprém,0.0,0.7,0.35
+"Hungary, Oedenburg",Zala,Keszthely,HUN:Zala,1.0,0.3,0.65
+"Hungary, Oedenburg",Zala,"Lendva, Also-",HUN:Zala,0.0,0.723,0.361
+"Hungary, Oedenburg",Zala,"Lendva, Also-",SVN:all,1.0,0.277,0.639
+"Hungary, Oedenburg",Zala,Letenye,HUN:Zala,1.0,1.0,1.0
+"Hungary, Oedenburg",Zala,Pacsa,HUN:Zala,1.0,1.0,1.0
+"Hungary, Oedenburg",Zala,Sümegh,HUN:Veszprém,1.0,0.74,0.87
+"Hungary, Oedenburg",Zala,Sümegh,HUN:Zala,0.0,0.26,0.13
+"Hungary, Oedenburg",Zala,Tapolcza,HUN:Veszprém,1.0,1.0,1.0
+"Hungary, Oedenburg",Zala,Zala-Egerszeg,HUN:Zala,1.0,1.0,1.0
+"Hungary, Pest-Ofen","Ofen, Stadt","Ofen, Stadt",HUN:Fejér,0.0,0.114,0.0
+"Hungary, Pest-Ofen","Ofen, Stadt","Ofen, Stadt",HUN:Pest,1.0,0.886,1.0
+"Hungary, Pest-Ofen",Pest-Pilis,"Ofen, Umgebung",HUN:Fejér,0.0,0.114,0.057
+"Hungary, Pest-Ofen",Pest-Pilis,"Ofen, Umgebung",HUN:Pest,1.0,0.886,0.943
+"Hungary, Pest-Ofen","Pest, Stadt","Pest, Stadt",HUN:Pest,1.0,1.0,1.0
+"Hungary, Pest-Ofen",Borsod,Edelény,HUN:Borsod-Abaúj-Zemplén,1.0,1.0,1.0
+"Hungary, Pest-Ofen",Borsod,"Kövesd, Mezö-",HUN:Borsod-Abaúj-Zemplén,1.0,0.749,0.874
+"Hungary, Pest-Ofen",Borsod,"Kövesd, Mezö-",HUN:Heves,0.0,0.251,0.126
+"Hungary, Pest-Ofen",Borsod,Miskólcz,HUN:Borsod-Abaúj-Zemplén,1.0,1.0,1.0
+"Hungary, Pest-Ofen",Borsod,Ónod,HUN:Borsod-Abaúj-Zemplén,1.0,0.801,0.9
+"Hungary, Pest-Ofen",Borsod,Ónod,HUN:Hajdú-Bihar,0.0,0.17,0.085
+"Hungary, Pest-Ofen",Borsod,Ónod,HUN:Szabolcs-Szatmár-Bereg,0.0,0.03,0.015
+"Hungary, Pest-Ofen",Borsod,Sz. Sajó-Péter,HUN:Borsod-Abaúj-Zemplén,1.0,1.0,1.0
+"Hungary, Pest-Ofen",Csongrád,Csongrád,HUN:Bács-Kiskun,0.0,0.079,0.039
+"Hungary, Pest-Ofen",Csongrád,Csongrád,HUN:Csongrád,1.0,0.471,0.736
+"Hungary, Pest-Ofen",Csongrád,Csongrád,HUN:Jász-Nagykun-Szolnok,0.0,0.45,0.225
+"Hungary, Pest-Ofen",Csongrád,Hold-Mezö-Vásárhely,HUN:Békés,0.0,0.277,0.139
+"Hungary, Pest-Ofen",Csongrád,Hold-Mezö-Vásárhely,HUN:Csongrád,1.0,0.723,0.861
+"Hungary, Pest-Ofen",Csongrád,"Szegedin, Stadt",HUN:Csongrád,1.0,1.0,1.0
+"Hungary, Pest-Ofen",Csongrád,"Szegedin, Umgebung",HUN:Csongrád,1.0,1.0,1.0
+"Hungary, Pest-Ofen",Csongrád,Szentes,HUN:Csongrád,1.0,1.0,1.0
+"Hungary, Pest-Ofen",Gran,"Gran, Stadt",HUN:Komárom-Esztergom,1.0,0.603,1.0
+"Hungary, Pest-Ofen",Gran,"Gran, Stadt",HUN:Pest,0.0,0.397,0.0
+"Hungary, Pest-Ofen",Gran,"Gran, Umgebung",HUN:Komárom-Esztergom,1.0,0.603,0.802
+"Hungary, Pest-Ofen",Gran,"Gran, Umgebung",HUN:Pest,0.0,0.397,0.198
+"Hungary, Pest-Ofen",Gran,Kócs,HUN:Komárom-Esztergom,1.0,1.0,1.0
+"Hungary, Pest-Ofen",Gran,Totis,HUN:Komárom-Esztergom,1.0,1.0,1.0
+"Hungary, Pest-Ofen",Heves,"Erlau, Stadt",HUN:Borsod-Abaúj-Zemplén,0.0,0.185,0.0
+"Hungary, Pest-Ofen",Heves,"Erlau, Stadt",HUN:Heves,1.0,0.815,1.0
+"Hungary, Pest-Ofen",Heves,"Erlau, Umgebung",HUN:Borsod-Abaúj-Zemplén,0.0,0.185,0.093
+"Hungary, Pest-Ofen",Heves,"Erlau, Umgebung",HUN:Heves,1.0,0.815,0.907
+"Hungary, Pest-Ofen",Heves,Gyöngyös,HUN:Heves,1.0,0.93,0.965
+"Hungary, Pest-Ofen",Heves,Gyöngyös,HUN:Nógrád,0.0,0.07,0.035
+"Hungary, Pest-Ofen",Heves,Heves,HUN:Heves,1.0,1.0,1.0
+"Hungary, Pest-Ofen",Heves,Pétervásár,HUN:Borsod-Abaúj-Zemplén,0.0,0.212,0.106
+"Hungary, Pest-Ofen",Heves,Pétervásár,HUN:Heves,1.0,0.443,0.721
+"Hungary, Pest-Ofen",Heves,Pétervásár,HUN:Nógrád,0.0,0.345,0.173
+"Hungary, Pest-Ofen",Jazygia and Cumania,"Apathi, Jász-",HUN:Heves,0.0,0.064,0.032
+"Hungary, Pest-Ofen",Jazygia and Cumania,"Apathi, Jász-",HUN:Jász-Nagykun-Szolnok,1.0,0.936,0.968
+"Hungary, Pest-Ofen",Jazygia and Cumania,"Berény, Jász-",HUN:Heves,0.0,0.302,0.151
+"Hungary, Pest-Ofen",Jazygia and Cumania,"Berény, Jász-",HUN:Jász-Nagykun-Szolnok,1.0,0.698,0.849
+"Hungary, Pest-Ofen",Jazygia and Cumania,Félegyháza,HUN:Bács-Kiskun,1.0,0.877,0.939
+"Hungary, Pest-Ofen",Jazygia and Cumania,Félegyháza,HUN:Csongrád,0.0,0.123,0.061
+"Hungary, Pest-Ofen",Jazygia and Cumania,Halas,HUN:Bács-Kiskun,1.0,1.0,1.0
+"Hungary, Pest-Ofen",Jazygia and Cumania,Kardszag,HUN:Békés,0.0,0.052,0.026
+"Hungary, Pest-Ofen",Jazygia and Cumania,Kardszag,HUN:Jász-Nagykun-Szolnok,1.0,0.948,0.974
+"Hungary, Pest-Ofen",Jazygia and Cumania,Kun-Sz.-Miklós,HUN:Bács-Kiskun,1.0,0.596,0.798
+"Hungary, Pest-Ofen",Jazygia and Cumania,Kun-Sz.-Miklós,HUN:Pest,0.0,0.404,0.202
+"Hungary, Pest-Ofen",Pest-Pilis,Gödöllö,HUN:Nógrád,0.0,0.024,0.012
+"Hungary, Pest-Ofen",Pest-Pilis,Gödöllö,HUN:Pest,1.0,0.976,0.988
+"Hungary, Pest-Ofen",Pest-Pilis,"Káta, Nagy-",HUN:Jász-Nagykun-Szolnok,0.0,0.124,0.062
+"Hungary, Pest-Ofen",Pest-Pilis,"Káta, Nagy-",HUN:Pest,1.0,0.876,0.938
+"Hungary, Pest-Ofen",Pest-Pilis,Monor,HUN:Pest,1.0,1.0,1.0
+"Hungary, Pest-Ofen",Pest-Pilis,Ocsa,HUN:Pest,1.0,1.0,1.0
+"Hungary, Pest-Ofen",Pest-Pilis,Ráczkeve,HUN:Fejér,0.0,0.661,0.331
+"Hungary, Pest-Ofen",Pest-Pilis,Ráczkeve,HUN:Pest,1.0,0.339,0.669
+"Hungary, Pest-Ofen",Pest-Pilis,Waitzen,HUN:Pest,1.0,1.0,1.0
+"Hungary, Pest-Ofen",Pest-Solt,Czegléd,HUN:Pest,1.0,1.0,1.0
+"Hungary, Pest-Ofen",Pest-Solt,Duna-Vecse,HUN:Bács-Kiskun,1.0,0.3,0.65
+"Hungary, Pest-Ofen",Pest-Solt,Duna-Vecse,HUN:Fejér,0.0,0.7,0.35
+"Hungary, Pest-Ofen",Pest-Solt,Kalocsa,HUN:Bács-Kiskun,1.0,0.716,0.858
+"Hungary, Pest-Ofen",Pest-Solt,Kalocsa,HUN:Tolna,0.0,0.284,0.142
+"Hungary, Pest-Ofen",Pest-Solt,Kecskemét,HUN:Bács-Kiskun,1.0,1.0,1.0
+"Hungary, Pest-Ofen",Pest-Solt,"Körös, Kis-",HUN:Bács-Kiskun,1.0,1.0,1.0
+"Hungary, Pest-Ofen",Pest-Solt,"Körös, Nagy-",HUN:Bács-Kiskun,0.0,0.434,0.217
+"Hungary, Pest-Ofen",Pest-Solt,"Körös, Nagy-",HUN:Pest,1.0,0.566,0.783
+"Hungary, Pest-Ofen",Stuhlweissenburg,Bicske,HUN:Fejér,1.0,0.523,0.762
+"Hungary, Pest-Ofen",Stuhlweissenburg,Bicske,HUN:Komárom-Esztergom,0.0,0.216,0.108
+"Hungary, Pest-Ofen",Stuhlweissenburg,Bicske,HUN:Pest,0.0,0.261,0.13
+"Hungary, Pest-Ofen",Stuhlweissenburg,Moor,HUN:Fejér,1.0,0.497,0.748
+"Hungary, Pest-Ofen",Stuhlweissenburg,Moor,HUN:Komárom-Esztergom,0.0,0.325,0.163
+"Hungary, Pest-Ofen",Stuhlweissenburg,Moor,HUN:Veszprém,0.0,0.178,0.089
+"Hungary, Pest-Ofen",Stuhlweissenburg,Sárbogárd,HUN:Fejér,1.0,0.888,0.944
+"Hungary, Pest-Ofen",Stuhlweissenburg,Sárbogárd,HUN:Tolna,0.0,0.112,0.056
+"Hungary, Pest-Ofen",Stuhlweissenburg,"Stuhlweissenburg, Stadt",HUN:Fejér,1.0,0.923,1.0
+"Hungary, Pest-Ofen",Stuhlweissenburg,"Stuhlweissenburg, Stadt",HUN:Veszprém,0.0,0.077,0.0
+"Hungary, Pest-Ofen",Stuhlweissenburg,"Stuhlweissenburg, Umgebung",HUN:Fejér,1.0,0.923,0.962
+"Hungary, Pest-Ofen",Stuhlweissenburg,"Stuhlweissenburg, Umgebung",HUN:Veszprém,0.0,0.077,0.038
+"Hungary, Pest-Ofen",Szolnok,"Füred, Tisza-",HUN:Borsod-Abaúj-Zemplén,0.0,0.163,0.082
+"Hungary, Pest-Ofen",Szolnok,"Füred, Tisza-",HUN:Hajdú-Bihar,0.0,0.332,0.166
+"Hungary, Pest-Ofen",Szolnok,"Füred, Tisza-",HUN:Heves,0.0,0.169,0.084
+"Hungary, Pest-Ofen",Szolnok,"Füred, Tisza-",HUN:Jász-Nagykun-Szolnok,1.0,0.337,0.668
+"Hungary, Pest-Ofen",Szolnok,Szolnok,HUN:Jász-Nagykun-Szolnok,1.0,0.879,0.94
+"Hungary, Pest-Ofen",Szolnok,Szolnok,HUN:Pest,0.0,0.121,0.06
+"Hungary, Pest-Ofen",Szolnok,"Tur, Mezö-",HUN:Békés,0.0,0.271,0.136
+"Hungary, Pest-Ofen",Szolnok,"Tur, Mezö-",HUN:Jász-Nagykun-Szolnok,1.0,0.729,0.864
+"Hungary, Pressburg","Pressburg, Stadt","Pressburg, Stadt",SVK:Bratislavský,1.0,1.0,1.0
+"Hungary, Pressburg",Pressburg,"Pressburg, Umgebung",SVK:Bratislavský,1.0,1.0,1.0
+"Hungary, Pressburg",Arva-Thurócz,"Kubin, Alsó-",SVK:Žilinský,1.0,1.0,1.0
+"Hungary, Pressburg",Arva-Thurócz,Sz. Márton,SVK:Žilinský,1.0,1.0,1.0
+"Hungary, Pressburg",Arva-Thurócz,Mosócz,SVK:Banskobystrický,0.0,0.019,0.01
+"Hungary, Pressburg",Arva-Thurócz,Mosócz,SVK:Trenciansky,0.0,0.057,0.029
+"Hungary, Pressburg",Arva-Thurócz,Mosócz,SVK:Žilinský,1.0,0.923,0.962
+"Hungary, Pressburg",Arva-Thurócz,Námeszto,SVK:Žilinský,1.0,1.0,1.0
+"Hungary, Pressburg",Arva-Thurócz,Thurdossin,SVK:Žilinský,1.0,1.0,1.0
+"Hungary, Pressburg",Bars,Aranyos-Maroth,SVK:Nitriansky,1.0,1.0,1.0
+"Hungary, Pressburg",Bars,Kremnitz,SVK:Banskobystrický,1.0,0.619,0.809
+"Hungary, Pressburg",Bars,Kremnitz,SVK:Trenciansky,0.0,0.244,0.122
+"Hungary, Pressburg",Bars,Kremnitz,SVK:Žilinský,0.0,0.137,0.068
+"Hungary, Pressburg",Bars,Levencz,SVK:Nitriansky,1.0,1.0,1.0
+"Hungary, Pressburg",Bars,Verebély,SVK:Nitriansky,1.0,1.0,1.0
+"Hungary, Pressburg",Bars,Zsarnovicz,SVK:Banskobystrický,1.0,1.0,1.0
+"Hungary, Pressburg",Hont,Báth,SVK:Banskobystrický,0.0,0.443,0.221
+"Hungary, Pressburg",Hont,Báth,SVK:Nitriansky,1.0,0.557,0.779
+"Hungary, Pressburg",Hont,Bozok,SVK:Banskobystrický,1.0,1.0,1.0
+"Hungary, Pressburg",Hont,"Diln, Stadt",SVK:Banskobystrický,1.0,1.0,1.0
+"Hungary, Pressburg",Hont,Ipoly-Ságh,HUN:Nógrád,0.0,0.354,0.177
+"Hungary, Pressburg",Hont,Ipoly-Ságh,HUN:Pest,0.0,0.163,0.081
+"Hungary, Pressburg",Hont,Ipoly-Ságh,SVK:Banskobystrický,0.0,0.067,0.034
+"Hungary, Pressburg",Hont,Ipoly-Ságh,SVK:Nitriansky,1.0,0.417,0.708
+"Hungary, Pressburg",Hont,"Schemnitz, Stadt",SVK:Banskobystrický,1.0,1.0,1.0
+"Hungary, Pressburg",Hont,"Schemnitz, Umgebung",SVK:Banskobystrický,1.0,1.0,1.0
+"Hungary, Pressburg",Hont,Vamos-Mikola,HUN:Pest,1.0,0.366,0.683
+"Hungary, Pressburg",Hont,Vamos-Mikola,SVK:Nitriansky,0.0,0.634,0.317
+"Hungary, Pressburg",Komorn,"Komorn, Stadt",SVK:Nitriansky,1.0,1.0,1.0
+"Hungary, Pressburg",Komorn,"Komorn, Umgebung",SVK:Nitriansky,1.0,1.0,1.0
+"Hungary, Pressburg",Komorn,Muszla,HUN:Komárom-Esztergom,0.0,0.339,0.169
+"Hungary, Pressburg",Komorn,Muszla,SVK:Nitriansky,1.0,0.661,0.831
+"Hungary, Pressburg",Komorn,Perbete,SVK:Nitriansky,1.0,1.0,1.0
+"Hungary, Pressburg",Liptau,Hradek,SVK:Prešov,0.0,0.045,0.022
+"Hungary, Pressburg",Liptau,Hradek,SVK:Žilinský,1.0,0.955,0.978
+"Hungary, Pressburg",Liptau,Sz. Miklós,SVK:Žilinský,1.0,1.0,1.0
+"Hungary, Pressburg",Liptau,Rosenberg,SVK:Žilinský,1.0,1.0,1.0
+"Hungary, Pressburg",Neográd,Balassa-Gyarmath,HUN:Nógrád,1.0,0.551,0.775
+"Hungary, Pressburg",Neográd,Balassa-Gyarmath,SVK:Banskobystrický,0.0,0.449,0.225
+"Hungary, Pressburg",Neográd,Fülek,HUN:Nógrád,0.0,0.327,0.164
+"Hungary, Pressburg",Neográd,Fülek,SVK:Banskobystrický,1.0,0.673,0.836
+"Hungary, Pressburg",Neográd,Gács,SVK:Banskobystrický,1.0,1.0,1.0
+"Hungary, Pressburg",Neográd,Losoncz,HUN:Nógrád,0.0,0.182,0.091
+"Hungary, Pressburg",Neográd,Losoncz,SVK:Banskobystrický,1.0,0.818,0.909
+"Hungary, Pressburg",Neográd,Rétságh,HUN:Nógrád,1.0,0.824,0.912
+"Hungary, Pressburg",Neográd,Rétságh,HUN:Pest,0.0,0.176,0.088
+"Hungary, Pressburg",Neográd,Szécsény,HUN:Nógrád,1.0,0.906,0.953
+"Hungary, Pressburg",Neográd,Szécsény,SVK:Banskobystrický,0.0,0.094,0.047
+"Hungary, Pressburg",Neográd,Szirák,HUN:Heves,0.0,0.219,0.11
+"Hungary, Pressburg",Neográd,Szirák,HUN:Nógrád,1.0,0.625,0.813
+"Hungary, Pressburg",Neográd,Szirák,HUN:Pest,0.0,0.156,0.078
+"Hungary, Pressburg",Ober-Neutra,Miava,SVK:Trenciansky,1.0,1.0,1.0
+"Hungary, Pressburg",Ober-Neutra,Postyén,SVK:Nitriansky,0.0,0.13,0.065
+"Hungary, Pressburg",Ober-Neutra,Postyén,SVK:Trenciansky,0.0,0.048,0.024
+"Hungary, Pressburg",Ober-Neutra,Postyén,SVK:Trnavský,1.0,0.822,0.911
+"Hungary, Pressburg",Ober-Neutra,Skalitz,SVK:Trnavský,1.0,1.0,1.0
+"Hungary, Pressburg",Ober-Neutra,Szenitz,SVK:Bratislavský,0.0,0.17,0.085
+"Hungary, Pressburg",Ober-Neutra,Szenitz,SVK:Trnavský,1.0,0.83,0.915
+"Hungary, Pressburg",Ober-Neutra,"Tyrnau, Stadt",SVK:Bratislavský,0.0,0.068,0.0
+"Hungary, Pressburg",Ober-Neutra,"Tyrnau, Stadt",SVK:Trnavský,1.0,0.932,1.0
+"Hungary, Pressburg",Ober-Neutra,"Tyrnau, Umgebung",SVK:Bratislavský,0.0,0.068,0.034
+"Hungary, Pressburg",Ober-Neutra,"Tyrnau, Umgebung",SVK:Trnavský,1.0,0.932,0.966
+"Hungary, Pressburg",Ober-Neutra,Waag-Neustadtl,SVK:Trenciansky,1.0,1.0,1.0
+"Hungary, Pressburg",Unter-Neutra,Baan,SVK:Nitriansky,0.0,0.013,0.007
+"Hungary, Pressburg",Unter-Neutra,Baan,SVK:Trenciansky,1.0,0.987,0.993
+"Hungary, Pressburg",Unter-Neutra,Freistadtl,SVK:Trnavský,1.0,1.0,1.0
+"Hungary, Pressburg",Unter-Neutra,Neuhäusel,SVK:Nitriansky,1.0,1.0,1.0
+"Hungary, Pressburg",Unter-Neutra,"Neutra, Stadt",SVK:Nitriansky,1.0,1.0,1.0
+"Hungary, Pressburg",Unter-Neutra,"Neutra, Umgebung",SVK:Nitriansky,1.0,1.0,1.0
+"Hungary, Pressburg",Unter-Neutra,Oszlan,SVK:Banskobystrický,0.0,0.062,0.031
+"Hungary, Pressburg",Unter-Neutra,Oszlan,SVK:Trenciansky,1.0,0.938,0.969
+"Hungary, Pressburg",Unter-Neutra,Privitz,SVK:Trenciansky,1.0,0.885,0.943
+"Hungary, Pressburg",Unter-Neutra,Privitz,SVK:Žilinský,0.0,0.115,0.057
+"Hungary, Pressburg",Unter-Neutra,Tapolcsán,SVK:Nitriansky,1.0,0.871,0.936
+"Hungary, Pressburg",Unter-Neutra,Tapolcsán,SVK:Trenciansky,0.0,0.129,0.064
+"Hungary, Pressburg",Pressburg,"Bösing, Stadt",SVK:Bratislavský,1.0,1.0,1.0
+"Hungary, Pressburg",Pressburg,"St. Georgen, Stadt",SVK:Bratislavský,1.0,1.0,1.0
+"Hungary, Pressburg",Pressburg,Malatzka,SVK:Bratislavský,1.0,0.849,0.924
+"Hungary, Pressburg",Pressburg,Malatzka,SVK:Trnavský,0.0,0.151,0.076
+"Hungary, Pressburg",Pressburg,"Modern, Stadt",SVK:Bratislavský,1.0,0.95,1.0
+"Hungary, Pressburg",Pressburg,"Modern, Stadt",SVK:Trnavský,0.0,0.05,0.0
+"Hungary, Pressburg",Pressburg,Sellye,SVK:Nitriansky,1.0,0.443,0.721
+"Hungary, Pressburg",Pressburg,Sellye,SVK:Trnavský,0.0,0.557,0.279
+"Hungary, Pressburg",Pressburg,Sommerein,HUN:Gyor-Moson-Sopron,0.0,0.119,0.059
+"Hungary, Pressburg",Pressburg,Sommerein,SVK:Bratislavský,0.0,0.204,0.102
+"Hungary, Pressburg",Pressburg,Sommerein,SVK:Trnavský,1.0,0.677,0.839
+"Hungary, Pressburg",Pressburg,Szerdahely,SVK:Nitriansky,0.0,0.121,0.061
+"Hungary, Pressburg",Pressburg,Szerdahely,SVK:Trnavský,1.0,0.879,0.939
+"Hungary, Pressburg",Sohl,Briesz,SVK:Banskobystrický,1.0,1.0,1.0
+"Hungary, Pressburg",Sohl,Alt-Sohl,SVK:Banskobystrický,1.0,1.0,1.0
+"Hungary, Pressburg",Sohl,"Neu-Sohl, Stadt",SVK:Banskobystrický,1.0,0.987,1.0
+"Hungary, Pressburg",Sohl,"Neu-Sohl, Stadt",SVK:Žilinský,0.0,0.013,0.0
+"Hungary, Pressburg",Sohl,"Neu-Sohl, Umgebung",SVK:Banskobystrický,1.0,0.987,0.994
+"Hungary, Pressburg",Sohl,"Neu-Sohl, Umgebung",SVK:Žilinský,0.0,0.013,0.006
+"Hungary, Pressburg",Trencsin,Bicse,SVK:Trenciansky,0.0,0.049,0.024
+"Hungary, Pressburg",Trencsin,Bicse,SVK:Žilinský,1.0,0.951,0.976
+"Hungary, Pressburg",Trencsin,Csácza,SVK:Žilinský,1.0,1.0,1.0
+"Hungary, Pressburg",Trencsin,Ilava,SVK:Trenciansky,1.0,1.0,1.0
+"Hungary, Pressburg",Trencsin,"Neustadtl, Klein-",SVK:Žilinský,1.0,1.0,1.0
+"Hungary, Pressburg",Trencsin,Predmér,SVK:Trenciansky,0.0,0.414,0.207
+"Hungary, Pressburg",Trencsin,Predmér,SVK:Žilinský,1.0,0.586,0.793
+"Hungary, Pressburg",Trencsin,Puchó,SVK:Trenciansky,1.0,1.0,1.0
+"Hungary, Pressburg",Trencsin,Sillein,SVK:Žilinský,1.0,1.0,1.0
+"Hungary, Pressburg",Trencsin,"Trencsin, Stadt",SVK:Trenciansky,1.0,1.0,1.0
+"Hungary, Pressburg",Trencsin,"Trencsin, Umgebung",SVK:Trenciansky,1.0,1.0,1.0
+Venetia,"Venedig, Stadt","Venedig, Stadt",ITA:Venezia,1.0,1.0,1.0
+Venetia,Venedig,"Venedig, Umgebung",ITA:Venezia,1.0,1.0,1.0
+Venetia,Belluno,Agordo,ITA:Belluno,1.0,1.0,1.0
+Venetia,Belluno,Auronzo,ITA:Belluno,1.0,1.0,1.0
+Venetia,Belluno,Belluno,ITA:Belluno,1.0,1.0,1.0
+Venetia,Belluno,Feltre,ITA:Belluno,1.0,1.0,1.0
+Venetia,Belluno,Fonzaso,ITA:Belluno,1.0,0.755,1.0
+Venetia,Belluno,Fonzaso,ITA:Vicenza,0.0,0.245,0.0
+Venetia,Belluno,Longarone,ITA:Belluno,1.0,0.597,1.0
+Venetia,Belluno,Longarone,ITA:Pordenone,0.0,0.403,0.0
+Venetia,Belluno,Pieve di Cadore,ITA:Belluno,1.0,0.983,1.0
+Venetia,Belluno,Pieve di Cadore,ITA:Udine,0.0,0.017,0.0
+Venetia,Padua,Camposampiero,ITA:Padova,1.0,1.0,1.0
+Venetia,Padua,Citadella,ITA:Padova,1.0,0.622,1.0
+Venetia,Padua,Citadella,ITA:Vicenza,0.0,0.378,0.0
+Venetia,Padua,Conselve,ITA:Padova,1.0,1.0,1.0
+Venetia,Padua,Este,ITA:Padova,1.0,1.0,1.0
+Venetia,Padua,Monselice,ITA:Padova,1.0,1.0,1.0
+Venetia,Padua,Montagnana,ITA:Padova,1.0,0.646,1.0
+Venetia,Padua,Montagnana,ITA:Vicenza,0.0,0.354,0.0
+Venetia,Padua,Padua,ITA:Padova,1.0,1.0,1.0
+Venetia,Padua,Pieve,ITA:Padova,1.0,1.0,1.0
+Venetia,Rovigo,Adria,ITA:Rovigo,1.0,0.544,1.0
+Venetia,Rovigo,Adria,ITA:Venezia,0.0,0.456,0.0
+Venetia,Rovigo,Ariano,ITA:Rovigo,1.0,1.0,1.0
+Venetia,Rovigo,Badia,ITA:Padova,0.0,0.485,0.0
+Venetia,Rovigo,Badia,ITA:Rovigo,1.0,0.515,1.0
+Venetia,Rovigo,Lendinara,ITA:Padova,0.0,0.515,0.0
+Venetia,Rovigo,Lendinara,ITA:Rovigo,1.0,0.485,1.0
+Venetia,Rovigo,Massa,ITA:Rovigo,1.0,1.0,1.0
+Venetia,Rovigo,Occhiobello,ITA:Rovigo,1.0,1.0,1.0
+Venetia,Rovigo,Polesella,ITA:Rovigo,1.0,1.0,1.0
+Venetia,Rovigo,Rovigo,ITA:Padova,0.0,0.422,0.0
+Venetia,Rovigo,Rovigo,ITA:Rovigo,1.0,0.578,1.0
+Venetia,Treviso,Asolo,ITA:Treviso,1.0,1.0,1.0
+Venetia,Treviso,Castelfranco,ITA:Padova,0.0,0.357,0.0
+Venetia,Treviso,Castelfranco,ITA:Treviso,1.0,0.643,1.0
+Venetia,Treviso,Ceneda,ITA:Belluno,0.0,0.035,0.0
+Venetia,Treviso,Ceneda,ITA:Treviso,1.0,0.965,1.0
+Venetia,Treviso,Conegliano,ITA:Treviso,1.0,1.0,1.0
+Venetia,Treviso,Montebelluno,ITA:Treviso,1.0,1.0,1.0
+Venetia,Treviso,Oderzo,ITA:Treviso,1.0,1.0,1.0
+Venetia,Treviso,Treviso,ITA:Treviso,1.0,1.0,1.0
+Venetia,Treviso,Valdobbiadene,ITA:Belluno,0.0,0.064,0.0
+Venetia,Treviso,Valdobbiadene,ITA:Treviso,1.0,0.936,1.0
+Venetia,Udine,Ampezzo,ITA:Pordenone,0.0,0.161,0.0
+Venetia,Udine,Ampezzo,ITA:Udine,1.0,0.839,1.0
+Venetia,Udine,Aviano,ITA:Belluno,0.0,0.065,0.0
+Venetia,Udine,Aviano,ITA:Pordenone,1.0,0.935,1.0
+Venetia,Udine,Cividale,ITA:Udine,1.0,1.0,1.0
+Venetia,Udine,Codroipo,ITA:Udine,1.0,1.0,1.0
+Venetia,Udine,S. Daniele,ITA:Udine,1.0,1.0,1.0
+Venetia,Udine,Gemona,ITA:Pordenone,0.0,0.056,0.0
+Venetia,Udine,Gemona,ITA:Udine,1.0,0.944,1.0
+Venetia,Udine,Latisana,ITA:Udine,1.0,0.252,1.0
+Venetia,Udine,Latisana,ITA:Venezia,0.0,0.748,0.0
+Venetia,Udine,Maniago,ITA:Pordenone,1.0,1.0,1.0
+Venetia,Udine,Moggio,ITA:Udine,1.0,1.0,1.0
+Venetia,Udine,Palma,ITA:Udine,1.0,1.0,1.0
+Venetia,Udine,S. Pietro degli Schiavi,ITA:Udine,1.0,1.0,1.0
+Venetia,Udine,Pordenone,ITA:Pordenone,1.0,1.0,1.0
+Venetia,Udine,Rigolato,ITA:Belluno,0.0,0.149,0.0
+Venetia,Udine,Rigolato,ITA:Udine,1.0,0.851,1.0
+Venetia,Udine,Sacile,ITA:Pordenone,1.0,0.54,1.0
+Venetia,Udine,Sacile,ITA:Treviso,0.0,0.46,0.0
+Venetia,Udine,Spilimbergo,ITA:Pordenone,1.0,1.0,1.0
+Venetia,Udine,Tarcento,ITA:Udine,1.0,1.0,1.0
+Venetia,Udine,Tolmezzo,ITA:Udine,1.0,1.0,1.0
+Venetia,Udine,Udine,ITA:Udine,1.0,1.0,1.0
+Venetia,Udine,S. Vito,ITA:Pordenone,1.0,1.0,1.0
+Venetia,Venedig,Chioggia,ITA:Rovigo,0.0,0.131,0.0
+Venetia,Venedig,Chioggia,ITA:Venezia,1.0,0.869,1.0
+Venetia,Venedig,Dolo,ITA:Venezia,1.0,1.0,1.0
+Venetia,Venedig,S. Dona,ITA:Treviso,0.0,0.094,0.0
+Venetia,Venedig,S. Dona,ITA:Venezia,1.0,0.906,1.0
+Venetia,Venedig,Mestre,ITA:Venezia,1.0,1.0,1.0
+Venetia,Venedig,Mirano,ITA:Venezia,1.0,1.0,1.0
+Venetia,Venedig,Portogruaro,ITA:Venezia,1.0,1.0,1.0
+Venetia,Verona,Bardolino,ITA:Verona,1.0,1.0,1.0
+Venetia,Verona,S. Bonifacio,ITA:Verona,1.0,1.0,1.0
+Venetia,Verona,Caprino,ITA:Verona,1.0,1.0,1.0
+Venetia,Verona,Cologna,ITA:Verona,1.0,1.0,1.0
+Venetia,Verona,Isola della Scala,ITA:Verona,1.0,1.0,1.0
+Venetia,Verona,Legnano,ITA:Verona,1.0,1.0,1.0
+Venetia,Verona,S. Pietro Incarcano,ITA:Verona,1.0,1.0,1.0
+Venetia,Verona,Sanguinetto,ITA:Verona,1.0,1.0,1.0
+Venetia,Verona,Tregnano,ITA:Verona,1.0,1.0,1.0
+Venetia,Verona,Verona,ITA:Verona,1.0,1.0,1.0
+Venetia,Verona,Villafranca,ITA:Verona,1.0,1.0,1.0
+Venetia,Vicenza,Arzignano,ITA:Vicenza,1.0,1.0,1.0
+Venetia,Vicenza,Asiago,ITA:Vicenza,1.0,1.0,1.0
+Venetia,Vicenza,Barbarano,ITA:Padova,0.0,0.424,0.0
+Venetia,Vicenza,Barbarano,ITA:Vicenza,1.0,0.576,1.0
+Venetia,Vicenza,Bassano,ITA:Vicenza,1.0,1.0,1.0
+Venetia,Vicenza,Lonigo,ITA:Vicenza,1.0,1.0,1.0
+Venetia,Vicenza,Marostica,ITA:Vicenza,1.0,1.0,1.0
+Venetia,Vicenza,Schio,ITA:Vicenza,1.0,1.0,1.0
+Venetia,Vicenza,Thiene,ITA:Vicenza,1.0,1.0,1.0
+Venetia,Vicenza,Valdagno,ITA:Verona,0.0,0.032,0.0
+Venetia,Vicenza,Valdagno,ITA:Vicenza,1.0,0.968,1.0
+Venetia,Vicenza,Vicenza,ITA:Vicenza,1.0,1.0,1.0
+Serbian-Banat Military Frontier,Regiments,Peterwardeiner,SRB:Grad Beograd,0.167,0.105,0.136
+Serbian-Banat Military Frontier,Regiments,Peterwardeiner,SRB:Sremski,0.833,0.895,0.864
+Serbian-Banat Military Frontier,Regiments,Titeler Bataillon,SRB:Južno-Bački,1.0,0.916,0.958
+Serbian-Banat Military Frontier,Regiments,Titeler Bataillon,SRB:Srednje-Banatski,0.0,0.011,0.005
+Serbian-Banat Military Frontier,Regiments,Titeler Bataillon,SRB:Sremski,0.0,0.073,0.037
+Serbian-Banat Military Frontier,Regiments,Deutsch-Banater,SRB:Grad Beograd,0.0,0.045,0.023
+Serbian-Banat Military Frontier,Regiments,Deutsch-Banater,SRB:Južno-Banatski,0.6,0.653,0.627
+Serbian-Banat Military Frontier,Regiments,Deutsch-Banater,SRB:Srednje-Banatski,0.4,0.262,0.331
+Serbian-Banat Military Frontier,Regiments,Deutsch-Banater,SRB:Sremski,0.0,0.039,0.02
+Serbian-Banat Military Frontier,Towns,Pancsova,SRB:Južno-Banatski,1.0,1.0,1.0
+Serbian-Banat Military Frontier,Regiments,Illirisch-Banater,ROU:Caras-Severin,0.2,0.345,0.273
+Serbian-Banat Military Frontier,Regiments,Illirisch-Banater,SRB:Južno-Banatski,0.8,0.655,0.727
+Serbian-Banat Military Frontier,Towns,Weisskirchen,ROU:Caras-Severin,0.0,0.42,0.0
+Serbian-Banat Military Frontier,Towns,Weisskirchen,SRB:Južno-Banatski,1.0,0.58,1.0
+Serbian-Banat Military Frontier,Regiments,Romanen-Banater,ROU:Caras-Severin,0.8,0.881,0.84
+Serbian-Banat Military Frontier,Regiments,Romanen-Banater,ROU:Mehedinti,0.2,0.119,0.16
+Serbian-Banat Military Frontier,Towns,Karlowitz,SRB:Južno-Bački,1.0,0.508,1.0
+Serbian-Banat Military Frontier,Towns,Karlowitz,SRB:Sremski,0.0,0.492,0.0
+Serbian-Banat Military Frontier,Towns,Peterwardein,SRB:Južno-Bački,1.0,1.0,1.0
+Serbian-Banat Military Frontier,Towns,Semlin,SRB:Grad Beograd,1.0,1.0,1.0
+Dalmatia,"Zara, Stadt","Zara, Stadt",HRV:Zadarska,1.0,1.0,1.0
+Dalmatia,Zara,Zara,HRV:Zadarska,1.0,1.0,1.0
+Dalmatia,Cattaro,Budua,MNE:Cetinje,1.0,1.0,1.0
+Dalmatia,Cattaro,Castelnuovo,HRV:Dubrovacko-Neretvanska,0.0,0.228,0.114
+Dalmatia,Cattaro,Castelnuovo,MNE:Cetinje,1.0,0.772,0.886
+Dalmatia,Cattaro,Cattaro,MNE:Cetinje,1.0,1.0,1.0
+Dalmatia,Cattaro,Risano,MNE:Cetinje,1.0,1.0,1.0
+Dalmatia,Ragusa,Curzola,HRV:Dubrovacko-Neretvanska,1.0,1.0,1.0
+Dalmatia,Ragusa,Orebic,HRV:Dubrovacko-Neretvanska,1.0,0.978,0.989
+Dalmatia,Ragusa,Orebic,HRV:Splitsko-Dalmatinska,0.0,0.022,0.011
+Dalmatia,Ragusa,Ragusa,HRV:Dubrovacko-Neretvanska,1.0,1.0,1.0
+Dalmatia,Ragusa,Ragusa vecchia,HRV:Dubrovacko-Neretvanska,1.0,1.0,1.0
+Dalmatia,Ragusa,Stagno,HRV:Dubrovacko-Neretvanska,1.0,1.0,1.0
+Dalmatia,Spalato,Almissa,HRV:Splitsko-Dalmatinska,1.0,1.0,1.0
+Dalmatia,Spalato,Brazza (San Pietro),HRV:Splitsko-Dalmatinska,1.0,1.0,1.0
+Dalmatia,Spalato,Imoschi,HRV:Splitsko-Dalmatinska,1.0,1.0,1.0
+Dalmatia,Spalato,Lessina,HRV:Dubrovacko-Neretvanska,0.0,0.319,0.16
+Dalmatia,Spalato,Lessina,HRV:Splitsko-Dalmatinska,1.0,0.681,0.84
+Dalmatia,Spalato,Lissa,HRV:Splitsko-Dalmatinska,1.0,1.0,1.0
+Dalmatia,Spalato,Macarsca,HRV:Splitsko-Dalmatinska,1.0,1.0,1.0
+Dalmatia,Spalato,Metkovic,HRV:Dubrovacko-Neretvanska,1.0,1.0,1.0
+Dalmatia,Spalato,Sinj,HRV:Splitsko-Dalmatinska,1.0,1.0,1.0
+Dalmatia,Spalato,Spalato,HRV:Splitsko-Dalmatinska,1.0,1.0,1.0
+Dalmatia,Spalato,Traù,HRV:Splitsko-Dalmatinska,1.0,0.901,0.95
+Dalmatia,Spalato,Traù,HRV:Šibensko-Kninska,0.0,0.099,0.05
+Dalmatia,Spalato,Vergorac,HRV:Dubrovacko-Neretvanska,0.0,0.171,0.086
+Dalmatia,Spalato,Vergorac,HRV:Splitsko-Dalmatinska,1.0,0.829,0.914
+Dalmatia,Spalato,Verlika,HRV:Splitsko-Dalmatinska,1.0,0.705,0.853
+Dalmatia,Spalato,Verlika,HRV:Zadarska,0.0,0.069,0.034
+Dalmatia,Spalato,Verlika,HRV:Šibensko-Kninska,0.0,0.226,0.113
+Dalmatia,Zara,Arbe,HRV:Primorsko-Goranska,1.0,1.0,1.0
+Dalmatia,Zara,Benkovac,HRV:Zadarska,1.0,1.0,1.0
+Dalmatia,Zara,Dernis,HRV:Šibensko-Kninska,1.0,1.0,1.0
+Dalmatia,Zara,Kistanje,HRV:Zadarska,0.0,0.778,0.389
+Dalmatia,Zara,Kistanje,HRV:Šibensko-Kninska,1.0,0.222,0.611
+Dalmatia,Zara,Knin,HRV:Zadarska,0.0,0.961,0.48
+Dalmatia,Zara,Knin,HRV:Šibensko-Kninska,1.0,0.039,0.52
+Dalmatia,Zara,Obbrovazzo,HRV:Zadarska,1.0,1.0,1.0
+Dalmatia,Zara,Pago,HRV:Zadarska,1.0,1.0,1.0
+Dalmatia,Zara,Scardona,HRV:Šibensko-Kninska,1.0,1.0,1.0
+Dalmatia,Zara,Sebenico,HRV:Šibensko-Kninska,1.0,1.0,1.0
+Croatia-Slavonia,"Agram, Stadt","Agram, Stadt",HRV:Zagrebacka,1.0,1.0,1.0
+Croatia-Slavonia,Agram,"Agram, Umgebung",HRV:Zagrebacka,1.0,1.0,1.0
+Croatia-Slavonia,Agram,Bosiljevo,HRV:Bjelovarsko-bilogorska,1.0,0.749,0.875
+Croatia-Slavonia,Agram,Bosiljevo,HRV:Sisacko-Moslavacka,0.0,0.058,0.029
+Croatia-Slavonia,Agram,Bosiljevo,HRV:Zagrebacka,0.0,0.193,0.096
+Croatia-Slavonia,Agram,Dugoselo,HRV:Sisacko-Moslavacka,0.0,0.095,0.047
+Croatia-Slavonia,Agram,Dugoselo,HRV:Zagrebacka,1.0,0.905,0.953
+Croatia-Slavonia,Agram,Gorica velika,HRV:Zagrebacka,1.0,1.0,1.0
+Croatia-Slavonia,Agram,Jaska,HRV:Karlovacka,0.0,0.036,0.018
+Croatia-Slavonia,Agram,Jaska,HRV:Zagrebacka,1.0,0.964,0.982
+Croatia-Slavonia,Agram,St. Ivan,HRV:Varaždinska,0.0,0.267,0.134
+Croatia-Slavonia,Agram,St. Ivan,HRV:Zagrebacka,1.0,0.733,0.866
+Croatia-Slavonia,Agram,"Karlstadt, Stadt",HRV:Karlovacka,1.0,0.852,1.0
+Croatia-Slavonia,Agram,"Karlstadt, Stadt",HRV:Sisacko-Moslavacka,0.0,0.148,0.0
+Croatia-Slavonia,Agram,"Karlstadt, Umgebung",HRV:Karlovacka,1.0,0.852,0.926
+Croatia-Slavonia,Agram,"Karlstadt, Umgebung",HRV:Sisacko-Moslavacka,0.0,0.148,0.074
+Croatia-Slavonia,Agram,Modruspotok,HRV:Karlovacka,1.0,0.875,0.937
+Croatia-Slavonia,Agram,Modruspotok,HRV:Licko-Senjska,0.0,0.023,0.011
+Croatia-Slavonia,Agram,Modruspotok,HRV:Sisacko-Moslavacka,0.0,0.103,0.051
+Croatia-Slavonia,Agram,Moslavina,HRV:Bjelovarsko-bilogorska,0.0,0.2,0.1
+Croatia-Slavonia,Agram,Moslavina,HRV:Sisacko-Moslavacka,1.0,0.8,0.9
+Croatia-Slavonia,Agram,Pisarovina,HRV:Karlovacka,0.0,0.04,0.02
+Croatia-Slavonia,Agram,Pisarovina,HRV:Sisacko-Moslavacka,0.0,0.141,0.07
+Croatia-Slavonia,Agram,Pisarovina,HRV:Zagrebacka,1.0,0.819,0.909
+Croatia-Slavonia,Agram,Samobor,HRV:Zagrebacka,1.0,1.0,1.0
+Croatia-Slavonia,Agram,Sissek,HRV:Sisacko-Moslavacka,1.0,1.0,1.0
+Croatia-Slavonia,Agram,Stubica,HRV:Krapinsko-Zagorska,1.0,0.769,0.884
+Croatia-Slavonia,Agram,Stubica,HRV:Zagrebacka,0.0,0.231,0.116
+Croatia-Slavonia,Agram,Verbovec,HRV:Zagrebacka,1.0,1.0,1.0
+Croatia-Slavonia,Essek,Djakovar,HRV:Brodsko-Posavska,0.0,0.261,0.13
+Croatia-Slavonia,Essek,Djakovar,HRV:Osjecko-Baranjska,1.0,0.443,0.722
+Croatia-Slavonia,Essek,Djakovar,HRV:Vukovarsko-Srijemska,0.0,0.296,0.148
+Croatia-Slavonia,Essek,"Essek, Stadt",HRV:Osjecko-Baranjska,1.0,0.874,1.0
+Croatia-Slavonia,Essek,"Essek, Stadt",HRV:Vukovarsko-Srijemska,0.0,0.126,0.0
+Croatia-Slavonia,Essek,"Essek, Umgebung",HRV:Osjecko-Baranjska,1.0,0.874,0.937
+Croatia-Slavonia,Essek,"Essek, Umgebung",HRV:Vukovarsko-Srijemska,0.0,0.126,0.063
+Croatia-Slavonia,Essek,Miholjac,HRV:Osjecko-Baranjska,1.0,0.917,0.959
+Croatia-Slavonia,Essek,Miholjac,HRV:Viroviticko-Podravska,0.0,0.083,0.041
+Croatia-Slavonia,Essek,Našice,HRV:Brodsko-Posavska,0.0,0.485,0.243
+Croatia-Slavonia,Essek,Našice,HRV:Osjecko-Baranjska,1.0,0.266,0.633
+Croatia-Slavonia,Essek,Našice,HRV:Viroviticko-Podravska,0.0,0.249,0.124
+Croatia-Slavonia,Essek,Valpovo,HRV:Osjecko-Baranjska,1.0,1.0,1.0
+Croatia-Slavonia,Essek,Vukovar,HRV:Osjecko-Baranjska,0.0,0.079,0.039
+Croatia-Slavonia,Essek,Vukovar,HRV:Vukovarsko-Srijemska,1.0,0.921,0.961
+Croatia-Slavonia,Fiume,"Buccari, Stadt",HRV:Primorsko-Goranska,1.0,1.0,1.0
+Croatia-Slavonia,Fiume,"Buccari, Umgebung",HRV:Primorsko-Goranska,1.0,1.0,1.0
+Croatia-Slavonia,Fiume,Cirkvenica,HRV:Licko-Senjska,0.0,0.352,0.176
+Croatia-Slavonia,Fiume,Cirkvenica,HRV:Primorsko-Goranska,1.0,0.648,0.824
+Croatia-Slavonia,Fiume,Cubar,HRV:Primorsko-Goranska,1.0,1.0,1.0
+Croatia-Slavonia,Fiume,Delnice,HRV:Primorsko-Goranska,1.0,1.0,1.0
+Croatia-Slavonia,Fiume,"Fiume, Stadt",HRV:Primorsko-Goranska,1.0,1.0,1.0
+Croatia-Slavonia,Fiume,"Fiume, Umgebung",HRV:Primorsko-Goranska,1.0,1.0,1.0
+Croatia-Slavonia,Fiume,Verbovsko,HRV:Karlovacka,0.0,0.351,0.176
+Croatia-Slavonia,Fiume,Verbovsko,HRV:Licko-Senjska,0.0,0.102,0.051
+Croatia-Slavonia,Fiume,Verbovsko,HRV:Primorsko-Goranska,1.0,0.547,0.773
+Croatia-Slavonia,Požega,Daruvar,HRV:Bjelovarsko-bilogorska,1.0,1.0,1.0
+Croatia-Slavonia,Požega,Kutjevo,HRV:Brodsko-Posavska,1.0,0.87,0.935
+Croatia-Slavonia,Požega,Kutjevo,HRV:Viroviticko-Podravska,0.0,0.13,0.065
+Croatia-Slavonia,Požega,Pakrac,HRV:Brodsko-Posavska,1.0,0.63,0.815
+Croatia-Slavonia,Požega,Pakrac,HRV:Sisacko-Moslavacka,0.0,0.37,0.185
+Croatia-Slavonia,Požega,"Požega, Stadt",HRV:Brodsko-Posavska,1.0,1.0,1.0
+Croatia-Slavonia,Požega,"Požega, Umgebung",HRV:Brodsko-Posavska,1.0,1.0,1.0
+Croatia-Slavonia,Požega,Slatina,HRV:Viroviticko-Podravska,1.0,1.0,1.0
+Croatia-Slavonia,Požega,Verovitic,HRV:Bjelovarsko-bilogorska,0.0,0.121,0.061
+Croatia-Slavonia,Požega,Verovitic,HRV:Koprivničko-Križevačka,0.0,0.146,0.073
+Croatia-Slavonia,Požega,Verovitic,HRV:Viroviticko-Podravska,1.0,0.733,0.867
+Croatia-Slavonia,Požega,Vućin,HRV:Bjelovarsko-bilogorska,0.0,0.198,0.099
+Croatia-Slavonia,Požega,Vućin,HRV:Brodsko-Posavska,0.0,0.127,0.064
+Croatia-Slavonia,Požega,Vućin,HRV:Viroviticko-Podravska,1.0,0.675,0.838
+Croatia-Slavonia,Warasdin,Čakathurn,HRV:Varaždinska,1.0,1.0,1.0
+Croatia-Slavonia,Warasdin,Ivance (Klenovnik),HRV:Varaždinska,1.0,1.0,1.0
+Croatia-Slavonia,Warasdin,Klanjec,HRV:Krapinsko-Zagorska,1.0,0.424,0.712
+Croatia-Slavonia,Warasdin,Klanjec,HRV:Zagrebacka,0.0,0.576,0.288
+Croatia-Slavonia,Warasdin,"Kopreinitz, Stadt",HRV:Bjelovarsko-bilogorska,0.0,0.141,0.0
+Croatia-Slavonia,Warasdin,"Kopreinitz, Stadt",HRV:Koprivničko-Križevačka,1.0,0.859,1.0
+Croatia-Slavonia,Warasdin,"Kopreinitz, Umgebung",HRV:Bjelovarsko-bilogorska,0.0,0.141,0.071
+Croatia-Slavonia,Warasdin,"Kopreinitz, Umgebung",HRV:Koprivničko-Križevačka,1.0,0.859,0.929
+Croatia-Slavonia,Warasdin,Krapina,HRV:Krapinsko-Zagorska,1.0,0.796,0.898
+Croatia-Slavonia,Warasdin,Krapina,HRV:Varaždinska,0.0,0.204,0.102
+Croatia-Slavonia,Warasdin,"Kreuz, Stadt",HRV:Bjelovarsko-bilogorska,0.0,0.168,0.0
+Croatia-Slavonia,Warasdin,"Kreuz, Stadt",HRV:Koprivničko-Križevačka,1.0,0.658,1.0
+Croatia-Slavonia,Warasdin,"Kreuz, Stadt",HRV:Zagrebacka,0.0,0.174,0.0
+Croatia-Slavonia,Warasdin,"Kreuz, Umgebung",HRV:Bjelovarsko-bilogorska,0.0,0.168,0.084
+Croatia-Slavonia,Warasdin,"Kreuz, Umgebung",HRV:Koprivničko-Križevačka,1.0,0.658,0.829
+Croatia-Slavonia,Warasdin,"Kreuz, Umgebung",HRV:Zagrebacka,0.0,0.174,0.087
+Croatia-Slavonia,Warasdin,Ludbreg,HRV:Koprivničko-Križevačka,0.0,0.368,0.184
+Croatia-Slavonia,Warasdin,Ludbreg,HRV:Varaždinska,1.0,0.632,0.816
+Croatia-Slavonia,Warasdin,Pregada,HRV:Krapinsko-Zagorska,1.0,1.0,1.0
+Croatia-Slavonia,Warasdin,Prelog,HRV:Varaždinska,1.0,1.0,1.0
+Croatia-Slavonia,Warasdin,Strigovo,HRV:Varaždinska,1.0,1.0,1.0
+Croatia-Slavonia,Warasdin,Toplice,HRV:Koprivničko-Križevačka,0.0,0.275,0.137
+Croatia-Slavonia,Warasdin,Toplice,HRV:Varaždinska,1.0,0.725,0.863
+Croatia-Slavonia,Warasdin,"Warasdin, Stadt",HRV:Varaždinska,1.0,1.0,1.0
+Croatia-Slavonia,Warasdin,"Warasdin, Umgebung",HRV:Varaždinska,1.0,1.0,1.0
+Croatia-Slavonia,Warasdin,Zlatar,HRV:Krapinsko-Zagorska,1.0,1.0,1.0
+Prussia,Königsberg,Memel,LTU:Klaipedos,1.0,1.0,1.0
+Prussia,Königsberg,Fischhausen,RUS:Kaliningrad,1.0,1.0,1.0
+Prussia,Königsberg,Königsberg Stadt,RUS:Kaliningrad,1.0,1.0,1.0
+Prussia,Königsberg,Königsberg Land,RUS:Kaliningrad,1.0,1.0,1.0
+Prussia,Königsberg,Labiau,RUS:Kaliningrad,1.0,1.0,1.0
+Prussia,Königsberg,Welau,RUS:Kaliningrad,1.0,1.0,1.0
+Prussia,Königsberg,Gerdauen,POL:Warmian-Masurian,0.0,0.775,0.387
+Prussia,Königsberg,Gerdauen,RUS:Kaliningrad,1.0,0.225,0.613
+Prussia,Königsberg,Rastenburg,POL:Warmian-Masurian,1.0,1.0,1.0
+Prussia,Königsberg,Friedland,POL:Warmian-Masurian,0.0,0.49,0.245
+Prussia,Königsberg,Friedland,RUS:Kaliningrad,1.0,0.51,0.755
+Prussia,Königsberg,Preussisch Eilau,POL:Warmian-Masurian,0.0,0.707,0.354
+Prussia,Königsberg,Preussisch Eilau,RUS:Kaliningrad,1.0,0.293,0.646
+Prussia,Königsberg,Heiligenbeil,POL:Warmian-Masurian,0.0,0.359,0.18
+Prussia,Königsberg,Heiligenbeil,RUS:Kaliningrad,1.0,0.641,0.82
+Prussia,Königsberg,Braunsberg,POL:Warmian-Masurian,1.0,1.0,1.0
+Prussia,Königsberg,Heilsberg,POL:Warmian-Masurian,1.0,1.0,1.0
+Prussia,Königsberg,Rössel,POL:Warmian-Masurian,1.0,1.0,1.0
+Prussia,Königsberg,Allenstein,POL:Warmian-Masurian,1.0,1.0,1.0
+Prussia,Königsberg,Ortelsburg,POL:Warmian-Masurian,1.0,1.0,1.0
+Prussia,Königsberg,Neidenburg,POL:Warmian-Masurian,1.0,1.0,1.0
+Prussia,Königsberg,Osterode,POL:Warmian-Masurian,1.0,1.0,1.0
+Prussia,Königsberg,Morungen,POL:Warmian-Masurian,1.0,1.0,1.0
+Prussia,Königsberg,Preussisch Holland,POL:Warmian-Masurian,1.0,1.0,1.0
+Prussia,Gumbinnen,Heidekrug,LTU:Klaipedos,1.0,0.737,0.869
+Prussia,Gumbinnen,Heidekrug,RUS:Kaliningrad,0.0,0.263,0.131
+Prussia,Gumbinnen,Niederung,RUS:Kaliningrad,1.0,1.0,1.0
+Prussia,Gumbinnen,Tilsit,LTU:Klaipedos,0.0,0.489,0.244
+Prussia,Gumbinnen,Tilsit,RUS:Kaliningrad,1.0,0.511,0.756
+Prussia,Gumbinnen,Ragnit,LTU:Klaipedos,0.0,0.188,0.094
+Prussia,Gumbinnen,Ragnit,RUS:Kaliningrad,1.0,0.812,0.906
+Prussia,Gumbinnen,Pillkallen,RUS:Kaliningrad,1.0,1.0,1.0
+Prussia,Gumbinnen,Stallupönen,RUS:Kaliningrad,1.0,1.0,1.0
+Prussia,Gumbinnen,Gumbinnen,RUS:Kaliningrad,1.0,1.0,1.0
+Prussia,Gumbinnen,Insterburg,RUS:Kaliningrad,1.0,1.0,1.0
+Prussia,Gumbinnen,Darkehmen,POL:Warmian-Masurian,0.0,0.146,0.073
+Prussia,Gumbinnen,Darkehmen,RUS:Kaliningrad,1.0,0.854,0.927
+Prussia,Gumbinnen,Angerburg,POL:Warmian-Masurian,1.0,0.955,0.978
+Prussia,Gumbinnen,Angerburg,RUS:Kaliningrad,0.0,0.045,0.022
+Prussia,Gumbinnen,Goldapp,POL:Warmian-Masurian,1.0,0.775,0.887
+Prussia,Gumbinnen,Goldapp,RUS:Kaliningrad,0.0,0.225,0.113
+Prussia,Gumbinnen,Oletzko,POL:Warmian-Masurian,1.0,1.0,1.0
+Prussia,Gumbinnen,Lyck,POL:Warmian-Masurian,1.0,1.0,1.0
+Prussia,Gumbinnen,Lötzen,POL:Warmian-Masurian,1.0,1.0,1.0
+Prussia,Gumbinnen,Sensburg,POL:Warmian-Masurian,1.0,1.0,1.0
+Prussia,Gumbinnen,Johannisburg,POL:Warmian-Masurian,1.0,1.0,1.0
+Prussia,Danzig,Elbing,POL:Pomeranian,0.0,0.352,0.176
+Prussia,Danzig,Elbing,POL:Warmian-Masurian,1.0,0.648,0.824
+Prussia,Danzig,Marienburg,POL:Pomeranian,1.0,1.0,1.0
+Prussia,Danzig,Danzig Stadt,POL:Pomeranian,1.0,1.0,1.0
+Prussia,Danzig,Danzig Land,POL:Pomeranian,1.0,1.0,1.0
+Prussia,Danzig,Stargard,POL:Pomeranian,1.0,1.0,1.0
+Prussia,Danzig,Behrend,POL:Pomeranian,1.0,1.0,1.0
+Prussia,Danzig,Karthaus,POL:Pomeranian,1.0,1.0,1.0
+Prussia,Danzig,Neustadt,POL:Pomeranian,1.0,1.0,1.0
+Prussia,Marienwerder,Stuhm,POL:Pomeranian,1.0,1.0,1.0
+Prussia,Marienwerder,Marienwerder,POL:Pomeranian,1.0,1.0,1.0
+Prussia,Marienwerder,Rosenberg,POL:Kuyavian-Pomeranian,0.0,0.06,0.03
+Prussia,Marienwerder,Rosenberg,POL:Pomeranian,0.0,0.417,0.209
+Prussia,Marienwerder,Rosenberg,POL:Warmian-Masurian,1.0,0.522,0.761
+Prussia,Marienwerder,Löbau,POL:Warmian-Masurian,1.0,1.0,1.0
+Prussia,Marienwerder,Strassburg,POL:Kuyavian-Pomeranian,1.0,0.819,0.91
+Prussia,Marienwerder,Strassburg,POL:Warmian-Masurian,0.0,0.181,0.09
+Prussia,Marienwerder,Thorn,POL:Kuyavian-Pomeranian,1.0,1.0,1.0
+Prussia,Marienwerder,Culm,POL:Kuyavian-Pomeranian,1.0,1.0,1.0
+Prussia,Marienwerder,Graudenz,POL:Kuyavian-Pomeranian,1.0,0.89,0.945
+Prussia,Marienwerder,Graudenz,POL:Pomeranian,0.0,0.11,0.055
+Prussia,Marienwerder,Schwetz,POL:Kuyavian-Pomeranian,1.0,1.0,1.0
+Prussia,Marienwerder,Konitz,POL:Kuyavian-Pomeranian,0.0,0.296,0.148
+Prussia,Marienwerder,Konitz,POL:Pomeranian,1.0,0.704,0.852
+Prussia,Marienwerder,Schlochau,POL:Kuyavian-Pomeranian,0.0,0.098,0.049
+Prussia,Marienwerder,Schlochau,POL:Pomeranian,1.0,0.902,0.951
+Prussia,Marienwerder,Flatow,POL:Greater Poland,1.0,0.867,0.933
+Prussia,Marienwerder,Flatow,POL:Kuyavian-Pomeranian,0.0,0.036,0.018
+Prussia,Marienwerder,Flatow,POL:Pomeranian,0.0,0.076,0.038
+Prussia,Marienwerder,Flatow,POL:West Pomeranian,0.0,0.022,0.011
+Prussia,Marienwerder,Deutsch-Crone,POL:Greater Poland,0.0,0.253,0.126
+Prussia,Marienwerder,Deutsch-Crone,POL:West Pomeranian,1.0,0.747,0.874
+Prussia,Posen,Wreschen,POL:Greater Poland,1.0,1.0,1.0
+Prussia,Posen,Pleschen,POL:Greater Poland,1.0,1.0,1.0
+Prussia,Posen,Schroda,POL:Greater Poland,1.0,1.0,1.0
+Prussia,Posen,Schrimm,POL:Greater Poland,1.0,1.0,1.0
+Prussia,Posen,Kosten,POL:Greater Poland,1.0,1.0,1.0
+Prussia,Posen,Buk,POL:Greater Poland,1.0,0.922,0.961
+Prussia,Posen,Buk,POL:Lubusz,0.0,0.078,0.039
+Prussia,Posen,Posen,POL:Greater Poland,1.0,1.0,1.0
+Prussia,Posen,Obornik,POL:Greater Poland,1.0,1.0,1.0
+Prussia,Posen,Samter,POL:Greater Poland,1.0,1.0,1.0
+Prussia,Posen,Birnbaum,POL:Greater Poland,1.0,0.782,0.891
+Prussia,Posen,Birnbaum,POL:Lubusz,0.0,0.218,0.109
+Prussia,Posen,Meseritz,POL:Lubusz,1.0,1.0,1.0
+Prussia,Posen,Schildberg,POL:Greater Poland,1.0,1.0,1.0
+Prussia,Posen,Bomst,POL:Greater Poland,1.0,0.912,0.956
+Prussia,Posen,Bomst,POL:Lubusz,0.0,0.088,0.044
+Prussia,Posen,Fraustadt,POL:Greater Poland,0.0,0.686,0.343
+Prussia,Posen,Fraustadt,POL:Lower Silesian,0.0,0.059,0.03
+Prussia,Posen,Fraustadt,POL:Lubusz,1.0,0.255,0.627
+Prussia,Posen,Kröben,POL:Greater Poland,1.0,1.0,1.0
+Prussia,Posen,Krotoschin,POL:Greater Poland,1.0,1.0,1.0
+Prussia,Posen,Adelnau,POL:Greater Poland,1.0,1.0,1.0
+Prussia,Bromberg,Tscharnikow,POL:Greater Poland,1.0,0.924,0.962
+Prussia,Bromberg,Tscharnikow,POL:Lubusz,0.0,0.016,0.008
+Prussia,Bromberg,Tscharnikow,POL:West Pomeranian,0.0,0.061,0.03
+Prussia,Bromberg,Chodziesen,POL:Greater Poland,1.0,1.0,1.0
+Prussia,Bromberg,Wirsitz,POL:Greater Poland,1.0,0.578,0.789
+Prussia,Bromberg,Wirsitz,POL:Kuyavian-Pomeranian,0.0,0.422,0.211
+Prussia,Bromberg,Bromberg,POL:Kuyavian-Pomeranian,1.0,1.0,1.0
+Prussia,Bromberg,Schubin,POL:Kuyavian-Pomeranian,1.0,1.0,1.0
+Prussia,Bromberg,Inowrazlaw,POL:Kuyavian-Pomeranian,1.0,1.0,1.0
+Prussia,Bromberg,Mogilno,POL:Greater Poland,0.0,0.11,0.055
+Prussia,Bromberg,Mogilno,POL:Kuyavian-Pomeranian,1.0,0.89,0.945
+Prussia,Bromberg,Gnesen,POL:Greater Poland,1.0,0.888,0.944
+Prussia,Bromberg,Gnesen,POL:Kuyavian-Pomeranian,0.0,0.112,0.056
+Prussia,Bromberg,Wongrowiz,POL:Greater Poland,1.0,0.931,0.965
+Prussia,Bromberg,Wongrowiz,POL:Kuyavian-Pomeranian,0.0,0.069,0.035
+Prussia,Frankfurt,Königsberg in der Neumark,POL:West Pomeranian,1.0,1.0,1.0
+Prussia,Frankfurt,Soldin,POL:Lubusz,0.0,0.137,0.069
+Prussia,Frankfurt,Soldin,POL:West Pomeranian,1.0,0.863,0.931
+Prussia,Frankfurt,Arnswalde,POL:West Pomeranian,1.0,1.0,1.0
+Prussia,Frankfurt,Friedeberg,POL:Greater Poland,0.0,0.034,0.017
+Prussia,Frankfurt,Friedeberg,POL:Lubusz,1.0,0.796,0.898
+Prussia,Frankfurt,Friedeberg,POL:West Pomeranian,0.0,0.17,0.085
+Prussia,Frankfurt,Landsberg,POL:Lubusz,1.0,0.945,0.972
+Prussia,Frankfurt,Landsberg,POL:West Pomeranian,0.0,0.055,0.028
+Prussia,Frankfurt,Lebus,DEU:Brandenburg,1.0,1.0,1.0
+Prussia,Frankfurt,Frankfurt,DEU:Brandenburg,1.0,1.0,1.0
+Prussia,Frankfurt,Sternberg,POL:Lubusz,1.0,1.0,1.0
+Prussia,Frankfurt,Züllichau,POL:Lubusz,1.0,1.0,1.0
+Prussia,Frankfurt,Guben,DEU:Brandenburg,1.0,0.534,0.767
+Prussia,Frankfurt,Guben,POL:Lubusz,0.0,0.466,0.233
+Prussia,Frankfurt,Crossen,POL:Lubusz,1.0,1.0,1.0
+Prussia,Frankfurt,Lübben,DEU:Brandenburg,1.0,1.0,1.0
+Prussia,Frankfurt,Luckau,DEU:Brandenburg,1.0,0.417,1.0
+Prussia,Frankfurt,Luckau,DEU:Sachsen,0.0,0.339,0.0
+Prussia,Frankfurt,Luckau,DEU:Sachsen-Anhalt,0.0,0.245,0.0
+Prussia,Frankfurt,Kalau,DEU:Brandenburg,1.0,0.741,1.0
+Prussia,Frankfurt,Kalau,DEU:Sachsen,0.0,0.259,0.0
+Prussia,Frankfurt,Cottbus,DEU:Brandenburg,1.0,1.0,1.0
+Prussia,Frankfurt,Sorau,POL:Lubusz,1.0,1.0,1.0
+Prussia,Frankfurt,Spremberg,DEU:Brandenburg,1.0,0.472,1.0
+Prussia,Frankfurt,Spremberg,DEU:Sachsen,0.0,0.528,0.0
+Prussia,Stettin,Demmin,DEU:Mecklenburg-Vorpommern,1.0,1.0,1.0
+Prussia,Stettin,Anclam,DEU:Mecklenburg-Vorpommern,1.0,1.0,1.0
+Prussia,Stettin,Usedom-Wollin,DEU:Mecklenburg-Vorpommern,0.0,0.773,0.386
+Prussia,Stettin,Usedom-Wollin,POL:West Pomeranian,1.0,0.227,0.614
+Prussia,Stettin,Uckermünde,DEU:Mecklenburg-Vorpommern,1.0,1.0,1.0
+Prussia,Stettin,Randow,DEU:Brandenburg,0.0,0.068,0.034
+Prussia,Stettin,Randow,DEU:Mecklenburg-Vorpommern,0.0,0.161,0.08
+Prussia,Stettin,Randow,POL:West Pomeranian,1.0,0.772,0.886
+Prussia,Stettin,Greiffenhagen,POL:West Pomeranian,1.0,1.0,1.0
+Prussia,Stettin,Pyritz,POL:West Pomeranian,1.0,1.0,1.0
+Prussia,Stettin,Saazig,POL:West Pomeranian,1.0,1.0,1.0
+Prussia,Stettin,Naugardt,POL:West Pomeranian,1.0,1.0,1.0
+Prussia,Stettin,Cammin,POL:West Pomeranian,1.0,1.0,1.0
+Prussia,Stettin,Greiffenberg,POL:West Pomeranian,1.0,1.0,1.0
+Prussia,Stettin,Regenwalde,POL:West Pomeranian,1.0,1.0,1.0
+Prussia,Cöslin,Schiefelbein,POL:West Pomeranian,1.0,1.0,1.0
+Prussia,Cöslin,Dramburg,POL:West Pomeranian,1.0,1.0,1.0
+Prussia,Cöslin,Neustettin,POL:Greater Poland,0.0,0.049,0.024
+Prussia,Cöslin,Neustettin,POL:Pomeranian,0.0,0.097,0.049
+Prussia,Cöslin,Neustettin,POL:West Pomeranian,1.0,0.854,0.927
+Prussia,Cöslin,Belgard,POL:West Pomeranian,1.0,1.0,1.0
+Prussia,Cöslin,Fürstenthum,POL:West Pomeranian,1.0,1.0,1.0
+Prussia,Cöslin,Schlawe,POL:West Pomeranian,1.0,1.0,1.0
+Prussia,Cöslin,Rummelsburg,POL:Pomeranian,1.0,0.599,0.8
+Prussia,Cöslin,Rummelsburg,POL:West Pomeranian,0.0,0.401,0.2
+Prussia,Cöslin,Stolpe,POL:Pomeranian,1.0,0.921,0.961
+Prussia,Cöslin,Stolpe,POL:West Pomeranian,0.0,0.079,0.039
+Prussia,Cöslin,Lauenburg,POL:Pomeranian,1.0,1.0,1.0
+Prussia,Cöslin,Bütow,POL:Pomeranian,1.0,1.0,1.0
+Prussia,Breslau,Namslau,POL:Greater Poland,0.0,0.091,0.046
+Prussia,Breslau,Namslau,POL:Lower Silesian,0.0,0.084,0.042
+Prussia,Breslau,Namslau,POL:Opole,1.0,0.825,0.913
+Prussia,Breslau,Wartenberg,POL:Greater Poland,0.0,0.817,0.409
+Prussia,Breslau,Wartenberg,POL:Lower Silesian,1.0,0.183,0.591
+Prussia,Breslau,Oels,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Breslau,Trebnitz,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Breslau,Militsch,POL:Greater Poland,0.0,0.435,0.217
+Prussia,Breslau,Militsch,POL:Lower Silesian,1.0,0.565,0.783
+Prussia,Breslau,Gurau,POL:Greater Poland,0.0,0.437,0.219
+Prussia,Breslau,Gurau,POL:Lower Silesian,1.0,0.563,0.781
+Prussia,Breslau,Steinau,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Breslau,Wolau,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Breslau,Neumarkt,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Breslau,Breslau,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Breslau,Olau,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Breslau,Brieg,POL:Lower Silesian,0.0,0.063,0.032
+Prussia,Breslau,Brieg,POL:Opole,1.0,0.937,0.968
+Prussia,Breslau,Strehlen,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Breslau,Nimtsch,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Breslau,Münsterberg,POL:Lower Silesian,1.0,0.579,0.79
+Prussia,Breslau,Münsterberg,POL:Opole,0.0,0.421,0.21
+Prussia,Breslau,Frankenstein,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Breslau,Reichenbach,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Breslau,Schweidnitz,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Breslau,Striegau,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Breslau,Waldenburg,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Breslau,Glatz,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Breslau,Habelschwerdt,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Oppeln,Creutzburg,POL:Greater Poland,0.0,0.118,0.059
+Prussia,Oppeln,Creutzburg,POL:Opole,1.0,0.882,0.941
+Prussia,Oppeln,Rosenberg,POL:Opole,1.0,1.0,1.0
+Prussia,Oppeln,Oppeln,POL:Opole,1.0,1.0,1.0
+Prussia,Oppeln,Gross-Strelitz,POL:Opole,1.0,0.776,0.888
+Prussia,Oppeln,Gross-Strelitz,POL:Silesian,0.0,0.224,0.112
+Prussia,Oppeln,Lublinitz,POL:Opole,0.0,0.049,0.024
+Prussia,Oppeln,Lublinitz,POL:Silesian,1.0,0.951,0.976
+Prussia,Oppeln,Tost,POL:Silesian,1.0,1.0,1.0
+Prussia,Oppeln,Beuthen,POL:Silesian,1.0,1.0,1.0
+Prussia,Oppeln,Pless,POL:Silesian,1.0,1.0,1.0
+Prussia,Oppeln,Riebnick,POL:Silesian,1.0,1.0,1.0
+Prussia,Oppeln,Ratibor,CZE:Moravskoslezský,0.0,0.33,0.33
+Prussia,Oppeln,Ratibor,POL:Opole,0.0,0.098,0.098
+Prussia,Oppeln,Ratibor,POL:Silesian,1.0,0.572,0.572
+Prussia,Oppeln,Cosel,POL:Opole,1.0,0.98,0.99
+Prussia,Oppeln,Cosel,POL:Silesian,0.0,0.02,0.01
+Prussia,Oppeln,Leobschütz,POL:Opole,1.0,1.0,1.0
+Prussia,Oppeln,Neustadt,POL:Opole,1.0,1.0,1.0
+Prussia,Oppeln,Falkenberg,POL:Opole,1.0,1.0,1.0
+Prussia,Oppeln,Neisse,POL:Opole,1.0,1.0,1.0
+Prussia,Oppeln,Grotkau,POL:Lower Silesian,0.0,0.311,0.155
+Prussia,Oppeln,Grotkau,POL:Opole,1.0,0.689,0.845
+Prussia,Liegnitz,Grünberg,POL:Lubusz,1.0,1.0,1.0
+Prussia,Liegnitz,Freistadt,POL:Lubusz,1.0,1.0,1.0
+Prussia,Liegnitz,Sagan,POL:Lower Silesian,0.0,0.027,0.013
+Prussia,Liegnitz,Sagan,POL:Lubusz,1.0,0.973,0.987
+Prussia,Liegnitz,Sprottau,POL:Lower Silesian,0.0,0.559,0.279
+Prussia,Liegnitz,Sprottau,POL:Lubusz,1.0,0.441,0.721
+Prussia,Liegnitz,Glogau,POL:Lower Silesian,1.0,0.891,0.946
+Prussia,Liegnitz,Glogau,POL:Lubusz,0.0,0.109,0.054
+Prussia,Liegnitz,Lüben,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Liegnitz,Bunzlau,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Liegnitz,Hainau-Goldberg,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Liegnitz,Liegnitz,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Liegnitz,Jauer,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Liegnitz,Schönau,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Liegnitz,Bolkenhain,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Liegnitz,Landshut,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Liegnitz,Hirschberg,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Liegnitz,Löwenberg,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Liegnitz,Lauban,POL:Lower Silesian,1.0,1.0,1.0
+Prussia,Liegnitz,Görlitz,DEU:Sachsen,1.0,0.563,0.782
+Prussia,Liegnitz,Görlitz,POL:Lower Silesian,0.0,0.437,0.218
+Prussia,Liegnitz,Rothenburg,DEU:Sachsen,1.0,0.633,0.816
+Prussia,Liegnitz,Rothenburg,POL:Lower Silesian,0.0,0.2,0.1
+Prussia,Liegnitz,Rothenburg,POL:Lubusz,0.0,0.167,0.084
+Prussia,Liegnitz,Hoyerswerda,DEU:Brandenburg,0.0,0.063,0.0
+Prussia,Liegnitz,Hoyerswerda,DEU:Sachsen,1.0,0.937,1.0

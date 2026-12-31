@@ -1,0 +1,471 @@
+country,count,unit,region_id,part
+Austria,Austria 1857,AUT:Burgenland,AUT:Burgenland,1
+Austria,Austria 1857,AUT:Kärnten,AUT:Kärnten,1
+Austria,Austria 1857,AUT:Niederösterreich,AUT:Niederösterreich,1
+Austria,Austria 1857,AUT:Oberösterreich,AUT:Oberösterreich,1
+Austria,Austria 1857,AUT:Salzburg,AUT:Salzburg,1
+Austria,Austria 1857,AUT:Steiermark,AUT:Steiermark,1
+Austria,Austria 1857,AUT:Tirol,AUT:Tirol,1
+Austria,Austria 1857,AUT:Vorarlberg,AUT:Vorarlberg,1
+Czech lands and Slovakia,Austria 1857,CZE:Jihomoravský,CZE:Jihomoravský,1
+Czech lands and Slovakia,Austria 1857,CZE:Jihočeský,CZE:Jihočeský,1
+Czech lands and Slovakia,Austria 1857,CZE:Karlovarský,CZE:Karlovarský,1
+Czech lands and Slovakia,Austria 1857,CZE:Královéhradecký,CZE:Královéhradecký,1
+Czech lands and Slovakia,Austria 1857,CZE:Liberecký,CZE:Liberecký,1
+Czech lands and Slovakia,Austria 1857,CZE:Moravskoslezský,CZE:Moravskoslezský,0.907
+Czech lands and Slovakia,Austria 1857,CZE:Olomoucký,CZE:Olomoucký,1
+Czech lands and Slovakia,Austria 1857,CZE:Pardubický,CZE:Pardubický,1
+Czech lands and Slovakia,Austria 1857,CZE:Plzeňský,CZE:Plzeňský,1
+Czech lands and Slovakia,Austria 1857,CZE:Středočeský,CZE:Středočeský,1
+Czech lands and Slovakia,Austria 1857,CZE:Vysočina,CZE:Vysočina,1
+Czech lands and Slovakia,Austria 1857,CZE:Zlínský,CZE:Zlínský,1
+Czech lands and Slovakia,Austria 1857,CZE:Ústecký,CZE:Ústecký,1
+Hungary,Austria 1857,HUN:Baranya,HUN:Baranya,1
+Hungary,Austria 1857,HUN:Borsod-Abaúj-Zemplén,HUN:Borsod-Abaúj-Zemplén,1
+Hungary,Austria 1857,HUN:Bács-Kiskun,HUN:Bács-Kiskun,1
+Hungary,Austria 1857,HUN:Békés,HUN:Békés,1
+Hungary,Austria 1857,HUN:Csongrád,HUN:Csongrád,1
+Hungary,Austria 1857,HUN:Fejér,HUN:Fejér,1
+Hungary,Austria 1857,HUN:Gyor-Moson-Sopron,HUN:Gyor-Moson-Sopron,1
+Hungary,Austria 1857,HUN:Hajdú-Bihar,HUN:Hajdú-Bihar,1
+Hungary,Austria 1857,HUN:Heves,HUN:Heves,1
+Hungary,Austria 1857,HUN:Jász-Nagykun-Szolnok,HUN:Jász-Nagykun-Szolnok,1
+Hungary,Austria 1857,HUN:Komárom-Esztergom,HUN:Komárom-Esztergom,1
+Hungary,Austria 1857,HUN:Nógrád,HUN:Nógrád,1
+Hungary,Austria 1857,HUN:Pest,HUN:Pest,1
+Hungary,Austria 1857,HUN:Somogy,HUN:Somogy,1
+Hungary,Austria 1857,HUN:Szabolcs-Szatmár-Bereg,HUN:Szabolcs-Szatmár-Bereg,1
+Hungary,Austria 1857,HUN:Tolna,HUN:Tolna,1
+Hungary,Austria 1857,HUN:Vas,HUN:Vas,1
+Hungary,Austria 1857,HUN:Veszprém,HUN:Veszprém,1
+Hungary,Austria 1857,HUN:Zala,HUN:Zala,1
+Italy,Austria 1857,ITA:Belluno,ITA:Belluno,1
+Italy,Austria 1857,ITA:Bergamo,ITA:Bergamo,1
+Italy,Austria 1857,ITA:Bolzano,ITA:Bolzano,1
+Italy,Austria 1857,ITA:Brescia,ITA:Brescia,1
+Italy,Austria 1857,ITA:Como,ITA:Como,1
+Italy,Austria 1857,ITA:Cremona,ITA:Cremona,1
+Italy,Austria 1857,ITA:Gorizia,ITA:Gorizia,1
+Italy,Austria 1857,ITA:Lecco,ITA:Lecco,1
+Italy,Austria 1857,ITA:Lodi,ITA:Lodi,1
+Italy,Austria 1857,ITA:Mantova,ITA:Mantova,1
+Italy,Austria 1857,ITA:Milano,ITA:Milano,1
+Italy,Austria 1857,ITA:Monza e Brianza,ITA:Monza e Brianza,1
+Italy,Austria 1857,ITA:Padova,ITA:Padova,1
+Italy,Austria 1857,ITA:Pordenone,ITA:Pordenone,1
+Italy,Austria 1857,ITA:Rovigo,ITA:Rovigo,1
+Italy,Austria 1857,ITA:Sondrio,ITA:Sondrio,1
+Italy,Austria 1857,ITA:Trento,ITA:Trento,1
+Italy,Austria 1857,ITA:Treviso,ITA:Treviso,1
+Italy,Austria 1857,ITA:Trieste,ITA:Trieste,1
+Italy,Austria 1857,ITA:Udine,ITA:Udine,1
+Italy,Austria 1857,ITA:Varese,ITA:Varese,1
+Italy,Austria 1857,ITA:Venezia,ITA:Venezia,1
+Italy,Austria 1857,ITA:Verona,ITA:Verona,1
+Italy,Austria 1857,ITA:Vicenza,ITA:Vicenza,1
+Poland,Austria 1857,POL:Lesser Poland,POL:Lesser Poland,0.85
+Poland,Austria 1857,POL:Silesian,POL:Silesian,0.214
+Poland,Austria 1857,POL:Subcarpathian,POL:Subcarpathian,1
+Romania,Austria 1857,ROU:Alba,ROU:Alba,1
+Romania,Austria 1857,ROU:Arad,ROU:Arad,1
+Romania,Austria 1857,ROU:Bihor,ROU:Bihor,1
+Romania,Austria 1857,ROU:Bistrita-Nasaud,ROU:Bistrita-Nasaud,1
+Romania,Austria 1857,ROU:Brasov,ROU:Brasov,1
+Romania,Austria 1857,ROU:Caras-Severin,ROU:Caras-Severin,1
+Romania,Austria 1857,ROU:Cluj,ROU:Cluj,1
+Romania,Austria 1857,ROU:Covasna,ROU:Covasna,1
+Romania,Austria 1857,ROU:Harghita,ROU:Harghita,1
+Romania,Austria 1857,ROU:Hunedoara,ROU:Hunedoara,1
+Romania,Austria 1857,ROU:Maramures,ROU:Maramures,1
+Romania,Austria 1857,ROU:Mehedinti,ROU:Mehedinti,0.079
+Romania,Austria 1857,ROU:Mures,ROU:Mures,1
+Romania,Austria 1857,ROU:Salaj,ROU:Salaj,1
+Romania,Austria 1857,ROU:Satu Mare,ROU:Satu Mare,1
+Romania,Austria 1857,ROU:Sibiu,ROU:Sibiu,1
+Romania,Austria 1857,ROU:Suceava,ROU:Suceava,0.877
+Romania,Austria 1857,ROU:Timis,ROU:Timis,1
+Balkans,Austria 1857,SRB:Grad Beograd,SRB:Grad Beograd,0.112
+Balkans,Austria 1857,SRB:Južno-Banatski,SRB:Južno-Banatski,1
+Balkans,Austria 1857,SRB:Južno-Bački,SRB:Južno-Bački,1
+Balkans,Austria 1857,SRB:Severno-Banatski,SRB:Severno-Banatski,1
+Balkans,Austria 1857,SRB:Severno-Bački,SRB:Severno-Bački,1
+Balkans,Austria 1857,SRB:Srednje-Banatski,SRB:Srednje-Banatski,1
+Balkans,Austria 1857,SRB:Sremski,SRB:Sremski,1
+Balkans,Austria 1857,SRB:Zapadno-Bački,SRB:Zapadno-Bački,1
+Czech lands and Slovakia,Austria 1857,SVK:Banskobystrický,SVK:Banskobystrický,1
+Czech lands and Slovakia,Austria 1857,SVK:Bratislavský,SVK:Bratislavský,1
+Czech lands and Slovakia,Austria 1857,SVK:Košický,SVK:Košický,1
+Czech lands and Slovakia,Austria 1857,SVK:Nitriansky,SVK:Nitriansky,1
+Czech lands and Slovakia,Austria 1857,SVK:Prešov,SVK:Prešov,1
+Czech lands and Slovakia,Austria 1857,SVK:Trenciansky,SVK:Trenciansky,1
+Czech lands and Slovakia,Austria 1857,SVK:Trnavský,SVK:Trnavský,1
+Czech lands and Slovakia,Austria 1857,SVK:Žilinský,SVK:Žilinský,1
+"Russia, Ukraine, Belarus, Baltic",Austria 1857,UKR:Chernivtsi,UKR:Chernivtsi,0.623
+"Russia, Ukraine, Belarus, Baltic",Austria 1857,UKR:Ivano-Frankivs'k,UKR:Ivano-Frankivs'k,1.0
+"Russia, Ukraine, Belarus, Baltic",Austria 1857,UKR:L'viv,UKR:L'viv,1.0
+"Russia, Ukraine, Belarus, Baltic",Austria 1857,UKR:Ternopil',UKR:Ternopil',0.833
+"Russia, Ukraine, Belarus, Baltic",Austria 1857,UKR:Transcarpathia,UKR:Transcarpathia,1.0
+Balkans,Croatia 1857,HRV:Bjelovarsko-bilogorska,HRV:Bjelovarsko-bilogorska,1.0
+Balkans,Croatia 1857,HRV:Brodsko-Posavska,HRV:Brodsko-Posavska,0.918
+Balkans,Croatia 1857,HRV:Dubrovacko-Neretvanska,HRV:Dubrovacko-Neretvanska,1.0
+Balkans,Croatia 1857,HRV:Istarska,HRV:Istarska,1.0
+Balkans,Croatia 1857,HRV:Karlovacka,HRV:Karlovacka,1.0
+Balkans,Croatia 1857,HRV:Karlovacka,HRV:Sisacko-Moslavacka,0.082
+Balkans,Croatia 1857,HRV:Koprivničko-Križevačka,HRV:Koprivničko-Križevačka,1.0
+Balkans,Croatia 1857,HRV:Krapinsko-Zagorska,HRV:Krapinsko-Zagorska,1.0
+Balkans,Croatia 1857,HRV:Licko-Senjska,HRV:Licko-Senjska,1.0
+Balkans,Croatia 1857,HRV:Licko-Senjska,HRV:Zadarska,0.171
+Balkans,Croatia 1857,HRV:Osjecko-Baranjska,HRV:Osjecko-Baranjska,1.0
+Balkans,Croatia 1857,HRV:Osjecko-Baranjska,HRV:Brodsko-Posavska,0.082
+Balkans,Croatia 1857,HRV:Primorsko-Goranska,HRV:Primorsko-Goranska,1.0
+Balkans,Croatia 1857,HRV:Sisacko-Moslavacka,HRV:Sisacko-Moslavacka,0.749
+Balkans,Croatia 1857,HRV:Splitsko-Dalmatinska,HRV:Splitsko-Dalmatinska,1.0
+Balkans,Croatia 1857,HRV:Varaždinska,HRV:Varaždinska,1.0
+Balkans,Croatia 1857,HRV:Viroviticko-Podravska,HRV:Viroviticko-Podravska,1.0
+Balkans,Croatia 1857,HRV:Vukovarsko-Srijemska,HRV:Vukovarsko-Srijemska,1.0
+Balkans,Croatia 1857,HRV:Zadarska,HRV:Zadarska,0.647
+Balkans,Croatia 1857,HRV:Zagrebacka,HRV:Zagrebacka,1.0
+Balkans,Croatia 1857,HRV:Zagrebacka,HRV:Sisacko-Moslavacka,0.169
+Balkans,Croatia 1857,HRV:Šibensko-Kninska,HRV:Šibensko-Kninska,1.0
+Balkans,Croatia 1857,HRV:Šibensko-Kninska,HRV:Zadarska,0.182
+Balkans,Slovenia 1857,SVN:all,SVN:all,1
+Poland,Poland 1851,Warsaw and Radom,POL:Greater Poland,0.224
+Poland,Poland 1851,Warsaw and Radom,POL:Kuyavian-Pomeranian,0.193
+Poland,Poland 1851,Warsaw and Radom,POL:Lesser Poland,0.15
+Poland,Poland 1851,Warsaw and Radom,POL:Lublin,0.111
+Poland,Poland 1851,Warsaw and Radom,POL:Masovian,0.664
+Poland,Poland 1851,Warsaw and Radom,POL:Silesian,0.344
+Poland,Poland 1851,Warsaw and Radom,POL:Łódź,1
+Poland,Poland 1851,Warsaw and Radom,POL:Świętokrzyskie,1
+Poland,Poland 1851,Lublin,POL:Lublin,0.889
+Poland,Poland 1851,Lublin,POL:Masovian,0.125
+Poland,Poland 1851,Lublin,POL:Podlachian,0.059
+Poland,Poland 1851,Plock and Augustów,POL:Kuyavian-Pomeranian,0.137
+Poland,Poland 1851,Plock and Augustów,POL:Masovian,0.211
+Poland,Poland 1851,Plock and Augustów,POL:Podlachian,0.524
+"Russia, Ukraine, Belarus, Baltic",Poland 1851,"Augustów, the part in Lithuania",LTU:Marijampoles,0.964
+"Russia, Ukraine, Belarus, Baltic",Poland 1851,"Augustów, the part in Lithuania",LTU:Alytaus,0.386
+Czech lands and Slovakia,Prussia 1849,CZE:Moravskoslezský,CZE:Moravskoslezský,0.093
+"Russia, Ukraine, Belarus, Baltic",Prussia 1849,LTU:Klaipedos,LTU:Klaipedos,0.428
+Poland,Prussia 1849,POL:Greater Poland,POL:Greater Poland,0.776
+Poland,Prussia 1849,POL:Kuyavian-Pomeranian,POL:Kuyavian-Pomeranian,0.67
+Poland,Prussia 1849,POL:Lower Silesian,POL:Lower Silesian,1
+Poland,Prussia 1849,POL:Lubusz,POL:Lubusz,1
+Poland,Prussia 1849,POL:Opole,POL:Opole,1
+Poland,Prussia 1849,POL:Pomeranian,POL:Pomeranian,1
+Poland,Prussia 1849,POL:Silesian,POL:Silesian,0.442
+Poland,Prussia 1849,POL:Warmian-Masurian,POL:Warmian-Masurian,1
+Poland,Prussia 1849,POL:West Pomeranian,POL:West Pomeranian,1
+"Russia, Ukraine, Belarus, Baltic",Prussia 1849,RUS:Kaliningrad,RUS:Kaliningrad,1
+Germany,Germany 1849 to 1853,DEU:Baden-Württemberg,DEU:Baden-Württemberg,1
+Germany,Germany 1849 to 1853,DEU:Bayern,DEU:Bayern,1
+Germany,Germany 1849 to 1853,DEU:Nordrhein-Westfalen,DEU:Nordrhein-Westfalen,1
+Germany,Germany 1849 to 1853,DEU:Hessen,DEU:Hessen,1
+Germany,Germany 1849 to 1853,DEU:Niedersachsen,DEU:Niedersachsen,1
+Germany,Germany 1849 to 1853,DEU:Mecklenburg-Vorpommern,DEU:Mecklenburg-Vorpommern,1
+Germany,Germany 1849 to 1853,DEU:Brandenburg,DEU:Brandenburg,1
+Germany,Germany 1849 to 1853,DEU:Sachsen,DEU:Sachsen,1
+Germany,Germany 1849 to 1853,DEU:Sachsen-Anhalt,DEU:Sachsen-Anhalt,1
+Germany,Germany 1849 to 1853,DEU:Thüringen,DEU:Thüringen,1
+Germany,Germany 1849 to 1853,the Prussian Saarland,DEU:Saarland,0.9
+Germany,Germany 1849 to 1853,Rheinland-Pfalz with the Bavarian Saarland,DEU:Rheinland-Pfalz,1
+Germany,Germany 1849 to 1853,Rheinland-Pfalz with the Bavarian Saarland,DEU:Saarland,0.1
+Germany,Germany 1849 to 1853,"Holstein, Lauenburg, Hamburg and Lübeck",DEU:Schleswig-Holstein,0.771
+Denmark,Denmark 1850,DNK:Hovedstaden and DNK:Sjælland,DNK:Hovedstaden,1
+Denmark,Denmark 1850,DNK:Hovedstaden and DNK:Sjælland,DNK:Sjælland,1
+Denmark,Denmark 1850,DNK:Midtjylland and DNK:Nordjylland and DNK:Syddanmark,DNK:Midtjylland,1
+Denmark,Denmark 1850,DNK:Midtjylland and DNK:Nordjylland and DNK:Syddanmark,DNK:Nordjylland,1
+Denmark,Denmark 1850,DNK:Midtjylland and DNK:Nordjylland and DNK:Syddanmark,DNK:Syddanmark,0.75
+Norway,Norway 1845,NOR:Østfold,NOR:Østfold,1
+Norway,Norway 1845,NOR:Akershus,NOR:Akershus,1
+Norway,Norway 1845,NOR:Hedmark,NOR:Hedmark,1
+Norway,Norway 1845,NOR:Oppland,NOR:Oppland,1
+Norway,Norway 1845,NOR:Buskerud,NOR:Buskerud,1
+Norway,Norway 1845,NOR:Vestfold,NOR:Vestfold,1
+Norway,Norway 1845,NOR:Telemark,NOR:Telemark,1
+Norway,Norway 1845,NOR:Aust-Agder,NOR:Aust-Agder,1
+Norway,Norway 1845,NOR:Vest-Agder,NOR:Vest-Agder,1
+Norway,Norway 1845,NOR:Rogaland,NOR:Rogaland,1
+Norway,Norway 1845,NOR:Hordaland,NOR:Hordaland,1
+Norway,Norway 1845,NOR:Sogn og Fjordane,NOR:Sogn og Fjordane,1
+Norway,Norway 1845,NOR:Møre og Romsdal,NOR:Møre og Romsdal,1
+Norway,Norway 1845,NOR:Sør-Trøndelag,NOR:Sør-Trøndelag,1
+Norway,Norway 1845,NOR:Nord-Trøndelag,NOR:Nord-Trøndelag,1
+Norway,Norway 1845,NOR:Nordland,NOR:Nordland,1
+Norway,Norway 1845,NOR:Troms and NOR:Finnmark,NOR:Troms,1
+Norway,Norway 1845,NOR:Troms and NOR:Finnmark,NOR:Finnmark,1
+Switzerland,Switzerland 1850,CHE:Zürich,CHE:Zürich,1
+Switzerland,Switzerland 1850,CHE:Bern and CHE:Jura,CHE:Bern,1
+Switzerland,Switzerland 1850,CHE:Bern and CHE:Jura,CHE:Jura,1
+Switzerland,Switzerland 1850,CHE:Luzern,CHE:Luzern,1
+Switzerland,Switzerland 1850,CHE:Uri,CHE:Uri,1
+Switzerland,Switzerland 1850,CHE:Schwyz,CHE:Schwyz,1
+Switzerland,Switzerland 1850,CHE:Obwalden,CHE:Obwalden,1
+Switzerland,Switzerland 1850,CHE:Nidwalden,CHE:Nidwalden,1
+Switzerland,Switzerland 1850,CHE:Glarus,CHE:Glarus,1
+Switzerland,Switzerland 1850,CHE:Zug,CHE:Zug,1
+Switzerland,Switzerland 1850,CHE:Fribourg,CHE:Fribourg,1
+Switzerland,Switzerland 1850,CHE:Solothurn,CHE:Solothurn,1
+Switzerland,Switzerland 1850,CHE:Basel-Stadt,CHE:Basel-Stadt,1
+Switzerland,Switzerland 1850,CHE:Basel-Landschaft,CHE:Basel-Landschaft,1
+Switzerland,Switzerland 1850,CHE:Schaffhausen,CHE:Schaffhausen,1
+Switzerland,Switzerland 1850,CHE:Appenzell Ausserrhoden,CHE:Appenzell Ausserrhoden,1
+Switzerland,Switzerland 1850,CHE:Appenzell Innerrhoden,CHE:Appenzell Innerrhoden,1
+Switzerland,Switzerland 1850,CHE:St. Gallen,CHE:St. Gallen,1
+Switzerland,Switzerland 1850,CHE:Graubünden,CHE:Graubünden,1
+Switzerland,Switzerland 1850,CHE:Aargau,CHE:Aargau,1
+Switzerland,Switzerland 1850,CHE:Thurgau,CHE:Thurgau,1
+Switzerland,Switzerland 1850,CHE:Ticino,CHE:Ticino,1
+Switzerland,Switzerland 1850,CHE:Vaud,CHE:Vaud,1
+Switzerland,Switzerland 1850,CHE:Valais,CHE:Valais,1
+Switzerland,Switzerland 1850,CHE:Neuchâtel,CHE:Neuchâtel,1
+Switzerland,Switzerland 1850,CHE:Genève,CHE:Genève,1
+Belgium and Luxembourg,Belgium 1849,BEL:Antwerp,BEL:Antwerp,1
+Belgium and Luxembourg,Belgium 1849,BEL:Flemish Brabant and BEL:Walloon Brabant,BEL:Flemish Brabant,1
+Belgium and Luxembourg,Belgium 1849,BEL:Flemish Brabant and BEL:Walloon Brabant,BEL:Walloon Brabant,1
+Belgium and Luxembourg,Belgium 1849,BEL:West Flanders,BEL:West Flanders,1
+Belgium and Luxembourg,Belgium 1849,BEL:East Flanders,BEL:East Flanders,1
+Belgium and Luxembourg,Belgium 1849,BEL:Hainaut,BEL:Hainaut,1
+Belgium and Luxembourg,Belgium 1849,BEL:Limburg,BEL:Limburg,1
+Belgium and Luxembourg,Belgium 1849,BEL:Luxembourg,BEL:Luxembourg,1
+Belgium and Luxembourg,Belgium 1849,BEL:Namur,BEL:Namur,1
+Belgium and Luxembourg,Belgium 1849,BEL:Liege,BEL:Liege,0.896
+Belgium and Luxembourg,Luxembourg 1851,LUX:Diekirch and LUX:Grevenmacher and LUX:Luxembourg,LUX:Diekirch,1
+Belgium and Luxembourg,Luxembourg 1851,LUX:Diekirch and LUX:Grevenmacher and LUX:Luxembourg,LUX:Grevenmacher,1
+Belgium and Luxembourg,Luxembourg 1851,LUX:Diekirch and LUX:Grevenmacher and LUX:Luxembourg,LUX:Luxembourg,1
+Balkans,Greece 1852,GRC:Stereá Elláda,GRC:Stereá Elláda,1
+Balkans,Greece 1852,GRC:Dytiki Ellada,GRC:Dytiki Ellada,1
+Balkans,Greece 1852,GRC:Peloponnisos,GRC:Peloponnisos,1
+Spain,Spain 1857,ESP:Álava,ESP:Álava,1
+Spain,Spain 1857,ESP:Albacete,ESP:Albacete,1
+Spain,Spain 1857,ESP:Alicante,ESP:Alicante,1
+Spain,Spain 1857,ESP:Almería,ESP:Almería,1
+Spain,Spain 1857,ESP:Ávila,ESP:Ávila,1
+Spain,Spain 1857,ESP:Badajoz,ESP:Badajoz,1
+Spain,Spain 1857,ESP:Baleares,ESP:Baleares,1
+Spain,Spain 1857,ESP:Barcelona,ESP:Barcelona,1
+Spain,Spain 1857,ESP:Burgos,ESP:Burgos,1
+Spain,Spain 1857,ESP:Cáceres,ESP:Cáceres,1
+Spain,Spain 1857,ESP:Cádiz,ESP:Cádiz,1
+Spain,Spain 1857,ESP:Castellón,ESP:Castellón,1
+Spain,Spain 1857,ESP:Ciudad Real,ESP:Ciudad Real,1
+Spain,Spain 1857,ESP:Córdoba,ESP:Córdoba,1
+Spain,Spain 1857,ESP:La Coruña,ESP:La Coruña,1
+Spain,Spain 1857,ESP:Cuenca,ESP:Cuenca,1
+Spain,Spain 1857,ESP:Gerona,ESP:Gerona,1
+Spain,Spain 1857,ESP:Granada,ESP:Granada,1
+Spain,Spain 1857,ESP:Guadalajara,ESP:Guadalajara,1
+Spain,Spain 1857,ESP:Gipuzkoa,ESP:Gipuzkoa,1
+Spain,Spain 1857,ESP:Huelva,ESP:Huelva,1
+Spain,Spain 1857,ESP:Huesca,ESP:Huesca,1
+Spain,Spain 1857,ESP:Jaén,ESP:Jaén,1
+Spain,Spain 1857,ESP:León,ESP:León,1
+Spain,Spain 1857,ESP:Lérida,ESP:Lérida,1
+Spain,Spain 1857,ESP:La Rioja,ESP:La Rioja,1
+Spain,Spain 1857,ESP:Lugo,ESP:Lugo,1
+Spain,Spain 1857,ESP:Madrid,ESP:Madrid,1
+Spain,Spain 1857,ESP:Málaga,ESP:Málaga,1
+Spain,Spain 1857,ESP:Murcia,ESP:Murcia,1
+Spain,Spain 1857,ESP:Navarra,ESP:Navarra,1
+Spain,Spain 1857,ESP:Orense,ESP:Orense,1
+Spain,Spain 1857,ESP:Asturias,ESP:Asturias,1
+Spain,Spain 1857,ESP:Palencia,ESP:Palencia,1
+Spain,Spain 1857,ESP:Pontevedra,ESP:Pontevedra,1
+Spain,Spain 1857,ESP:Salamanca,ESP:Salamanca,1
+Spain,Spain 1857,ESP:Cantabria,ESP:Cantabria,1
+Spain,Spain 1857,ESP:Segovia,ESP:Segovia,1
+Spain,Spain 1857,ESP:Sevilla,ESP:Sevilla,1
+Spain,Spain 1857,ESP:Soria,ESP:Soria,1
+Spain,Spain 1857,ESP:Tarragona,ESP:Tarragona,1
+Spain,Spain 1857,ESP:Teruel,ESP:Teruel,1
+Spain,Spain 1857,ESP:Toledo,ESP:Toledo,1
+Spain,Spain 1857,ESP:Valencia,ESP:Valencia,1
+Spain,Spain 1857,ESP:Valladolid,ESP:Valladolid,1
+Spain,Spain 1857,ESP:Bizkaia,ESP:Bizkaia,1
+Spain,Spain 1857,ESP:Zamora,ESP:Zamora,1
+Spain,Spain 1857,ESP:Zaragoza,ESP:Zaragoza,1
+Italy,Italy 1861,ITA:Torino,ITA:Torino,1.0
+Italy,Italy 1861,ITA:Aosta,ITA:Aosta,1.0
+Italy,Italy 1861,ITA:Cuneo,ITA:Cuneo,1.0
+Italy,Italy 1861,ITA:Alessandria and ITA:Asti,ITA:Alessandria,1.0
+Italy,Italy 1861,ITA:Alessandria and ITA:Asti,ITA:Asti,1.0
+Italy,Italy 1861,ITA:Biella,ITA:Biella,1.0
+Italy,Italy 1861,ITA:Vercelli,ITA:Vercelli,1.0
+Italy,Italy 1861,ITA:Novara and ITA:Verbano-Cusio-Ossola,ITA:Novara,1.0
+Italy,Italy 1861,ITA:Novara and ITA:Verbano-Cusio-Ossola,ITA:Verbano-Cusio-Ossola,1.0
+Italy,Italy 1861,ITA:Savona,ITA:Savona,1.0
+Italy,Italy 1861,ITA:Imperia,ITA:Imperia,1.0
+Italy,Italy 1861,ITA:Genova and ITA:La Spezia,ITA:Genova,1.0
+Italy,Italy 1861,ITA:Genova and ITA:La Spezia,ITA:La Spezia,1.0
+Italy,Italy 1861,ITA:Pavia and ITA:Piacenza,ITA:Pavia,1.0
+Italy,Italy 1861,ITA:Pavia and ITA:Piacenza,ITA:Piacenza,1.0
+Italy,Italy 1861,ITA:Parma,ITA:Parma,1.0
+Italy,Italy 1861,ITA:Modena,ITA:Modena,1.0
+Italy,Italy 1861,ITA:Reggio Emilia,ITA:Reggio Emilia,1.0
+Italy,Italy 1861,ITA:Bologna,ITA:Bologna,1.0
+Italy,Italy 1861,ITA:Ferrara,ITA:Ferrara,1.0
+Italy,Italy 1861,ITA:Ravenna,ITA:Ravenna,1.0
+Italy,Italy 1861,ITA:Forlì-Cesena,ITA:Forlì-Cesena,1.0
+Italy,Italy 1861,ITA:Rimini,ITA:Rimini,1.0
+Italy,Italy 1861,ITA:Massa-Carrara,ITA:Massa-Carrara,1.0
+Italy,Italy 1861,ITA:Lucca and ITA:Pistoia,ITA:Lucca,1.0
+Italy,Italy 1861,ITA:Lucca and ITA:Pistoia,ITA:Pistoia,1.0
+Italy,Italy 1861,ITA:Firenze and ITA:Prato,ITA:Firenze,1.0
+Italy,Italy 1861,ITA:Firenze and ITA:Prato,ITA:Prato,1.0
+Italy,Italy 1861,ITA:Pisa and ITA:Livorno,ITA:Pisa,1.0
+Italy,Italy 1861,ITA:Pisa and ITA:Livorno,ITA:Livorno,1.0
+Italy,Italy 1861,ITA:Arezzo,ITA:Arezzo,1.0
+Italy,Italy 1861,ITA:Siena,ITA:Siena,1.0
+Italy,Italy 1861,ITA:Grosseto,ITA:Grosseto,1.0
+Italy,Italy 1861,ITA:Pesaro e Urbino,ITA:Pesaro e Urbino,1.0
+Italy,Italy 1861,ITA:Ancona,ITA:Ancona,1.0
+Italy,Italy 1861,ITA:Macerata,ITA:Macerata,1.0
+Italy,Italy 1861,ITA:Fermo,ITA:Fermo,1.0
+Italy,Italy 1861,ITA:Ascoli Piceno,ITA:Ascoli Piceno,1.0
+Italy,Italy 1861,ITA:Perugia,ITA:Perugia,1.0
+Italy,Italy 1861,ITA:Terni,ITA:Terni,1.0
+Italy,Italy 1861,ITA:Rieti,ITA:Rieti,1.0
+Italy,Italy 1861,ITA:L'Aquila,ITA:L'Aquila,1.0
+Italy,Italy 1861,ITA:Teramo and ITA:Pescara and ITA:Chieti,ITA:Teramo,1.0
+Italy,Italy 1861,ITA:Teramo and ITA:Pescara and ITA:Chieti,ITA:Pescara,1.0
+Italy,Italy 1861,ITA:Teramo and ITA:Pescara and ITA:Chieti,ITA:Chieti,1.0
+Italy,Italy 1861,ITA:Campobasso,ITA:Campobasso,1.0
+Italy,Italy 1861,ITA:Isernia,ITA:Isernia,1.0
+Italy,Italy 1861,ITA:Foggia,ITA:Foggia,1.0
+Italy,Italy 1861,ITA:Benevento,ITA:Benevento,1.0
+Italy,Italy 1861,ITA:Avellino,ITA:Avellino,1.0
+Italy,Italy 1861,ITA:Napoli,ITA:Napoli,1.0
+Italy,Italy 1861,ITA:Caserta and ITA:Latina,ITA:Caserta,1.0
+Italy,Italy 1861,ITA:Caserta and ITA:Latina,ITA:Latina,0.35
+Italy,Italy 1861,ITA:Frosinone,ITA:Frosinone,0.4
+Italy,Italy 1861,ITA:Salerno,ITA:Salerno,1.0
+Italy,Italy 1861,ITA:Potenza and ITA:Matera,ITA:Potenza,1.0
+Italy,Italy 1861,ITA:Potenza and ITA:Matera,ITA:Matera,1.0
+Italy,Italy 1861,ITA:Bari and ITA:Barletta-Andria-Trani and ITA:Brindisi,ITA:Bari,1.0
+Italy,Italy 1861,ITA:Bari and ITA:Barletta-Andria-Trani and ITA:Brindisi,ITA:Barletta-Andria-Trani,1.0
+Italy,Italy 1861,ITA:Bari and ITA:Barletta-Andria-Trani and ITA:Brindisi,ITA:Brindisi,0.11
+Italy,Italy 1861,ITA:Lecce and ITA:Taranto and ITA:Brindisi,ITA:Lecce,1.0
+Italy,Italy 1861,ITA:Lecce and ITA:Taranto and ITA:Brindisi,ITA:Taranto,1.0
+Italy,Italy 1861,ITA:Lecce and ITA:Taranto and ITA:Brindisi,ITA:Brindisi,0.89
+Italy,Italy 1861,ITA:Cosenza,ITA:Cosenza,1.0
+Italy,Italy 1861,ITA:Catanzaro and ITA:Crotone and ITA:Vibo Valentia,ITA:Catanzaro,1.0
+Italy,Italy 1861,ITA:Catanzaro and ITA:Crotone and ITA:Vibo Valentia,ITA:Crotone,1.0
+Italy,Italy 1861,ITA:Catanzaro and ITA:Crotone and ITA:Vibo Valentia,ITA:Vibo Valentia,1.0
+Italy,Italy 1861,ITA:Reggio Calabria,ITA:Reggio Calabria,1.0
+Italy,Italy 1861,ITA:Palermo,ITA:Palermo,1.0
+Italy,Italy 1861,ITA:Messina,ITA:Messina,1.0
+Italy,Italy 1861,ITA:Catania,ITA:Catania,1.0
+Italy,Italy 1861,ITA:Enna,ITA:Enna,1.0
+Italy,Italy 1861,ITA:Caltanissetta,ITA:Caltanissetta,1.0
+Italy,Italy 1861,ITA:Siracusa,ITA:Siracusa,1.0
+Italy,Italy 1861,ITA:Ragusa,ITA:Ragusa,1.0
+Italy,Italy 1861,ITA:Agrigento,ITA:Agrigento,1.0
+Italy,Italy 1861,ITA:Trapani,ITA:Trapani,1.0
+Italy,Italy 1861,ITA:Cagliari and ITA:Carbonia-Iglesias and ITA:Medio Campidano and ITA:Oristrano,ITA:Cagliari,1.0
+Italy,Italy 1861,ITA:Cagliari and ITA:Carbonia-Iglesias and ITA:Medio Campidano and ITA:Oristrano,ITA:Carbonia-Iglesias,1.0
+Italy,Italy 1861,ITA:Cagliari and ITA:Carbonia-Iglesias and ITA:Medio Campidano and ITA:Oristrano,ITA:Medio Campidano,1.0
+Italy,Italy 1861,ITA:Cagliari and ITA:Carbonia-Iglesias and ITA:Medio Campidano and ITA:Oristrano,ITA:Oristrano,1.0
+Italy,Italy 1861,ITA:Nuoro and ITA:Ogliastra,ITA:Nuoro,1.0
+Italy,Italy 1861,ITA:Nuoro and ITA:Ogliastra,ITA:Ogliastra,1.0
+Italy,Italy 1861,ITA:Sassari and ITA:Olbia-Tempio,ITA:Sassari,1.0
+Italy,Italy 1861,ITA:Sassari and ITA:Olbia-Tempio,ITA:Olbia-Tempio,1.0
+Italy,Papal State 1853,ITA:Viterbo,ITA:Viterbo,1
+Italy,Papal State 1853,ITA:Roma and ITA:Frosinone and ITA:Latina,ITA:Roma,1
+Italy,Papal State 1853,ITA:Roma and ITA:Frosinone and ITA:Latina,ITA:Frosinone,0.6
+Italy,Papal State 1853,ITA:Roma and ITA:Frosinone and ITA:Latina,ITA:Latina,0.65
+France,France 1851,FRA:Ain,FRA:Ain,1
+France,France 1851,FRA:Aisne,FRA:Aisne,1
+France,France 1851,FRA:Allier,FRA:Allier,1
+France,France 1851,FRA:Alpes-de-Haute-Provence,FRA:Alpes-de-Haute-Provence,1
+France,France 1851,FRA:Hautes-Alpes,FRA:Hautes-Alpes,1
+France,France 1861,FRA:Alpes-Maritimes,FRA:Alpes-Maritimes,1
+France,France 1851,FRA:Ardèche,FRA:Ardèche,1
+France,France 1851,FRA:Ardennes,FRA:Ardennes,1
+France,France 1851,FRA:Ariège,FRA:Ariège,1
+France,France 1851,FRA:Aube,FRA:Aube,1
+France,France 1851,FRA:Aude,FRA:Aude,1
+France,France 1851,FRA:Aveyron,FRA:Aveyron,1
+France,France 1851,FRA:Bouches-du-Rhône,FRA:Bouches-du-Rhône,1
+France,France 1851,FRA:Calvados,FRA:Calvados,1
+France,France 1851,FRA:Cantal,FRA:Cantal,1
+France,France 1851,FRA:Charente,FRA:Charente,1
+France,France 1851,FRA:Charente-Maritime,FRA:Charente-Maritime,1
+France,France 1851,FRA:Cher,FRA:Cher,1
+France,France 1851,FRA:Corrèze,FRA:Corrèze,1
+France,France 1851,FRA:Corse-du-Sud and FRA:Haute-Corse,FRA:Corse-du-Sud,1
+France,France 1851,FRA:Corse-du-Sud and FRA:Haute-Corse,FRA:Haute-Corse,1
+France,France 1851,FRA:Côte-d'Or,FRA:Côte-d'Or,1
+France,France 1851,FRA:Côtes-d'Armor,FRA:Côtes-d'Armor,1
+France,France 1851,FRA:Creuse,FRA:Creuse,1
+France,France 1851,FRA:Dordogne,FRA:Dordogne,1
+France,France 1851,FRA:Doubs,FRA:Doubs,1
+France,France 1851,FRA:Drôme,FRA:Drôme,1
+France,France 1851,FRA:Eure,FRA:Eure,1
+France,France 1851,FRA:Eure-et-Loir,FRA:Eure-et-Loir,1
+France,France 1851,FRA:Finistère,FRA:Finistère,1
+France,France 1851,FRA:Gard,FRA:Gard,1
+France,France 1851,FRA:Haute-Garonne,FRA:Haute-Garonne,1
+France,France 1851,FRA:Gers,FRA:Gers,1
+France,France 1851,FRA:Gironde,FRA:Gironde,1
+France,France 1851,FRA:Hérault,FRA:Hérault,1
+France,France 1851,FRA:Ille-et-Vilaine,FRA:Ille-et-Vilaine,1
+France,France 1851,FRA:Indre,FRA:Indre,1
+France,France 1851,FRA:Indre-et-Loire,FRA:Indre-et-Loire,1
+France,France 1851,FRA:Isère,FRA:Isère,1
+France,France 1851,FRA:Jura,FRA:Jura,1
+France,France 1851,FRA:Landes,FRA:Landes,1
+France,France 1851,FRA:Loir-et-Cher,FRA:Loir-et-Cher,1
+France,France 1851,FRA:Loire,FRA:Loire,1
+France,France 1851,FRA:Haute-Loire,FRA:Haute-Loire,1
+France,France 1851,FRA:Loire-Atlantique,FRA:Loire-Atlantique,1
+France,France 1851,FRA:Loiret,FRA:Loiret,1
+France,France 1851,FRA:Lot,FRA:Lot,1
+France,France 1851,FRA:Lot-et-Garonne,FRA:Lot-et-Garonne,1
+France,France 1851,FRA:Lozère,FRA:Lozère,1
+France,France 1851,FRA:Maine-et-Loire,FRA:Maine-et-Loire,1
+France,France 1851,FRA:Manche,FRA:Manche,1
+France,France 1851,FRA:Marne,FRA:Marne,1
+France,France 1851,FRA:Haute-Marne,FRA:Haute-Marne,1
+France,France 1851,FRA:Mayenne,FRA:Mayenne,1
+France,France 1851,FRA:Meuse,FRA:Meuse,1
+France,France 1851,FRA:Morbihan,FRA:Morbihan,1
+France,France 1851,FRA:Moselle,FRA:Moselle,1
+France,France 1851,FRA:Nièvre,FRA:Nièvre,1
+France,France 1851,FRA:Nord,FRA:Nord,1
+France,France 1851,FRA:Oise,FRA:Oise,1
+France,France 1851,FRA:Orne,FRA:Orne,1
+France,France 1851,FRA:Pas-de-Calais,FRA:Pas-de-Calais,1
+France,France 1851,FRA:Puy-de-Dôme,FRA:Puy-de-Dôme,1
+France,France 1851,FRA:Pyrénées-Atlantiques,FRA:Pyrénées-Atlantiques,1
+France,France 1851,FRA:Hautes-Pyrénées,FRA:Hautes-Pyrénées,1
+France,France 1851,FRA:Pyrénées-Orientales,FRA:Pyrénées-Orientales,1
+France,France 1851,FRA:Bas-Rhin,FRA:Bas-Rhin,1
+France,France 1851,FRA:Haute-Rhin and FRA:Territoire de Belfort,FRA:Haute-Rhin,1
+France,France 1851,FRA:Haute-Rhin and FRA:Territoire de Belfort,FRA:Territoire de Belfort,1
+France,France 1851,FRA:Rhône,FRA:Rhône,1
+France,France 1851,FRA:Haute-Saône,FRA:Haute-Saône,1
+France,France 1851,FRA:Saône-et-Loire,FRA:Saône-et-Loire,1
+France,France 1851,FRA:Sarthe,FRA:Sarthe,1
+France,France 1861,FRA:Savoie,FRA:Savoie,1
+France,France 1861,FRA:Haute-Savoie,FRA:Haute-Savoie,1
+France,France 1851,FRA:Paris and FRA:Hauts-de-Seine and FRA:Seine-Saint-Denis and FRA:Val-de-Marne,FRA:Paris,1
+France,France 1851,FRA:Paris and FRA:Hauts-de-Seine and FRA:Seine-Saint-Denis and FRA:Val-de-Marne,FRA:Hauts-de-Seine,1
+France,France 1851,FRA:Paris and FRA:Hauts-de-Seine and FRA:Seine-Saint-Denis and FRA:Val-de-Marne,FRA:Seine-Saint-Denis,1
+France,France 1851,FRA:Paris and FRA:Hauts-de-Seine and FRA:Seine-Saint-Denis and FRA:Val-de-Marne,FRA:Val-de-Marne,1
+France,France 1851,FRA:Seine-Maritime,FRA:Seine-Maritime,1
+France,France 1851,FRA:Seien-et-Marne,FRA:Seien-et-Marne,1
+France,France 1851,FRA:Yvelines and FRA:Essonne and FRA:Val-d'Oise,FRA:Yvelines,1
+France,France 1851,FRA:Yvelines and FRA:Essonne and FRA:Val-d'Oise,FRA:Essonne,1
+France,France 1851,FRA:Yvelines and FRA:Essonne and FRA:Val-d'Oise,FRA:Val-d'Oise,1
+France,France 1851,FRA:Deux-Sèvres,FRA:Deux-Sèvres,1
+France,France 1851,FRA:Somme,FRA:Somme,1
+France,France 1851,FRA:Tarn,FRA:Tarn,1
+France,France 1851,FRA:Tarn-et-Garonne,FRA:Tarn-et-Garonne,1
+France,France 1851,FRA:Var,FRA:Var,1
+France,France 1851,FRA:Vaucluse,FRA:Vaucluse,1
+France,France 1851,FRA:Vendée,FRA:Vendée,1
+France,France 1851,FRA:Vienne,FRA:Vienne,1
+France,France 1851,FRA:Haute-Vienne,FRA:Haute-Vienne,1
+France,France 1851,FRA:Vosges,FRA:Vosges,1
+France,France 1851,FRA:Yonne,FRA:Yonne,1
+France,France 1851,FRA:Meurthe-et-Moselle,FRA:Meurthe-et-Moselle,1

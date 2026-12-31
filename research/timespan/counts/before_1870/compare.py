@@ -1,0 +1,121 @@
+"""Do the counts before 1870 fit to other ones?
+
+  python research/timespan/counts/before_1870/compare.py           prints both comparisons
+  python research/timespan/counts/before_1870/compare.py --write   also saves compared.csv
+
+1. The two ways of dividing the old districts (divide.py) beside the statistics offices of Croatia and Slovenia, which have moved
+   the census of 1857 to the counties of today. Only counties without land of the Military Frontier. Then the same ways beside 1870.
+2. Every number beside HANZE 2 in 1870 and our map of 1800. Units that share a region are compared together. compared.csv:
+   regions, year, people, people_1870 (empty where HANZE rests on no count), growth_percent (per year), map_1800, times.
+"""
+import csv
+import statistics
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+HERE = Path(__file__).parent
+COUNTIES = {"HRV:Krapinsko-Zagorska": ["Krapinsko-zagorska"], "HRV:Varaždinska": ["Varaždinska", "Međimurska"], "HRV:Istarska": ["Istarska"], "HRV:Šibensko-Kninska": ["Šibensko-kninska"],
+            "HRV:Splitsko-Dalmatinska": ["Splitsko-dalmatinska"], "HRV:Dubrovacko-Neretvanska": ["Dubrovačko-neretvanska"]}
+
+
+def read(name):
+    return list(csv.DictReader(open(HERE / name, encoding="utf-8")))
+
+
+def ways():
+    office = {r["county"]: int(r["1857"]) for r in read("printed/croatia_1857.csv")}
+    right = {region: sum(office[c] for c in names) for region, names in COUNTIES.items()}
+    right["SVN:all"] = int(next(r["people"] for r in read("printed/slovenia.csv") if r["year"] == "1857"))
+    people = {(r["land"], r["kreis"], r["district"]): int(r["people"]) for r in read("printed/austria_1857.csv")}
+    found = {way: defaultdict(float) for way in ("by_town", "by_cells", "middle")}
+    for r in read("divided.csv"):
+        if r["land"] != "Prussia" and r["region_id"] in right:
+            n = people[r["land"], r["kreis"], r["unit"]]
+            for way in found:
+                found[way][r["region_id"]] += n * (float(r[way]) if way != "middle" else (float(r["by_town"]) + float(r["by_cells"])) / 2)
+    for region, n in right.items():
+        print(f"{region:28}{n:>10,}  " + "  ".join(f"{way} {100 * (sums[region] / n - 1):+.1f} %" for way, sums in found.items()))
+    print("mean miss: " + ", ".join(f"{way} {statistics.mean(abs(sums[r] / n - 1) for r, n in right.items()):.1%}" for way, sums in found.items()))
+
+
+def ways_1870():
+    """The same three ways beside HANZE 2 in 1870 in Austria, Czechia and Hungary: how far is a region from the growth of its country?"""
+    people = {(r["land"], r["kreis"], r["district"]): int(r["people"]) for r in read("printed/austria_1857.csv")}
+    later = {next(iter(parts)): n for _, n, parts in table("../hanze/", lambda c: c == "HANZE 2, 1870").values() if len(parts) == 1 and set(parts.values()) == {1}}
+    found = {way: defaultdict(float) for way in ("by_town", "by_cells", "middle")}
+    for r in read("divided.csv"):
+        if r["land"] != "Prussia":
+            for way in found:
+                found[way][r["region_id"]] += people[r["land"], r["kreis"], r["unit"]] * (float(r[way]) if way != "middle" else (float(r["by_town"]) + float(r["by_cells"])) / 2)
+    hlucin = next(int(r["number"]) for r in read("counts.csv") if (r["count"], r["unit"]) == ("Prussia 1849", "CZE:Moravskoslezský"))
+    for sums in found.values():
+        sums["CZE:Moravskoslezský"] += hlucin                   # Prussian until 1920, HANZE has it with the rest
+    for land in ("AUT", "CZE", "HUN"):
+        line = []
+        for way, sums in found.items():
+            regions = [r for r in later if r[:3] == land and sums[r]]
+            growth = sum(later[r] for r in regions) / sum(sums[r] for r in regions)
+            line.append(f"{way} {statistics.mean(abs(later[r] / sums[r] / growth - 1) for r in regions):.1%}")
+        print(f"{land}, {len(regions)} regions, mean distance from the growth of all: " + ", ".join(line))
+
+
+def table(folder, wanted):
+    parts, numbers = defaultdict(dict), {}
+    for r in read(folder + "places.csv"):
+        parts[r["count"], r["unit"]][r["region_id"]] = float(r["part"])
+    for r in read(folder + "counts.csv"):
+        if wanted(r["count"]):
+            numbers[r["count"], r["unit"]] = int(r["year"]), int(r["number"]), parts[r["count"], r["unit"]]
+    return numbers
+
+
+def groups():
+    ours, later = table("", lambda c: True), table("../hanze/", lambda c: c == "HANZE 2, 1870")
+    with open(HERE.parents[3] / "open_map" / "estimates.csv", encoding="utf-8") as f:
+        map_1800 = {r["region_id"]: float(r["people"]) for r in csv.DictReader(f) if r["year"] == "1800"}
+    top = {}
+
+    def find(x):
+        while top.setdefault(x, x) != x:
+            x = top[x]
+        return x
+
+    ids = {r for _, _, parts in ours.values() for r in parts}
+    later = {k: v for k, v in later.items() if ids & set(v[2])}
+    for k, (_, _, parts) in [*ours.items(), *later.items()]:
+        for r in parts:
+            top[find(k)] = find(r)
+    together = defaultdict(lambda: ([], [], set()))
+    for i, units in enumerate((ours, later)):
+        for k, v in units.items():
+            together[find(k)][i].append(v)
+            together[find(k)][2].update(v[2])
+    rows = [["regions", "year", "people", "people_1870", "growth_percent", "map_1800", "times"]]
+    for mine, theirs, regions in sorted(together.values(), key=lambda g: min(g[2])):
+        n = sum(v[1] for v in mine)
+        year = sum(v[0] * v[1] for v in mine) / n
+        before = sum(map_1800[r] * p for v in mine for r, p in v[2].items())
+        # both must hold the same people, or their growth means nothing
+        same = theirs and all(abs(sum(v[2].get(r, 0) for v in mine) - sum(v[2].get(r, 0) for v in theirs)) < .06 for r in regions)
+        m = sum(v[1] for v in theirs) if same else ""
+        rows.append(["; ".join(sorted(regions)), round(year), n, m, f"{100 * ((m / n) ** (1 / (1870 - year)) - 1):.1f}" if m else "", round(before), f"{n / before:.2f}"])
+    return rows
+
+
+def main(args):
+    ways()
+    ways_1870()
+    rows = groups()
+    grown = [r for r in rows[1:] if r[4]]
+    print(f"{len(rows) - 1} groups of regions, {len(grown)} with a number of 1870. Growth per year: middle {statistics.median(float(r[4]) for r in grown):+.1f} %")
+    for r in sorted(grown, key=lambda r: float(r[4])):
+        if not -.75 < float(r[4]) < 1.75:
+            print(f"  {r[4]:>5} %  {r[0]}: {r[2]:,} in {r[1]}, {r[3]:,} in 1870")
+    if "--write" in args:
+        with open(HERE / "compared.csv", "w", encoding="utf-8", newline="") as f:
+            csv.writer(f, lineterminator="\n").writerows(rows)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])
