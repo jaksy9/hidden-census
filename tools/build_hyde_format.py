@@ -35,6 +35,7 @@ FOLDERS = {"baseline": "people", "lower": "low", "upper": "high"}
 # CRC-32 of HYDE's maps, version 3.5, baseline: popc and popd of every year. So a wrong year or another version is noticed
 HYDE_35 = {1000: (0x259cf0fa, 0x2f6b457e), 1100: (0x72fc9ee9, 0x96c04bcd), 1200: (0x17f7aed3, 0xeae51a1e), 1300: (0xbc8a0dd2, 0x995058fc), 1400: (0xa936078f, 0x177bc90e),
            1500: (0x1767b60e, 0xbd98b3ea), 1600: (0xad3176da, 0x55617815), 1700: (0x9bb1b812, 0x407ec7c7), 1800: (0x0307e8a8, 0x4836a43d)}
+CHINA = 156   # in HYDE's grid iso_cr
 GENERAL = {"maxln_cr": 0xa8bb101c, "iso_cr": 0xbd491cff}
 HEAD = b"ncols 4320\nnrows 2160\nxllcorner -180.0\nyllcorner -90.0\ncellsize 0.0833333\nNODATA_value -9999.0\n"
 
@@ -194,8 +195,8 @@ and the format of HYDE 3.5: popc_1600AD.asc (people per cell) and popd_1600AD.as
   upper     the high end of the range of every region
 
 Ours are Europe from Iceland to the Urals, Japan, Korea and Mongolia: {n:,} regions. EVERYTHING ELSE IS HYDE 3.5
-(baseline), UNCHANGED, also China, because the old borders behind our numbers there may not be passed on. In and near
-Europe these are HYDE's: Turkey except for its north-west, Russia east of 60 degrees east and south of about 45.5 degrees
+(baseline), UNCHANGED, also China, because the old borders behind our numbers there may not be passed on. (HYDE counts
+{chinese} cells of our regions in Korea and Mongolia as China. They are ours.) In and near Europe these are HYDE's: Turkey except for its north-west, Russia east of 60 degrees east and south of about 45.5 degrees
 north, Cyprus, the Canary Islands, Madeira, the Isle of Man and Jersey. HYDE's numbers are the same in all three folders:
 there they are no range.
 
@@ -210,11 +211,11 @@ PLEASE READ BEFORE YOU USE IT
    over the land where HYDE has people in 1800, and more like HYDE where a region is large. There are no towns.
 4. Many regions have no count near the year, above all before 1500. The column "evidence" in open_map/estimates.csv
    says what a number rests on.
-5. KOREA HAS {korea[0]:.1f} TO {korea[1]:.1f} TIMES THE PEOPLE OF HYDE, depending on the century. In 1700 it is {korea[2]:.1f} million here and {korea[3]:.1f}
+5. KOREA HAS {korea[0]:.1f} TO {korea[1]:.1f} TIMES THE PEOPLE OF HYDE in baseline, depending on the century. In 1700 it is {korea[2]:.1f} million here and {korea[3]:.1f}
    million in HYDE. HYDE's number is close to the registers of the time ({korea[4]:.1f} million people in 1678, {korea[5]:.1f} million in
-   1717), but these left many people out. From 1400 on, our total is the estimate of Kwon and Shin (1977), and its range
-   is wide. Before 1400 it is a rough guess. Our tests speak for where the people lived, not for this total.
-6. MONGOLIA HAS HYDE'S OWN TOTAL, rounded. It is one region without any old count. Only its people are spread a little
+   1717), but these left many people out. From 1400 on, our total is the estimate of Kwon and Shin (1977; in 1800 it
+   is theirs of 1790), and its range is wide. Before 1400 it is a rough guess. Our tests speak for where the people lived, not for this total.
+6. MONGOLIA HAS HYDE'S OWN TOTAL in baseline, rounded. It is one region without any old count. Only its people are spread a little
    more evenly than in HYDE.
 7. The map was made with an AI, and no historian has checked it.
 
@@ -303,7 +304,7 @@ def main(hyde: Path, out: Path) -> None:
     listed = c[c.country == "Korea"].groupby("year").number.sum() / 1e3   # these registers are in thousands
     korea = [(many / few).min(), (many / few).max(), many[1700], few[1700], listed[1678], listed[1717]]
     text = README.format(version=__version__, years=f"{YEARS[0]} to {YEARS[-1]}", n=n, fr=[fr.low.sum() / 1e6, fr.high.sum() / 1e6, a["low"] / 1e6, a["high"] / 1e6],
-                         merged="The regions " + " and ".join(f"{reg.region[k]} ({reg.country[k]})" for k in lost), host=reg.region[to[lost[0]]], given=int(given.sum()), korea=korea, commit=commit())
+                         merged="The regions " + " and ".join(f"{reg.region[k]} ({reg.country[k]})" for k in lost), host=reg.region[to[lost[0]]], given=int(given.sum()), korea=korea, chinese=int((m & (country == CHINA)).sum()), commit=commit())
     (out / "README.txt").write_text(text, encoding="utf-8")
 
     # for the release: files there have no folders, so one archive for each folder
