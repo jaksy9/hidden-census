@@ -29,6 +29,7 @@ from pathlib import Path
 import numpy as np
 import shapefile
 from matplotlib.path import Path as Line
+from scipy.ndimage import distance_transform_edt, label
 from scipy.optimize import least_squares
 from scipy.spatial import cKDTree
 
@@ -40,13 +41,17 @@ THEIR_NAME = {"Область Войска Донского": "Донского 
               "Ставропольская губерния": "Ставропольская область", "Эстляндская губерния": "Ревельская губерния"}
 # Borders of today that are the old ones, from pages of the English Wikipedia. The Latvian-Lithuanian border of 1921 was drawn
 # from the line between these governorates, only Palanga with its coast and the land around Aknīste changed sides, together
-# under 500 km2 (Latvia–Lithuania relations). Bessarabia ended at the Dniester (Bessarabia), Russia proper at the Bug (Bug
+# under 500 km2 (Latvia–Lithuania relations). Vilna lay south of it. Bessarabia ended at the Dniester (Bessarabia), Russia proper at the Bug (Bug
 # (river)). The district of Werro is Võru, most of Põlva and parts of Valga today (Kreis Werro).
 NEVER = {"Ковенская губерния": ("LVA",), "Курляндская губерния": ("LTU",), "Бессарабская губерния": ("UKR:Khmel'nyts'kyy", "UKR:Vinnytsya"),
-         "Гродненская губерния": ("POL:Lublin",), "Верросский": ("LVA",)}
+         "Гродненская губерния": ("POL:Lublin",), "Виленская губерния": ("LVA",),
+         "Верросский": ("LVA", "RUS")}
 # towns close to a border, with the 6 km round them. Narva was in the district of Yamburg (ru.wikipedia.org, Ямбургский уезд),
 # Sestroretsk was Russian again from 1864 on (en.wikipedia.org, Sestroretsk)
 TOWNS = [(28.19028, 59.37722, "Yamburgsky"), (29.96378, 60.09801, "Sankt-Peterburgsky")]
+# The left bank of the Dniester in Moldova was never Bessarabian, the right bank always: the districts of the left bank in
+# Natural Earth, by their name and a longitude west of which the name means another one
+LEFT_BANK = {"Camenca": 0, "Rezina": 28.9, "Stîngă Nistrului": 0, "Transnistria": 0, "Grigoriopol": 0, "Bender": 0}
 KOLA = ("Кольский", "Кемский")                                          # the only districts on the peninsula, west of the White Sea
 # regions that belonged wholly or partly to Austria, Prussia, Romania, Sweden or Norway
 ABROAD = ("ROU", "SWE", "NOR", "HUN", "SVK", "DEU", "CZE", "RUS:Kaliningrad", "POL:Warmian-Masurian", "UKR:L'viv",
@@ -179,6 +184,12 @@ def cells(folder):
     region = np.full(people.shape, "", "U40")
     for r in csv.DictReader(gzip.open(ROOT / "open_map/cells.csv.gz", "rt")):
         region[int(r["row"]), int(r["first_col"]):int(r["last_col"]) + 1] = r["region_id"]
+    # Many cells on the coast have people but no region on our map, because most of the cell is water. They get the nearest region.
+    # The land beyond our map (Asia, the Caucasus) is one large piece without a region, and Novaya Zemlya another: they stay outside.
+    piece, _ = label((people != float(head[5][1])) & (region == ""), np.ones((3, 3)))
+    coast = (piece > 0) & (np.bincount(piece.ravel())[piece] < 100)
+    near = distance_transform_edt(region == "", (1, .55), return_distances=False, return_indices=True)       # .55: the width of a cell at 57 degrees north
+    region[coast] = region[tuple(near)][coast]
     row, col = np.nonzero((people != float(head[5][1])) | (region != ""))
     lat, lon = 90 - (row + .5) / 12, (col + .5) / 12 - 180
     near = (lat > 39) & (lat < 73) & (lon > 16) & (lon < 90)
@@ -197,10 +208,14 @@ def main(folder):
     shape_of = {(r["governorate"], r["unit"]): r["shape"] for r in seats}
     towns = [(float(r["lon"]), float(r["lat"]), r["shape"]) for r in seats if r["lat"]]
 
-    border = collections.Counter()
-    for s in shapefile.Reader(str(folder / "borders/Natural Earth/ne_10m_admin_1_states_provinces"), encoding="utf-8").iterShapes():
+    border, banks = collections.Counter(), {True: [], False: []}
+    for r in shapefile.Reader(str(folder / "borders/Natural Earth/ne_10m_admin_1_states_provinces"), encoding="utf-8").iterShapeRecords():
+        s = r.shape
+        if r.record["adm0_a3"] == "MDA":
+            banks[s.bbox[0] > LEFT_BANK.get(r.record["name"], 99)].append(Line(np.array(s.points)))
         if s.bbox[2] > 12 and s.bbox[0] < 75 and s.bbox[3] > 40 and s.bbox[1] < 72:
             border.update({(round(x, 4), round(y, 4)) for x, y in s.points if 12 < x < 75 and 40 < y < 72})
+    assert len(banks[True]) == 6, "the left bank of the Dniester is not complete"
     coast = np.array([q for q, n in border.items() if n == 1])          # points of one province only
     p = fit(shapes, towns, np.vstack(rings(layer["layer12"][0].get("d"))), coast)
 
@@ -223,6 +238,9 @@ def main(folder):
         far[:, i] += second[:, gov.index(units[i][0]) if i < len(units) else -1]
         if i < len(units) and units[i][1] not in KOLA:
             far[who == "RUS:Murmansk", i] = 1e6
+        if i < len(units) and units[i][0] in ("Бессарабская губерния", "Подольская губерния", "Херсонская губерния"):
+            for piece in banks[units[i][0] == "Бессарабская губерния"]:
+                far[piece.contains_points(np.c_[lon, lat]), i] = 1e6
         for region in NEVER.get(units[i][0], ()) + NEVER.get(units[i][1], ()) if i < len(units) else ():
             far[np.char.startswith(who, region), i] = 1e6
     partly = np.char.startswith(who[:, None], np.array(PARTLY)).any(1)
