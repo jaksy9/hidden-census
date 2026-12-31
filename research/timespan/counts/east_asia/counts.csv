@@ -1,0 +1,689 @@
+country,count,year,unit,number,counted,kind,source_id
+Japan,Japan 1872,1872,Yamashiro,429030,registered people,count,japan1872
+Japan,Japan 1872,1872,Yamato,418326,registered people,count,japan1872
+Japan,Japan 1872,1872,Kawachi,237678,registered people,count,japan1872
+Japan,Japan 1872,1872,Izumi,209174,registered people,count,japan1872
+Japan,Japan 1872,1872,Settsu,729444,registered people,count,japan1872
+Japan,Japan 1872,1872,Iga,97164,registered people,count,japan1872
+Japan,Japan 1872,1872,Ise,585988,registered people,count,japan1872
+Japan,Japan 1872,1872,Shima,37439,registered people,count,japan1872
+Japan,Japan 1872,1872,Owari,727437,registered people,count,japan1872
+Japan,Japan 1872,1872,Mikawa,482931,registered people,count,japan1872
+Japan,Japan 1872,1872,Totomi,414928,registered people,count,japan1872
+Japan,Japan 1872,1872,Suruga,368505,registered people,count,japan1872
+Japan,Japan 1872,1872,Kai,360068,registered people,count,japan1872
+Japan,Japan 1872,1872,Izu,149749,registered people,count,japan1872
+Japan,Japan 1872,1872,Sagami,356638,registered people,count,japan1872
+Japan,Japan 1872,1872,Musashi,1943211,registered people,count,japan1872
+Japan,Japan 1872,1872,Awa (Boso),154683,registered people,count,japan1872
+Japan,Japan 1872,1872,Kazusa,419969,registered people,count,japan1872
+Japan,Japan 1872,1872,Shimousa,645029,registered people,count,japan1872
+Japan,Japan 1872,1872,Hitachi,648674,registered people,count,japan1872
+Japan,Japan 1872,1872,Omi,576564,registered people,count,japan1872
+Japan,Japan 1872,1872,Mino,660896,registered people,count,japan1872
+Japan,Japan 1872,1872,Hida,98378,registered people,count,japan1872
+Japan,Japan 1872,1872,Shinano,919115,registered people,count,japan1872
+Japan,Japan 1872,1872,Kozuke,507235,registered people,count,japan1872
+Japan,Japan 1872,1872,Shimotsuke,498520,registered people,count,japan1872
+Japan,Japan 1872,1872,Mutsu,2294915,registered people,count,japan1872
+Japan,Japan 1872,1872,Dewa,1191020,registered people,count,japan1872
+Japan,Japan 1872,1872,Wakasa,85487,registered people,count,japan1872
+Japan,Japan 1872,1872,Echizen,461032,registered people,count,japan1872
+Japan,Japan 1872,1872,Kaga,403357,registered people,count,japan1872
+Japan,Japan 1872,1872,Noto,262486,registered people,count,japan1872
+Japan,Japan 1872,1872,Etchu,615663,registered people,count,japan1872
+Japan,Japan 1872,1872,Echigo,1368428,registered people,count,japan1872
+Japan,Japan 1872,1872,Sado,103098,registered people,count,japan1872
+Japan,Japan 1872,1872,Tanba,295359,registered people,count,japan1872
+Japan,Japan 1872,1872,Tango,160932,registered people,count,japan1872
+Japan,Japan 1872,1872,Tajima,187086,registered people,count,japan1872
+Japan,Japan 1872,1872,Inaba,162842,registered people,count,japan1872
+Japan,Japan 1872,1872,Hoki,194158,registered people,count,japan1872
+Japan,Japan 1872,1872,Izumo,340042,registered people,count,japan1872
+Japan,Japan 1872,1872,Iwami,259611,registered people,count,japan1872
+Japan,Japan 1872,1872,Oki,28531,registered people,count,japan1872
+Japan,Japan 1872,1872,Harima,635791,registered people,count,japan1872
+Japan,Japan 1872,1872,Mimasaka,215602,registered people,count,japan1872
+Japan,Japan 1872,1872,Bizen,331878,registered people,count,japan1872
+Japan,Japan 1872,1872,Bitchu,396880,registered people,count,japan1872
+Japan,Japan 1872,1872,Bingo,456461,registered people,count,japan1872
+Japan,Japan 1872,1872,Aki,667717,registered people,count,japan1872
+Japan,Japan 1872,1872,Suo,497034,registered people,count,japan1872
+Japan,Japan 1872,1872,Nagato,330502,registered people,count,japan1872
+Japan,Japan 1872,1872,Kii,613925,registered people,count,japan1872
+Japan,Japan 1872,1872,Awaji,164939,registered people,count,japan1872
+Japan,Japan 1872,1872,Awa (Shikoku),586046,registered people,count,japan1872
+Japan,Japan 1872,1872,Sanuki,559712,registered people,count,japan1872
+Japan,Japan 1872,1872,Iyo,775974,registered people,count,japan1872
+Japan,Japan 1872,1872,Tosa,524511,registered people,count,japan1872
+Japan,Japan 1872,1872,Chikuzen,441175,registered people,count,japan1872
+Japan,Japan 1872,1872,Chikugo,391535,registered people,count,japan1872
+Japan,Japan 1872,1872,Buzen,304574,registered people,count,japan1872
+Japan,Japan 1872,1872,Bungo,562318,registered people,count,japan1872
+Japan,Japan 1872,1872,Hizen,1074460,registered people,count,japan1872
+Japan,Japan 1872,1872,Higo,953037,registered people,count,japan1872
+Japan,Japan 1872,1872,Hyuga,376527,registered people,count,japan1872
+Japan,Japan 1872,1872,Osumi,256816,registered people,count,japan1872
+Japan,Japan 1872,1872,Satsuma with Amami,549440,registered people,count,japan1872
+Japan,Japan 1872,1872,Iki,33010,registered people,count,japan1872
+Japan,Japan 1872,1872,Tsushima,29684,registered people,count,japan1872
+Japan,Japan 1872,1872,Ryukyu without Amami,166789,registered people,count,japan1872
+Japan,Japan 1872,1872,Ezo,121310,registered people,count,japan1872
+Japan,Japan 1898,1898,Yamashiro,581008,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Yamato,519000,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Kawachi,270235,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Izumi,247542,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Settsu,1409922,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Iga,107274,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Ise,712352,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Shima,58461,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Owari,973767,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Mikawa,580933,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Totomi,509223,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Suruga,478011,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Kai,489900,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Izu,187927,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Sagami,505331,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Musashi,3499542,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Awa (Boso),165613,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Kazusa,468114,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Shimousa,813155,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Hitachi,879530,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Omi,665300,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Mino,819541,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Hida,118635,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Shinano,1218800,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Kozuke,784300,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Shimotsuke,793300,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Mutsu,3189525,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Dewa,1505325,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Wakasa,90109,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Echizen,516091,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Kaga,436353,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Noto,295747,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Etchu,755500,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Echigo,1596850,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Sado,110250,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Tanba,329605,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Tango,167962,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Tajima,214667,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Inaba,175623,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Hoki,232777,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Izumo,357526,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Iwami,310171,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Oki,36703,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Harima,738456,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Mimasaka,254195,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Bizen,381782,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Bitchu,462324,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Bingo,560566,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Aki,844534,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Suo,562376,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Nagato,391124,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Kii,722955,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Awaji,181230,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Awa (Shikoku),670600,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Sanuki,676200,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Iyo,968400,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Tosa,604500,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Chikuzen,592185,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Chikugo,495623,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Buzen,423525,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Bungo,658292,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Hizen,1387038,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Higo,1131100,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Hyuga,445631,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Osumi with Amami,468393,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Satsuma,618807,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Iki,35045,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Tsushima,37227,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Ezo,766900,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Ryukyu without Amami,454900,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1950,1950,Ezo,4295567,people,count,japan1950
+Japan,Japan 1950,1950,Mutsu,6429601,people,count,japan1950
+Japan,Japan 1950,1950,Dewa,2592208,people,count,japan1950
+Japan,Japan 1950,1950,Shimotsuke,1550462,people,count,japan1950
+Japan,Japan 1950,1950,Kozuke,1601380,people,count,japan1950
+Japan,Japan 1950,1950,Musashi,9583805,people,count,japan1950
+Japan,Japan 1950,1950,Izu,391309,people,count,japan1950
+Japan,Japan 1950,1950,Etchu,1008790,people,count,japan1950
+Japan,Japan 1950,1950,Kai,811369,people,count,japan1950
+Japan,Japan 1950,1950,Shinano,2060831,people,count,japan1950
+Japan,Japan 1950,1950,Omi,861180,people,count,japan1950
+Japan,Japan 1950,1950,Yamato,763883,people,count,japan1950
+Japan,Japan 1950,1950,Kii,1118723,people,count,japan1950
+Japan,Japan 1950,1950,Awa (Shikoku),878511,people,count,japan1950
+Japan,Japan 1950,1950,Sanuki,946022,people,count,japan1950
+Japan,Japan 1950,1950,Iyo,1521878,people,count,japan1950
+Japan,Japan 1950,1950,Tosa,873874,people,count,japan1950
+Japan,Japan 1950,1950,Hizen,2478582,people,count,japan1950
+Japan,Japan 1950,1950,Higo,1827582,people,count,japan1950
+Japan,Japan 1950,1950,Hyuga,1091427,people,count,japan1950
+Japan,Japan 1950,1950,Shimousa,1621366,people,count,japan1950
+Japan,Japan 1950,1950,Hitachi,1675033,people,count,japan1950
+Japan,Japan 1950,1950,Awa (Boso),198716,people,count,japan1950
+Japan,Japan 1950,1950,Kazusa,683340,people,count,japan1950
+Japan,Japan 1950,1950,Sagami,1286675,people,count,japan1950
+Japan,Japan 1950,1950,Sado,125597,people,count,japan1950
+Japan,Japan 1950,1950,Noto,354780,people,count,japan1950
+Japan,Japan 1950,1950,Kaga,602499,people,count,japan1950
+Japan,Japan 1950,1950,Wakasa,101935,people,count,japan1950
+Japan,Japan 1950,1950,Echizen,650439,people,count,japan1950
+Japan,Japan 1950,1950,Hida,183507,people,count,japan1950
+Japan,Japan 1950,1950,Mino,1361031,people,count,japan1950
+Japan,Japan 1950,1950,Suruga,1132246,people,count,japan1950
+Japan,Japan 1950,1950,Totomi,989047,people,count,japan1950
+Japan,Japan 1950,1950,Owari,2224406,people,count,japan1950
+Japan,Japan 1950,1950,Mikawa,1166179,people,count,japan1950
+Japan,Japan 1950,1950,Iga,139566,people,count,japan1950
+Japan,Japan 1950,1950,Shima,94653,people,count,japan1950
+Japan,Japan 1950,1950,Ise,1090368,people,count,japan1950
+Japan,Japan 1950,1950,Yamashiro,1301944,people,count,japan1950
+Japan,Japan 1950,1950,Tanba,407184,people,count,japan1950
+Japan,Japan 1950,1950,Tango,268488,people,count,japan1950
+Japan,Japan 1950,1950,Settsu,3766172,people,count,japan1950
+Japan,Japan 1950,1950,Kawachi,845700,people,count,japan1950
+Japan,Japan 1950,1950,Izumi,645316,people,count,japan1950
+Japan,Japan 1950,1950,Harima,1272956,people,count,japan1950
+Japan,Japan 1950,1950,Tajima,265876,people,count,japan1950
+Japan,Japan 1950,1950,Awaji,226280,people,count,japan1950
+Japan,Japan 1950,1950,Inaba,239706,people,count,japan1950
+Japan,Japan 1950,1950,Hoki,360471,people,count,japan1950
+Japan,Japan 1950,1950,Izumo,498708,people,count,japan1950
+Japan,Japan 1950,1950,Iwami,369001,people,count,japan1950
+Japan,Japan 1950,1950,Oki,44842,people,count,japan1950
+Japan,Japan 1950,1950,Bizen,646512,people,count,japan1950
+Japan,Japan 1950,1950,Bitchu,662552,people,count,japan1950
+Japan,Japan 1950,1950,Mimasaka,352035,people,count,japan1950
+Japan,Japan 1950,1950,Aki,1270288,people,count,japan1950
+Japan,Japan 1950,1950,Bingo,811679,people,count,japan1950
+Japan,Japan 1950,1950,Suo,775314,people,count,japan1950
+Japan,Japan 1950,1950,Nagato,765568,people,count,japan1950
+Japan,Japan 1950,1950,Chikuzen,1915745,people,count,japan1950
+Japan,Japan 1950,1950,Chikugo,867827,people,count,japan1950
+Japan,Japan 1950,1950,Buzen,947413,people,count,japan1950
+Japan,Japan 1950,1950,Iki,51616,people,count,japan1950
+Japan,Japan 1950,1950,Tsushima,60376,people,count,japan1950
+Japan,Japan 1950,1950,Bungo,1052183,people,count,japan1950
+Japan,Japan 1950,1950,Satsuma,1125616,people,count,japan1950
+Japan,Japan 1950,1950,Osumi,678502,people,count,japan1950
+Japan,Japan 1950,1950,Echigo,2335400,people,count,japan1950
+Japan,Japan 1950,1950,Ryukyu,917875,"people, two months later",count,ryukyu1950
+Japan,Japan 2020,2020,Ezo,5224614,people,count,japan2020
+Japan,Japan 2020,2020,Mutsu,6617534,people,count,japan2020
+Japan,Japan 2020,2020,Dewa,1993661,people,count,japan2020
+Japan,Japan 2020,2020,Hitachi,2313639,people,count,japan2020
+Japan,Japan 2020,2020,Shimousa,5723024,people,count,japan2020
+Japan,Japan 2020,2020,Shimotsuke,1933146,people,count,japan2020
+Japan,Japan 2020,2020,Kozuke,1939110,people,count,japan2020
+Japan,Japan 2020,2020,Musashi,26004747,people,count,japan2020
+Japan,Japan 2020,2020,Awa (Boso),120093,people,count,japan2020
+Japan,Japan 2020,2020,Kazusa,994733,people,count,japan2020
+Japan,Japan 2020,2020,Izu,402795,people,count,japan2020
+Japan,Japan 2020,2020,Sagami,4600488,people,count,japan2020
+Japan,Japan 2020,2020,Echigo,2149780,people,count,japan2020
+Japan,Japan 2020,2020,Sado,51492,people,count,japan2020
+Japan,Japan 2020,2020,Etchu,1034814,people,count,japan2020
+Japan,Japan 2020,2020,Kaga,953414,people,count,japan2020
+Japan,Japan 2020,2020,Noto,179112,people,count,japan2020
+Japan,Japan 2020,2020,Echizen,696454,people,count,japan2020
+Japan,Japan 2020,2020,Wakasa,70409,people,count,japan2020
+Japan,Japan 2020,2020,Kai,809974,people,count,japan2020
+Japan,Japan 2020,2020,Shinano,2049555,people,count,japan2020
+Japan,Japan 2020,2020,Mino,1843717,people,count,japan2020
+Japan,Japan 2020,2020,Hida,133481,people,count,japan2020
+Japan,Japan 2020,2020,Suruga,1836500,people,count,japan2020
+Japan,Japan 2020,2020,Totomi,1415439,people,count,japan2020
+Japan,Japan 2020,2020,Owari,5181173,people,count,japan2020
+Japan,Japan 2020,2020,Mikawa,2361242,people,count,japan2020
+Japan,Japan 2020,2020,Ise,1476298,people,count,japan2020
+Japan,Japan 2020,2020,Iga,165153,people,count,japan2020
+Japan,Japan 2020,2020,Kii,987805,people,count,japan2020
+Japan,Japan 2020,2020,Shima,63582,people,count,japan2020
+Japan,Japan 2020,2020,Omi,1413610,people,count,japan2020
+Japan,Japan 2020,2020,Yamashiro,2163755,people,count,japan2020
+Japan,Japan 2020,2020,Tanba,341505,people,count,japan2020
+Japan,Japan 2020,2020,Tango,173909,people,count,japan2020
+Japan,Japan 2020,2020,Settsu,7393451,people,count,japan2020
+Japan,Japan 2020,2020,Izumi,1673192,people,count,japan2020
+Japan,Japan 2020,2020,Kawachi,2596926,people,count,japan2020
+Japan,Japan 2020,2020,Harima,2252707,people,count,japan2020
+Japan,Japan 2020,2020,Awaji,127340,people,count,japan2020
+Japan,Japan 2020,2020,Tajima,157989,people,count,japan2020
+Japan,Japan 2020,2020,Yamato,1324473,people,count,japan2020
+Japan,Japan 2020,2020,Inaba,224492,people,count,japan2020
+Japan,Japan 2020,2020,Hoki,328915,people,count,japan2020
+Japan,Japan 2020,2020,Izumo,465886,people,count,japan2020
+Japan,Japan 2020,2020,Iwami,186118,people,count,japan2020
+Japan,Japan 2020,2020,Oki,19122,people,count,japan2020
+Japan,Japan 2020,2020,Bizen,905051,people,count,japan2020
+Japan,Japan 2020,2020,Bitchu,771064,people,count,japan2020
+Japan,Japan 2020,2020,Mimasaka,212317,people,count,japan2020
+Japan,Japan 2020,2020,Aki,1994846,people,count,japan2020
+Japan,Japan 2020,2020,Bingo,804856,people,count,japan2020
+Japan,Japan 2020,2020,Nagato,586260,people,count,japan2020
+Japan,Japan 2020,2020,Suo,755799,people,count,japan2020
+Japan,Japan 2020,2020,Awa (Shikoku),719559,people,count,japan2020
+Japan,Japan 2020,2020,Sanuki,950244,people,count,japan2020
+Japan,Japan 2020,2020,Iyo,1334841,people,count,japan2020
+Japan,Japan 2020,2020,Tosa,691527,people,count,japan2020
+Japan,Japan 2020,2020,Buzen,923171,people,count,japan2020
+Japan,Japan 2020,2020,Chikuzen,3553670,people,count,japan2020
+Japan,Japan 2020,2020,Chikugo,794007,people,count,japan2020
+Japan,Japan 2020,2020,Hizen,2070309,people,count,japan2020
+Japan,Japan 2020,2020,Tsushima,28502,people,count,japan2020
+Japan,Japan 2020,2020,Iki,24948,people,count,japan2020
+Japan,Japan 2020,2020,Higo,1738301,people,count,japan2020
+Japan,Japan 2020,2020,Bungo,988218,people,count,japan2020
+Japan,Japan 2020,2020,Hyuga,1069576,people,count,japan2020
+Japan,Japan 2020,2020,Satsuma,1011255,people,count,japan2020
+Japan,Japan 2020,2020,Osumi,471980,people,count,japan2020
+Japan,Japan 2020,2020,Ryukyu,1572501,people,count,japan2020
+Japan,Japan 2000,2000,Ezo,5683062,people,count,japan2000
+Japan,Japan 2000,2000,Mutsu,7430478,people,count,japan2000
+Japan,Japan 2000,2000,Dewa,2387111,people,count,japan2000
+Japan,Japan 2000,2000,Hitachi,2404905,people,count,japan2000
+Japan,Japan 2000,2000,Shimousa,5298847,people,count,japan2000
+Japan,Japan 2000,2000,Shimotsuke,2004817,people,count,japan2000
+Japan,Japan 2000,2000,Kozuke,2024852,people,count,japan2000
+Japan,Japan 2000,2000,Musashi,23035173,people,count,japan2000
+Japan,Japan 2000,2000,Awa (Boso),146740,people,count,japan2000
+Japan,Japan 2000,2000,Kazusa,1061469,people,count,japan2000
+Japan,Japan 2000,2000,Izu,462375,people,count,japan2000
+Japan,Japan 2000,2000,Sagami,4429268,people,count,japan2000
+Japan,Japan 2000,2000,Echigo,2403560,people,count,japan2000
+Japan,Japan 2000,2000,Sado,72173,people,count,japan2000
+Japan,Japan 2000,2000,Etchu,1120851,people,count,japan2000
+Japan,Japan 2000,2000,Kaga,941714,people,count,japan2000
+Japan,Japan 2000,2000,Noto,239263,people,count,japan2000
+Japan,Japan 2000,2000,Echizen,744604,people,count,japan2000
+Japan,Japan 2000,2000,Wakasa,84340,people,count,japan2000
+Japan,Japan 2000,2000,Kai,886533,people,count,japan2000
+Japan,Japan 2000,2000,Shinano,2214842,people,count,japan2000
+Japan,Japan 2000,2000,Mino,1945466,people,count,japan2000
+Japan,Japan 2000,2000,Hida,162560,people,count,japan2000
+Japan,Japan 2000,2000,Suruga,1906931,people,count,japan2000
+Japan,Japan 2000,2000,Totomi,1422903,people,count,japan2000
+Japan,Japan 2000,2000,Owari,4845689,people,count,japan2000
+Japan,Japan 2000,2000,Mikawa,2197611,people,count,japan2000
+Japan,Japan 2000,2000,Ise,1495409,people,count,japan2000
+Japan,Japan 2000,2000,Iga,184818,people,count,japan2000
+Japan,Japan 2000,2000,Kii,1160451,people,count,japan2000
+Japan,Japan 2000,2000,Shima,86573,people,count,japan2000
+Japan,Japan 2000,2000,Omi,1342832,people,count,japan2000
+Japan,Japan 2000,2000,Yamashiro,2156151,people,count,japan2000
+Japan,Japan 2000,2000,Tanba,391587,people,count,japan2000
+Japan,Japan 2000,2000,Tango,215840,people,count,japan2000
+Japan,Japan 2000,2000,Settsu,7074617,people,count,japan2000
+Japan,Japan 2000,2000,Izumi,1696232,people,count,japan2000
+Japan,Japan 2000,2000,Kawachi,2770822,people,count,japan2000
+Japan,Japan 2000,2000,Harima,2334883,people,count,japan2000
+Japan,Japan 2000,2000,Awaji,159111,people,count,japan2000
+Japan,Japan 2000,2000,Tajima,200803,people,count,japan2000
+Japan,Japan 2000,2000,Yamato,1442795,people,count,japan2000
+Japan,Japan 2000,2000,Inaba,249385,people,count,japan2000
+Japan,Japan 2000,2000,Hoki,363904,people,count,japan2000
+Japan,Japan 2000,2000,Izumo,500148,people,count,japan2000
+Japan,Japan 2000,2000,Iwami,236116,people,count,japan2000
+Japan,Japan 2000,2000,Oki,25239,people,count,japan2000
+Japan,Japan 2000,2000,Bizen,887570,people,count,japan2000
+Japan,Japan 2000,2000,Bitchu,808569,people,count,japan2000
+Japan,Japan 2000,2000,Mimasaka,254689,people,count,japan2000
+Japan,Japan 2000,2000,Aki,2000609,people,count,japan2000
+Japan,Japan 2000,2000,Bingo,878306,people,count,japan2000
+Japan,Japan 2000,2000,Nagato,696821,people,count,japan2000
+Japan,Japan 2000,2000,Suo,831143,people,count,japan2000
+Japan,Japan 2000,2000,Awa (Shikoku),824108,people,count,japan2000
+Japan,Japan 2000,2000,Sanuki,1022890,people,count,japan2000
+Japan,Japan 2000,2000,Iyo,1493092,people,count,japan2000
+Japan,Japan 2000,2000,Tosa,813949,people,count,japan2000
+Japan,Japan 2000,2000,Buzen,1013824,people,count,japan2000
+Japan,Japan 2000,2000,Chikuzen,3280137,people,count,japan2000
+Japan,Japan 2000,2000,Chikugo,869704,people,count,japan2000
+Japan,Japan 2000,2000,Hizen,2318409,people,count,japan2000
+Japan,Japan 2000,2000,Tsushima,41230,people,count,japan2000
+Japan,Japan 2000,2000,Iki,33538,people,count,japan2000
+Japan,Japan 2000,2000,Higo,1859344,people,count,japan2000
+Japan,Japan 2000,2000,Bungo,1073174,people,count,japan2000
+Japan,Japan 2000,2000,Hyuga,1170007,people,count,japan2000
+Japan,Japan 2000,2000,Satsuma,1116618,people,count,japan2000
+Japan,Japan 2000,2000,Osumi,536505,people,count,japan2000
+Japan,Japan 2000,2000,Ryukyu,1451291,people,count,japan2000
+Korea,Korea 1911,1911,Seoul Gyeonggi,1518352,registered people,count,korea1911
+Korea,Korea 1911,1911,Chungcheong,1520358,registered people,count,korea1911
+Korea,Korea 1911,1911,Jeolla,2633470,registered people,count,korea1911
+Korea,Korea 1911,1911,Gyeongsang,3175574,registered people,count,korea1911
+Korea,Korea 1911,1911,Hwanghae,1016411,registered people,count,korea1911
+Korea,Korea 1911,1911,Pyeongan,1938970,registered people,count,korea1911
+Korea,Korea 1911,1911,Gangwon,853135,registered people,count,korea1911
+Korea,Korea 1911,1911,Hamgyeong,1399599,registered people,count,korea1911
+Korea,Korea 1938,1938,Seoul Gyeonggi,2528829,registered people,count,korea1938
+Korea,Korea 1938,1938,Chungcheong,2423836,registered people,count,korea1938
+Korea,Korea 1938,1938,Jeolla,4035544,registered people,count,korea1938
+Korea,Korea 1938,1938,Gyeongsang,4705229,registered people,count,korea1938
+Korea,Korea 1938,1938,Hwanghae,1695858,registered people,count,korea1938
+Korea,Korea 1938,1938,Pyeongan,3155620,registered people,count,korea1938
+Korea,Korea 1938,1938,Gangwon,1566375,registered people,count,korea1938
+Korea,Korea 1938,1938,Hamgyeong,2522560,registered people,count,korea1938
+Korea,Korea 1944,1944,Seoul Gyeonggi,3309704,people,count,korea1944
+Korea,Korea 1944,1944,Chungcheong,2653145,people,count,korea1944
+Korea,Korea 1944,1944,Jeolla,4423820,people,count,korea1944
+Korea,Korea 1944,1944,Gyeongsang,5018833,people,count,korea1944
+Mongolia,Mongolia 1935,1935,Mongolia,738200,people,count,mongolia
+Mongolia,Mongolia 1950,1950,Mongolia,758000,people,count,mongolia
+Mongolia,Mongolia 2000,2000,Mongolia,2388299,people,count,mongolia
+Mongolia,Mongolia 2020,2020,Mongolia,3332062,people,count,mongolia
+China,China 1850,1850,Shaanxi,12500000,"people, estimate",estimate,broadberry2026
+China,China 1910,1910,Shaanxi,6726064,"people over 6 years, estimate from households",estimate,rockhill1912
+China,China 1850,1850,Gansu,17900000,"people, estimate",estimate,broadberry2026
+China,China 1910,1910,Gansu,3807883,"people over 6 years, estimate from households",estimate,rockhill1912
+China,China 1850,1850,Henan,29100000,"people, estimate",estimate,broadberry2026
+China,China 1910,1910,Henan,22375516,"people over 6 years, estimate from households",estimate,rockhill1912
+China,China 1850,1850,Shanxi,15000000,"people, estimate",estimate,broadberry2026
+China,China 1910,1910,Shanxi,9422871,"people over 6 years, estimate from households",estimate,rockhill1912
+China,China 1850,1850,Shandong,33600000,"people, estimate",estimate,broadberry2026
+China,China 1910,1910,Shandong,25813685,"people over 6 years, estimate from households",estimate,rockhill1912
+China,China 1850,1850,Zhili,25600000,"people, estimate",estimate,broadberry2026
+China,China 1910,1910,Zhili,22970654,"people over 6 years, estimate from households",estimate,rockhill1912
+China,China 1850,1850,Anhui,35300000,"people, estimate",estimate,broadberry2026
+China,China 1910,1910,Anhui,14077683,"people over 6 years, estimate from households",estimate,rockhill1912
+China,China 1850,1850,Jiangsu,42200000,"people, estimate",estimate,broadberry2026
+China,China 1910,1910,Jiangsu,15379042,"people over 6 years, estimate from households",estimate,rockhill1912
+China,China 1850,1850,Zhejiang,28600000,"people, estimate",estimate,broadberry2026
+China,China 1910,1910,Zhejiang,13942655,"people over 6 years, estimate from households",estimate,rockhill1912
+China,China 1850,1850,Hubei,21000000,"people, estimate",estimate,broadberry2026
+China,China 1910,1910,Hubei,21256144,"people over 6 years, estimate from households",estimate,rockhill1912
+China,China 1850,1850,Hunan,20600000,"people, estimate",estimate,broadberry2026
+China,China 1910,1910,Hunan,20583187,"people over 6 years, estimate from households",estimate,rockhill1912
+China,China 1850,1850,Jiangxi,22900000,"people, estimate",estimate,broadberry2026
+China,China 1910,1910,Jiangxi,16254374,"people over 6 years, estimate from households",estimate,rockhill1912
+China,China 1850,1850,Guangxi,10400000,"people, estimate",estimate,broadberry2026
+China,China 1910,1910,Guangxi,5426356,"people over 6 years, estimate from households",estimate,rockhill1912
+China,China 1850,1850,Guangdong,22500000,"people, estimate",estimate,broadberry2026
+China,China 1910,1910,Guangdong,23696366,"people over 6 years, estimate from households",estimate,rockhill1912
+China,China 1850,1850,Fujian,17400000,"people, estimate",estimate,broadberry2026
+China,China 1910,1910,Fujian,8556678,"people over 6 years, estimate from households",estimate,rockhill1912
+China,China 1850,1850,Sichuan,27800000,"people, estimate",estimate,broadberry2026
+China,China 1910,1910,Sichuan,54505600,"people over 6 years, estimate from households",estimate,rockhill1912
+China,China 1850,1850,Guizhou,8300000,"people, estimate",estimate,broadberry2026
+China,China 1910,1910,Guizhou,9266914,"people over 6 years, estimate from households",estimate,rockhill1912
+China,China 1850,1850,Yunnan,12000000,"people, estimate",estimate,broadberry2026
+China,China 1910,1910,Yunnan,8049672,"people over 6 years, estimate from households",estimate,rockhill1912
+Manchuria and Inner Mongolia,China 1850,1850,Liaoning,2400000,"people, estimate",estimate,broadberry2026
+Manchuria and Inner Mongolia,China 1850,1850,Jilin,1200000,"people, estimate",estimate,broadberry2026
+Manchuria and Inner Mongolia,China 1850,1850,Heilongjiang,300000,"people, estimate",estimate,broadberry2026
+"Xinjiang, Tibet and Qinghai",China 1850,1850,Xinjiang,1300000,"people, estimate",estimate,broadberry2026
+"Xinjiang, Tibet and Qinghai",China 1910,1910,Xinjiang,1768560,"people over 6 years, estimate from households",estimate,rockhill1912
+"Xinjiang, Tibet and Qinghai",China 1850,1850,Qinghai,300000,"people, estimate",estimate,broadberry2026
+"Xinjiang, Tibet and Qinghai",China 1850,1850,Tibet,1200000,"people, estimate",estimate,broadberry2026
+Manchuria and Inner Mongolia,China 1850,1850,Inner Mongolia,2500000,"people, estimate",estimate,broadberry2026
+Manchuria and Inner Mongolia,China 1910,1910,"Liaoning, Jilin and Heilongjiang",12742360,"people over 6 years, estimate from households",estimate,rockhill1912
+China,China 1919,1919,CHN:6,2799604,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:143,2932925,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:80,473884,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:140,911729,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:319,776045,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:62,271517,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:91,1104108,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:162,740283,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:27,912448,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:49,3691409,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:279,3967060,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:28,405850,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:214,1015304,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:78,1742137,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:100,1840100,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:86,1857008,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:159,2481487,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:200,3754996,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:224,2827318,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:108,1764089,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:187,982740,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:269,870748,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:242,3198239,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:30,1590960,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:232,2251777,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:81,2638200,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:283,2121306,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:316,1002639,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:208,4731423,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:13,2592801,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:311,2112456,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:278,386337,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:40,538365,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:201,797677,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:35,1710331,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:205,1154056,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:64,1510513,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:98,1304114,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:304,852509,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:264,1608169,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:54,3523503,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:53,1056708,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:188,2981844,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:258,1061118,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:282,733195,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:142,323432,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:233,1445640,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:300,2247169,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:268,1399574,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:103,1369879,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:199,925215,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:119,4645965,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:68,3998847,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:241,2223292,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:23,3402934,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:261,1186752,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:299,1599833,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:87,1752309,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:82,2234472,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:196,536401,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:192,1137377,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:191,2903829,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:158,4727613,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:61,2188742,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:301,7625877,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:11,2764946,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:293,1718935,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:84,3324693,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:286,2901506,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:21,1425411,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:72,960524,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:291,761349,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:47,193497,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:22,1543232,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:284,966927,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:114,522494,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:285,85832,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:90,135000,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:177,130000,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:17,2094143,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:129,2364906,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:126,957593,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:59,1077690,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:178,871546,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:106,208692,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:168,496879,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:182,167787,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:110,564230,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:164,354093,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:252,347996,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:134,613449,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:56,274160,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:219,107843,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:8,41607,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:154,3397618,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:102,743769,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:55,1869509,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:189,2124978,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:66,1509709,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:94,4329443,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:137,745695,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:292,1855212,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:193,1199543,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:57,2431145,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:153,646274,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:160,961700,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:115,1156492,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:155,1519600,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:247,3413334,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:76,3608609,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:89,4435668,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:38,2566253,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:255,3167097,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:5,2199689,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:111,1157741,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:295,1673112,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:277,1661831,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:112,3212503,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:202,1478485,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:104,1880952,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:308,1852164,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:215,2761067,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:225,1537835,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:74,634134,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:218,2595840,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:18,3029877,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:234,3443195,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:88,4457090,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:271,5717228,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:260,3693424,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:75,2075805,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:156,828793,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:210,1371219,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:246,1239245,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:265,896193,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:167,913982,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:289,1083352,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:71,1294571,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:139,1359770,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:183,657994,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:213,321015,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:307,408000,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:318,498166,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:67,12703928,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:52,90552,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:305,3838500,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:146,1371310,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:198,622638,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:157,270000,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:132,548870,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:131,348380,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:19,4059652,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:92,3000620,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:101,1434763,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:58,2617068,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:127,940755,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:185,1819508,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:133,1528420,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:70,1785269,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:170,508185,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:317,1536457,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:44,714220,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:310,553572,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:128,523177,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:236,280490,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:212,186500,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:211,898412,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:217,253830,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:203,242781,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:32,1224351,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:7,1219495,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:259,878738,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:172,287743,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:190,123082,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:228,1194318,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:46,1067751,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:145,1005377,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:297,788112,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:135,311969,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:179,236539,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:166,766468,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:36,1310428,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:209,371030,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:163,264669,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:256,359735,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:37,664893,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:12,149911,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:107,391020,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:169,762701,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:171,419159,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:105,490600,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:93,215176,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:254,122022,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:96,4141708,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:229,2091156,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:248,2305404,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:181,3417037,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:97,924461,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:270,2875204,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:276,3336067,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:16,3057161,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:41,1577383,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:138,631854,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:39,3219716,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:125,3478156,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:250,2482105,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:235,979384,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:197,763165,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:48,939198,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:15,175408,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:176,298687,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:77,1450249,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:257,1040265,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:288,278096,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:267,280827,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:220,291711,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:51,108193,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:24,5881152,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:141,746765,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:147,65453,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:151,1714303,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:148,73076,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:216,23731,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:296,36916,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:314,9215744,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:124,2916415,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:221,3007891,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:227,429626,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:313,2533186,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:287,1538094,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:204,278583,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:266,871246,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:165,1333079,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:99,2955706,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:149,905768,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:184,915256,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:144,2076671,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:263,4486744,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:315,3487637,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:262,690268,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:14,4748368,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:207,4175862,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:237,6337159,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:294,1190666,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:249,270752,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:186,861320,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:42,224799,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:302,739993,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:26,384921,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:29,760321,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:136,712061,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:120,171576,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:63,175402,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:65,309033,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:173,223392,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:290,182650,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:206,364316,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:309,93159,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:113,69352,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:231,132505,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:281,396091,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:33,731335,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:130,549123,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:150,96855,"people, official estimate",estimate,occupation1922
+China,China 1919,1919,CHN:280,185105,"people, official estimate",estimate,occupation1922
+Manchuria and Inner Mongolia,China 1919,1919,CHN:Liaoning,10473187,"people, official estimate",estimate,occupation1922
+Manchuria and Inner Mongolia,China 1919,1919,CHN:Jilin,5723937,"people, official estimate",estimate,occupation1922
+Manchuria and Inner Mongolia,China 1940,1940,Liaoning,16586422,"people, estimate where a border of today cuts the province of Fengtien",estimate,manchoukuo1942
+Manchuria and Inner Mongolia,China 1940,1940,Jilin and Heilongjiang,21192256,"people, estimate where a border of today cuts the province of Fengtien",estimate,manchoukuo1942

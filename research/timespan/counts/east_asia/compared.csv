@@ -1,0 +1,689 @@
+count,unit,regions,people,kind,year_before,people_before,growth_percent,map_1800,times
+China 1850,Shaanxi,12 regions,12500000,estimate,,,,11592000,1.08
+China 1850,Gansu,13 regions,17900000,estimate,,,,14272700,1.25
+China 1850,Henan,13 regions,29100000,estimate,,,,21285000,1.37
+China 1850,Shanxi,20 regions,15000000,estimate,,,,11983000,1.25
+China 1850,Shandong,12 regions,33600000,estimate,,,,25878000,1.30
+China 1850,Zhili,18 regions,25600000,estimate,,,,18732000,1.37
+China 1850,Anhui,13 regions,35300000,estimate,,,,24658000,1.43
+China 1850,Jiangsu,12 regions,42200000,estimate,,,,31405000,1.34
+China 1850,Zhejiang,11 regions,28600000,estimate,,,,22079000,1.30
+China 1850,Hubei,11 regions,21000000,estimate,,,,16252000,1.29
+China 1850,Hunan,17 regions,20600000,estimate,,,,15008400,1.37
+China 1850,Jiangxi,14 regions,22900000,estimate,,,,18196000,1.26
+China 1850,Guangxi,12 regions,10400000,estimate,,,,7365000,1.41
+China 1850,Guangdong,15 regions,22500000,estimate,,,,17205000,1.31
+China 1850,Fujian,11 regions,17400000,estimate,,,,12164000,1.43
+China 1850,Sichuan,26 regions,27800000,estimate,,,,18118800,1.53
+China 1850,Guizhou,16 regions,8300000,estimate,,,,5733800,1.45
+China 1850,Yunnan,22 regions,12000000,estimate,,,,9946300,1.21
+China 1850,Liaoning,Liaoning,2400000,estimate,,,,1800000,1.33
+China 1850,Jilin,Jilin,1200000,estimate,,,,1390000,0.86
+China 1850,Heilongjiang,Heilongjiang,300000,estimate,,,,1210000,0.25
+China 1850,Xinjiang,Xinjiang,1300000,estimate,,,,1880000,0.69
+China 1850,Qinghai,Qinghai,300000,estimate,,,,477000,0.63
+China 1850,Tibet,Xizang,1200000,estimate,,,,643000,1.87
+China 1850,Inner Mongolia,Inner Mongol,2500000,estimate,,,,1600000,1.56
+China 1910,Shaanxi,12 regions,6726064,estimate,1850,12500000,-1.03,11592000,0.58
+China 1910,Gansu,13 regions,3807883,estimate,1850,17900000,-2.55,14272700,0.27
+China 1910,Henan,13 regions,22375516,estimate,1850,29100000,-0.44,21285000,1.05
+China 1910,Shanxi,20 regions,9422871,estimate,1850,15000000,-0.77,11983000,0.79
+China 1910,Shandong,12 regions,25813685,estimate,1850,33600000,-0.44,25878000,1.00
+China 1910,Zhili,18 regions,22970654,estimate,1850,25600000,-0.18,18732000,1.23
+China 1910,Anhui,13 regions,14077683,estimate,1850,35300000,-1.52,24658000,0.57
+China 1910,Jiangsu,12 regions,15379042,estimate,1850,42200000,-1.67,31405000,0.49
+China 1910,Zhejiang,11 regions,13942655,estimate,1850,28600000,-1.19,22079000,0.63
+China 1910,Hubei,11 regions,21256144,estimate,1850,21000000,0.02,16252000,1.31
+China 1910,Hunan,17 regions,20583187,estimate,1850,20600000,-0.00,15008400,1.37
+China 1910,Jiangxi,14 regions,16254374,estimate,1850,22900000,-0.57,18196000,0.89
+China 1910,Guangxi,12 regions,5426356,estimate,1850,10400000,-1.08,7365000,0.74
+China 1910,Guangdong,15 regions,23696366,estimate,1850,22500000,0.09,17205000,1.38
+China 1910,Fujian,11 regions,8556678,estimate,1850,17400000,-1.18,12164000,0.70
+China 1910,Sichuan,26 regions,54505600,estimate,1850,27800000,1.13,18118800,3.01
+China 1910,Guizhou,16 regions,9266914,estimate,1850,8300000,0.18,5733800,1.62
+China 1910,Yunnan,22 regions,8049672,estimate,1850,12000000,-0.66,9946300,0.81
+China 1910,Xinjiang,Xinjiang,1768560,estimate,1850,1300000,0.51,1880000,0.94
+China 1910,"Liaoning, Jilin and Heilongjiang",Heilongjiang; Jilin; Liaoning,12742360,estimate,,,,4400000,2.90
+China 1919,CHN:6,Anqing Fu,2799604,estimate,,,,4100000,0.68
+China 1919,CHN:143,Luzhou Fu,2932925,estimate,,,,2710000,1.08
+China 1919,CHN:80,He Zhou,473884,estimate,,,,340000,1.39
+China 1919,CHN:140,Liu'an Zhou,911729,estimate,,,,1060000,0.86
+China 1919,CHN:319,Taiping Fu,776045,estimate,,,,1170000,0.66
+China 1919,CHN:62,Guangde Zhou,271517,estimate,,,,460000,0.59
+China 1919,CHN:91,Huizhou Fu,1104108,estimate,,,,1980000,0.56
+China 1919,CHN:162,Ningguo Fu,740283,estimate,,,,2690000,0.28
+China 1919,CHN:27,Chizhou Fu,912448,estimate,,,,2030000,0.45
+China 1919,CHN:49,Fengyang Fu,3691409,estimate,,,,3370000,1.10
+China 1919,CHN:279,Yingzhou Fu,3967060,estimate,,,,3060000,1.30
+China 1919,CHN:28,Chu Zhou,405850,estimate,,,,468000,0.87
+China 1919,CHN:214,Si Zhou,1015304,estimate,,,,1220000,0.83
+China 1919,CHN:78,Hangzhou Fu,1742137,estimate,,,,2580000,0.68
+China 1919,CHN:100,Jiaxing Fu,1840100,estimate,,,,2320000,0.79
+China 1919,CHN:86,Huzhou Fu,1857008,estimate,,,,2100000,0.88
+China 1919,CHN:159,Ningpo Fu,2481487,estimate,,,,1930000,1.29
+China 1919,CHN:200,Shaoxing Fu,3754996,estimate,,,,4280000,0.88
+China 1919,CHN:224,Taizhou Fu,2827318,estimate,,,,2180000,1.30
+China 1919,CHN:108,Jinhua Fu,1764089,estimate,,,,2080000,0.85
+China 1919,CHN:187,Quzhou Fu,982740,estimate,,,,936000,1.05
+China 1919,CHN:269,Yanzhou Fu,870748,estimate,,,,1130000,0.77
+China 1919,CHN:242,Wenzhou Fu,3198239,estimate,,,,1590000,2.01
+China 1919,CHN:30,Chuzhou Fu,1590960,estimate,,,,953000,1.67
+China 1919,CHN:232,Tianjin Fu,2251777,estimate,,,,1420000,1.59
+China 1919,CHN:81,Hejian Fu,2638200,estimate,,,,1470000,1.79
+China 1919,CHN:283,Yongping Fu,2121306,estimate,,,,626000,3.39
+China 1919,CHN:316,Zunhua Zhou,1002639,estimate,,,,611000,1.64
+China 1919,CHN:208,Shuntian Fu,4731423,estimate,,,,2700000,1.75
+China 1919,CHN:13,Baoding Fu,2592801,estimate,,,,1580000,1.64
+China 1919,CHN:311,Zhengding Fu,2112456,estimate,,,,1170000,1.81
+China 1919,CHN:278,Yi Zhou,386337,estimate,,,,208000,1.86
+China 1919,CHN:40,Ding Zhou,538365,estimate,,,,344000,1.57
+China 1919,CHN:201,Shen Zhou,797677,estimate,,,,251000,3.18
+China 1919,CHN:35,Daming Fu,1710331,estimate,,,,1780000,0.96
+China 1919,CHN:205,Shunde Fu,1154056,estimate,,,,874000,1.32
+China 1919,CHN:64,Guangping Fu,1510513,estimate,,,,1130000,1.34
+China 1919,CHN:98,Ji Zhou,1304114,estimate,,,,1020000,1.28
+China 1919,CHN:304,Zhao Zhou,852509,estimate,,,,694000,1.23
+China 1919,CHN:264,Xuanhua Fu,1608169,estimate,,,,763000,2.11
+China 1919,CHN:54,Fuzhou Fu,3523503,estimate,,,,1900000,1.85
+China 1919,CHN:53,Funing Fu,1056708,estimate,,,,563000,1.88
+China 1919,CHN:188,Quanzhou Fu,2981844,estimate,,,,1780000,1.68
+China 1919,CHN:258,Xinghua Fu,1061118,estimate,,,,407000,2.61
+China 1919,CHN:282,Yongchun Zhou,733195,estimate,,,,346000,2.12
+China 1919,CHN:142,Longyan Zhou,323432,estimate,,,,239000,1.35
+China 1919,CHN:233,Tingzhou Fu,1445640,estimate,,,,1090000,1.33
+China 1919,CHN:300,Zhangzhou Fu,2247169,estimate,,,,2360000,0.95
+China 1919,CHN:268,Yanping Fu,1399574,estimate,,,,652000,2.15
+China 1919,CHN:103,Jianning Fu,1369879,estimate,,,,2350000,0.58
+China 1919,CHN:199,Shaowu Fu,925215,estimate,,,,477000,1.94
+China 1919,CHN:119,Kaifeng Fu,4645965,estimate,,,,3130000,1.48
+China 1919,CHN:68,Guide Fu,3998847,estimate,,,,2870000,1.39
+China 1919,CHN:241,Weihui Fu,2223292,estimate,,,,1410000,1.58
+China 1919,CHN:23,Chenzhou Fu,3402934,estimate,,,,1940000,1.75
+China 1919,CHN:261,Xu Zhou,1186752,estimate,,,,1160000,1.02
+China 1919,CHN:299,Zhangde Fu,1599833,estimate,,,,1260000,1.27
+China 1919,CHN:87,Huaiqing Fu,1752309,estimate,,,,1640000,1.07
+China 1919,CHN:82,Henan Fu,2234472,estimate,,,,1580000,1.41
+China 1919,CHN:196,Shan Zhou,536401,estimate,,,,497000,1.08
+China 1919,CHN:192,Ru Zhou,1137377,estimate,,,,748000,1.52
+China 1919,CHN:191,Runing Fu,2903829,estimate,,,,1720000,1.69
+China 1919,CHN:158,Nanyang Fu,4727613,estimate,,,,2110000,2.24
+China 1919,CHN:61,Guang Zhou,2188742,estimate,,,,1220000,1.79
+China 1919,CHN:301,Changsha Fu,7625877,estimate,,,,3520000,2.17
+China 1919,CHN:11,Baoqing Fu,2764946,estimate,,,,1320000,2.09
+China 1919,CHN:293,Yuezhou Fu,1718935,estimate,,,,1430000,1.20
+China 1919,CHN:84,Hengzhou Fu,3324693,estimate,,,,1860000,1.79
+China 1919,CHN:286,Yongzhou Fu,2901506,estimate,,,,1320000,2.20
+China 1919,CHN:21,Chen Zhou,1425411,estimate,,,,792000,1.80
+China 1919,CHN:72,Guiyang Zhou,960524,estimate,,,,635000,1.51
+China 1919,CHN:291,Yuanzhou Fu,761349,estimate,,,,427000,1.78
+China 1919,CHN:47,Fenghuang Ting,193497,estimate,,,,59600,3.25
+China 1919,CHN:22,Chenzhou Fu,1543232,estimate,,,,713000,2.16
+China 1919,CHN:284,Yongshun Fu,966927,estimate,,,,505000,1.91
+China 1919,CHN:114,Jing Zhou,522494,estimate,,,,497000,1.05
+China 1919,CHN:285,Yongsui Ting,85832,estimate,,,,20400,4.21
+China 1919,CHN:90,Huangzhou Ting,135000,estimate,,,,46800,2.88
+China 1919,CHN:177,Qianzhou Ting,130000,estimate,,,,28600,4.55
+China 1919,CHN:17,Changde Fu,2094143,estimate,,,,985000,2.13
+China 1919,CHN:129,Li Zhou,2364906,estimate,,,,849000,2.79
+China 1919,CHN:126,Lanzhou Fu,957593,estimate,,,,2410000,0.40
+China 1919,CHN:59,Gongchang Fu,1077690,estimate,,,,1770000,0.61
+China 1919,CHN:178,Qin Zhou,871546,estimate,,,,845000,1.03
+China 1919,CHN:106,Jie Zhou,208692,estimate,,,,359000,0.58
+China 1919,CHN:168,Pingliang Fu,496879,estimate,,,,2130000,0.23
+China 1919,CHN:182,Qingyang Fu,167787,estimate,,,,1220000,0.14
+China 1919,CHN:110,Jing Zhou,564230,estimate,,,,796000,0.71
+China 1919,CHN:164,Ningxia Fu,354093,estimate,,,,1350000,0.26
+China 1919,CHN:252,Xining Fu,347996,estimate,,,,679000,0.51
+China 1919,CHN:134,Liangzhou Fu,613449,estimate,,,,1430000,0.43
+China 1919,CHN:56,Ganzhou Fu,274160,estimate,,,,775000,0.35
+China 1919,CHN:219,Su Zhou,107843,estimate,,,,433000,0.25
+China 1919,CHN:8,Anxi Zhou,41607,estimate,,,,75700,0.55
+China 1919,CHN:154,Nanchang Fu,3397618,estimate,,,,3600000,0.94
+China 1919,CHN:102,Jianchang Fu,743769,estimate,,,,1130000,0.66
+China 1919,CHN:55,Fuzhou Fu,1869509,estimate,,,,1250000,1.50
+China 1919,CHN:189,Raozhou Fu,2124978,estimate,,,,1460000,1.46
+China 1919,CHN:66,Guangxin Fu,1509709,estimate,,,,1120000,1.35
+China 1919,CHN:94,Ji’an Fu,4329443,estimate,,,,2440000,1.77
+China 1919,CHN:137,Linjiang Fu,745695,estimate,,,,1010000,0.74
+China 1919,CHN:292,Yuanzhou Fu,1855212,estimate,,,,628000,2.95
+China 1919,CHN:193,Ruizhou Fu,1199543,estimate,,,,815000,1.47
+China 1919,CHN:57,Ganzhou Fu,2431145,estimate,,,,1810000,1.34
+China 1919,CHN:153,Nan’an Fu,646274,estimate,,,,452000,1.43
+China 1919,CHN:160,Ningdu Zhou,961700,estimate,,,,623000,1.54
+China 1919,CHN:115,Jiujiang Fu,1156492,estimate,,,,890000,1.30
+China 1919,CHN:155,Nankang Fu,1519600,estimate,,,,968000,1.57
+China 1919,CHN:247,Wuchang Fu,3413334,estimate,,,,3810000,0.90
+China 1919,CHN:76,Hanyang Fu,3608609,estimate,,,,2050000,1.76
+China 1919,CHN:89,Huangzhou Fu,4435668,estimate,,,,2130000,2.08
+China 1919,CHN:38,De'an Fu,2566253,estimate,,,,1190000,2.16
+China 1919,CHN:255,Xiangyang Fu,3167097,estimate,,,,1220000,2.60
+China 1919,CHN:5,Anlu Fu,2199689,estimate,,,,1780000,1.24
+China 1919,CHN:111,Jingmen Zhou,1157741,estimate,,,,467000,2.48
+China 1919,CHN:295,Yunyang Fu,1673112,estimate,,,,347000,4.82
+China 1919,CHN:277,Yichang Fu,1661831,estimate,,,,405000,4.10
+China 1919,CHN:112,Jingzhou Fu,3212503,estimate,,,,2340000,1.37
+China 1919,CHN:202,Shinan Fu,1478485,estimate,,,,513000,2.88
+China 1919,CHN:104,Jiangning Fu,1880952,estimate,,,,2250000,0.84
+China 1919,CHN:308,Zhenjiang Fu,1852164,estimate,,,,2630000,0.70
+China 1919,CHN:215,Songjiang Fu,2761067,estimate,,,,3210000,0.86
+China 1919,CHN:225,Taicang Zhou,1537835,estimate,,,,2150000,0.72
+China 1919,CHN:74,Haimen Ting,634134,estimate,,,,277000,2.29
+China 1919,CHN:218,Suzhou Fu,2595840,estimate,,,,6580000,0.39
+China 1919,CHN:18,Changzhou Fu,3029877,estimate,,,,4690000,0.65
+China 1919,CHN:234,Tong Zhou,3443195,estimate,,,,1150000,2.99
+China 1919,CHN:88,Huaian Fu,4457090,estimate,,,,1900000,2.35
+China 1919,CHN:271,Yangzhou Fu,5717228,estimate,,,,3720000,1.54
+China 1919,CHN:260,Xuzhou Fu,3693424,estimate,,,,2150000,1.72
+China 1919,CHN:75,Hai Zhou,2075805,estimate,,,,698000,2.97
+China 1919,CHN:156,Nanning Fu,828793,estimate,,,,777000,1.07
+China 1919,CHN:210,Si'en Fu,1371219,estimate,,,,499000,2.75
+China 1919,CHN:246,Wuzhou Fu,1239245,estimate,,,,683000,1.81
+China 1919,CHN:265,Xunzhou Fu,896193,estimate,,,,647000,1.39
+China 1919,CHN:167,Pingle Fu,913982,estimate,,,,816000,1.12
+China 1919,CHN:289,Yulin Zhou,1083352,estimate,,,,579000,1.87
+China 1919,CHN:71,Guilin Fu,1294571,estimate,,,,1090000,1.19
+China 1919,CHN:139,Liuzhou Fu,1359770,estimate,,,,944000,1.44
+China 1919,CHN:183,Qingyuan Fu,657994,estimate,,,,494000,1.33
+China 1919,CHN:213,Cheng Fu,321015,estimate,,,,298000,1.08
+China 1919,CHN:307,Zhen'an Fu,408000,estimate,,,,263000,1.55
+China 1919,CHN:318,Taipingfu (Guangxi),498166,estimate,,,,275000,1.81
+China 1919,CHN:67,Guangzhou Fu,12703928,estimate,,,,4840000,2.62
+China 1919,CHN:52,Fogang Ting,90552,estimate,,,,38700,2.34
+China 1919,CHN:305,Zhaoqing Fu,3838500,estimate,,,,2040000,1.88
+China 1919,CHN:146,Luoding Zhou,1371310,estimate,,,,508000,2.70
+China 1919,CHN:198,Shaozhou Fu,622638,estimate,,,,794000,0.78
+China 1919,CHN:157,Nanxiong Zhou,270000,estimate,,,,270000,1.00
+China 1919,CHN:132,Lian Zhou,548870,estimate,,,,235000,2.34
+China 1919,CHN:131,Lianshan Ting,348380,estimate,,,,42300,8.24
+China 1919,CHN:19,Chaozhou Fu,4059652,estimate,,,,1830000,2.22
+China 1919,CHN:92,Huizhou Fu,3000620,estimate,,,,1760000,1.70
+China 1919,CHN:101,Jiaying Zhou,1434763,estimate,,,,1000000,1.43
+China 1919,CHN:58,Gaozhou Fu,2617068,estimate,,,,1780000,1.47
+China 1919,CHN:127,Leizhou Fu,940755,estimate,,,,556000,1.69
+China 1919,CHN:185,Qiongzhou Fu,1819508,estimate,,,,1150000,1.58
+China 1919,CHN:133,Lianzhou Fu,1528420,estimate,,,,361000,4.23
+China 1919,CHN:70,Guiyang Fu,1785269,estimate,,,,790000,2.26
+China 1919,CHN:170,Pingyue ZhiliZhou,508185,estimate,,,,397000,1.28
+China 1919,CHN:317,Zunyi Fu,1536457,estimate,,,,648000,2.37
+China 1919,CHN:44,Duyun Fu,714220,estimate,,,,265000,2.70
+China 1919,CHN:310,Zhenyuan Fu,553572,estimate,,,,613000,0.90
+China 1919,CHN:128,Liping Fu,523177,estimate,,,,283000,1.85
+China 1919,CHN:236,Tongren Fu,280490,estimate,,,,141000,1.99
+China 1919,CHN:212,Sizhou Fu,186500,estimate,,,,135000,1.38
+China 1919,CHN:211,Sinan Fu,898412,estimate,,,,361000,2.49
+China 1919,CHN:217,Songtao Ting,253830,estimate,,,,123000,2.06
+China 1919,CHN:203,Shiqian Fu,242781,estimate,,,,103000,2.36
+China 1919,CHN:32,Dading Fu,1224351,estimate,,,,606000,2.02
+China 1919,CHN:7,Anshun Fu,1219495,estimate,,,,828000,1.47
+China 1919,CHN:259,Xingyi Fu,878738,estimate,,,,322000,2.73
+China 1919,CHN:172,Pu'an Ting,287743,estimate,,,,81300,3.54
+China 1919,CHN:190,Renhuai Ting,123082,estimate,,,,37500,3.28
+China 1919,CHN:228,Taiyuan Fu,1194318,estimate,,,,1650000,0.72
+China 1919,CHN:46,Fenzhou Fu,1067751,estimate,,,,1390000,0.77
+China 1919,CHN:145,Lu'an Fu,1005377,estimate,,,,779000,1.29
+China 1919,CHN:297,Ze Zhou,788112,estimate,,,,736000,1.07
+China 1919,CHN:135,Liao Zhou,311969,estimate,,,,170000,1.84
+China 1919,CHN:179,Qin Zhou,236539,estimate,,,,216000,1.10
+China 1919,CHN:166,Pingding Zhou,766468,estimate,,,,491000,1.56
+China 1919,CHN:36,Datong Fu,1310428,estimate,,,,585000,2.24
+China 1919,CHN:209,Shuoping Fu,371030,estimate,,,,404000,0.92
+China 1919,CHN:163,Ningwu Fu,264669,estimate,,,,182000,1.45
+China 1919,CHN:256,Xin Zhou,359735,estimate,,,,290000,1.24
+China 1919,CHN:37,Dai Zhou,664893,estimate,,,,406000,1.64
+China 1919,CHN:12,Baode Zhou,149911,estimate,,,,104000,1.44
+China 1919,CHN:107,Jie Zhou,391020,estimate,,,,639000,0.61
+China 1919,CHN:169,Pingyang Fu,762701,estimate,,,,1120000,0.68
+China 1919,CHN:171,Puzhou Fu,419159,estimate,,,,1090000,0.38
+China 1919,CHN:105,Jiang Zhou,490600,estimate,,,,813000,0.60
+China 1919,CHN:93,Huo Zhou,215176,estimate,,,,279000,0.77
+China 1919,CHN:254,Xi Zhou,122022,estimate,,,,108000,1.13
+China 1919,CHN:96,Jinan Fu,4141708,estimate,,,,3630000,1.14
+China 1919,CHN:229,Taian Fu,2091156,estimate,,,,2160000,0.97
+China 1919,CHN:248,Wuding Fu,2305404,estimate,,,,1990000,1.16
+China 1919,CHN:181,Qingzhou Fu,3417037,estimate,,,,3050000,1.12
+China 1919,CHN:97,Jining Zhou,924461,estimate,,,,793000,1.17
+China 1919,CHN:270,Yanzhou Fu,2875204,estimate,,,,2310000,1.24
+China 1919,CHN:276,Yizhou Fu,3336067,estimate,,,,1940000,1.72
+China 1919,CHN:16,Caozhou Fu,3057161,estimate,,,,2780000,1.10
+China 1919,CHN:41,Dongchang Fu,1577383,estimate,,,,1510000,1.04
+China 1919,CHN:138,Linqing Zhou,631854,estimate,,,,955000,0.66
+China 1919,CHN:39,Dengzhou Fu,3219716,estimate,,,,1750000,1.84
+China 1919,CHN:125,Laizhou Fu,3478156,estimate,,,,3010000,1.16
+China 1919,CHN:250,Xi'an Fu,2482105,estimate,,,,2960000,0.84
+China 1919,CHN:235,Tong Zhou Fu,979384,estimate,,,,1800000,0.54
+China 1919,CHN:197,Shang Zhou,763165,estimate,,,,733000,1.04
+China 1919,CHN:48,Fengxiang Fu,939198,estimate,,,,1330000,0.71
+China 1919,CHN:15,Bin Zhou,175408,estimate,,,,262000,0.67
+China 1919,CHN:176,Gan Zhou,298687,estimate,,,,340000,0.88
+China 1919,CHN:77,Hanzhong Fu,1450249,estimate,,,,1420000,1.02
+China 1919,CHN:257,Xing'an Fu,1040265,estimate,,,,1040000,1.00
+China 1919,CHN:288,Yulin Fu,278096,estimate,,,,470000,0.59
+China 1919,CHN:267,Yan'an Fu,280827,estimate,,,,633000,0.44
+China 1919,CHN:220,Suide Zhou,291711,estimate,,,,278000,1.05
+China 1919,CHN:51,Fu Zhou,108193,estimate,,,,326000,0.33
+China 1919,CHN:24,Chengdu Fu,5881152,estimate,,,,3430000,1.71
+China 1919,CHN:141,Long'an Fu,746765,estimate,,,,482000,1.55
+China 1919,CHN:147,Mao Zhou,65453,estimate,,,,221000,0.30
+China 1919,CHN:151,Mian Zhou,1714303,estimate,,,,695000,2.47
+China 1919,CHN:148,Maogong Ting,73076,estimate,,,,255000,0.29
+China 1919,CHN:216,Songpan Ting,23731,estimate,,,,50900,0.47
+China 1919,CHN:296,Zagu Ting,36916,estimate,,,,165000,0.22
+China 1919,CHN:314,Chongqing Fu,9215744,estimate,,,,2010000,4.58
+China 1919,CHN:124,Kuizhou Fu,2916415,estimate,,,,544000,5.36
+China 1919,CHN:221,Suiding Fu,3007891,estimate,,,,745000,4.04
+China 1919,CHN:227,Taiping Ting,429626,estimate,,,,50200,8.56
+China 1919,CHN:313,Zhong Zhou,2533186,estimate,,,,323000,7.84
+China 1919,CHN:287,Youyang Zhou,1538094,estimate,,,,298000,5.16
+China 1919,CHN:204,Shizhu Ting,278583,estimate,,,,60700,4.59
+China 1919,CHN:266,Yazhou Fu,871246,estimate,,,,515000,1.69
+China 1919,CHN:165,Ningyuan Fu,1333079,estimate,,,,815000,1.64
+China 1919,CHN:99,Jiading Fu,2955706,estimate,,,,1280000,2.31
+China 1919,CHN:149,Mei Zhou,905768,estimate,,,,493000,1.84
+China 1919,CHN:184,Qiong Zhou,915256,estimate,,,,391000,2.34
+China 1919,CHN:144,Lu Zhou,2076671,estimate,,,,306000,6.79
+China 1919,CHN:263,Xuzhou Fu,4486744,estimate,,,,1150000,3.90
+China 1919,CHN:315,Zi Zhou,3487637,estimate,,,,615000,5.67
+China 1919,CHN:262,Xuyong Ting,690268,estimate,,,,140000,4.93
+China 1919,CHN:14,Baoning Fu,4748368,estimate,,,,624000,7.61
+China 1919,CHN:207,Shunqing Fu,4175862,estimate,,,,1310000,3.19
+China 1919,CHN:237,Tongchuan Fu,6337159,estimate,,,,1150000,5.51
+China 1919,CHN:294,Yunnan Fu,1190666,estimate,,,,1730000,0.69
+China 1919,CHN:249,Wuding Zhou,270752,estimate,,,,156000,1.74
+China 1919,CHN:186,Qujing Fu,861320,estimate,,,,784000,1.10
+China 1919,CHN:42,Dongchuan Fu,224799,estimate,,,,373000,0.60
+China 1919,CHN:302,Zhaotong Fu,739993,estimate,,,,471000,1.57
+China 1919,CHN:26,Chengjiang Fu,384921,estimate,,,,728000,0.53
+China 1919,CHN:29,Chuxiong Fu,760321,estimate,,,,512000,1.49
+China 1919,CHN:136,Linan Fu,712061,estimate,,,,712000,1.00
+China 1919,CHN:120,Kaihua Fu,171576,estimate,,,,353000,0.49
+China 1919,CHN:63,Guangnan Fu,175402,estimate,,,,268000,0.65
+China 1919,CHN:65,Guangxi Zhou,309033,estimate,,,,167000,1.85
+China 1919,CHN:173,Pu'er Fu,223392,estimate,,,,705000,0.32
+China 1919,CHN:290,Yuanjiang Zhou,182650,estimate,,,,265000,0.69
+China 1919,CHN:206,Shunning Fu,364316,estimate,,,,156000,2.34
+China 1919,CHN:309,Zhenyuan Zhou,93159,estimate,,,,73700,1.26
+China 1919,CHN:113,Jingdong Ting,69352,estimate,,,,81600,0.85
+China 1919,CHN:231,Tengyue Ting,132505,estimate,,,,352000,0.38
+China 1919,CHN:281,Yongchang Fu,396091,estimate,,,,332000,1.19
+China 1919,CHN:33,Dali Fu,731335,estimate,,,,963000,0.76
+China 1919,CHN:130,Lijiang Fu,549123,estimate,,,,453000,1.21
+China 1919,CHN:150,Menghua Ting,96855,estimate,,,,202000,0.48
+China 1919,CHN:280,Yongbei Ting,185105,estimate,,,,109000,1.70
+China 1919,CHN:Liaoning,Liaoning,10473187,estimate,,,,1575000,6.65
+China 1919,CHN:Jilin,Jilin,5723937,estimate,1850,1200000,2.29,1390000,4.12
+China 1940,Liaoning,Liaoning,16586422,estimate,,,,1674000,9.91
+China 1940,Jilin and Heilongjiang,Heilongjiang; Jilin,21192256,estimate,,,,2600000,8.15
+Japan 1872,Yamashiro,Yamashiro,429030,count,,,,568000,0.76
+Japan 1872,Yamato,Yamato,418326,count,,,,409000,1.02
+Japan 1872,Kawachi,Kawachi,237678,count,,,,259000,0.92
+Japan 1872,Izumi,Izumi,209174,count,,,,238000,0.88
+Japan 1872,Settsu,Settsu,729444,count,,,,954000,0.76
+Japan 1872,Iga,Iga,97164,count,,,,95900,1.01
+Japan 1872,Ise,Ise,585988,count,,,,569000,1.03
+Japan 1872,Shima,Shima,37439,count,,,,45700,0.82
+Japan 1872,Owari,Owari,727437,count,,,,721000,1.01
+Japan 1872,Mikawa,Mikawa,482931,count,,,,504000,0.96
+Japan 1872,Totomi,Totomi,414928,count,,,,416000,1.00
+Japan 1872,Suruga,Suruga,368505,count,,,,297000,1.24
+Japan 1872,Kai,Kai,360068,count,,,,364000,0.99
+Japan 1872,Izu,Izu,149749,count,,,,131000,1.14
+Japan 1872,Sagami,Sagami,356638,count,,,,331000,1.08
+Japan 1872,Musashi,Musashi,1943211,count,,,,1980000,0.98
+Japan 1872,Awa (Boso),Awa (Boso),154683,count,,,,159000,0.97
+Japan 1872,Kazusa,Kazusa,419969,count,,,,438000,0.96
+Japan 1872,Shimousa,Shimousa,645029,count,,,,575000,1.12
+Japan 1872,Hitachi,Hitachi,648674,count,,,,584000,1.11
+Japan 1872,Omi,Omi,576564,count,,,,639000,0.90
+Japan 1872,Mino,Mino,660896,count,,,,673000,0.98
+Japan 1872,Hida,Hida,98378,count,,,,95500,1.03
+Japan 1872,Shinano,Shinano,919115,count,,,,887000,1.04
+Japan 1872,Kozuke,Kozuke,507235,count,,,,606000,0.84
+Japan 1872,Shimotsuke,Shimotsuke,498520,count,,,,489000,1.02
+Japan 1872,Mutsu,Mutsu,2294915,count,,,,1900000,1.21
+Japan 1872,Dewa,Dewa,1191020,count,,,,1020000,1.17
+Japan 1872,Wakasa,Wakasa,85487,count,,,,93500,0.91
+Japan 1872,Echizen,Echizen,461032,count,,,,419000,1.10
+Japan 1872,Kaga,Kaga,403357,count,,,,231000,1.75
+Japan 1872,Noto,Noto,262486,count,,,,198000,1.33
+Japan 1872,Etchu,Etchu,615663,count,,,,405000,1.52
+Japan 1872,Echigo,Echigo,1368428,count,,,,1260000,1.09
+Japan 1872,Sado,Sado,103098,count,,,,109000,0.95
+Japan 1872,Tanba,Tanba,295359,count,,,,336000,0.88
+Japan 1872,Tango,Tango,160932,count,,,,175000,0.92
+Japan 1872,Tajima,Tajima,187086,count,,,,197000,0.95
+Japan 1872,Inaba,Inaba,162842,count,,,,152000,1.07
+Japan 1872,Hoki,Hoki,194158,count,,,,200000,0.97
+Japan 1872,Izumo,Izumo,340042,count,,,,327000,1.04
+Japan 1872,Iwami,Iwami,259611,count,,,,294000,0.88
+Japan 1872,Oki,Oki,28531,count,,,,26000,1.10
+Japan 1872,Harima,Harima,635791,count,,,,722000,0.88
+Japan 1872,Mimasaka,Mimasaka,215602,count,,,,186000,1.16
+Japan 1872,Bizen,Bizen,331878,count,,,,381000,0.87
+Japan 1872,Bitchu,Bitchu,396880,count,,,,390000,1.02
+Japan 1872,Bingo,Bingo,456461,count,,,,377000,1.21
+Japan 1872,Aki,Aki,667717,count,,,,588000,1.14
+Japan 1872,Suo,Suo,497034,count,,,,426000,1.17
+Japan 1872,Nagato,Nagato,330502,count,,,,293000,1.13
+Japan 1872,Kii,Kii,613925,count,,,,566000,1.08
+Japan 1872,Awaji,Awaji,164939,count,,,,127000,1.30
+Japan 1872,Awa (Shikoku),Awa (Shikoku),586046,count,,,,466000,1.26
+Japan 1872,Sanuki,Sanuki,559712,count,,,,472000,1.19
+Japan 1872,Iyo,Iyo,775974,count,,,,632000,1.23
+Japan 1872,Tosa,Tosa,524511,count,,,,480000,1.09
+Japan 1872,Chikuzen,Chikuzen,441175,count,,,,369000,1.20
+Japan 1872,Chikugo,Chikugo,391535,count,,,,326000,1.20
+Japan 1872,Buzen,Buzen,304574,count,,,,280000,1.09
+Japan 1872,Bungo,Bungo,562318,count,,,,554000,1.02
+Japan 1872,Hizen,Hizen,1074460,count,,,,818000,1.31
+Japan 1872,Higo,Higo,953037,count,,,,793000,1.20
+Japan 1872,Hyuga,Hyuga,376527,count,,,,274000,1.37
+Japan 1872,Osumi,Osumi,256816,count,,,,138000,1.86
+Japan 1872,Satsuma with Amami,Ryukyu; Satsuma,549440,count,,,,327888,1.68
+Japan 1872,Iki,Iki,33010,count,,,,29900,1.10
+Japan 1872,Tsushima,Tsushima,29684,count,,,,16500,1.80
+Japan 1872,Ryukyu without Amami,Ryukyu,166789,count,,,,146112,1.14
+Japan 1872,Ezo,Ezo,121310,count,,,,47900,2.53
+Japan 1898,Yamashiro,Yamashiro,581008,count,1872,429030,1.17,568000,1.02
+Japan 1898,Yamato,Yamato,519000,count,1872,418326,0.83,409000,1.27
+Japan 1898,Kawachi,Kawachi,270235,count,1872,237678,0.49,259000,1.04
+Japan 1898,Izumi,Izumi,247542,count,1872,209174,0.65,238000,1.04
+Japan 1898,Settsu,Settsu,1409922,count,1872,729444,2.57,954000,1.48
+Japan 1898,Iga,Iga,107274,count,1872,97164,0.38,95900,1.12
+Japan 1898,Ise,Ise,712352,count,1872,585988,0.75,569000,1.25
+Japan 1898,Shima,Shima,58461,count,1872,37439,1.73,45700,1.28
+Japan 1898,Owari,Owari,973767,count,1872,727437,1.13,721000,1.35
+Japan 1898,Mikawa,Mikawa,580933,count,1872,482931,0.71,504000,1.15
+Japan 1898,Totomi,Totomi,509223,count,1872,414928,0.79,416000,1.22
+Japan 1898,Suruga,Suruga,478011,count,1872,368505,1.01,297000,1.61
+Japan 1898,Kai,Kai,489900,count,1872,360068,1.19,364000,1.35
+Japan 1898,Izu,Izu,187927,count,1872,149749,0.88,131000,1.43
+Japan 1898,Sagami,Sagami,505331,count,1872,356638,1.35,331000,1.53
+Japan 1898,Musashi,Musashi,3499542,count,1872,1943211,2.29,1980000,1.77
+Japan 1898,Awa (Boso),Awa (Boso),165613,count,1872,154683,0.26,159000,1.04
+Japan 1898,Kazusa,Kazusa,468114,count,1872,419969,0.42,438000,1.07
+Japan 1898,Shimousa,Shimousa,813155,count,1872,645029,0.89,575000,1.41
+Japan 1898,Hitachi,Hitachi,879530,count,1872,648674,1.18,584000,1.51
+Japan 1898,Omi,Omi,665300,count,1872,576564,0.55,639000,1.04
+Japan 1898,Mino,Mino,819541,count,1872,660896,0.83,673000,1.22
+Japan 1898,Hida,Hida,118635,count,1872,98378,0.72,95500,1.24
+Japan 1898,Shinano,Shinano,1218800,count,1872,919115,1.09,887000,1.37
+Japan 1898,Kozuke,Kozuke,784300,count,1872,507235,1.69,606000,1.29
+Japan 1898,Shimotsuke,Shimotsuke,793300,count,1872,498520,1.80,489000,1.62
+Japan 1898,Mutsu,Mutsu,3189525,count,1872,2294915,1.27,1900000,1.68
+Japan 1898,Dewa,Dewa,1505325,count,1872,1191020,0.90,1020000,1.48
+Japan 1898,Wakasa,Wakasa,90109,count,1872,85487,0.20,93500,0.96
+Japan 1898,Echizen,Echizen,516091,count,1872,461032,0.43,419000,1.23
+Japan 1898,Kaga,Kaga,436353,count,1872,403357,0.30,231000,1.89
+Japan 1898,Noto,Noto,295747,count,1872,262486,0.46,198000,1.49
+Japan 1898,Etchu,Etchu,755500,count,1872,615663,0.79,405000,1.87
+Japan 1898,Echigo,Echigo,1596850,count,1872,1368428,0.60,1260000,1.27
+Japan 1898,Sado,Sado,110250,count,1872,103098,0.26,109000,1.01
+Japan 1898,Tanba,Tanba,329605,count,1872,295359,0.42,336000,0.98
+Japan 1898,Tango,Tango,167962,count,1872,160932,0.16,175000,0.96
+Japan 1898,Tajima,Tajima,214667,count,1872,187086,0.53,197000,1.09
+Japan 1898,Inaba,Inaba,175623,count,1872,162842,0.29,152000,1.16
+Japan 1898,Hoki,Hoki,232777,count,1872,194158,0.70,200000,1.16
+Japan 1898,Izumo,Izumo,357526,count,1872,340042,0.19,327000,1.09
+Japan 1898,Iwami,Iwami,310171,count,1872,259611,0.69,294000,1.06
+Japan 1898,Oki,Oki,36703,count,1872,28531,0.97,26000,1.41
+Japan 1898,Harima,Harima,738456,count,1872,635791,0.58,722000,1.02
+Japan 1898,Mimasaka,Mimasaka,254195,count,1872,215602,0.64,186000,1.37
+Japan 1898,Bizen,Bizen,381782,count,1872,331878,0.54,381000,1.00
+Japan 1898,Bitchu,Bitchu,462324,count,1872,396880,0.59,390000,1.19
+Japan 1898,Bingo,Bingo,560566,count,1872,456461,0.79,377000,1.49
+Japan 1898,Aki,Aki,844534,count,1872,667717,0.91,588000,1.44
+Japan 1898,Suo,Suo,562376,count,1872,497034,0.48,426000,1.32
+Japan 1898,Nagato,Nagato,391124,count,1872,330502,0.65,293000,1.33
+Japan 1898,Kii,Kii,722955,count,1872,613925,0.63,566000,1.28
+Japan 1898,Awaji,Awaji,181230,count,1872,164939,0.36,127000,1.43
+Japan 1898,Awa (Shikoku),Awa (Shikoku),670600,count,1872,586046,0.52,466000,1.44
+Japan 1898,Sanuki,Sanuki,676200,count,1872,559712,0.73,472000,1.43
+Japan 1898,Iyo,Iyo,968400,count,1872,775974,0.86,632000,1.53
+Japan 1898,Tosa,Tosa,604500,count,1872,524511,0.55,480000,1.26
+Japan 1898,Chikuzen,Chikuzen,592185,count,1872,441175,1.14,369000,1.60
+Japan 1898,Chikugo,Chikugo,495623,count,1872,391535,0.91,326000,1.52
+Japan 1898,Buzen,Buzen,423525,count,1872,304574,1.28,280000,1.51
+Japan 1898,Bungo,Bungo,658292,count,1872,562318,0.61,554000,1.19
+Japan 1898,Hizen,Hizen,1387038,count,1872,1074460,0.99,818000,1.70
+Japan 1898,Higo,Higo,1131100,count,1872,953037,0.66,793000,1.43
+Japan 1898,Hyuga,Hyuga,445631,count,1872,376527,0.65,274000,1.63
+Japan 1898,Osumi with Amami,Osumi; Ryukyu,468393,count,,,,183888,2.55
+Japan 1898,Satsuma,Satsuma,618807,count,,,,282000,2.19
+Japan 1898,Iki,Iki,35045,count,1872,33010,0.23,29900,1.17
+Japan 1898,Tsushima,Tsushima,37227,count,1872,29684,0.87,16500,2.26
+Japan 1898,Ezo,Ezo,766900,count,1872,121310,7.35,47900,16.01
+Japan 1898,Ryukyu without Amami,Ryukyu,454900,count,1872,166789,3.93,146112,3.11
+Japan 1950,Ezo,Ezo,4295567,count,1898,766900,3.37,47900,89.68
+Japan 1950,Mutsu,Mutsu,6429601,count,1898,3189525,1.36,1900000,3.38
+Japan 1950,Dewa,Dewa,2592208,count,1898,1505325,1.05,1020000,2.54
+Japan 1950,Shimotsuke,Shimotsuke,1550462,count,1898,793300,1.30,489000,3.17
+Japan 1950,Kozuke,Kozuke,1601380,count,1898,784300,1.38,606000,2.64
+Japan 1950,Musashi,Musashi,9583805,count,1898,3499542,1.96,1980000,4.84
+Japan 1950,Izu,Izu,391309,count,1898,187927,1.42,131000,2.99
+Japan 1950,Etchu,Etchu,1008790,count,1898,755500,0.56,405000,2.49
+Japan 1950,Kai,Kai,811369,count,1898,489900,0.97,364000,2.23
+Japan 1950,Shinano,Shinano,2060831,count,1898,1218800,1.02,887000,2.32
+Japan 1950,Omi,Omi,861180,count,1898,665300,0.50,639000,1.35
+Japan 1950,Yamato,Yamato,763883,count,1898,519000,0.75,409000,1.87
+Japan 1950,Kii,Kii,1118723,count,1898,722955,0.84,566000,1.98
+Japan 1950,Awa (Shikoku),Awa (Shikoku),878511,count,1898,670600,0.52,466000,1.89
+Japan 1950,Sanuki,Sanuki,946022,count,1898,676200,0.65,472000,2.00
+Japan 1950,Iyo,Iyo,1521878,count,1898,968400,0.87,632000,2.41
+Japan 1950,Tosa,Tosa,873874,count,1898,604500,0.71,480000,1.82
+Japan 1950,Hizen,Hizen,2478582,count,1898,1387038,1.12,818000,3.03
+Japan 1950,Higo,Higo,1827582,count,1898,1131100,0.93,793000,2.30
+Japan 1950,Hyuga,Hyuga,1091427,count,1898,445631,1.74,274000,3.98
+Japan 1950,Shimousa,Shimousa,1621366,count,1898,813155,1.34,575000,2.82
+Japan 1950,Hitachi,Hitachi,1675033,count,1898,879530,1.25,584000,2.87
+Japan 1950,Awa (Boso),Awa (Boso),198716,count,1898,165613,0.35,159000,1.25
+Japan 1950,Kazusa,Kazusa,683340,count,1898,468114,0.73,438000,1.56
+Japan 1950,Sagami,Sagami,1286675,count,1898,505331,1.81,331000,3.89
+Japan 1950,Sado,Sado,125597,count,1898,110250,0.25,109000,1.15
+Japan 1950,Noto,Noto,354780,count,1898,295747,0.35,198000,1.79
+Japan 1950,Kaga,Kaga,602499,count,1898,436353,0.62,231000,2.61
+Japan 1950,Wakasa,Wakasa,101935,count,1898,90109,0.24,93500,1.09
+Japan 1950,Echizen,Echizen,650439,count,1898,516091,0.45,419000,1.55
+Japan 1950,Hida,Hida,183507,count,1898,118635,0.84,95500,1.92
+Japan 1950,Mino,Mino,1361031,count,1898,819541,0.98,673000,2.02
+Japan 1950,Suruga,Suruga,1132246,count,1898,478011,1.67,297000,3.81
+Japan 1950,Totomi,Totomi,989047,count,1898,509223,1.28,416000,2.38
+Japan 1950,Owari,Owari,2224406,count,1898,973767,1.60,721000,3.09
+Japan 1950,Mikawa,Mikawa,1166179,count,1898,580933,1.35,504000,2.31
+Japan 1950,Iga,Iga,139566,count,1898,107274,0.51,95900,1.46
+Japan 1950,Shima,Shima,94653,count,1898,58461,0.93,45700,2.07
+Japan 1950,Ise,Ise,1090368,count,1898,712352,0.82,569000,1.92
+Japan 1950,Yamashiro,Yamashiro,1301944,count,1898,581008,1.56,568000,2.29
+Japan 1950,Tanba,Tanba,407184,count,1898,329605,0.41,336000,1.21
+Japan 1950,Tango,Tango,268488,count,1898,167962,0.91,175000,1.53
+Japan 1950,Settsu,Settsu,3766172,count,1898,1409922,1.91,954000,3.95
+Japan 1950,Kawachi,Kawachi,845700,count,1898,270235,2.22,259000,3.27
+Japan 1950,Izumi,Izumi,645316,count,1898,247542,1.86,238000,2.71
+Japan 1950,Harima,Harima,1272956,count,1898,738456,1.05,722000,1.76
+Japan 1950,Tajima,Tajima,265876,count,1898,214667,0.41,197000,1.35
+Japan 1950,Awaji,Awaji,226280,count,1898,181230,0.43,127000,1.78
+Japan 1950,Inaba,Inaba,239706,count,1898,175623,0.60,152000,1.58
+Japan 1950,Hoki,Hoki,360471,count,1898,232777,0.84,200000,1.80
+Japan 1950,Izumo,Izumo,498708,count,1898,357526,0.64,327000,1.53
+Japan 1950,Iwami,Iwami,369001,count,1898,310171,0.33,294000,1.26
+Japan 1950,Oki,Oki,44842,count,1898,36703,0.39,26000,1.72
+Japan 1950,Bizen,Bizen,646512,count,1898,381782,1.02,381000,1.70
+Japan 1950,Bitchu,Bitchu,662552,count,1898,462324,0.69,390000,1.70
+Japan 1950,Mimasaka,Mimasaka,352035,count,1898,254195,0.63,186000,1.89
+Japan 1950,Aki,Aki,1270288,count,1898,844534,0.79,588000,2.16
+Japan 1950,Bingo,Bingo,811679,count,1898,560566,0.71,377000,2.15
+Japan 1950,Suo,Suo,775314,count,1898,562376,0.62,426000,1.82
+Japan 1950,Nagato,Nagato,765568,count,1898,391124,1.30,293000,2.61
+Japan 1950,Chikuzen,Chikuzen,1915745,count,1898,592185,2.28,369000,5.19
+Japan 1950,Chikugo,Chikugo,867827,count,1898,495623,1.08,326000,2.66
+Japan 1950,Buzen,Buzen,947413,count,1898,423525,1.56,280000,3.38
+Japan 1950,Iki,Iki,51616,count,1898,35045,0.75,29900,1.73
+Japan 1950,Tsushima,Tsushima,60376,count,1898,37227,0.93,16500,3.66
+Japan 1950,Bungo,Bungo,1052183,count,1898,658292,0.91,554000,1.90
+Japan 1950,Satsuma,Satsuma,1125616,count,1898,618807,1.16,282000,3.99
+Japan 1950,Osumi,Osumi,678502,count,1872,256816,1.25,138000,4.92
+Japan 1950,Echigo,Echigo,2335400,count,1898,1596850,0.73,1260000,1.85
+Japan 1950,Ryukyu,Ryukyu,917875,count,,,,192000,4.78
+Japan 2000,Ezo,Ezo,5683062,count,1950,4295567,0.56,47900,118.64
+Japan 2000,Mutsu,Mutsu,7430478,count,1950,6429601,0.29,1900000,3.91
+Japan 2000,Dewa,Dewa,2387111,count,1950,2592208,-0.16,1020000,2.34
+Japan 2000,Hitachi,Hitachi,2404905,count,1950,1675033,0.73,584000,4.12
+Japan 2000,Shimousa,Shimousa,5298847,count,1950,1621366,2.40,575000,9.22
+Japan 2000,Shimotsuke,Shimotsuke,2004817,count,1950,1550462,0.52,489000,4.10
+Japan 2000,Kozuke,Kozuke,2024852,count,1950,1601380,0.47,606000,3.34
+Japan 2000,Musashi,Musashi,23035173,count,1950,9583805,1.77,1980000,11.63
+Japan 2000,Awa (Boso),Awa (Boso),146740,count,1950,198716,-0.60,159000,0.92
+Japan 2000,Kazusa,Kazusa,1061469,count,1950,683340,0.88,438000,2.42
+Japan 2000,Izu,Izu,462375,count,1950,391309,0.33,131000,3.53
+Japan 2000,Sagami,Sagami,4429268,count,1950,1286675,2.50,331000,13.38
+Japan 2000,Echigo,Echigo,2403560,count,1950,2335400,0.06,1260000,1.91
+Japan 2000,Sado,Sado,72173,count,1950,125597,-1.10,109000,0.66
+Japan 2000,Etchu,Etchu,1120851,count,1950,1008790,0.21,405000,2.77
+Japan 2000,Kaga,Kaga,941714,count,1950,602499,0.90,231000,4.08
+Japan 2000,Noto,Noto,239263,count,1950,354780,-0.78,198000,1.21
+Japan 2000,Echizen,Echizen,744604,count,1950,650439,0.27,419000,1.78
+Japan 2000,Wakasa,Wakasa,84340,count,1950,101935,-0.38,93500,0.90
+Japan 2000,Kai,Kai,886533,count,1950,811369,0.18,364000,2.44
+Japan 2000,Shinano,Shinano,2214842,count,1950,2060831,0.14,887000,2.50
+Japan 2000,Mino,Mino,1945466,count,1950,1361031,0.72,673000,2.89
+Japan 2000,Hida,Hida,162560,count,1950,183507,-0.24,95500,1.70
+Japan 2000,Suruga,Suruga,1906931,count,1950,1132246,1.05,297000,6.42
+Japan 2000,Totomi,Totomi,1422903,count,1950,989047,0.73,416000,3.42
+Japan 2000,Owari,Owari,4845689,count,1950,2224406,1.57,721000,6.72
+Japan 2000,Mikawa,Mikawa,2197611,count,1950,1166179,1.28,504000,4.36
+Japan 2000,Ise,Ise,1495409,count,1950,1090368,0.63,569000,2.63
+Japan 2000,Iga,Iga,184818,count,1950,139566,0.56,95900,1.93
+Japan 2000,Kii,Kii,1160451,count,1950,1118723,0.07,566000,2.05
+Japan 2000,Shima,Shima,86573,count,1950,94653,-0.18,45700,1.89
+Japan 2000,Omi,Omi,1342832,count,1950,861180,0.89,639000,2.10
+Japan 2000,Yamashiro,Yamashiro,2156151,count,1950,1301944,1.01,568000,3.80
+Japan 2000,Tanba,Tanba,391587,count,1950,407184,-0.08,336000,1.17
+Japan 2000,Tango,Tango,215840,count,1950,268488,-0.44,175000,1.23
+Japan 2000,Settsu,Settsu,7074617,count,1950,3766172,1.27,954000,7.42
+Japan 2000,Izumi,Izumi,1696232,count,1950,645316,1.95,238000,7.13
+Japan 2000,Kawachi,Kawachi,2770822,count,1950,845700,2.40,259000,10.70
+Japan 2000,Harima,Harima,2334883,count,1950,1272956,1.22,722000,3.23
+Japan 2000,Awaji,Awaji,159111,count,1950,226280,-0.70,127000,1.25
+Japan 2000,Tajima,Tajima,200803,count,1950,265876,-0.56,197000,1.02
+Japan 2000,Yamato,Yamato,1442795,count,1950,763883,1.28,409000,3.53
+Japan 2000,Inaba,Inaba,249385,count,1950,239706,0.08,152000,1.64
+Japan 2000,Hoki,Hoki,363904,count,1950,360471,0.02,200000,1.82
+Japan 2000,Izumo,Izumo,500148,count,1950,498708,0.01,327000,1.53
+Japan 2000,Iwami,Iwami,236116,count,1950,369001,-0.89,294000,0.80
+Japan 2000,Oki,Oki,25239,count,1950,44842,-1.14,26000,0.97
+Japan 2000,Bizen,Bizen,887570,count,1950,646512,0.64,381000,2.33
+Japan 2000,Bitchu,Bitchu,808569,count,1950,662552,0.40,390000,2.07
+Japan 2000,Mimasaka,Mimasaka,254689,count,1950,352035,-0.65,186000,1.37
+Japan 2000,Aki,Aki,2000609,count,1950,1270288,0.91,588000,3.40
+Japan 2000,Bingo,Bingo,878306,count,1950,811679,0.16,377000,2.33
+Japan 2000,Nagato,Nagato,696821,count,1950,765568,-0.19,293000,2.38
+Japan 2000,Suo,Suo,831143,count,1950,775314,0.14,426000,1.95
+Japan 2000,Awa (Shikoku),Awa (Shikoku),824108,count,1950,878511,-0.13,466000,1.77
+Japan 2000,Sanuki,Sanuki,1022890,count,1950,946022,0.16,472000,2.17
+Japan 2000,Iyo,Iyo,1493092,count,1950,1521878,-0.04,632000,2.36
+Japan 2000,Tosa,Tosa,813949,count,1950,873874,-0.14,480000,1.70
+Japan 2000,Buzen,Buzen,1013824,count,1950,947413,0.14,280000,3.62
+Japan 2000,Chikuzen,Chikuzen,3280137,count,1950,1915745,1.08,369000,8.89
+Japan 2000,Chikugo,Chikugo,869704,count,1950,867827,0.00,326000,2.67
+Japan 2000,Hizen,Hizen,2318409,count,1950,2478582,-0.13,818000,2.83
+Japan 2000,Tsushima,Tsushima,41230,count,1950,60376,-0.76,16500,2.50
+Japan 2000,Iki,Iki,33538,count,1950,51616,-0.86,29900,1.12
+Japan 2000,Higo,Higo,1859344,count,1950,1827582,0.03,793000,2.34
+Japan 2000,Bungo,Bungo,1073174,count,1950,1052183,0.04,554000,1.94
+Japan 2000,Hyuga,Hyuga,1170007,count,1950,1091427,0.14,274000,4.27
+Japan 2000,Satsuma,Satsuma,1116618,count,1950,1125616,-0.02,282000,3.96
+Japan 2000,Osumi,Osumi,536505,count,1950,678502,-0.47,138000,3.89
+Japan 2000,Ryukyu,Ryukyu,1451291,count,1950,917875,0.92,192000,7.56
+Japan 2020,Ezo,Ezo,5224614,count,2000,5683062,-0.42,47900,109.07
+Japan 2020,Mutsu,Mutsu,6617534,count,2000,7430478,-0.58,1900000,3.48
+Japan 2020,Dewa,Dewa,1993661,count,2000,2387111,-0.90,1020000,1.95
+Japan 2020,Hitachi,Hitachi,2313639,count,2000,2404905,-0.19,584000,3.96
+Japan 2020,Shimousa,Shimousa,5723024,count,2000,5298847,0.39,575000,9.95
+Japan 2020,Shimotsuke,Shimotsuke,1933146,count,2000,2004817,-0.18,489000,3.95
+Japan 2020,Kozuke,Kozuke,1939110,count,2000,2024852,-0.22,606000,3.20
+Japan 2020,Musashi,Musashi,26004747,count,2000,23035173,0.61,1980000,13.13
+Japan 2020,Awa (Boso),Awa (Boso),120093,count,2000,146740,-1.00,159000,0.76
+Japan 2020,Kazusa,Kazusa,994733,count,2000,1061469,-0.32,438000,2.27
+Japan 2020,Izu,Izu,402795,count,2000,462375,-0.69,131000,3.07
+Japan 2020,Sagami,Sagami,4600488,count,2000,4429268,0.19,331000,13.90
+Japan 2020,Echigo,Echigo,2149780,count,2000,2403560,-0.56,1260000,1.71
+Japan 2020,Sado,Sado,51492,count,2000,72173,-1.67,109000,0.47
+Japan 2020,Etchu,Etchu,1034814,count,2000,1120851,-0.40,405000,2.56
+Japan 2020,Kaga,Kaga,953414,count,2000,941714,0.06,231000,4.13
+Japan 2020,Noto,Noto,179112,count,2000,239263,-1.44,198000,0.90
+Japan 2020,Echizen,Echizen,696454,count,2000,744604,-0.33,419000,1.66
+Japan 2020,Wakasa,Wakasa,70409,count,2000,84340,-0.90,93500,0.75
+Japan 2020,Kai,Kai,809974,count,2000,886533,-0.45,364000,2.23
+Japan 2020,Shinano,Shinano,2049555,count,2000,2214842,-0.39,887000,2.31
+Japan 2020,Mino,Mino,1843717,count,2000,1945466,-0.27,673000,2.74
+Japan 2020,Hida,Hida,133481,count,2000,162560,-0.98,95500,1.40
+Japan 2020,Suruga,Suruga,1836500,count,2000,1906931,-0.19,297000,6.18
+Japan 2020,Totomi,Totomi,1415439,count,2000,1422903,-0.03,416000,3.40
+Japan 2020,Owari,Owari,5181173,count,2000,4845689,0.34,721000,7.19
+Japan 2020,Mikawa,Mikawa,2361242,count,2000,2197611,0.36,504000,4.69
+Japan 2020,Ise,Ise,1476298,count,2000,1495409,-0.06,569000,2.59
+Japan 2020,Iga,Iga,165153,count,2000,184818,-0.56,95900,1.72
+Japan 2020,Kii,Kii,987805,count,2000,1160451,-0.80,566000,1.75
+Japan 2020,Shima,Shima,63582,count,2000,86573,-1.53,45700,1.39
+Japan 2020,Omi,Omi,1413610,count,2000,1342832,0.26,639000,2.21
+Japan 2020,Yamashiro,Yamashiro,2163755,count,2000,2156151,0.02,568000,3.81
+Japan 2020,Tanba,Tanba,341505,count,2000,391587,-0.68,336000,1.02
+Japan 2020,Tango,Tango,173909,count,2000,215840,-1.07,175000,0.99
+Japan 2020,Settsu,Settsu,7393451,count,2000,7074617,0.22,954000,7.75
+Japan 2020,Izumi,Izumi,1673192,count,2000,1696232,-0.07,238000,7.03
+Japan 2020,Kawachi,Kawachi,2596926,count,2000,2770822,-0.32,259000,10.03
+Japan 2020,Harima,Harima,2252707,count,2000,2334883,-0.18,722000,3.12
+Japan 2020,Awaji,Awaji,127340,count,2000,159111,-1.11,127000,1.00
+Japan 2020,Tajima,Tajima,157989,count,2000,200803,-1.19,197000,0.80
+Japan 2020,Yamato,Yamato,1324473,count,2000,1442795,-0.43,409000,3.24
+Japan 2020,Inaba,Inaba,224492,count,2000,249385,-0.52,152000,1.48
+Japan 2020,Hoki,Hoki,328915,count,2000,363904,-0.50,200000,1.64
+Japan 2020,Izumo,Izumo,465886,count,2000,500148,-0.35,327000,1.42
+Japan 2020,Iwami,Iwami,186118,count,2000,236116,-1.18,294000,0.63
+Japan 2020,Oki,Oki,19122,count,2000,25239,-1.38,26000,0.74
+Japan 2020,Bizen,Bizen,905051,count,2000,887570,0.10,381000,2.38
+Japan 2020,Bitchu,Bitchu,771064,count,2000,808569,-0.24,390000,1.98
+Japan 2020,Mimasaka,Mimasaka,212317,count,2000,254689,-0.91,186000,1.14
+Japan 2020,Aki,Aki,1994846,count,2000,2000609,-0.01,588000,3.39
+Japan 2020,Bingo,Bingo,804856,count,2000,878306,-0.44,377000,2.13
+Japan 2020,Nagato,Nagato,586260,count,2000,696821,-0.86,293000,2.00
+Japan 2020,Suo,Suo,755799,count,2000,831143,-0.47,426000,1.77
+Japan 2020,Awa (Shikoku),Awa (Shikoku),719559,count,2000,824108,-0.68,466000,1.54
+Japan 2020,Sanuki,Sanuki,950244,count,2000,1022890,-0.37,472000,2.01
+Japan 2020,Iyo,Iyo,1334841,count,2000,1493092,-0.56,632000,2.11
+Japan 2020,Tosa,Tosa,691527,count,2000,813949,-0.81,480000,1.44
+Japan 2020,Buzen,Buzen,923171,count,2000,1013824,-0.47,280000,3.30
+Japan 2020,Chikuzen,Chikuzen,3553670,count,2000,3280137,0.40,369000,9.63
+Japan 2020,Chikugo,Chikugo,794007,count,2000,869704,-0.45,326000,2.44
+Japan 2020,Hizen,Hizen,2070309,count,2000,2318409,-0.56,818000,2.53
+Japan 2020,Tsushima,Tsushima,28502,count,2000,41230,-1.83,16500,1.73
+Japan 2020,Iki,Iki,24948,count,2000,33538,-1.47,29900,0.83
+Japan 2020,Higo,Higo,1738301,count,2000,1859344,-0.34,793000,2.19
+Japan 2020,Bungo,Bungo,988218,count,2000,1073174,-0.41,554000,1.78
+Japan 2020,Hyuga,Hyuga,1069576,count,2000,1170007,-0.45,274000,3.90
+Japan 2020,Satsuma,Satsuma,1011255,count,2000,1116618,-0.49,282000,3.59
+Japan 2020,Osumi,Osumi,471980,count,2000,536505,-0.64,138000,3.42
+Japan 2020,Ryukyu,Ryukyu,1572501,count,2000,1451291,0.40,192000,8.19
+Korea 1911,Seoul Gyeonggi,Gyeonggi; Seoul,1518352,count,,,,2093000,0.73
+Korea 1911,Chungcheong,Chungcheong,1520358,count,,,,2150000,0.71
+Korea 1911,Jeolla,Jeolla,2633470,count,,,,3010000,0.87
+Korea 1911,Gyeongsang,Gyeongsang,3175574,count,,,,3890000,0.82
+Korea 1911,Hwanghae,Hwanghae,1016411,count,,,,1400000,0.73
+Korea 1911,Pyeongan,Pyeongan,1938970,count,,,,3160000,0.61
+Korea 1911,Gangwon,Gangwon,853135,count,,,,813000,1.05
+Korea 1911,Hamgyeong,Hamgyeong,1399599,count,,,,1710000,0.82
+Korea 1938,Seoul Gyeonggi,Gyeonggi; Seoul,2528829,count,1911,1518352,1.91,2093000,1.21
+Korea 1938,Chungcheong,Chungcheong,2423836,count,1911,1520358,1.74,2150000,1.13
+Korea 1938,Jeolla,Jeolla,4035544,count,1911,2633470,1.59,3010000,1.34
+Korea 1938,Gyeongsang,Gyeongsang,4705229,count,1911,3175574,1.47,3890000,1.21
+Korea 1938,Hwanghae,Hwanghae,1695858,count,1911,1016411,1.91,1400000,1.21
+Korea 1938,Pyeongan,Pyeongan,3155620,count,1911,1938970,1.82,3160000,1.00
+Korea 1938,Gangwon,Gangwon,1566375,count,1911,853135,2.28,813000,1.93
+Korea 1938,Hamgyeong,Hamgyeong,2522560,count,1911,1399599,2.21,1710000,1.48
+Korea 1944,Seoul Gyeonggi,Gyeonggi; Seoul,3309704,count,1938,2528829,4.59,2093000,1.58
+Korea 1944,Chungcheong,Chungcheong,2653145,count,1938,2423836,1.52,2150000,1.23
+Korea 1944,Jeolla,Jeolla,4423820,count,1938,4035544,1.54,3010000,1.47
+Korea 1944,Gyeongsang,Gyeongsang,5018833,count,1938,4705229,1.08,3890000,1.29
+Mongolia 1935,Mongolia,Mongolia,738200,count,,,,619000,1.19
+Mongolia 1950,Mongolia,Mongolia,758000,count,1935,738200,0.18,619000,1.22
+Mongolia 2000,Mongolia,Mongolia,2388299,count,1950,758000,2.32,619000,3.86
+Mongolia 2020,Mongolia,Mongolia,3332062,count,2000,2388299,1.68,619000,5.38
