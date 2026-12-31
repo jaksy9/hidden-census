@@ -101,3 +101,7 @@ python research/timespan/counts/before_1870/make.py
 python research/timespan/counts/before_1870/compare.py --write
 python research/timespan/counts/hanze/compare.py --odd
 ```
+
+All files lie in the private data set too.
+
+Made with: code `da05e5ce8c4ea0ce09bdc033fa7b7fcaba3b15ca`, private data set `adbb864df8b674a9ee1737392eb8231cd517a287`.
