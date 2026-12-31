@@ -1,0 +1,152 @@
+state,region_id,of_region,of_state
+Austria,AUT:Burgenland,1.0,0.008
+Austria,AUT:Kärnten,1.0,0.0117
+Austria,AUT:Niederösterreich,1.0,0.0459
+Austria,AUT:Oberösterreich,1.0,0.0273
+Austria,AUT:Salzburg,1.0,0.0064
+Austria,AUT:Steiermark,1.0,0.0227
+Austria,AUT:Tirol,1.0,0.0101
+Austria,AUT:Vorarlberg,1.0,0.0034
+Austria,CZE:Jihomoravský,1.0,0.0208
+Austria,CZE:Jihočeský,1.0,0.0112
+Austria,CZE:Karlovarský,1.0,0.0071
+Austria,CZE:Královéhradecký,1.0,0.0124
+Austria,CZE:Liberecký,1.0,0.011
+Austria,CZE:Moravskoslezský,0.907,0.0177
+Austria,CZE:Olomoucký,1.0,0.0131
+Austria,CZE:Pardubický,1.0,0.0093
+Austria,CZE:Plzeňský,1.0,0.0122
+Austria,CZE:Středočeský,1.0,0.0257
+Austria,CZE:Vysočina,1.0,0.0089
+Austria,CZE:Zlínský,1.0,0.0142
+Austria,CZE:Ústecký,1.0,0.0139
+Austria,HRV:Istarska,1.0,0.0021
+Austria,HRV:Osjecko-Baranjska,1.0,0.0034
+Austria,HRV:Primorsko-Goranska,1.0,0.0029
+Austria,HRV:Vukovarsko-Srijemska,1.0,0.0018
+Austria,HUN:Baranya,1.0,0.0067
+Austria,HUN:Borsod-Abaúj-Zemplén,1.0,0.0122
+Austria,HUN:Bács-Kiskun,1.0,0.009
+Austria,HUN:Békés,1.0,0.0076
+Austria,HUN:Csongrád,1.0,0.0072
+Austria,HUN:Fejér,1.0,0.0066
+Austria,HUN:Gyor-Moson-Sopron,1.0,0.0068
+Austria,HUN:Hajdú-Bihar,1.0,0.0093
+Austria,HUN:Heves,1.0,0.0054
+Austria,HUN:Jász-Nagykun-Szolnok,1.0,0.0076
+Austria,HUN:Komárom-Esztergom,1.0,0.0043
+Austria,HUN:Nógrád,1.0,0.0039
+Austria,HUN:Pest,1.0,0.015
+Austria,HUN:Somogy,1.0,0.0062
+Austria,HUN:Szabolcs-Szatmár-Bereg,1.0,0.0092
+Austria,HUN:Tolna,1.0,0.0044
+Austria,HUN:Vas,1.0,0.0046
+Austria,HUN:Veszprém,1.0,0.0072
+Austria,HUN:Zala,1.0,0.0038
+Austria,ITA:Belluno,1.0,0.0028
+Austria,ITA:Bergamo,1.0,0.0136
+Austria,ITA:Bolzano,1.0,0.0066
+Austria,ITA:Brescia,1.0,0.0153
+Austria,ITA:Como,1.0,0.0071
+Austria,ITA:Cremona,1.0,0.0047
+Austria,ITA:Gorizia,1.0,0.0016
+Austria,ITA:Lecco,1.0,0.0038
+Austria,ITA:Lodi,1.0,0.0054
+Austria,ITA:Mantova,1.0,0.0056
+Austria,ITA:Milano,1.0,0.0389
+Austria,ITA:Monza e Brianza,1.0,0.01
+Austria,ITA:Padova,1.0,0.0114
+Austria,ITA:Pavia,1.0,0.0084
+Austria,ITA:Pordenone,1.0,0.0039
+Austria,ITA:Rovigo,1.0,0.0038
+Austria,ITA:Sondrio,1.0,0.0023
+Austria,ITA:Trento,1.0,0.0066
+Austria,ITA:Treviso,1.0,0.0111
+Austria,ITA:Trieste,1.0,0.0036
+Austria,ITA:Udine,1.0,0.007
+Austria,ITA:Varese,1.0,0.0111
+Austria,ITA:Venezia,1.0,0.0116
+Austria,ITA:Verona,1.0,0.0119
+Austria,ITA:Vicenza,1.0,0.0117
+Austria,POL:Lesser Poland,0.787,0.0272
+Austria,POL:Silesian,0.329,0.0174
+Austria,POL:Subcarpathian,0.936,0.0215
+Austria,ROU:Alba,1.0,0.0059
+Austria,ROU:Arad,1.0,0.0083
+Austria,ROU:Bihor,1.0,0.0089
+Austria,ROU:Bistrita-Nasaud,1.0,0.0037
+Austria,ROU:Brasov,1.0,0.0046
+Austria,ROU:Caras-Severin,1.0,0.0055
+Austria,ROU:Cluj,1.0,0.0084
+Austria,ROU:Covasna,1.0,0.0023
+Austria,ROU:Harghita,1.0,0.0041
+Austria,ROU:Hunedoara,1.0,0.0057
+Austria,ROU:Maramures,1.0,0.0055
+Austria,ROU:Mehedinti,0.079,0.0003
+Austria,ROU:Mures,1.0,0.0071
+Austria,ROU:Salaj,1.0,0.0044
+Austria,ROU:Satu Mare,1.0,0.0046
+Austria,ROU:Sibiu,1.0,0.0053
+Austria,ROU:Suceava,0.877,0.0072
+Austria,ROU:Timis,1.0,0.0099
+Austria,SRB:Grad Beograd,0.112,0.0007
+Austria,SRB:Južno-Banatski,1.0,0.0034
+Austria,SRB:Južno-Bački,1.0,0.0039
+Austria,SRB:Severno-Banatski,1.0,0.0019
+Austria,SRB:Severno-Bački,1.0,0.0014
+Austria,SRB:Srednje-Banatski,1.0,0.002
+Austria,SRB:Sremski,1.0,0.0038
+Austria,SRB:Zapadno-Bački,1.0,0.0018
+Austria,SVK:Banskobystrický,1.0,0.0095
+Austria,SVK:Bratislavský,1.0,0.0079
+Austria,SVK:Košický,1.0,0.0103
+Austria,SVK:Nitriansky,1.0,0.0095
+Austria,SVK:Prešov,1.0,0.0102
+Austria,SVK:Trenciansky,1.0,0.0081
+Austria,SVK:Trnavský,1.0,0.0087
+Austria,SVK:Žilinský,1.0,0.0093
+Austria,SVN:all,1.0,0.0166
+Austria,UKR:Chernivtsi,0.607,0.0041
+Austria,UKR:Ivano-Frankivs'k,1.0,0.0096
+Austria,UKR:L'viv,0.886,0.0164
+Austria,UKR:Ternopil',0.526,0.0049
+Austria,UKR:Transcarpathia,1.0,0.0083
+Lublin,POL:Lublin,0.889,0.7317
+Lublin,POL:Masovian,0.125,0.2358
+Lublin,POL:Podlachian,0.059,0.0283
+Plock and Augustów,LTU:Alytaus,0.117,0.0071
+Plock and Augustów,LTU:Kauno,0.046,0.0095
+Plock and Augustów,LTU:Marijampoles,0.887,0.0546
+Plock and Augustów,LTU:Taurages,0.166,0.0061
+Plock and Augustów,POL:Kuyavian-Pomeranian,0.059,0.0615
+Plock and Augustów,POL:Masovian,0.211,0.5141
+Plock and Augustów,POL:Podlachian,0.524,0.3279
+Plock and Augustów,POL:Warmian-Masurian,0.015,0.0111
+Plock and Augustów,RUS:Kaliningrad,0.034,0.0082
+Prussia,CZE:Moravskoslezský,0.093,0.0068
+Prussia,DEU:Brandenburg,0.373,0.0693
+Prussia,DEU:Mecklenburg-Vorpommern,0.576,0.0759
+Prussia,DEU:Sachsen,0.336,0.1123
+Prussia,DEU:Sachsen-Anhalt,0.056,0.0144
+Prussia,LTU:Klaipedos,0.159,0.0015
+Prussia,POL:Greater Poland,0.892,0.123
+Prussia,POL:Kuyavian-Pomeranian,0.816,0.0701
+Prussia,POL:Lower Silesian,1.0,0.1196
+Prussia,POL:Lubusz,1.0,0.041
+Prussia,POL:Opole,1.0,0.0442
+Prussia,POL:Pomeranian,1.0,0.0883
+Prussia,POL:Silesian,0.409,0.0817
+Prussia,POL:Warmian-Masurian,0.985,0.0599
+Prussia,POL:West Pomeranian,1.0,0.0724
+Prussia,RUS:Kaliningrad,0.966,0.0195
+Schleswig,DEU:Schleswig-Holstein,0.229,0.8155
+Schleswig,DNK:Syddanmark,0.255,0.1845
+Warsaw and Radom,POL:Greater Poland,0.108,0.036
+Warsaw and Radom,POL:Kuyavian-Pomeranian,0.125,0.0257
+Warsaw and Radom,POL:Lesser Poland,0.213,0.0669
+Warsaw and Radom,POL:Lublin,0.111,0.0235
+Warsaw and Radom,POL:Masovian,0.664,0.3227
+Warsaw and Radom,POL:Silesian,0.262,0.1257
+Warsaw and Radom,POL:Subcarpathian,0.064,0.0133
+Warsaw and Radom,POL:Łódź,1.0,0.2653
+Warsaw and Radom,POL:Świętokrzyskie,1.0,0.1208

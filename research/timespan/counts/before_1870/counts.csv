@@ -1,0 +1,417 @@
+country,count,year,unit,number,counted,kind,source_id
+Austria,Austria 1857,1857,AUT:Burgenland,209696,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Austria,Austria 1857,1857,AUT:Kärnten,319825,people,count,austria1857
+Austria,Austria 1857,1857,AUT:Niederösterreich,1666857,people,count,austria1857
+Austria,Austria 1857,1857,AUT:Oberösterreich,707450,people,count,austria1857
+Austria,Austria 1857,1857,AUT:Salzburg,146769,people,count,austria1857
+Austria,Austria 1857,1857,AUT:Steiermark,665925,people,count,austria1857
+Austria,Austria 1857,1857,AUT:Tirol,236804,people,count,austria1857
+Austria,Austria 1857,1857,AUT:Vorarlberg,100932,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Jihomoravský,632506,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Jihočeský,621739,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Karlovarský,288922,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Královéhradecký,551825,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Liberecký,458485,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Moravskoslezský,425317,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Olomoucký,478366,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Pardubický,450323,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Plzeňský,512835,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Středočeský,1136173,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Vysočina,485839,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Zlínský,310112,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Ústecký,557962,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Baranya,238283,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Hungary,Austria 1857,1857,HUN:Borsod-Abaúj-Zemplén,337831,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Bács-Kiskun,288757,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Békés,240295,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Csongrád,225668,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Fejér,194187,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Gyor-Moson-Sopron,226225,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Hungary,Austria 1857,1857,HUN:Hajdú-Bihar,289332,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Hungary,Austria 1857,1857,HUN:Heves,190483,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Jász-Nagykun-Szolnok,212678,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Hungary,Austria 1857,1857,HUN:Komárom-Esztergom,122925,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Hungary,Austria 1857,1857,HUN:Nógrád,116668,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Pest,515693,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Somogy,230697,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Szabolcs-Szatmár-Bereg,251674,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Hungary,Austria 1857,1857,HUN:Tolna,219219,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Vas,174970,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Hungary,Austria 1857,1857,HUN:Veszprém,259793,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Hungary,Austria 1857,1857,HUN:Zala,152691,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Italy,Austria 1857,1857,ITA:Belluno,159430,people,count,austria1857
+Italy,Austria 1857,1857,ITA:Bergamo,340103,people,count,austria1857
+Italy,Austria 1857,1857,ITA:Bolzano,186392,people,count,austria1857
+Italy,Austria 1857,1857,ITA:Brescia,415767,people,count,austria1857
+Italy,Austria 1857,1857,ITA:Como,211881,people,count,austria1857
+Italy,Austria 1857,1857,ITA:Cremona,273562,people,count,austria1857
+Italy,Austria 1857,1857,ITA:Gorizia,51857,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Italy,Austria 1857,1857,ITA:Lecco,108232,people,count,austria1857
+Italy,Austria 1857,1857,ITA:Lodi,157066,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Italy,Austria 1857,1857,ITA:Mantova,263987,people,count,austria1857
+Italy,Austria 1857,1857,ITA:Milano,460502,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Italy,Austria 1857,1857,ITA:Monza e Brianza,148444,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Italy,Austria 1857,1857,ITA:Padova,308329,people,count,austria1857
+Italy,Austria 1857,1857,ITA:Pordenone,139925,people,count,austria1857
+Italy,Austria 1857,1857,ITA:Rovigo,174684,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Italy,Austria 1857,1857,ITA:Sondrio,103780,people,count,austria1857
+Italy,Austria 1857,1857,ITA:Trento,321220,people,count,austria1857
+Italy,Austria 1857,1857,ITA:Treviso,298030,people,count,austria1857
+Italy,Austria 1857,1857,ITA:Trieste,104707,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Italy,Austria 1857,1857,ITA:Udine,314854,people,count,austria1857
+Italy,Austria 1857,1857,ITA:Varese,246587,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Italy,Austria 1857,1857,ITA:Venezia,298950,people,count,austria1857
+Italy,Austria 1857,1857,ITA:Verona,314933,people,count,austria1857
+Italy,Austria 1857,1857,ITA:Vicenza,318137,people,count,austria1857
+Poland,Austria 1857,1857,POL:Lesser Poland,901791,people,count,austria1857
+Poland,Austria 1857,1857,POL:Silesian,255474,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Poland,Austria 1857,1857,POL:Subcarpathian,965838,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Alba,240557,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Romania,Austria 1857,1857,ROU:Arad,397302,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Bihor,333306,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Bistrita-Nasaud,154029,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Brasov,190979,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Caras-Severin,231806,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Romania,Austria 1857,1857,ROU:Cluj,284530,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Covasna,120596,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Harghita,159676,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Hunedoara,211292,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Maramures,194316,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Romania,Austria 1857,1857,ROU:Mehedinti,10130,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Romania,Austria 1857,1857,ROU:Mures,288028,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Salaj,138889,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Romania,Austria 1857,1857,ROU:Satu Mare,203972,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Sibiu,236343,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Suceava,168857,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Timis,463983,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Balkans,Austria 1857,1857,SRB:Grad Beograd,20556,people,count,austria1857
+Balkans,Austria 1857,1857,SRB:Južno-Banatski,169589,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Balkans,Austria 1857,1857,SRB:Južno-Bački,200699,people,count,austria1857
+Balkans,Austria 1857,1857,SRB:Severno-Banatski,117649,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Balkans,Austria 1857,1857,SRB:Severno-Bački,92610,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Balkans,Austria 1857,1857,SRB:Srednje-Banatski,144566,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Balkans,Austria 1857,1857,SRB:Sremski,120704,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Balkans,Austria 1857,1857,SRB:Zapadno-Bački,106759,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Czech lands and Slovakia,Austria 1857,1857,SVK:Banskobystrický,356861,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,SVK:Bratislavský,150765,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Czech lands and Slovakia,Austria 1857,1857,SVK:Košický,330829,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,SVK:Nitriansky,343773,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Czech lands and Slovakia,Austria 1857,1857,SVK:Prešov,324234,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,SVK:Trenciansky,217851,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,SVK:Trnavský,238381,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,SVK:Žilinský,307956,people,count,austria1857
+"Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:Chernivtsi,290329,people,count,austria1857
+"Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:Ivano-Frankivs'k,701295,people,count,austria1857
+"Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:L'viv,1155387,people,count,austria1857
+"Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:Ternopil',738653,people,count,austria1857
+"Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:Transcarpathia,294199,people,count,austria1857
+Balkans,Croatia 1857,1857,HRV:Bjelovarsko-bilogorska,84893,"people, moved to the counties of today by the statistics office",count,dzs2005
+Balkans,Croatia 1857,1857,HRV:Brodsko-Posavska,122013,"people, moved to the counties of today by the statistics office",count,dzs2005
+Balkans,Croatia 1857,1857,HRV:Dubrovacko-Neretvanska,63379,"people, moved to the counties of today by the statistics office",count,dzs2005
+Balkans,Croatia 1857,1857,HRV:Istarska,117719,"people, moved to the counties of today by the statistics office",count,dzs2005
+Balkans,Croatia 1857,1857,HRV:Karlovacka,165697,"people, moved to the counties of today by the statistics office",count,dzs2005
+Balkans,Croatia 1857,1857,HRV:Koprivničko-Križevačka,87464,"people, moved to the counties of today by the statistics office",count,dzs2005
+Balkans,Croatia 1857,1857,HRV:Krapinsko-Zagorska,100804,"people, moved to the counties of today by the statistics office",count,dzs2005
+Balkans,Croatia 1857,1857,HRV:Licko-Senjska,155467,"people, moved to the counties of today by the statistics office",count,dzs2005
+Balkans,Croatia 1857,1857,HRV:Osjecko-Baranjska,146505,"people, moved to the counties of today by the statistics office",count,dzs2005
+Balkans,Croatia 1857,1857,HRV:Primorsko-Goranska,165503,"people, moved to the counties of today by the statistics office",count,dzs2005
+Balkans,Croatia 1857,1857,HRV:Sisacko-Moslavacka,168292,"people, moved to the counties of today by the statistics office",count,dzs2005
+Balkans,Croatia 1857,1857,HRV:Splitsko-Dalmatinska,164242,"people, moved to the counties of today by the statistics office",count,dzs2005
+Balkans,Croatia 1857,1857,HRV:Varaždinska,143372,"people, moved to the counties of today by the statistics office",count,dzs2005
+Balkans,Croatia 1857,1857,HRV:Viroviticko-Podravska,57107,"people, moved to the counties of today by the statistics office",count,dzs2005
+Balkans,Croatia 1857,1857,HRV:Vukovarsko-Srijemska,86768,"people, moved to the counties of today by the statistics office",count,dzs2005
+Balkans,Croatia 1857,1857,HRV:Zadarska,84091,"people, moved to the counties of today by the statistics office",count,dzs2005
+Balkans,Croatia 1857,1857,HRV:Zagrebacka,183020,"people, moved to the counties of today by the statistics office",count,dzs2005
+Balkans,Croatia 1857,1857,HRV:Šibensko-Kninska,85163,"people, moved to the counties of today by the statistics office",count,dzs2005
+Balkans,Slovenia 1857,1857,SVN:all,1101854,people,count,surs2021
+Balkans,Slovenia 1900,1900,SVN:all,1268055,people,count,surs2021
+Balkans,Slovenia 1948,1948,SVN:all,1439800,people,count,surs2021
+Balkans,Slovenia 2002,2002,SVN:all,1964036,people,count,surs2021
+Balkans,Slovenia 2021,2021,SVN:all,2108977,people,count,surs2021
+Poland,Poland 1851,1851,Warsaw and Radom,2648249,people,count,gotha1855
+Poland,Poland 1851,1851,Lublin,1028383,people,count,gotha1855
+Poland,Poland 1851,1851,Plock and Augustów,984773,"people, estimate where a border of today cuts old districts",estimate,gotha1855
+"Russia, Ukraine, Belarus, Baltic",Poland 1851,1851,"Augustów, the part in Lithuania",190234,"people, estimate where a border of today cuts old districts",estimate,gotha1855
+"Russia, Ukraine, Belarus, Baltic",Prussia 1849,1849,LTU:Klaipedos,101438,"people, estimate where a border of today cuts old districts",estimate,prussia1849
+Poland,Prussia 1849,1849,POL:Greater Poland,1221501,people,count,prussia1849
+Poland,Prussia 1849,1849,POL:Kuyavian-Pomeranian,482637,people,count,prussia1849
+Poland,Prussia 1849,1849,POL:Lower Silesian,1659555,people,count,prussia1849
+Poland,Prussia 1849,1849,POL:Lubusz,613520,people,count,prussia1849
+Poland,Prussia 1849,1849,POL:Opole,617011,people,count,prussia1849
+Poland,Prussia 1849,1849,POL:Pomeranian,708265,people,count,prussia1849
+Poland,Prussia 1849,1849,POL:Silesian,386324,people,count,prussia1849
+Poland,Prussia 1849,1849,POL:Warmian-Masurian,831129,people,count,prussia1849
+Poland,Prussia 1849,1849,POL:West Pomeranian,908358,people,count,prussia1849
+"Russia, Ukraine, Belarus, Baltic",Prussia 1849,1849,RUS:Kaliningrad,627830,"people, estimate where a border of today cuts old districts",estimate,prussia1849
+Germany,Germany 1849 to 1853,1850,DEU:Baden-Württemberg,3090206,people,count,gotha1855
+Germany,Germany 1849 to 1853,1850,DEU:Bayern,3992432,people,count,gotha1855
+Germany,Germany 1849 to 1853,1850,DEU:Nordrhein-Westfalen,3334186,people,count,gotha1855
+Germany,Germany 1849 to 1853,1850,DEU:Hessen,1914898,people,count,gotha1855
+Germany,Germany 1849 to 1853,1850,DEU:Niedersachsen,2415563,people,count,gotha1855
+Germany,Germany 1849 to 1853,1850,DEU:Mecklenburg-Vorpommern,986976,people,count,gotha1855
+Germany,Germany 1849 to 1853,1850,DEU:Brandenburg,1673830,people,count,gotha1855
+Germany,Germany 1849 to 1853,1850,DEU:Sachsen,2187350,people,count,gotha1855
+Germany,Germany 1849 to 1853,1850,DEU:Sachsen-Anhalt,1440211,people,count,gotha1855
+Germany,Germany 1849 to 1853,1850,DEU:Thüringen,1259729,people,count,gotha1855
+Germany,Germany 1849 to 1853,1850,the Prussian Saarland,195636,people,count,prussia1849
+Germany,Germany 1849 to 1853,1850,Rheinland-Pfalz with the Bavarian Saarland,1722991,people,count,gotha1855
+Germany,Germany 1849 to 1853,1850,"Holstein, Lauenburg, Hamburg and Lübeck",802852,people,count,gotha1855
+Denmark,Denmark 1850,1850,DNK:Hovedstaden and DNK:Sjælland,615404,people,count,gotha1855
+Denmark,Denmark 1850,1850,DNK:Midtjylland and DNK:Nordjylland and DNK:Syddanmark,792343,people,count,gotha1855
+Norway,Norway 1845,1845,NOR:Østfold,73622,people,count,gotha1855
+Norway,Norway 1845,1845,NOR:Akershus,109432,people,count,gotha1855
+Norway,Norway 1845,1845,NOR:Hedmark,87118,people,count,gotha1855
+Norway,Norway 1845,1845,NOR:Oppland,102730,people,count,gotha1855
+Norway,Norway 1845,1845,NOR:Buskerud,83918,people,count,gotha1855
+Norway,Norway 1845,1845,NOR:Vestfold,63070,people,count,gotha1855
+Norway,Norway 1845,1845,NOR:Telemark,72891,people,count,gotha1855
+Norway,Norway 1845,1845,NOR:Aust-Agder,53932,people,count,gotha1855
+Norway,Norway 1845,1845,NOR:Vest-Agder,61918,people,count,gotha1855
+Norway,Norway 1845,1845,NOR:Rogaland,78210,people,count,gotha1855
+Norway,Norway 1845,1845,NOR:Hordaland,116989,people,count,gotha1855
+Norway,Norway 1845,1845,NOR:Sogn og Fjordane,77978,people,count,gotha1855
+Norway,Norway 1845,1845,NOR:Møre og Romsdal,81314,people,count,gotha1855
+Norway,Norway 1845,1845,NOR:Sør-Trøndelag,89329,people,count,gotha1855
+Norway,Norway 1845,1845,NOR:Nord-Trøndelag,66570,people,count,gotha1855
+Norway,Norway 1845,1845,NOR:Nordland,65512,people,count,gotha1855
+Norway,Norway 1845,1845,NOR:Troms and NOR:Finnmark,43938,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Zürich,250698,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Bern and CHE:Jura,458301,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Luzern,132843,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Uri,14505,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Schwyz,44168,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Obwalden,13799,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Nidwalden,11339,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Glarus,30213,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Zug,17461,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Fribourg,99891,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Solothurn,69674,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Basel-Stadt,29698,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Basel-Landschaft,47885,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Schaffhausen,35300,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Appenzell Ausserrhoden,43621,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Appenzell Innerrhoden,11272,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:St. Gallen,169625,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Graubünden,89895,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Aargau,199852,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Thurgau,88908,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Ticino,117759,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Vaud,199575,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Valais,81559,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Neuchâtel,70753,people,count,gotha1855
+Switzerland,Switzerland 1850,1850,CHE:Genève,64146,people,count,gotha1855
+Belgium and Luxembourg,Belgium 1849,1849,BEL:Antwerp,413824,people,count,gotha1855
+Belgium and Luxembourg,Belgium 1849,1849,BEL:Flemish Brabant and BEL:Walloon Brabant,711332,people,count,gotha1855
+Belgium and Luxembourg,Belgium 1849,1849,BEL:West Flanders,626847,people,count,gotha1855
+Belgium and Luxembourg,Belgium 1849,1849,BEL:East Flanders,781143,people,count,gotha1855
+Belgium and Luxembourg,Belgium 1849,1849,BEL:Hainaut,723539,people,count,gotha1855
+Belgium and Luxembourg,Belgium 1849,1849,BEL:Liege,460663,people,count,gotha1855
+Belgium and Luxembourg,Belgium 1849,1849,BEL:Limburg,185621,people,count,gotha1855
+Belgium and Luxembourg,Belgium 1849,1849,BEL:Luxembourg,187978,people,count,gotha1855
+Belgium and Luxembourg,Belgium 1849,1849,BEL:Namur,268143,people,count,gotha1855
+Belgium and Luxembourg,Luxembourg 1851,1851,LUX:Diekirch and LUX:Grevenmacher and LUX:Luxembourg,194619,people,count,gotha1855
+Balkans,Greece 1852,1852,GRC:Stereá Elláda,234180,people,count,gotha1855
+Balkans,Greece 1852,1852,GRC:Dytiki Ellada,216590,people,count,gotha1855
+Balkans,Greece 1852,1852,GRC:Peloponnisos,412721,people,count,gotha1855
+Spain,Spain 1857,1857,ESP:Álava,96398,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Albacete,201118,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Alicante,378958,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Almería,315664,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Ávila,164039,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Badajoz,404981,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Baleares,262893,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Barcelona,713734,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Burgos,333356,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Cáceres,302134,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Cádiz,390192,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Castellón,260919,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Ciudad Real,244328,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Córdoba,351536,people,count,spain1857
+Spain,Spain 1857,1857,ESP:La Coruña,551989,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Cuenca,229959,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Gerona,310970,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Granada,444629,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Guadalajara,199088,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Gipuzkoa,156493,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Huelva,174391,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Huesca,257839,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Jaén,345879,people,count,spain1857
+Spain,Spain 1857,1857,ESP:León,348756,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Lérida,306994,people,count,spain1857
+Spain,Spain 1857,1857,ESP:La Rioja,173812,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Lugo,424186,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Madrid,475785,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Málaga,451406,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Murcia,380969,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Navarra,297422,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Orense,371818,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Asturias,524529,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Palencia,185970,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Pontevedra,428886,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Salamanca,263516,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Cantabria,214441,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Segovia,146839,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Sevilla,463486,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Soria,147468,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Tarragona,320593,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Teruel,238628,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Toledo,328755,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Valencia,606608,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Valladolid,244023,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Bizkaia,160579,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Zamora,249162,people,count,spain1857
+Spain,Spain 1857,1857,ESP:Zaragoza,384176,people,count,spain1857
+Italy,Italy 1861,1861,ITA:Torino,860108,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Aosta,81884,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Cuneo,597279,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Alessandria and ITA:Asti,645607,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Biella,126360,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Vercelli,166365,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Novara and ITA:Verbano-Cusio-Ossola,286660,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Savona,139494,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Imperia,121330,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Genova and ITA:La Spezia,510649,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Pavia and ITA:Piacenza,638354,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Parma,256029,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Modena,260591,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Reggio Emilia,230054,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Bologna,407452,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Ferrara,199158,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Ravenna,209518,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Forlì-Cesena,188080,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Rimini,78436,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Massa-Carrara,105255,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Lucca and ITA:Pistoia,386901,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Firenze and ITA:Prato,558899,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Pisa and ITA:Livorno,359839,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Arezzo,219559,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Siena,193935,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Grosseto,100626,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Pesaro e Urbino,202568,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Ancona,254849,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Macerata,229626,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Fermo,104994,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Ascoli Piceno,91036,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Perugia,326142,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Terni,108977,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Rieti,126151,people,count,italy1861
+Italy,Italy 1861,1861,ITA:L'Aquila,261200,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Teramo and ITA:Pescara and ITA:Chieti,557377,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Campobasso,216341,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Isernia,129666,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Foggia,312885,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Benevento,220506,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Avellino,355621,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Napoli,954012,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Caserta and ITA:Latina,434556,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Frosinone,132879,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Salerno,528256,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Potenza and ITA:Matera,492959,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Bari and ITA:Barletta-Andria-Trani and ITA:Brindisi,554402,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Lecce and ITA:Taranto and ITA:Brindisi,447982,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Cosenza,431691,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Catanzaro and ITA:Crotone and ITA:Vibo Valentia,384159,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Reggio Calabria,324546,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Palermo,585163,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Messina,395139,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Catania,370003,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Enna,164261,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Caltanissetta,139374,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Siracusa,133570,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Ragusa,126043,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Agrigento,263880,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Trapani,214981,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Cagliari and ITA:Carbonia-Iglesias and ITA:Medio Campidano and ITA:Oristrano,312651,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Nuoro and ITA:Ogliastra,111954,people,count,italy1861
+Italy,Italy 1861,1861,ITA:Sassari and ITA:Olbia-Tempio,163459,people,count,italy1861
+Italy,Papal State 1853,1853,ITA:Viterbo,128324,people,count,kolb1865
+Italy,Papal State 1853,1853,ITA:Roma and ITA:Frosinone and ITA:Latina,555982,people,count,kolb1865
+France,France 1851,1851,FRA:Ain,372939,people,count,insee_rec
+France,France 1851,1851,FRA:Aisne,558989,people,count,insee_rec
+France,France 1851,1851,FRA:Allier,336758,people,count,insee_rec
+France,France 1851,1851,FRA:Alpes-de-Haute-Provence,152070,people,count,insee_rec
+France,France 1851,1851,FRA:Hautes-Alpes,132038,people,count,insee_rec
+France,France 1861,1861,FRA:Alpes-Maritimes,194578,people,count,insee_rec
+France,France 1851,1851,FRA:Ardèche,386559,people,count,insee_rec
+France,France 1851,1851,FRA:Ardennes,331296,people,count,insee_rec
+France,France 1851,1851,FRA:Ariège,267435,people,count,insee_rec
+France,France 1851,1851,FRA:Aube,265247,people,count,insee_rec
+France,France 1851,1851,FRA:Aude,289747,people,count,insee_rec
+France,France 1851,1851,FRA:Aveyron,394183,people,count,insee_rec
+France,France 1851,1851,FRA:Bouches-du-Rhône,428989,people,count,insee_rec
+France,France 1851,1851,FRA:Calvados,491210,people,count,insee_rec
+France,France 1851,1851,FRA:Cantal,253329,people,count,insee_rec
+France,France 1851,1851,FRA:Charente,382912,people,count,insee_rec
+France,France 1851,1851,FRA:Charente-Maritime,469992,people,count,insee_rec
+France,France 1851,1851,FRA:Cher,306261,people,count,insee_rec
+France,France 1851,1851,FRA:Corrèze,320864,people,count,insee_rec
+France,France 1851,1851,FRA:Corse-du-Sud and FRA:Haute-Corse,236251,people,count,insee_rec
+France,France 1851,1851,FRA:Côte-d'Or,400297,people,count,insee_rec
+France,France 1851,1851,FRA:Côtes-d'Armor,632613,people,count,insee_rec
+France,France 1851,1851,FRA:Creuse,287075,people,count,insee_rec
+France,France 1851,1851,FRA:Dordogne,505789,people,count,insee_rec
+France,France 1851,1851,FRA:Doubs,296679,people,count,insee_rec
+France,France 1851,1851,FRA:Drôme,326846,people,count,insee_rec
+France,France 1851,1851,FRA:Eure,415777,people,count,insee_rec
+France,France 1851,1851,FRA:Eure-et-Loir,294892,people,count,insee_rec
+France,France 1851,1851,FRA:Finistère,617710,people,count,insee_rec
+France,France 1851,1851,FRA:Gard,408163,people,count,insee_rec
+France,France 1851,1851,FRA:Haute-Garonne,481610,people,count,insee_rec
+France,France 1851,1851,FRA:Gers,307479,people,count,insee_rec
+France,France 1851,1851,FRA:Gironde,614387,people,count,insee_rec
+France,France 1851,1851,FRA:Hérault,389286,people,count,insee_rec
+France,France 1851,1851,FRA:Ille-et-Vilaine,574618,people,count,insee_rec
+France,France 1851,1851,FRA:Indre,271938,people,count,insee_rec
+France,France 1851,1851,FRA:Indre-et-Loire,315641,people,count,insee_rec
+France,France 1851,1851,FRA:Isère,603497,people,count,insee_rec
+France,France 1851,1851,FRA:Jura,313299,people,count,insee_rec
+France,France 1851,1851,FRA:Landes,302196,people,count,insee_rec
+France,France 1851,1851,FRA:Loir-et-Cher,261892,people,count,insee_rec
+France,France 1851,1851,FRA:Loire,472588,people,count,insee_rec
+France,France 1851,1851,FRA:Haute-Loire,304615,people,count,insee_rec
+France,France 1851,1851,FRA:Loire-Atlantique,535664,people,count,insee_rec
+France,France 1851,1851,FRA:Loiret,341029,people,count,insee_rec
+France,France 1851,1851,FRA:Lot,296224,people,count,insee_rec
+France,France 1851,1851,FRA:Lot-et-Garonne,341345,people,count,insee_rec
+France,France 1851,1851,FRA:Lozère,144705,people,count,insee_rec
+France,France 1851,1851,FRA:Maine-et-Loire,515452,people,count,insee_rec
+France,France 1851,1851,FRA:Manche,600882,people,count,insee_rec
+France,France 1851,1851,FRA:Marne,373302,people,count,insee_rec
+France,France 1851,1851,FRA:Haute-Marne,268398,people,count,insee_rec
+France,France 1851,1851,FRA:Mayenne,374566,people,count,insee_rec
+France,France 1851,1851,FRA:Meuse,328657,people,count,insee_rec
+France,France 1851,1851,FRA:Morbihan,478172,people,count,insee_rec
+France,France 1851,1851,FRA:Moselle,537504,people,count,insee_rec
+France,France 1851,1851,FRA:Nièvre,327161,people,count,insee_rec
+France,France 1851,1851,FRA:Nord,1158285,people,count,insee_rec
+France,France 1851,1851,FRA:Oise,403857,people,count,insee_rec
+France,France 1851,1851,FRA:Orne,439884,people,count,insee_rec
+France,France 1851,1851,FRA:Pas-de-Calais,692994,people,count,insee_rec
+France,France 1851,1851,FRA:Puy-de-Dôme,596897,people,count,insee_rec
+France,France 1851,1851,FRA:Pyrénées-Atlantiques,446997,people,count,insee_rec
+France,France 1851,1851,FRA:Hautes-Pyrénées,250934,people,count,insee_rec
+France,France 1851,1851,FRA:Pyrénées-Orientales,181955,people,count,insee_rec
+France,France 1851,1851,FRA:Bas-Rhin,587434,people,count,insee_rec
+France,France 1851,1851,FRA:Haute-Rhin and FRA:Territoire de Belfort,494147,people,count,insee_rec
+France,France 1851,1851,FRA:Rhône,574745,people,count,insee_rec
+France,France 1851,1851,FRA:Haute-Saône,347469,people,count,insee_rec
+France,France 1851,1851,FRA:Saône-et-Loire,574720,people,count,insee_rec
+France,France 1851,1851,FRA:Sarthe,473071,people,count,insee_rec
+France,France 1861,1861,FRA:Savoie,275039,people,count,insee_rec
+France,France 1861,1861,FRA:Haute-Savoie,267496,people,count,insee_rec
+France,France 1851,1851,FRA:Paris and FRA:Hauts-de-Seine and FRA:Seine-Saint-Denis and FRA:Val-de-Marne,1422065,people,count,insee_rec
+France,France 1851,1851,FRA:Seine-Maritime,762039,people,count,insee_rec
+France,France 1851,1851,FRA:Seien-et-Marne,345076,people,count,insee_rec
+France,France 1851,1851,FRA:Yvelines and FRA:Essonne and FRA:Val-d'Oise,472554,people,count,insee_rec
+France,France 1851,1851,FRA:Deux-Sèvres,323615,people,count,insee_rec
+France,France 1851,1851,FRA:Somme,570641,people,count,insee_rec
+France,France 1851,1851,FRA:Tarn,363073,people,count,insee_rec
+France,France 1851,1851,FRA:Tarn-et-Garonne,237553,people,count,insee_rec
+France,France 1851,1851,FRA:Var,290214,people,count,insee_rec
+France,France 1851,1851,FRA:Vaucluse,264618,people,count,insee_rec
+France,France 1851,1851,FRA:Vendée,383734,people,count,insee_rec
+France,France 1851,1851,FRA:Vienne,317305,people,count,insee_rec
+France,France 1851,1851,FRA:Haute-Vienne,319379,people,count,insee_rec
+France,France 1851,1851,FRA:Vosges,427409,people,count,insee_rec
+France,France 1851,1851,FRA:Yonne,381133,people,count,insee_rec
+France,France 1851,1851,FRA:Meurthe-et-Moselle,372603,people,count,insee_rec
