@@ -2103,8 +2103,8 @@ Prussia,Marienwerder,Rosenberg,POL:Kuyavian-Pomeranian,0.0,0.06,0.03
 Prussia,Marienwerder,Rosenberg,POL:Pomeranian,0.0,0.417,0.209
 Prussia,Marienwerder,Rosenberg,POL:Warmian-Masurian,1.0,0.522,0.761
 Prussia,Marienwerder,Löbau,POL:Warmian-Masurian,1.0,1.0,1.0
-Prussia,Marienwerder,Strassburg,POL:Kuyavian-Pomeranian,1.0,0.854,0.927
-Prussia,Marienwerder,Strassburg,POL:Warmian-Masurian,0.0,0.146,0.073
+Prussia,Marienwerder,Strassburg,POL:Kuyavian-Pomeranian,1.0,0.819,0.91
+Prussia,Marienwerder,Strassburg,POL:Warmian-Masurian,0.0,0.181,0.09
 Prussia,Marienwerder,Thorn,POL:Kuyavian-Pomeranian,1.0,1.0,1.0
 Prussia,Marienwerder,Culm,POL:Kuyavian-Pomeranian,1.0,1.0,1.0
 Prussia,Marienwerder,Graudenz,POL:Kuyavian-Pomeranian,1.0,0.89,0.945
@@ -2151,8 +2151,8 @@ Prussia,Bromberg,Wirsitz,POL:Kuyavian-Pomeranian,0.0,0.422,0.211
 Prussia,Bromberg,Bromberg,POL:Kuyavian-Pomeranian,1.0,1.0,1.0
 Prussia,Bromberg,Schubin,POL:Kuyavian-Pomeranian,1.0,1.0,1.0
 Prussia,Bromberg,Inowrazlaw,POL:Kuyavian-Pomeranian,1.0,1.0,1.0
-Prussia,Bromberg,Mogilno,POL:Greater Poland,0.0,0.045,0.022
-Prussia,Bromberg,Mogilno,POL:Kuyavian-Pomeranian,1.0,0.955,0.978
+Prussia,Bromberg,Mogilno,POL:Greater Poland,0.0,0.11,0.055
+Prussia,Bromberg,Mogilno,POL:Kuyavian-Pomeranian,1.0,0.89,0.945
 Prussia,Bromberg,Gnesen,POL:Greater Poland,1.0,0.888,0.944
 Prussia,Bromberg,Gnesen,POL:Kuyavian-Pomeranian,0.0,0.112,0.056
 Prussia,Bromberg,Wongrowiz,POL:Greater Poland,1.0,0.931,0.965

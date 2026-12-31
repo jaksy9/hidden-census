@@ -56,15 +56,19 @@ AUSTRIAN_SERBIA = "Severno-Banatski Srednje-Banatski Južno-Banatski Severno-Ba�
 POLAND = {"Warsaw and Radom": "Варшавская Калишская Петроковская Радомская Келецкая", "Lublin": "Люблинская Седлецкая",
           "Plock and Augustów": "Плоцкая Ломжинская Сувалкская"}
 RUSSIAN = "POL:Łódź", "POL:Masovian", "POL:Lublin", "POL:Podl", "POL:Święt"         # Congress Poland, apart from strips that the borders of the time leave open
-# Regions of today where the free drawing of 1897 is too rough: country and region in GeoNames, the old state, and the districts of today (powiat, raion)
-# that lay elsewhere. Proof: in no such district lies a town of seats.csv, and the seats of the Russian districts lie in them. "drawn": cut, as in the drawing.
+# Regions of today where the free drawing of 1897 is too rough: country and region in GeoNames, the old state, and the districts of today (powiat, raion:
+# 4 digits) that lay elsewhere, then single communes (gmina: 6 digits) of a district that the border cuts. "drawn": cut, as in the drawing.
+# No Prussian or Austrian town of seats.csv lies in a district or commune called Russian. Communes: the pages of these places in the Polish Wikipedia.
 SIDES = {"POL:Silesian": ("PL", "83", "Prussia", {"Austria": "2402 2403 2417 2461 2468",                # Bielsko, Cieszyn, Żywiec, Jaworzno
-                                                  "Петроковская": "2401 2404 2406 2409 2416 2464 2465 2475"}),   # Będzin, Częstochowa, Kłobuck, Myszków, Zawiercie, Dąbrowa, Sosnowiec
-         "POL:Greater Poland": ("PL", "86", "Prussia", {"Калишская": "3007 3009 3010 3023 3027 3061 3062"}),     # Kalisz, Koło, Konin, Słupca, Turek
+                                                  "Петроковская": "2401 2404 2406 2409 2416 2464 2465 2475 241306"}),   # Będzin, Częstochowa, Kłobuck, Myszków, Zawiercie, Dąbrowa, Sosnowiec; Ożarowice
+         "POL:Greater Poland": ("PL", "86", "Prussia", {"Калишская": "3007 3009 3010 3023 3027 3061 3062 302001 303004",      # Kalisz, Koło, Konin, Słupca, Turek; Chocz, Pyzdry
+                                                       "Prussia": "302305 302307"}),                              # Powidz, Strzałkowo
          "POL:Kuyavian-Pomeranian": ("PL", "73", "Prussia", {"Варшавская": "0401 0411 0418 0464",       # Aleksandrów, Radziejów, Włocławek
-                                                             "Плоцкая": "0405 0408 0412"}),              # Golub-Dobrzyń (cut, mostly Russian), Lipno, Rypin
+                                                             "Плоцкая": "0405 0408 0412 040208 040209 041503 041507",    # Golub-Dobrzyń, Lipno, Rypin; Osiek, Świedziebnia, Czernikowo, Obrowo
+                                                             "Prussia": "040504"}),                      # Kowalewo
          "POL:Lesser Poland": ("PL", "77", "Austria", {"Келецкая": "1208 1212 1214", "drawn": "1206"}),  # Miechów, Olkusz, Proszowice; Kraków without the city
-         "POL:Subcarpathian": ("PL", "80", "Austria", {}), "UKR:L'viv": ("UA", "15", "Austria", {}),
+         "POL:Subcarpathian": ("PL", "80", "Austria", {"Люблинская": "181201 181204 181805"}),        # Harasiuki, Krzeszów, Zaklików
+         "UKR:L'viv": ("UA", "15", "Austria", {}),
          "UKR:Ternopil'": ("UA", "22", "Austria", {"Волынская": "6102"})}                                  # Kremenets
 CUT = "Usedom-Wollin", "Randow", "Guben", "Sorau", "Görlitz", "Rothenburg"          # Kreise on both sides of the Oder and the Neisse
 # German towns behind them, whose Kreise are not in seats.csv: Prenzlau, Angermünde, Bad Freienwalde, Beeskow, Löbau, Zittau
@@ -110,7 +114,7 @@ def russian(folder, lon, lat):
 
 
 def sides(folder, lon, lat, region):
-    """In which old state, or governorate, each cell of the regions in SIDES lay: that of the district of today of the nearest place in GeoNames."""
+    """In which old state, or governorate, each cell of the regions in SIDES lay: that of the commune or district of today of the nearest place in GeoNames."""
     out = np.full(len(lon), "", "U40")
     for name, (country, admin1, state, others) in SIDES.items():
         with zipfile.ZipFile(folder / f"datasets/GeoNames/{country} 2026-12-31.zip") as z, z.open(country + ".txt") as f:
@@ -119,7 +123,7 @@ def sides(folder, lon, lat, region):
         of = {code: other for other, codes in others.items() for code in codes.split()}
         for i in np.nonzero(region == name)[0]:
             near = np.hypot((x - lon[i]) * np.cos(np.radians(lat[i])), y - lat[i]).argmin()
-            out[i] = of.get(rows[near][11], state)
+            out[i] = of.get(rows[near][12]) or of.get(rows[near][11], state)
     return out
 
 

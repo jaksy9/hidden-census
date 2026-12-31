@@ -291,8 +291,8 @@ def test_portugal_is_divided_well_enough():
 CHECKED_4 = {"printed/austria_1857.csv": "d221ae9ac1f7faa7", "printed/croatia_1857.csv": "af469974c10e9fa5", "printed/france_1851.csv": "339c5715cb5b9993",
              "printed/gotha_1855.csv": "f9631ce758cd755e", "printed/italy_1861.csv": "db1ff3e023165f65", "printed/kolb_prussia_1849.csv": "a3b1ea4b809ffa25",
              "printed/papal_state_1853.csv": "a85a814c634515af", "printed/prussia_1849.csv": "91ce2f31b820bdc5", "printed/slovenia.csv": "666b001a1c369eea",
-             "printed/spain_1857.csv": "6be163089273c6d6", "seats.csv": "7950ceca9a26507b", "divided.csv": "44e2c1823fb97f63",
-             "covered.csv": "d8e37001704b1bae"}
+             "printed/spain_1857.csv": "6be163089273c6d6", "seats.csv": "7950ceca9a26507b", "divided.csv": "e27fd82f31e3c4e4",
+             "covered.csv": "3749fca38ffc09f5"}
 
 
 def test_part_4_is_the_checked_one_and_up_to_date():
@@ -348,9 +348,11 @@ def test_part_4_the_two_ways_of_dividing_beside_the_offices():
 
 
 def test_part_4_draws_the_old_borders_of_poland_right():
-    """Kalisz and Konin were Russian, a fifth to a quarter of Greater Poland. All of Subcarpathian was Austrian. Ternopil fits part 1."""
+    """Kalisz and Konin were Russian, a fifth to a quarter of Greater Poland. Subcarpathian was Austrian but for three communes. Ternopil fits part 1."""
     part = {(r["count"], r["unit"], r["region_id"]): float(r["part"]) for r in table("before_1870/places.csv")}
     assert .7 < part["Prussia 1849", "POL:Greater Poland", "POL:Greater Poland"] < .85
-    assert part["Austria 1857", "POL:Subcarpathian", "POL:Subcarpathian"] == 1
+    assert part["Austria 1857", "POL:Subcarpathian", "POL:Subcarpathian"] == 1            # less than 5 % elsewhere counts as nothing
+    russian = {(r["state"], r["region_id"]): float(r["of_region"]) for r in table("before_1870/covered.csv")}
+    assert .01 < russian["Lublin", "POL:Subcarpathian"] < .04 and .1 < russian["Plock and Augustów", "POL:Kuyavian-Pomeranian"] < .16
     assert abs(part["Austria 1857", "UKR:Ternopil'", "UKR:Ternopil'"] + next(float(r["part"]) for r in table("places.csv") if (r["count"], r["region_id"]) == (
         "districts 1897", "UKR:Ternopil'")) - 1) < .01
