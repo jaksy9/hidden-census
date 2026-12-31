@@ -7,7 +7,8 @@ HYDE: a folder with 1000AD_pop.zip, 1100AD_pop.zip ... 1800AD_pop.zip and genera
 OUT:  a new or empty folder. It gets the folders baseline, lower and upper with files named like HYDE's, the grids that say what each
       cell is, a readme, and in OUT/release the same packed for a release on GitHub (together about 1.3 GB)
 
-Europe is the open map. Every other cell keeps the characters that stand in HYDE's file. Plan: docs/plan-hyde-format.md.
+Europe, Japan, Korea and Mongolia are the open map: every region whose cells are in open_map/cells.csv.gz. China is not, because its old borders
+may not be passed on. Every other cell keeps the characters that stand in HYDE's file. Plan: docs/plan-hyde-format.md.
 Needs scipy and openpyxl. Afterwards run tools/check_hyde_format.py, which reads the finished files again.
 """
 import hashlib
@@ -135,8 +136,9 @@ def pack(path: Path, files: dict[str, bytes | Path], how=zipfile.ZIP_DEFLATED) -
 
 
 def regions() -> pd.DataFrame:
+    """The regions whose cells everybody may have: all but those of China."""
     r = om.table("regions")
-    return r[~r.country.isin(om.EAST_ASIA)].reset_index(drop=True)
+    return r[r.region_id.isin(om.table("cells").region_id)].reset_index(drop=True)
 
 
 def together(ids: list[str], year: int) -> tuple[float, float, float]:
@@ -150,7 +152,8 @@ def together(ids: list[str], year: int) -> tuple[float, float, float]:
     return float(e.people.sum()), float(a["low"]), float(a["high"])
 
 
-def one_year(job) -> str:
+def one_year(job) -> tuple[str, np.ndarray]:
+    """Writes the files of one year. Gives back a line for the screen, and HYDE's people in the cells of every region."""
     y, hyde, out, g, to, land, h1800, ids = job
     name, m = f"{y}AD_pop.zip", g >= 0
     text = {k: split(member(hyde, name, f"{k}_{y}AD.asc")) for k in ("popc", "popd")}
@@ -168,7 +171,7 @@ def one_year(job) -> str:
         with np.errstate(invalid="ignore", divide="ignore"):
             d = np.where(land[m] > 0, v / land[m], 0)   # HYDE's popd is its popc divided by maxln_cr, to the last digit
         pack(out / folder / name, {f"popc_{y}AD.asc": HEAD + put(text["popc"][1], m, v), f"popd_{y}AD.asc": HEAD + put(text["popd"][1], m, d)})
-    return f"{y}: {h[m].sum() / 1e6:.2f} million people of HYDE in {m.sum():,} cells replaced by {e[:, 0].sum() / 1e6:.2f} million"
+    return f"{y}: {h[m].sum() / 1e6:.2f} million people of HYDE in {m.sum():,} cells replaced by {e[:, 0].sum() / 1e6:.2f} million", np.bincount(f, h[m], n)
 
 
 def commit() -> str:
@@ -190,10 +193,11 @@ and the format of HYDE 3.5: popc_1600AD.asc (people per cell) and popd_1600AD.as
   lower     the low end of the range of every region
   upper     the high end of the range of every region
 
-Europe is ours: {n} regions, from Iceland to the Urals. EVERYTHING ELSE IS HYDE 3.5 (baseline), UNCHANGED, also China,
-Japan and Korea. In and near Europe these are HYDE's: Turkey except for its north-west, Russia east of 60 degrees east
-and south of about 45.5 degrees north, Cyprus, the Canary Islands, Madeira, the Isle of Man and Jersey. HYDE's numbers
-are the same in all three folders: there they are no range.
+Ours are Europe from Iceland to the Urals, Japan, Korea and Mongolia: {n:,} regions. EVERYTHING ELSE IS HYDE 3.5
+(baseline), UNCHANGED, also China, because the old borders behind our numbers there may not be passed on. In and near
+Europe these are HYDE's: Turkey except for its north-west, Russia east of 60 degrees east and south of about 45.5 degrees
+north, Cyprus, the Canary Islands, Madeira, the Isle of Man and Jersey. HYDE's numbers are the same in all three folders:
+there they are no range.
 
 
 PLEASE READ BEFORE YOU USE IT
@@ -206,7 +210,13 @@ PLEASE READ BEFORE YOU USE IT
    over the land where HYDE has people in 1800, and more like HYDE where a region is large. There are no towns.
 4. Many regions have no count near the year, above all before 1500. The column "evidence" in open_map/estimates.csv
    says what a number rests on.
-5. The map was made with an AI, and no historian has checked it.
+5. KOREA HAS {korea[0]:.1f} TO {korea[1]:.1f} TIMES THE PEOPLE OF HYDE, depending on the century. In 1700 it is {korea[2]:.1f} million here and {korea[3]:.1f}
+   million in HYDE. HYDE's number is close to the registers of the time ({korea[4]:.1f} million people in 1678, {korea[5]:.1f} million in
+   1717), but these left many people out. From 1400 on, our total is the estimate of Kwon and Shin (1977), and its range
+   is wide. Before 1400 it is a rough guess. Our tests speak for where the people lived, not for this total.
+6. MONGOLIA HAS HYDE'S OWN TOTAL, rounded. It is one region without any old count. Only its people are spread a little
+   more evenly than in HYDE.
+7. The map was made with an AI, and no historian has checked it.
 
 
 WHICH CELL IS WHOSE: cells.zip
@@ -218,7 +228,7 @@ With baseline and region.asc, the people of the cells of a region add up to open
 {merged} are sea in HYDE. Their people are in the cells
 of {host}, the column people_in says so. For the three together, low and high are the range of their sum.
 HYDE has land on coasts and between our regions that lies in none of them. {given:,} such cells went to the nearest region.
-Beyond the edge of our map (Russia, Turkey, Kazakhstan, Morocco) the cells keep HYDE's number.
+In China and beyond the edge of our map (Russia, Turkey, Kazakhstan, Morocco) the cells keep HYDE's number.
 
 
 NOT IN HERE
@@ -264,8 +274,9 @@ def main(hyde: Path, out: Path) -> None:
     m = g >= 0
     print(f"{n} regions on {m.sum():,} cells, {given.sum():,} of them given to the nearest region. Sea in HYDE:", {ids[r]: ids[to[r]] for r in np.flatnonzero(to != np.arange(n))})
 
+    theirs = {}
     with Pool(4) as pool:
-        for x in pool.imap(one_year, [(y, hyde, out, g, to, land, h1800, ids) for y in YEARS]):
+        for y, (x, theirs[y]) in zip(YEARS, pool.imap(one_year, [(y, hyde, out, g, to, land, h1800, ids) for y in YEARS])):
             print(x, flush=True)
 
     grid = lambda a: HEAD + b"\n".join(b" ".join(b"%d" % v for v in r) for r in a.tolist()) + b"\n"
@@ -287,8 +298,12 @@ def main(hyde: Path, out: Path) -> None:
     a = om.area("France", 1600)
     lost = np.flatnonzero(to != np.arange(n))
     assert len({to[k] for k in lost}) == 1
+    k, c = (reg.country == "Korea").values, om.table("counts")
+    many, few = (pd.Series(x) / 1e6 for x in (e[e.country == "Korea"].groupby("year").people.sum(), {y: v[k].sum() for y, v in theirs.items()}))
+    listed = c[c.country == "Korea"].groupby("year").number.sum() / 1e3   # these registers are in thousands
+    korea = [(many / few).min(), (many / few).max(), many[1700], few[1700], listed[1678], listed[1717]]
     text = README.format(version=__version__, years=f"{YEARS[0]} to {YEARS[-1]}", n=n, fr=[fr.low.sum() / 1e6, fr.high.sum() / 1e6, a["low"] / 1e6, a["high"] / 1e6],
-                         merged="The regions " + " and ".join(f"{reg.region[k]} ({reg.country[k]})" for k in lost), host=reg.region[to[lost[0]]], given=int(given.sum()), commit=commit())
+                         merged="The regions " + " and ".join(f"{reg.region[k]} ({reg.country[k]})" for k in lost), host=reg.region[to[lost[0]]], given=int(given.sum()), korea=korea, commit=commit())
     (out / "README.txt").write_text(text, encoding="utf-8")
 
     # for the release: files there have no folders, so one archive for each folder

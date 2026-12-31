@@ -133,10 +133,10 @@ def cells(hyde: Path, out: Path, key: pd.DataFrame) -> tuple[list[str], pd.DataF
 def main(hyde: Path, out: Path, save: bool) -> None:
     key = pd.read_csv(zipfile.ZipFile(out / "cells.zip").open("regions.csv"), keep_default_na=False)
     r = om.table("regions")
-    europe = list(r.region_id[~r.country.isin(om.EAST_ASIA)])
+    ours = list(r.region_id[(r.state_today != "China")])   # our borders of China may not be passed on
     wrong, t = cells(hyde, out, key)
-    if sorted(key.region_id) != sorted(europe) or list(key.number) != list(range(1, len(key) + 1)):
-        wrong.append("regions.csv does not hold every region of Europe once")
+    if sorted(key.region_id) != sorted(ours) or list(key.number) != list(range(1, len(key) + 1)):
+        wrong.append("regions.csv does not hold every region outside of China once")
     host = pd.Series(key.people_in.values, index=key.region_id)
     print(f"{len(key)} regions. In the cells of another one:", {a: b for a, b in host.items() if a != b})
     grid = lambda x: read(out, "cells.zip", x)[1]
