@@ -128,4 +128,4 @@ python research/timespan/counts/hanze/compare.py --odd
 
 All books lie in the private data set too.
 
-Made with: code `2e3568bed5532daf365d5d4ebd41c9ca4ee1d439`, private data set `4feea1930a3be84b55b3b1edfdfe3910cf9406f6`.
+Made with: code `2e3568bed5532daf365d5d4ebd41c9ca4ee1d439`, private data set `4feea1930a3be84b55b3b1edfdfe3910cf9406f6`. `compared.csv` and the test in Hungary: code `9af0e792c91c575fc14e5d2b413ad5e4e9b791ba`, private data set not used.
