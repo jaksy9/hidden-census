@@ -3,7 +3,8 @@
 By the beginning of the code where a region of ours is a whole branch of the codes (such as DE1 for Baden-Württemberg),
 by the name where both have the same regions, and by hand for the rest. Large cities with a code of their own belong
 to the region around them, because on our map they lie in it (looked up in open_map/cells.csv.gz).
-England and Portugal are left out: there our regions are old counties and districts that the units cut.
+England and Portugal are left out: there our regions are old counties and districts that the units cut
+(../censuses/british_districts.py and portugal.py).
 """
 import re
 import unicodedata
@@ -12,7 +13,7 @@ LAND = dict(zip("AL AT BE BG CH CZ DE DK EE EL ES FI FR HR HU IS IT LT LV MK MT 
                 "ALB AUT BEL BGR CHE CZE DEU DNK EST GRC ESP FIN FRA HRV HUN ISL ITA LTU LVA MKD MLT NLD NOR POL ROU SRB SWE SVN SVK SMR KOS BIH AND LIE LUX MNE".split()))
 WHOLE = {"LVA", "MKD", "MLT", "SVN"}        # our map has one region for the whole country
 LEFT_OUT = {"CY": "not on our map", "MC": "not on our map", "IM": "not on our map", "IE": "the statistics office has every county, see ../censuses/",
-            "PT": "our regions are districts, the units cut them", "UKC": "England", "UKD": "England", "UKE": "England", "UKF": "England",
+            "PT": "our regions are districts, the units cut them, see portugal.py", "UKC": "England", "UKD": "England", "UKE": "England", "UKF": "England",
             "UKG": "England", "UKH": "England", "UKI": "England", "UKJ": "England", "UKK": "England"}
 BRANCH = {
     "AUT": "Burgenland AT11|Niederösterreich AT12 AT13|Kärnten AT21|Steiermark AT22|Oberösterreich AT31|Salzburg AT32|Tirol AT33|Vorarlberg AT34",

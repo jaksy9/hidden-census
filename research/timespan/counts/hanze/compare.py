@@ -3,9 +3,11 @@
   python research/timespan/counts/hanze/compare.py                                              only the regions around 1900
   python research/timespan/counts/hanze/compare.py WPP2024_TotalPopulationBySex.csv.gz --write  the countries too, and saves compared.csv and odd_1800.csv
 
-Regions: printed_1900.csv, copied from the Encyclopaedia Britannica of 1911 (free of rights by age), and Sweden from ../censuses/. France 1901 is the middle of 1896
-and 1906. Countries: World Population Prospects 2024, United Nations, CC BY 3.0 IGO, https://population.un.org/wpp/.
-odd_1800.csv: every region whose people of 1870 (HANZE, Sweden from ../censuses/) are at least 2.5 times those of our map in 1800, or at most three quarters of them.
+Regions: printed_1900.csv, copied from the Encyclopaedia Britannica of 1911 (free of rights by age), and Sweden and Portugal from ../censuses/. France 1901 is the
+middle of 1896 and 1906. For Scotland, Wales, Sweden and Portugal in 1900 we did not take HANZE's numbers; the comparison shows why, and for Portugal how well
+portugal.py divides them. Countries: World Population Prospects 2024, United Nations, CC BY 3.0 IGO, https://population.un.org/wpp/.
+odd_1800.csv: every region whose people in the first count after 1850 are at least 2.5 times those of our map in 1800, or at most three quarters of them.
+That count is of 1870 (HANZE, Sweden), 1851 (Great Britain, Ireland) or 1864 (Portugal). "(9 %)" behind a region: only this part of its people was counted. "not taken": HANZE's estimates for parts of the old counties of Scotland and Wales.
 """
 import csv
 import gzip
@@ -16,7 +18,8 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 NAMES = {"FRA": "France", "ITA": "Italy", "NLD": "Netherlands", "NOR": "Norway", "ESP": "Spain", "AUT": "Austria", "SCO": "Scotland", "WAL": "Wales"}
-NOT_WHOLE = {"ESP": "without the Canary Islands and Ceuta", "SCO": "", "WAL": "", "IRL": ""}
+NOT_WHOLE = {"ESP": "without the Canary Islands and Ceuta", "PRT": "without Madeira and the Azores", "IRL": "only Northern Ireland"}
+FIRST = {"England and Wales 1851", "Scotland 1851", "Ireland 1851", "Portugal 1864"}
 
 
 def read(name):
@@ -26,16 +29,24 @@ def read(name):
 def odd(parts_of):
     with open(HERE.parents[3] / "open_map" / "estimates.csv", encoding="utf-8") as f:
         old = {r["region_id"]: float(r["people"]) for r in csv.DictReader(f) if r["year"] == "1800"}
-    rows, found = [], [(parts_of[r["count"], r["unit"]], int(r["number"])) for r in read("counts.csv") if r["year"] == "1870"]
+    rows, found = [], [(1870, parts_of[r["count"], r["unit"]], int(r["number"])) for r in read("counts.csv") if r["year"] == "1870"]
+    found += [("1870, not taken", {x: 1 for x in r["region_id"].split("; ")}, int(r["number"])) for r in read("replaced.csv")
+              if r["year"] == "1870" and r["region_id"][:3] in ("SCO", "WAL")]
+    first = defaultdict(dict)
+    for r in read("../censuses/places.csv"):
+        if r["count"] in FIRST:
+            first[r["count"], r["unit"]][r["region_id"]] = float(r["part"])
+    found += [(int(r["year"]), first[r["count"], r["unit"]], int(r["number"])) for r in read("../censuses/counts.csv") if r["count"] in FIRST]
     sweden = defaultdict(int)
     for r in read("../censuses/printed/sweden.csv"):
         if r["year"] == "1870" and r["region_id"]:
             sweden[r["region_id"]] += int(r["people"])
-    for regions, n in found + [({region: 1}, n) for region, n in sweden.items()]:
+    for year, regions, n in found + [(1870, {region: 1}, n) for region, n in sweden.items()]:
         before = sum(old[r] * part for r, part in regions.items())
         if n >= 2.5 * before or n <= 0.75 * before:
-            rows.append(["; ".join(sorted(regions)), round(before), n, f"{n / before:.2f}"])
-    return [["region_id", "map_1800", "count_1870", "times"]] + sorted(rows, key=lambda r: -float(r[3]))
+            names = [r if part > .995 else f"{r} ({100 * part:.0f} %)" for r, part in sorted(regions.items()) if part >= .01]
+            rows.append(["; ".join(names), round(before), year, n, f"{n / before:.2f}"])
+    return [["region_id", "map_1800", "year", "count", "times"]] + sorted(rows, key=lambda r: -float(r[4]))
 
 
 def main(args):
@@ -43,11 +54,14 @@ def main(args):
     parts_of = defaultdict(dict)
     for r in read("places.csv"):
         parts_of[r["count"], r["unit"]][r["region_id"]] = float(r["part"])
-        if float(r["part"]) >= .5:      # smaller ones are pieces that a unit takes from a neighbour
+        if float(r["part"]) >= .5 or r["country"] == "Portugal":      # smaller ones are pieces that a unit takes from a neighbour
             placed[r["count"], r["unit"]].add(r["region_id"])
     ours = defaultdict(list)
     for r in read("counts.csv"):
         ours[int(r["year"])].append((placed[r["count"], r["unit"]], int(r["number"])))
+    for r in read("replaced.csv"):          # not taken, but compared
+        if r["region_id"][:3] in ("SCO", "WAL"):
+            ours[int(r["year"])].append((set(r["region_id"].split("; ")), int(r["number"])))
     out = [["what", "year", "ours", "other", "difference_percent", "source"]]
     by_land = defaultdict(list)
     for r in read("printed_1900.csv"):
@@ -57,7 +71,8 @@ def main(args):
             raise SystemExit(f"{r['printed_as']}: the regions do not fit")
         n, other = sum(n for _, n in parts), int(r["people"])
         by_land[r["country"]].append(100 * (n / other - 1))
-        out.append([f"{NAMES[r['country']]}: {r['printed_as']}", f"1900, printed {r['year']}", n, other, f"{100 * (n / other - 1):.1f}", "Encyclopaedia Britannica 1911"])
+        taken = "" if r["country"] not in ("SCO", "WAL") else ", not taken"
+        out.append([f"{NAMES[r['country']]}: {r['printed_as']}", f"1900, printed {r['year']}{taken}", n, other, f"{100 * (n / other - 1):.1f}", "Encyclopaedia Britannica 1911"])
     for land, d in by_land.items():
         print(f"{NAMES[land]}: {len(d)} regions, middle {statistics.median(d):+.1f} %, from {min(d):+.1f} % to {max(d):+.1f} %")
     # Sweden: HANZE's numbers, which we did not take, beside the counties of the statistics office
@@ -72,6 +87,15 @@ def main(args):
                 d.append((100 * (n / other - 1), r["region_id"][4:]))
                 out.append([f"Sweden: {r['region_id'][4:]}", f"{year}, not taken", n, other, f"{d[-1][0]:.1f}", "Historisk statistik för Sverige 1"])
         print(f"Sweden {year}: {len(d)} regions, middle {statistics.median(d)[0]:+.1f} %, from {min(d)[0]:+.1f} % ({min(d)[1]}) to {max(d)[0]:+.1f} % ({max(d)[1]})")
+    # Portugal: HANZE's units of 1900, divided between the districts like those of 1950 to 2020
+    divided, d = defaultdict(int), []
+    for r in read("portugal.csv"):
+        divided[r["region_id"][4:].replace("Setúbal", "Lisboa")] += int(r["divided_1900"])
+    for r in read("../censuses/printed/portugal_1911.csv")[:-1]:
+        n, other = divided[r["district"]], int(r["1900"])
+        d.append((100 * (n / other - 1), r["district"]))
+        out.append([f"Portugal: {r['district']}", "1900, not taken", n, other, f"{d[-1][0]:.1f}", "Censo da população de Portugal 1911"])
+    print(f"Portugal 1900: {len(d)} districts, middle {statistics.median(d)[0]:+.1f} %, from {min(d)[0]:+.1f} % ({min(d)[1]}) to {max(d)[0]:+.1f} % ({max(d)[1]})")
     paths = [a for a in args if not a.startswith("--")]
     if paths:
         un = {}
@@ -83,6 +107,8 @@ def main(args):
             land = defaultdict(int)
             for regions, n in ours[year]:
                 code = min(regions)[:3]
+                if code in ("SCO", "WAL"):
+                    continue
                 land["FIN" if code == "ALD" else code] += n
             for code, n in sorted(land.items()):
                 if code not in NOT_WHOLE:

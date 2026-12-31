@@ -9,9 +9,11 @@ Nothing here changes the map: that is step 3 of docs/plan-timespan.md.
 import csv
 import io
 import sys
+from collections import defaultdict
 from pathlib import Path
 
 HERE = Path(__file__).parent
+OPEN = HERE.parents[3] / "open_map"
 counts = [["country", "count", "year", "unit", "number", "counted", "kind", "source_id"]]
 places = [["country", "count", "unit", "region_id", "part"]]
 
@@ -21,8 +23,9 @@ def read(name):
 
 
 def add(country, count, year, unit, number, regions, counted, source):
-    counts.append([country, count, year, unit, number, counted, "count", source])
-    places.extend([country, count, unit, r, 1] for r in regions)
+    """regions: a list, or {region: the part of its people that the unit holds}"""
+    counts.append([country, count, year, unit, number, counted, "estimate" if "estimate" in counted else "count", source])
+    places.extend([country, count, unit, r, p] for r, p in (regions if isinstance(regions, dict) else dict.fromkeys(regions, 1)).items())
 
 
 def ireland():
@@ -76,10 +79,114 @@ def sweden():
                 add("Sweden", f"Sweden {year}", year, region, number, [region], "people", "scb1969")
 
 
+REGION = {"Isle of Anglesey": "Anglesey", "Rhondda Cynon Taf": "Rhondda, Cynon, Taff"}     # councils of today with another name on our map
+
+
+def adds_up(name, rows, column, total, parts=None):
+    n = sum(int(r[column]) for r in rows)
+    if n != int(total[column]) or parts and len(rows) != parts:
+        raise SystemExit(f"{name}: {n} people in {len(rows)} parts, printed {total[column]}")
+
+
+def england_and_wales():
+    """England by old county, as on our map: 1851 and 1901 printed, 1951, 2001 and 2020 moved there by british_districts.py.
+
+    Wales by old county in 1851 and 1901, by council of today later. Which part of a council lay in which old county: by the
+    people of the districts of 1951, so it is rough where the mines and steel works grew. Monmouthshire was printed under England.
+    The town of Dudley, an island of Worcestershire inside Staffordshire, was printed with Worcestershire. On our map it lies in
+    Staffordshire, so a part of that region belongs to the unit Worcestershire (Dudley: table XIV of the same book)."""
+    dudley = {"1851": 37962, "1901": 48733}
+    rows = {r["county"]: r for r in read("england_wales_1901.csv")}
+    order = list(rows)
+    english, welsh = order[:order.index("Total of England")], order[order.index("Total of England") + 1:-1]
+    districts = list(csv.DictReader(open(HERE / "districts_1951.csv", encoding="utf-8")))
+    councils = [r for r in csv.DictReader(open(HERE / "councils.csv", encoding="utf-8")) if r["region_id"][:3] in ("ENG", "WAL")]
+    wales = defaultdict(int)
+    for r in districts:
+        if r["council_today"]:
+            wales[r["old_county"], "WAL:" + REGION.get(r["council_today"], r["council_today"])] += int(r["people"])
+    whole = defaultdict(int)
+    for (_, region), n in wales.items():
+        whole[region] += n
+    ours = {"Devonshire": "Devon", "Dorsetshire": "Dorset", "Somersetshire": "Somerset", "Rutlandshire": "Rutland",
+            "Carnarvonshire": "Caernarfonshire", "Glamorganshire": "Glamorgan"}
+    for year in ("1851", "1901"):
+        adds_up(f"England {year}", [rows[c] for c in english], year, rows["Total of England"], 43)
+        adds_up(f"Wales {year}", [rows[c] for c in welsh], year, rows["Total of Wales"], 12)
+        people = defaultdict(int)
+        for c in english + welsh:
+            people["Yorkshire" if c.startswith("York") else ours.get(c, c)] += int(rows[c][year])
+        island = round(dudley[year] / (people["Staffordshire"] + dudley[year]), 4)
+        for c, n in people.items():
+            inside = {region: round(k / whole[region], 3) for (old, region), k in wales.items() if old == c}
+            if c in ("Staffordshire", "Worcestershire"):
+                inside = {"ENG:Staffordshire": 1 - island} if c == "Staffordshire" else {"ENG:Worcestershire": 1, "ENG:Staffordshire": island}
+            add("England and Wales", f"England and Wales {year}", int(year), c, n, inside or ["ENG:" + c], "people", "census1901ew")
+    people = defaultdict(int)
+    for r in districts:
+        people["WAL:" + REGION.get(r["council_today"], r["council_today"]) if r["council_today"] else "ENG:" + r["old_county"]] += int(r["people"])
+    if sum(people.values()) != 43757888:
+        raise SystemExit("England and Wales 1951: the districts do not add up to the printed total")
+    for region, n in sorted(people.items()):
+        add("England and Wales", "England and Wales 1951", 1951, region, n, [region], "people, by districts of 1951", "nomis1951")
+    for year, total in (("2001", 52359978), ("2020", 59430444)):
+        people = defaultdict(int)
+        for r in councils:
+            if r["year"] == year:
+                people[r["region_id"]] += int(r["people"])
+        if sum(people.values()) != total:
+            raise SystemExit(f"England and Wales {year}: the councils do not add up to the total")
+        for region, n in sorted(people.items()):
+            add("England and Wales", f"England and Wales {year}", int(year), region, n, [region], f"people, official estimate of mid-{year}", "nomis2026")
+
+
+def scotland():
+    """The counties of 1851, 1901 and 1951, joined as in the counts of 1755 and 1801 in open_map/, and the councils of 2001 and 2020.
+
+    1951 is the first result of the census, 446 people below the final one."""
+    groups = {"North-east": "Aberdeen Banff Kincardine Moray", "Angus": "Angus", "Argyll and Bute": "Argyll Bute", "Ayr": "Ayr", "Orkney": "Orkney", "Shetland": "Shetland",
+              "Highlands": "Caithness Sutherland Ross+and+Cromarty Inverness Nairn", "Perth and Kinross": "Perth Kinross", "Fife": "Fife", "Lanark": "Lanark", "Renfrew": "Renfrew",
+              "Stirling, Clackmannan and Dunbarton": "Stirling Clackmannan Dunbarton", "East Lothian": "East+Lothian", "Midlothian": "Midlothian",
+              "West Lothian": "West+Lothian", "Borders": "Berwick Roxburgh Selkirk Peebles", "Dumfries and Galloway": "Dumfries Kirkcudbright Wigtown"}
+    old = {"Elgin (or Moray)": "Moray", "Forfar": "Angus", "Dumbarton": "Dunbarton", "Linlithgow": "West Lothian", "Edinburgh": "Midlothian", "Haddington": "East Lothian", "Zetland": "Shetland"}
+    parts = defaultdict(dict)
+    for r in csv.DictReader(open(OPEN / "places.csv", encoding="utf-8")):
+        if r["country"] == "Scotland" and r["count"] == "counties":
+            parts[r["unit"]][r["region_id"]] = float(r["part"])
+    if set(parts) != set(groups):
+        raise SystemExit("Scotland: the groups of counties are not those of open_map/places.csv")
+    for file, name, years, source in (("scotland_1901.csv", "county", ("1851", "1901"), "census1901sc"), ("scotland_1951.csv", "area", ("1951",), "hansard1951")):
+        rows = [r for r in read(file) if r.get("kind") != "city"]
+        for year in years:
+            adds_up(f"Scotland {year}", rows[:-1], year, rows[-1], 33)
+            people = {old.get(r[name], r[name]): int(r[year]) for r in rows[:-1]}
+            for group, counties in groups.items():
+                n = sum(people.pop(c.replace("+", " ")) for c in counties.split())
+                add("Scotland", f"Scotland {year}", int(year), group, n, parts[group], "people", source)
+            if people:
+                raise SystemExit(f"Scotland {year}: no region for {people}")
+    for r in csv.DictReader(open(HERE / "councils.csv", encoding="utf-8")):
+        if r["region_id"][:3] == "SCO":
+            add("Scotland", f"Scotland {r['year']}", int(r["year"]), r["region_id"], int(r["people"]), [r["region_id"]], f"people, official estimate of mid-{r['year']}", "nomis2026")
+
+
+def portugal():
+    """1864, the first census, and 1900 by district. Setúbal was a part of Lisboa until 1926. Later years: HANZE, ../hanze/portugal.py."""
+    rows = read("portugal_1911.csv")
+    for year in ("1864", "1900"):
+        adds_up(f"Portugal {year}", rows[:-1], year, rows[-1], 17)
+        for r in rows[:-1]:
+            regions = ["PRT:" + r["district"]] + (["PRT:Setúbal"] if r["district"] == "Lisboa" else [])
+            add("Portugal", f"Portugal {year}", int(year), r["district"], int(r[year]), regions, "people", "portugal1913")
+
+
 def main(check):
     ireland()
     greece()
     sweden()
+    england_and_wales()
+    scotland()
+    portugal()
     for name, table in (("counts.csv", counts), ("places.csv", places)):
         text = io.StringIO()
         csv.writer(text, lineterminator="\n").writerows(table)

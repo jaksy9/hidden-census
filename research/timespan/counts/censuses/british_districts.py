@@ -5,7 +5,8 @@
 
 Our regions in England are the old counties, those in Wales the councils of today. No census since 1911 counts the old
 counties. The Index of Place Names (IPN) of the Office for National Statistics says for each place in which old county it
-lay, in which district of 1961, and in which council it lies today.
+lay, in which district of 1961, and in which council it lies today. It has no islands of one county inside another, just like
+our map: Dudley stands under Staffordshire.
 
 1951: a district goes to the old county of its places. If they lie in several counties, its wards or parishes are looked up
 one by one. What has no place of its name goes to the county of the town itself (how = "not found"), or BY_HAND says where.
@@ -43,6 +44,7 @@ COUNTY = {"Brecknockshire": "Breconshire", "Rutlandshire": "Rutland", "Southampt
 REGION = {"Isle of Anglesey": "Anglesey", "Rhondda Cynon Taf": "Rhondda, Cynon, Taff", "Aberdeen City": "Aberdeen", "City of Edinburgh": "Edinburgh",
           "Dundee City": "Dundee", "Glasgow City": "Glasgow", "Na h-Eileanan Siar": "Eilean Siar", "Orkney Islands": "Orkney",
           "Perth and Kinross": "Perthshire and Kinross", "North Ayrshire": "North Ayshire"}
+COMMON = {"castle", "park", "town", "victoria"}         # ward names that say nothing about the place
 # wards without a place of their name, or with a misleading one: (district, ward) -> old county
 BY_HAND = {
     ("Birmingham", "Sandwell"): "Staffordshire",            # part of Handsworth, which was in Staffordshire
@@ -111,7 +113,7 @@ def census_1951(folder, places):
             return next(iter(found))
         for part in [ward] + re.split(r" and | & ", ward):
             part = re.sub(r"\s+", " ", re.sub(r"\b(north|south|east|west|central|upper|lower)\b", "", norm(part))).strip()
-            if len(part) >= 4:
+            if len(part) >= 4 and part not in COMMON and not part.startswith("st "):
                 same = {k for n, k in in_town[town] if n == part} or {k for n, k in in_town[town] if re.search(rf"\b{re.escape(part)}\b", n)}
                 if len(same) == 1:
                     return same.pop()

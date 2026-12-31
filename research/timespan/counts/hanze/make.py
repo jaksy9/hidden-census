@@ -9,7 +9,8 @@ HANZE often moves one census in time with one growth rate for many units, or giv
 land. Regions that share every growth factor around a year have only one number between them. We write it down as one unit
 with several regions, and never as a number for each of them. LEAVE_OUT names what rests on no count at all.
 Where a unit reaches into a neighbour region (cuts.csv, made by cuts.py), `part` in places.csv says which part of that
-region's people it holds. replaced.csv keeps HANZE's numbers where a printed census takes their place.
+region's people it holds. The same for Portugal, where the units cut all districts (portugal.csv, made by portugal.py).
+replaced.csv keeps HANZE's numbers where a census of the country itself takes their place.
 Nothing here changes the map: that is step 3 of docs/plan-timespan.md.
 """
 import csv
@@ -48,6 +49,7 @@ LEAVE_OUT = [
     ("GRC:Anatoliki|GRC:Kentriki|GRC:Dytiki Makedonia|GRC:Voreio|GRC:Kriti|GRC:Ipeiros|GRC:Notio", 1870, 1900, "not or only partly Greek yet"),
     ("GRC:Thessalia", 1870, 1870, "not Greek yet"),
     ("SWE:", 1870, 1950, "old counties moved to the borders of today, Uppsala 19 % too high; the counties themselves are in ../censuses/"),
+    ("SCO:|WAL:", 1870, 2020, "until 1960 old counties divided by their land; the counties and councils themselves are in ../censuses/"),
     ("GRC:", 1900, 1900, "too high: 2,778,000 people where the census found 2,434,000 in 1896 and 2,632,000 in 1907, see ../censuses/"),
 ]
 # one number between them, but not found by the growth, because a city or an island in them has numbers of its own, or
@@ -60,7 +62,6 @@ TOGETHER = [
     ("FIN:Finland Proper|FIN:Satakunta", 1870, 1950),   # Finland: the province of Turku and Pori, then Oulu, then Kuopio
     ("FIN:Kainuu|FIN:Northern Ostrobothnia", 1870, 1950),
     ("FIN:North Karelia|FIN:Northern Savonia", 1870, 1950),
-    ("WAL:Bridgend|WAL:Neath Port Talbot|WAL:Merthyr Tydfil|WAL:Rhondda", 1870, 1960),      # old Glamorgan without its cities
     ("DNK:Hovedstaden|DNK:Sjælland", 1870, 1950),
     ("DNK:Midtjylland|DNK:Syddanmark", 1900, 1950),
     ("DNK:Midtjylland|DNK:Syddanmark|DNK:Nordjylland", 1870, 1870),
@@ -82,9 +83,9 @@ ROUGH = [
     ("KOS:", 2020, 2020, "people, estimated from the census of 2011"),
     ("MKD:", 2020, 2020, "people, estimated long after the last census of 2002"),
     ("FIN:", 1870, 1950, "people, 10 provinces, divided as around 1960"),
-    ("SCO:|WAL:", 1870, 1960, "people, estimated from old counties by their land"),
 ]
 PLAIN = "people"
+PORTUGAL = {1950: "people, estimated from 18 districts, divided as in 1960", 2000: PLAIN, 2020: PLAIN}      # 1864 and 1900: ../censuses/
 
 
 def rule(rules, region, year):
@@ -168,8 +169,15 @@ def main(path, check):
                 if b in names and a not in names:
                     part[a] = part.get(a, 0) + p[year]
             places += [[regions[r], count, unit, r, round(x, 3) if x < 1 else 1] for r, x in part.items()]
-    replaced = [["year", "region_id", "number"]] + [[y, r[0], round(numbers[y])] for y in (1870, 1900, 1950) for r, numbers in sorted(people.items())
-                                                       if "../censuses/" in (rule(LEAVE_OUT, r[0], y) or "")]
+    portugal = list(csv.DictReader(open(HERE / "portugal.csv", encoding="utf-8")))
+    for year, counted in PORTUGAL.items():
+        for code, name, numbers in table:
+            mine = [r for r in portugal if r["code"] == code]
+            if mine:
+                counts.append(["Portugal", f"HANZE 2, {year}", year, "PRT: " + name, round(numbers[year]), counted, "estimate" if "estimate" in counted else "count", "hanze2"])
+                places += [["Portugal", f"HANZE 2, {year}", "PRT: " + name, r["region_id"], float(r[f"part_{year}"])] for r in mine]
+    replaced = [["year", "region_id", "number"]] + [[y, "; ".join(r), round(numbers[y])] for y in (1870, 1900, 1950, 2000, 2020)
+                                                       for r, numbers in sorted(people.items()) if "../censuses/" in (rule(LEAVE_OUT, r[0], y) or "")]
     files = {"units.csv": [["code", "name", "region_id", "placed_by"]] + [[c, n, "; ".join(placed[c][0]), placed[c][1]] for c, n, _ in table if c in placed],
              "counts.csv": [["country", "count", "year", "unit", "number", "counted", "kind", "source_id"]] + counts,
              "places.csv": [["country", "count", "unit", "region_id", "part"]] + places,
@@ -188,7 +196,7 @@ def main(path, check):
     alone = defaultdict(set)
     some = defaultdict(set)
     size = defaultdict(int)
-    main_part = [row for row in places if row[4] >= .5]
+    main_part = [row for row in places if row[4] >= .5 and row[0] != "Portugal"]
     for row in main_part:
         size[row[1], row[2]] += 1
     for row in main_part:

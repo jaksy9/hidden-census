@@ -57,7 +57,7 @@ def test_every_unit_has_a_source_and_a_place():
         places[p["count"], p["unit"]].append(p)
     counts = read(HERE / "counts.csv")
     part_2 = {r["source_id"] for f in ("hanze", "censuses") for r in read(HERE / f / "counts.csv")}
-    assert {c["source_id"] for c in counts} | part_2 | {"un_wpp2024", "geoboundaries2026", "hyde321"} == sources
+    assert {c["source_id"] for c in counts} | part_2 | {"un_wpp2024", "geoboundaries2026", "hyde321", "ipn2024", "lau2010"} == sources
     assert {(c["count"], c["unit"]) for c in counts} == set(places)
     assert all(int(c["number"]) > 0 for c in counts)
 
@@ -204,6 +204,7 @@ def test_around_1900_hanze_fits_the_printed_censuses():
         if float(r["part"]) >= .5:
             placed[r["count"], r["unit"]].add(r["region_id"])
     ours = [(placed[r["count"], r["unit"]], int(r["number"])) for r in table("hanze/counts.csv") if r["year"] == "1900"]
+    ours += [(set(r["region_id"].split("; ")), int(r["number"])) for r in table("hanze/replaced.csv") if r["year"] == "1900" and r["region_id"][:3] in ("SCO", "WAL")]
     rows = table("hanze/printed_1900.csv")
     assert len(rows) == 188
     # Sweden is the miss: up to 19 % off, so its own counties take the place of HANZE (censuses/)
@@ -215,7 +216,69 @@ def test_around_1900_hanze_fits_the_printed_censuses():
     for r in rows:
         want = set(r["region_id"].split("; "))
         off[r["region_id"]] = sum(number for regions, number in ours if regions <= want) / int(r["people"]) - 1
-    # two more misses: old counties divided by land. So all of Scotland and Wales is marked as estimated until 1960
+    # two more misses: old counties divided by land. So Scotland and Wales come from their own censuses (censuses/)
     assert {k for k, d in off.items() if abs(d) >= .06} == {"SCO:Scottish Borders", "WAL:Powys"}
-    britain = [r for r in table("hanze/counts.csv") if r["unit"][:4] in ("SCO:", "WAL:") and int(r["year"]) < 2000]
-    assert len(britain) == 150 and {r["kind"] for r in britain} == {"estimate"}
+    assert not [r for r in table("hanze/counts.csv") if r["unit"][:4] in ("SCO:", "WAL:")]
+
+
+# part 3: Great Britain and Portugal
+def numbers(count):
+    return {r["unit"]: int(r["number"]) for r in table("censuses/counts.csv") if r["count"] == count}
+
+
+def test_part_3_has_every_region_in_every_year():
+    britain = {r["region_id"] for r in csv.DictReader(open(ROOT / "open_map" / "regions.csv", encoding="utf-8")) if r["region_id"][:3] in ("ENG", "WAL", "SCO")}
+    assert len(britain) == 93
+    held = defaultdict(float)
+    for r in table("censuses/places.csv"):
+        held[r["count"], r["region_id"]] += float(r["part"])
+    for years, land in ((("1851", "1901", "1951", "2001", "2020"), "England and Wales"), (("1851", "1901", "1951", "2001", "2020"), "Scotland")):
+        for year in years:
+            for region in britain:
+                if (region[:3] == "SCO") == (land == "Scotland"):
+                    assert abs(held[f"{land} {year}", region] - 1) < .002, (year, region)
+    for r in table("hanze/places.csv"):
+        if r["country"] == "Portugal":
+            held[r["count"], r["region_id"]] += float(r["part"])
+    portugal = {k[1] for k in held if k[1].startswith("PRT:")}
+    assert len(portugal) == 18
+    for count in ("Portugal 1864", "Portugal 1900", "HANZE 2, 1950", "HANZE 2, 2000", "HANZE 2, 2020"):
+        assert all(abs(held[count, region] - 1) < .001 for region in portugal), count
+
+
+def test_part_3_adds_up_to_the_printed_totals():
+    for count, total in {"England and Wales 1851": 17927609, "England and Wales 1901": 32527843, "England and Wales 1951": 43757888, "Scotland 1851": 2888742,
+                         "Scotland 1901": 4472103, "Scotland 1951": 5095969, "Portugal 1864": 3829618, "Portugal 1900": 5016267}.items():
+        assert sum(numbers(count).values()) == total, count
+
+
+def test_districts_of_1951_lie_in_the_right_old_county():
+    rows = table("censuses/districts_1951.csv")
+    where = defaultdict(set)
+    for r in rows:
+        where[r["district"]].add(r["old_county"])
+    for district, county in {"Lambeth": "Surrey", "Greenwich": "Kent", "Stepney": "Middlesex", "Gateshead": "Durham", "Barrow-in-Furness": "Lancashire", "Dudley": "Staffordshire",
+                             "Bootle": "Lancashire", "Birkenhead": "Cheshire", "Penge": "Surrey"}.items():
+        assert where[district] == {county}, (district, where[district])
+    # Dudley was an island of Worcestershire: printed there in 1851 and 1901, but on our map a part of Staffordshire
+    part = {(r["count"], r["unit"]): float(r["part"]) for r in table("censuses/places.csv") if r["region_id"] == "ENG:Staffordshire"}
+    for year, dudley in (("1851", 37962), ("1901", 48733)):
+        count = f"England and Wales {year}"
+        whole = numbers(count)["Staffordshire"] / part[count, "Staffordshire"]
+        assert abs(whole * part[count, "Worcestershire"] - dudley) < 100
+    assert where["Birmingham, City of"] == {"Warwickshire", "Worcestershire", "Staffordshire"}
+    # what the names do not settle is small in every county
+    doubt, people = defaultdict(int), defaultdict(int)
+    for r in rows:
+        doubt[r["old_county"]] += int(r["doubt"])
+        people[r["old_county"]] += int(r["people"])
+    assert max(doubt[c] / people[c] for c in people) < .08 and sum(doubt.values()) < .01 * sum(people.values())
+
+
+def test_portugal_is_divided_well_enough():
+    """HANZE's units of 1900, divided like those of 1950 to 2020, against the printed census."""
+    printed = {r["district"]: int(r["1900"]) for r in table("censuses/printed/portugal_1911.csv")[:-1]}
+    divided = defaultdict(int)
+    for r in table("hanze/portugal.csv"):
+        divided[r["region_id"][4:].replace("Setúbal", "Lisboa")] += int(r["divided_1900"])
+    assert set(divided) == set(printed) and max(abs(divided[d] / n - 1) for d, n in printed.items()) < .075

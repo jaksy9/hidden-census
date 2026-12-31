@@ -11,7 +11,8 @@ Bedfordshire,Ampthill,Urban District,Bedfordshire,,2873,not divided,96
 Bedfordshire,Ampthill,Rural District,Bedfordshire,,18804,by name,0
 Bedfordshire,Ampthill,Rural District,Bedfordshire,,3693,not found,124
 Bedfordshire,Ampthill,Rural District,Buckinghamshire,,460,by name,0
-Bedfordshire,Bedford,Municipal Borough,Bedfordshire,,53075,by name,0
+Bedfordshire,Bedford,Municipal Borough,Bedfordshire,,46494,by name,0
+Bedfordshire,Bedford,Municipal Borough,Bedfordshire,,6581,not found,50
 Bedfordshire,Bedford,Rural District,Bedfordshire,,30713,by name,0
 Bedfordshire,Biggleswade,Urban District,Bedfordshire,,7431,not divided,134
 Bedfordshire,Biggleswade,Rural District,Bedfordshire,,25698,by name,0
@@ -132,8 +133,8 @@ Cardiganshire,Teifiside,Rural District,Cardiganshire,Ceredigion,10432,all places
 Cardiganshire,Tregaron,Rural District,Cardiganshire,Ceredigion,5450,all places,0
 Carmarthenshire,Ammanford,Urban District,Carmarthenshire,Carmarthenshire,6576,all places,0
 Carmarthenshire,Burry Port,Urban District,Carmarthenshire,Carmarthenshire,5938,all places,0
-Carmarthenshire,Carmarthen,Rural District,Carmarthenshire,Carmarthenshire,14383,by name,0
-Carmarthenshire,Carmarthen,Rural District,Carmarthenshire,Carmarthenshire,14126,not found,350
+Carmarthenshire,Carmarthen,Rural District,Carmarthenshire,Carmarthenshire,12572,by name,0
+Carmarthenshire,Carmarthen,Rural District,Carmarthenshire,Carmarthenshire,15937,not found,394
 Carmarthenshire,Carmarthen (County of a town),Municipal Borough,Carmarthenshire,Carmarthenshire,12114,not found,300
 Carmarthenshire,Cwmamman,Urban District,Carmarthenshire,Carmarthenshire,4592,all places,0
 Carmarthenshire,Kidwelly,Municipal Borough,Carmarthenshire,Carmarthenshire,3007,all places,0
@@ -450,8 +451,8 @@ East Suffolk,Samford,Rural District,Suffolk,,15324,all places,0
 East Suffolk,Saxmundham,Urban District,Suffolk,,1438,all places,0
 East Suffolk,Southwold,Municipal Borough,Suffolk,,2473,all places,0
 East Suffolk,Stowmarket,Urban District,Suffolk,,7325,all places,0
-East Suffolk,Wainford,Rural District,Suffolk,,6189,by name,0
-East Suffolk,Wainford,Rural District,Suffolk,,880,not found,24
+East Suffolk,Wainford,Rural District,Suffolk,,6015,by name,0
+East Suffolk,Wainford,Rural District,Suffolk,,1054,not found,29
 East Suffolk,Woodbridge,Urban District,Suffolk,,5310,all places,0
 East Sussex,Battle,Rural District,Sussex,,29548,by name,0
 East Sussex,Battle,Rural District,Sussex,,787,not found,18
@@ -528,8 +529,8 @@ Essex,Thurrock,Urban District,Essex,,82108,all places,0
 Essex,Waltham Holy Cross,Urban District,Essex,,8201,all places,0
 Essex,Walthamstow,Municipal Borough,Essex,,121135,all places,0
 Essex,Wanstead and Woodford,Municipal Borough,Essex,,61623,all places,0
-Essex,West Ham,County Borough,Essex,,97660,by name,0
-Essex,West Ham,County Borough,Essex,,73333,not found,3761
+Essex,West Ham,County Borough,Essex,,84789,by name,0
+Essex,West Ham,County Borough,Essex,,86204,not found,4421
 Essex,West Mersea,Urban District,Essex,,3004,all places,0
 Essex,Witham,Urban District,Essex,,8600,all places,0
 Essex,Wivenhoe,Urban District,Essex,,2379,all places,0
@@ -544,8 +545,8 @@ Flintshire,Mold,Urban District,Flintshire,Flintshire,6434,all places,0
 Flintshire,Overton,Rural District,Flintshire,Wrexham,6762,all places,0
 Flintshire,Prestatyn,Urban District,Flintshire,Denbighshire,8823,all places,0
 Flintshire,Rhyl,Urban District,Flintshire,Denbighshire,18868,all places,0
-Flintshire,St. Asaph (Flint),Rural District,Flintshire,Denbighshire,9544,by name,0
-Flintshire,St. Asaph (Flint),Rural District,Flintshire,Denbighshire,316,not found,10
+Flintshire,St. Asaph (Flint),Rural District,Flintshire,Denbighshire,7408,by name,0
+Flintshire,St. Asaph (Flint),Rural District,Flintshire,Denbighshire,2452,not found,77
 Glamorgan,Aberdare,Urban District,Glamorgan,Rhondda Cynon Taf,34763,by name,0
 Glamorgan,Aberdare,Urban District,Glamorgan,Rhondda Cynon Taf,6169,not found,280
 Glamorgan,Barry,Municipal Borough,Glamorgan,Vale of Glamorgan,40990,all places,0
@@ -553,8 +554,8 @@ Glamorgan,Bridgend,Urban District,Glamorgan,Bridgend,13643,all places,0
 Glamorgan,Caerphilly,Urban District,Glamorgan,Caerphilly,31871,by name,0
 Glamorgan,Caerphilly,Urban District,Glamorgan,Rhondda Cynon Taf,3318,by name,0
 Glamorgan,Cardiff,Rural District,Glamorgan,Caerphilly,793,by name,0
-Glamorgan,Cardiff,Rural District,Glamorgan,Cardiff,25540,by name,0
-Glamorgan,Cardiff,Rural District,Glamorgan,Cardiff,635,not found,324
+Glamorgan,Cardiff,Rural District,Glamorgan,Cardiff,25138,by name,0
+Glamorgan,Cardiff,Rural District,Glamorgan,Cardiff,1037,not found,529
 Glamorgan,Cardiff,Rural District,Glamorgan,Vale of Glamorgan,9448,by name,0
 Glamorgan,"Cardiff, City of",County Borough,Glamorgan,Cardiff,222259,by name,0
 Glamorgan,"Cardiff, City of",County Borough,Glamorgan,Cardiff,21373,not found,10894
@@ -578,8 +579,8 @@ Glamorgan,Neath,Rural District,Glamorgan,Neath Port Talbot,18796,not found,1274
 Glamorgan,Neath,Rural District,Glamorgan,Rhondda Cynon Taf,1878,by name,0
 Glamorgan,Ogmore and Garw,Urban District,Glamorgan,Bridgend,22631,all places,0
 Glamorgan,Penarth,Urban District,Glamorgan,Vale of Glamorgan,18544,all places,0
-Glamorgan,Penybont,Rural District,Glamorgan,Bridgend,23247,by name,0
-Glamorgan,Penybont,Rural District,Glamorgan,Bridgend,9333,not found,1919
+Glamorgan,Penybont,Rural District,Glamorgan,Bridgend,19440,by name,0
+Glamorgan,Penybont,Rural District,Glamorgan,Bridgend,13140,not found,2702
 Glamorgan,Penybont,Rural District,Glamorgan,Vale of Glamorgan,2507,by name,0
 Glamorgan,Pontardawe,Rural District,Glamorgan,Neath Port Talbot,23367,by name,0
 Glamorgan,Pontardawe,Rural District,Glamorgan,Neath Port Talbot,9214,not found,4197
@@ -588,8 +589,8 @@ Glamorgan,Port Talbot,Municipal Borough,Glamorgan,Neath Port Talbot,44115,all pl
 Glamorgan,Porthcawl,Urban District,Glamorgan,Bridgend,9521,all places,0
 Glamorgan,Rhondda,Urban District,Glamorgan,Rhondda Cynon Taf,111389,all places,0
 Glamorgan,Swansea,County Borough,Glamorgan,Swansea,160988,all places,0
-Gloucester,"Bristol, City and County of",County Borough,Gloucestershire,,159337,by name,0
-Gloucester,"Bristol, City and County of",County Borough,Gloucestershire,,149604,not found,51530
+Gloucester,"Bristol, City and County of",County Borough,Gloucestershire,,142067,by name,0
+Gloucester,"Bristol, City and County of",County Borough,Gloucestershire,,166874,not found,57479
 Gloucester,"Bristol, City and County of",County Borough,Somerset,,24271,by hand,0
 Gloucester,"Bristol, City and County of",County Borough,Somerset,,109782,by name,0
 Gloucester,Charlton Kings,Urban District,Gloucestershire,,5837,all places,0
@@ -830,8 +831,8 @@ Lancashire,Kearsley,Urban District,Lancashire,,10677,all places,0
 Lancashire,Kirkham,Urban District,Lancashire,,6930,all places,0
 Lancashire,Lancaster,Rural District,Lancashire,,8976,by name,0
 Lancashire,Lancaster,Rural District,Lancashire,,3079,not found,50
-Lancashire,"Lancaster, City of",Municipal Borough,Lancashire,,37238,by name,0
-Lancashire,"Lancaster, City of",Municipal Borough,Lancashire,,14423,not found,233
+Lancashire,"Lancaster, City of",Municipal Borough,Lancashire,,29292,by name,0
+Lancashire,"Lancaster, City of",Municipal Borough,Lancashire,,22369,not found,361
 Lancashire,Lees,Urban District,Lancashire,,4160,all places,0
 Lancashire,Leigh,Municipal Borough,Lancashire,,48728,all places,0
 Lancashire,Leyland,Urban District,Lancashire,,14719,all places,0
@@ -907,8 +908,8 @@ Lancashire,Wigan,Rural District,Lancashire,,8216,all places,0
 Lancashire,Withnell,Urban District,Lancashire,,2923,all places,0
 Lancashire,Worsley,Urban District,Lancashire,,27365,all places,0
 Leicester,Ashby Woulds,Urban District,Leicestershire,,3418,not divided,570
-Leicester,Ashby de la Zouch,Urban District,Leicestershire,,5363,by name,0
-Leicester,Ashby de la Zouch,Urban District,Leicestershire,,1042,not found,57
+Leicester,Ashby de la Zouch,Urban District,Leicestershire,,3836,by name,0
+Leicester,Ashby de la Zouch,Urban District,Leicestershire,,2569,not found,141
 Leicester,Ashby de la Zouch,Rural District,Leicestershire,,11737,by name,0
 Leicester,Ashby de la Zouch,Rural District,Leicestershire,,2044,not found,112
 Leicester,Barrow upon Soar,Rural District,Leicestershire,,47395,all places,0
@@ -916,8 +917,8 @@ Leicester,Billesdon,Rural District,Leicestershire,,7822,all places,0
 Leicester,Blaby,Rural District,Leicestershire,,39214,all places,0
 Leicester,Castle Donington,Rural District,Leicestershire,,9273,by name,0
 Leicester,Coalville,Urban District,Leicestershire,,25744,all places,0
-Leicester,Hinckley,Urban District,Leicestershire,,33420,by name,0
-Leicester,Hinckley,Urban District,Leicestershire,,5674,not found,177
+Leicester,Hinckley,Urban District,Leicestershire,,28614,by name,0
+Leicester,Hinckley,Urban District,Leicestershire,,10480,not found,328
 Leicester,"Leicester, City of",County Borough,Leicestershire,,285181,all places,0
 Leicester,Loughborough,Municipal Borough,Leicestershire,,34731,all places,0
 Leicester,Lutterworth,Rural District,Leicestershire,,11252,by name,0
@@ -1355,7 +1356,8 @@ Somerset,Yeovil,Rural District,Somerset,,1135,not found,20
 Southampton,Aldershot,Municipal Borough,Hampshire,,37646,all places,0
 Southampton,Alton,Urban District,Hampshire,,8638,all places,0
 Southampton,Alton,Rural District,Hampshire,,23767,all places,0
-Southampton,Andover,Municipal Borough,Hampshire,,14666,by name,0
+Southampton,Andover,Municipal Borough,Hampshire,,11442,by name,0
+Southampton,Andover,Municipal Borough,Hampshire,,3224,not found,90
 Southampton,Andover,Rural District,Hampshire,,14615,by name,0
 Southampton,Andover,Rural District,Hampshire,,2242,not found,62
 Southampton,Basingstoke,Municipal Borough,Hampshire,,16978,not divided,188
@@ -1422,8 +1424,8 @@ Stafford,Rugeley,Urban District,Staffordshire,,8525,all places,0
 Stafford,Sedgley,Urban District,Staffordshire,,23114,all places,0
 Stafford,Seisdon,Rural District,Staffordshire,,12988,by name,0
 Stafford,Seisdon,Rural District,Staffordshire,,9334,not found,311
-Stafford,Smethwick,County Borough,Staffordshire,,29536,by name,0
-Stafford,Smethwick,County Borough,Staffordshire,,30391,not found,10130
+Stafford,Smethwick,County Borough,Staffordshire,,22013,by name,0
+Stafford,Smethwick,County Borough,Staffordshire,,37914,not found,12638
 Stafford,Smethwick,County Borough,Worcestershire,,16480,by name,0
 Stafford,Stafford,Municipal Borough,Staffordshire,,6491,by name,0
 Stafford,Stafford,Municipal Borough,Staffordshire,,33772,not found,261
@@ -1462,7 +1464,8 @@ Surrey,Dorking and Horley,Rural District,Surrey,,1220,not found,119
 Surrey,Egham,Urban District,Surrey,,24690,all places,0
 Surrey,Epsom and Ewell,Municipal Borough,Surrey,,68055,all places,0
 Surrey,Esher,Urban District,Surrey,,51432,all places,0
-Surrey,Farnham,Urban District,Surrey,,23928,by name,0
+Surrey,Farnham,Urban District,Surrey,,18961,by name,0
+Surrey,Farnham,Urban District,Surrey,,4967,not found,292
 Surrey,Frimley and Camberley,Urban District,Surrey,,20386,all places,0
 Surrey,Godalming,Municipal Borough,Surrey,,14244,all places,0
 Surrey,Godstone,Rural District,Surrey,,29205,by name,0
@@ -1612,8 +1615,8 @@ Worcester,Evesham,Rural District,Warwickshire,,64,by name,0
 Worcester,Evesham,Rural District,Worcestershire,,9631,by name,0
 Worcester,Evesham,Rural District,Worcestershire,,3833,not found,1099
 Worcester,Halesowen,Municipal Borough,Worcestershire,,39903,all places,0
-Worcester,Kidderminster,Municipal Borough,Worcestershire,,12344,by name,0
-Worcester,Kidderminster,Municipal Borough,Worcestershire,,25062,not found,3550
+Worcester,Kidderminster,Municipal Borough,Worcestershire,,6257,by name,0
+Worcester,Kidderminster,Municipal Borough,Worcestershire,,31149,not found,4413
 Worcester,Kidderminster,Rural District,Staffordshire,,750,by name,0
 Worcester,Kidderminster,Rural District,Worcestershire,,10583,by name,0
 Worcester,Malvern,Urban District,Worcestershire,,17556,by name,0
@@ -1681,9 +1684,8 @@ Worcester,"Worcester, City and County of",County Borough,Worcestershire,,59703,a
 "Yorkshire, North Riding",Startforth,Rural District,Yorkshire,,5095,all places,0
 "Yorkshire, North Riding",Stokesley,Rural District,Yorkshire,,17931,all places,0
 "Yorkshire, North Riding",Thirsk,Rural District,Yorkshire,,13525,all places,0
-"Yorkshire, North Riding",Thornaby on Tees,Municipal Borough,Durham,,2729,by name,0
 "Yorkshire, North Riding",Thornaby on Tees,Municipal Borough,Yorkshire,,3724,by name,0
-"Yorkshire, North Riding",Thornaby on Tees,Municipal Borough,Yorkshire,,16963,not found,2120
+"Yorkshire, North Riding",Thornaby on Tees,Municipal Borough,Yorkshire,,19692,not found,2462
 "Yorkshire, North Riding",Wath,Rural District,Yorkshire,,3022,all places,0
 "Yorkshire, North Riding",Whitby,Urban District,Yorkshire,,11674,all places,0
 "Yorkshire, North Riding",Whitby,Rural District,Yorkshire,,11886,all places,0

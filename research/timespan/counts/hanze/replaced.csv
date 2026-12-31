@@ -1,4 +1,23 @@
 year,region_id,number
+1870,SCO:Aberdeen; SCO:Aberdeenshire,303595
+1870,SCO:Angus; SCO:Dundee,239310
+1870,SCO:Argyll and Bute; SCO:East Ayrshire; SCO:East Dunbartonshire; SCO:Highland; SCO:Moray; SCO:North Ayshire; SCO:West Dunbartonshire,587575
+1870,SCO:Clackmannanshire; SCO:Fife,192869
+1870,SCO:Dumfries and Galloway,147970
+1870,SCO:East Lothian; SCO:Midlothian,91599
+1870,SCO:East Renfrewshire; SCO:Inverclyde; SCO:Renfrewshire,155715
+1870,SCO:Edinburgh,273159
+1870,SCO:Eilean Siar,41489
+1870,SCO:Falkirk,61950
+1870,SCO:Glasgow,630504
+1870,SCO:North Lanarkshire,120774
+1870,SCO:Orkney,30928
+1870,SCO:Perthshire and Kinross; SCO:Stirling,137078
+1870,SCO:Scottish Borders,98995
+1870,SCO:Shetland Islands,31996
+1870,SCO:South Ayrshire,67268
+1870,SCO:South Lanarkshire,99896
+1870,SCO:West Lothian,40331
 1870,SWE:Blekinge,126037
 1870,SWE:Dalarna,175523
 1870,SWE:Gotland,54028
@@ -20,11 +39,42 @@ year,region_id,number
 1870,SWE:Västra Götaland,747614
 1870,SWE:Örebro,168087
 1870,SWE:Östergötland,256555
+1870,WAL:Anglesey,49840
+1870,WAL:Blaenau Gwent; WAL:Caerphilly; WAL:Torfaen,145658
+1870,WAL:Bridgend; WAL:Neath Port Talbot,87111
+1870,WAL:Cardiff; WAL:Vale of Glamorgan,107686
+1870,WAL:Carmarthenshire; WAL:Ceredigion; WAL:Pembrokeshire,272833
+1870,WAL:Conwy; WAL:Denbighshire,103966
+1870,WAL:Flintshire; WAL:Wrexham,108429
+1870,WAL:Gwynedd,110156
+1870,"WAL:Merthyr Tydfil; WAL:Rhondda, Cynon, Taff",105932
+1870,WAL:Monmouthshire; WAL:Newport,80550
+1870,WAL:Powys,115543
+1870,WAL:Swansea,73421
 1900,GRC:Dytiki Ellada,407348
 1900,GRC:Ionioi Nisoi,270296
 1900,GRC:Peloponnisos,734770
 1900,GRC:Stereá Elláda,746921
 1900,GRC:Thessalia,419929
+1900,SCO:Aberdeen; SCO:Aberdeenshire,366752
+1900,SCO:Angus; SCO:Dundee,284247
+1900,SCO:Argyll and Bute; SCO:East Ayrshire; SCO:East Dunbartonshire; SCO:Highland; SCO:Moray; SCO:North Ayshire; SCO:West Dunbartonshire,662772
+1900,SCO:Clackmannanshire; SCO:Fife,251198
+1900,SCO:Dumfries and Galloway,141552
+1900,SCO:East Lothian; SCO:Midlothian,103082
+1900,SCO:East Renfrewshire; SCO:Inverclyde; SCO:Renfrewshire,246674
+1900,SCO:Edinburgh,422915
+1900,SCO:Eilean Siar,39530
+1900,SCO:Falkirk,94966
+1900,SCO:Glasgow,998611
+1900,SCO:North Lanarkshire,208446
+1900,SCO:Orkney,28727
+1900,SCO:Perthshire and Kinross; SCO:Stirling,160146
+1900,SCO:Scottish Borders,104377
+1900,SCO:Shetland Islands,27821
+1900,SCO:South Ayrshire,80426
+1900,SCO:South Lanarkshire,175598
+1900,SCO:West Lothian,60187
 1900,SWE:Blekinge,146302
 1900,SWE:Dalarna,217708
 1900,SWE:Gotland,52781
@@ -46,6 +96,37 @@ year,region_id,number
 1900,SWE:Västra Götaland,849471
 1900,SWE:Örebro,195333
 1900,SWE:Östergötland,282069
+1900,WAL:Anglesey,49633
+1900,WAL:Blaenau Gwent; WAL:Caerphilly; WAL:Torfaen,223502
+1900,WAL:Bridgend; WAL:Neath Port Talbot,185232
+1900,WAL:Cardiff; WAL:Vale of Glamorgan,270028
+1900,WAL:Carmarthenshire; WAL:Ceredigion; WAL:Pembrokeshire,277578
+1900,WAL:Conwy; WAL:Denbighshire,123660
+1900,WAL:Flintshire; WAL:Wrexham,122870
+1900,WAL:Gwynedd,120147
+1900,"WAL:Merthyr Tydfil; WAL:Rhondda, Cynon, Taff",221140
+1900,WAL:Monmouthshire; WAL:Newport,121293
+1900,WAL:Powys,108013
+1900,WAL:Swansea,131737
+1950,SCO:Aberdeen; SCO:Aberdeenshire,377636
+1950,SCO:Angus; SCO:Dundee,277140
+1950,SCO:Argyll and Bute; SCO:East Ayrshire; SCO:East Dunbartonshire; SCO:Highland; SCO:Moray; SCO:North Ayshire; SCO:West Dunbartonshire,724816
+1950,SCO:Clackmannanshire; SCO:Fife,348160
+1950,SCO:Dumfries and Galloway,149388
+1950,SCO:East Lothian; SCO:Midlothian,137314
+1950,SCO:East Renfrewshire; SCO:Inverclyde; SCO:Renfrewshire,341618
+1950,SCO:Edinburgh,480515
+1950,SCO:Eilean Siar,34203
+1950,SCO:Falkirk,127381
+1950,SCO:Glasgow,1117644
+1950,SCO:North Lanarkshire,276370
+1950,SCO:Orkney,20928
+1950,SCO:Perthshire and Kinross; SCO:Stirling,189151
+1950,SCO:Scottish Borders,106127
+1950,SCO:Shetland Islands,19006
+1950,SCO:South Ayrshire,102215
+1950,SCO:South Lanarkshire,232397
+1950,SCO:West Lothian,82190
 1950,SWE:Blekinge,146090
 1950,SWE:Dalarna,267081
 1950,SWE:Gotland,58995
@@ -67,3 +148,77 @@ year,region_id,number
 1950,SWE:Västra Götaland,1154053
 1950,SWE:Örebro,247710
 1950,SWE:Östergötland,351138
+1950,WAL:Anglesey,50530
+1950,WAL:Blaenau Gwent; WAL:Caerphilly; WAL:Torfaen,316005
+1950,WAL:Bridgend; WAL:Neath Port Talbot,259705
+1950,WAL:Cardiff; WAL:Vale of Glamorgan,371819
+1950,WAL:Carmarthenshire; WAL:Ceredigion; WAL:Pembrokeshire,315220
+1950,WAL:Conwy; WAL:Denbighshire,157012
+1950,WAL:Flintshire; WAL:Wrexham,201394
+1950,WAL:Gwynedd,116859
+1950,"WAL:Merthyr Tydfil; WAL:Rhondda, Cynon, Taff",308829
+1950,WAL:Monmouthshire; WAL:Newport,178192
+1950,WAL:Powys,107914
+1950,WAL:Swansea,205894
+2000,SCO:Aberdeen; SCO:Aberdeenshire,439594
+2000,SCO:Angus; SCO:Dundee,254652
+2000,SCO:Argyll and Bute; SCO:East Ayrshire; SCO:East Dunbartonshire; SCO:Highland; SCO:Moray; SCO:North Ayshire; SCO:West Dunbartonshire,845411
+2000,SCO:Clackmannanshire; SCO:Fife,397182
+2000,SCO:Dumfries and Galloway,147663
+2000,SCO:East Lothian; SCO:Midlothian,171072
+2000,SCO:East Renfrewshire; SCO:Inverclyde; SCO:Renfrewshire,346899
+2000,SCO:Edinburgh,448725
+2000,SCO:Eilean Siar,26617
+2000,SCO:Falkirk,144958
+2000,SCO:Glasgow,577860
+2000,SCO:North Lanarkshire,321283
+2000,SCO:Orkney,19252
+2000,SCO:Perthshire and Kinross; SCO:Stirling,221148
+2000,SCO:Scottish Borders,106594
+2000,SCO:Shetland Islands,22073
+2000,SCO:South Ayrshire,112226
+2000,SCO:South Lanarkshire,302312
+2000,SCO:West Lothian,158043
+2000,WAL:Anglesey,67852
+2000,WAL:Blaenau Gwent; WAL:Caerphilly; WAL:Torfaen,330627
+2000,WAL:Bridgend; WAL:Neath Port Talbot,263086
+2000,WAL:Cardiff; WAL:Vale of Glamorgan,430042
+2000,WAL:Carmarthenshire; WAL:Ceredigion; WAL:Pembrokeshire,361240
+2000,WAL:Conwy; WAL:Denbighshire,201960
+2000,WAL:Flintshire; WAL:Wrexham,276376
+2000,WAL:Gwynedd,116772
+2000,"WAL:Merthyr Tydfil; WAL:Rhondda, Cynon, Taff",288352
+2000,WAL:Monmouthshire; WAL:Newport,222008
+2000,WAL:Powys,126266
+2000,WAL:Swansea,223969
+2020,SCO:Aberdeen; SCO:Aberdeenshire,490189
+2020,SCO:Angus; SCO:Dundee,264524
+2020,SCO:Argyll and Bute; SCO:East Ayrshire; SCO:East Dunbartonshire; SCO:Highland; SCO:Moray; SCO:North Ayshire; SCO:West Dunbartonshire,869239
+2020,SCO:Clackmannanshire; SCO:Fife,425415
+2020,SCO:Dumfries and Galloway,148091
+2020,SCO:East Lothian; SCO:Midlothian,202088
+2020,SCO:East Renfrewshire; SCO:Inverclyde; SCO:Renfrewshire,352841
+2020,SCO:Edinburgh,529427
+2020,SCO:Eilean Siar,26420
+2020,SCO:Falkirk,160857
+2020,SCO:Glasgow,637770
+2020,SCO:North Lanarkshire,340113
+2020,SCO:Orkney,22412
+2020,SCO:Perthshire and Kinross; SCO:Stirling,246345
+2020,SCO:Scottish Borders,115298
+2020,SCO:Shetland Islands,22872
+2020,SCO:South Ayrshire,112064
+2020,SCO:South Lanarkshire,321145
+2020,SCO:West Lothian,184400
+2020,WAL:Anglesey,70432
+2020,WAL:Blaenau Gwent; WAL:Caerphilly; WAL:Torfaen,346833
+2020,WAL:Bridgend; WAL:Neath Port Talbot,292516
+2020,WAL:Cardiff; WAL:Vale of Glamorgan,505387
+2020,WAL:Carmarthenshire; WAL:Ceredigion; WAL:Pembrokeshire,389939
+2020,WAL:Conwy; WAL:Denbighshire,215095
+2020,WAL:Flintshire; WAL:Wrexham,293033
+2020,WAL:Gwynedd,125305
+2020,"WAL:Merthyr Tydfil; WAL:Rhondda, Cynon, Taff",302723
+2020,WAL:Monmouthshire; WAL:Newport,253351
+2020,WAL:Powys,133057
+2020,WAL:Swansea,246898
