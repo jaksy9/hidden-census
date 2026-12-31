@@ -85,7 +85,7 @@ def divided(land, people):
 
 def by_region(land, people, count, year, source, regions="", more=None, covered=None):
     """One number for each region of today of which the land held at least 5 %. An estimate where the two ways differ by more than a tenth,
-    or where less than half of the people come from districts that lie mostly in the region. In the Kingdom of Romania we know the villages."""
+    or where less than half of the people come from districts that lie mostly in the region."""
     ours, plain, safe = divided(land, people)
     for region, n in (more or {}).items():
         for sums in (ours, plain, safe):
@@ -93,7 +93,7 @@ def by_region(land, people, count, year, source, regions="", more=None, covered=
     inside = covered or COVERED[land]
     for region, n in sorted(ours.items()):
         if region.startswith(tuple(regions.split()) or "") and holds(count, inside, region, n):
-            guess = abs(plain[region] - n) > .1 * n or safe[region] < .5 * n and land != "Kingdom of Romania"
+            guess = abs(plain[region] - n) > .1 * n or safe[region] < .5 * n
             add(count, year, n, {region: part(inside[region])}, BORDER if guess else "people", source)
     return ours
 
@@ -135,9 +135,8 @@ def romania():
         adds_up("Romania 1930, " + c, [n for (a, p), n in county.items() if a == c and p != "all"], county[c, "all"])
     b = {r["unit"]: int(r["people"]) for r in read("bukovina_1930.csv")}
     adds_up("Bukovina 1930", [b[c] for c in ("Cernăuți", "Storojineț", "Rădăuți", "Câmpulung", "Suceava")], b["Total"])
-    villages = [r for r in table(HERE / "romania_villages.csv") if r["county"] == "Rădăuți"]
-    north = sum(int(r["people"]) for r in villages if r["region_id"][:3] == "UKR") / sum(int(r["people"]) for r in villages)
-    south = (b["Câmpulung"] + b["Suceava"] + (b["Rădăuți"] - b["Plasa Putilei"]) * (1 - north)) / b["Total"]
+    villages = [r for r in table(HERE / "romania_villages.csv") if r["county"] in ("Câmpulung", "Suceava", "Rădăuți")]
+    south = sum(float(r["people"]) for r in villages if r["region_id"][:3] == "ROU") / b["Total"]
     n = gotha("Austria, some of its lands")["Bukovina"]
     add("Austria 1900", 1900, n * south, {"ROU:Suceava": part(COVERED["Bukovina"]["ROU:Suceava"])}, BORDER, "gotha1904")
     khotyn = next(float(r["part"]) for r in table(HERE.parent / "places.csv") if (r["count"], r["region_id"]) == ("districts 1897", "UKR:Chernivtsi"))
@@ -215,16 +214,22 @@ def poland():
 
 def bosnia():
     """The census of 22 April 1895 by 52 districts, soldiers included."""
-    rows, people, sums = read("bosnia_1895.csv"), {}, defaultdict(int)
+    rows, people, sums, land = read("bosnia_1895.csv"), {}, defaultdict(int), defaultdict(float)
     for r in rows:
         if int(r["soldiers"]) + int(r["civilians"]) != int(r["people"]):
             raise SystemExit("Bosnia 1895: " + r["district"])
         if r["district"] != "Total":
             people[r["district"]] = int(r["people"])
-            sums[r["kreis"]] += int(r["people"])
-        elif r["kreis"] in sums:
+            for k in (r["kreis"], "Bosnia and Herzegovina"):
+                sums[k] += int(r["people"])
+                land[k] += float(r["km2"])
+        else:
             adds_up("Bosnia 1895, " + r["kreis"], [sums[r["kreis"]]], int(r["people"]))
-    adds_up("Bosnia 1895", people.values(), next(int(r["people"]) for r in rows if r["kreis"] == "Bosnia and Herzegovina"))
+            if abs(land[r["kreis"]] - float(r["km2"])) > .03:
+                raise SystemExit("Bosnia 1895, land of " + r["kreis"])
+    civilians = sorted(int(r["civilians"]) for r in rows if r["district"] == "Total")
+    if civilians != sorted(n for u, n in gotha("Bosnia and Herzegovina").items() if u not in ("Militaires", "Total")):
+        raise SystemExit("Bosnia 1895: not the same six Kreise as in the Almanach de Gotha of 1904")
     by_region("Bosnia", people, "Bosnia 1895", 1895, "bosnia1896")
 
 

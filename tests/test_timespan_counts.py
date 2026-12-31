@@ -365,9 +365,9 @@ CHECKED_5 = {"printed/bosnia_1895.csv": "78de5977ea8c7420", "printed/bukovina_19
              "printed/hungary_1900.csv": "b2f05ddaca8ae8cd", "printed/poland_1897.csv": "e0c6e174f16722b1",
              "printed/romania_1930.csv": "c7b569f021780965", "printed/serbia_1854.csv": "6ec2ba511c35232b",
              "printed/serbia_1900.csv": "e8f00b3ffe74ba2e", "printed/syrmia_1901.csv": "ceb341907ed09a98",
-             "printed/tyrol_1900.csv": "344c5cf9f4c5e5e3", "seats.csv": "8e29bcdd6a2c4975", "romania_villages.csv": "2c471f40cfc33a8f",
-             "serbia_places.csv": "6a9a0d9531108aa7", "serbia_parts.csv": "cdc454e8d93b1481", "divided.csv": "069ce894e8d04a2e",
-             "covered.csv": "dd57b50cd12d7a96"}
+             "printed/tyrol_1900.csv": "344c5cf9f4c5e5e3", "seats.csv": "9e287da7a5b3f54f", "romania_villages.csv": "a8f31c13a8f023be",
+             "serbia_places.csv": "6a9a0d9531108aa7", "serbia_parts.csv": "cdc454e8d93b1481", "divided.csv": "402fe66f2e0d8bfb",
+             "covered.csv": "75fb7d78774afdf1"}
 
 
 def test_part_5_is_the_checked_one_and_up_to_date():
@@ -380,7 +380,7 @@ def test_part_5_fits_the_map():
     regions = {r["region_id"] for r in table("../../../open_map/regions.csv")}
     counts, places = table("eastern_1900/counts.csv"), table("eastern_1900/places.csv")
     unit = {(r["count"], r["unit"]): r for r in counts}
-    assert len(unit) == len(counts) == 184 and set(unit) == {(r["count"], r["unit"]) for r in places}
+    assert len(unit) == len(counts) == 185 and set(unit) == {(r["count"], r["unit"]) for r in places}
     assert len({r["region_id"] for r in places}) == 186 and {r["region_id"] for r in places} <= regions
     assert all(r["kind"] == ("estimate" if "estimate" in r["counted"] else "count") and int(r["number"]) > 0 for r in counts)
     # nobody is counted twice: near 1900 and before it no region is held more than once
@@ -397,7 +397,7 @@ def test_part_5_fits_the_map():
 
 def test_part_5_loses_nobody():
     """Every district is divided completely, and what comes out of whole countries is what the books print. Only the pieces named here
-    are left out: each is less than 5 % of the people of a region of today, and that region has its number from another table."""
+    are left out: each is less than 5 % of the people of a region of today."""
     parts = defaultdict(float)
     for r in table("eastern_1900/divided.csv"):
         parts[r["land"], r["unit"]] += float(r["part"])
@@ -409,7 +409,7 @@ def test_part_5_loses_nobody():
     hungary = sum(people[r["unit"]] * float(r["part"]) for r in table("eastern_1900/divided.csv") if r["land"] == "Hungary" and r["region_id"][:3] in ("ROU", "SRB", "UKR"))
     syrmia = int(table("eastern_1900/printed/syrmia_1901.csv")[0]["people"])
     vukovar, = (int(r["number"]) for r in table("hanze/counts.csv") if (r["count"], r["unit"]) == ("HANZE 2, 1900", "HRV:Vukovarsko-Srijemska"))
-    left_out = {"Hungary 1900": 13290, "Romania 1899": 13714, "Bulgaria 1900": 5835, "Bulgaria 1880 and 1881": 4077, "Serbia 1854": 1323, "Kingdom of Poland 1897": 34056}
+    left_out = {"Romania 1899": 13714, "Bulgaria 1900": 5835, "Bulgaria 1880 and 1881": 4077, "Serbia 1854": 1323, "Kingdom of Poland 1897": 34056}
     printed = {"Hungary 1900": hungary + syrmia - vukovar, "Romania 1899": 5956690, "Bulgaria 1900": 3744283, "Bulgaria 1880 and 1881": 2004023 + 815513,
                "Serbia 1854": next(int(r["people"]) for r in table("eastern_1900/printed/serbia_1854.csv") if r["district"] == "Total"),
                "Kingdom of Poland 1897": 8819340, "Bosnia 1895": 1591036, "Serbia 1900": 2492882, "Crete 1900": 310362, "Galicia 1900": 7315489}
@@ -426,7 +426,7 @@ def test_part_5_the_way_of_dividing_beside_hanze_in_hungary():
     hanze = {r["unit"]: int(r["number"]) for r in table("hanze/counts.csv") if r["count"] == "HANZE 2, 1900"}
     assert {"HUN:Hajdú-Bihar", "HUN:Szabolcs-Szatmár-Bereg", "HUN:Békés"} <= set(hanze) and len(people) > 80
     run = subprocess.run([sys.executable, str(HERE / "eastern_1900" / "compare.py")], capture_output=True, text=True, encoding="utf-8")
-    assert run.returncode == 0 and "mean miss: with the areas 4.1%, only the nearest town 8.8%" in run.stdout, run.stdout + run.stderr
+    assert run.returncode == 0 and "mean miss: with the areas 5.0%, only the nearest town 8.7%" in run.stdout, run.stdout + run.stderr
 
 
 def test_part_5_the_polish_districts_keep_their_old_border():

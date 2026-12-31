@@ -3,13 +3,14 @@
 No free map has these districts, so their towns stand for them (seats.csv, with the numbers of GeoNames, CC BY 4.0). Every cell of our map
 goes to the district with the nearest town. A city that was counted apart first gets the cells around it, as many as its printed area fills
 (at least one). Then districts that come out too small grow and those too large shrink, until each has about
-its printed area: the distance to each district gets an addition, the same everywhere. AREAS lists the lands where this is not done.
+its printed area: the distance to each district gets an addition, the same everywhere. AREAS lists the lands where this is done.
 The part of a district in a region is the part of its people there: by the towns and villages of the census of 1930 in Romania
 (romania_villages.csv, made by romania.py), else by the people per cell of HYDE 3.5 in 1800. The 32 districts of the Kingdom of Romania
 kept their borders nearly unchanged until 1930 (OLD_KINGDOM), and so did Bukovina.
-One correction: HYDE has too many people of the Banat on the Romanian side (Timiș came out far above the census of 1930). So its two counties
-that the border cuts, Temes and Torontál, give Serbia as large a part of the Banat as the census of 1857 did (before_1870/, mostly
-in much smaller districts).
+One correction: HYDE has too many people of the Banat on the Romanian side (Timiș came out far above the census of 1930), and too many of the
+Bačka in its south. So the counties of Temes, Torontál and Bács-Bodrog give each region in Serbia as large a part of the Banat and the
+Bačka as the much smaller districts of the census of 1857 did (before_1870/), the cities that were counted apart left aside.
+part_before keeps the numbers without this.
 Serbia's own districts are divided by serbia_map.py. Here its towns only hold their ground against the Ottoman ones.
 
   python research/timespan/counts/eastern_1900/divide.py FOLDER     FOLDER holds the files of the private data set
@@ -41,9 +42,7 @@ LANDS = {
     "Serbia": "SRB:Borski SRB:Branicevski SRB:Grad SRB:Jablanicki SRB:Kolubarski SRB:Macvanski SRB:Moravicki SRB:Nišavski SRB:Pcinjski SRB:Pirotski SRB:Podunavski SRB:Pomoravski "
               "SRB:Raški SRB:Toplicki SRB:Zajecarski SRB:Zlatiborski SRB:Šumadijski"}
 LANDS["Serbia 1854"] = LANDS["Serbia after 1878"] = LANDS["Serbia"]
-# and what single counties cannot touch: the Tisza is the border between the Banat and the Bačka
-NOT = {**dict.fromkeys(("Temes", "Torontál", "Krassó-Szörény"), ("SRB:Severno-Bački", "SRB:Zapadno-Bački", "SRB:Južno-Bački")),
-       "Bács-Bodrog": ("SRB:Srednje-Banatski", "SRB:Južno-Banatski")}
+BANAT, BACKA = ("Temes", "Torontál", "Krassó-Szörény"), ("Bács-Bodrog",)
 YEARS = {"1900": [x for x in LANDS if x not in ("Bulgaria 1881", "Serbia 1854", "Serbia after 1878")], "1881": ["Bulgaria 1881", "Ottoman Empire", "Serbia"],
          "1854": ["Serbia 1854", "Serbia after 1878", "Ottoman Empire"]}
 # lands whose districts get their printed areas. Of Hungary only the counties that lie whole in the regions above.
@@ -82,31 +81,45 @@ def areas():
     return out
 
 
-def banat(parts):
-    """Move the border in Temes and Torontál so that Serbia gets the same part of the Banat as in 1857."""
+def across(unit, lon, region):
+    """Is a point on the other side of the Tisza? It is the border between the Banat and the Bačka, and cuts our region Severno-Banatski, there at about 20.1 degrees east."""
+    cut = region == "SRB:Severno-Banatski"
+    west = np.isin(region, ["SRB:Severno-Bački", "SRB:Zapadno-Bački", "SRB:Južno-Bački"]) | cut & (lon < 20.1)
+    east = np.isin(region, ["SRB:Srednje-Banatski", "SRB:Južno-Banatski"]) | cut & (lon >= 20.1)
+    return west if unit in BANAT else east if unit in BACKA else np.zeros(len(region), bool)
+
+
+def vojvodina(parts):
+    """Move the borders inside Temes, Torontál and Bács-Bodrog so that every region in Serbia gets the same part of the Banat or the Bačka as in 1857."""
     old = {(r["land"], r["kreis"], r["district"]): int(r["people"]) for r in table(HERE.parent / "before_1870" / "printed" / "austria_1857.csv")}
-    serbia = whole = 0
+    then = {"Banat": defaultdict(float), "Bačka": defaultdict(float)}
     for r in table(HERE.parent / "before_1870" / "divided.csv"):
         kreis = r["unit"] if r["kreis"] in ("Regiments", "Towns") else r["kreis"]
-        if "Banat" in r["land"] and kreis.startswith(("Temesv", "Gross-B", "Lugos", "Deutsch-B", "Pancsova", "Illirisch", "Weisskirchen", "Romanen")):
-            n = old[r["land"], r["kreis"], r["unit"]] * float(r["part"])
-            whole += n
-            serbia += n * (r["region_id"][:3] == "SRB")
+        if "Banat" not in r["land"] or r["unit"] in ("Temesvár, Stadt", "Werschetz, Stadt", "Pancsova", "Neusatz, Stadt", "Maria-Theresiopel, Stadt", "Zombor, Stadt", "Illok", "Ruma"):
+            continue                                                    # not these lands, a city that was apart in 1900 too, or Syrmia
+        for land, begin, rest in (("Banat", ("Temesv", "Gross-B", "Lugos", "Deutsch-B", "Illirisch", "Weisskirchen", "Romanen"), "SRB:Južno-Banatski"),
+                                  ("Bačka", ("Neusatz", "Zombor", "Titeler"), "SRB:Južno-Bački")):
+            if kreis.startswith(begin):                                 # rest: single cells across the Danube
+                region = rest if r["region_id"] in ("SRB:Grad Beograd", "SRB:Sremski") or (land, r["region_id"]) == ("Bačka", "SRB:Srednje-Banatski") else r["region_id"]
+                then[land][region] += old[r["land"], r["kreis"], r["unit"]] * float(r["part"])
     people = {r["unit"]: int(r["people"] or 0) for r in table(HERE / "printed" / "hungary_1900.csv")}
-    cut, towns = ("Temes", "Torontál"), [n for u, n in people.items() if u.startswith(("Versecz", "Pancsova"))]
-    total = sum(n for u, n in people.items() if u.startswith((*cut, "Temesvár", "Versecz", "Pancsova", "Krassó")))
-    target = serbia / whole * total - sum(towns)
-    print(f"Banat: {serbia / whole:.1%} in Serbia in 1857, so {target:,.0f} people of Temes and Torontál in 1900")
-    for k in (3, 4):
+    for land, cut, whole in (("Banat", ("Temes", "Torontál"), BANAT), ("Bačka", BACKA, (*BACKA, "Baja (Stadt)"))):         # Baja was not apart in 1857
         mine = {u: [r for r in parts if r[:2] == ["Hungary", u]] for u in cut}
-        now = sum(people[u] * r[k] for u in cut for r in mine[u] if r[2][:3] == "SRB")
+        now = defaultdict(float)
         for u in cut:
-            part = {c: sum(r[k] for r in mine[u] if r[2][:3] == c) for c in ("SRB", "ROU")}
             for r in mine[u]:
-                if r[2][:3] == "SRB":
-                    r[k] = round(r[k] * target / now, 3)
-                elif r[2][:3] == "ROU":
-                    r[k] = round(r[k] * (1 - (target / now - 1) * part["SRB"] / part["ROU"]), 3)
+                now[r[2]] += people[u] * r[3]
+        for region in [r for r in then[land] if r[:3] == "SRB"]:
+            target = then[land][region] / sum(then[land].values()) * sum(people[u] for u in whole)
+            print(f"{land}: {then[land][region] / sum(then[land].values()):.1%} in {region} in 1857, so {target:,.0f} people of these counties in 1900 instead of {now[region]:,.0f}")
+            for u in cut:
+                for r in mine[u]:
+                    if r[2] == region:
+                        r[3] *= target / now[region]
+        for u in cut:                                                   # the rest goes to the regions outside Serbia, as they were
+            serbia, rest = (sum(r[3] for r in mine[u] if (r[2][:3] == "SRB") == s) for s in (True, False))
+            for r in mine[u]:
+                r[3] = round(r[3] if r[2][:3] == "SRB" else r[3] * (1 - serbia) / rest, 3)
 
 
 def main(folder):
@@ -137,7 +150,7 @@ def main(folder):
             for r in seats:
                 if (r["land"], r["unit"]) == u:
                     d = np.hypot((lon - float(r["lon"])) * np.cos(np.radians(lat)), lat - float(r["lat"])) * 111.2
-                    out[:, k] = np.minimum(out[:, k], np.where(can[u[0]] & ~np.isin(region, NOT.get(u[1], ())), d, np.inf))
+                    out[:, k] = np.minimum(out[:, k], np.where(can[u[0]] & ~across(u[1], lon, region), d, np.inf))
         return out
 
     parts, covered = [["land", "unit", "region_id", "part", "part_before"]], defaultdict(float)
@@ -225,7 +238,7 @@ def main(folder):
         for i, r, m in zip(home, reg, n):                               # the Ottoman provinces one by one, the other lands whole
             if year == "1900" or units[i][0] in ("Bulgaria 1881", "Serbia 1854"):
                 covered[units[i][1] if units[i][0] == "Ottoman Empire" else units[i][0], str(r)] += m
-    banat(parts)
+    vojvodina(parts)
     write("divided.csv", parts[:1] + sorted(parts[1:], key=lambda r: r[:3]))
     for a, r in [k for k in covered if k[1][:3] == "ROU"]:              # Romania by the people of 1930
         del covered[a, r]

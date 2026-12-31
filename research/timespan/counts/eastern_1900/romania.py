@@ -5,7 +5,8 @@ a program, line by line: a name and the first number after it. Each name is look
 county town. Of several places with one name we take the one next to the other villages of its county.
 Nobody has checked these numbers against the print. They only serve as weights, scaled to the printed number of people in all villages
 of the county. That one and the people of the towns stand in printed/romania_1930.csv, copied by hand. Village numbers above 12,000 are
-misread and left out.
+misread and left out. Then fit() corrects what the program missed or misread: every county keeps its printed total, and every region of
+today gets its number in HANZE 2 in 1930, which is a count.
 
   python research/timespan/counts/eastern_1900/romania.py FOLDER     FOLDER holds the files of the private data set
 
@@ -82,6 +83,38 @@ def home(places, lonlat):
     return [votes[r[8], r[10]].most_common(1)[0][0] for r in places]
 
 
+def fit(rows):
+    """Scale the villages of each county in each region until both totals are right. Free are Constanța, where the counties of Bulgaria today are
+    missing, and Ukraine. The towns move with their villages: only the sum of a county in a region counts later."""
+    with open(HERE.parent / "hanze" / "counts.csv", encoding="utf-8") as f:
+        want = {r["unit"]: int(r["number"]) for r in csv.DictReader(f) if r["count"] == "HANZE 2, 1930" and r["unit"][:4] == "ROU:"}
+    pieces = defaultdict(float)
+    for r in rows:
+        pieces[r[0], r[5]] += int(r[6])
+    first, county, region = dict(pieces), Counter(), Counter()
+    for (c, r), n in pieces.items():
+        county[c] += n
+        region[r] += n
+    off = {r: region[r] / n - 1 for r, n in want.items()}
+    print(f"\nbefore fit(): {sum(abs(x) > .1 for x in off.values())} of {len(off)} regions miss their number of 1930 by more than a tenth, the mean miss is",
+          f"{np.mean([abs(x) for x in off.values()]):.1%}, the largest:", ", ".join(f"{r[4:]} {off[r]:+.1%}" for r in sorted(off, key=lambda r: -abs(off[r]))[:5]))
+    del want["ROU:Constanta"]
+    for step in range(1000):
+        for k, total in (1, want), (0, county):
+            now = Counter()
+            for key, n in pieces.items():
+                now[key[k]] += n
+            for key in pieces:
+                if key[k] in total:
+                    pieces[key] *= total[key[k]] / now[key[k]]
+    now = Counter()
+    for (_, r), n in pieces.items():
+        now[r] += n
+    print(f"after it the largest miss is {max(abs(now[r] / n - 1) for r, n in want.items()):.2%}")
+    for r in rows:
+        r[6] = round(int(r[6]) * pieces[r[0], r[5]] / first[r[0], r[5]], 1)
+
+
 def main(folder):
     text = subprocess.run(["pdftotext", "-layout", "-f", "1", "-l", str(END + 5), str(folder / BOOK), "-"], capture_output=True, check=True).stdout.decode("utf-8")
     pages = text.split("\f")
@@ -131,11 +164,18 @@ def main(folder):
                     rows.append([county, places[k][1], places[k][0], places[k][5], places[k][4], region[k], r["people"], "town"])
                 else:
                     print("NO PLACE FOR", county, r["place"])
+        if county == "Rădăuți":                                         # its mountain district around Putyla, Ukrainian today, is known as a whole
+            with open(HERE / "printed" / "bukovina_1930.csv", encoding="utf-8") as f:
+                n = next(int(r["people"]) for r in csv.DictReader(f) if r["unit"] == "Plasa Putilei")
+            k = max(named["putyla"], key=lambda k: region[k][:3] == "UKR")
+            rows.append([county, places[k][1], places[k][0], places[k][5], places[k][4], region[k], n, "district"])
+            villages_of[county] -= n
         scale = villages_of[county] / sum(r[6] for r in rows if r[0] == county and r[7] == "village")
         for r in rows:
             if r[0] == county and r[7] == "village":
                 r[6] = round(r[6] * scale)
         print(county, len(done), f"{1 / scale:.0%}", end="; ")
+    fit(rows[1:])
     with open(HERE / "romania_villages.csv", "w", encoding="utf-8", newline="") as f:
         csv.writer(f, lineterminator="\n").writerows(rows)
     print("\nromania_villages.csv", len(rows) - 1, "rows")
