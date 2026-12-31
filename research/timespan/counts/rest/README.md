@@ -57,7 +57,7 @@ A grid of people is not a count. It takes the censuses by district, moves them t
 - **Krasnodar and Stavropol in 1959** are without Adygea and Karachay-Cherkessia. The Soviet volume counts them inside, but they are regions of their own today and lie south of our map.
 - **Istanbul and Çanakkale** have only their side in Europe on our map: 25 of the 39 districts of Istanbul in 2020, and Gelibolu, Eceabat and the island of Gökçeada. The districts are counted, so these numbers are counts.
 - **Balıkesir, Bursa and Yalova** have only a strip by the sea on our map, with 0.001 to 7 % of the people of their province. Their part comes from the grid.
-- **China:** the grid is added up inside the prefectures of 1820. The borders may not be passed on, only these sums. Taiwan, Hong Kong and Macau are in them. People by the sea, just outside of a prefecture, go to the nearest one, if it is not further than 20 cells of the grid. That matters on the coast, most of all in Guangdong.
+- **China:** the grid is added up inside the prefectures of 1820. The borders may not be passed on, only these sums. Taiwan, Hong Kong and Macau are in them. The drawn prefectures leave gaps, by the sea, along lakes and between each other. People there go to the nearest prefecture, if it is not further than 20 cells of the grid. That is 36 of 1,460 million people in 2020, only 5 million of them outside of the coast of today. Most live in Guangdong, and single regions get a fifth of their people this way (Kaihua Fu and Taipingfu 22 %, Nankang Fu 20 %).
 - **Korea, Ukraine, Belarus and Moldova:** whole provinces of today ([Natural Earth](https://www.naturalearthdata.com/), public domain).
 
 ## Read with care

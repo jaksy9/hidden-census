@@ -13,7 +13,8 @@ SHAPES: a folder with ne_10m_admin_1_states_provinces of Natural Earth (public d
 CHINA: the file ground.npz with the prefectures of 1820 as small cells. These borders may not be passed on, only the sums inside them.
 
 cells_*: all people in the cells of a region. People who live across the border of the state, or by the sea in a cell without a region,
-go to the nearest region of their own state, if it is not further than 20 small cells (two cells of our map).
+go to the nearest region of their own state, if it is not further than 20 small cells (two cells of our map). Not so where our map ends
+inside a province (CUT): there nobody from beyond the edge is added. And Melilla has only its people in Spain.
 provinces_*: all people in the provinces of today that make up the region, with those by the sea outside of the drawn coast. Only for the
 lands that need numbers from here. Where our map cuts a province (CUT), this is the whole province, and cells_* is the part that the map has.
 Needs numpy, rasterio, pyshp and shapely.
