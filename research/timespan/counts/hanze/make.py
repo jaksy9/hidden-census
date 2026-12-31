@@ -68,9 +68,9 @@ ROUGH = [
     ("POL:Greater Poland|POL:Kuyavian-Pomeranian|POL:Silesian", 1870, 1900, "people, the part that was Russian or Austrian is estimated"),
     ("BIH:", 1900, 1900, "people, an official estimate between the censuses of 1895 and 1910"),
     ("BGR:", 1930, 1930, "people, 8 or 9 parts, divided as in 1934"),
-    ("ALB:", 1930, 1950, "people, 8 parts, divided as in 1955"),
+    ("ALB:", 1950, 1950, "people, estimated between the counts of 1927 and 1955"),
     ("DNK:Midtjylland", 1870, 1900, "people, the part that was German is estimated"),
-    ("BEL:Liège", 1870, 1900, "people, the part that was German is estimated"),
+    ("BEL:Liege", 1870, 1900, "people, the part that was German is estimated"),
     ("MNE:", 1950, 1960, "people, estimated by the United Nations"),
     ("SMR:", 1950, 1950, "people, estimated by the United Nations"),
     ("BIH:", 2000, 2000, "people, estimated between the censuses of 1991 and 2013"),
@@ -128,6 +128,12 @@ def main(path, check):
     lands = defaultdict(dict)
     for unit, numbers in people.items():
         lands[unit[0][:3]][unit] = numbers
+
+    for name, rules in (("LEAVE_OUT", LEAVE_OUT), ("TOGETHER", TOGETHER), ("ROUGH", ROUGH)):
+        for r in rules:
+            for start in r[0].split("|"):
+                if not any(u.startswith(start) for unit in people for u in unit):
+                    raise SystemExit(f"{name}: no region begins with {start}")
 
     found = {}      # (land, year) -> [(regions, people, counted)]
     for land, units in lands.items():

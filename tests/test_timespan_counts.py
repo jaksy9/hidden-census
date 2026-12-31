@@ -124,7 +124,7 @@ def test_as_many_people_come_out_as_go_in():
 
 
 # part 2: HANZE 2 and single censuses. compared.csv and printed_1900.csv as they were when they had been checked
-CHECKED_2 = {"hanze/printed_1900.csv": "134abab913a7045c", "hanze/units.csv": "7deb5071c6a19425", "hanze/counts.csv": "a545ce203419a39b", "hanze/places.csv": "69208e8f4ef66103",
+CHECKED_2 = {"hanze/printed_1900.csv": "134abab913a7045c", "hanze/units.csv": "7deb5071c6a19425", "hanze/counts.csv": "6ed13d284bcad637", "hanze/places.csv": "69208e8f4ef66103",
              "censuses/printed/ireland.csv": "254cb90d42e5e5e8", "censuses/printed/greece_1907.csv": "1475c194cae5c506"}
 
 

@@ -1,20 +1,20 @@
 country,count,year,unit,number,counted,kind,source_id
-Balkans,"HANZE 2, 1930",1930,ALB:Berat and 1 more,145644,"people, 8 parts, divided as in 1955",count,hanze2
-Balkans,"HANZE 2, 1930",1930,ALB:Dibër,95974,"people, 8 parts, divided as in 1955",count,hanze2
-Balkans,"HANZE 2, 1930",1930,ALB:Elbasan,98989,"people, 8 parts, divided as in 1955",count,hanze2
-Balkans,"HANZE 2, 1930",1930,ALB:Gjirokastër and 1 more,196594,"people, 8 parts, divided as in 1955",count,hanze2
-Balkans,"HANZE 2, 1930",1930,ALB:Korçë,151717,"people, 8 parts, divided as in 1955",count,hanze2
-Balkans,"HANZE 2, 1930",1930,ALB:Kukës,47424,"people, 8 parts, divided as in 1955",count,hanze2
-Balkans,"HANZE 2, 1930",1930,ALB:Lezhë and 1 more,135087,"people, 8 parts, divided as in 1955",count,hanze2
-Balkans,"HANZE 2, 1930",1930,ALB:Tiranë,131669,"people, 8 parts, divided as in 1955",count,hanze2
-Balkans,"HANZE 2, 1950",1950,ALB:Berat and 1 more,209690,"people, 8 parts, divided as in 1955",count,hanze2
-Balkans,"HANZE 2, 1950",1950,ALB:Dibër,99827,"people, 8 parts, divided as in 1955",count,hanze2
-Balkans,"HANZE 2, 1950",1950,ALB:Elbasan,125089,"people, 8 parts, divided as in 1955",count,hanze2
-Balkans,"HANZE 2, 1950",1950,ALB:Gjirokastër and 1 more,203316,"people, 8 parts, divided as in 1955",count,hanze2
-Balkans,"HANZE 2, 1950",1950,ALB:Korçë,162107,"people, 8 parts, divided as in 1955",count,hanze2
-Balkans,"HANZE 2, 1950",1950,ALB:Kukës,56337,"people, 8 parts, divided as in 1955",count,hanze2
-Balkans,"HANZE 2, 1950",1950,ALB:Lezhë and 1 more,160277,"people, 8 parts, divided as in 1955",count,hanze2
-Balkans,"HANZE 2, 1950",1950,ALB:Tiranë,258693,"people, 8 parts, divided as in 1955",count,hanze2
+Balkans,"HANZE 2, 1930",1930,ALB:Berat and 1 more,145644,people,count,hanze2
+Balkans,"HANZE 2, 1930",1930,ALB:Dibër,95974,people,count,hanze2
+Balkans,"HANZE 2, 1930",1930,ALB:Elbasan,98989,people,count,hanze2
+Balkans,"HANZE 2, 1930",1930,ALB:Gjirokastër and 1 more,196594,people,count,hanze2
+Balkans,"HANZE 2, 1930",1930,ALB:Korçë,151717,people,count,hanze2
+Balkans,"HANZE 2, 1930",1930,ALB:Kukës,47424,people,count,hanze2
+Balkans,"HANZE 2, 1930",1930,ALB:Lezhë and 1 more,135087,people,count,hanze2
+Balkans,"HANZE 2, 1930",1930,ALB:Tiranë,131669,people,count,hanze2
+Balkans,"HANZE 2, 1950",1950,ALB:Berat and 1 more,209690,"people, estimated between the counts of 1927 and 1955",estimate,hanze2
+Balkans,"HANZE 2, 1950",1950,ALB:Dibër,99827,"people, estimated between the counts of 1927 and 1955",estimate,hanze2
+Balkans,"HANZE 2, 1950",1950,ALB:Elbasan,125089,"people, estimated between the counts of 1927 and 1955",estimate,hanze2
+Balkans,"HANZE 2, 1950",1950,ALB:Gjirokastër and 1 more,203316,"people, estimated between the counts of 1927 and 1955",estimate,hanze2
+Balkans,"HANZE 2, 1950",1950,ALB:Korçë,162107,"people, estimated between the counts of 1927 and 1955",estimate,hanze2
+Balkans,"HANZE 2, 1950",1950,ALB:Kukës,56337,"people, estimated between the counts of 1927 and 1955",estimate,hanze2
+Balkans,"HANZE 2, 1950",1950,ALB:Lezhë and 1 more,160277,"people, estimated between the counts of 1927 and 1955",estimate,hanze2
+Balkans,"HANZE 2, 1950",1950,ALB:Tiranë,258693,"people, estimated between the counts of 1927 and 1955",estimate,hanze2
 Balkans,"HANZE 2, 1960",1960,ALB:Berat,105691,people,count,hanze2
 Balkans,"HANZE 2, 1960",1960,ALB:Dibër,116806,people,count,hanze2
 Balkans,"HANZE 2, 1960",1960,ALB:Elbasan,162110,people,count,hanze2
@@ -103,7 +103,7 @@ Belgium and Luxembourg,"HANZE 2, 1870",1870,BEL:Antwerp,493499,people,count,hanz
 Belgium and Luxembourg,"HANZE 2, 1870",1870,BEL:East Flanders,836206,people,count,hanze2
 Belgium and Luxembourg,"HANZE 2, 1870",1870,BEL:Flemish Brabant,745724,people,count,hanze2
 Belgium and Luxembourg,"HANZE 2, 1870",1870,BEL:Hainaut,921620,people,count,hanze2
-Belgium and Luxembourg,"HANZE 2, 1870",1870,BEL:Liege,619269,people,count,hanze2
+Belgium and Luxembourg,"HANZE 2, 1870",1870,BEL:Liege,619269,"people, the part that was German is estimated",estimate,hanze2
 Belgium and Luxembourg,"HANZE 2, 1870",1870,BEL:Limburg,197911,people,count,hanze2
 Belgium and Luxembourg,"HANZE 2, 1870",1870,BEL:Luxembourg,206408,people,count,hanze2
 Belgium and Luxembourg,"HANZE 2, 1870",1870,BEL:Namur,317411,people,count,hanze2
@@ -113,7 +113,7 @@ Belgium and Luxembourg,"HANZE 2, 1900",1900,BEL:Antwerp,822000,people,count,hanz
 Belgium and Luxembourg,"HANZE 2, 1900",1900,BEL:East Flanders,1030607,people,count,hanze2
 Belgium and Luxembourg,"HANZE 2, 1900",1900,BEL:Flemish Brabant,1105414,people,count,hanze2
 Belgium and Luxembourg,"HANZE 2, 1900",1900,BEL:Hainaut,1180801,people,count,hanze2
-Belgium and Luxembourg,"HANZE 2, 1900",1900,BEL:Liege,864764,people,count,hanze2
+Belgium and Luxembourg,"HANZE 2, 1900",1900,BEL:Liege,864764,"people, the part that was German is estimated",estimate,hanze2
 Belgium and Luxembourg,"HANZE 2, 1900",1900,BEL:Limburg,238685,people,count,hanze2
 Belgium and Luxembourg,"HANZE 2, 1900",1900,BEL:Luxembourg,220122,people,count,hanze2
 Belgium and Luxembourg,"HANZE 2, 1900",1900,BEL:Namur,352546,people,count,hanze2

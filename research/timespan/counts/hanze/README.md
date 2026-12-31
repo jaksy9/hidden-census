@@ -11,7 +11,7 @@ Made on 31 December 2026 with an AI model, Claude. No historian has checked it.
 HANZE has a number for every unit in every year, but many of them were never counted ([which ones](../../README.md#what-hanze-really-counted)). We take only what rests on a count:
 
 - **Regions that only share a count stay together.** Slovakia before 1960 is one number for eight regions, Milano, Lodi and Monza until 1960 one number for three. We found them by their equal growth, and by hand where a few villages come from a neighbour (`TOGETHER` in [make.py](make.py)).
-- **Some numbers are put together from parts of several old lands,** each part by a fixed share. They cannot be joined, so they stay, and `counted` says so: Finland until 1950, Scotland and Wales until 1960, Albania in 1930 and 1950, Bulgaria in 1930.
+- **Some numbers are put together from parts of several old lands,** each part by a fixed share. They cannot be joined, so they stay, and `counted` says so: Finland until 1950, Scotland and Wales until 1960, Bulgaria in 1930.
 - **What rests on no count is left out,** such as Romania, Bulgaria, Serbia and Albania before 1930, or Kosovo before 1930. The list with the reasons stands in [make.py](make.py), `LEAVE_OUT`.
 
 | Year | Regions with a number of their own | Regions that share a number | Why this year |
@@ -46,7 +46,7 @@ The numbers of HANZE are not the printed ones: it moves the censuses to the same
 
 For France we compare with the middle of 1896 and 1906. The other countries have no such test yet, so there we know only that HANZE names its censuses.
 
-**1950, 1960, 2000 and 2020, against the [United Nations](https://population.un.org/wpp/)** (2024, CC BY 3.0 IGO, estimates and not counts): 97 of 117 totals of countries are within 2 %. In 10 of the 117 this is no test, because HANZE itself took its total from an older edition of the same table: Bosnia in all four years, Montenegro in 1950 and 1960, and San Marino, North Macedonia, Bulgaria and Romania in 1950. More than 4 % off are Malta in 1950 (+6 %), Montenegro in 1960 (+5 %) and 2000 (-4 %), Andorra in 1960 (-12 %) and 2020 (+7 %), and three that matter more:
+**1950, 1960, 2000 and 2020, against the [United Nations](https://population.un.org/wpp/)** (2024, CC BY 3.0 IGO, estimates and not counts): 97 of 117 totals of countries are within 2 %. In at least 10 of the 117 this is no test, because HANZE itself took its total from an older edition of the same table: Bosnia in all four years, Montenegro in 1950 and 1960, and San Marino, North Macedonia, Bulgaria and Romania in 1950. More than 4 % off are Malta in 1950 (+6 %), Montenegro in 1960 (+5 %) and 2000 (-4 %), Andorra in 1960 (-12 %) and 2020 (+7 %), and three that matter more:
 
 - **North Macedonia in 2020: +10.5 %.** The last census that HANZE knows was in 2002. Be careful with this number.
 - **Bosnia and Herzegovina in 2000: -10 %, Kosovo in 2000: +8 %.** Bosnia had no census between 1991 and 2013, Kosovo none between 1991 and 2011, so both sides are estimates.
@@ -57,7 +57,7 @@ For France we compare with the middle of 1896 and 1906. The other countries have
 
 - **Large cities lie inside the region around them,** as on our map: Vienna in Niederösterreich, Brussels in Flemish Brabant, Berlin in Brandenburg, Hamburg in Schleswig-Holstein, Bremen in Niedersachsen, Prague in Středočeský, Budapest in Pest, Bucharest in Ilfov, Athens in Stereá Elláda.
 - **Scotland and Wales until 1960:** HANZE divides the old counties by their land. Seven Scottish regions, from West Dunbartonshire to the Highland, stay together because its units cut them.
-- **Partly or wholly estimated,** by HANZE's own notes: Greater Poland, Kuyavian-Pomeranian and Silesian in 1870 and 1900 (the part that was Russian or Austrian), southern Jutland in Denmark and Liège in Belgium in 1870 and 1900 (the part that was German), Montenegro in 1950 and 1960, San Marino in 1950, Bosnia in 1900, 2000 and 2020, Kosovo in 2000 and North Macedonia in 2020.
+- **Partly or wholly estimated,** by HANZE's own notes: Greater Poland, Kuyavian-Pomeranian and Silesian in 1870 and 1900 (the part that was Russian or Austrian), southern Jutland in Denmark and Liège in Belgium in 1870 and 1900 (the part that was German), Montenegro in 1950 and 1960, San Marino in 1950, Albania in 1950 (between the counts of 1927 and 1955), Bosnia in 1900, 2000 and 2020, Kosovo in 2000 and North Macedonia in 2020.
 - **Iceland in 1870** is one number for the whole country, because HANZE lets the capital grow like the south of the island.
 - **Bosnia:** the units do not fit our regions everywhere. We placed them by their main towns. Foča shares its number with Sarajevo-romanija, and Bijeljina with Vlasenica.
 - **Greece in 1907:** the district of Olympia counts with the Peloponnese, but lies in Dytiki Ellada today. HANZE has 15,000 more people in Ileia in 1910 than the old department of Elis without Olympia had in 1907.
@@ -73,7 +73,7 @@ For France we compare with the middle of 1896 and 1906. The other countries have
 
 ## Our map of 1800 beside these counts
 
-[odd_1800.csv](odd_1800.csv) lists the 43 numbers of 1870 that are at least 2.5 times those of our map in 1800, or at most three quarters of them. In the middle of all regions the factor is 1.5. Some places did grow like that: Paris, Glasgow, Edinburgh, Basel, the coal and iron lands of South Wales and the Saar. But others can only be a fault of the map. They join the [list from Russia](../README.md#what-does-not-fit-our-map-of-1800-in-the-east-of-russia), which is repaired once all counts are there. Nobody has looked into the reasons yet.
+[odd_1800.csv](odd_1800.csv) lists the 43 numbers of 1870 that are at least 2.5 times those of our map in 1800, or at most three quarters of them. In the middle of all regions the factor is 1.5. Large cities and coal lands in it, such as Paris, Edinburgh, Basel, South Wales and the Saar, may really have grown like that. For the places in the table a fault of the map is more likely. They join the [list from Russia](../README.md#what-does-not-fit-our-map-of-1800-in-the-east-of-russia), which is repaired once all counts are there. Nobody has looked into the reasons yet.
 
 | Where | Our map, 1800 | HANZE, 1870 | What we see |
 |---|---|---|---|
@@ -83,7 +83,7 @@ For France we compare with the middle of 1896 and 1906. The other countries have
 | Finland | Central Finland 16,000 | 113,000 | 6.9 times, the whole country 1.8 times |
 | Sweden | Västernorrland 31,000, Västerbotten 30,000 | 131,000 and 92,000 | 4.3 and 3.0 times, the whole country 1.8 times |
 | Norway | Troms 15,000, Finnmark 7,000 | 49,000 and 22,000 | 3.2 and 3.0 times, the whole country 2.0 times |
-| Scotland | Glasgow 24,000, Falkirk 9,000 | 631,000 and 62,000 | 27 and 6.9 times, too much even for Glasgow |
+| Scotland | Glasgow 24,000, Falkirk 9,000 | 631,000 and 62,000 | 27 and 6.9 times |
 | Lot in France | 388,000 | 283,000 | our own counts fall from 377,000 (1801) to 268,000 (1811). It may have become smaller in between |
 
 ## Repeat it
