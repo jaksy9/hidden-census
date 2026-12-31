@@ -167,7 +167,18 @@ RIGHT_1858 = {"Красноярскій", "Юрьевскій", "Цывильс�
 
 def soviet():
     rows = read("printed/ussr_1975.csv")
-    country, count = COUNTRY["RUS"], "oblasts of the USSR"
+    country = COUNTRY["RUS"]
+    # The book gives 1926 and 1939 inside the borders of those years. Which part of a region lay in them, by the districts of 1897:
+    inside, poland, romania = defaultdict(float), defaultdict(float), defaultdict(float)
+    for r in read("districts_1897.csv"):
+        region, q = r["region_id"], float(r["of_region"])
+        inside[region] += q                                                     # the rest was Finland
+        if r["governorate"] in ("Виленская губерния", "Гродненская губерния") or r["unit"] in ("Новогрудский", "Пинский"):
+            poland[region] += q                                                 # Poland from 1921 to 1939
+        if r["governorate"] == "Бессарабская губерния":
+            romania[region] += q                                                # Romania from 1918 to 1940
+    finland = {r: inside[r] for r in ("RUS:Leningrad", "RUS:Karelia")}
+    part = {1939: finland, 1926: finland | {r: 1 - poland[r] for r in ("BLR:Minsk", "BLR:Vitebsk")} | {"UKR:Odessa": 1 - romania["UKR:Odessa"]}}
     for year in (1926, 1939, 1959, 1970, 1974):
         number, total, republic = defaultdict(float), {}, ""
         kind = "estimate" if year == 1974 else "count"
@@ -198,7 +209,8 @@ def soviet():
             by_region["RUS:Arkhangel'sk"] -= 1000 * int(nenets)
         for region, n in sorted(by_region.items()):
             west = region in WEST and year == 1939
-            add(country, count, year, region, n, {region: 1}, "people, in thousands", "estimate" if west else kind, "ussr1975")
+            count = f"oblasts of the USSR {year}" if year in part else "oblasts of the USSR"
+            add(country, count, year, region, n, {region: part.get(year, {}).get(region, 1)}, "people, in thousands", "estimate" if west else kind, "ussr1975")
 
 
 # joined to the Soviet Union in 1939 or 1940: the number of 1939 is an estimate of the office
