@@ -59,9 +59,24 @@ def greece():
         add("Balkans", "Greece 1907", 1907, "GRC:" + region, sum(people[d] for d in names), ["GRC:" + region], counted, "britannica1911")
 
 
+def sweden():
+    """Every county at the end of 1850, 1900 and 1950. HANZE has moved them to the borders of today, our regions have the old ones."""
+    for year in (1850, 1870, 1900, 1950):
+        people = {}
+        rows = [r for r in read("sweden.csv") if int(r["year"]) == year]
+        for r in rows[:-1]:
+            people[r["region_id"]] = people.get(r["region_id"], 0) + int(r["people"])
+        if rows[-1]["county"] != "Summa" or len(rows) != 26 or sum(people.values()) != int(rows[-1]["people"]):
+            raise SystemExit(f"Sweden {year}: the counties do not add up to the printed total")
+        if year != 1870:        # 1870 is only for the comparison in ../hanze/compare.py
+            for region, number in people.items():
+                add("Sweden", f"Sweden {year}", year, region, number, [region], "people", "scb1969")
+
+
 def main(check):
     ireland()
     greece()
+    sweden()
     for name, table in (("counts.csv", counts), ("places.csv", places)):
         text = io.StringIO()
         csv.writer(text, lineterminator="\n").writerows(table)

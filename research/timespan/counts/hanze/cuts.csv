@@ -1,0 +1,16 @@
+region_id,counted_in,square_km,part_1870,part_1900,part_1930,part_1950,part_1960,part_2000,part_2020
+BGR:Kardzhali,BGR:Haskovo,838,0.070,0.067,0.049,0.049,0.049,0.035,0.032
+BGR:Razgrad,BGR:Ruse,249,0.142,0.142,0.146,0.146,0.146,0.147,0.147
+BGR:Vratsa,BGR:Pleven,500,0.140,0.139,0.137,0.137,0.137,0.126,0.122
+BGR:Yambol,BGR:Burgas,318,0.113,0.113,0.111,0.111,0.111,0.104,0.101
+BGR:Yambol,BGR:Haskovo,703,0.166,0.165,0.157,0.157,0.157,0.142,0.138
+HRV:Brodsko-Posavska,HRV:Osjecko-Baranjska,422,0.082,0.083,0.087,0.087,0.087,0.091,0.092
+HRV:Sisacko-Moslavacka,HRV:Karlovacka,363,0.082,0.083,0.089,0.089,0.089,0.094,0.095
+HRV:Sisacko-Moslavacka,HRV:Zagrebacka,481,0.169,0.165,0.151,0.151,0.151,0.142,0.141
+HRV:Zadarska,HRV:Licko-Senjska,1716,0.171,0.160,0.109,0.109,0.109,0.071,0.063
+HRV:Zadarska,HRV:Šibensko-Kninska,1113,0.182,0.182,0.185,0.185,0.185,0.185,0.185
+HUN:Veszprém,HUN:Zala,353,0.084,0.084,0.084,0.084,0.084,0.092,0.092
+LTU:Klaipedos,LTU:Taurages,393,0.063,0.061,0.051,0.051,0.051,0.040,0.037
+LTU:Šiauliai,LTU:Telšiai,287,0.024,0.023,0.020,0.020,0.020,0.016,0.015
+SWE:Västmanland,SWE:Uppsala,1288,0.088,0.084,0.069,0.069,0.069,0.054,0.051
+SWE:Västra Götaland,SWE:Jönköping,685,0.020,0.019,0.016,0.016,0.016,0.014,0.014

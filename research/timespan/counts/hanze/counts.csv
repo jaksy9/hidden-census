@@ -2398,13 +2398,13 @@ Balkans,"HANZE 2, 2000",2000,KOS:Dragaš and 3 more,343099,"people, estimated be
 Balkans,"HANZE 2, 2000",2000,KOS:Glogovac and 6 more,509216,"people, estimated between the censuses of 1991 and 2011",estimate,hanze2
 Balkans,"HANZE 2, 2000",2000,KOS:Kačanik and 3 more,193623,"people, estimated between the censuses of 1991 and 2011",estimate,hanze2
 Balkans,"HANZE 2, 2000",2000,KOS:Dečani and 2 more,218372,"people, estimated between the censuses of 1991 and 2011",estimate,hanze2
-Balkans,"HANZE 2, 2020",2020,KOS:Gnjilane and 2 more,161144,people,count,hanze2
-Balkans,"HANZE 2, 2020",2020,KOS:Kosovska Mitrovica and 5 more,224121,people,count,hanze2
-Balkans,"HANZE 2, 2020",2020,KOS:Istok and 2 more,180271,people,count,hanze2
-Balkans,"HANZE 2, 2020",2020,KOS:Dragaš and 3 more,349858,people,count,hanze2
-Balkans,"HANZE 2, 2020",2020,KOS:Glogovac and 6 more,497431,people,count,hanze2
-Balkans,"HANZE 2, 2020",2020,KOS:Kačanik and 3 more,185119,people,count,hanze2
-Balkans,"HANZE 2, 2020",2020,KOS:Dečani and 2 more,200244,people,count,hanze2
+Balkans,"HANZE 2, 2020",2020,KOS:Gnjilane and 2 more,161144,"people, estimated from the census of 2011",estimate,hanze2
+Balkans,"HANZE 2, 2020",2020,KOS:Kosovska Mitrovica and 5 more,224121,"people, estimated from the census of 2011",estimate,hanze2
+Balkans,"HANZE 2, 2020",2020,KOS:Istok and 2 more,180271,"people, estimated from the census of 2011",estimate,hanze2
+Balkans,"HANZE 2, 2020",2020,KOS:Dragaš and 3 more,349858,"people, estimated from the census of 2011",estimate,hanze2
+Balkans,"HANZE 2, 2020",2020,KOS:Glogovac and 6 more,497431,"people, estimated from the census of 2011",estimate,hanze2
+Balkans,"HANZE 2, 2020",2020,KOS:Kačanik and 3 more,185119,"people, estimated from the census of 2011",estimate,hanze2
+Balkans,"HANZE 2, 2020",2020,KOS:Dečani and 2 more,200244,"people, estimated from the census of 2011",estimate,hanze2
 Switzerland,"HANZE 2, 1870",1870,LIE:Eschen and 1 more,7521,people,count,hanze2
 Switzerland,"HANZE 2, 1900",1900,LIE:Eschen and 1 more,7564,people,count,hanze2
 Switzerland,"HANZE 2, 1930",1930,LIE:Eschen and 1 more,9948,people,count,hanze2
@@ -3119,69 +3119,6 @@ Balkans,"HANZE 2, 1900",1900,SVN:all,1268060,people,count,hanze2
 Balkans,"HANZE 2, 1950",1950,SVN:all,1474152,people,count,hanze2
 Balkans,"HANZE 2, 2000",2000,SVN:all,1990094,people,count,hanze2
 Balkans,"HANZE 2, 2020",2020,SVN:all,2108977,people,count,hanze2
-Sweden,"HANZE 2, 1870",1870,SWE:Blekinge,126037,people,count,hanze2
-Sweden,"HANZE 2, 1870",1870,SWE:Dalarna,175523,people,count,hanze2
-Sweden,"HANZE 2, 1870",1870,SWE:Gotland,54028,people,count,hanze2
-Sweden,"HANZE 2, 1870",1870,SWE:Gävleborg,147416,people,count,hanze2
-Sweden,"HANZE 2, 1870",1870,SWE:Halland,131152,people,count,hanze2
-Sweden,"HANZE 2, 1870",1870,SWE:Jämtland,74459,people,count,hanze2
-Sweden,"HANZE 2, 1870",1870,SWE:Jönköping,180700,people,count,hanze2
-Sweden,"HANZE 2, 1870",1870,SWE:Kalmar,235549,people,count,hanze2
-Sweden,"HANZE 2, 1870",1870,SWE:Kronoberg,152207,people,count,hanze2
-Sweden,"HANZE 2, 1870",1870,SWE:Norrbotten,76057,people,count,hanze2
-Sweden,"HANZE 2, 1870",1870,SWE:Skåne,537805,people,count,hanze2
-Sweden,"HANZE 2, 1870",1870,SWE:Stockholm,264657,people,count,hanze2
-Sweden,"HANZE 2, 1870",1870,SWE:Södermanland,133814,people,count,hanze2
-Sweden,"HANZE 2, 1870",1870,SWE:Uppsala,119793,people,count,hanze2
-Sweden,"HANZE 2, 1870",1870,SWE:Värmland,259291,people,count,hanze2
-Sweden,"HANZE 2, 1870",1870,SWE:Västerbotten,91759,people,count,hanze2
-Sweden,"HANZE 2, 1870",1870,SWE:Västernorrland,130531,people,count,hanze2
-Sweden,"HANZE 2, 1870",1870,SWE:Västmanland,105490,people,count,hanze2
-Sweden,"HANZE 2, 1870",1870,SWE:Västra Götaland,747614,people,count,hanze2
-Sweden,"HANZE 2, 1870",1870,SWE:Örebro,168087,people,count,hanze2
-Sweden,"HANZE 2, 1870",1870,SWE:Östergötland,256555,people,count,hanze2
-Sweden,"HANZE 2, 1900",1900,SWE:Blekinge,146302,people,count,hanze2
-Sweden,"HANZE 2, 1900",1900,SWE:Dalarna,217708,people,count,hanze2
-Sweden,"HANZE 2, 1900",1900,SWE:Gotland,52781,people,count,hanze2
-Sweden,"HANZE 2, 1900",1900,SWE:Gävleborg,238048,people,count,hanze2
-Sweden,"HANZE 2, 1900",1900,SWE:Halland,146120,people,count,hanze2
-Sweden,"HANZE 2, 1900",1900,SWE:Jämtland,117751,people,count,hanze2
-Sweden,"HANZE 2, 1900",1900,SWE:Jönköping,204044,people,count,hanze2
-Sweden,"HANZE 2, 1900",1900,SWE:Kalmar,230090,people,count,hanze2
-Sweden,"HANZE 2, 1900",1900,SWE:Kronoberg,152497,people,count,hanze2
-Sweden,"HANZE 2, 1900",1900,SWE:Norrbotten,134769,people,count,hanze2
-Sweden,"HANZE 2, 1900",1900,SWE:Skåne,628472,people,count,hanze2
-Sweden,"HANZE 2, 1900",1900,SWE:Stockholm,469036,people,count,hanze2
-Sweden,"HANZE 2, 1900",1900,SWE:Södermanland,164660,people,count,hanze2
-Sweden,"HANZE 2, 1900",1900,SWE:Uppsala,147667,people,count,hanze2
-Sweden,"HANZE 2, 1900",1900,SWE:Värmland,253301,people,count,hanze2
-Sweden,"HANZE 2, 1900",1900,SWE:Västerbotten,143735,people,count,hanze2
-Sweden,"HANZE 2, 1900",1900,SWE:Västernorrland,225374,people,count,hanze2
-Sweden,"HANZE 2, 1900",1900,SWE:Västmanland,137212,people,count,hanze2
-Sweden,"HANZE 2, 1900",1900,SWE:Västra Götaland,849471,people,count,hanze2
-Sweden,"HANZE 2, 1900",1900,SWE:Örebro,195333,people,count,hanze2
-Sweden,"HANZE 2, 1900",1900,SWE:Östergötland,282069,people,count,hanze2
-Sweden,"HANZE 2, 1950",1950,SWE:Blekinge,146090,people,count,hanze2
-Sweden,"HANZE 2, 1950",1950,SWE:Dalarna,267081,people,count,hanze2
-Sweden,"HANZE 2, 1950",1950,SWE:Gotland,58995,people,count,hanze2
-Sweden,"HANZE 2, 1950",1950,SWE:Gävleborg,284934,people,count,hanze2
-Sweden,"HANZE 2, 1950",1950,SWE:Halland,168732,people,count,hanze2
-Sweden,"HANZE 2, 1950",1950,SWE:Jämtland,152438,people,count,hanze2
-Sweden,"HANZE 2, 1950",1950,SWE:Jönköping,273057,people,count,hanze2
-Sweden,"HANZE 2, 1950",1950,SWE:Kalmar,239572,people,count,hanze2
-Sweden,"HANZE 2, 1950",1950,SWE:Kronoberg,151220,people,count,hanze2
-Sweden,"HANZE 2, 1950",1950,SWE:Norrbotten,241489,people,count,hanze2
-Sweden,"HANZE 2, 1950",1950,SWE:Skåne,841891,people,count,hanze2
-Sweden,"HANZE 2, 1950",1950,SWE:Stockholm,1091756,people,count,hanze2
-Sweden,"HANZE 2, 1950",1950,SWE:Södermanland,210679,people,count,hanze2
-Sweden,"HANZE 2, 1950",1950,SWE:Uppsala,184562,people,count,hanze2
-Sweden,"HANZE 2, 1950",1950,SWE:Värmland,280582,people,count,hanze2
-Sweden,"HANZE 2, 1950",1950,SWE:Västerbotten,231750,people,count,hanze2
-Sweden,"HANZE 2, 1950",1950,SWE:Västernorrland,275546,people,count,hanze2
-Sweden,"HANZE 2, 1950",1950,SWE:Västmanland,188555,people,count,hanze2
-Sweden,"HANZE 2, 1950",1950,SWE:Västra Götaland,1154053,people,count,hanze2
-Sweden,"HANZE 2, 1950",1950,SWE:Örebro,247710,people,count,hanze2
-Sweden,"HANZE 2, 1950",1950,SWE:Östergötland,351138,people,count,hanze2
 Sweden,"HANZE 2, 2000",2000,SWE:Blekinge,150392,people,count,hanze2
 Sweden,"HANZE 2, 2000",2000,SWE:Dalarna,278259,people,count,hanze2
 Sweden,"HANZE 2, 2000",2000,SWE:Gotland,57313,people,count,hanze2

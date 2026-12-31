@@ -204,19 +204,24 @@ Belgium and Luxembourg,"HANZE 2, 2020",BEL:Walloon Brabant,BEL:Walloon Brabant,1
 Belgium and Luxembourg,"HANZE 2, 2020",BEL:West Flanders,BEL:West Flanders,1
 Balkans,"HANZE 2, 1930",BGR:Blagoevgrad,BGR:Blagoevgrad,1
 Balkans,"HANZE 2, 1930",BGR:Burgas,BGR:Burgas,1
+Balkans,"HANZE 2, 1930",BGR:Burgas,BGR:Yambol,0.111
 Balkans,"HANZE 2, 1930",BGR:Dobrich,BGR:Dobrich,1
 Balkans,"HANZE 2, 1930",BGR:Gabrovo,BGR:Gabrovo,1
 Balkans,"HANZE 2, 1930",BGR:Haskovo,BGR:Haskovo,1
-Balkans,"HANZE 2, 1930",BGR:Kardzhali,BGR:Kardzhali,1
+Balkans,"HANZE 2, 1930",BGR:Haskovo,BGR:Kardzhali,0.049
+Balkans,"HANZE 2, 1930",BGR:Haskovo,BGR:Yambol,0.157
+Balkans,"HANZE 2, 1930",BGR:Kardzhali,BGR:Kardzhali,0.951
 Balkans,"HANZE 2, 1930",BGR:Kyustendil,BGR:Kyustendil,1
 Balkans,"HANZE 2, 1930",BGR:Lovech,BGR:Lovech,1
 Balkans,"HANZE 2, 1930",BGR:Montana,BGR:Montana,1
 Balkans,"HANZE 2, 1930",BGR:Pazardzhik,BGR:Pazardzhik,1
 Balkans,"HANZE 2, 1930",BGR:Pernik,BGR:Pernik,1
 Balkans,"HANZE 2, 1930",BGR:Pleven,BGR:Pleven,1
+Balkans,"HANZE 2, 1930",BGR:Pleven,BGR:Vratsa,0.137
 Balkans,"HANZE 2, 1930",BGR:Plovdiv,BGR:Plovdiv,1
-Balkans,"HANZE 2, 1930",BGR:Razgrad,BGR:Razgrad,1
+Balkans,"HANZE 2, 1930",BGR:Razgrad,BGR:Razgrad,0.854
 Balkans,"HANZE 2, 1930",BGR:Ruse,BGR:Ruse,1
+Balkans,"HANZE 2, 1930",BGR:Ruse,BGR:Razgrad,0.146
 Balkans,"HANZE 2, 1930",BGR:Shumen,BGR:Shumen,1
 Balkans,"HANZE 2, 1930",BGR:Silistra,BGR:Silistra,1
 Balkans,"HANZE 2, 1930",BGR:Sliven,BGR:Sliven,1
@@ -227,23 +232,28 @@ Balkans,"HANZE 2, 1930",BGR:Targovishte,BGR:Targovishte,1
 Balkans,"HANZE 2, 1930",BGR:Varna,BGR:Varna,1
 Balkans,"HANZE 2, 1930",BGR:Veliko Tarnovo,BGR:Veliko Tarnovo,1
 Balkans,"HANZE 2, 1930",BGR:Vidin,BGR:Vidin,1
-Balkans,"HANZE 2, 1930",BGR:Vratsa,BGR:Vratsa,1
-Balkans,"HANZE 2, 1930",BGR:Yambol,BGR:Yambol,1
+Balkans,"HANZE 2, 1930",BGR:Vratsa,BGR:Vratsa,0.863
+Balkans,"HANZE 2, 1930",BGR:Yambol,BGR:Yambol,0.732
 Balkans,"HANZE 2, 1950",BGR:Blagoevgrad,BGR:Blagoevgrad,1
 Balkans,"HANZE 2, 1950",BGR:Burgas,BGR:Burgas,1
+Balkans,"HANZE 2, 1950",BGR:Burgas,BGR:Yambol,0.111
 Balkans,"HANZE 2, 1950",BGR:Dobrich,BGR:Dobrich,1
 Balkans,"HANZE 2, 1950",BGR:Gabrovo,BGR:Gabrovo,1
 Balkans,"HANZE 2, 1950",BGR:Haskovo,BGR:Haskovo,1
-Balkans,"HANZE 2, 1950",BGR:Kardzhali,BGR:Kardzhali,1
+Balkans,"HANZE 2, 1950",BGR:Haskovo,BGR:Kardzhali,0.049
+Balkans,"HANZE 2, 1950",BGR:Haskovo,BGR:Yambol,0.157
+Balkans,"HANZE 2, 1950",BGR:Kardzhali,BGR:Kardzhali,0.951
 Balkans,"HANZE 2, 1950",BGR:Kyustendil,BGR:Kyustendil,1
 Balkans,"HANZE 2, 1950",BGR:Lovech,BGR:Lovech,1
 Balkans,"HANZE 2, 1950",BGR:Montana,BGR:Montana,1
 Balkans,"HANZE 2, 1950",BGR:Pazardzhik,BGR:Pazardzhik,1
 Balkans,"HANZE 2, 1950",BGR:Pernik,BGR:Pernik,1
 Balkans,"HANZE 2, 1950",BGR:Pleven,BGR:Pleven,1
+Balkans,"HANZE 2, 1950",BGR:Pleven,BGR:Vratsa,0.137
 Balkans,"HANZE 2, 1950",BGR:Plovdiv,BGR:Plovdiv,1
-Balkans,"HANZE 2, 1950",BGR:Razgrad,BGR:Razgrad,1
+Balkans,"HANZE 2, 1950",BGR:Razgrad,BGR:Razgrad,0.854
 Balkans,"HANZE 2, 1950",BGR:Ruse,BGR:Ruse,1
+Balkans,"HANZE 2, 1950",BGR:Ruse,BGR:Razgrad,0.146
 Balkans,"HANZE 2, 1950",BGR:Shumen,BGR:Shumen,1
 Balkans,"HANZE 2, 1950",BGR:Silistra,BGR:Silistra,1
 Balkans,"HANZE 2, 1950",BGR:Sliven,BGR:Sliven,1
@@ -254,23 +264,28 @@ Balkans,"HANZE 2, 1950",BGR:Targovishte,BGR:Targovishte,1
 Balkans,"HANZE 2, 1950",BGR:Varna,BGR:Varna,1
 Balkans,"HANZE 2, 1950",BGR:Veliko Tarnovo,BGR:Veliko Tarnovo,1
 Balkans,"HANZE 2, 1950",BGR:Vidin,BGR:Vidin,1
-Balkans,"HANZE 2, 1950",BGR:Vratsa,BGR:Vratsa,1
-Balkans,"HANZE 2, 1950",BGR:Yambol,BGR:Yambol,1
+Balkans,"HANZE 2, 1950",BGR:Vratsa,BGR:Vratsa,0.863
+Balkans,"HANZE 2, 1950",BGR:Yambol,BGR:Yambol,0.732
 Balkans,"HANZE 2, 2000",BGR:Blagoevgrad,BGR:Blagoevgrad,1
 Balkans,"HANZE 2, 2000",BGR:Burgas,BGR:Burgas,1
+Balkans,"HANZE 2, 2000",BGR:Burgas,BGR:Yambol,0.104
 Balkans,"HANZE 2, 2000",BGR:Dobrich,BGR:Dobrich,1
 Balkans,"HANZE 2, 2000",BGR:Gabrovo,BGR:Gabrovo,1
 Balkans,"HANZE 2, 2000",BGR:Haskovo,BGR:Haskovo,1
-Balkans,"HANZE 2, 2000",BGR:Kardzhali,BGR:Kardzhali,1
+Balkans,"HANZE 2, 2000",BGR:Haskovo,BGR:Kardzhali,0.035
+Balkans,"HANZE 2, 2000",BGR:Haskovo,BGR:Yambol,0.142
+Balkans,"HANZE 2, 2000",BGR:Kardzhali,BGR:Kardzhali,0.965
 Balkans,"HANZE 2, 2000",BGR:Kyustendil,BGR:Kyustendil,1
 Balkans,"HANZE 2, 2000",BGR:Lovech,BGR:Lovech,1
 Balkans,"HANZE 2, 2000",BGR:Montana,BGR:Montana,1
 Balkans,"HANZE 2, 2000",BGR:Pazardzhik,BGR:Pazardzhik,1
 Balkans,"HANZE 2, 2000",BGR:Pernik,BGR:Pernik,1
 Balkans,"HANZE 2, 2000",BGR:Pleven,BGR:Pleven,1
+Balkans,"HANZE 2, 2000",BGR:Pleven,BGR:Vratsa,0.126
 Balkans,"HANZE 2, 2000",BGR:Plovdiv,BGR:Plovdiv,1
-Balkans,"HANZE 2, 2000",BGR:Razgrad,BGR:Razgrad,1
+Balkans,"HANZE 2, 2000",BGR:Razgrad,BGR:Razgrad,0.853
 Balkans,"HANZE 2, 2000",BGR:Ruse,BGR:Ruse,1
+Balkans,"HANZE 2, 2000",BGR:Ruse,BGR:Razgrad,0.147
 Balkans,"HANZE 2, 2000",BGR:Shumen,BGR:Shumen,1
 Balkans,"HANZE 2, 2000",BGR:Silistra,BGR:Silistra,1
 Balkans,"HANZE 2, 2000",BGR:Sliven,BGR:Sliven,1
@@ -281,23 +296,28 @@ Balkans,"HANZE 2, 2000",BGR:Targovishte,BGR:Targovishte,1
 Balkans,"HANZE 2, 2000",BGR:Varna,BGR:Varna,1
 Balkans,"HANZE 2, 2000",BGR:Veliko Tarnovo,BGR:Veliko Tarnovo,1
 Balkans,"HANZE 2, 2000",BGR:Vidin,BGR:Vidin,1
-Balkans,"HANZE 2, 2000",BGR:Vratsa,BGR:Vratsa,1
-Balkans,"HANZE 2, 2000",BGR:Yambol,BGR:Yambol,1
+Balkans,"HANZE 2, 2000",BGR:Vratsa,BGR:Vratsa,0.874
+Balkans,"HANZE 2, 2000",BGR:Yambol,BGR:Yambol,0.754
 Balkans,"HANZE 2, 2020",BGR:Blagoevgrad,BGR:Blagoevgrad,1
 Balkans,"HANZE 2, 2020",BGR:Burgas,BGR:Burgas,1
+Balkans,"HANZE 2, 2020",BGR:Burgas,BGR:Yambol,0.101
 Balkans,"HANZE 2, 2020",BGR:Dobrich,BGR:Dobrich,1
 Balkans,"HANZE 2, 2020",BGR:Gabrovo,BGR:Gabrovo,1
 Balkans,"HANZE 2, 2020",BGR:Haskovo,BGR:Haskovo,1
-Balkans,"HANZE 2, 2020",BGR:Kardzhali,BGR:Kardzhali,1
+Balkans,"HANZE 2, 2020",BGR:Haskovo,BGR:Kardzhali,0.032
+Balkans,"HANZE 2, 2020",BGR:Haskovo,BGR:Yambol,0.138
+Balkans,"HANZE 2, 2020",BGR:Kardzhali,BGR:Kardzhali,0.968
 Balkans,"HANZE 2, 2020",BGR:Kyustendil,BGR:Kyustendil,1
 Balkans,"HANZE 2, 2020",BGR:Lovech,BGR:Lovech,1
 Balkans,"HANZE 2, 2020",BGR:Montana,BGR:Montana,1
 Balkans,"HANZE 2, 2020",BGR:Pazardzhik,BGR:Pazardzhik,1
 Balkans,"HANZE 2, 2020",BGR:Pernik,BGR:Pernik,1
 Balkans,"HANZE 2, 2020",BGR:Pleven,BGR:Pleven,1
+Balkans,"HANZE 2, 2020",BGR:Pleven,BGR:Vratsa,0.122
 Balkans,"HANZE 2, 2020",BGR:Plovdiv,BGR:Plovdiv,1
-Balkans,"HANZE 2, 2020",BGR:Razgrad,BGR:Razgrad,1
+Balkans,"HANZE 2, 2020",BGR:Razgrad,BGR:Razgrad,0.853
 Balkans,"HANZE 2, 2020",BGR:Ruse,BGR:Ruse,1
+Balkans,"HANZE 2, 2020",BGR:Ruse,BGR:Razgrad,0.147
 Balkans,"HANZE 2, 2020",BGR:Shumen,BGR:Shumen,1
 Balkans,"HANZE 2, 2020",BGR:Silistra,BGR:Silistra,1
 Balkans,"HANZE 2, 2020",BGR:Sliven,BGR:Sliven,1
@@ -308,8 +328,8 @@ Balkans,"HANZE 2, 2020",BGR:Targovishte,BGR:Targovishte,1
 Balkans,"HANZE 2, 2020",BGR:Varna,BGR:Varna,1
 Balkans,"HANZE 2, 2020",BGR:Veliko Tarnovo,BGR:Veliko Tarnovo,1
 Balkans,"HANZE 2, 2020",BGR:Vidin,BGR:Vidin,1
-Balkans,"HANZE 2, 2020",BGR:Vratsa,BGR:Vratsa,1
-Balkans,"HANZE 2, 2020",BGR:Yambol,BGR:Yambol,1
+Balkans,"HANZE 2, 2020",BGR:Vratsa,BGR:Vratsa,0.878
+Balkans,"HANZE 2, 2020",BGR:Yambol,BGR:Yambol,0.761
 Balkans,"HANZE 2, 1900",BIH:Banja Luka and 14 more,BIH:Banja Luka,1
 Balkans,"HANZE 2, 1900",BIH:Banja Luka and 14 more,BIH:Bijeljina,1
 Balkans,"HANZE 2, 1900",BIH:Banja Luka and 14 more,BIH:Central Bosnia,1
@@ -1654,95 +1674,120 @@ Balkans,"HANZE 2, 2020",GRC:Stereá Elláda,GRC:Stereá Elláda,1
 Balkans,"HANZE 2, 2020",GRC:Thessalia,GRC:Thessalia,1
 Balkans,"HANZE 2, 2020",GRC:Voreio Aigaio,GRC:Voreio Aigaio,1
 Balkans,"HANZE 2, 1870",HRV:Bjelovarsko-bilogorska,HRV:Bjelovarsko-bilogorska,1
-Balkans,"HANZE 2, 1870",HRV:Brodsko-Posavska,HRV:Brodsko-Posavska,1
+Balkans,"HANZE 2, 1870",HRV:Brodsko-Posavska,HRV:Brodsko-Posavska,0.918
 Balkans,"HANZE 2, 1870",HRV:Dubrovacko-Neretvanska,HRV:Dubrovacko-Neretvanska,1
 Balkans,"HANZE 2, 1870",HRV:Istarska,HRV:Istarska,1
 Balkans,"HANZE 2, 1870",HRV:Karlovacka,HRV:Karlovacka,1
+Balkans,"HANZE 2, 1870",HRV:Karlovacka,HRV:Sisacko-Moslavacka,0.082
 Balkans,"HANZE 2, 1870",HRV:Koprivničko-Križevačka,HRV:Koprivničko-Križevačka,1
 Balkans,"HANZE 2, 1870",HRV:Krapinsko-Zagorska,HRV:Krapinsko-Zagorska,1
 Balkans,"HANZE 2, 1870",HRV:Licko-Senjska,HRV:Licko-Senjska,1
+Balkans,"HANZE 2, 1870",HRV:Licko-Senjska,HRV:Zadarska,0.171
 Balkans,"HANZE 2, 1870",HRV:Osjecko-Baranjska,HRV:Osjecko-Baranjska,1
+Balkans,"HANZE 2, 1870",HRV:Osjecko-Baranjska,HRV:Brodsko-Posavska,0.082
 Balkans,"HANZE 2, 1870",HRV:Primorsko-Goranska,HRV:Primorsko-Goranska,1
-Balkans,"HANZE 2, 1870",HRV:Sisacko-Moslavacka,HRV:Sisacko-Moslavacka,1
+Balkans,"HANZE 2, 1870",HRV:Sisacko-Moslavacka,HRV:Sisacko-Moslavacka,0.749
 Balkans,"HANZE 2, 1870",HRV:Splitsko-Dalmatinska,HRV:Splitsko-Dalmatinska,1
 Balkans,"HANZE 2, 1870",HRV:Varaždinska,HRV:Varaždinska,1
 Balkans,"HANZE 2, 1870",HRV:Viroviticko-Podravska,HRV:Viroviticko-Podravska,1
 Balkans,"HANZE 2, 1870",HRV:Vukovarsko-Srijemska,HRV:Vukovarsko-Srijemska,1
-Balkans,"HANZE 2, 1870",HRV:Zadarska,HRV:Zadarska,1
+Balkans,"HANZE 2, 1870",HRV:Zadarska,HRV:Zadarska,0.647
 Balkans,"HANZE 2, 1870",HRV:Zagrebacka,HRV:Zagrebacka,1
+Balkans,"HANZE 2, 1870",HRV:Zagrebacka,HRV:Sisacko-Moslavacka,0.169
 Balkans,"HANZE 2, 1870",HRV:Šibensko-Kninska,HRV:Šibensko-Kninska,1
+Balkans,"HANZE 2, 1870",HRV:Šibensko-Kninska,HRV:Zadarska,0.182
 Balkans,"HANZE 2, 1900",HRV:Bjelovarsko-bilogorska,HRV:Bjelovarsko-bilogorska,1
-Balkans,"HANZE 2, 1900",HRV:Brodsko-Posavska,HRV:Brodsko-Posavska,1
+Balkans,"HANZE 2, 1900",HRV:Brodsko-Posavska,HRV:Brodsko-Posavska,0.917
 Balkans,"HANZE 2, 1900",HRV:Dubrovacko-Neretvanska,HRV:Dubrovacko-Neretvanska,1
 Balkans,"HANZE 2, 1900",HRV:Istarska,HRV:Istarska,1
 Balkans,"HANZE 2, 1900",HRV:Karlovacka,HRV:Karlovacka,1
+Balkans,"HANZE 2, 1900",HRV:Karlovacka,HRV:Sisacko-Moslavacka,0.083
 Balkans,"HANZE 2, 1900",HRV:Koprivničko-Križevačka,HRV:Koprivničko-Križevačka,1
 Balkans,"HANZE 2, 1900",HRV:Krapinsko-Zagorska,HRV:Krapinsko-Zagorska,1
 Balkans,"HANZE 2, 1900",HRV:Licko-Senjska,HRV:Licko-Senjska,1
+Balkans,"HANZE 2, 1900",HRV:Licko-Senjska,HRV:Zadarska,0.16
 Balkans,"HANZE 2, 1900",HRV:Osjecko-Baranjska,HRV:Osjecko-Baranjska,1
+Balkans,"HANZE 2, 1900",HRV:Osjecko-Baranjska,HRV:Brodsko-Posavska,0.083
 Balkans,"HANZE 2, 1900",HRV:Primorsko-Goranska,HRV:Primorsko-Goranska,1
-Balkans,"HANZE 2, 1900",HRV:Sisacko-Moslavacka,HRV:Sisacko-Moslavacka,1
+Balkans,"HANZE 2, 1900",HRV:Sisacko-Moslavacka,HRV:Sisacko-Moslavacka,0.752
 Balkans,"HANZE 2, 1900",HRV:Splitsko-Dalmatinska,HRV:Splitsko-Dalmatinska,1
 Balkans,"HANZE 2, 1900",HRV:Varaždinska,HRV:Varaždinska,1
 Balkans,"HANZE 2, 1900",HRV:Viroviticko-Podravska,HRV:Viroviticko-Podravska,1
 Balkans,"HANZE 2, 1900",HRV:Vukovarsko-Srijemska,HRV:Vukovarsko-Srijemska,1
-Balkans,"HANZE 2, 1900",HRV:Zadarska,HRV:Zadarska,1
+Balkans,"HANZE 2, 1900",HRV:Zadarska,HRV:Zadarska,0.658
 Balkans,"HANZE 2, 1900",HRV:Zagrebacka,HRV:Zagrebacka,1
+Balkans,"HANZE 2, 1900",HRV:Zagrebacka,HRV:Sisacko-Moslavacka,0.165
 Balkans,"HANZE 2, 1900",HRV:Šibensko-Kninska,HRV:Šibensko-Kninska,1
+Balkans,"HANZE 2, 1900",HRV:Šibensko-Kninska,HRV:Zadarska,0.182
 Balkans,"HANZE 2, 1950",HRV:Bjelovarsko-bilogorska,HRV:Bjelovarsko-bilogorska,1
-Balkans,"HANZE 2, 1950",HRV:Brodsko-Posavska,HRV:Brodsko-Posavska,1
+Balkans,"HANZE 2, 1950",HRV:Brodsko-Posavska,HRV:Brodsko-Posavska,0.913
 Balkans,"HANZE 2, 1950",HRV:Dubrovacko-Neretvanska,HRV:Dubrovacko-Neretvanska,1
 Balkans,"HANZE 2, 1950",HRV:Istarska,HRV:Istarska,1
 Balkans,"HANZE 2, 1950",HRV:Karlovacka,HRV:Karlovacka,1
+Balkans,"HANZE 2, 1950",HRV:Karlovacka,HRV:Sisacko-Moslavacka,0.089
 Balkans,"HANZE 2, 1950",HRV:Koprivničko-Križevačka,HRV:Koprivničko-Križevačka,1
 Balkans,"HANZE 2, 1950",HRV:Krapinsko-Zagorska,HRV:Krapinsko-Zagorska,1
 Balkans,"HANZE 2, 1950",HRV:Licko-Senjska,HRV:Licko-Senjska,1
+Balkans,"HANZE 2, 1950",HRV:Licko-Senjska,HRV:Zadarska,0.109
 Balkans,"HANZE 2, 1950",HRV:Osjecko-Baranjska,HRV:Osjecko-Baranjska,1
+Balkans,"HANZE 2, 1950",HRV:Osjecko-Baranjska,HRV:Brodsko-Posavska,0.087
 Balkans,"HANZE 2, 1950",HRV:Primorsko-Goranska,HRV:Primorsko-Goranska,1
-Balkans,"HANZE 2, 1950",HRV:Sisacko-Moslavacka,HRV:Sisacko-Moslavacka,1
+Balkans,"HANZE 2, 1950",HRV:Sisacko-Moslavacka,HRV:Sisacko-Moslavacka,0.76
 Balkans,"HANZE 2, 1950",HRV:Splitsko-Dalmatinska,HRV:Splitsko-Dalmatinska,1
 Balkans,"HANZE 2, 1950",HRV:Varaždinska,HRV:Varaždinska,1
 Balkans,"HANZE 2, 1950",HRV:Viroviticko-Podravska,HRV:Viroviticko-Podravska,1
 Balkans,"HANZE 2, 1950",HRV:Vukovarsko-Srijemska,HRV:Vukovarsko-Srijemska,1
-Balkans,"HANZE 2, 1950",HRV:Zadarska,HRV:Zadarska,1
+Balkans,"HANZE 2, 1950",HRV:Zadarska,HRV:Zadarska,0.706
 Balkans,"HANZE 2, 1950",HRV:Zagrebacka,HRV:Zagrebacka,1
+Balkans,"HANZE 2, 1950",HRV:Zagrebacka,HRV:Sisacko-Moslavacka,0.151
 Balkans,"HANZE 2, 1950",HRV:Šibensko-Kninska,HRV:Šibensko-Kninska,1
+Balkans,"HANZE 2, 1950",HRV:Šibensko-Kninska,HRV:Zadarska,0.185
 Balkans,"HANZE 2, 2000",HRV:Bjelovarsko-bilogorska,HRV:Bjelovarsko-bilogorska,1
-Balkans,"HANZE 2, 2000",HRV:Brodsko-Posavska,HRV:Brodsko-Posavska,1
+Balkans,"HANZE 2, 2000",HRV:Brodsko-Posavska,HRV:Brodsko-Posavska,0.909
 Balkans,"HANZE 2, 2000",HRV:Dubrovacko-Neretvanska,HRV:Dubrovacko-Neretvanska,1
 Balkans,"HANZE 2, 2000",HRV:Istarska,HRV:Istarska,1
 Balkans,"HANZE 2, 2000",HRV:Karlovacka,HRV:Karlovacka,1
+Balkans,"HANZE 2, 2000",HRV:Karlovacka,HRV:Sisacko-Moslavacka,0.094
 Balkans,"HANZE 2, 2000",HRV:Koprivničko-Križevačka,HRV:Koprivničko-Križevačka,1
 Balkans,"HANZE 2, 2000",HRV:Krapinsko-Zagorska,HRV:Krapinsko-Zagorska,1
 Balkans,"HANZE 2, 2000",HRV:Licko-Senjska,HRV:Licko-Senjska,1
+Balkans,"HANZE 2, 2000",HRV:Licko-Senjska,HRV:Zadarska,0.071
 Balkans,"HANZE 2, 2000",HRV:Osjecko-Baranjska,HRV:Osjecko-Baranjska,1
+Balkans,"HANZE 2, 2000",HRV:Osjecko-Baranjska,HRV:Brodsko-Posavska,0.091
 Balkans,"HANZE 2, 2000",HRV:Primorsko-Goranska,HRV:Primorsko-Goranska,1
-Balkans,"HANZE 2, 2000",HRV:Sisacko-Moslavacka,HRV:Sisacko-Moslavacka,1
+Balkans,"HANZE 2, 2000",HRV:Sisacko-Moslavacka,HRV:Sisacko-Moslavacka,0.764
 Balkans,"HANZE 2, 2000",HRV:Splitsko-Dalmatinska,HRV:Splitsko-Dalmatinska,1
 Balkans,"HANZE 2, 2000",HRV:Varaždinska,HRV:Varaždinska,1
 Balkans,"HANZE 2, 2000",HRV:Viroviticko-Podravska,HRV:Viroviticko-Podravska,1
 Balkans,"HANZE 2, 2000",HRV:Vukovarsko-Srijemska,HRV:Vukovarsko-Srijemska,1
-Balkans,"HANZE 2, 2000",HRV:Zadarska,HRV:Zadarska,1
+Balkans,"HANZE 2, 2000",HRV:Zadarska,HRV:Zadarska,0.744
 Balkans,"HANZE 2, 2000",HRV:Zagrebacka,HRV:Zagrebacka,1
+Balkans,"HANZE 2, 2000",HRV:Zagrebacka,HRV:Sisacko-Moslavacka,0.142
 Balkans,"HANZE 2, 2000",HRV:Šibensko-Kninska,HRV:Šibensko-Kninska,1
+Balkans,"HANZE 2, 2000",HRV:Šibensko-Kninska,HRV:Zadarska,0.185
 Balkans,"HANZE 2, 2020",HRV:Bjelovarsko-bilogorska,HRV:Bjelovarsko-bilogorska,1
-Balkans,"HANZE 2, 2020",HRV:Brodsko-Posavska,HRV:Brodsko-Posavska,1
+Balkans,"HANZE 2, 2020",HRV:Brodsko-Posavska,HRV:Brodsko-Posavska,0.908
 Balkans,"HANZE 2, 2020",HRV:Dubrovacko-Neretvanska,HRV:Dubrovacko-Neretvanska,1
 Balkans,"HANZE 2, 2020",HRV:Istarska,HRV:Istarska,1
 Balkans,"HANZE 2, 2020",HRV:Karlovacka,HRV:Karlovacka,1
+Balkans,"HANZE 2, 2020",HRV:Karlovacka,HRV:Sisacko-Moslavacka,0.095
 Balkans,"HANZE 2, 2020",HRV:Koprivničko-Križevačka,HRV:Koprivničko-Križevačka,1
 Balkans,"HANZE 2, 2020",HRV:Krapinsko-Zagorska,HRV:Krapinsko-Zagorska,1
 Balkans,"HANZE 2, 2020",HRV:Licko-Senjska,HRV:Licko-Senjska,1
+Balkans,"HANZE 2, 2020",HRV:Licko-Senjska,HRV:Zadarska,0.063
 Balkans,"HANZE 2, 2020",HRV:Osjecko-Baranjska,HRV:Osjecko-Baranjska,1
+Balkans,"HANZE 2, 2020",HRV:Osjecko-Baranjska,HRV:Brodsko-Posavska,0.092
 Balkans,"HANZE 2, 2020",HRV:Primorsko-Goranska,HRV:Primorsko-Goranska,1
-Balkans,"HANZE 2, 2020",HRV:Sisacko-Moslavacka,HRV:Sisacko-Moslavacka,1
+Balkans,"HANZE 2, 2020",HRV:Sisacko-Moslavacka,HRV:Sisacko-Moslavacka,0.764
 Balkans,"HANZE 2, 2020",HRV:Splitsko-Dalmatinska,HRV:Splitsko-Dalmatinska,1
 Balkans,"HANZE 2, 2020",HRV:Varaždinska,HRV:Varaždinska,1
 Balkans,"HANZE 2, 2020",HRV:Viroviticko-Podravska,HRV:Viroviticko-Podravska,1
 Balkans,"HANZE 2, 2020",HRV:Vukovarsko-Srijemska,HRV:Vukovarsko-Srijemska,1
-Balkans,"HANZE 2, 2020",HRV:Zadarska,HRV:Zadarska,1
+Balkans,"HANZE 2, 2020",HRV:Zadarska,HRV:Zadarska,0.752
 Balkans,"HANZE 2, 2020",HRV:Zagrebacka,HRV:Zagrebacka,1
+Balkans,"HANZE 2, 2020",HRV:Zagrebacka,HRV:Sisacko-Moslavacka,0.141
 Balkans,"HANZE 2, 2020",HRV:Šibensko-Kninska,HRV:Šibensko-Kninska,1
+Balkans,"HANZE 2, 2020",HRV:Šibensko-Kninska,HRV:Zadarska,0.185
 Hungary,"HANZE 2, 1870",HUN:Baranya,HUN:Baranya,1
 Hungary,"HANZE 2, 1870",HUN:Borsod-Abaúj-Zemplén,HUN:Borsod-Abaúj-Zemplén,1
 Hungary,"HANZE 2, 1870",HUN:Bács-Kiskun,HUN:Bács-Kiskun,1
@@ -1760,8 +1805,9 @@ Hungary,"HANZE 2, 1870",HUN:Somogy,HUN:Somogy,1
 Hungary,"HANZE 2, 1870",HUN:Szabolcs-Szatmár-Bereg,HUN:Szabolcs-Szatmár-Bereg,1
 Hungary,"HANZE 2, 1870",HUN:Tolna,HUN:Tolna,1
 Hungary,"HANZE 2, 1870",HUN:Vas,HUN:Vas,1
-Hungary,"HANZE 2, 1870",HUN:Veszprém,HUN:Veszprém,1
+Hungary,"HANZE 2, 1870",HUN:Veszprém,HUN:Veszprém,0.916
 Hungary,"HANZE 2, 1870",HUN:Zala,HUN:Zala,1
+Hungary,"HANZE 2, 1870",HUN:Zala,HUN:Veszprém,0.084
 Hungary,"HANZE 2, 1900",HUN:Baranya,HUN:Baranya,1
 Hungary,"HANZE 2, 1900",HUN:Borsod-Abaúj-Zemplén,HUN:Borsod-Abaúj-Zemplén,1
 Hungary,"HANZE 2, 1900",HUN:Bács-Kiskun,HUN:Bács-Kiskun,1
@@ -1779,8 +1825,9 @@ Hungary,"HANZE 2, 1900",HUN:Somogy,HUN:Somogy,1
 Hungary,"HANZE 2, 1900",HUN:Szabolcs-Szatmár-Bereg,HUN:Szabolcs-Szatmár-Bereg,1
 Hungary,"HANZE 2, 1900",HUN:Tolna,HUN:Tolna,1
 Hungary,"HANZE 2, 1900",HUN:Vas,HUN:Vas,1
-Hungary,"HANZE 2, 1900",HUN:Veszprém,HUN:Veszprém,1
+Hungary,"HANZE 2, 1900",HUN:Veszprém,HUN:Veszprém,0.916
 Hungary,"HANZE 2, 1900",HUN:Zala,HUN:Zala,1
+Hungary,"HANZE 2, 1900",HUN:Zala,HUN:Veszprém,0.084
 Hungary,"HANZE 2, 1950",HUN:Baranya,HUN:Baranya,1
 Hungary,"HANZE 2, 1950",HUN:Borsod-Abaúj-Zemplén,HUN:Borsod-Abaúj-Zemplén,1
 Hungary,"HANZE 2, 1950",HUN:Bács-Kiskun,HUN:Bács-Kiskun,1
@@ -1798,8 +1845,9 @@ Hungary,"HANZE 2, 1950",HUN:Somogy,HUN:Somogy,1
 Hungary,"HANZE 2, 1950",HUN:Szabolcs-Szatmár-Bereg,HUN:Szabolcs-Szatmár-Bereg,1
 Hungary,"HANZE 2, 1950",HUN:Tolna,HUN:Tolna,1
 Hungary,"HANZE 2, 1950",HUN:Vas,HUN:Vas,1
-Hungary,"HANZE 2, 1950",HUN:Veszprém,HUN:Veszprém,1
+Hungary,"HANZE 2, 1950",HUN:Veszprém,HUN:Veszprém,0.916
 Hungary,"HANZE 2, 1950",HUN:Zala,HUN:Zala,1
+Hungary,"HANZE 2, 1950",HUN:Zala,HUN:Veszprém,0.084
 Hungary,"HANZE 2, 2000",HUN:Baranya,HUN:Baranya,1
 Hungary,"HANZE 2, 2000",HUN:Borsod-Abaúj-Zemplén,HUN:Borsod-Abaúj-Zemplén,1
 Hungary,"HANZE 2, 2000",HUN:Bács-Kiskun,HUN:Bács-Kiskun,1
@@ -1817,8 +1865,9 @@ Hungary,"HANZE 2, 2000",HUN:Somogy,HUN:Somogy,1
 Hungary,"HANZE 2, 2000",HUN:Szabolcs-Szatmár-Bereg,HUN:Szabolcs-Szatmár-Bereg,1
 Hungary,"HANZE 2, 2000",HUN:Tolna,HUN:Tolna,1
 Hungary,"HANZE 2, 2000",HUN:Vas,HUN:Vas,1
-Hungary,"HANZE 2, 2000",HUN:Veszprém,HUN:Veszprém,1
+Hungary,"HANZE 2, 2000",HUN:Veszprém,HUN:Veszprém,0.908
 Hungary,"HANZE 2, 2000",HUN:Zala,HUN:Zala,1
+Hungary,"HANZE 2, 2000",HUN:Zala,HUN:Veszprém,0.092
 Hungary,"HANZE 2, 2020",HUN:Baranya,HUN:Baranya,1
 Hungary,"HANZE 2, 2020",HUN:Borsod-Abaúj-Zemplén,HUN:Borsod-Abaúj-Zemplén,1
 Hungary,"HANZE 2, 2020",HUN:Bács-Kiskun,HUN:Bács-Kiskun,1
@@ -1836,8 +1885,9 @@ Hungary,"HANZE 2, 2020",HUN:Somogy,HUN:Somogy,1
 Hungary,"HANZE 2, 2020",HUN:Szabolcs-Szatmár-Bereg,HUN:Szabolcs-Szatmár-Bereg,1
 Hungary,"HANZE 2, 2020",HUN:Tolna,HUN:Tolna,1
 Hungary,"HANZE 2, 2020",HUN:Vas,HUN:Vas,1
-Hungary,"HANZE 2, 2020",HUN:Veszprém,HUN:Veszprém,1
+Hungary,"HANZE 2, 2020",HUN:Veszprém,HUN:Veszprém,0.908
 Hungary,"HANZE 2, 2020",HUN:Zala,HUN:Zala,1
+Hungary,"HANZE 2, 2020",HUN:Zala,HUN:Veszprém,0.092
 Ireland,"HANZE 2, 1870","IRL:Ulster, north-east","IRL:Ulster, north-east",1
 Ireland,"HANZE 2, 1900","IRL:Ulster, north-east","IRL:Ulster, north-east",1
 Ireland,"HANZE 2, 1950","IRL:Ulster, north-east","IRL:Ulster, north-east",1
@@ -2834,34 +2884,40 @@ Switzerland,"HANZE 2, 2020",LIE:Eschen and 1 more,LIE:Eschen,1
 Switzerland,"HANZE 2, 2020",LIE:Eschen and 1 more,LIE:Triesenberg,1
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 1960",LTU:Alytaus,LTU:Alytaus,1
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 1960",LTU:Kauno,LTU:Kauno,1
-"Russia, Ukraine, Belarus, Baltic","HANZE 2, 1960",LTU:Klaipedos,LTU:Klaipedos,1
+"Russia, Ukraine, Belarus, Baltic","HANZE 2, 1960",LTU:Klaipedos,LTU:Klaipedos,0.949
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 1960",LTU:Marijampoles,LTU:Marijampoles,1
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 1960",LTU:Panevezio,LTU:Panevezio,1
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 1960",LTU:Taurages,LTU:Taurages,1
+"Russia, Ukraine, Belarus, Baltic","HANZE 2, 1960",LTU:Taurages,LTU:Klaipedos,0.051
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 1960",LTU:Telšiai,LTU:Telšiai,1
+"Russia, Ukraine, Belarus, Baltic","HANZE 2, 1960",LTU:Telšiai,LTU:Šiauliai,0.02
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 1960",LTU:Utenos,LTU:Utenos,1
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 1960",LTU:Vilniaus,LTU:Vilniaus,1
-"Russia, Ukraine, Belarus, Baltic","HANZE 2, 1960",LTU:Šiauliai,LTU:Šiauliai,1
+"Russia, Ukraine, Belarus, Baltic","HANZE 2, 1960",LTU:Šiauliai,LTU:Šiauliai,0.98
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 2000",LTU:Alytaus,LTU:Alytaus,1
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 2000",LTU:Kauno,LTU:Kauno,1
-"Russia, Ukraine, Belarus, Baltic","HANZE 2, 2000",LTU:Klaipedos,LTU:Klaipedos,1
+"Russia, Ukraine, Belarus, Baltic","HANZE 2, 2000",LTU:Klaipedos,LTU:Klaipedos,0.96
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 2000",LTU:Marijampoles,LTU:Marijampoles,1
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 2000",LTU:Panevezio,LTU:Panevezio,1
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 2000",LTU:Taurages,LTU:Taurages,1
+"Russia, Ukraine, Belarus, Baltic","HANZE 2, 2000",LTU:Taurages,LTU:Klaipedos,0.04
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 2000",LTU:Telšiai,LTU:Telšiai,1
+"Russia, Ukraine, Belarus, Baltic","HANZE 2, 2000",LTU:Telšiai,LTU:Šiauliai,0.016
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 2000",LTU:Utenos,LTU:Utenos,1
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 2000",LTU:Vilniaus,LTU:Vilniaus,1
-"Russia, Ukraine, Belarus, Baltic","HANZE 2, 2000",LTU:Šiauliai,LTU:Šiauliai,1
+"Russia, Ukraine, Belarus, Baltic","HANZE 2, 2000",LTU:Šiauliai,LTU:Šiauliai,0.984
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 2020",LTU:Alytaus,LTU:Alytaus,1
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 2020",LTU:Kauno,LTU:Kauno,1
-"Russia, Ukraine, Belarus, Baltic","HANZE 2, 2020",LTU:Klaipedos,LTU:Klaipedos,1
+"Russia, Ukraine, Belarus, Baltic","HANZE 2, 2020",LTU:Klaipedos,LTU:Klaipedos,0.963
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 2020",LTU:Marijampoles,LTU:Marijampoles,1
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 2020",LTU:Panevezio,LTU:Panevezio,1
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 2020",LTU:Taurages,LTU:Taurages,1
+"Russia, Ukraine, Belarus, Baltic","HANZE 2, 2020",LTU:Taurages,LTU:Klaipedos,0.037
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 2020",LTU:Telšiai,LTU:Telšiai,1
+"Russia, Ukraine, Belarus, Baltic","HANZE 2, 2020",LTU:Telšiai,LTU:Šiauliai,0.015
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 2020",LTU:Utenos,LTU:Utenos,1
 "Russia, Ukraine, Belarus, Baltic","HANZE 2, 2020",LTU:Vilniaus,LTU:Vilniaus,1
-"Russia, Ukraine, Belarus, Baltic","HANZE 2, 2020",LTU:Šiauliai,LTU:Šiauliai,1
+"Russia, Ukraine, Belarus, Baltic","HANZE 2, 2020",LTU:Šiauliai,LTU:Šiauliai,0.985
 Belgium and Luxembourg,"HANZE 2, 1870",LUX:Diekirch and 2 more,LUX:Diekirch,1
 Belgium and Luxembourg,"HANZE 2, 1870",LUX:Diekirch and 2 more,LUX:Grevenmacher,1
 Belgium and Luxembourg,"HANZE 2, 1870",LUX:Diekirch and 2 more,LUX:Luxembourg,1
@@ -3720,69 +3776,6 @@ Balkans,"HANZE 2, 1900",SVN:all,SVN:all,1
 Balkans,"HANZE 2, 1950",SVN:all,SVN:all,1
 Balkans,"HANZE 2, 2000",SVN:all,SVN:all,1
 Balkans,"HANZE 2, 2020",SVN:all,SVN:all,1
-Sweden,"HANZE 2, 1870",SWE:Blekinge,SWE:Blekinge,1
-Sweden,"HANZE 2, 1870",SWE:Dalarna,SWE:Dalarna,1
-Sweden,"HANZE 2, 1870",SWE:Gotland,SWE:Gotland,1
-Sweden,"HANZE 2, 1870",SWE:Gävleborg,SWE:Gävleborg,1
-Sweden,"HANZE 2, 1870",SWE:Halland,SWE:Halland,1
-Sweden,"HANZE 2, 1870",SWE:Jämtland,SWE:Jämtland,1
-Sweden,"HANZE 2, 1870",SWE:Jönköping,SWE:Jönköping,1
-Sweden,"HANZE 2, 1870",SWE:Kalmar,SWE:Kalmar,1
-Sweden,"HANZE 2, 1870",SWE:Kronoberg,SWE:Kronoberg,1
-Sweden,"HANZE 2, 1870",SWE:Norrbotten,SWE:Norrbotten,1
-Sweden,"HANZE 2, 1870",SWE:Skåne,SWE:Skåne,1
-Sweden,"HANZE 2, 1870",SWE:Stockholm,SWE:Stockholm,1
-Sweden,"HANZE 2, 1870",SWE:Södermanland,SWE:Södermanland,1
-Sweden,"HANZE 2, 1870",SWE:Uppsala,SWE:Uppsala,1
-Sweden,"HANZE 2, 1870",SWE:Värmland,SWE:Värmland,1
-Sweden,"HANZE 2, 1870",SWE:Västerbotten,SWE:Västerbotten,1
-Sweden,"HANZE 2, 1870",SWE:Västernorrland,SWE:Västernorrland,1
-Sweden,"HANZE 2, 1870",SWE:Västmanland,SWE:Västmanland,1
-Sweden,"HANZE 2, 1870",SWE:Västra Götaland,SWE:Västra Götaland,1
-Sweden,"HANZE 2, 1870",SWE:Örebro,SWE:Örebro,1
-Sweden,"HANZE 2, 1870",SWE:Östergötland,SWE:Östergötland,1
-Sweden,"HANZE 2, 1900",SWE:Blekinge,SWE:Blekinge,1
-Sweden,"HANZE 2, 1900",SWE:Dalarna,SWE:Dalarna,1
-Sweden,"HANZE 2, 1900",SWE:Gotland,SWE:Gotland,1
-Sweden,"HANZE 2, 1900",SWE:Gävleborg,SWE:Gävleborg,1
-Sweden,"HANZE 2, 1900",SWE:Halland,SWE:Halland,1
-Sweden,"HANZE 2, 1900",SWE:Jämtland,SWE:Jämtland,1
-Sweden,"HANZE 2, 1900",SWE:Jönköping,SWE:Jönköping,1
-Sweden,"HANZE 2, 1900",SWE:Kalmar,SWE:Kalmar,1
-Sweden,"HANZE 2, 1900",SWE:Kronoberg,SWE:Kronoberg,1
-Sweden,"HANZE 2, 1900",SWE:Norrbotten,SWE:Norrbotten,1
-Sweden,"HANZE 2, 1900",SWE:Skåne,SWE:Skåne,1
-Sweden,"HANZE 2, 1900",SWE:Stockholm,SWE:Stockholm,1
-Sweden,"HANZE 2, 1900",SWE:Södermanland,SWE:Södermanland,1
-Sweden,"HANZE 2, 1900",SWE:Uppsala,SWE:Uppsala,1
-Sweden,"HANZE 2, 1900",SWE:Värmland,SWE:Värmland,1
-Sweden,"HANZE 2, 1900",SWE:Västerbotten,SWE:Västerbotten,1
-Sweden,"HANZE 2, 1900",SWE:Västernorrland,SWE:Västernorrland,1
-Sweden,"HANZE 2, 1900",SWE:Västmanland,SWE:Västmanland,1
-Sweden,"HANZE 2, 1900",SWE:Västra Götaland,SWE:Västra Götaland,1
-Sweden,"HANZE 2, 1900",SWE:Örebro,SWE:Örebro,1
-Sweden,"HANZE 2, 1900",SWE:Östergötland,SWE:Östergötland,1
-Sweden,"HANZE 2, 1950",SWE:Blekinge,SWE:Blekinge,1
-Sweden,"HANZE 2, 1950",SWE:Dalarna,SWE:Dalarna,1
-Sweden,"HANZE 2, 1950",SWE:Gotland,SWE:Gotland,1
-Sweden,"HANZE 2, 1950",SWE:Gävleborg,SWE:Gävleborg,1
-Sweden,"HANZE 2, 1950",SWE:Halland,SWE:Halland,1
-Sweden,"HANZE 2, 1950",SWE:Jämtland,SWE:Jämtland,1
-Sweden,"HANZE 2, 1950",SWE:Jönköping,SWE:Jönköping,1
-Sweden,"HANZE 2, 1950",SWE:Kalmar,SWE:Kalmar,1
-Sweden,"HANZE 2, 1950",SWE:Kronoberg,SWE:Kronoberg,1
-Sweden,"HANZE 2, 1950",SWE:Norrbotten,SWE:Norrbotten,1
-Sweden,"HANZE 2, 1950",SWE:Skåne,SWE:Skåne,1
-Sweden,"HANZE 2, 1950",SWE:Stockholm,SWE:Stockholm,1
-Sweden,"HANZE 2, 1950",SWE:Södermanland,SWE:Södermanland,1
-Sweden,"HANZE 2, 1950",SWE:Uppsala,SWE:Uppsala,1
-Sweden,"HANZE 2, 1950",SWE:Värmland,SWE:Värmland,1
-Sweden,"HANZE 2, 1950",SWE:Västerbotten,SWE:Västerbotten,1
-Sweden,"HANZE 2, 1950",SWE:Västernorrland,SWE:Västernorrland,1
-Sweden,"HANZE 2, 1950",SWE:Västmanland,SWE:Västmanland,1
-Sweden,"HANZE 2, 1950",SWE:Västra Götaland,SWE:Västra Götaland,1
-Sweden,"HANZE 2, 1950",SWE:Örebro,SWE:Örebro,1
-Sweden,"HANZE 2, 1950",SWE:Östergötland,SWE:Östergötland,1
 Sweden,"HANZE 2, 2000",SWE:Blekinge,SWE:Blekinge,1
 Sweden,"HANZE 2, 2000",SWE:Dalarna,SWE:Dalarna,1
 Sweden,"HANZE 2, 2000",SWE:Gotland,SWE:Gotland,1
@@ -3790,6 +3783,7 @@ Sweden,"HANZE 2, 2000",SWE:Gävleborg,SWE:Gävleborg,1
 Sweden,"HANZE 2, 2000",SWE:Halland,SWE:Halland,1
 Sweden,"HANZE 2, 2000",SWE:Jämtland,SWE:Jämtland,1
 Sweden,"HANZE 2, 2000",SWE:Jönköping,SWE:Jönköping,1
+Sweden,"HANZE 2, 2000",SWE:Jönköping,SWE:Västra Götaland,0.014
 Sweden,"HANZE 2, 2000",SWE:Kalmar,SWE:Kalmar,1
 Sweden,"HANZE 2, 2000",SWE:Kronoberg,SWE:Kronoberg,1
 Sweden,"HANZE 2, 2000",SWE:Norrbotten,SWE:Norrbotten,1
@@ -3797,11 +3791,12 @@ Sweden,"HANZE 2, 2000",SWE:Skåne,SWE:Skåne,1
 Sweden,"HANZE 2, 2000",SWE:Stockholm,SWE:Stockholm,1
 Sweden,"HANZE 2, 2000",SWE:Södermanland,SWE:Södermanland,1
 Sweden,"HANZE 2, 2000",SWE:Uppsala,SWE:Uppsala,1
+Sweden,"HANZE 2, 2000",SWE:Uppsala,SWE:Västmanland,0.054
 Sweden,"HANZE 2, 2000",SWE:Värmland,SWE:Värmland,1
 Sweden,"HANZE 2, 2000",SWE:Västerbotten,SWE:Västerbotten,1
 Sweden,"HANZE 2, 2000",SWE:Västernorrland,SWE:Västernorrland,1
-Sweden,"HANZE 2, 2000",SWE:Västmanland,SWE:Västmanland,1
-Sweden,"HANZE 2, 2000",SWE:Västra Götaland,SWE:Västra Götaland,1
+Sweden,"HANZE 2, 2000",SWE:Västmanland,SWE:Västmanland,0.946
+Sweden,"HANZE 2, 2000",SWE:Västra Götaland,SWE:Västra Götaland,0.986
 Sweden,"HANZE 2, 2000",SWE:Örebro,SWE:Örebro,1
 Sweden,"HANZE 2, 2000",SWE:Östergötland,SWE:Östergötland,1
 Sweden,"HANZE 2, 2020",SWE:Blekinge,SWE:Blekinge,1
@@ -3811,6 +3806,7 @@ Sweden,"HANZE 2, 2020",SWE:Gävleborg,SWE:Gävleborg,1
 Sweden,"HANZE 2, 2020",SWE:Halland,SWE:Halland,1
 Sweden,"HANZE 2, 2020",SWE:Jämtland,SWE:Jämtland,1
 Sweden,"HANZE 2, 2020",SWE:Jönköping,SWE:Jönköping,1
+Sweden,"HANZE 2, 2020",SWE:Jönköping,SWE:Västra Götaland,0.014
 Sweden,"HANZE 2, 2020",SWE:Kalmar,SWE:Kalmar,1
 Sweden,"HANZE 2, 2020",SWE:Kronoberg,SWE:Kronoberg,1
 Sweden,"HANZE 2, 2020",SWE:Norrbotten,SWE:Norrbotten,1
@@ -3818,11 +3814,12 @@ Sweden,"HANZE 2, 2020",SWE:Skåne,SWE:Skåne,1
 Sweden,"HANZE 2, 2020",SWE:Stockholm,SWE:Stockholm,1
 Sweden,"HANZE 2, 2020",SWE:Södermanland,SWE:Södermanland,1
 Sweden,"HANZE 2, 2020",SWE:Uppsala,SWE:Uppsala,1
+Sweden,"HANZE 2, 2020",SWE:Uppsala,SWE:Västmanland,0.051
 Sweden,"HANZE 2, 2020",SWE:Värmland,SWE:Värmland,1
 Sweden,"HANZE 2, 2020",SWE:Västerbotten,SWE:Västerbotten,1
 Sweden,"HANZE 2, 2020",SWE:Västernorrland,SWE:Västernorrland,1
-Sweden,"HANZE 2, 2020",SWE:Västmanland,SWE:Västmanland,1
-Sweden,"HANZE 2, 2020",SWE:Västra Götaland,SWE:Västra Götaland,1
+Sweden,"HANZE 2, 2020",SWE:Västmanland,SWE:Västmanland,0.949
+Sweden,"HANZE 2, 2020",SWE:Västra Götaland,SWE:Västra Götaland,0.986
 Sweden,"HANZE 2, 2020",SWE:Örebro,SWE:Örebro,1
 Sweden,"HANZE 2, 2020",SWE:Östergötland,SWE:Östergötland,1
 England and Wales,"HANZE 2, 1870",WAL:Anglesey,WAL:Anglesey,1
