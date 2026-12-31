@@ -37,7 +37,7 @@ In Python: `from hidden_census import openmap; openmap.people("Florence", 1600)`
 
 ## Use it in place of HYDE
 
-For programs that read HYDE's people per cell, there are [files with the same names, grid and units](../research/hyde_format/README.md): ours in Europe, HYDE's own numbers everywhere else, and one folder each for the low and the high end.
+For programs that read HYDE's people per cell, there are [files with the same names, grid and units](../research/hyde_format/README.md): ours in Europe, Japan, Korea and Mongolia, HYDE's own numbers everywhere else, and one folder each for the low and the high end.
 
 ## Check it
 

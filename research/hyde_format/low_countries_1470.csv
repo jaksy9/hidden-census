@@ -1,6 +1,6 @@
 compared,in,units,ours,hyde,even_inside_regions
-where they live,cells of 5 arc minutes,1589,31.6,33.8,
-where they live,blocks of 28 km,154,18.5,21.7,
-where they live,our regions,39,11.4,16.9,
+where they live,cells of 5 arc minutes,1589,31.8,33.8,
+where they live,blocks of 28 km,154,18.8,21.7,
+where they live,our regions,39,10.8,16.9,
 only the pattern inside our regions,cells of 5 arc minutes,1589,30.3,31.4,30.0
 only the pattern inside our regions,blocks of 28 km,288,16.9,16.8,16.6
