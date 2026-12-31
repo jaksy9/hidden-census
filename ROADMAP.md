@@ -67,13 +67,14 @@ Not decided. Add one line each.
   - Made with code `8ceb906` and the private data set `e93c3be`, `maps/HYDE 3.2.1/` and `maps/HYDE 3.5/`.
 
 ## Done
+- 30 December 2026: GitHub also merges normal and high risk when the reviews recommend it, not under the name of jaksy9. Real choices and the rules for merging stay with jaksy9. [The conditions](REVIEW.md#what-github-merges-by-itself)
 - 29 December 2026: Hungary with all counties in 1720 and 1787, and France in 1700 in 112 pieces instead of 28, with Soissons and Flanders corrected and Burgundy left out, version 2026.12.29.3. This ends task 2c. [What was read and how it did](open_map/README.md#france-in-1700-and-hungary-in-1720-and-1787)
 - 29 December 2026: the open map in HYDE's own files, Europe ours, HYDE's own numbers everywhere else, as jaksy9 decided (task 3, [plan](docs/plan-hyde-format.md)). [What came out](research/hyde_format/README.md)
 - 29 December 2026: the old provinces of Naples have better borders in both maps, worked out from the towns of 1561, version 2026.12.29.2. [What was wrong and what moved](open_map/README.md#the-old-provinces-of-naples-repaired-on-29-december-2026)
 - 29 December 2026: Swiss counts from before 1800 (around 1678, 1749, 1768 and 1798), version 2026.12.29.1. This ends task 2b. [What was read and how it did](open_map/README.md#swiss-counts-before-1800)
 - 29 December 2026: the full map has the hearths of Naples under 1561 instead of 1595, like the open map. [What changed](docs/log.md#learned)
 - 28 December 2026: the counts of China for 1102, 1290 and 1393 repaired, version 2026.12.28.3. [What was wrong and how it did](open_map/README.md#china-repaired-on-28-december-2026)
-- 28 December 2026: GitHub merges pull requests of low risk by itself (task 6). [#10](https://github.com/jaksy9/hidden-census/pull/10) was merged, [#9](https://github.com/jaksy9/hidden-census/pull/9) with a changed code file stayed open. [The conditions](REVIEW.md#low-risk-merges-itself)
+- 28 December 2026: GitHub merges pull requests of low risk by itself (task 6). [#10](https://github.com/jaksy9/hidden-census/pull/10) was merged, [#9](https://github.com/jaksy9/hidden-census/pull/9) with a changed code file stayed open.
 - 28 December 2026: older counts for Italy (1505 to 1788) and Austria (1754, 1786), version 2026.12.28.2. [What was read and how it did](open_map/README.md#older-counts-for-italy-and-austria)
 - 28 December 2026: the full map can be rebuilt in a fresh cloud session, less than 0.001 % different (task 2). [How](research/atlas/README.md#work-it-out-again)
 - 28 December 2026: the workplace in the cloud was checked (task 1). [What works](docs/workplace.md)
