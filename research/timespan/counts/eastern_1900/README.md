@@ -39,7 +39,7 @@ The sources and their licences stand in [sources.csv](../sources.csv).
 
 ## Do the tables add up?
 
-`make.py` stops if a table misses its printed total. These fit: Romania 5,912,520, Bulgaria 3,744,283, Bosnia 1,591,036, Serbia 2,492,882, Crete 310,362, all nine governorates of the Kingdom of Poland, and Hungary by its seven parts. Five books are wrong by themselves, and we read every digit of those tables twice:
+`make.py` stops if a table misses its printed total. These fit: Romania 5,912,520, Bulgaria 3,744,283, Bosnia 1,591,036, Serbia 2,492,882, Crete 310,362, all nine governorates of the Kingdom of Poland (8,819,340; the tenth, Suwałki, is in [part 1](../README.md)), and Hungary by its seven parts. Five books are wrong by themselves, and we read every digit of those tables twice:
 
 | Table | The rows give | The book prints |
 |---|---|---|
@@ -87,7 +87,7 @@ Three regions on a plain are a small test, and we had seen it when we chose. In 
 - **Bukovina** is divided like its people in 1930, Gorizia like its people in 1857, and the Serbian part of Syrmia (without our region Vukovar, by HANZE 1900) like its people in 1857.
 - **The almanac of 1902** has 888 people more for Serbia than the census book. We take the book.
 - **Trieste** is the city with its land in the borders of then. The province of today is a little different.
-- **Herța,** Ukrainian today, belonged to the Romanian district of Dorohoi. Its people, about 14,000, are left out of Chernivtsi.
+- **Herța,** Ukrainian today, belonged to the Romanian district of Dorohoi. Its people, about 14,000, are left out of Chernivtsi. So are two more pieces that hold less than 5 % of a region: 34,000 people of the Russian strip in Subcarpathian and 6,000 of the Bulgarian one in Blagoevgrad.
 - **Three regions of Poland have a second number:** Greater Poland, Silesian and Kuyavian-Pomeranian stand in [part 2](../hanze/README.md) as a whole, with an estimate for their Russian and Austrian part. Here are printed numbers for those parts alone.
 
 ## What is missing
@@ -116,4 +116,4 @@ python research/timespan/counts/hanze/compare.py --odd
 
 All books lie in the private data set too.
 
-Made with: code `01b5a66eddc9c0f823627080f9f3d2c03b04549f`, private data set `d1225ada56da71e135b1c7984fd01a8d16455602`.
+Made with: code `5d761a6cda68876abe6403e4bf4dcd87f8b57f84`, private data set `d1225ada56da71e135b1c7984fd01a8d16455602`.

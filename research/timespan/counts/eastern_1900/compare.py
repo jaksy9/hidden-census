@@ -15,7 +15,7 @@ from pathlib import Path
 
 import make
 
-HERE = Path(__file__).parent
+HERE = Path(__file__).resolve().parent
 
 
 def places(folder):

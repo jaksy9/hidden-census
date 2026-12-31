@@ -29,7 +29,7 @@ from shapely import contains_xy
 from shapely.geometry import shape
 from shapely.ops import unary_union
 
-HERE = Path(__file__).parent
+HERE = Path(__file__).resolve().parent
 BOOK = "tables/Serbia 1905 - Popis stanovnistva u Kraljevini Srbiji 31. decembra 1900, part 1.pdf"
 KM = np.array([np.cos(np.radians(44)) * 111.2, 111.2])                  # km per degree
 VOJVODINA = "Severno-Backi", "Zapadno-Backi", "Severno-Banatski", "Sremski", "Južno-Backi", "Srednje-Banatski", "Južno-Banatski"

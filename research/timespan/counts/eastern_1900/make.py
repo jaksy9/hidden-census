@@ -13,7 +13,7 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-HERE = Path(__file__).parent
+HERE = Path(__file__).resolve().parent
 OPEN = HERE.parents[3] / "open_map"
 counts = [["country", "count", "year", "unit", "number", "counted", "kind", "source_id"]]
 places = [["country", "count", "unit", "region_id", "part"]]

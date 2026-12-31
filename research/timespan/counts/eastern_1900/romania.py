@@ -25,7 +25,7 @@ from pathlib import Path
 import numpy as np
 from scipy.spatial import cKDTree
 
-HERE = Path(__file__).parent
+HERE = Path(__file__).resolve().parent
 BOOK = "tables/Romania 1938 - Recensamantul general 1930, volume 1.pdf"
 # the page of the file where each county begins and its county town. None: today abroad, or its villages do not matter
 COUNTIES = {

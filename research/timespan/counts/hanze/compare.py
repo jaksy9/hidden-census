@@ -18,7 +18,7 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-HERE = Path(__file__).parent
+HERE = Path(__file__).resolve().parent
 NAMES = {"FRA": "France", "ITA": "Italy", "NLD": "Netherlands", "NOR": "Norway", "ESP": "Spain", "AUT": "Austria", "SCO": "Scotland", "WAL": "Wales"}
 NOT_WHOLE = {"ESP": "without the Canary Islands and Ceuta", "PRT": "without Madeira and the Azores", "IRL": "only Northern Ireland"}
 FIRST = {"England and Wales 1851", "Scotland 1851", "Ireland 1851", "Portugal 1864", "Sweden 1850"}
