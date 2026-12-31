@@ -3,7 +3,7 @@
   python research/timespan/counts/eastern_1900/compare.py           prints the comparisons
   python research/timespan/counts/eastern_1900/compare.py --write   also saves compared.csv
 
-1. Our way of dividing old districts (divide.py) beside HANZE 2 in the three regions of Hungary that these counties fill, in 1900.
+1. Our way of dividing old districts (divide.py) beside HANZE 2 in the four regions of Hungary that these counties fill, in 1900.
 2. Every number beside HANZE 2 in 1930, where both hold the same people, and beside our map of 1800. compared.csv: regions, year, people, kind,
    people_1930 (empty where the units do not match or HANZE rests on no count), growth_percent (per year), map_1800, times.
 """
@@ -30,7 +30,7 @@ def hungary(hanze):
     people = {r["unit"]: int(r["people"]) for r in rows}
     ours, plain, _ = make.divided("Hungary", people)
     misses = []
-    for region in ("HUN:Hajdú-Bihar", "HUN:Szabolcs-Szatmár-Bereg", "HUN:Békés"):
+    for region in ("HUN:Hajdú-Bihar", "HUN:Szabolcs-Szatmár-Bereg", "HUN:Békés", "HUN:Csongrád"):
         n = next(n for c, _, n, _, parts in hanze if c == "HANZE 2, 1900" and set(parts) == {region})
         misses.append((ours[region] / n - 1, plain[region] / n - 1))
         print(f"{region:28}{n:>9,}  with the areas {misses[-1][0]:+.1%}, only the nearest town {misses[-1][1]:+.1%}")

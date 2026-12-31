@@ -72,16 +72,17 @@ Zemplén, Pest and Jász-Nagykun-Szolnok are still divided by their towns alone,
 
 ## How good is it?
 
-**One test with the right answer, for the way with towns and areas.** HANZE has a real census of 1900 for three regions of Hungary that such counties fill:
+**One test with the right answer, for the way with towns and areas.** HANZE has a real census of 1900 for four regions of Hungary that such counties fill:
 
 | Region | HANZE 1900 | With the areas | Only the nearest town |
 |---|---|---|---|
 | Hajdú-Bihar | 364,908 | +1.1 % | -9.1 % |
 | Szabolcs-Szatmár-Bereg | 384,060 | -1.1 % | +9.3 % |
 | Békés | 389,095 | +0.8 % | -6.3 % |
-| Mean miss | | **1.0 %** | 8.2 % |
+| Csongrád | 363,821 | -6.5 % | -0.2 % |
+| Mean miss | | **2.4 %** | 6.2 % |
 
-Three regions on a plain are a small test, and it is not a blind one. We saw it each time we changed the way: when we chose the areas (4.7 %), set the cities apart and drew the Tisza (5.0 %), stopped the counties at the borders of today (2.1 %), and drew the Mureș (1.0 %). The last two steps tell the script where Hungary and the Banat end, so they help just these three regions. And part of the good result is luck: the county of Jász-Nagykun-Szolnok, which gets no area here, gives Hajdú-Bihar about 27,000 people. In the mountains, where no such number is known, the miss may be larger.
+Four regions on a plain are a small test, and it is not a blind one, because we saw it each time we changed the way. With the cities set apart from their counties the mean miss was 3.3 %, with the Tisza as a border 4.4 %, with the borders of today 2.3 %, and with the Mureș 2.4 %. So the Mureș did not make the test better. It stays, because it really was the border and the villages of 1930 confirm it. In Csongrád our way misses most, and the nearest town alone is better: 21 % of the old county of Csongrád comes out in two neighbours, where some counties get no area here. And part of the good result in Hajdú-Bihar is luck: the county of Jász-Nagykun-Szolnok, which gets no area here, gives it about 27,000 people. In the mountains, where no such number is known, the miss may be larger.
 
 **Growth until 1930.** 73 regions or groups have a number in HANZE 2 in 1930. In the middle they grow by 0.9 % a year. Five grow by more than 1.8 %: Bucharest with Ilfov, Belgrade and Sofia as capitals, Constanța, and Lovech, which is an estimate. Timiș (-0.2 %) and Caraș-Severin (0.0 %) in the Banat did not grow. In both the numbers grew by 0.7 % and 0.9 % a year from 1857 to 1900, so that turn is large, and part of it may be our way of dividing. Hunedoara is a similar case (220,487 people in 1857, 310,856 in 1900 and 319,925 in 1930), and Covasna the opposite one (123,489, 125,144 and 152,564). For Romania this is no test of the borders any more, because the villages were scaled to 1930.
 

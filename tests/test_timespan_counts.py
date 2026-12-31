@@ -424,12 +424,12 @@ def test_part_5_loses_nobody():
 
 
 def test_part_5_the_way_of_dividing_beside_hanze_in_hungary():
-    """Counties of 1900 divided with their towns and areas, against three regions that HANZE counted."""
+    """Counties of 1900 divided with their towns and areas, against the four regions that HANZE counted and that such counties fill."""
     people = {r["unit"]: int(r["people"]) for r in table("eastern_1900/printed/hungary_1900.csv") if r["people"]}
     hanze = {r["unit"]: int(r["number"]) for r in table("hanze/counts.csv") if r["count"] == "HANZE 2, 1900"}
-    assert {"HUN:Hajdú-Bihar", "HUN:Szabolcs-Szatmár-Bereg", "HUN:Békés"} <= set(hanze) and len(people) > 80
+    assert {"HUN:Hajdú-Bihar", "HUN:Szabolcs-Szatmár-Bereg", "HUN:Békés", "HUN:Csongrád"} <= set(hanze) and len(people) > 80
     run = subprocess.run([sys.executable, str(HERE / "eastern_1900" / "compare.py")], capture_output=True, text=True, encoding="utf-8")
-    assert run.returncode == 0 and "mean miss: with the areas 1.0%, only the nearest town 8.2%" in run.stdout, run.stdout + run.stderr
+    assert run.returncode == 0 and "mean miss: with the areas 2.4%, only the nearest town 6.2%" in run.stdout, run.stdout + run.stderr
 
 
 def test_part_5_the_counties_of_hungary_stop_at_the_borders_of_today():
