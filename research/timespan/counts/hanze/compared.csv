@@ -177,16 +177,16 @@ Spain: Balearic Islands,"1900, printed 1900",311649,311649,0.0,Encyclopaedia Bri
 Austria: Lower Austria (with Vienna),"1900, printed 1900",3079643,3100493,-0.7,Encyclopaedia Britannica 1911
 Austria: Upper Austria,"1900, printed 1900",810854,809918,0.1,Encyclopaedia Britannica 1911
 Austria: Salzburg,"1900, printed 1900",192763,193247,-0.3,Encyclopaedia Britannica 1911
-Scotland: Forfar,"1900, printed 1901",284247,284082,0.1,Encyclopaedia Britannica 1911
-Scotland: Fife and Clackmannan,"1900, printed 1901",251198,250869,0.1,Encyclopaedia Britannica 1911
-Scotland: Orkney,"1900, printed 1901",28727,28699,0.1,Encyclopaedia Britannica 1911
-Scotland: Shetland,"1900, printed 1901",27821,28166,-1.2,Encyclopaedia Britannica 1911
-"Scotland: Dumfries, Kirkcudbright and Wigtown","1900, printed 1901",141552,144639,-2.1,Encyclopaedia Britannica 1911
-"Scotland: Berwick, Peebles, Roxburgh and Selkirk","1900, printed 1901",104377,118050,-11.6,Encyclopaedia Britannica 1911
-Wales: Anglesea,"1900, printed 1901",49633,50606,-1.9,Encyclopaedia Britannica 1911
-"Wales: Carnarvon, Merioneth, Denbigh and Flint","1900, printed 1901",366677,387674,-5.4,Encyclopaedia Britannica 1911
-"Wales: Brecon, Montgomery and Radnor","1900, printed 1901",108013,138089,-21.8,Encyclopaedia Britannica 1911
-"Wales: Cardigan, Carmarthen and Pembroke","1900, printed 1901",277578,284300,-2.4,Encyclopaedia Britannica 1911
+Scotland: Forfar,"1900, printed 1901, not taken",284247,284082,0.1,Encyclopaedia Britannica 1911
+Scotland: Fife and Clackmannan,"1900, printed 1901, not taken",251198,250869,0.1,Encyclopaedia Britannica 1911
+Scotland: Orkney,"1900, printed 1901, not taken",28727,28699,0.1,Encyclopaedia Britannica 1911
+Scotland: Shetland,"1900, printed 1901, not taken",27821,28166,-1.2,Encyclopaedia Britannica 1911
+"Scotland: Dumfries, Kirkcudbright and Wigtown","1900, printed 1901, not taken",141552,144639,-2.1,Encyclopaedia Britannica 1911
+"Scotland: Berwick, Peebles, Roxburgh and Selkirk","1900, printed 1901, not taken",104377,118050,-11.6,Encyclopaedia Britannica 1911
+Wales: Anglesea,"1900, printed 1901, not taken",49633,50606,-1.9,Encyclopaedia Britannica 1911
+"Wales: Carnarvon, Merioneth, Denbigh and Flint","1900, printed 1901, not taken",366677,387674,-5.4,Encyclopaedia Britannica 1911
+"Wales: Brecon, Montgomery and Radnor","1900, printed 1901, not taken",108013,138089,-21.8,Encyclopaedia Britannica 1911
+"Wales: Cardigan, Carmarthen and Pembroke","1900, printed 1901, not taken",277578,284300,-2.4,Encyclopaedia Britannica 1911
 Sweden: Blekinge,"1870, not taken",126037,126037,0.0,Historisk statistik för Sverige 1
 Sweden: Dalarna,"1870, not taken",175523,175523,0.0,Historisk statistik för Sverige 1
 Sweden: Gotland,"1870, not taken",54028,54028,0.0,Historisk statistik för Sverige 1
@@ -250,6 +250,23 @@ Sweden: Västmanland,"1950, not taken",188555,203553,-7.4,Historisk statistik f�
 Sweden: Västra Götaland,"1950, not taken",1154053,1164175,-0.9,Historisk statistik för Sverige 1
 Sweden: Örebro,"1950, not taken",247710,246950,0.3,Historisk statistik för Sverige 1
 Sweden: Östergötland,"1950, not taken",351138,347537,1.0,Historisk statistik för Sverige 1
+Portugal: Aveiro,"1900, not taken",301592,303169,-0.5,Censo da população de Portugal 1911
+Portugal: Beja,"1900, not taken",151960,163612,-7.1,Censo da população de Portugal 1911
+Portugal: Braga,"1900, not taken",338918,357159,-5.1,Censo da população de Portugal 1911
+Portugal: Bragança,"1900, not taken",194815,185162,5.2,Censo da população de Portugal 1911
+Portugal: Castelo Branco,"1900, not taken",212965,216608,-1.7,Censo da população de Portugal 1911
+Portugal: Coimbra,"1900, not taken",331389,332168,-0.2,Censo da população de Portugal 1911
+Portugal: Évora,"1900, not taken",130406,128062,1.8,Censo da população de Portugal 1911
+Portugal: Faro,"1900, not taken",255323,255191,0.1,Censo da população de Portugal 1911
+Portugal: Guarda,"1900, not taken",257526,261630,-1.6,Censo da população de Portugal 1911
+Portugal: Leiria,"1900, not taken",223800,238755,-6.3,Censo da população de Portugal 1911
+Portugal: Lisboa,"1900, not taken",744328,709509,4.9,Censo da população de Portugal 1911
+Portugal: Portalegre,"1900, not taken",122366,124431,-1.7,Censo da população de Portugal 1911
+Portugal: Porto,"1900, not taken",641810,597935,7.3,Censo da população de Portugal 1911
+Portugal: Santarém,"1900, not taken",281532,283154,-0.6,Censo da população de Portugal 1911
+Portugal: Viana do Castelo,"1900, not taken",215356,215267,0.0,Censo da população de Portugal 1911
+Portugal: Vila Real,"1900, not taken",241211,242196,-0.4,Censo da população de Portugal 1911
+Portugal: Viseu,"1900, not taken",374941,402259,-6.8,Censo da população de Portugal 1911
 Albania,1950,1275336,1247851,2.2,United Nations 2024
 Andorra,1950,6176,5996,3.0,United Nations 2024
 Austria,1950,6933905,6936449,-0.0,United Nations 2024
