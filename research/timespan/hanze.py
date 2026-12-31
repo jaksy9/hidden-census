@@ -1,20 +1,18 @@
-"""Which regional numbers of HANZE 2 are no counts?
+"""Which regional numbers of HANZE 2 are no counts of that region?
 
-HANZE often moves a later census back in time with one growth rate for many regions. This script finds
-these spans: it looks for regions of one country that grow by exactly the same factor from one year of
-the table to the next.
+HANZE often moves one census in time with one growth rate for many regions, or gives each region a fixed
+share of a larger land. Then these regions grow by exactly the same factor. This script finds them.
 
 python research/timespan/hanze.py NUTS3_database_population_land_use.xlsx
 The file: Paprotny and Mengel 2023, https://doi.org/10.5281/zenodo.7885990, CC BY 4.0. Needs `pip install openpyxl`.
-It prints the units of each country, then every span up to 1975 in which at least a third of them, and
-more than two, share one factor.
+It prints the units of each country, then the blocks: units that share every factor from one year of the
+table to the next, first for 1870 to 1910, then for 1920 to 1955. Countries without a block are left out.
+It cannot see a unit that is made from several old ones, so read the sheet "Sources" too.
 """
 import collections
 import sys
 
 import openpyxl
-
-SAME = 2e-4  # the table is rounded, so factors this close count as one
 
 
 def table(path):
@@ -28,28 +26,35 @@ def table(path):
     return years, lands
 
 
-def largest_group(units, i):
-    """How many units share the most common factor between year i and the next."""
-    f = [n[i + 1] / n[i] for _, n in units]
-    return max(sum(abs(a / b - 1) < SAME for a in f) for b in f)
+def same(a, b, i):
+    """Do a and b grow by the same factor in step i? The table is rounded to one person."""
+    slack = 3e-4 + 0.0012 / min(a[i], b[i])
+    return abs((a[i + 1] / a[i]) / (b[i + 1] / b[i]) - 1) < slack
+
+
+def blocks(units, steps):
+    """Units that share all these steps with the first unit of their block."""
+    left, found = list(units), []
+    while left:
+        block = [u for u in left if all(same(left[0][1], u[1], i) for i in steps)]
+        left = [u for u in left if u not in block]
+        if len(block) > 1:
+            found.append(block)
+    return found
 
 
 def main(path):
     years, lands = table(path)
     print(f"{sum(map(len, lands.values()))} units, {len(lands)} countries, people in thousands")
-    print("units:", ", ".join(f"{c} {len(u)}" for c, u in sorted(lands.items())))
-    for land, units in sorted(lands.items()):
-        spans = []
-        for i in range(len(years) - 1):
-            n = largest_group(units, i)
-            if n < 3 or 3 * n < len(units):
-                continue
-            if spans and spans[-1][1:] == [years[i], n]:
-                spans[-1][1] = years[i + 1]
-            else:
-                spans.append([years[i], years[i + 1], n])
-        if spans:
-            print(f"{land}, {len(units)} units:", "; ".join(f"{a} to {b}: {n} with one factor" for a, b, n in spans))
+    print(", ".join(f"{land} {len(units)}" for land, units in sorted(lands.items())))
+    for first, last in ((1870, 1910), (1920, 1955)):
+        steps = range(years.index(first), years.index(last))
+        print(f"\nOne block in every step from {first} to {last}:")
+        for land, units in sorted(lands.items()):
+            found = blocks(units, steps)
+            text = "; ".join(f"{len(b)} ({', '.join(n for n, _ in b[:3])}{' ...' if len(b) > 3 else ''})" for b in found)
+            if text:
+                print(f"{land}, {len(units)} units: {text}")
 
 
 if __name__ == "__main__":
