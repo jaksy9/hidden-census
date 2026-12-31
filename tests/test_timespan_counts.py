@@ -364,7 +364,7 @@ def test_part_4_draws_the_old_borders_of_poland_right():
 CHECKED_5 = {"printed/bosnia_1895.csv": "78de5977ea8c7420", "printed/bukovina_1930.csv": "a6b46cbbc3bfe9ae", "printed/bulgaria_1881.csv": "4b39a20f01b6c937",
              "printed/galicia_1900.csv": "67e6e5c147b3c304", "printed/gotha_1900.csv": "2cc8c1cc74375a66",
              "printed/herta_1930.csv": "efc158cf186a8378",
-             "printed/hungary_1900.csv": "b2f05ddaca8ae8cd", "printed/hungary_borders.csv": "f02e2cb56b4c420b",
+             "printed/hungary_1900.csv": "b2f05ddaca8ae8cd", "printed/hungary_borders.csv": "d21fe2da7c1544ad",
              "printed/poland_1897.csv": "e0c6e174f16722b1",
              "printed/romania_1930.csv": "c7b569f021780965", "printed/serbia_1854.csv": "6ec2ba511c35232b",
              "printed/serbia_1900.csv": "e8f00b3ffe74ba2e", "printed/syrmia_1901.csv": "ceb341907ed09a98",
