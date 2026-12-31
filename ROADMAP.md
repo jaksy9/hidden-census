@@ -1,6 +1,6 @@
 # Roadmap
 
-**Goal.** The best open map of how many people lived where before 1800, with honest ranges, that researchers and their AI use instead of HYDE.
+**Goal.** The best open map of how many people lived where from 1000 to 2020 (today it ends in 1800), with honest ranges, that researchers and their AI use instead of HYDE.
 
 **What we have.** 1,282 regions of Europe and East Asia, 1000 to 1800, every number with a range and its sources. On 72 hidden counts it puts 9.1 % of the people into the wrong region, HYDE 14.0 %.
 
@@ -23,6 +23,11 @@ One file that opens in a browser, without a server and without an app. A slider 
 **Starts after** task 3 is done, before task 7.
 **Done when:** the file works without internet and lies in a release on GitHub, the script that makes it in the repository; a click on a region shows the same number, range, old counts and sources as `people` and `counts`; one view shows where the map is only a rough guess; and China is left empty and says why, because its borders may not be passed on (task 4).
 
+### 9. The map up to 2020
+Every country gets the same years: 1000 to 1800 as today, then 1850, 1900, 1950, 2000 and 2020. [Plan of one page](docs/plan-timespan.md)
+**Starts after** jaksy9 has merged the plan. It may run next to task 7. The first release on GitHub, with the files in HYDE's format and the viewer, waits for this task, as jaksy9 decided on 30 December 2026. Task 7 does not wait for the release.
+**Done when:** `people`, `area` and `time` answer every year from 1000 to 2020 for all 1,282 regions, with range, evidence and sources; the hidden counts after 1800 are shown beside HYDE for all countries, misses too, and the countries with too few counts for this test are named; the files in HYDE's format and the viewer reach 2020; and the numbers up to 1800 stay as they are, or a table shows what moved and why.
+
 ### 4. China with borders that everybody may use
 **Done when:** the cells of China can be published, or a note says why not.
 
@@ -36,6 +41,8 @@ More of the world. Farmland last.
 
 ## Ideas
 Not decided. Add one line each.
+- China in the years 2 and 742 as counts. Zheng and Wu 2026 ([article](https://doi.org/10.1038/s41597-026-07086-6)) start from numbers by prefecture for both years. They take them from a collection (Liang 2008) and fill gaps of 742 with modern estimates, so the old books have to be read. The map begins in 1000 in every country, so this waits until it goes further back everywhere.
+- For task 4: the [official record](https://api.datacite.org/dois/10.6084/m9.figshare.30518417) of the data of Zheng and Wu 2026, with the borders of old prefectures, says CC BY 4.0. The page of the data names no licence, and `DATA_LICENCES.md` says so. By their article, the borders of 1820 come from CHGIS, which may not be passed on, and those of 2, 742 and 1102 were traced from the Historical Atlas of China. The authors were asked on 30 December 2026, and nothing is used before the rights are clear.
 - Four hidden counts in the text of `research/atlas/README.md` differ from `atlas_tests_compare.csv` by 0.1 to 0.2 points (Finland 1754 and 1800, Norway 1665, Hungary 1495).
 - Hearths of the Kingdom of Naples town by town, 1532 to 1669, and people around 1800: Giustiniani, Dizionario geografico-ragionato, 1797 to 1805 (free of rights). Much finer than the twelve provinces, and it would give every year its own parts instead of those of 1561.
 - The Papal States by diocese from 1656: Corridore 1906. First find out when the author died, and so whether the book is free of rights.
