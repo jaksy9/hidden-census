@@ -59,7 +59,7 @@ def test_every_unit_has_a_source_and_a_place():
     counts = read(HERE / "counts.csv")
     part_2 = {r["source_id"] for f in ("hanze", "censuses", "before_1870", "eastern_1900") for r in read(HERE / f / "counts.csv")}
     assert {c["source_id"] for c in counts} | part_2 | {"un_wpp2024", "geoboundaries2026", "hyde321", "ipn2024", "lau2010", "hcbp2026", "hyde35", "geonames2026", "sablin2015",
-                                                       "naturalearth2026"} == sources
+                                                       "naturalearth2026", "hungarycounties2026"} == sources
     assert {(c["count"], c["unit"]) for c in counts} == set(places)
     assert all(int(c["number"]) > 0 for c in counts)
 
