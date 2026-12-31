@@ -1,7 +1,7 @@
 """The counts after 1800 in research/timespan/counts: up to date, complete, and equal to the printed totals."""
+import ast
 import csv
 import hashlib
-import importlib.util
 import subprocess
 import sys
 from collections import defaultdict
@@ -436,17 +436,16 @@ def test_part_5_the_counties_of_hungary_stop_at_the_borders_of_today():
     """What Wikipedia says about their area in each country adds up to the area that Meyers printed in 1908, cities included."""
     cities = {"Arad": 1, "Bihar": 1, "Szatmár": 1, "Temes": 2, "Torontál": 1, "Bács-Bodrog": 4, "Csongrád": 2}
     printed = {r["unit"]: float(r["km2"] or 0) for r in table("eastern_1900/printed/hungary_1900.csv")}
-    spec = importlib.util.spec_from_file_location("divide_part_5", HERE / "eastern_1900" / "divide.py")
-    divide = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(divide)
-    assert {c: len(x) for c, x in divide.CITIES.items()} == cities
+    code = ast.parse((HERE / "eastern_1900" / "divide.py").read_text(encoding="utf-8"))
+    CITIES = next(ast.literal_eval(n.value) for n in code.body if isinstance(n, ast.Assign) and getattr(n.targets[0], "id", "") == "CITIES")
+    assert {c: len(x) for c, x in CITIES.items()} == cities
     borders, lands = defaultdict(float), defaultdict(set)
     for r in table("eastern_1900/printed/hungary_borders.csv"):
         borders[r["county"]] += float(r["km2"] or "nan")
         lands[r["county"]].add(r["country"])
     for county, km2 in borders.items():
         if km2 == km2:                                                  # a county that lies whole in one country has no number
-            assert abs(km2 / (printed[county] + sum(printed[c] for c in divide.CITIES.get(county, ()))) - 1) < .0075, county
+            assert abs(km2 / (printed[county] + sum(printed[c] for c in CITIES.get(county, ()))) - 1) < .0075, county
     for r in table("eastern_1900/divided.csv"):
         if r["land"] == "Hungary" and r["unit"] in lands and float(r["part"]) > 0:
             assert r["region_id"][:3] in lands[r["unit"]], r
