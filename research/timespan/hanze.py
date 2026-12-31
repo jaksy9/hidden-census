@@ -1,13 +1,13 @@
 """Which regional numbers of HANZE 2 are no counts of that region?
 
 HANZE often moves one census in time with one growth rate for many regions, or gives each region a fixed
-share of a larger land. Then these regions grow by exactly the same factor. This script finds them.
+share of a larger land. Then these regions grow by the same factor, but for the rounding. This script finds them.
 
 python research/timespan/hanze.py NUTS3_database_population_land_use.xlsx
 The file: Paprotny and Mengel 2023, https://doi.org/10.5281/zenodo.7885990, CC BY 4.0. Needs `pip install openpyxl`.
 It prints the units of each country, then the blocks: units that share every factor from one year of the
 table to the next, first for 1870 to 1910, then for 1920 to 1955. Countries without a block are left out.
-It cannot see a unit that is made from several old ones, so read the sheet "Sources" too.
+It cannot see a unit that is mixed from several old ones, so read the sheet "Sources" too.
 """
 import collections
 import sys
@@ -28,7 +28,7 @@ def table(path):
 
 def same(a, b, i):
     """Do a and b grow by the same factor in step i? The table is rounded to one person."""
-    slack = 3e-4 + 0.0012 / min(a[i], b[i])
+    slack = 3e-5 + 0.002 / min(a[i], b[i])
     return abs((a[i + 1] / a[i]) / (b[i + 1] / b[i]) - 1) < slack
 
 
