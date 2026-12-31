@@ -49,6 +49,12 @@ def test_coast_goes_to_the_nearest_region_but_land_beyond_the_map_stays_with_hyd
     assert (g[rest] == -1).all()                             # also the cells right behind the border
 
 
+def test_ours_are_all_regions_but_those_of_china():
+    r = b.regions()
+    assert {"Japan", "Korea", "Mongolia", "France"} <= set(r.country) and "China" not in set(r.state_today)
+    assert len(r) == (om.table("regions").state_today != "China").sum() and r.region_id.is_unique
+
+
 def test_a_region_without_land_in_hyde_lives_in_the_nearest_one():
     cells = np.full((360, 12), -1)
     cells[350, :3], cells[350, 5], cells[350, 9:] = 0, 1, 2
