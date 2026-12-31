@@ -25,7 +25,7 @@ Made on 31 December 2026 with an AI model, Claude. No historian has checked it.
 | File | Content |
 |---|---|
 | `printed/` | the tables as they stand in the books, with the pages, the printed totals and notes on misprints |
-| `counts.csv`, `places.csv` | the numbers by region, in the form of `open_map/`. `part` is the part of a region's people that a unit holds. `kind` is `estimate` where the borders of today cut the old districts so that the number is rough |
+| `counts.csv`, `places.csv` | the numbers by region, in the form of `open_map/`. `part` is the part of a region's people that a unit holds: less than 5 % counts as nothing and more than 95 % as all, `covered.csv` has the exact parts. `kind` is `estimate` where the borders of today cut the old districts so that the number is rough |
 | `seats.csv` | the town of every Austrian and eastern Prussian district, its number in GeoNames and its region |
 | `divided.csv`, `covered.csv` | which part of each district lies in which region, and which part of each region lay in the old state |
 | `compared.csv` | every number beside HANZE 2 in 1870 and our map of 1800 |
@@ -57,7 +57,7 @@ The first test has the right answer, but only seven numbers. The second has more
 
 Only by town: Lombardy, Venetia, Tyrol, Carniola and the coast around Trieste, where the borders of today mostly follow the old districts, towns that were counted alone, and Prussian Kreise wholly in Germany. For the land around Gorizia we take the middle, because its town stayed in Italy and most of its villages did not. Only by cells: the Kreis of Ratibor, whose land of Hlučín is Czech today.
 
-**Old state borders inside a region of today** follow the districts of today (powiat, raion), because the free drawing of 1897 is too rough there: it puts Kalisz and Konin into Prussia, by about 8 and 13 km. Where the border cuts a district, 13 communes (gmina) follow what the Polish Wikipedia says about them. This holds for Greater Poland, Kuyavian-Pomeranian, Silesian, Lesser Poland, Subcarpathian, L'viv and Ternopil. A Prussian or Austrian district town never lies in a district that we call Russian. Around Kraków the border still follows the drawing. Some small places stay on the wrong side or are not checked: the halves of Golub-Dobrzyń and Lubicz, and Gizałki, Kraszewice and Czajków in Greater Poland (together less than 1 % of that region).
+**Old state borders inside a region of today** follow the districts of today (powiat, raion), because the free drawing of 1897 is too rough there: it puts Kalisz and Konin into Prussia, by about 8 and 13 km. Where the border cuts a district, 13 communes (gmina) follow the pages about them in the Polish Wikipedia (Obrowo: only its place south of the Drwęca). This holds for Greater Poland, Kuyavian-Pomeranian, Silesian, Lesser Poland, Subcarpathian, L'viv and Ternopil. A Prussian or Austrian district town never lies in a district that we call Russian. Around Kraków the border still follows the drawing. Some small places stay on the wrong side or are not checked: the halves of Golub-Dobrzyń and Lubicz, and Gizałki, Kraszewice and Czajków in Greater Poland (together less than 1 % of that region).
 
 **28 numbers are marked `estimate`.** In 26 of them the two ways differ by more than a tenth, above all in the Banat and the Bačka in Serbia, western Hungary, Burgenland, Mehedinți, and in Kaliningrad and Klaipėda. The other two are the governorates of Płock and Augustów, the second divided between Poland and Lithuania by the people of 1897.
 
@@ -93,7 +93,7 @@ Only by town: Lombardy, Venetia, Tyrol, Carniola and the coast around Trieste, w
 
 ## Our map of 1800 beside these counts
 
-In the middle these numbers are 1.4 times those of our map in 1800. At least 2.5 times as many have Kaliningrad, Slovenia, six units in Croatia, the land around Sora in Frosinone, Bistrița-Năsăud, Chernivtsi, Zapadno-Bački, and the Lithuanian south-west and coast. 20 more groups of regions have at least twice as many ([compared.csv](compared.csv)). Less than three quarters have only Stereá Elláda and the Prussian part of Polish Silesia (362,000 people in 1849, 522,000 on our map in 1800). The Austrian part is low too (216,000 and 253,000), so the map probably has too many people in the whole region. All are in [odd_1800.csv](../hanze/odd_1800.csv), for the repair that jaksy9 decided on 31 December 2026.
+In the middle these numbers are 1.4 times those of our map in 1800. At least 2.5 times as many have Kaliningrad, Slovenia, six units in Croatia, the land around Sora in Frosinone, Bistrița-Năsăud, Chernivtsi, Zapadno-Bački, and the Lithuanian south-west and coast. 20 more groups of regions have at least twice as many ([compared.csv](compared.csv)). Less than three quarters have only Stereá Elláda and the Prussian part of Polish Silesia (362,000 people in 1849, 522,000 on our map in 1800). The Austrian part is low too (216,000 and 253,000), so the map probably has too many people in the whole region. The places with at least 2.5 times as many or less than three quarters are in [odd_1800.csv](../hanze/odd_1800.csv), for the repair that jaksy9 decided on 31 December 2026.
 
 ## Repeat it
 
