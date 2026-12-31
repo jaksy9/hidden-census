@@ -6,6 +6,7 @@ The column `borders` says how a row is counted:
   only: A; B                 only these
   Russian Empire @ 1851      the regions with at least half of their land inside that state in that year,
                              after the map of old states Cliopatria (CC BY 4.0, github.com/Seshat-Global-History-Databank/cliopatria)
+  not stated                 the source does not say how far its land reached, so the count is "?"
 
 python research/timespan/coverage.py path/to/cliopatria.geojson          counts, and stops if sources.csv says something else
 python research/timespan/coverage.py path/to/cliopatria.geojson --write  writes the counts into sources.csv
@@ -83,14 +84,17 @@ def main():
     shares, cache, wrong = old_borders(path) if path else None, {}, []
     for r in rows:
         mine = [x for x in regions if r["country"] in ("every country", x["state_today"])]
-        names, rule = {x["region"] for x in mine}, r["borders"]
+        names, rule = collections.Counter(x["region"] for x in mine), r["borders"]
         assert mine, r["country"]
         if rule == "today":
             n = len(mine)
         elif rule.startswith(("except:", "only:")):
             listed = {a.strip() for a in rule.split(":", 1)[1].split(";")}
-            assert listed <= names, (r["country"], listed - names)
-            n = len(listed) if rule.startswith("only:") else len(names - listed)
+            # some names in China stand for two regions, so a listed name must be the only one of its kind
+            assert all(names[a] == 1 for a in listed), (r["country"], [a for a in listed if names[a] != 1])
+            n = len(listed) if rule.startswith("only:") else len(mine) - len(listed)
+        elif rule == "not stated":
+            n = "?"
         elif shares:
             state, year = rule.rsplit(" @ ", 1)
             s = cache.setdefault(rule, shares(state, int(year)))

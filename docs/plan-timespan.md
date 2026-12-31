@@ -13,7 +13,7 @@ Plan of 30 December 2026, nothing is built. A fresh thread builds it after the O
 - What cannot be the same is the evidence. `evidence` and the range say so beside every number, as today.
 - Two outputs are uneven today. The viewer leaves China empty, because its borders may not be passed on, and the [files in HYDE's format](plan-hyde-format.md) have our numbers only in Europe. China, Manchuria with Inner Mongolia, and Xinjiang with Tibet and Qinghai have to wait for task 4 of the [roadmap](../ROADMAP.md). Japan, Korea and Mongolia do not: their cells are already in [cells.csv.gz](../open_map/cells.csv.gz). They get our numbers before the first release, see below.
 
-**Step 1 is done:** the [table of sources](../research/timespan/README.md) of 31 December 2026 is newer than the text below. It has sources for the gaps that are called open here.
+**Step 1 is done:** the [table of sources](../research/timespan/README.md) of 31 December 2026 is newer than the text below. It has sources for the gaps that are called open here. Only Andorra, Liechtenstein and Montenegro have no free number by region.
 
 **Sources seen before step 1.** Only the pages or articles were read, no number was copied.
 
