@@ -6,7 +6,7 @@
     python open_map/how_it_was_made/hyde_rows.py tests           hides every count again and writes tests.csv
     python open_map/how_it_was_made/hyde_rows.py before          every hidden count with the map before and now, in hyde_rows_tests.csv
 
-What comes from HYDE: the people of HYDE in every region (hyde.csv), the totals of countries that rest on HYDE (countries.csv), and the one
+What comes from HYDE: the people of HYDE in every region (hyde.csv, and rounded beside our numbers in estimates.csv), the totals of countries that rest on HYDE (countries.csv), and the one
 count that is the rest of such a total (Russia 1495). Counts and places that the run does not know stay as they are.
 "Before" is the map of the commit BEFORE. The counts of China are hidden with china_rows.py, because the borders of its old units may not be passed on."""
 import io
@@ -27,6 +27,7 @@ KEY = ["country", "count", "year", "unit"]
 
 
 def take_over() -> None:
+    from hidden_census import openmap
     from where import B
     read = lambda f: pd.read_csv(f, dtype=str, keep_default_na=False)
     for n, key in (("hyde", ["region_id"]), ("countries", ["country", "year"])):
@@ -45,6 +46,9 @@ def take_over() -> None:
     old, new = read(MAP / "sources.csv"), read(Path(B) / "export" / "sources.csv").set_index("source_id")
     old.loc[old.source_id == "hyde", ["source", "link", "licence"]] = new.loc["hyde", ["source", "link", "licence"]].values
     old.to_csv(MAP / "sources.csv", index=False)
+    e, h = read(MAP / "estimates.csv"), openmap.table("hyde").set_index("region_id")   # "rebuild --save" does not touch this column
+    e["hyde_people"] = [str(round(float(f"{h.at[r, y]:.3g}"))) for r, y in zip(e.region_id, e.year)]
+    e.to_csv(MAP / "estimates.csv", index=False)
 
 
 def listed() -> pd.DataFrame:
