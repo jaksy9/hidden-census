@@ -54,8 +54,21 @@ def add(country, count, year, unit, number, regions, counted, kind, source, cut=
             places.append(row)
 
 
+# where the units do not add up to the printed total: by how much, and why
+KNOWN = {
+    ("Russia 1897", "Таврическая губерния"): (-101153, "the towns of Sevastopol and Kerch, printed apart: we add them to Crimea"),
+    ("Russia 1897", "Ставропольская губерния"): (-47780, "the nomads, printed apart: left out"),
+    ("Russia 1858", "Архангельская губ."): (-100, "not explained"),
+    ("Russia 1858", "Тобольская губернія"): (-36865, "Siberian Cossacks, only in the total")}
+
+
 def check(table, year, unit, printed, ours, note=""):
-    tables.append([table, year, unit, round(printed), round(ours), round(ours - printed), note])
+    off = round(ours - printed)
+    if off:
+        known, note = KNOWN.get((table, unit), (None, ""))
+        if off != known:
+            raise SystemExit(f"{table} {year}, {unit}: our sum misses the printed total by {off}, expected {known or 0}")
+    tables.append([table, year, unit, round(printed), round(ours), off, note])
 
 
 def share_out(count, year, people, parts, source, counted):
@@ -71,7 +84,7 @@ def share_out(count, year, people, parts, source, counted):
             cover[region] += of_region
     left = 0
     for r in sorted(number):
-        part = min(1, cover[r])
+        part = 1 if r == "RUS:Crimea" else min(1, cover[r])     # Sevastopol and Kerch have shapes of their own, and we have their people
         if part < LEAST or r[:3] not in COUNTRY:
             left += number[r]
             continue
@@ -112,11 +125,8 @@ def russia_1897():
             total[r["governorate"]] = int(r["people"])
         else:
             people[r["governorate"], r["unit"]] = int(r["people"])
-    note = {"Таврическая губерния": "the towns of Sevastopol and Kerch, printed apart: we add them to Crimea",
-            "Ставропольская губерния": "the nomads, printed apart: left out",
-            }
     for g, n in total.items():
-        check("Russia 1897", 1897, g, n, sum(v for (a, _), v in people.items() if a == g), note.get(g, ""))
+        check("Russia 1897", 1897, g, n, sum(v for (a, _), v in people.items() if a == g))
     share = dict(people)
     town = ("Таврическая губерния", "Sevastopol and Kerch")
     share[town] = total[town[0]] - sum(v for (a, _), v in people.items() if a == town[0])
@@ -136,15 +146,18 @@ def russia_1858(parts, people97):
         elif (g, u) in link:
             printed[g] += n
             # misprints: where the row and the column of people miss by the same number, men and women are right
-            people[g, u] = both if "does not add up" in r["remark"] and u in RIGHT_1858 else n
+            people[g, u] = both if (g, u) in RIGHT_1858 else n
+            if n - both != RIGHT_1858.get((g, u), WRONG_1858.get((g, u), 0)):
+                raise SystemExit(f"Russia 1858, {u}: men and women do not give the people, and this is not a known misprint")
             mine[g] += people[g, u]
-    note = {"Тобольская губернія": "Siberian Cossacks, only in the total", "Архангельская губ.": "not explained"}
     for g, n in total.items():
-        check("Russia 1858", 1858, g, n, mine[g], note.get(g, "" if mine[g] == printed[g] else f"a misprint in one district put right, as printed {round(printed[g] - n):+d}"))
+        check("Russia 1858", 1858, g, n, mine[g], ("" if mine[g] == printed[g] else f"a misprint in one district put right, as printed {round(printed[g] - n):+d}"))
     people["Астраханская губ.", "Калмыки"], link["Астраханская губ.", "Калмыки"] = 79323, [("Астраханская губерния", "Калмыцкая степь")]
     new, lost, seen = {}, 0, set()
     for d, old in link.items():
         if not old:
+            if d[1] not in UNPLACED_1858:
+                raise SystemExit(f"{d} has no district of 1897 in districts_1858.csv")
             lost += people.pop(d)
             continue
         weight, part = sum(people97[o] for o in old), defaultdict(float)
@@ -162,7 +175,24 @@ def russia_1858(parts, people97):
     share_out("districts 1858", 1858, people, new, "russia1863", "people, districts added up to the region of today")
 
 
-RIGHT_1858 = {"Красноярскій", "Юрьевскій", "Цывильскій", "Каневскій", "Брянскій", "Старобѣльскій"}
+# misprints, printed people minus men and women. In the first six the total shows that men and women are right, in the others that the people are
+RIGHT_1858 = {
+    ("Астраханская губ.", "Красноярскій"): -10,
+    ("Владимірская губ.", "Юрьевскій"): -1000,
+    ("Казанская губернія", "Цывильскій"): -10,
+    ("Кіевская губернія", "Каневскій"): 10,
+    ("Орловская губернія", "Брянскій"): 1000,
+    ("Харьковская губ.", "Старобѣльскій"): -180}
+WRONG_1858 = {
+    ("Бессарабская обл.", "Сорокскій"): 600,
+    ("Вологодская губ.", "Грязовецкій"): -9000,
+    ("Вятская губернія", "Сарапульскій"): -30,
+    ("Курская губернія", "Фатежскій"): -63,
+    ("Минская губернія", "Борисовскій"): -1000,
+    ("Пензенская губернія", "Мокшанскій"): 7,
+    ("Смоленская губернія", "Бѣльскій"): -100,
+    ("Харьковская губ.", "Изюмскій"): -1000}
+UNPLACED_1858 = {"Земля Уральскаго К. В.", "Ставропольскій", "Кизлярскій", "Пятигорскій"}     # their land cannot be placed
 
 
 def soviet():
@@ -177,8 +207,10 @@ def soviet():
             poland[region] += q                                                 # Poland from 1921 to 1939
         if r["governorate"] == "Бессарабская губерния":
             romania[region] += q                                                # Romania from 1918 to 1940
-    finland = {r: inside[r] for r in ("RUS:Leningrad", "RUS:Karelia")}
-    part = {1939: finland, 1926: finland | {r: 1 - poland[r] for r in ("BLR:Minsk", "BLR:Vitebsk")} | {"UKR:Odessa": 1 - romania["UKR:Odessa"]}}
+    # Pechory was Estonian and Pytalovo Latvian until 1944: 64,712 people in 1934 (all of Petseri county) and 35,524 (en.wikipedia.org, Petseri
+    # County and Abrene District), beside 1,551,000 in the Pskov oblast of 1939
+    then = {r: inside[r] for r in ("RUS:Leningrad", "RUS:Karelia")} | {"RUS:Pskov": 1 - (64712 + 35524) / (1551000 + 64712 + 35524)}
+    part = {1939: then, 1926: then | {r: 1 - poland[r] for r in ("BLR:Minsk", "BLR:Vitebsk")} | {"UKR:Odessa": 1 - romania["UKR:Odessa"]}}
     for year in (1926, 1939, 1959, 1970, 1974):
         number, total, republic = defaultdict(float), {}, ""
         kind = "estimate" if year == 1974 else "count"
@@ -286,7 +318,9 @@ def soviet_sums():
             elif r["level"] == "oblast" and n != "...":
                 mine["РСФСР" if r["unit"].startswith("Калининградская") else republic] += int(n)
         for republic in ("РСФСР", "Украинская ССР", "Белорусская ССР"):
-            check("USSR 1975, thousands", year, republic, int(total[republic]), mine[republic], "rounded" if int(total[republic]) != mine[republic] else "")
+            check("USSR 1975, thousands", year, republic, int(total[republic]), mine[republic])
+        if year > 1926:                                             # in 1926 the Baltic republics have no number
+            check("USSR 1975, thousands", year, "СССР", int(next(r for r in rows if r["level"] == "union")[f"people_{year}"]), sum(map(int, total.values())))
 
 
 def main():

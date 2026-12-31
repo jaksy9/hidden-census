@@ -5,7 +5,10 @@ Commons, CC BY-SA 4.0. It has every district as a named shape, but no coordinate
   1. its projection is fitted: first the middle of the districts on the district towns, then its coast on the coast of
      Natural Earth;
   2. every cell of the map goes to a district by the distance to its shape, and the shapes grow or shrink until each
-     district has the area that the census prints.
+     district has the area that the census prints;
+  3. a second map, the governorates of Sablin and others 2015 (CC BY 4.0), has coordinates but no districts. Where the two
+     disagree about a governorate, the border runs in the middle between them. No district crosses the White Sea, and
+     where a border of today is known to be the old one, it is kept (NEVER below).
 The part of a district in a region is the part of its people there, by the people per cell of HYDE 3.5 in 1800.
 
   python research/timespan/counts/place_districts.py FOLDER     FOLDER holds the files of the private data set
@@ -16,6 +19,7 @@ of_region (which part of the region's people of 1800 lived in this district).
 import collections
 import csv
 import gzip
+import io
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -31,6 +35,14 @@ from scipy.spatial import cKDTree
 HERE = Path(__file__).parent
 ROOT = HERE.parents[2]
 DRAWING = "borders/Altes 2019 - Subdivisions of the Russian Empire in 1897 (uyezd level).svg"
+GOVERNORATES = "borders/Sablin and others 2015 - Transcultural Empire, governorates 1897 and provinces 1926.zip"
+THEIR_NAME = {"Область Войска Донского": "Донского Войска область", "Санкт-Петербургская губерния": "Петербургская губерния",
+              "Ставропольская губерния": "Ставропольская область", "Эстляндская губерния": "Ревельская губерния"}
+# Borders of today that are the old ones. The Latvian-Lithuanian border of 1921 was drawn from the line between these
+# governorates, only Palanga with its coast and the land around Aknīste changed sides, together under 500 km2
+# (en.wikipedia.org/wiki/Latvia–Lithuania_relations). Bessarabia ended at the Dniester (en.wikipedia.org/wiki/Bessarabia).
+NEVER = {"Ковенская губерния": ("LVA",), "Курляндская губерния": ("LTU",), "Бессарабская губерния": ("UKR:Khmel'nyts'kyy", "UKR:Vinnytsya")}
+KOLA = ("Кольский", "Кемский")                                          # the only districts on the peninsula, west of the White Sea
 # regions that belonged wholly or partly to Austria, Prussia, Romania, Sweden or Norway
 ABROAD = ("ROU", "SWE", "NOR", "HUN", "SVK", "DEU", "CZE", "RUS:Kaliningrad", "POL:Warmian-Masurian", "UKR:L'viv",
           "UKR:Ivano-Frankivs'k", "UKR:Transcarpathia")
@@ -109,6 +121,52 @@ def distance(shape, at):
     return np.where(hit, -d, d)
 
 
+def depth(at, shapes, p):
+    """How far each place lies inside the empire, whatever the borders in it, in km; outside it is negative. Only for its west."""
+    lon, lat = np.meshgrid(np.arange(18, 33, .06), np.arange(46, 58, .04))
+    net = flat(p, lon.ravel(), lat.ravel())
+
+    def inside(q):
+        hit = np.zeros(len(q), bool)
+        for s in shapes:
+            one = np.zeros(len(q), bool)
+            for r in s:
+                k = np.nonzero(((q > r.min(0)) & (q < r.max(0))).all(1))[0]
+                one[k] ^= Line(r).contains_points(q[k])
+            hit |= one
+        return hit
+    of_net, of_at = inside(net), inside(at)
+    return KM * np.where(of_at, cKDTree(net[~of_net]).query(at)[0], -cKDTree(net[of_net]).query(at)[0])
+
+
+def governorates(folder, p, at, names):
+    """How far each place lies outside each governorate of the second map, in km, at most 40; inside it is negative.
+    The last column is the rest of the empire. Then all shapes of the map."""
+    with zipfile.ZipFile(folder / GOVERNORATES) as z:
+        inside = {n.rsplit("/", 1)[-1]: n for n in z.namelist()}
+        file = {k: io.BytesIO(z.read(inside["1897RussianEmpire." + k])) for k in ("shp", "shx", "dbf")}
+    out, rest = np.full((len(at), len(names) + 1), 40, np.float32), np.full(len(at), 40, np.float32)
+    seen, all_shapes = set(), []
+    for s in shapefile.Reader(**file, encoding="utf-8").iterShapeRecords():
+        q = [*s.shape.parts, len(s.shape.points)]
+        shape = [flat(p, *np.array(s.shape.points[a:b]).T[:2]) for a, b in zip(q, q[1:])]
+        all_shapes.append(shape)
+        a, b = np.vstack(shape).min(0) - 1.4, np.vstack(shape).max(0) + 1.4                  # 40 km around it
+        k = np.nonzero(((at > a) & (at < b)).all(1))[0]
+        if not len(k):
+            continue
+        d = np.clip(distance(shape, at[k]), -40, 40)
+        mine = [i for i, n in enumerate(names) if THEIR_NAME.get(n, n) == s.record[0]]
+        for i in mine:
+            out[k, i] = d
+            seen.add(i)
+        if not mine:
+            rest[k] = np.minimum(rest[k], d)
+    assert len(seen) == len(names), "a governorate is missing in the second map"
+    out[:, -1] = rest
+    return out, all_shapes
+
+
 def cells(folder):
     with zipfile.ZipFile(folder / "maps/HYDE 3.5/1800AD_pop.zip") as z, z.open("popc_1800AD.asc") as f:
         head = [f.readline().split() for _ in range(6)]
@@ -154,10 +212,18 @@ def main(folder):
         k = np.nonzero(((at > a) & (at < b)).all(1))[0]
         if len(k):
             far[k, i] = distance(shapes[n], at[k])
-    near = far.min(1)
+    gov = sorted({g for g, _, _ in units})
+    second, theirs = governorates(folder, p, at, gov)
+    for i in range(len(names)):
+        far[:, i] += second[:, gov.index(units[i][0]) if i < len(units) else -1]
+        if i < len(units) and units[i][1] not in KOLA:
+            far[who == "RUS:Murmansk", i] = 1e6
+        for region in NEVER.get(units[i][0], ()) if i < len(units) else ():
+            far[np.char.startswith(who, region), i] = 1e6
     partly = np.char.startswith(who[:, None], np.array(PARTLY)).any(1)
-    abroad = np.where(partly, -near, 1e5)
-    cand = np.argpartition(far, 8, 1)[:, :8]
+    abroad = np.full(len(at), 1e5)
+    abroad[partly] = depth(at[partly], shapes.values(), p) + depth(at[partly], theirs, p)
+    cand = np.argpartition(far, 10, 1)[:, :10]
     d = np.take_along_axis(far, cand, 1)
     # the cell of a district town belongs to its district, wherever the rough line runs
     seat = cKDTree(at).query(flat(p, [t[0] for t in towns], [t[1] for t in towns]))[1]
@@ -169,10 +235,10 @@ def main(folder):
     for i in range(400):
         cost = d - w[cand]
         best = cost.argmin(1)
-        got = np.where(cost[np.arange(len(at)), best] < np.minimum(abroad, 70), cand[np.arange(len(at)), best], len(names))
+        got = np.where(cost[np.arange(len(at)), best] < np.minimum(abroad, 200), cand[np.arange(len(at)), best], len(names))
         miss = np.bincount(got, km2, len(names) + 1)[:n] - goal[:n]
         if i < 399:
-            w[:n] = np.clip(w[:n] - .3 * .995 ** i * miss / (2 * np.sqrt(np.pi * goal[:n])), -25, 25)
+            w[:n] = np.clip(w[:n] - .3 * .995 ** i * miss / (2 * np.sqrt(np.pi * goal[:n])), -45, 45)
     off = miss / goal[:n]
     print(f"{n} districts, area as printed within 5 %: {(abs(off) < .05).sum()}, border moved by {np.median(abs(w[:n])):.1f} km (median)")
     print("area off by more than 10 %:", [(names[i], f"{off[i]:+.0%}") for i in np.nonzero(abs(off) > .1)[0]])

@@ -1,7 +1,7 @@
 """Which part of every rural district (plasă) of Bessarabia in 1930 lies in which region of today?
 
 The census volume lists the villages of each plasă, the largest first (printed/bessarabia_1930_villages.csv has up to
-20 of each). Each name is looked for in GeoNames (CC BY 4.0), and of several places with one name we take the one next
+21 of each). Each name is looked for in GeoNames (CC BY 4.0), and of several places with one name we take the one next
 to the other villages of its plasă. The part of a plasă in a region is the part of its found villages there.
 
   python research/timespan/counts/place_plase.py FOLDER     FOLDER holds the files of the private data set

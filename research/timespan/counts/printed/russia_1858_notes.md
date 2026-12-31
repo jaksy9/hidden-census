@@ -47,11 +47,11 @@ Areas, printed TOTAL minus the sum of the lines: Виленская +0.5, Гро
 
 Екатеринославская: the TOTAL line says "въ 7 уѣздахъ", but 8 are listed and all 8 are in the sum.
 
-"Всего" of European Russia (p. 174): 29,367,422 men, 29,963,330 women, 59,330,752 people. The 49 TOTAL lines give 29,259,711 + 29,857,923 = 59,117,634. The difference is exactly the nomads of the Astrakhan footnote (107,711 + 105,407 = 213,118). Area: printed 4,175,286.1, the 49 TOTAL lines give 4,173,287.39 (+1,998.71).
+"Всего" of European Russia (p. 174): 29,367,422 men, 29,963,330 women, 59,330,752 people. The 49 TOTAL lines give 29,259,711 + 29,857,923 = 59,117,634. The difference is exactly the nomads of the Astrakhan footnote (107,711 + 105,407 = 213,118). Area: printed 4,175,286.1, the 49 TOTAL lines give 4,173,287.38 (+1,998.72).
 
 ## General table, printed pages 182-185 (PDF 200-203), columns "въ губерніи вообще"
 
-Copied to general_table_1858.csv, only the 52 governorates used here. 49 of 52 are the same as the TOTAL lines. Its 49 rows for European Russia add up to its printed total in all three columns.
+Read for the 52 governorates used here, not kept as a table. 49 of 52 are the same as the TOTAL lines. Its 49 rows for European Russia add up to its printed total in all three columns.
 
 | Governorate | Uezd table | General table | What it is |
 |---|---|---|---|
