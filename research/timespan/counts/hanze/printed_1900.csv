@@ -1,0 +1,128 @@
+country,year,printed_as,region_id,people
+NLD,1899,North Brabant,NLD:Noord-Brabant,553842
+NLD,1899,Gelderland,NLD:Gelderland,566549
+NLD,1899,South Holland,NLD:Zuid-Holland,1144448
+NLD,1899,Zeeland,NLD:Zeeland,216295
+NLD,1899,Utrecht,NLD:Utrecht,251034
+NLD,1899,Friesland,NLD:Friesland,340262
+NLD,1899,Groningen,NLD:Groningen,299602
+NLD,1899,Drente,NLD:Drenthe,148544
+NLD,1899,Limburg,NLD:Limburg,281934
+NLD,1899,Overysel,NLD:Overijssel,333338
+NLD,1899,North Holland,NLD:Noord-Holland; NLD:Flevoland,968131
+NOR,1900,Smaalenene,NOR:Østfold,136167
+NOR,1900,Akershus+Christiania (city),NOR:Akershus,345997
+NOR,1900,Buskerud,NOR:Buskerud,112743
+NOR,1900,Jarlsberg and Laurvik,NOR:Vestfold,101003
+NOR,1900,Bratsberg,NOR:Telemark,98298
+NOR,1900,Nedenes,NOR:Aust-Agder,75925
+NOR,1900,Lister and Mandal,NOR:Vest-Agder,78259
+NOR,1900,Hedemarken,NOR:Hedmark,126703
+NOR,1900,Christians,NOR:Oppland,116280
+NOR,1900,Stavanger,NOR:Rogaland,125658
+NOR,1900,South Bergenhus+Bergen (city),NOR:Hordaland,204866
+NOR,1900,North Bergenhus,NOR:Sogn og Fjordane,88214
+NOR,1900,Romsdal,NOR:Møre og Romsdal,136519
+NOR,1900,South Trondhjem,NOR:Sør-Trøndelag,134718
+NOR,1900,North Trondhjem,NOR:Nord-Trøndelag,83449
+NOR,1900,Nordland,NOR:Nordland,150637
+NOR,1900,Tromsö,NOR:Troms,72966
+NOR,1900,Finmarken,NOR:Finnmark,33387
+ITA,1901,Piedmont,ITA:Alessandria; ITA:Asti; ITA:Cuneo; ITA:Novara; ITA:Verbano-Cusio-Ossola; ITA:Biella; ITA:Vercelli; ITA:Torino; ITA:Aosta,3407493
+ITA,1901,Liguria,ITA:Genova; ITA:Savona; ITA:La Spezia; ITA:Imperia,1075760
+ITA,1901,Lombardy,ITA:Bergamo; ITA:Brescia; ITA:Como; ITA:Lecco; ITA:Cremona; ITA:Mantova; ITA:Milano; ITA:Lodi; ITA:Monza e Brianza; ITA:Pavia; ITA:Sondrio; ITA:Varese,4334099
+ITA,1901,Venetia,ITA:Belluno; ITA:Padova; ITA:Rovigo; ITA:Treviso; ITA:Udine; ITA:Pordenone; ITA:Venezia; ITA:Verona; ITA:Vicenza,3193347
+ITA,1901,Emilia+Tuscany,ITA:Bologna; ITA:Ferrara; ITA:Forlì-Cesena; ITA:Rimini; ITA:Modena; ITA:Parma; ITA:Piacenza; ITA:Ravenna; ITA:Reggio Emilia; ITA:Arezzo; ITA:Firenze; ITA:Prato; ITA:Grosseto; ITA:Livorno; ITA:Lucca; ITA:Massa-Carrara; ITA:Pisa; ITA:Pistoia; ITA:Siena,5044004
+ITA,1901,Marches,ITA:Ancona; ITA:Ascoli Piceno; ITA:Fermo; ITA:Macerata; ITA:Pesaro e Urbino,1088763
+ITA,1901,Apulia,ITA:Bari; ITA:Barletta-Andria-Trani; ITA:Foggia; ITA:Lecce; ITA:Brindisi; ITA:Taranto,1964180
+ITA,1901,Potenza (Basilicata),ITA:Potenza; ITA:Matera,491558
+ITA,1901,Calabria,ITA:Catanzaro; ITA:Vibo Valentia; ITA:Crotone; ITA:Cosenza; ITA:Reggio Calabria,1439329
+ITA,1901,Sicily,ITA:Agrigento; ITA:Caltanissetta; ITA:Catania; ITA:Enna; ITA:Messina; ITA:Palermo; ITA:Ragusa; ITA:Siracusa; ITA:Trapani,3568124
+ITA,1901,Sardinia,ITA:Cagliari; ITA:Carbonia-Iglesias; ITA:Medio Campidano; ITA:Nuoro; ITA:Ogliastra; ITA:Olbia-Tempio; ITA:Oristrano; ITA:Sassari,795793
+ITA,1901,Perugia—Umbria+Rome—Lazio+Abruzzi and Molise+Campania,ITA:Perugia; ITA:Terni; ITA:Roma; ITA:Rieti; ITA:Viterbo; ITA:Latina; ITA:Frosinone; ITA:L'Aquila; ITA:Chieti; ITA:Pescara; ITA:Teramo; ITA:Campobasso; ITA:Isernia; ITA:Avellino; ITA:Benevento; ITA:Caserta; ITA:Napoli; ITA:Salerno,6563504
+FRA,1901,Ain,FRA:Ain,348712
+FRA,1901,Aisne,FRA:Aisne,538054
+FRA,1901,Allier,FRA:Allier,421170
+FRA,1901,Alpes-Maritimes,FRA:Alpes-Maritimes,299581
+FRA,1901,Ardèche,FRA:Ardèche,355320
+FRA,1901,Ardennes,FRA:Ardennes,318185
+FRA,1901,Ariège,FRA:Ariège,212662
+FRA,1901,Aube,FRA:Aube,247552
+FRA,1901,Aude,FRA:Aude,309420
+FRA,1901,Aveyron,FRA:Aveyron,383382
+FRA,1901,Basses-Alpes,FRA:Alpes-de-Haute-Provence,115634
+FRA,1901,Basses-Pyrénées,FRA:Pyrénées-Atlantiques,425194
+FRA,1901,Bouches-du-Rhône,FRA:Bouches-du-Rhône,719869
+FRA,1901,Calvados,FRA:Calvados,410304
+FRA,1901,Cantal,FRA:Cantal,231536
+FRA,1901,Charente,FRA:Charente,353984
+FRA,1901,Charente-Inférieure,FRA:Charente-Maritime,453624
+FRA,1901,Cher,FRA:Cher,345604
+FRA,1901,Corrèze,FRA:Corrèze,319912
+FRA,1901,Côte-d’Or,FRA:Côte-d'Or,363064
+FRA,1901,Côtes-du-Nord,FRA:Côtes-d'Armor,613790
+FRA,1901,Creuse,FRA:Creuse,276730
+FRA,1901,Deux-Sèvres,FRA:Deux-Sèvres,343080
+FRA,1901,Dordogne,FRA:Dordogne,455937
+FRA,1901,Doubs,FRA:Doubs,300242
+FRA,1901,Drôme,FRA:Drôme,300380
+FRA,1901,Eure,FRA:Eure,335396
+FRA,1901,Eure-et-Loir,FRA:Eure-et-Loir,277146
+FRA,1901,Finistère,FRA:Finistère,767376
+FRA,1901,Gard,FRA:Gard,418601
+FRA,1901,Gers,FRA:Gers,240780
+FRA,1901,Girdonde,FRA:Gironde,816914
+FRA,1901,Haute-Garonne,FRA:Haute-Garonne,450721
+FRA,1901,Haute-Loire,FRA:Haute-Loire,315734
+FRA,1901,Haute-Marne,FRA:Haute-Marne,226890
+FRA,1901,Hautes-Alpes,FRA:Hautes-Alpes,110364
+FRA,1901,Haute-Saône,FRA:Haute-Saône,268390
+FRA,1901,Haute-Savoie,FRA:Haute-Savoie,263244
+FRA,1901,Hautes-Pyrénées,FRA:Hautes-Pyrénées,214185
+FRA,1901,Haute-Vienne,FRA:Haute-Vienne,380728
+FRA,1901,Hérault,FRA:Hérault,476242
+FRA,1901,Ille-et-Vilaine,FRA:Ille-et-Vilaine,616922
+FRA,1901,Indre,FRA:Indre,289711
+FRA,1901,Indre-et-Loire,FRA:Indre-et-Loire,337490
+FRA,1901,Isère,FRA:Isère,565624
+FRA,1901,Jura,FRA:Jura,261934
+FRA,1901,Landes,FRA:Landes,293140
+FRA,1901,Loir-et-Cher,FRA:Loir-et-Cher,277086
+FRA,1901,Loire,FRA:Loire,634640
+FRA,1901,Loire-Inférieure,FRA:Loire-Atlantique,656460
+FRA,1901,Loiret,FRA:Loiret,368009
+FRA,1901,Lot,FRA:Lot,228507
+FRA,1901,Lot-et-Garonne,FRA:Lot-et-Garonne,280494
+FRA,1901,Lozère,FRA:Lozère,130084
+FRA,1901,Maine-et-Loire,FRA:Maine-et-Loire,514180
+FRA,1901,Manche,FRA:Manche,493748
+FRA,1901,Marne,FRA:Marne,436867
+FRA,1901,Mayenne,FRA:Mayenne,313322
+FRA,1901,Meurthe-et-Moselle,FRA:Meurthe-et-Moselle,491962
+FRA,1901,Meuse,FRA:Meuse,285302
+FRA,1901,Morbihan,FRA:Morbihan,562590
+FRA,1901,Nièvre,FRA:Nièvre,323936
+FRA,1901,Nord,FRA:Nord,1853864
+FRA,1901,Oise,FRA:Oise,407280
+FRA,1901,Orne,FRA:Orne,327578
+FRA,1901,Pas-de-Calais,FRA:Pas-de-Calais,959358
+FRA,1901,Puy-de-Dôme,FRA:Puy-de-Dôme,545248
+FRA,1901,Pyrénées-Orientales,FRA:Pyrénées-Orientales,210779
+FRA,1901,Rhône,FRA:Rhône,849118
+FRA,1901,Saône-et-Loire,FRA:Saône-et-Loire,617307
+FRA,1901,Sarthe,FRA:Sarthe,423274
+FRA,1901,Savoie,FRA:Savoie,256544
+FRA,1901,Seine-Inférieure,FRA:Seine-Maritime,850852
+FRA,1901,Seine-et-Marne,FRA:Seien-et-Marne,360492
+FRA,1901,Somme,FRA:Somme,537923
+FRA,1901,Tarn,FRA:Tarn,335180
+FRA,1901,Tarn-et-Garonne,FRA:Tarn-et-Garonne,194472
+FRA,1901,Var,FRA:Var,316914
+FRA,1901,Vaucluse,FRA:Vaucluse,237746
+FRA,1901,Vendée,FRA:Vendée,442256
+FRA,1901,Vienne,FRA:Vienne,335868
+FRA,1901,Vosges,FRA:Vosges,425612
+FRA,1901,Yonne,FRA:Yonne,323928
+FRA,1901,"Belfort, Territoire de",FRA:Territoire de Belfort,91734
+FRA,1901,Corse (Corsica),FRA:Haute-Corse; FRA:Corse-du-Sud,290664
+FRA,1901,Seine + Seine-et-Oise,FRA:Paris; FRA:Hauts-de-Seine; FRA:Seine-Saint-Denis; FRA:Val-de-Marne; FRA:Essonne; FRA:Val-d'Oise; FRA:Yvelines,4303992

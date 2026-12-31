@@ -2,6 +2,8 @@
 
 Step 2 of the [plan](../../../docs/plan-timespan.md): old counts by region for the years nearest to 1850, 1900 and 1950. This part holds Russia, Ukraine, Belarus, Moldova, the north-west of Turkey and the Faroe Islands, 104 regions. HANZE 2 has none of them ([why that matters](../README.md)). The Baltic states and one region of Poland come with it, because the same Russian tables have them.
 
+[Part 2](hanze/README.md) holds the rest of Europe: HANZE 2, with Ireland and Greece from their own censuses.
+
 **Nothing here changes the map.** `open_map/` still ends in 1800. These files wait for step 3.
 
 Made on 31 December 2026 with an AI model, Claude. No historian has checked it.

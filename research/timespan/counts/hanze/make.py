@@ -45,6 +45,7 @@ LEAVE_OUT = [
     ("ITA:Gorizia|ITA:Trieste", 1870, 1900, "the growth of Udine and Pordenone"),
     ("GRC:Anatoliki|GRC:Kentriki|GRC:Dytiki Makedonia|GRC:Voreio|GRC:Kriti|GRC:Ipeiros|GRC:Notio", 1870, 1900, "not or only partly Greek yet"),
     ("GRC:Thessalia", 1870, 1870, "not Greek yet"),
+    ("GRC:", 1900, 1900, "too high: 2,778,000 people where the census found 2,434,000 in 1896 and 2,632,000 in 1907, see ../censuses/"),
 ]
 # one number between them, but not found by the growth, because a city or an island in them has numbers of its own
 TOGETHER = [

@@ -56,7 +56,8 @@ def test_every_unit_has_a_source_and_a_place():
         assert p["region_id"] in regions and 0 < float(p["part"]) <= 1, p
         places[p["count"], p["unit"]].append(p)
     counts = read(HERE / "counts.csv")
-    assert {c["source_id"] for c in counts} == sources
+    part_2 = {r["source_id"] for f in ("hanze", "censuses") for r in read(HERE / f / "counts.csv")}
+    assert {c["source_id"] for c in counts} | part_2 | {"britannica1911"} == sources
     assert {(c["count"], c["unit"]) for c in counts} == set(places)
     assert all(int(c["number"]) > 0 for c in counts)
 
@@ -120,3 +121,63 @@ def test_as_many_people_come_out_as_go_in():
                          for region, p in parts[r["governorate"], r["unit"]] if region in on_map)
     come_out = sum(int(c["number"]) for c in read(HERE / "counts.csv") if c["count"] == "districts 1897")
     assert abs(come_out / go_in - 1) < .001
+
+
+# part 2: HANZE 2 and single censuses. compared.csv and printed_1900.csv as they were when they had been checked
+CHECKED_2 = {"hanze/printed_1900.csv": "134abab913a7045c", "hanze/units.csv": "7deb5071c6a19425", "hanze/counts.csv": "493f2e18bd4f0c2e", "hanze/places.csv": "9896cbfd794a7c9c",
+             "censuses/printed/ireland.csv": "254cb90d42e5e5e8", "censuses/printed/greece_1907.csv": "1475c194cae5c506"}
+
+
+def table(path):
+    with open(HERE / path, encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def test_part_2_is_the_checked_one():
+    now = {n: hashlib.sha256((HERE / n).read_bytes()).hexdigest()[:16] for n in CHECKED_2}
+    assert now == CHECKED_2
+
+
+def test_single_censuses_are_up_to_date_and_add_up():
+    run = subprocess.run([sys.executable, str(HERE / "censuses" / "make.py"), "--check"], capture_output=True, text=True)
+    assert run.returncode == 0, run.stdout + run.stderr
+
+
+def test_part_2_fits_the_map_and_its_sources():
+    regions = {r["region_id"] for r in csv.DictReader(open(ROOT / "open_map" / "regions.csv", encoding="utf-8"))}
+    sources = {r["source_id"] for r in table("sources.csv")}
+    for folder in ("hanze", "censuses"):
+        counts, places = table(folder + "/counts.csv"), table(folder + "/places.csv")
+        units = [(r["count"], r["unit"]) for r in counts]
+        assert len(units) == len(set(units)) and set(units) == {(r["count"], r["unit"]) for r in places}
+        assert {r["region_id"] for r in places} <= regions and {r["source_id"] for r in counts} <= sources
+        assert all(int(r["number"]) > 0 for r in counts)
+        # nobody is counted twice: one region, one unit in each count
+        seen = [(r["count"], r["region_id"]) for r in places]
+        assert len(seen) == len(set(seen))
+
+
+def test_what_hanze_did_not_count_is_left_out():
+    first = defaultdict(lambda: 9999)
+    for r in table("hanze/places.csv"):
+        first[r["region_id"]] = min(first[r["region_id"]], int(r["count"][-4:]))
+    for region, year in {"ROU:Cluj": 1930, "BGR:Varna": 1930, "KOS:Prizren": 1930, "ALB:Shkodër": 1930, "LTU:Vilniaus": 1960, "GRC:Kriti": 1930,
+                         "POL:Masovian": 1930, "ITA:Trento": 1930, "AND:Encamp": 1950, "FRA:Nord": 1870}.items():
+        assert first[region] == year, region
+    # one number for all of Slovakia before 1960, and none for Greece in 1900
+    slovakia = [r for r in table("hanze/places.csv") if r["count"] == "HANZE 2, 1900" and r["region_id"].startswith("SVK:")]
+    assert len(slovakia) == 8 and len({r["unit"] for r in slovakia}) == 1
+    assert not [r for r in table("hanze/counts.csv") if r["year"] == "1900" and r["unit"].startswith("GRC:")]
+
+
+def test_around_1900_hanze_fits_the_printed_censuses():
+    placed = defaultdict(set)
+    for r in table("hanze/places.csv"):
+        placed[r["count"], r["unit"]].add(r["region_id"])
+    ours = [(placed[r["count"], r["unit"]], int(r["number"])) for r in table("hanze/counts.csv") if r["year"] == "1900"]
+    rows = table("hanze/printed_1900.csv")
+    assert len(rows) == 127
+    for r in rows:
+        want = set(r["region_id"].split("; "))
+        n = sum(number for regions, number in ours if regions <= want)
+        assert abs(n / int(r["people"]) - 1) < .06, r["printed_as"]

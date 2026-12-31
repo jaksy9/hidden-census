@@ -11,9 +11,9 @@ import unicodedata
 LAND = dict(zip("AL AT BE BG CH CZ DE DK EE EL ES FI FR HR HU IS IT LT LV MK MT NL NO PL RO RS SE SI SK SM XK BA AD LI LU ME".split(),
                 "ALB AUT BEL BGR CHE CZE DEU DNK EST GRC ESP FIN FRA HRV HUN ISL ITA LTU LVA MKD MLT NLD NOR POL ROU SRB SWE SVN SVK SMR KOS BIH AND LIE LUX MNE".split()))
 WHOLE = {"LVA", "MKD", "MLT", "SVN"}        # our map has one region for the whole country
-LEFT_OUT = {"CY": "not on our map", "MC": "not on our map", "IM": "not on our map", "IE": "the statistics office has every county, see ireland.py",
+LEFT_OUT = {"CY": "not on our map", "MC": "not on our map", "IM": "not on our map", "IE": "the statistics office has every county, see ../censuses/",
             "PT": "our regions are districts, the units cut them", "UKC": "England", "UKD": "England", "UKE": "England", "UKF": "England",
-            "UKG": "England", "UKH": "England", "UKI": "England", "UKJ": "England", "UKK": "England", "FI200": "Åland is not on our map"}
+            "UKG": "England", "UKH": "England", "UKI": "England", "UKJ": "England", "UKK": "England"}
 BRANCH = {
     "AUT": "Burgenland AT11|Niederösterreich AT12 AT13|Kärnten AT21|Steiermark AT22|Oberösterreich AT31|Salzburg AT32|Tirol AT33|Vorarlberg AT34",
     "BEL": "Antwerp BE21|Limburg BE22|East Flanders BE23|Flemish Brabant BE24 BE10|West Flanders BE25|Walloon Brabant BE31|Hainaut BE32|Liege BE33|"
@@ -45,6 +45,7 @@ HAND = {
     # regions that our map has joined with a neighbour: where the main town lies
     "AL012": "ALB:Tiranë", "HR046": "HRV:Varaždinska", "HR049": "HRV:Brodsko-Posavska", "RS110": "SRB:Grad Beograd", "RS216": "SRB:Pomoravski", "RS126": "SRB:Srednje-Banatski",
     # one unit, several regions
+    "FI200": "ALD:Eckerö|ALD:Föglö|ALD:Jomala|ALD:Kumlinge|ALD:Lemland|ALD:Lumparland",
     "AD000": "AND:Encamp|AND:La Massana|AND:Ordino|AND:Sant Julià de Lòria", "LI000": "LIE:Eschen|LIE:Triesenberg",
     "LU000": "LUX:Diekirch|LUX:Grevenmacher|LUX:Luxembourg", "ME000": "MNE:Cetinje|MNE:Kolašin|MNE:Nikšic|MNE:Pljevlja|MNE:Plužine|MNE:Podgorica",
     "EE001": "EST:Harju", "EE004": "EST:Hiiu|EST:Lääne|EST:Pärnu|EST:Saare", "EE006": "EST:Järva|EST:Lääne-Viru|EST:Rapla", "EE007": "EST:Ida-Viru",
