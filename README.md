@@ -21,6 +21,13 @@ You can ask for any year. Between two centuries the numbers follow steady growth
 
 **Do you work with HYDE's grid?** The open map also comes [in HYDE's own file format](research/hyde_format/README.md), with our numbers in Europe and HYDE's everywhere else.
 
+### Look at it
+The viewer is one file that opens in your browser, without internet and without installing anything: a slider from 1000 to 1800, our map, HYDE and the difference, and a view of where our number is only a rough guess. A click on a region shows its number, its range, the old counts and their sources. China stays empty, because the borders of its old prefectures may not be passed on. The file will lie in the [releases](https://github.com/jaksy9/hidden-census/releases) as soon as jaksy9 publishes it, or make it yourself in half a minute:
+
+```
+python tools/build_viewer.py viewer.html
+```
+
 ### Let your AI ask it
 Connect the map to Claude or another AI, and ask in your own words. It answers with the range, the old counts and their sources:
 

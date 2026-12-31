@@ -1,8 +1,9 @@
 """Writes the tables of README.md from the last run of all.sh full:  python research/atlas/save_tables.py [FOLDER of the run]
 England, the Netherlands, Italy, Spain, Sweden and Denmark stay out of the tables by region, because of the rights. Ireland has a table of its own."""
-import sys
+import os, sys
 from pathlib import Path
 import pandas as pd
+os.environ['HIDDEN_CENSUS_MAP'] = 'full'   # these are the tables of the full map, also if the last run was that of the open one
 import where
 
 HERE = Path(__file__).resolve().parent
