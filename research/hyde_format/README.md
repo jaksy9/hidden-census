@@ -2,6 +2,8 @@
 
 29 December 2026, open map version 2026.12.29.2. **Whoever reads HYDE's people per cell today changes the folder and nothing else, and has our people in Europe, with a low and a high end.**
 
+The open map has a newer version since then, 2026.12.29.3. In it only the regions of [France and Hungary](../../open_map/README.md#france-in-1700-and-hungary-in-1720-and-1787) have other numbers. The files and the numbers on this page do not know it yet.
+
 **The files** (664 MB) are too large for this repository. They will lie in the [releases](https://github.com/jaksy9/hidden-census/releases) as soon as jaksy9 publishes them, or you make them yourself in about a minute, see below.
 
 | File | Content |
