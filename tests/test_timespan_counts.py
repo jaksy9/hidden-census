@@ -13,7 +13,7 @@ CHECKED = {
     "districts_1858.csv": "f6e420fdaaa255ff",
     "printed/bessarabia_1930.csv": "19462912b804921c",
     "printed/bessarabia_1930_villages.csv": "1e91035e7a59cb1b",
-    "printed/east_prussia.csv": "387e2282d50ef66b",
+    "printed/east_prussia.csv": "7312a8d1cd7f3ec8",
     "printed/faroe.csv": "f3b9fd0995106c54",
     "printed/russia_1858.csv": "786ba4af77f72236",
     "printed/russia_1897.csv": "cbf3e1776f5ed91c",
@@ -43,7 +43,7 @@ def test_the_copied_numbers_are_the_checked_ones():
 def test_the_districts_of_1897_lie_in_the_right_country():
     for country, printed in IN_1897.items():
         ours = sum(int(c["number"]) for c in read(HERE / "counts.csv") if c["count"] == "districts 1897" and c["unit"].startswith(country))
-        assert abs(ours / printed / 1000 - 1) < .04, (country, ours)
+        assert abs(ours / printed / 1000 - 1) < (.04 if country in ("BLR", "LTU") else .02), (country, ours)
 
 
 def test_every_unit_has_a_source_and_a_place():
@@ -84,6 +84,16 @@ def test_no_district_is_lost_and_every_one_is_divided_completely():
     assert {r["unit"] for r in links if not r["districts_1897"]} == {"Земля Уральскаго К. В.", "Ставропольскій", "Кизлярскій", "Пятигорскій"}
     assert {(r["governorate"], r["unit"]) for r in links} == {
         (r["governorate"], r["unit"]) for r in read(HERE / "printed/russia_1858.csv") if r["unit"] not in ("TOTAL", "Всего")}
+
+
+def test_nobody_is_lost_on_the_coast():
+    # these governorates reach beyond our map, all others lie wholly on it
+    edge = {"Архангельская", "Астраханская", "Кубанская", "Оренбургская", "Пермская", "Самарская", "Ставропольская", "Терская", "Тобольская", "Уфимская",
+            "Черноморская"}
+    assert {r["governorate"].split()[0] for r in read(HERE / "districts_1897.csv") if not r["region_id"]} <= edge
+    # one district that is a region of today
+    old = {y: next(int(r["people"]) for r in read(HERE / f"printed/russia_{y}.csv") if r["unit"].startswith("Эзельск")) for y in (1858, 1897)}
+    assert old == {int(c["year"]): int(c["number"]) for c in read(HERE / "counts.csv") if c["unit"] == "EST:Saare"}
 
 
 def test_as_many_people_come_out_as_go_in():
