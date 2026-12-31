@@ -364,13 +364,13 @@ def test_part_4_draws_the_old_borders_of_poland_right():
 CHECKED_5 = {"printed/bosnia_1895.csv": "78de5977ea8c7420", "printed/bukovina_1930.csv": "a6b46cbbc3bfe9ae", "printed/bulgaria_1881.csv": "4b39a20f01b6c937",
              "printed/galicia_1900.csv": "67e6e5c147b3c304", "printed/gotha_1900.csv": "2cc8c1cc74375a66",
              "printed/herta_1930.csv": "efc158cf186a8378",
-             "printed/hungary_1900.csv": "b2f05ddaca8ae8cd", "printed/hungary_borders.csv": "d21fe2da7c1544ad",
+             "printed/hungary_1900.csv": "b2f05ddaca8ae8cd", "printed/hungary_borders.csv": "c0d92767fa4de25b",
              "printed/poland_1897.csv": "e0c6e174f16722b1",
-             "printed/romania_1930.csv": "c7b569f021780965", "printed/serbia_1854.csv": "6ec2ba511c35232b",
+             "printed/romania_villages_1930.csv": "f0d0206fe064f036", "printed/romania_1930.csv": "c7b569f021780965", "printed/serbia_1854.csv": "6ec2ba511c35232b",
              "printed/serbia_1900.csv": "e8f00b3ffe74ba2e", "printed/syrmia_1901.csv": "ceb341907ed09a98",
-             "printed/tyrol_1900.csv": "344c5cf9f4c5e5e3", "seats.csv": "e709d3539ddf5677", "romania_villages.csv": "1efb7524a301d74a",
-             "serbia_places.csv": "6a9a0d9531108aa7", "serbia_parts.csv": "cdc454e8d93b1481", "divided.csv": "8eec68f3c2400b3a",
-             "covered.csv": "1014395f9f215372"}
+             "printed/tyrol_1900.csv": "344c5cf9f4c5e5e3", "seats.csv": "e709d3539ddf5677", "romania_villages.csv": "aeefc621326cf1bf",
+             "serbia_places.csv": "6a9a0d9531108aa7", "serbia_parts.csv": "cdc454e8d93b1481", "divided.csv": "3e3ebede9fef3c9b",
+             "covered.csv": "c7b3f26f53231ec8"}
 
 
 def test_part_5_is_the_checked_one_and_up_to_date():
@@ -434,19 +434,19 @@ def test_part_5_the_way_of_dividing_beside_hanze_in_hungary():
 
 def test_part_5_the_counties_of_hungary_stop_at_the_borders_of_today():
     """What Wikipedia says about their area in each country adds up to the area that Meyers printed in 1908, cities included."""
-    cities = {"Arad": 1, "Bihar": 1, "Szatmár": 1, "Temes": 2, "Torontál": 1, "Bács-Bodrog": 4}
+    cities = {"Arad": 1, "Bihar": 1, "Szatmár": 1, "Temes": 2, "Torontál": 1, "Bács-Bodrog": 4, "Csongrád": 2}
     printed = {r["unit"]: float(r["km2"] or 0) for r in table("eastern_1900/printed/hungary_1900.csv")}
     spec = importlib.util.spec_from_file_location("divide_part_5", HERE / "eastern_1900" / "divide.py")
     divide = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(divide)
-    assert {c: len(x) for c, x in divide.CITIES.items() if c != "Csongrád"} == cities
+    assert {c: len(x) for c, x in divide.CITIES.items()} == cities
     borders, lands = defaultdict(float), defaultdict(set)
     for r in table("eastern_1900/printed/hungary_borders.csv"):
         borders[r["county"]] += float(r["km2"] or "nan")
         lands[r["county"]].add(r["country"])
     for county, km2 in borders.items():
-        if km2 == km2:                                                  # not where one part has no number
-            assert abs(km2 / (printed[county] + sum(printed[c] for c in divide.CITIES.get(county, ()))) - 1) < .015, county
+        if km2 == km2:                                                  # a county that lies whole in one country has no number
+            assert abs(km2 / (printed[county] + sum(printed[c] for c in divide.CITIES.get(county, ()))) - 1) < .0075, county
     for r in table("eastern_1900/divided.csv"):
         if r["land"] == "Hungary" and r["unit"] in lands and float(r["part"]) > 0:
             assert r["region_id"][:3] in lands[r["unit"]], r

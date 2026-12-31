@@ -6,7 +6,8 @@ county town. Of several places with one name we take the one next to the other v
 Nobody has checked these numbers against the print. They only serve as weights, scaled to the printed number of people in all villages
 of the county. That one and the people of the towns stand in printed/romania_1930.csv, copied by hand. Village numbers above 12,000 are
 misread and left out. Where the border to Ukraine cuts Dorohoi and Rădăuți, the villages of Herța and the mountain district around Putyla were
-copied by hand (printed/herta_1930.csv, printed/bukovina_1930.csv). Then fit() corrects what the program missed or misread: every county keeps
+copied by hand (printed/herta_1930.csv, printed/bukovina_1930.csv), and so were 23 villages whose number the program misread or could not
+be sure of (printed/romania_villages_1930.csv). Then fit() corrects what the program missed or misread: every county keeps
 its printed total, and every region of today gets its number in HANZE 2 in 1930, which is a count.
 
   python research/timespan/counts/eastern_1900/romania.py FOLDER     FOLDER holds the files of the private data set
@@ -57,14 +58,24 @@ def plain(name):
     return "".join(c for c in unicodedata.normalize("NFD", name) if "a" <= c <= "z")
 
 
-def villages(pages):
+def villages(pages, county):
+    """The names and numbers that the program reads. Beside the people stand the men and the women. Where these do not fit to a number of more
+    than 3,000, the program has mostly read the line of the whole Plasa above the village: then only what was copied by hand counts."""
+    with open(HERE / "printed" / "romania_villages_1930.csv", encoding="utf-8") as f:
+        by_hand = {plain(r["village"]): int(r["people"]) for r in csv.DictReader(f) if r["county"] == county}
     for line in (line for page in pages for line in page.splitlines()):
         m = LINE.match(line)
         if m:
             name = re.sub(r"\(.*", "", m[1]).strip(" ._-—")
             if not NOT.search(name) and len(plain(name)) > 3:
                 digits = m[2].split()                                   # 1 234 is one number, 1234 567 are two
-                yield name, int(digits[0] + digits[1] if len(digits) > 1 and len(digits[1]) == 3 and len(digits[0]) < 3 else digits[0])
+                people = int(digits[0] + digits[1] if len(digits) > 1 and len(digits[1]) == 3 and len(digits[0]) < 3 else digits[0])
+                if people > 3000:
+                    beside = [int(n.replace(" ", "")) for n in re.findall(r"\d{1,2} \d{3}\b|\d+", line[m.start(2):])][1:3]
+                    if not (beside and .4 < beside[0] / people < .6 or len(beside) == 2 and abs(sum(beside) / people - 1) < .02):
+                        people = by_hand.get(plain(name))
+                if people:
+                    yield name, people
 
 
 def home(places, lonlat):
@@ -149,7 +160,7 @@ def main(folder):
         round_it = set(np.flatnonzero(np.hypot(*(km - km[seat]).T) < 115).tolist())
         local = {n: ks & round_it for n, ks in named.items() if ks & round_it}
         found = []
-        for name, people in villages(pages[page - 1:end - 1]):
+        for name, people in villages(pages[page - 1:end - 1], county):
             ks, sure = local.get(plain(name)), True
             if not ks:
                 like, sure = difflib.get_close_matches(plain(name), local, 1, .85), False

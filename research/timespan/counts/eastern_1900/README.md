@@ -11,7 +11,7 @@ Made on 31 December 2026 with an AI model, Claude. No historian has checked it.
 | Land | Year | Numbers | Estimates | What was printed |
 |---|---|---|---|---|
 | Kingdom of Romania | 1899 | 25 | 4 | 32 districts |
-| Transylvania, the Banat, Vojvodina, Transcarpathia | 1900 | 25 | 12 | 63 counties and 26 towns of Hungary, and Syrmia |
+| Transylvania, the Banat, Vojvodina, Transcarpathia | 1900 | 25 | 13 | 63 counties and 26 towns of Hungary, and Syrmia |
 | Bulgaria | 1900 | 28 | 27 | 12 departments |
 | Bulgaria and Eastern Rumelia | 1881, 1880 | 28 | 28 | 14 districts and 6 departments |
 | Serbia | 1900 | 17 | 7 | 81 districts (srez) and Belgrade |
@@ -30,7 +30,7 @@ Made on 31 December 2026 with an AI model, Claude. No historian has checked it.
 | `counts.csv`, `places.csv` | the numbers by region, in the form of `open_map/`. `part` is the part of a region's people that a unit holds: less than 5 % counts as nothing, more than 95 % as all |
 | `seats.csv` | which towns stand for which old district, with their numbers in GeoNames: 997 rows, 891 places. For 16 Serbian districts it is a landscape or a mountain instead of a town |
 | `divided.csv`, `covered.csv` | which part of each district lies in which region, and which part of each region lay in the old land |
-| `romania_villages.csv` | 8,577 villages and towns of 1930 (and one mountain district) with their county of then and now. Only the towns, that district and 19 villages of Herța are copied by hand. All other numbers are only weights: read by a program, then scaled |
+| `romania_villages.csv` | 8,577 villages and towns of 1930 (and one mountain district) with their county of then and now. The towns, that district, 19 villages of Herța and 23 large or misread villages are copied by hand. The other numbers are only weights: read by a program, then scaled |
 | `serbia_places.csv`, `serbia_parts.csv` | the 81 Serbian districts: where they stand on the printed map, and which part of them lies in which region |
 | `compared.csv` | every number beside HANZE 2 in 1930 and our map of 1800 |
 | [`make.py`](make.py), [`divide.py`](divide.py), [`romania.py`](romania.py), [`serbia_map.py`](serbia_map.py), [`compare.py`](compare.py) | work out the tables above. `make.py --check` says whether they are up to date |
@@ -59,14 +59,16 @@ We found no map of these districts that we may use, only a small printed one of 
 - **Kingdom of Romania 1899:** its districts kept nearly the same borders until 1930, and the census of 1930 lists every village. We found 8,577 towns and villages and their county of today. The program misreads some numbers, so they only serve as weights, and are corrected as the next paragraph says.
 - **All others:** every cell of our map goes to the district with the nearest town. A city that was counted apart first gets the cells around it, as many as its printed area fills, and its people go to its region whole. Then districts that come out too small grow and those too large shrink, until each has about its printed area. The people of a district are spread like those of HYDE 3.5 in 1800, inside Romania like those of the villages of 1930. The districts of Bulgaria in 1881 and Serbia in 1854 and the Ottoman provinces have no good areas, so there the nearest town decides alone.
 
-**The counties of Hungary stop at the borders of today.** For 13 counties that a border cuts, the English Wikipedia says how much of their land lies in which country (`hungary_borders.csv`). Each part is treated like a district of its own, with this area. Wikipedia names no source for this, but the parts add up to the areas printed in 1908 within 0.5 %. All other counties stay in the one country where they lie. Before that, 24 % of the people of the county of Arad came out in Hungary, although only 4 % of its land lies there. Now it is 8 %. Only Zemplén is still divided by its towns alone, because the counties around it are not in our list. It lies in Slovakia and Hungary, so it is in none of these numbers. Krassó-Szörény counts as Romanian, although two of its villages are in Serbia today.
+**The counties of Hungary stop at the borders of today.** For 13 counties that a border cuts, the English Wikipedia says how much of their land lies in which country (`hungary_borders.csv`). Each part is treated like a district of its own: the smaller parts get this area, and the largest gets what is then left of the area printed in 1908. Wikipedia names no source, but its parts add up to the areas of 1908 within 0.7 %. All other counties stay in the one country where they lie. Before that, 24 % of the people of the county of Arad came out in Hungary, although only 4 % of its land lies there. Now it is 8 %.
+
+Zemplén, Pest and Jász-Nagykun-Szolnok are still divided by their towns alone, because the counties around them are not in our list. They lie in Slovakia and Hungary, so they are in none of these numbers. Krassó-Szörény counts as Romanian, although two of its villages are in Serbia today.
 
 **Two corrections with better known numbers.** HYDE's people and the villages alone were not good enough in two places:
 
 - **Vojvodina and the Banat.** The Tisza is the border between the Banat and the Bačka, so no county of these two lands gets land on the other side. And with HYDE's people too much of the Banat came out in Romania (679,000 in Timiș in 1900, against 560,000 in 1930) and too much of the Bačka in its south. So the counties of Temes, Torontál and Bács-Bodrog give every region in Serbia the same part of the Banat or the Bačka as the smaller districts did in 1857 ([part 4](../before_1870/README.md)). The cities that were counted apart are left aside, because we know their people in both years.
-- **Romania.** The villages of 1930, as the program read them, miss the people of the regions of today in 1930 by 4.1 % on average, and Satu Mare (-19 %), Maramureș (+17 %) and Călărași (-17 %) by more than a tenth, because some villages were missed or misread. HANZE 2 has real counts for 1930. So the villages of each county are scaled in each region until every county and every region has its number of 1930 (the largest miss left is 0.4 %). Towns and the villages copied by hand keep their printed numbers. Constanța is left as it was, because counties that are Bulgarian today reach into it.
+- **Romania.** The villages of 1930, as the program read them, miss the people of the regions of today in 1930 by 4.3 % on average, and Satu Mare (-22 %), Maramureș (+20 %), Călărași (-17 %) and Mureș (+11 %) by more than a tenth, because some villages were missed or misread. In the first line of a district the program sometimes took a number of the whole district for the village. So it now checks every number above 3,000 against the men and women beside it, and 23 villages where they do not fit were copied by hand (`romania_villages_1930.csv`). HANZE 2 has real counts for 1930. So the villages of each county are scaled in each region until every county and every region has its number of 1930 (the largest miss left is 0.4 %). The towns, that mountain district and the villages of Herța keep their printed numbers. Constanța is left as it was, because counties that are Bulgarian today reach into it.
 
-**When a number is an `estimate`:** when the step with the areas changes it by more than a tenth, when less than half of it comes from districts that lie mostly inside the region, or when the book itself only estimates. That is so for 114 of the 184 numbers. Bulgaria in 1900 has 12 large departments for 28 regions (26 of today's Bulgaria and 2 in Serbia), so nearly all its numbers rest on where HYDE puts the people.
+**When a number is an `estimate`:** when the step with the areas changes it by more than a tenth, when less than half of it comes from districts that lie mostly inside the region, or when the book itself only estimates. That is so for 115 of the 184 numbers. Bulgaria in 1900 has 12 large departments for 28 regions (26 of today's Bulgaria and 2 in Serbia), so nearly all its numbers rest on where HYDE puts the people.
 
 ## How good is it?
 
@@ -76,12 +78,12 @@ We found no map of these districts that we may use, only a small printed one of 
 |---|---|---|---|
 | Hajdú-Bihar | 364,908 | +1.2 % | -9.1 % |
 | Szabolcs-Szatmár-Bereg | 384,060 | -1.4 % | +9.3 % |
-| Békés | 389,095 | +3.7 % | -7.6 % |
+| Békés | 389,095 | +3.8 % | -7.6 % |
 | Mean miss | | **2.1 %** | 8.7 % |
 
-Three regions on a plain are a small test, and it is not a blind one. We saw it each time we changed the way: when we chose the areas (4.7 %), set the cities apart and drew the Tisza (5.0 %), and stopped the counties at the borders of today (2.1 %). The last step tells the script where Hungary ends, so it helps just these three regions. In the mountains, where no such number is known, the miss may be larger.
+Three regions on a plain are a small test, and it is not a blind one. We saw it each time we changed the way: when we chose the areas (4.7 %), set the cities apart and drew the Tisza (5.0 %), and stopped the counties at the borders of today (2.1 %). The last step tells the script where Hungary ends, so it helps just these three regions. And part of the good result is luck: the county of Jász-Nagykun-Szolnok, which gets no area here, gives Hajdú-Bihar about 28,000 people. In the mountains, where no such number is known, the miss may be larger.
 
-**Growth until 1930.** 73 regions or groups have a number in HANZE 2 in 1930. In the middle they grow by 0.9 % a year. Five grow by more than 1.8 %: Bucharest with Ilfov, Belgrade and Sofia as capitals, Constanța, and Lovech, which is an estimate. Timiș (-0.2 %) and Caraș-Severin (-0.1 %) in the Banat did not grow. In both the numbers grew by 0.7 % and 1.0 % a year from 1857 to 1900, so that turn is large, and part of it may be our way of dividing. For Romania this is no test of the borders any more, because the villages were scaled to 1930.
+**Growth until 1930.** 73 regions or groups have a number in HANZE 2 in 1930. In the middle they grow by 0.9 % a year. Five grow by more than 1.8 %: Bucharest with Ilfov, Belgrade and Sofia as capitals, Constanța, and Lovech, which is an estimate. Timiș (-0.2 %) and Caraș-Severin (-0.1 %) in the Banat did not grow. In both the numbers grew by 0.7 % and 1.0 % a year from 1857 to 1900, so that turn is large, and part of it may be our way of dividing. Covasna is the opposite case: 123,489 people in 1857, 125,259 in 1900 and 152,564 in 1930. For Romania this is no test of the borders any more, because the villages were scaled to 1930.
 
 ## Read with care
 

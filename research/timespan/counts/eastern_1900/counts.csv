@@ -1,19 +1,19 @@
 country,count,year,unit,number,counted,kind,source_id
-Romania,Hungary 1900,1900,ROU:Alba,318794,people,count,meyers1908
-Romania,Hungary 1900,1900,ROU:Arad,411493,people,count,meyers1908
+Romania,Hungary 1900,1900,ROU:Alba,306948,people,count,meyers1908
+Romania,Hungary 1900,1900,ROU:Arad,411823,people,count,meyers1908
 Romania,Hungary 1900,1900,ROU:Bihor,459468,people,count,meyers1908
-Romania,Hungary 1900,1900,ROU:Bistrita-Nasaud,191694,people,count,meyers1908
-Romania,Hungary 1900,1900,ROU:Brasov,239543,people,count,meyers1908
+Romania,Hungary 1900,1900,ROU:Bistrita-Nasaud,192347,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Romania,Hungary 1900,1900,ROU:Brasov,236635,people,count,meyers1908
 Romania,Hungary 1900,1900,ROU:Caras-Severin,332324,people,count,meyers1908
-Romania,Hungary 1900,1900,ROU:Cluj,384717,people,count,meyers1908
-Romania,Hungary 1900,1900,ROU:Covasna,125259,people,count,meyers1908
-Romania,Hungary 1900,1900,ROU:Harghita,227851,people,count,meyers1908
-Romania,Hungary 1900,1900,ROU:Hunedoara,295092,people,count,meyers1908
-Romania,Hungary 1900,1900,ROU:Maramures,265713,"people, estimate where a border of today cuts old districts",estimate,meyers1908
-Romania,Hungary 1900,1900,ROU:Mures,317519,"people, estimate where a border of today cuts old districts",estimate,meyers1908
-Romania,Hungary 1900,1900,ROU:Salaj,216116,people,count,meyers1908
-Romania,Hungary 1900,1900,ROU:Satu Mare,226551,"people, estimate where a border of today cuts old districts",estimate,meyers1908
-Romania,Hungary 1900,1900,ROU:Sibiu,265219,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Romania,Hungary 1900,1900,ROU:Cluj,383987,people,count,meyers1908
+Romania,Hungary 1900,1900,ROU:Covasna,125144,people,count,meyers1908
+Romania,Hungary 1900,1900,ROU:Harghita,227733,people,count,meyers1908
+Romania,Hungary 1900,1900,ROU:Hunedoara,310232,people,count,meyers1908
+Romania,Hungary 1900,1900,ROU:Maramures,257853,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Romania,Hungary 1900,1900,ROU:Mures,318285,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Romania,Hungary 1900,1900,ROU:Salaj,216824,people,count,meyers1908
+Romania,Hungary 1900,1900,ROU:Satu Mare,233297,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Romania,Hungary 1900,1900,ROU:Sibiu,264713,"people, estimate where a border of today cuts old districts",estimate,meyers1908
 Romania,Hungary 1900,1900,ROU:Timis,602825,"people, estimate where a border of today cuts old districts",estimate,meyers1908
 Balkans,Hungary 1900,1900,SRB:Južno-Banatski,230545,"people, estimate where a border of today cuts old districts",estimate,meyers1908
 Balkans,Hungary 1900,1900,SRB:Južno-Bački,270834,"people, estimate where a border of today cuts old districts",estimate,meyers1908
@@ -24,33 +24,33 @@ Balkans,Hungary 1900,1900,SRB:Zapadno-Bački,200518,"people, estimate where a bo
 "Russia, Ukraine, Belarus, Baltic",Hungary 1900,1900,UKR:Transcarpathia,498335,people,count,meyers1908
 Balkans,Hungary 1900,1900,SRB:Sremski,209146,"people, estimate where a border of today cuts old districts",estimate,meyers1908
 Balkans,Hungary 1900,1900,Zemun and the land around it,34976,"people, estimate where a border of today cuts old districts",estimate,meyers1908
-Romania,Romania 1899,1899,ROU:Arges,309085,people,count,gotha1905
-Romania,Romania 1899,1899,ROU:Bacau,283254,people,count,gotha1905
+Romania,Romania 1899,1899,ROU:Arges,309298,people,count,gotha1905
+Romania,Romania 1899,1899,ROU:Bacau,283271,people,count,gotha1905
 Romania,Romania 1899,1899,ROU:Botosani,268028,people,count,gotha1905
 Romania,Romania 1899,1899,ROU:Braila,158543,people,count,gotha1905
-Romania,Romania 1899,1899,ROU:Buzau,271655,people,count,gotha1905
+Romania,Romania 1899,1899,ROU:Buzau,271518,people,count,gotha1905
 Romania,Romania 1899,1899,ROU:Calarasi,137269,"people, estimate where a border of today cuts old districts",estimate,gotha1905
 Romania,Romania 1899,1899,ROU:Constanta,139504,people,count,gotha1905
-Romania,Romania 1899,1899,ROU:Dolj,402022,people,count,gotha1905
-Romania,Romania 1899,1899,ROU:Dâmbovita,238705,people,count,gotha1905
+Romania,Romania 1899,1899,ROU:Dolj,402009,people,count,gotha1905
+Romania,Romania 1899,1899,ROU:Dâmbovita,238954,people,count,gotha1905
 Romania,Romania 1899,1899,ROU:Galati,232162,people,count,gotha1905
-Romania,Romania 1899,1899,ROU:Giurgiu,173937,"people, estimate where a border of today cuts old districts",estimate,gotha1905
+Romania,Romania 1899,1899,ROU:Giurgiu,173734,"people, estimate where a border of today cuts old districts",estimate,gotha1905
 Romania,Romania 1899,1899,ROU:Gorj,209438,people,count,gotha1905
 Romania,Romania 1899,1899,ROU:Ialomita,124761,"people, estimate where a border of today cuts old districts",estimate,gotha1905
-Romania,Romania 1899,1899,ROU:Iasi,309459,people,count,gotha1905
+Romania,Romania 1899,1899,ROU:Iasi,309246,people,count,gotha1905
 Romania,Romania 1899,1899,ROU:Ilfov,415626,people,count,gotha1905
 Romania,Romania 1899,1899,ROU:Mehedinti,224470,people,count,gotha1905
-Romania,Romania 1899,1899,ROU:Neamt,234456,people,count,gotha1905
-Romania,Romania 1899,1899,ROU:Olt,288922,people,count,gotha1905
+Romania,Romania 1899,1899,ROU:Neamt,234498,people,count,gotha1905
+Romania,Romania 1899,1899,ROU:Olt,288849,people,count,gotha1905
 Romania,Romania 1899,1899,ROU:Prahova,307109,people,count,gotha1905
 Romania,Romania 1899,1899,ROU:Suceava,101874,"people, estimate where a border of today cuts old districts",estimate,gotha1905
-Romania,Romania 1899,1899,ROU:Teleorman,288159,people,count,gotha1905
+Romania,Romania 1899,1899,ROU:Teleorman,288411,people,count,gotha1905
 Romania,Romania 1899,1899,ROU:Tulcea,128304,people,count,gotha1905
 Romania,Romania 1899,1899,ROU:Vaslui,257358,people,count,gotha1905
-Romania,Romania 1899,1899,ROU:Vrancea,202065,people,count,gotha1905
-Romania,Romania 1899,1899,ROU:Vâlcea,230200,people,count,gotha1905
-Romania,Austria 1900,1900,ROU:Suceava,298895,"people, estimate where a border of today cuts old districts",estimate,gotha1904
-"Russia, Ukraine, Belarus, Baltic",Austria 1900,1900,UKR:Chernivtsi,431300,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Romania,Romania 1899,1899,ROU:Vrancea,202088,people,count,gotha1905
+Romania,Romania 1899,1899,ROU:Vâlcea,230217,people,count,gotha1905
+Romania,Austria 1900,1900,ROU:Suceava,298772,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+"Russia, Ukraine, Belarus, Baltic",Austria 1900,1900,UKR:Chernivtsi,431423,"people, estimate where a border of today cuts old districts",estimate,gotha1904
 Balkans,Bulgaria 1900,1900,BGR:Burgas,168730,"people, estimate where a border of today cuts old districts",estimate,gotha1904
 Balkans,Bulgaria 1900,1900,BGR:Dobrich,93582,"people, estimate where a border of today cuts old districts",estimate,gotha1904
 Balkans,Bulgaria 1900,1900,BGR:Gabrovo,107367,"people, estimate where a border of today cuts old districts",estimate,gotha1904
