@@ -8,7 +8,7 @@ Regions: printed_1900.csv, copied from the Encyclopaedia Britannica of 1911 (fre
 middle of 1896 and 1906. For Scotland, Wales, Sweden and Portugal in 1900 we did not take HANZE's numbers; the comparison shows why, and for Portugal how well
 portugal.py divides them. Countries: World Population Prospects 2024, United Nations, CC BY 3.0 IGO, https://population.un.org/wpp/.
 odd_1800.csv: every region whose people in the first count after 1850 are at least 2.5 times those of our map in 1800, or at most three quarters of them.
-That count is of 1845 to 1861 (../before_1870/, Great Britain, Ireland), 1864 (Portugal), or 1870 (HANZE, Sweden) where we have none before. "(9 %)" behind a region: only this part of its people was counted. "not taken": HANZE's estimates for parts of the old counties of Scotland and Wales.
+That count is of 1845 to 1861 (../before_1870/, Great Britain, Ireland, Sweden), 1864 (Portugal), or 1870 (HANZE) where we have none before. "(9 %)" behind a region: only this part of its people was counted. "not taken": HANZE's estimates for parts of the old counties of Scotland and Wales.
 """
 import csv
 import gzip
@@ -20,7 +20,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 NAMES = {"FRA": "France", "ITA": "Italy", "NLD": "Netherlands", "NOR": "Norway", "ESP": "Spain", "AUT": "Austria", "SCO": "Scotland", "WAL": "Wales"}
 NOT_WHOLE = {"ESP": "without the Canary Islands and Ceuta", "PRT": "without Madeira and the Azores", "IRL": "only Northern Ireland"}
-FIRST = {"England and Wales 1851", "Scotland 1851", "Ireland 1851", "Portugal 1864"}
+FIRST = {"England and Wales 1851", "Scotland 1851", "Ireland 1851", "Portugal 1864", "Sweden 1850"}
 
 
 def read(name):
@@ -43,11 +43,7 @@ def odd(parts_of):
         if r["count"] in FIRST:
             first[r["count"], r["unit"]][r["region_id"]] = float(r["part"])
     found += [(int(r["year"]), first[r["count"], r["unit"]], int(r["number"])) for r in read("../censuses/counts.csv") if r["count"] in FIRST]
-    sweden = defaultdict(int)
-    for r in read("../censuses/printed/sweden.csv"):
-        if r["year"] == "1870" and r["region_id"]:
-            sweden[r["region_id"]] += int(r["people"])
-    for year, regions, n in found + [(1870, {region: 1}, n) for region, n in sweden.items()]:
+    for year, regions, n in found:
         before = sum(old[r] * part for r, part in regions.items())
         if n >= 2.5 * before or n <= 0.75 * before:
             names = [r if part > .995 else f"{r} ({100 * part:.0f} %)" for r, part in sorted(regions.items()) if part >= .01]

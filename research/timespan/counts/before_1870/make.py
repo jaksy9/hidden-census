@@ -160,7 +160,7 @@ def germany():
     for (_, d, _), n in district.items():
         adds_up("Prussia 1849, " + d, [v for (_, a, _), v in kreise.items() if a == d], n)
     adds_up("Prussia 1849", district.values(), 16285013)
-    done, east = divided("Prussia", kreise, "Prussia 1849", 1849, "prussia1849", ("DEU", "CZE", "LTU:Taur"))
+    done, east = divided("Prussia", kreise, "Prussia 1849", 1849, "prussia1851", ("DEU", "CZE", "LTU:Taur"))
     west = {k[1:]: n for k, n in kreise.items() if k not in done}
 
     def prussia(*names):
@@ -200,7 +200,7 @@ def germany():
     for region, n in result.items():
         add("Germany 1849 to 1853", 1850, n, ["DEU:" + region], "people", "gotha1855")
     rhine = prussia("Coblenz", "Trier") + state["Bavaria"]["Palatinat"] + state["Grand Duchy of Hesse"]["Hesse-rhénane"] + state["Oldenburg"]["Principauté de Birkenfeld"]
-    add("Germany 1849 to 1853", 1850, saar, {"DEU:Saarland": .9}, "people", "prussia1849", "the Prussian Saarland")
+    add("Germany 1849 to 1853", 1850, saar, {"DEU:Saarland": .9}, "people", "prussia1851", "the Prussian Saarland")
     add("Germany 1849 to 1853", 1850, rhine + state["Hesse-Homburg"]["Meisenheim"] + nassau, {"DEU:Rheinland-Pfalz": 1, "DEU:Saarland": .1}, "people", "gotha1855",
         "Rheinland-Pfalz with the Bavarian Saarland")
     north = sum(state["Duchies of Denmark"][u] for u in ("Holstein", "Lauenbourg")) + whole("Hamburg") + whole("Lübeck") + state["Oldenburg"]["Principauté de Lubeck"]

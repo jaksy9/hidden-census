@@ -1,6 +1,6 @@
 # The counts after 1800, part 3: Great Britain and Portugal from their own censuses
 
-Step 2 of the [plan](../../../../docs/plan-timespan.md). [Part 1](../README.md) holds the lands that HANZE leaves out, [part 2](../hanze/README.md) most of Europe from HANZE 2. This part holds the 111 regions of England, Wales, Scotland and Portugal in all five years. In England our regions are the old counties, in Portugal the districts, and the units of HANZE cut both.
+Step 2 of the [plan](../../../../docs/plan-timespan.md). [Part 1](../README.md) holds the lands that HANZE leaves out, [part 2](../hanze/README.md) most of Europe from HANZE 2, [part 4](../before_1870/README.md) Europe before 1870. This part holds the 111 regions of England, Wales, Scotland and Portugal in all five years. In England our regions are the old counties, in Portugal the districts, and the units of HANZE cut both.
 
 **Nothing here changes the map.** `open_map/` still ends in 1800. These files wait for step 3.
 

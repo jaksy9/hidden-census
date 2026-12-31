@@ -128,17 +128,17 @@ Poland,Poland 1851,1851,Warsaw and Radom,2648249,people,count,gotha1855
 Poland,Poland 1851,1851,Lublin,1028383,people,count,gotha1855
 Poland,Poland 1851,1851,Plock and Augustów,984773,"people, estimate where a border of today cuts old districts",estimate,gotha1855
 "Russia, Ukraine, Belarus, Baltic",Poland 1851,1851,"Augustów, the part in Lithuania",190234,"people, estimate where a border of today cuts old districts",estimate,gotha1855
-"Russia, Ukraine, Belarus, Baltic",Prussia 1849,1849,LTU:Klaipedos,88552,"people, estimate where a border of today cuts old districts",estimate,prussia1849
-Poland,Prussia 1849,1849,POL:Greater Poland,1189749,people,count,prussia1849
-Poland,Prussia 1849,1849,POL:Kuyavian-Pomeranian,469659,people,count,prussia1849
-Poland,Prussia 1849,1849,POL:Lower Silesian,1676628,people,count,prussia1849
-Poland,Prussia 1849,1849,POL:Lubusz,595902,people,count,prussia1849
-Poland,Prussia 1849,1849,POL:Opole,634191,people,count,prussia1849
-Poland,Prussia 1849,1849,POL:Pomeranian,700204,people,count,prussia1849
-Poland,Prussia 1849,1849,POL:Silesian,390762,people,count,prussia1849
-Poland,Prussia 1849,1849,POL:Warmian-Masurian,807867,people,count,prussia1849
-Poland,Prussia 1849,1849,POL:West Pomeranian,930311,people,count,prussia1849
-"Russia, Ukraine, Belarus, Baltic",Prussia 1849,1849,RUS:Kaliningrad,681772,"people, estimate where a border of today cuts old districts",estimate,prussia1849
+"Russia, Ukraine, Belarus, Baltic",Prussia 1849,1849,LTU:Klaipedos,88552,"people, estimate where a border of today cuts old districts",estimate,prussia1851
+Poland,Prussia 1849,1849,POL:Greater Poland,1189749,people,count,prussia1851
+Poland,Prussia 1849,1849,POL:Kuyavian-Pomeranian,469659,people,count,prussia1851
+Poland,Prussia 1849,1849,POL:Lower Silesian,1676628,people,count,prussia1851
+Poland,Prussia 1849,1849,POL:Lubusz,595902,people,count,prussia1851
+Poland,Prussia 1849,1849,POL:Opole,634191,people,count,prussia1851
+Poland,Prussia 1849,1849,POL:Pomeranian,700204,people,count,prussia1851
+Poland,Prussia 1849,1849,POL:Silesian,390762,people,count,prussia1851
+Poland,Prussia 1849,1849,POL:Warmian-Masurian,807867,people,count,prussia1851
+Poland,Prussia 1849,1849,POL:West Pomeranian,930311,people,count,prussia1851
+"Russia, Ukraine, Belarus, Baltic",Prussia 1849,1849,RUS:Kaliningrad,681772,"people, estimate where a border of today cuts old districts",estimate,prussia1851
 Germany,Germany 1849 to 1853,1850,DEU:Baden-Württemberg,3090206,people,count,gotha1855
 Germany,Germany 1849 to 1853,1850,DEU:Bayern,3992432,people,count,gotha1855
 Germany,Germany 1849 to 1853,1850,DEU:Nordrhein-Westfalen,3334186,people,count,gotha1855
@@ -149,7 +149,7 @@ Germany,Germany 1849 to 1853,1850,DEU:Brandenburg,1680904,people,count,gotha1855
 Germany,Germany 1849 to 1853,1850,DEU:Sachsen,2209266,people,count,gotha1855
 Germany,Germany 1849 to 1853,1850,DEU:Sachsen-Anhalt,1440211,people,count,gotha1855
 Germany,Germany 1849 to 1853,1850,DEU:Thüringen,1259729,people,count,gotha1855
-Germany,Germany 1849 to 1853,1850,the Prussian Saarland,195636,people,count,prussia1849
+Germany,Germany 1849 to 1853,1850,the Prussian Saarland,195636,people,count,prussia1851
 Germany,Germany 1849 to 1853,1850,Rheinland-Pfalz with the Bavarian Saarland,1722991,people,count,gotha1855
 Germany,Germany 1849 to 1853,1850,"Holstein, Lauenburg, Hamburg and Lübeck",802852,people,count,gotha1855
 Denmark,Denmark 1850,1850,DNK:Hovedstaden and DNK:Sjælland,615404,people,count,gotha1855
