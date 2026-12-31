@@ -160,11 +160,10 @@ def main(folder):
     global MURES
     MURES = mures(folder)
     before.BOX = 8, 32, 34, 57                                          # part 4 ended at 42 degrees north
-    # Austrian Silesia was no part of Galicia: Cieszyn, and Czechowice, Jasienica, Jaworze and the city of Bielsko west of the Biała
+    # Austrian Silesia was no part of Galicia: Cieszyn, and Czechowice, Jasienica and Jaworze. One cell holds Bielsko and Biała, it stays with Galicia
     before.SIDES["POL:Silesian"][3]["Austrian Silesia"] = "2403 240204 240205 240206"
     lon, lat, region, people = before.cells(folder)
     empire, side = before.russian(folder, lon, lat), before.sides(folder, lon, lat, region)
-    side[(side == "Austria") & (region == "POL:Silesian") & (lon < 19) & (lat > 49.75)] = "Austrian Silesia"          # Bielsko
     kingdom = [g + " губерния" for old in before.POLAND.values() for g in old.split()]
     drawn = np.where((side == "") | (side == "drawn"), np.isin(empire, kingdom[:-1]), np.isin(np.char.add(side, " губерния"), kingdom))
     whole = np.isin(np.char.partition(region, " ")[:, 0], ["POL:Łódź", "POL:Masovian", "POL:Lublin"]) | np.char.startswith(region, "POL:Święt")
