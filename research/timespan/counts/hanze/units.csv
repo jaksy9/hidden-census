@@ -1,0 +1,1284 @@
+code,name,region_id,placed_by
+AL011,Dibër,ALB:Dibër,name
+AL012,Durrës,ALB:Tiranë,by hand
+AL013,Kukës,ALB:Kukës,name
+AL014,Lezhë,ALB:Lezhë,name
+AL015,Shkodër,ALB:Shkodër,name
+AL021,Elbasan,ALB:Elbasan,name
+AL022,Tiranë,ALB:Tiranë,name
+AL031,Berat,ALB:Berat,name
+AL032,Fier,ALB:Fier,name
+AL033,Gjirokastër,ALB:Gjirokastër,name
+AL034,Korçë,ALB:Korçë,name
+AL035,Vlorë,ALB:Vlorë,name
+AD000,Andorra,AND:Encamp; AND:La Massana; AND:Ordino; AND:Sant Julià de Lòria,by hand
+AT111,Mittelburgenland,AUT:Burgenland,code
+AT112,Nordburgenland,AUT:Burgenland,code
+AT113,Südburgenland,AUT:Burgenland,code
+AT121,Mostviertel-Eisenwurzen,AUT:Niederösterreich,code
+AT122,Niederösterreich-Süd,AUT:Niederösterreich,code
+AT123,Sankt Pölten,AUT:Niederösterreich,code
+AT124,Waldviertel,AUT:Niederösterreich,code
+AT125,Weinviertel,AUT:Niederösterreich,code
+AT126,Wiener Umland/Nordteil,AUT:Niederösterreich,code
+AT127,Wiener Umland/Südteil,AUT:Niederösterreich,code
+AT130,Wien,AUT:Niederösterreich,code
+AT211,Klagenfurt-Villach,AUT:Kärnten,code
+AT212,Oberkärnten,AUT:Kärnten,code
+AT213,Unterkärnten,AUT:Kärnten,code
+AT221,Graz,AUT:Steiermark,code
+AT222,Liezen,AUT:Steiermark,code
+AT223,Östliche Obersteiermark,AUT:Steiermark,code
+AT224,Oststeiermark,AUT:Steiermark,code
+AT225,West- und Südsteiermark,AUT:Steiermark,code
+AT226,Westliche Obersteiermark,AUT:Steiermark,code
+AT311,Innviertel,AUT:Oberösterreich,code
+AT312,Linz-Wels,AUT:Oberösterreich,code
+AT313,Mühlviertel,AUT:Oberösterreich,code
+AT314,Steyr-Kirchdorf,AUT:Oberösterreich,code
+AT315,Traunviertel,AUT:Oberösterreich,code
+AT321,Lungau,AUT:Salzburg,code
+AT322,Pinzgau-Pongau,AUT:Salzburg,code
+AT323,Salzburg und Umgebung,AUT:Salzburg,code
+AT331,Außerfern,AUT:Tirol,code
+AT332,Innsbruck,AUT:Tirol,code
+AT333,Osttirol,AUT:Tirol,code
+AT334,Tiroler Oberland,AUT:Tirol,code
+AT335,Tiroler Unterland,AUT:Tirol,code
+AT341,Bludenz-Bregenzer Wald,AUT:Vorarlberg,code
+AT342,Rheintal-Bodenseegebiet,AUT:Vorarlberg,code
+BE100,Arr. De Bruxelles-Capitale / Arr. Van Brussel-Hoofdstad,BEL:Flemish Brabant,code
+BE211,Arr. Antwerpen,BEL:Antwerp,code
+BE212,Arr. Mechelen,BEL:Antwerp,code
+BE213,Arr. Turnhout,BEL:Antwerp,code
+BE221,Arr. Hasselt,BEL:Limburg,code
+BE222,Arr. Maaseik,BEL:Limburg,code
+BE223,Arr. Tongeren,BEL:Limburg,code
+BE231,Arr. Aalst,BEL:East Flanders,code
+BE232,Arr. Dendermonde,BEL:East Flanders,code
+BE233,Arr. Eeklo,BEL:East Flanders,code
+BE234,Arr. Gent,BEL:East Flanders,code
+BE235,Arr. Oudenaarde,BEL:East Flanders,code
+BE236,Arr. Sint-Niklaas,BEL:East Flanders,code
+BE241,Arr. Halle-Vilvoorde,BEL:Flemish Brabant,code
+BE242,Arr. Leuven,BEL:Flemish Brabant,code
+BE251,Arr. Brugge,BEL:West Flanders,code
+BE252,Arr. Diksmuide,BEL:West Flanders,code
+BE253,Arr. Ieper,BEL:West Flanders,code
+BE254,Arr. Kortrijk,BEL:West Flanders,code
+BE255,Arr. Oostende,BEL:West Flanders,code
+BE256,Arr. Roeselare,BEL:West Flanders,code
+BE257,Arr. Tielt,BEL:West Flanders,code
+BE258,Arr. Veurne,BEL:West Flanders,code
+BE310,Arr. Nivelles,BEL:Walloon Brabant,code
+BE321,Arr. Ath,BEL:Hainaut,code
+BE322,Arr. Charleroi,BEL:Hainaut,code
+BE323,Arr. Mons,BEL:Hainaut,code
+BE324,Arr. Mouscron,BEL:Hainaut,code
+BE325,Arr. Soignies,BEL:Hainaut,code
+BE326,Arr. Thuin,BEL:Hainaut,code
+BE327,Arr. Tournai,BEL:Hainaut,code
+BE331,Arr. Huy,BEL:Liege,code
+BE332,Arr. Liège,BEL:Liege,code
+BE334,Arr. Waremme,BEL:Liege,code
+BE335,Arr. Verviers - Communes Francophones,BEL:Liege,code
+BE336,Bezirk Verviers - Deutschsprachige Gemeinschaft,BEL:Liege,code
+BE341,Arr. Arlon,BEL:Luxembourg,code
+BE342,Arr. Bastogne,BEL:Luxembourg,code
+BE343,Arr. Marche-En-Famenne,BEL:Luxembourg,code
+BE344,Arr. Neufchâteau,BEL:Luxembourg,code
+BE345,Arr. Virton,BEL:Luxembourg,code
+BE351,Arr. Dinant,BEL:Namur,code
+BE352,Arr. Namur,BEL:Namur,code
+BE353,Arr. Philippeville,BEL:Namur,code
+BA011,Unsko-sanski kanton,BIH:Una-Sana,by hand
+BA012,Posavski kanton,BIH:Doboj,by hand
+BA013,Tuzlanski kanton,BIH:Tuzla,by hand
+BA014,Zeničko-dobojski kanton,BIH:Zenica-Doboj,by hand
+BA015,Bosansko-podrinjski kanton Goražde,BIH:Foča; BIH:Sarajevo-romanija,by hand
+BA016,Srednjobosanski kanton,BIH:Central Bosnia,by hand
+BA017,Hercegovačko-neretvanski kanton,BIH:Herzegovina-Neretva,by hand
+BA018,Zapadnohercegovački kanton,BIH:West Herzegovina,by hand
+BA019,Kanton Sarajevo,BIH:Sarajevo,by hand
+BA01A,Kanton 10,BIH:West Bosnia,by hand
+BA021,Banjalučka,BIH:Banja Luka,by hand
+BA022,Bijeljinska,BIH:Bijeljina; BIH:Vlasenica,by hand
+BA023,Dobojska,BIH:Doboj,by hand
+BA024,Ist. Sarajevska,BIH:Foča; BIH:Sarajevo-romanija,by hand
+BA025,Prijedorska,BIH:Banja Luka,by hand
+BA026,Trebinjska,BIH:Trebinje,by hand
+BA030,Brčko Distrikt,BIH:Doboj,by hand
+BG311,Vidin,BGR:Vidin,name
+BG312,Montana,BGR:Montana,name
+BG313,Vratsa,BGR:Vratsa,name
+BG314,Pleven,BGR:Pleven,name
+BG315,Lovech,BGR:Lovech,name
+BG321,Veliko Tarnovo,BGR:Veliko Tarnovo,name
+BG322,Gabrovo,BGR:Gabrovo,name
+BG323,Ruse,BGR:Ruse,name
+BG324,Razgrad,BGR:Razgrad,name
+BG325,Silistra,BGR:Silistra,name
+BG331,Varna,BGR:Varna,name
+BG332,Dobrich,BGR:Dobrich,name
+BG333,Shumen,BGR:Shumen,name
+BG334,Targovishte,BGR:Targovishte,name
+BG341,Burgas,BGR:Burgas,name
+BG342,Sliven,BGR:Sliven,name
+BG343,Yambol,BGR:Yambol,name
+BG344,Stara Zagora,BGR:Stara Zagora,name
+BG411,Sofia (Stolitsa),BGR:Sofia,by hand
+BG412,Sofia,BGR:Sofia,by hand
+BG413,Blagoevgrad,BGR:Blagoevgrad,name
+BG414,Pernik,BGR:Pernik,name
+BG415,Kyustendil,BGR:Kyustendil,name
+BG421,Plovdiv,BGR:Plovdiv,name
+BG422,Haskovo,BGR:Haskovo,name
+BG423,Pazardzhik,BGR:Pazardzhik,name
+BG424,Smolyan,BGR:Smolyan,name
+BG425,Kardzhali,BGR:Kardzhali,name
+HR031,Primorsko-goranska županija,HRV:Primorsko-Goranska,name
+HR032,Ličko-senjska županija,HRV:Licko-Senjska,name
+HR033,Zadarska županija,HRV:Zadarska,name
+HR034,Šibensko-kninska županija,HRV:Šibensko-Kninska,name
+HR035,Splitsko-dalmatinska županija,HRV:Splitsko-Dalmatinska,name
+HR036,Istarska županija,HRV:Istarska,name
+HR037,Dubrovačko-neretvanska županija,HRV:Dubrovacko-Neretvanska,name
+HR041,Grad Zagreb,HRV:Zagrebacka,by hand
+HR042,Zagrebačka županija,HRV:Zagrebacka,name
+HR043,Krapinsko-zagorska županija,HRV:Krapinsko-Zagorska,name
+HR044,Varaždinska županija,HRV:Varaždinska,name
+HR045,Koprivničko-križevačka županija,HRV:Koprivničko-Križevačka,name
+HR046,Međimurska županija,HRV:Varaždinska,by hand
+HR047,Bjelovarsko-bilogorska županija,HRV:Bjelovarsko-bilogorska,name
+HR048,Virovitičko-podravska županija,HRV:Viroviticko-Podravska,name
+HR049,Požeško-slavonska županija,HRV:Brodsko-Posavska,by hand
+HR04A,Brodsko-posavska županija,HRV:Brodsko-Posavska,name
+HR04B,Osječko-baranjska županija,HRV:Osjecko-Baranjska,name
+HR04C,Vukovarsko-srijemska županija,HRV:Vukovarsko-Srijemska,name
+HR04D,Karlovačka županija,HRV:Karlovacka,name
+HR04E,Sisačko-moslavačka županija,HRV:Sisacko-Moslavacka,name
+CZ010,Hlavní město Praha,CZE:Středočeský,by hand
+CZ020,Středočeský kraj,CZE:Středočeský,name
+CZ031,Jihočeský kraj,CZE:Jihočeský,name
+CZ032,Plzeňský kraj,CZE:Plzeňský,name
+CZ041,Karlovarský kraj,CZE:Karlovarský,name
+CZ042,Ústecký kraj,CZE:Ústecký,name
+CZ051,Liberecký kraj,CZE:Liberecký,name
+CZ052,Královéhradecký kraj,CZE:Královéhradecký,name
+CZ053,Pardubický kraj,CZE:Pardubický,name
+CZ063,Kraj Vysočina,CZE:Vysočina,by hand
+CZ064,Jihomoravský kraj,CZE:Jihomoravský,name
+CZ071,Olomoucký kraj,CZE:Olomoucký,name
+CZ072,Zlínský kraj,CZE:Zlínský,name
+CZ080,Moravskoslezský kraj,CZE:Moravskoslezský,name
+DK011,Byen København,DNK:Hovedstaden,code
+DK012,Københavns omegn,DNK:Hovedstaden,code
+DK013,Nordsjælland,DNK:Hovedstaden,code
+DK014,Bornholm,DNK:Hovedstaden,code
+DK021,Østsjælland,DNK:Sjælland,code
+DK022,Vest- og Sydsjælland,DNK:Sjælland,code
+DK031,Fyn,DNK:Syddanmark,code
+DK032,Sydjylland,DNK:Syddanmark,code
+DK041,Vestjylland,DNK:Midtjylland,code
+DK042,Østjylland,DNK:Midtjylland,code
+DK050,Nordjylland,DNK:Nordjylland,code
+EE001,Põhja-Eesti,EST:Harju,by hand
+EE004,Lääne-Eesti,EST:Hiiu; EST:Lääne; EST:Pärnu; EST:Saare,by hand
+EE006,Kesk-Eesti,EST:Järva; EST:Lääne-Viru; EST:Rapla,by hand
+EE007,Kirde-Eesti,EST:Ida-Viru,by hand
+EE008,Lõuna-Eesti,EST:Jõgeva; EST:Põlva; EST:Tartu; EST:Valga; EST:Viljandi; EST:Võru,by hand
+FI193,Keski-Suomi,FIN:Central Finland,by hand
+FI194,Etelä-Pohjanmaa,FIN:Southern Ostrobothnia,by hand
+FI195,Pohjanmaa,FIN:Ostrobothnia,by hand
+FI196,Satakunta,FIN:Satakunta,name
+FI197,Pirkanmaa,FIN:Pirkanmaa,name
+FI1B1,Helsinki-Uusimaa,FIN:Uusimaa,by hand
+FI1C1,Varsinais-Suomi,FIN:Finland Proper,by hand
+FI1C2,Kanta-Häme,FIN:Tavastia Proper,by hand
+FI1C3,Päijät-Häme,FIN:Päijät-Häme,name
+FI1C4,Kymenlaakso,FIN:Kymenlaakso,name
+FI1C5,Etelä-Karjala,FIN:South Karelia,by hand
+FI1D1,Etelä-Savo,FIN:Southern Savonia,by hand
+FI1D2,Pohjois-Savo,FIN:Northern Savonia,by hand
+FI1D3,Pohjois-Karjala,FIN:North Karelia,by hand
+FI1D4,Kainuu,FIN:Kainuu,name
+FI1D5,Keski-Pohjanmaa,FIN:Central Ostrobothnia,by hand
+FI1D6,Pohjois-Pohjanmaa,FIN:Northern Ostrobothnia,by hand
+FI1D7,Lappi,FIN:Lapland,by hand
+FR101,Paris,FRA:Paris,name
+FR102,Seine-et-Marne,FRA:Seien-et-Marne,by hand
+FR103,Yvelines,FRA:Yvelines,name
+FR104,Essonne,FRA:Essonne,name
+FR105,Hauts-de-Seine,FRA:Hauts-de-Seine,name
+FR106,Seine-Saint-Denis,FRA:Seine-Saint-Denis,name
+FR107,Val-de-Marne,FRA:Val-de-Marne,name
+FR108,Val-d'Oise,FRA:Val-d'Oise,name
+FR211,Ardennes,FRA:Ardennes,name
+FR212,Aube,FRA:Aube,name
+FR213,Marne,FRA:Marne,name
+FR214,Haute-Marne,FRA:Haute-Marne,name
+FR221,Aisne,FRA:Aisne,name
+FR222,Oise,FRA:Oise,name
+FR223,Somme,FRA:Somme,name
+FR231,Eure,FRA:Eure,name
+FR232,Seine-Maritime,FRA:Seine-Maritime,name
+FR241,Cher,FRA:Cher,name
+FR242,Eure-et-Loir,FRA:Eure-et-Loir,name
+FR243,Indre,FRA:Indre,name
+FR244,Indre-et-Loire,FRA:Indre-et-Loire,name
+FR245,Loir-et-Cher,FRA:Loir-et-Cher,name
+FR246,Loiret,FRA:Loiret,name
+FR251,Calvados,FRA:Calvados,name
+FR252,Manche,FRA:Manche,name
+FR253,Orne,FRA:Orne,name
+FR261,Côte-d'Or,FRA:Côte-d'Or,name
+FR262,Nièvre,FRA:Nièvre,name
+FR263,Saône-et-Loire,FRA:Saône-et-Loire,name
+FR264,Yonne,FRA:Yonne,name
+FR301,Nord,FRA:Nord,name
+FR302,Pas-de-Calais,FRA:Pas-de-Calais,name
+FR411,Meurthe-et-Moselle,FRA:Meurthe-et-Moselle,name
+FR412,Meuse,FRA:Meuse,name
+FR413,Moselle,FRA:Moselle,name
+FR414,Vosges,FRA:Vosges,name
+FR421,Bas-Rhin,FRA:Bas-Rhin,name
+FR422,Haut-Rhin,FRA:Haute-Rhin,by hand
+FR431,Doubs,FRA:Doubs,name
+FR432,Jura,FRA:Jura,name
+FR433,Haute-Saône,FRA:Haute-Saône,name
+FR434,Territoire de Belfort,FRA:Territoire de Belfort,name
+FR511,Loire-Atlantique,FRA:Loire-Atlantique,name
+FR512,Maine-et-Loire,FRA:Maine-et-Loire,name
+FR513,Mayenne,FRA:Mayenne,name
+FR514,Sarthe,FRA:Sarthe,name
+FR515,Vendée,FRA:Vendée,name
+FR521,Côtes-d'Armor,FRA:Côtes-d'Armor,name
+FR522,Finistère,FRA:Finistère,name
+FR523,Ille-et-Vilaine,FRA:Ille-et-Vilaine,name
+FR524,Morbihan,FRA:Morbihan,name
+FR531,Charente,FRA:Charente,name
+FR532,Charente-Maritime,FRA:Charente-Maritime,name
+FR533,Deux-Sèvres,FRA:Deux-Sèvres,name
+FR534,Vienne,FRA:Vienne,name
+FR611,Dordogne,FRA:Dordogne,name
+FR612,Gironde,FRA:Gironde,name
+FR613,Landes,FRA:Landes,name
+FR614,Lot-et-Garonne,FRA:Lot-et-Garonne,name
+FR615,Pyrénées-Atlantiques,FRA:Pyrénées-Atlantiques,name
+FR621,Ariège,FRA:Ariège,name
+FR622,Aveyron,FRA:Aveyron,name
+FR623,Haute-Garonne,FRA:Haute-Garonne,name
+FR624,Gers,FRA:Gers,name
+FR625,Lot,FRA:Lot,name
+FR626,Hautes-Pyrénées,FRA:Hautes-Pyrénées,name
+FR627,Tarn,FRA:Tarn,name
+FR628,Tarn-et-Garonne,FRA:Tarn-et-Garonne,name
+FR631,Corrèze,FRA:Corrèze,name
+FR632,Creuse,FRA:Creuse,name
+FR633,Haute-Vienne,FRA:Haute-Vienne,name
+FR711,Ain,FRA:Ain,name
+FR712,Ardèche,FRA:Ardèche,name
+FR713,Drôme,FRA:Drôme,name
+FR714,Isère,FRA:Isère,name
+FR715,Loire,FRA:Loire,name
+FR716,Rhône,FRA:Rhône,name
+FR717,Savoie,FRA:Savoie,name
+FR718,Haute-Savoie,FRA:Haute-Savoie,name
+FR721,Allier,FRA:Allier,name
+FR722,Cantal,FRA:Cantal,name
+FR723,Haute-Loire,FRA:Haute-Loire,name
+FR724,Puy-de-Dôme,FRA:Puy-de-Dôme,name
+FR811,Aude,FRA:Aude,name
+FR812,Gard,FRA:Gard,name
+FR813,Hérault,FRA:Hérault,name
+FR814,Lozère,FRA:Lozère,name
+FR815,Pyrénées-Orientales,FRA:Pyrénées-Orientales,name
+FR821,Alpes-de-Haute-Provence,FRA:Alpes-de-Haute-Provence,name
+FR822,Hautes-Alpes,FRA:Hautes-Alpes,name
+FR823,Alpes-Maritimes,FRA:Alpes-Maritimes,name
+FR824,Bouches-du-Rhône,FRA:Bouches-du-Rhône,name
+FR825,Var,FRA:Var,name
+FR826,Vaucluse,FRA:Vaucluse,name
+FR831,Corse-du-Sud,FRA:Corse-du-Sud,name
+FR832,Haute-Corse,FRA:Haute-Corse,name
+DE111,"Stuttgart, Stadtkreis",DEU:Baden-Württemberg,code
+DE112,Böblingen,DEU:Baden-Württemberg,code
+DE113,Esslingen,DEU:Baden-Württemberg,code
+DE114,Göppingen,DEU:Baden-Württemberg,code
+DE115,Ludwigsburg,DEU:Baden-Württemberg,code
+DE116,Rems-Murr-Kreis,DEU:Baden-Württemberg,code
+DE117,"Heilbronn, Stadtkreis",DEU:Baden-Württemberg,code
+DE118,"Heilbronn, Landkreis",DEU:Baden-Württemberg,code
+DE119,Hohenlohekreis,DEU:Baden-Württemberg,code
+DE11A,Schwäbisch Hall,DEU:Baden-Württemberg,code
+DE11B,Main-Tauber-Kreis,DEU:Baden-Württemberg,code
+DE11C,Heidenheim,DEU:Baden-Württemberg,code
+DE11D,Ostalbkreis,DEU:Baden-Württemberg,code
+DE121,"Baden-Baden, Stadtkreis",DEU:Baden-Württemberg,code
+DE122,"Karlsruhe, Stadtkreis",DEU:Baden-Württemberg,code
+DE123,"Karlsruhe, Landkreis",DEU:Baden-Württemberg,code
+DE124,Rastatt,DEU:Baden-Württemberg,code
+DE125,"Heidelberg, Stadtkreis",DEU:Baden-Württemberg,code
+DE126,"Mannheim, Stadtkreis",DEU:Baden-Württemberg,code
+DE127,Neckar-Odenwald-Kreis,DEU:Baden-Württemberg,code
+DE128,Rhein-Neckar-Kreis,DEU:Baden-Württemberg,code
+DE129,"Pforzheim, Stadtkreis",DEU:Baden-Württemberg,code
+DE12A,Calw,DEU:Baden-Württemberg,code
+DE12B,Enzkreis,DEU:Baden-Württemberg,code
+DE12C,Freudenstadt,DEU:Baden-Württemberg,code
+DE131,"Freiburg im Breisgau, Stadtkreis",DEU:Baden-Württemberg,code
+DE132,Breisgau-Hochschwarzwald,DEU:Baden-Württemberg,code
+DE133,Emmendingen,DEU:Baden-Württemberg,code
+DE134,Ortenaukreis,DEU:Baden-Württemberg,code
+DE135,Rottweil,DEU:Baden-Württemberg,code
+DE136,Schwarzwald-Baar-Kreis,DEU:Baden-Württemberg,code
+DE137,Tuttlingen,DEU:Baden-Württemberg,code
+DE138,Konstanz,DEU:Baden-Württemberg,code
+DE139,Lörrach,DEU:Baden-Württemberg,code
+DE13A,Waldshut,DEU:Baden-Württemberg,code
+DE141,Reutlingen,DEU:Baden-Württemberg,code
+DE142,"Tübingen, Landkreis",DEU:Baden-Württemberg,code
+DE143,Zollernalbkreis,DEU:Baden-Württemberg,code
+DE144,"Ulm, Stadtkreis",DEU:Baden-Württemberg,code
+DE145,Alb-Donau-Kreis,DEU:Baden-Württemberg,code
+DE146,Biberach,DEU:Baden-Württemberg,code
+DE147,Bodenseekreis,DEU:Baden-Württemberg,code
+DE148,Ravensburg,DEU:Baden-Württemberg,code
+DE149,Sigmaringen,DEU:Baden-Württemberg,code
+DE211,"Ingolstadt, Kreisfreie Stadt",DEU:Bayern,code
+DE212,"München, Kreisfreie Stadt",DEU:Bayern,code
+DE213,"Rosenheim, Kreisfreie Stadt",DEU:Bayern,code
+DE214,Altötting,DEU:Bayern,code
+DE215,Berchtesgadener Land,DEU:Bayern,code
+DE216,Bad Tölz-Wolfratshausen,DEU:Bayern,code
+DE217,Dachau,DEU:Bayern,code
+DE218,Ebersberg,DEU:Bayern,code
+DE219,Eichstätt,DEU:Bayern,code
+DE21A,Erding,DEU:Bayern,code
+DE21B,Freising,DEU:Bayern,code
+DE21C,Fürstenfeldbruck,DEU:Bayern,code
+DE21D,Garmisch-Partenkirchen,DEU:Bayern,code
+DE21E,Landsberg am Lech,DEU:Bayern,code
+DE21F,Miesbach,DEU:Bayern,code
+DE21G,Mühldorf a. Inn,DEU:Bayern,code
+DE21H,"München, Landkreis",DEU:Bayern,code
+DE21I,Neuburg-Schrobenhausen,DEU:Bayern,code
+DE21J,Pfaffenhofen a. d. Ilm,DEU:Bayern,code
+DE21K,"Rosenheim, Landkreis",DEU:Bayern,code
+DE21L,Starnberg,DEU:Bayern,code
+DE21M,Traunstein,DEU:Bayern,code
+DE21N,Weilheim-Schongau,DEU:Bayern,code
+DE221,"Landshut, Kreisfreie Stadt",DEU:Bayern,code
+DE222,"Passau, Kreisfreie Stadt",DEU:Bayern,code
+DE223,"Straubing, Kreisfreie Stadt",DEU:Bayern,code
+DE224,Deggendorf,DEU:Bayern,code
+DE225,Freyung-Grafenau,DEU:Bayern,code
+DE226,Kelheim,DEU:Bayern,code
+DE227,"Landshut, Landkreis",DEU:Bayern,code
+DE228,"Passau, Landkreis",DEU:Bayern,code
+DE229,Regen,DEU:Bayern,code
+DE22A,Rottal-Inn,DEU:Bayern,code
+DE22B,Straubing-Bogen,DEU:Bayern,code
+DE22C,Dingolfing-Landau,DEU:Bayern,code
+DE231,"Amberg, Kreisfreie Stadt",DEU:Bayern,code
+DE232,"Regensburg, Kreisfreie Stadt",DEU:Bayern,code
+DE233,"Weiden i. d. Opf, Kreisfreie Stadt",DEU:Bayern,code
+DE234,Amberg-Sulzbach,DEU:Bayern,code
+DE235,Cham,DEU:Bayern,code
+DE236,Neumarkt i. d. OPf.,DEU:Bayern,code
+DE237,Neustadt a. d. Waldnaab,DEU:Bayern,code
+DE238,"Regensburg, Landkreis",DEU:Bayern,code
+DE239,Schwandorf,DEU:Bayern,code
+DE23A,Tirschenreuth,DEU:Bayern,code
+DE241,"Bamberg, Kreisfreie Stadt",DEU:Bayern,code
+DE242,"Bayreuth, Kreisfreie Stadt",DEU:Bayern,code
+DE243,"Coburg, Kreisfreie Stadt",DEU:Bayern,code
+DE244,"Hof, Kreisfreie Stadt",DEU:Bayern,code
+DE245,"Bamberg, Landkreis",DEU:Bayern,code
+DE246,"Bayreuth, Landkreis",DEU:Bayern,code
+DE247,"Coburg, Landkreis",DEU:Bayern,code
+DE248,Forchheim,DEU:Bayern,code
+DE249,"Hof, Landkreis",DEU:Bayern,code
+DE24A,Kronach,DEU:Bayern,code
+DE24B,Kulmbach,DEU:Bayern,code
+DE24C,Lichtenfels,DEU:Bayern,code
+DE24D,Wunsiedel i. Fichtelgebirge,DEU:Bayern,code
+DE251,"Ansbach, Kreisfreie Stadt",DEU:Bayern,code
+DE252,"Erlangen, Kreisfreie Stadt",DEU:Bayern,code
+DE253,"Fürth, Kreisfreie Stadt",DEU:Bayern,code
+DE254,"Nürnberg, Kreisfreie Stadt",DEU:Bayern,code
+DE255,"Schwabach, Kreisfreie Stadt",DEU:Bayern,code
+DE256,"Ansbach, Landkreis",DEU:Bayern,code
+DE257,Erlangen-Höchstadt,DEU:Bayern,code
+DE258,"Fürth, Landkreis",DEU:Bayern,code
+DE259,Nürnberger Land,DEU:Bayern,code
+DE25A,Neustadt a. d. Aisch-Bad Windsheim,DEU:Bayern,code
+DE25B,Roth,DEU:Bayern,code
+DE25C,Weißenburg-Gunzenhausen,DEU:Bayern,code
+DE261,"Aschaffenburg, Kreisfreie Stadt",DEU:Bayern,code
+DE262,"Schweinfurt, Kreisfreie Stadt",DEU:Bayern,code
+DE263,"Würzburg, Kreisfreie Stadt",DEU:Bayern,code
+DE264,"Aschaffenburg, Landkreis",DEU:Bayern,code
+DE265,Bad Kissingen,DEU:Bayern,code
+DE266,Rhön-Grabfeld,DEU:Bayern,code
+DE267,Haßberge,DEU:Bayern,code
+DE268,Kitzingen,DEU:Bayern,code
+DE269,Miltenberg,DEU:Bayern,code
+DE26A,Main-Spessart,DEU:Bayern,code
+DE26B,"Schweinfurt, Landkreis",DEU:Bayern,code
+DE26C,"Würzburg, Landkreis",DEU:Bayern,code
+DE271,"Augsburg, Kreisfreie Stadt",DEU:Bayern,code
+DE272,"Kaufbeuren, Kreisfreie Stadt",DEU:Bayern,code
+DE273,"Kempten (Allgäu), Kreisfreie Stadt",DEU:Bayern,code
+DE274,"Memmingen, Kreisfreie Stadt",DEU:Bayern,code
+DE275,Aichach-Friedberg,DEU:Bayern,code
+DE276,"Augsburg, Landkreis",DEU:Bayern,code
+DE277,Dillingen a.d. Donau,DEU:Bayern,code
+DE278,Günzburg,DEU:Bayern,code
+DE279,Neu-Ulm,DEU:Bayern,code
+DE27A,Lindau (Bodensee),DEU:Bayern,code
+DE27B,Ostallgäu,DEU:Bayern,code
+DE27C,Unterallgäu,DEU:Bayern,code
+DE27D,Donau-Ries,DEU:Bayern,code
+DE27E,Oberallgäu,DEU:Bayern,code
+DE300,Berlin,DEU:Brandenburg,code
+DE401,"Brandenburg an der Havel, Kreisfreie Stadt",DEU:Brandenburg,code
+DE402,"Cottbus, Kreisfreie Stadt",DEU:Brandenburg,code
+DE403,"Frankfurt (Oder), Kreisfreie Stadt",DEU:Brandenburg,code
+DE404,"Potsdam, Kreisfreie Stadt",DEU:Brandenburg,code
+DE405,Barnim,DEU:Brandenburg,code
+DE406,Dahme-Spreewald,DEU:Brandenburg,code
+DE407,Elbe-Elster,DEU:Brandenburg,code
+DE408,Havelland,DEU:Brandenburg,code
+DE409,Märkisch-Oderland,DEU:Brandenburg,code
+DE40A,Oberhavel,DEU:Brandenburg,code
+DE40B,Oberspreewald-Lausitz,DEU:Brandenburg,code
+DE40C,Oder-Spree,DEU:Brandenburg,code
+DE40D,Ostprignitz-Ruppin,DEU:Brandenburg,code
+DE40E,Potsdam-Mittelmark,DEU:Brandenburg,code
+DE40F,Prignitz,DEU:Brandenburg,code
+DE40G,Spree-Neiße,DEU:Brandenburg,code
+DE40H,Teltow-Fläming,DEU:Brandenburg,code
+DE40I,Uckermark,DEU:Brandenburg,code
+DE501,"Bremen, Kreisfreie Stadt",DEU:Niedersachsen,code
+DE502,"Bremerhaven, Kreisfreie Stadt",DEU:Niedersachsen,code
+DE600,Hamburg,DEU:Schleswig-Holstein,code
+DE711,"Darmstadt, Kreisfreie Stadt",DEU:Hessen,code
+DE712,"Frankfurt am Main, Kreisfreie Stadt",DEU:Hessen,code
+DE713,"Offenbach am Main, Kreisfreie Stadt",DEU:Hessen,code
+DE714,"Wiesbaden, Kreisfreie Stadt",DEU:Hessen,code
+DE715,Bergstraße,DEU:Hessen,code
+DE716,Darmstadt-Dieburg,DEU:Hessen,code
+DE717,Groß-Gerau,DEU:Hessen,code
+DE718,Hochtaunuskreis,DEU:Hessen,code
+DE719,Main-Kinzig-Kreis,DEU:Hessen,code
+DE71A,Main-Taunus-Kreis,DEU:Hessen,code
+DE71B,Odenwaldkreis,DEU:Hessen,code
+DE71C,"Offenbach, Landkreis",DEU:Hessen,code
+DE71D,Rheingau-Taunus-Kreis,DEU:Hessen,code
+DE71E,Wetteraukreis,DEU:Hessen,code
+DE721,"Gießen, Landkreis",DEU:Hessen,code
+DE722,Lahn-Dill-Kreis,DEU:Hessen,code
+DE723,Limburg-Weilburg,DEU:Hessen,code
+DE724,Marburg-Biedenkopf,DEU:Hessen,code
+DE725,Vogelsbergkreis,DEU:Hessen,code
+DE731,"Kassel, Kreisfreie Stadt",DEU:Hessen,code
+DE732,Fulda,DEU:Hessen,code
+DE733,Hersfeld-Rotenburg,DEU:Hessen,code
+DE734,"Kassel, Landkreis",DEU:Hessen,code
+DE735,Schwalm-Eder-Kreis,DEU:Hessen,code
+DE736,Waldeck-Frankenberg,DEU:Hessen,code
+DE737,Werra-Meißner-Kreis,DEU:Hessen,code
+DE801,"Greifswald, Kreisfreie Stadt",DEU:Mecklenburg-Vorpommern,code
+DE802,"Neubrandenburg, Kreisfreie Stadt",DEU:Mecklenburg-Vorpommern,code
+DE803,"Rostock, Kreisfreie Stadt",DEU:Mecklenburg-Vorpommern,code
+DE804,"Schwerin, Kreisfreie Stadt",DEU:Mecklenburg-Vorpommern,code
+DE805,"Stralsund, Kreisfreie Stadt",DEU:Mecklenburg-Vorpommern,code
+DE806,"Wismar, Kreisfreie Stadt",DEU:Mecklenburg-Vorpommern,code
+DE807,Bad Doberan,DEU:Mecklenburg-Vorpommern,code
+DE808,Demmin,DEU:Mecklenburg-Vorpommern,code
+DE809,Güstrow,DEU:Mecklenburg-Vorpommern,code
+DE80A,Ludwigslust,DEU:Mecklenburg-Vorpommern,code
+DE80B,Mecklenburg-Strelitz,DEU:Mecklenburg-Vorpommern,code
+DE80C,Müritz,DEU:Mecklenburg-Vorpommern,code
+DE80D,Nordvorpommern,DEU:Mecklenburg-Vorpommern,code
+DE80E,Nordwestmecklenburg,DEU:Mecklenburg-Vorpommern,code
+DE80F,Ostvorpommern,DEU:Mecklenburg-Vorpommern,code
+DE80G,Parchim,DEU:Mecklenburg-Vorpommern,code
+DE80H,Rügen,DEU:Mecklenburg-Vorpommern,code
+DE80I,Uecker-Randow,DEU:Mecklenburg-Vorpommern,code
+DE911,"Braunschweig, Kreisfreie Stadt",DEU:Niedersachsen,code
+DE912,"Salzgitter, Kreisfreie Stadt",DEU:Niedersachsen,code
+DE913,"Wolfsburg, Kreisfreie Stadt",DEU:Niedersachsen,code
+DE914,Gifhorn,DEU:Niedersachsen,code
+DE915,Göttingen,DEU:Niedersachsen,code
+DE916,Goslar,DEU:Niedersachsen,code
+DE917,Helmstedt,DEU:Niedersachsen,code
+DE918,Northeim,DEU:Niedersachsen,code
+DE919,Osterode am Harz,DEU:Niedersachsen,code
+DE91A,Peine,DEU:Niedersachsen,code
+DE91B,Wolfenbüttel,DEU:Niedersachsen,code
+DE922,Diepholz,DEU:Niedersachsen,code
+DE923,Hameln-Pyrmont,DEU:Niedersachsen,code
+DE925,Hildesheim,DEU:Niedersachsen,code
+DE926,Holzminden,DEU:Niedersachsen,code
+DE927,Nienburg (Weser),DEU:Niedersachsen,code
+DE928,Schaumburg,DEU:Niedersachsen,code
+DE929,Region Hannover,DEU:Niedersachsen,code
+DE931,Celle,DEU:Niedersachsen,code
+DE932,Cuxhaven,DEU:Niedersachsen,code
+DE933,Harburg,DEU:Niedersachsen,code
+DE934,Lüchow-Dannenberg,DEU:Niedersachsen,code
+DE935,"Lüneburg, Landkreis",DEU:Niedersachsen,code
+DE936,Osterholz,DEU:Niedersachsen,code
+DE937,Rotenburg (Wümme),DEU:Niedersachsen,code
+DE938,Soltau-Fallingbostel,DEU:Niedersachsen,code
+DE939,Stade,DEU:Niedersachsen,code
+DE93A,Uelzen,DEU:Niedersachsen,code
+DE93B,Verden,DEU:Niedersachsen,code
+DE941,"Delmenhorst, Kreisfreie Stadt",DEU:Niedersachsen,code
+DE942,"Emden, Kreisfreie Stadt",DEU:Niedersachsen,code
+DE943,"Oldenburg (Oldenburg), Kreisfreie Stadt",DEU:Niedersachsen,code
+DE944,"Osnabrück, Kreisfreie Stadt",DEU:Niedersachsen,code
+DE945,"Wilhelmshaven, Kreisfreie Stadt",DEU:Niedersachsen,code
+DE946,Ammerland,DEU:Niedersachsen,code
+DE947,Aurich,DEU:Niedersachsen,code
+DE948,Cloppenburg,DEU:Niedersachsen,code
+DE949,Emsland,DEU:Niedersachsen,code
+DE94A,Friesland (DE),DEU:Niedersachsen,code
+DE94B,Grafschaft Bentheim,DEU:Niedersachsen,code
+DE94C,Leer,DEU:Niedersachsen,code
+DE94D,"Oldenburg, Landkreis",DEU:Niedersachsen,code
+DE94E,"Osnabrück, Landkreis",DEU:Niedersachsen,code
+DE94F,Vechta,DEU:Niedersachsen,code
+DE94G,Wesermarsch,DEU:Niedersachsen,code
+DE94H,Wittmund,DEU:Niedersachsen,code
+DEA11,"Düsseldorf, Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA12,"Duisburg, Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA13,"Essen, Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA14,"Krefeld, Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA15,"Mönchengladbach, Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA16,"Mülheim an der Ruhr,Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA17,"Oberhausen, Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA18,"Remscheid, Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA19,"Solingen, Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA1A,"Wuppertal, Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA1B,Kleve,DEU:Nordrhein-Westfalen,code
+DEA1C,Mettmann,DEU:Nordrhein-Westfalen,code
+DEA1D,Rhein-Kreis Neuss,DEU:Nordrhein-Westfalen,code
+DEA1E,Viersen,DEU:Nordrhein-Westfalen,code
+DEA1F,Wesel,DEU:Nordrhein-Westfalen,code
+DEA22,"Bonn, Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA23,"Köln, Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA24,"Leverkusen, Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA26,Düren,DEU:Nordrhein-Westfalen,code
+DEA27,Rhein-Erft-Kreis,DEU:Nordrhein-Westfalen,code
+DEA28,Euskirchen,DEU:Nordrhein-Westfalen,code
+DEA29,Heinsberg,DEU:Nordrhein-Westfalen,code
+DEA2A,Oberbergischer Kreis,DEU:Nordrhein-Westfalen,code
+DEA2B,Rheinisch-Bergischer Kreis,DEU:Nordrhein-Westfalen,code
+DEA2C,Rhein-Sieg-Kreis,DEU:Nordrhein-Westfalen,code
+DEA2D,Städteregion Aachen,DEU:Nordrhein-Westfalen,code
+DEA31,"Bottrop, Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA32,"Gelsenkirchen, Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA33,"Münster, Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA34,Borken,DEU:Nordrhein-Westfalen,code
+DEA35,Coesfeld,DEU:Nordrhein-Westfalen,code
+DEA36,Recklinghausen,DEU:Nordrhein-Westfalen,code
+DEA37,Steinfurt,DEU:Nordrhein-Westfalen,code
+DEA38,Warendorf,DEU:Nordrhein-Westfalen,code
+DEA41,"Bielefeld, Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA42,Gütersloh,DEU:Nordrhein-Westfalen,code
+DEA43,Herford,DEU:Nordrhein-Westfalen,code
+DEA44,Höxter,DEU:Nordrhein-Westfalen,code
+DEA45,Lippe,DEU:Nordrhein-Westfalen,code
+DEA46,Minden-Lübbecke,DEU:Nordrhein-Westfalen,code
+DEA47,Paderborn,DEU:Nordrhein-Westfalen,code
+DEA51,"Bochum, Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA52,"Dortmund, Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA53,"Hagen, Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA54,"Hamm, Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA55,"Herne, Kreisfreie Stadt",DEU:Nordrhein-Westfalen,code
+DEA56,Ennepe-Ruhr-Kreis,DEU:Nordrhein-Westfalen,code
+DEA57,Hochsauerlandkreis,DEU:Nordrhein-Westfalen,code
+DEA58,Märkischer Kreis,DEU:Nordrhein-Westfalen,code
+DEA59,Olpe,DEU:Nordrhein-Westfalen,code
+DEA5A,Siegen-Wittgenstein,DEU:Nordrhein-Westfalen,code
+DEA5B,Soest,DEU:Nordrhein-Westfalen,code
+DEA5C,Unna,DEU:Nordrhein-Westfalen,code
+DEB11,"Koblenz, Kreisfreie Stadt",DEU:Rheinland-Pfalz,code
+DEB12,Ahrweiler,DEU:Rheinland-Pfalz,code
+DEB13,Altenkirchen (Westerwald),DEU:Rheinland-Pfalz,code
+DEB14,Bad Kreuznach,DEU:Rheinland-Pfalz,code
+DEB15,Birkenfeld,DEU:Rheinland-Pfalz,code
+DEB16,Cochem-Zell,DEU:Rheinland-Pfalz,code
+DEB17,Mayen-Koblenz,DEU:Rheinland-Pfalz,code
+DEB18,Neuwied,DEU:Rheinland-Pfalz,code
+DEB19,Rhein-Hunsrück-Kreis,DEU:Rheinland-Pfalz,code
+DEB1A,Rhein-Lahn-Kreis,DEU:Rheinland-Pfalz,code
+DEB1B,Westerwaldkreis,DEU:Rheinland-Pfalz,code
+DEB21,"Trier, Kreisfreie Stadt",DEU:Rheinland-Pfalz,code
+DEB22,Bernkastel-Wittlich,DEU:Rheinland-Pfalz,code
+DEB23,Eifelkreis Bitburg-Prüm,DEU:Rheinland-Pfalz,code
+DEB24,Vulkaneifel,DEU:Rheinland-Pfalz,code
+DEB25,Trier-Saarburg,DEU:Rheinland-Pfalz,code
+DEB31,"Frankenthal (Pfalz), Kreisfreie Stadt",DEU:Rheinland-Pfalz,code
+DEB32,"Kaiserslautern, Kreisfreie Stadt",DEU:Rheinland-Pfalz,code
+DEB33,"Landau in der Pfalz, Kreisfreie Stadt",DEU:Rheinland-Pfalz,code
+DEB34,"Ludwigshafen am Rhein, Kreisfreie Stadt",DEU:Rheinland-Pfalz,code
+DEB35,"Mainz, Kreisfreie Stadt",DEU:Rheinland-Pfalz,code
+DEB36,"Neustadt an der Weinstraße, Kreisfreie Stadt",DEU:Rheinland-Pfalz,code
+DEB37,"Pirmasens, Kreisfreie Stadt",DEU:Rheinland-Pfalz,code
+DEB38,"Speyer, Kreisfreie Stadt",DEU:Rheinland-Pfalz,code
+DEB39,"Worms, Kreisfreie Stadt",DEU:Rheinland-Pfalz,code
+DEB3A,"Zweibrücken, Kreisfreie Stadt",DEU:Rheinland-Pfalz,code
+DEB3B,Alzey-Worms,DEU:Rheinland-Pfalz,code
+DEB3C,Bad Dürkheim,DEU:Rheinland-Pfalz,code
+DEB3D,Donnersbergkreis,DEU:Rheinland-Pfalz,code
+DEB3E,Germersheim,DEU:Rheinland-Pfalz,code
+DEB3F,"Kaiserslautern, Landkreis",DEU:Rheinland-Pfalz,code
+DEB3G,Kusel,DEU:Rheinland-Pfalz,code
+DEB3H,Südliche Weinstraße,DEU:Rheinland-Pfalz,code
+DEB3I,Rhein-Pfalz-Kreis,DEU:Rheinland-Pfalz,code
+DEB3J,Mainz-Bingen,DEU:Rheinland-Pfalz,code
+DEB3K,Südwestpfalz,DEU:Rheinland-Pfalz,code
+DEC01,Regionalverband Saarbrücken,DEU:Saarland,code
+DEC02,Merzig-Wadern,DEU:Saarland,code
+DEC03,Neunkirchen,DEU:Saarland,code
+DEC04,Saarlouis,DEU:Saarland,code
+DEC05,Saarpfalz-Kreis,DEU:Saarland,code
+DEC06,St. Wendel,DEU:Saarland,code
+DED21,"Dresden, Kreisfreie Stadt",DEU:Sachsen,code
+DED2C,Bautzen,DEU:Sachsen,code
+DED2D,Görlitz,DEU:Sachsen,code
+DED2E,Meißen,DEU:Sachsen,code
+DED2F,Sächsische Schweiz-Osterzgebirge,DEU:Sachsen,code
+DED41,"Chemnitz, Kreisfreie Stadt",DEU:Sachsen,code
+DED42,Erzgebirgskreis,DEU:Sachsen,code
+DED43,Mittelsachsen,DEU:Sachsen,code
+DED44,Vogtlandkreis,DEU:Sachsen,code
+DED45,Zwickau,DEU:Sachsen,code
+DED51,"Leipzig, Kreisfreie Stadt",DEU:Sachsen,code
+DED52,Leipzig,DEU:Sachsen,code
+DED53,Nordsachsen,DEU:Sachsen,code
+DEE01,"Dessau-Roßlau, Kreisfreie Stadt",DEU:Sachsen-Anhalt,code
+DEE02,"Halle (Saale), Kreisfreie Stadt",DEU:Sachsen-Anhalt,code
+DEE03,"Magdeburg, Kreisfreie Stadt",DEU:Sachsen-Anhalt,code
+DEE04,Altmarkkreis Salzwedel,DEU:Sachsen-Anhalt,code
+DEE05,Anhalt-Bitterfeld,DEU:Sachsen-Anhalt,code
+DEE06,Jerichower Land,DEU:Sachsen-Anhalt,code
+DEE07,Börde,DEU:Sachsen-Anhalt,code
+DEE08,Burgenland (DE),DEU:Sachsen-Anhalt,code
+DEE09,Harz,DEU:Sachsen-Anhalt,code
+DEE0A,Mansfeld-Südharz,DEU:Sachsen-Anhalt,code
+DEE0B,Saalekreis,DEU:Sachsen-Anhalt,code
+DEE0C,Salzlandkreis,DEU:Sachsen-Anhalt,code
+DEE0D,Stendal,DEU:Sachsen-Anhalt,code
+DEE0E,Wittenberg,DEU:Sachsen-Anhalt,code
+DEF01,"Flensburg, Kreisfreie Stadt",DEU:Schleswig-Holstein,code
+DEF02,"Kiel, Kreisfreie Stadt",DEU:Schleswig-Holstein,code
+DEF03,"Lübeck, Kreisfreie Stadt",DEU:Schleswig-Holstein,code
+DEF04,"Neumünster, Kreisfreie Stadt",DEU:Schleswig-Holstein,code
+DEF05,Dithmarschen,DEU:Schleswig-Holstein,code
+DEF06,Herzogtum Lauenburg,DEU:Schleswig-Holstein,code
+DEF07,Nordfriesland,DEU:Schleswig-Holstein,code
+DEF08,Ostholstein,DEU:Schleswig-Holstein,code
+DEF09,Pinneberg,DEU:Schleswig-Holstein,code
+DEF0A,Plön,DEU:Schleswig-Holstein,code
+DEF0B,Rendsburg-Eckernförde,DEU:Schleswig-Holstein,code
+DEF0C,Schleswig-Flensburg,DEU:Schleswig-Holstein,code
+DEF0D,Segeberg,DEU:Schleswig-Holstein,code
+DEF0E,Steinburg,DEU:Schleswig-Holstein,code
+DEF0F,Stormarn,DEU:Schleswig-Holstein,code
+DEG01,"Erfurt, Kreisfreie Stadt",DEU:Thüringen,code
+DEG02,"Gera, Kreisfreie Stadt",DEU:Thüringen,code
+DEG03,"Jena, Kreisfreie Stadt",DEU:Thüringen,code
+DEG04,"Suhl, Kreisfreie Stadt",DEU:Thüringen,code
+DEG05,"Weimar, Kreisfreie Stadt",DEU:Thüringen,code
+DEG06,Eichsfeld,DEU:Thüringen,code
+DEG07,Nordhausen,DEU:Thüringen,code
+DEG09,Unstrut-Hainich-Kreis,DEU:Thüringen,code
+DEG0A,Kyffhäuserkreis,DEU:Thüringen,code
+DEG0B,Schmalkalden-Meiningen,DEU:Thüringen,code
+DEG0C,Gotha,DEU:Thüringen,code
+DEG0D,Sömmerda,DEU:Thüringen,code
+DEG0E,Hildburghausen,DEU:Thüringen,code
+DEG0F,Ilm-Kreis,DEU:Thüringen,code
+DEG0G,Weimarer Land,DEU:Thüringen,code
+DEG0H,Sonneberg,DEU:Thüringen,code
+DEG0I,Saalfeld-Rudolstadt,DEU:Thüringen,code
+DEG0J,Saale-Holzland-Kreis,DEU:Thüringen,code
+DEG0K,Saale-Orla-Kreis,DEU:Thüringen,code
+DEG0L,Greiz,DEU:Thüringen,code
+DEG0M,Altenburger Land,DEU:Thüringen,code
+DEG0N,"Eisenach, Kreisfreie Stadt",DEU:Thüringen,code
+DEG0P,Wartburgkreis,DEU:Thüringen,code
+EL111,Evros,GRC:Anatoliki Makedonia kai Thraki,code
+EL112,Xanthi,GRC:Anatoliki Makedonia kai Thraki,code
+EL113,Rodopi,GRC:Anatoliki Makedonia kai Thraki,code
+EL114,Drama,GRC:Anatoliki Makedonia kai Thraki,code
+EL115,Kavala,GRC:Anatoliki Makedonia kai Thraki,code
+EL121,Imathia,GRC:Kentriki Makedonia,code
+EL122,Thessaloniki,GRC:Kentriki Makedonia,code
+EL123,Kilkis,GRC:Kentriki Makedonia,code
+EL124,Pella,GRC:Kentriki Makedonia,code
+EL125,Pieria,GRC:Kentriki Makedonia,code
+EL126,Serres,GRC:Kentriki Makedonia,code
+EL127,Chalkidiki,GRC:Kentriki Makedonia,code
+EL131,Grevena,GRC:Dytiki Makedonia,code
+EL132,Kastoria,GRC:Dytiki Makedonia,code
+EL133,Kozani,GRC:Dytiki Makedonia,code
+EL134,Florina,GRC:Dytiki Makedonia,code
+EL141,Karditsa,GRC:Thessalia,code
+EL142,Larisa,GRC:Thessalia,code
+EL143,Magnisia,GRC:Thessalia,code
+EL144,Trikala,GRC:Thessalia,code
+EL211,Arta,GRC:Ipeiros,code
+EL212,Thesprotia,GRC:Ipeiros,code
+EL213,Ioannina,GRC:Ipeiros,code
+EL214,Preveza,GRC:Ipeiros,code
+EL221,Zakynthos,GRC:Ionioi Nisoi,code
+EL222,Kerkyra,GRC:Ionioi Nisoi,code
+EL223,Kefallinia,GRC:Ionioi Nisoi,code
+EL224,Lefkada,GRC:Ionioi Nisoi,code
+EL231,Aitoloakarnania,GRC:Dytiki Ellada,code
+EL232,Achaia,GRC:Dytiki Ellada,code
+EL233,Ileia,GRC:Dytiki Ellada,code
+EL241,Voiotia,GRC:Stereá Elláda,code
+EL242,Evvoia,GRC:Stereá Elláda,code
+EL243,Evrytania,GRC:Stereá Elláda,code
+EL244,Fthiotida,GRC:Stereá Elláda,code
+EL245,Fokida,GRC:Stereá Elláda,code
+EL251,Argolida,GRC:Peloponnisos,code
+EL252,Arkadia,GRC:Peloponnisos,code
+EL253,Korinthia,GRC:Peloponnisos,code
+EL254,Lakonia,GRC:Peloponnisos,code
+EL255,Messinia,GRC:Peloponnisos,code
+EL300,Attiki,GRC:Stereá Elláda,code
+EL411,Lesvos,GRC:Voreio Aigaio,code
+EL412,Samos,GRC:Voreio Aigaio,code
+EL413,Chios,GRC:Voreio Aigaio,code
+EL421,Dodekanisos,GRC:Notio Aigaio,code
+EL422,Kyklades,GRC:Notio Aigaio,code
+EL431,Irakleio,GRC:Kriti,code
+EL432,Lasithi,GRC:Kriti,code
+EL433,Rethymni,GRC:Kriti,code
+EL434,Chania,GRC:Kriti,code
+HU101,Budapest,HUN:Pest,by hand
+HU102,Pest,HUN:Pest,name
+HU211,Fejér,HUN:Fejér,name
+HU212,Komárom-Esztergom,HUN:Komárom-Esztergom,name
+HU213,Veszprém,HUN:Veszprém,name
+HU221,Győr-Moson-Sopron,HUN:Gyor-Moson-Sopron,name
+HU222,Vas,HUN:Vas,name
+HU223,Zala,HUN:Zala,name
+HU231,Baranya,HUN:Baranya,name
+HU232,Somogy,HUN:Somogy,name
+HU233,Tolna,HUN:Tolna,name
+HU311,Borsod-Abaúj-Zemplén,HUN:Borsod-Abaúj-Zemplén,name
+HU312,Heves,HUN:Heves,name
+HU313,Nógrád,HUN:Nógrád,name
+HU321,Hajdú-Bihar,HUN:Hajdú-Bihar,name
+HU322,Jász-Nagykun-Szolnok,HUN:Jász-Nagykun-Szolnok,name
+HU323,Szabolcs-Szatmár-Bereg,HUN:Szabolcs-Szatmár-Bereg,name
+HU331,Bács-Kiskun,HUN:Bács-Kiskun,name
+HU332,Békés,HUN:Békés,name
+HU333,Csongrád,HUN:Csongrád,name
+IS001,Höfudborgarsvædi,ISL:Höfuðborgarsvæði; ISL:Reykjavík,by hand
+IS002,Landsbyggd,ISL:Austurland; ISL:Norðurland eystra; ISL:Norðurland vestra; ISL:Suðurland; ISL:Suðurnes; ISL:Vestfirðir; ISL:Vesturland,by hand
+ITC11,Torino,ITA:Torino,name
+ITC12,Vercelli,ITA:Vercelli,name
+ITC13,Biella,ITA:Biella,name
+ITC14,Verbano-Cusio-Ossola,ITA:Verbano-Cusio-Ossola,name
+ITC15,Novara,ITA:Novara,name
+ITC16,Cuneo,ITA:Cuneo,name
+ITC17,Asti,ITA:Asti,name
+ITC18,Alessandria,ITA:Alessandria,name
+ITC20,Valle d'Aosta/Vallée d'Aoste,ITA:Aosta,by hand
+ITC31,Imperia,ITA:Imperia,name
+ITC32,Savona,ITA:Savona,name
+ITC33,Genova,ITA:Genova,name
+ITC34,La Spezia,ITA:La Spezia,name
+ITC41,Varese,ITA:Varese,name
+ITC42,Como,ITA:Como,name
+ITC43,Lecco,ITA:Lecco,name
+ITC44,Sondrio,ITA:Sondrio,name
+ITC46,Bergamo,ITA:Bergamo,name
+ITC47,Brescia,ITA:Brescia,name
+ITC48,Pavia,ITA:Pavia,name
+ITC49,Lodi,ITA:Lodi,name
+ITC4A,Cremona,ITA:Cremona,name
+ITC4B,Mantova,ITA:Mantova,name
+ITC4C,Milano,ITA:Milano,name
+ITC4D,Monza e della Brianza,ITA:Monza e Brianza,by hand
+ITF11,L'Aquila,ITA:L'Aquila,name
+ITF12,Teramo,ITA:Teramo,name
+ITF13,Pescara,ITA:Pescara,name
+ITF14,Chieti,ITA:Chieti,name
+ITF21,Isernia,ITA:Isernia,name
+ITF22,Campobasso,ITA:Campobasso,name
+ITF31,Caserta,ITA:Caserta,name
+ITF32,Benevento,ITA:Benevento,name
+ITF33,Napoli,ITA:Napoli,name
+ITF34,Avellino,ITA:Avellino,name
+ITF35,Salerno,ITA:Salerno,name
+ITF43,Taranto,ITA:Taranto,name
+ITF44,Brindisi,ITA:Brindisi,name
+ITF45,Lecce,ITA:Lecce,name
+ITF46,Foggia,ITA:Foggia,name
+ITF47,Bari,ITA:Bari,name
+ITF48,Barletta-Andria-Trani,ITA:Barletta-Andria-Trani,name
+ITF51,Potenza,ITA:Potenza,name
+ITF52,Matera,ITA:Matera,name
+ITF61,Cosenza,ITA:Cosenza,name
+ITF62,Crotone,ITA:Crotone,name
+ITF63,Catanzaro,ITA:Catanzaro,name
+ITF64,Vibo Valentia,ITA:Vibo Valentia,name
+ITF65,Reggio di Calabria,ITA:Reggio Calabria,by hand
+ITG11,Trapani,ITA:Trapani,name
+ITG12,Palermo,ITA:Palermo,name
+ITG13,Messina,ITA:Messina,name
+ITG14,Agrigento,ITA:Agrigento,name
+ITG15,Caltanissetta,ITA:Caltanissetta,name
+ITG16,Enna,ITA:Enna,name
+ITG17,Catania,ITA:Catania,name
+ITG18,Ragusa,ITA:Ragusa,name
+ITG19,Siracusa,ITA:Siracusa,name
+ITG25,Sassari,ITA:Sassari,name
+ITG26,Nuoro,ITA:Nuoro,name
+ITG27,Cagliari,ITA:Cagliari,name
+ITG28,Oristano,ITA:Oristrano,by hand
+ITG29,Olbia-Tempio,ITA:Olbia-Tempio,name
+ITG2A,Ogliastra,ITA:Ogliastra,name
+ITG2B,Medio Campidano,ITA:Medio Campidano,name
+ITG2C,Carbonia-Iglesias,ITA:Carbonia-Iglesias,name
+ITH10,Bolzano-Bozen,ITA:Bolzano,by hand
+ITH20,Trento,ITA:Trento,name
+ITH31,Verona,ITA:Verona,name
+ITH32,Vicenza,ITA:Vicenza,name
+ITH33,Belluno,ITA:Belluno,name
+ITH34,Treviso,ITA:Treviso,name
+ITH35,Venezia,ITA:Venezia,name
+ITH36,Padova,ITA:Padova,name
+ITH37,Rovigo,ITA:Rovigo,name
+ITH41,Pordenone,ITA:Pordenone,name
+ITH42,Udine,ITA:Udine,name
+ITH43,Gorizia,ITA:Gorizia,name
+ITH44,Trieste,ITA:Trieste,name
+ITH51,Piacenza,ITA:Piacenza,name
+ITH52,Parma,ITA:Parma,name
+ITH53,Reggio nell'Emilia,ITA:Reggio Emilia,by hand
+ITH54,Modena,ITA:Modena,name
+ITH55,Bologna,ITA:Bologna,name
+ITH56,Ferrara,ITA:Ferrara,name
+ITH57,Ravenna,ITA:Ravenna,name
+ITH58,Forlì-Cesena,ITA:Forlì-Cesena,name
+ITH59,Rimini,ITA:Rimini,name
+ITI11,Massa-Carrara,ITA:Massa-Carrara,name
+ITI12,Lucca,ITA:Lucca,name
+ITI13,Pistoia,ITA:Pistoia,name
+ITI14,Firenze,ITA:Firenze,name
+ITI15,Prato,ITA:Prato,name
+ITI16,Livorno,ITA:Livorno,name
+ITI17,Pisa,ITA:Pisa,name
+ITI18,Arezzo,ITA:Arezzo,name
+ITI19,Siena,ITA:Siena,name
+ITI1A,Grosseto,ITA:Grosseto,name
+ITI21,Perugia,ITA:Perugia,name
+ITI22,Terni,ITA:Terni,name
+ITI31,Pesaro e Urbino,ITA:Pesaro e Urbino,name
+ITI32,Ancona,ITA:Ancona,name
+ITI33,Macerata,ITA:Macerata,name
+ITI34,Ascoli Piceno,ITA:Ascoli Piceno,name
+ITI35,Fermo,ITA:Fermo,name
+ITI41,Viterbo,ITA:Viterbo,name
+ITI42,Rieti,ITA:Rieti,name
+ITI43,Roma,ITA:Roma,name
+ITI44,Latina,ITA:Latina,name
+ITI45,Frosinone,ITA:Frosinone,name
+XK001,Ferizaji,KOS:Uroševac; KOS:Kačanik; KOS:Štimlje; KOS:Štrpce,by hand
+XK002,Gjakova,KOS:Đakovica; KOS:Orahovac; KOS:Dečani,by hand
+XK003,Gjilani,KOS:Gnjilane; KOS:Kosovska Kamenica; KOS:Vitina,by hand
+XK004,Mitrovica,KOS:Kosovska Mitrovica; KOS:Leposavić; KOS:Srbica; KOS:Vučitrn; KOS:Zubin Potok; KOS:Zvečan,by hand
+XK005,Peja,KOS:Peć; KOS:Istok; KOS:Klina,by hand
+XK006,Prishtina,KOS:Priština; KOS:Glogovac; KOS:Kosovo Polje; KOS:Lipljan; KOS:Novo Brdo; KOS:Obilić; KOS:Podujevo,by hand
+XK007,Prizreni,KOS:Prizren; KOS:Dragaš; KOS:Mališevo; KOS:Suva Reka,by hand
+LV003,Kurzeme,LVA:all,the whole country
+LV005,Latgale,LVA:all,the whole country
+LV006,Rīga,LVA:all,the whole country
+LV007,Pierīga,LVA:all,the whole country
+LV008,Vidzeme,LVA:all,the whole country
+LV009,Zemgale,LVA:all,the whole country
+LI000,Liechtenstein,LIE:Eschen; LIE:Triesenberg,by hand
+LT001,Alytaus apskritis,LTU:Alytaus,name
+LT002,Kauno apskritis,LTU:Kauno,name
+LT003,Klaipėdos apskritis,LTU:Klaipedos,name
+LT004,Marijampolės apskritis,LTU:Marijampoles,name
+LT005,Panevėžio apskritis,LTU:Panevezio,name
+LT006,Šiaulių apskritis,LTU:Šiauliai,by hand
+LT007,Tauragės apskritis,LTU:Taurages,name
+LT008,Telšių apskritis,LTU:Telšiai,by hand
+LT009,Utenos apskritis,LTU:Utenos,name
+LT00A,Vilniaus apskritis,LTU:Vilniaus,name
+LU000,Luxembourg,LUX:Diekirch; LUX:Grevenmacher; LUX:Luxembourg,by hand
+MT001,Malta,MLT:all,the whole country
+MT002,Gozo and Comino / Għawdex u Kemmuna,MLT:all,the whole country
+ME000,Crna Gora,MNE:Cetinje; MNE:Kolašin; MNE:Nikšic; MNE:Pljevlja; MNE:Plužine; MNE:Podgorica,by hand
+NL111,Oost-Groningen,NLD:Groningen,code
+NL112,Delfzijl en omgeving,NLD:Groningen,code
+NL113,Overig Groningen,NLD:Groningen,code
+NL121,Noord-Friesland,NLD:Friesland,code
+NL122,Zuidwest-Friesland,NLD:Friesland,code
+NL123,Zuidoost-Friesland,NLD:Friesland,code
+NL131,Noord-Drenthe,NLD:Drenthe,code
+NL132,Zuidoost-Drenthe,NLD:Drenthe,code
+NL133,Zuidwest-Drenthe,NLD:Drenthe,code
+NL211,Noord-Overijssel,NLD:Overijssel,code
+NL212,Zuidwest-Overijssel,NLD:Overijssel,code
+NL213,Twente,NLD:Overijssel,code
+NL221,Veluwe,NLD:Gelderland,code
+NL224,Zuidwest-Gelderland,NLD:Gelderland,code
+NL225,Achterhoek,NLD:Gelderland,code
+NL226,Arnhem/Nijmegen,NLD:Gelderland,code
+NL230,Flevoland,NLD:Flevoland,code
+NL310,Utrecht,NLD:Utrecht,code
+NL321,Kop van Noord-Holland,NLD:Noord-Holland,code
+NL322,Alkmaar en omgeving,NLD:Noord-Holland,code
+NL323,IJmond,NLD:Noord-Holland,code
+NL324,Agglomeratie Haarlem,NLD:Noord-Holland,code
+NL325,Zaanstreek,NLD:Noord-Holland,code
+NL326,Groot-Amsterdam,NLD:Noord-Holland,code
+NL327,Het Gooi en Vechtstreek,NLD:Noord-Holland,code
+NL332,Agglomeratie 's-Gravenhage,NLD:Zuid-Holland,code
+NL333,Delft en Westland,NLD:Zuid-Holland,code
+NL337,Agglomeratie Leiden en Bollenstreek,NLD:Zuid-Holland,code
+NL338,Oost-Zuid-Holland,NLD:Zuid-Holland,code
+NL339,Groot-Rijnmond,NLD:Zuid-Holland,code
+NL33A,Zuidoost-Zuid-Holland,NLD:Zuid-Holland,code
+NL341,Zeeuwsch-Vlaanderen,NLD:Zeeland,code
+NL342,Overig Zeeland,NLD:Zeeland,code
+NL411,West-Noord-Brabant,NLD:Noord-Brabant,code
+NL412,Midden-Noord-Brabant,NLD:Noord-Brabant,code
+NL413,Noordoost-Noord-Brabant,NLD:Noord-Brabant,code
+NL414,Zuidoost-Noord-Brabant,NLD:Noord-Brabant,code
+NL421,Noord-Limburg,NLD:Limburg,code
+NL422,Midden-Limburg,NLD:Limburg,code
+NL423,Zuid-Limburg,NLD:Limburg,code
+MK001,Vardarski,MKD:all,the whole country
+MK002,Istocen,MKD:all,the whole country
+MK003,Jugozapaden,MKD:all,the whole country
+MK004,Jugoistocen,MKD:all,the whole country
+MK005,Pelagoniski,MKD:all,the whole country
+MK006,Poloski,MKD:all,the whole country
+MK007,Severoistocen,MKD:all,the whole country
+MK008,Skopski,MKD:all,the whole country
+NO011,Oslo,NOR:Akershus,by hand
+NO012,Akershus,NOR:Akershus,name
+NO021,Hedmark,NOR:Hedmark,name
+NO022,Oppland,NOR:Oppland,name
+NO031,Østfold,NOR:Østfold,name
+NO032,Buskerud,NOR:Buskerud,name
+NO033,Vestfold,NOR:Vestfold,name
+NO034,Telemark,NOR:Telemark,name
+NO041,Aust-Agder,NOR:Aust-Agder,name
+NO042,Vest-Agder,NOR:Vest-Agder,name
+NO043,Rogaland,NOR:Rogaland,name
+NO051,Hordaland,NOR:Hordaland,name
+NO052,Sogn og Fjordane,NOR:Sogn og Fjordane,name
+NO053,Møre og Romsdal,NOR:Møre og Romsdal,name
+NO061,Sør-Trøndelag,NOR:Sør-Trøndelag,name
+NO062,Nord-Trøndelag,NOR:Nord-Trøndelag,name
+NO071,Nordland,NOR:Nordland,name
+NO072,Troms,NOR:Troms,name
+NO073,Finnmark,NOR:Finnmark,name
+PL113,Miasto Łódź,POL:Łódź,code
+PL114,Łódzki,POL:Łódź,code
+PL115,Piotrkowski,POL:Łódź,code
+PL116,Sieradzki,POL:Łódź,code
+PL117,Skierniewicki,POL:Łódź,code
+PL121,Ciechanowsko-płocki,POL:Masovian,code
+PL122,Ostrołęcko-siedlecki,POL:Masovian,code
+PL127,Miasto Warszawa,POL:Masovian,code
+PL128,Radomski,POL:Masovian,code
+PL129,Warszawski-wschodni,POL:Masovian,code
+PL12A,Warszawski-zachodni,POL:Masovian,code
+PL213,Miasto Kraków,POL:Lesser Poland,code
+PL214,Krakowski,POL:Lesser Poland,code
+PL215,Nowosądecki,POL:Lesser Poland,code
+PL216,Oświęcimski,POL:Lesser Poland,code
+PL217,Tarnowski,POL:Lesser Poland,code
+PL224,Częstochowski,POL:Silesian,code
+PL225,Bielski,POL:Silesian,code
+PL227,Rybnicki,POL:Silesian,code
+PL228,Bytomski,POL:Silesian,code
+PL229,Gliwicki,POL:Silesian,code
+PL22A,Katowicki,POL:Silesian,code
+PL22B,Sosnowiecki,POL:Silesian,code
+PL22C,Tyski,POL:Silesian,code
+PL311,Bialski,POL:Lublin,code
+PL312,Chełmsko-zamojski,POL:Lublin,code
+PL314,Lubelski,POL:Lublin,code
+PL315,Puławski,POL:Lublin,code
+PL323,Krośnieński,POL:Subcarpathian,code
+PL324,Przemyski,POL:Subcarpathian,code
+PL325,Rzeszowski,POL:Subcarpathian,code
+PL326,Tarnobrzeski,POL:Subcarpathian,code
+PL331,Kielecki,POL:Świętokrzyskie,code
+PL332,Sandomiersko-jędrzejowski,POL:Świętokrzyskie,code
+PL343,Białostocki,POL:Podlachian,code
+PL344,Łomżyński,POL:Podlachian,code
+PL345,Suwalski,POL:Podlachian,code
+PL411,Pilski,POL:Greater Poland,code
+PL414,Koniński,POL:Greater Poland,code
+PL415,Miasto Poznań,POL:Greater Poland,code
+PL416,Kaliski,POL:Greater Poland,code
+PL417,Leszczyński,POL:Greater Poland,code
+PL418,Poznański,POL:Greater Poland,code
+PL422,Koszaliński,POL:West Pomeranian,code
+PL423,Stargardzki,POL:West Pomeranian,code
+PL424,Miasto Szczecin,POL:West Pomeranian,code
+PL425,Szczeciński,POL:West Pomeranian,code
+PL431,Gorzowski,POL:Lubusz,code
+PL432,Zielonogórski,POL:Lubusz,code
+PL514,Miasto Wrocław,POL:Lower Silesian,code
+PL515,Jeleniogórski,POL:Lower Silesian,code
+PL516,Legnicko-Głogowski,POL:Lower Silesian,code
+PL517,Wałbrzyski,POL:Lower Silesian,code
+PL518,Wrocławski,POL:Lower Silesian,code
+PL521,Nyski,POL:Opole,code
+PL522,Opolski,POL:Opole,code
+PL613,Bydgosko-Toruński,POL:Kuyavian-Pomeranian,code
+PL614,Grudziądzki,POL:Kuyavian-Pomeranian,code
+PL615,Włocławski,POL:Kuyavian-Pomeranian,code
+PL621,Elbląski,POL:Warmian-Masurian,code
+PL622,Olsztyński,POL:Warmian-Masurian,code
+PL623,Ełcki,POL:Warmian-Masurian,code
+PL631,Słupski,POL:Pomeranian,code
+PL633,Trójmiejski,POL:Pomeranian,code
+PL634,Gdański,POL:Pomeranian,code
+PL635,Starogardzki,POL:Pomeranian,code
+RO111,Bihor,ROU:Bihor,name
+RO112,Bistriţa-Năsăud,ROU:Bistrita-Nasaud,name
+RO113,Cluj,ROU:Cluj,name
+RO114,Maramureş,ROU:Maramures,name
+RO115,Satu Mare,ROU:Satu Mare,name
+RO116,Sălaj,ROU:Salaj,name
+RO121,Alba,ROU:Alba,name
+RO122,Braşov,ROU:Brasov,name
+RO123,Covasna,ROU:Covasna,name
+RO124,Harghita,ROU:Harghita,name
+RO125,Mureş,ROU:Mures,name
+RO126,Sibiu,ROU:Sibiu,name
+RO211,Bacău,ROU:Bacau,name
+RO212,Botoşani,ROU:Botosani,name
+RO213,Iaşi,ROU:Iasi,name
+RO214,Neamţ,ROU:Neamt,name
+RO215,Suceava,ROU:Suceava,name
+RO216,Vaslui,ROU:Vaslui,name
+RO221,Brăila,ROU:Braila,name
+RO222,Buzău,ROU:Buzau,name
+RO223,Constanţa,ROU:Constanta,name
+RO224,Galaţi,ROU:Galati,name
+RO225,Tulcea,ROU:Tulcea,name
+RO226,Vrancea,ROU:Vrancea,name
+RO311,Argeş,ROU:Arges,name
+RO312,Călăraşi,ROU:Calarasi,name
+RO313,Dâmboviţa,ROU:Dâmbovita,name
+RO314,Giurgiu,ROU:Giurgiu,name
+RO315,Ialomiţa,ROU:Ialomita,name
+RO316,Prahova,ROU:Prahova,name
+RO317,Teleorman,ROU:Teleorman,name
+RO321,Bucureşti,ROU:Ilfov,by hand
+RO322,Ilfov,ROU:Ilfov,name
+RO411,Dolj,ROU:Dolj,name
+RO412,Gorj,ROU:Gorj,name
+RO413,Mehedinţi,ROU:Mehedinti,name
+RO414,Olt,ROU:Olt,name
+RO415,Vâlcea,ROU:Vâlcea,name
+RO421,Arad,ROU:Arad,name
+RO422,Caraş-Severin,ROU:Caras-Severin,name
+RO423,Hunedoara,ROU:Hunedoara,name
+RO424,Timiş,ROU:Timis,name
+SM000,San Marino,SMR:Domagnano,by hand
+RS110,Beogradska oblast,SRB:Grad Beograd,by hand
+RS121,Zapadnobačka oblast,SRB:Zapadno-Bački,name
+RS122,Južnobanatska oblast,SRB:Južno-Banatski,name
+RS123,Južnobačka oblast,SRB:Južno-Bački,name
+RS124,Severnobanatska oblast,SRB:Severno-Banatski,name
+RS125,Severnobačka oblast,SRB:Severno-Bački,name
+RS126,Srednjobanatska oblast,SRB:Srednje-Banatski,by hand
+RS127,Sremska oblast,SRB:Sremski,name
+RS211,Zlatiborska oblast,SRB:Zlatiborski,name
+RS212,Kolubarska oblast,SRB:Kolubarski,name
+RS213,Mačvanska oblast,SRB:Macvanski,name
+RS214,Moravička oblast,SRB:Moravicki,name
+RS215,Pomoravska oblast,SRB:Pomoravski,name
+RS216,Rasinska oblast,SRB:Pomoravski,by hand
+RS217,Raška oblast,SRB:Raški,name
+RS218,Šumadijska oblast,SRB:Šumadijski,name
+RS221,Borska oblast,SRB:Borski,name
+RS222,Braničevska oblast,SRB:Branicevski,name
+RS223,Zaječarska oblast,SRB:Zajecarski,name
+RS224,Jablanička oblast,SRB:Jablanicki,name
+RS225,Nišavska oblast,SRB:Nišavski,name
+RS226,Pirotska oblast,SRB:Pirotski,name
+RS227,Podunavska oblast,SRB:Podunavski,name
+RS228,Pčinjska oblast,SRB:Pcinjski,name
+RS229,Toplička oblast,SRB:Toplicki,name
+SK010,Bratislavský kraj,SVK:Bratislavský,name
+SK021,Trnavský kraj,SVK:Trnavský,name
+SK022,Trenčiansky kraj,SVK:Trenciansky,name
+SK023,Nitriansky kraj,SVK:Nitriansky,name
+SK031,Žilinský kraj,SVK:Žilinský,name
+SK032,Banskobystrický kraj,SVK:Banskobystrický,name
+SK041,Prešovský kraj,SVK:Prešov,by hand
+SK042,Košický kraj,SVK:Košický,name
+SI011,Pomurska,SVN:all,the whole country
+SI012,Podravska,SVN:all,the whole country
+SI013,Koroška,SVN:all,the whole country
+SI014,Savinjska,SVN:all,the whole country
+SI015,Zasavska,SVN:all,the whole country
+SI016,Spodnjeposavska,SVN:all,the whole country
+SI017,Jugovzhodna Slovenija,SVN:all,the whole country
+SI018,Notranjsko-kraška,SVN:all,the whole country
+SI021,Osrednjeslovenska,SVN:all,the whole country
+SI022,Gorenjska,SVN:all,the whole country
+SI023,Goriška,SVN:all,the whole country
+SI024,Obalno-kraška,SVN:all,the whole country
+ES111,A Coruña,ESP:La Coruña,by hand
+ES112,Lugo,ESP:Lugo,name
+ES113,Ourense,ESP:Orense,by hand
+ES114,Pontevedra,ESP:Pontevedra,name
+ES120,Asturias,ESP:Asturias,name
+ES130,Cantabria,ESP:Cantabria,name
+ES211,Álava,ESP:Álava,name
+ES212,Guipúzcoa,ESP:Gipuzkoa,by hand
+ES213,Vizcaya,ESP:Bizkaia,by hand
+ES220,Navarra,ESP:Navarra,name
+ES230,La Rioja,ESP:La Rioja,name
+ES241,Huesca,ESP:Huesca,name
+ES242,Teruel,ESP:Teruel,name
+ES243,Zaragoza,ESP:Zaragoza,name
+ES300,Madrid,ESP:Madrid,name
+ES411,Ávila,ESP:Ávila,name
+ES412,Burgos,ESP:Burgos,name
+ES413,León,ESP:León,name
+ES414,Palencia,ESP:Palencia,name
+ES415,Salamanca,ESP:Salamanca,name
+ES416,Segovia,ESP:Segovia,name
+ES417,Soria,ESP:Soria,name
+ES418,Valladolid,ESP:Valladolid,name
+ES419,Zamora,ESP:Zamora,name
+ES421,Albacete,ESP:Albacete,name
+ES422,Ciudad Real,ESP:Ciudad Real,name
+ES423,Cuenca,ESP:Cuenca,name
+ES424,Guadalajara,ESP:Guadalajara,name
+ES425,Toledo,ESP:Toledo,name
+ES431,Badajoz,ESP:Badajoz,name
+ES432,Cáceres,ESP:Cáceres,name
+ES511,Barcelona,ESP:Barcelona,name
+ES512,Girona,ESP:Gerona,by hand
+ES513,Lleida,ESP:Lérida,by hand
+ES514,Tarragona,ESP:Tarragona,name
+ES521,Alicante / Alacant,ESP:Alicante,by hand
+ES522,Castellón / Castelló,ESP:Castellón,by hand
+ES523,Valencia / València,ESP:Valencia,by hand
+ES531,Eivissa y Formentera,ESP:Baleares,code
+ES532,Mallorca,ESP:Baleares,code
+ES533,Menorca,ESP:Baleares,code
+ES611,Almería,ESP:Almería,name
+ES612,Cádiz,ESP:Cádiz,name
+ES613,Córdoba,ESP:Córdoba,name
+ES614,Granada,ESP:Granada,name
+ES615,Huelva,ESP:Huelva,name
+ES616,Jaén,ESP:Jaén,name
+ES617,Málaga,ESP:Málaga,name
+ES618,Sevilla,ESP:Sevilla,name
+ES620,Murcia,ESP:Murcia,name
+SE110,Stockholms län,SWE:Stockholm,name
+SE121,Uppsala län,SWE:Uppsala,name
+SE122,Södermanlands län,SWE:Södermanland,name
+SE123,Östergötlands län,SWE:Östergötland,name
+SE124,Örebro län,SWE:Örebro,name
+SE125,Västmanlands län,SWE:Västmanland,name
+SE211,Jönköpings län,SWE:Jönköping,name
+SE212,Kronobergs län,SWE:Kronoberg,name
+SE213,Kalmar län,SWE:Kalmar,name
+SE214,Gotlands län,SWE:Gotland,name
+SE221,Blekinge län,SWE:Blekinge,name
+SE224,Skåne län,SWE:Skåne,name
+SE231,Hallands län,SWE:Halland,name
+SE232,Västra Götalands län,SWE:Västra Götaland,name
+SE311,Värmlands län,SWE:Värmland,name
+SE312,Dalarnas län,SWE:Dalarna,by hand
+SE313,Gävleborgs län,SWE:Gävleborg,name
+SE321,Västernorrlands län,SWE:Västernorrland,name
+SE322,Jämtlands län,SWE:Jämtland,name
+SE331,Västerbottens län,SWE:Västerbotten,name
+SE332,Norrbottens län,SWE:Norrbotten,name
+CH011,Vaud,CHE:Vaud,name
+CH012,Valais,CHE:Valais,name
+CH013,Genève,CHE:Genève,name
+CH021,Bern,CHE:Bern,name
+CH022,Freiburg,CHE:Fribourg,by hand
+CH023,Solothurn,CHE:Solothurn,name
+CH024,Neuchâtel,CHE:Neuchâtel,name
+CH025,Jura,CHE:Jura,name
+CH031,Basel-Stadt,CHE:Basel-Stadt,name
+CH032,Basel-Landschaft,CHE:Basel-Landschaft,name
+CH033,Aargau,CHE:Aargau,name
+CH040,Zürich,CHE:Zürich,name
+CH051,Glarus,CHE:Glarus,name
+CH052,Schaffhausen,CHE:Schaffhausen,name
+CH053,Appenzell Ausserrhoden,CHE:Appenzell Ausserrhoden,name
+CH054,Appenzell Innerrhoden,CHE:Appenzell Innerrhoden,name
+CH055,St. Gallen,CHE:St. Gallen,name
+CH056,Graubünden,CHE:Graubünden,name
+CH057,Thurgau,CHE:Thurgau,name
+CH061,Luzern,CHE:Luzern,name
+CH062,Uri,CHE:Uri,name
+CH063,Schwyz,CHE:Schwyz,name
+CH064,Obwalden,CHE:Obwalden,name
+CH065,Nidwalden,CHE:Nidwalden,name
+CH066,Zug,CHE:Zug,name
+CH070,Ticino,CHE:Ticino,name
+UKL11,Isle of Anglesey,WAL:Anglesey,by hand
+UKL12,Gwynedd,WAL:Gwynedd,by hand
+UKL13,Conwy and Denbighshire,WAL:Conwy; WAL:Denbighshire,by hand
+UKL14,South West Wales,WAL:Carmarthenshire; WAL:Ceredigion; WAL:Pembrokeshire,by hand
+UKL15,Central Valleys,"WAL:Merthyr Tydfil; WAL:Rhondda, Cynon, Taff",by hand
+UKL16,Gwent Valleys,WAL:Blaenau Gwent; WAL:Caerphilly; WAL:Torfaen,by hand
+UKL17,Bridgend and Neath Port Talbot,WAL:Bridgend; WAL:Neath Port Talbot,by hand
+UKL18,Swansea,WAL:Swansea,by hand
+UKL21,Monmouthshire and Newport,WAL:Monmouthshire; WAL:Newport,by hand
+UKL22,Cardiff and Vale of Glamorgan,WAL:Cardiff; WAL:Vale of Glamorgan,by hand
+UKL23,Flintshire and Wrexham,WAL:Flintshire; WAL:Wrexham,by hand
+UKL24,Powys,WAL:Powys,by hand
+UKM21,Angus and Dundee City,SCO:Angus; SCO:Dundee,by hand
+UKM22,Clackmannanshire and Fife,SCO:Clackmannanshire; SCO:Fife,by hand
+UKM23,East Lothian and Midlothian,SCO:East Lothian; SCO:Midlothian,by hand
+UKM24,Scottish Borders,SCO:Scottish Borders,by hand
+UKM25,"Edinburgh, City of",SCO:Edinburgh,by hand
+UKM26,Falkirk,SCO:Falkirk,by hand
+UKM27,Perth & Kinross and Stirling,SCO:Perthshire and Kinross; SCO:Stirling,by hand
+UKM28,West Lothian,SCO:West Lothian,by hand
+UKM31,"East Dunbartonshire, West Dunbartonshire and Helensburgh & Lomond",SCO:Argyll and Bute; SCO:East Ayrshire; SCO:East Dunbartonshire; SCO:Highland; SCO:Moray; SCO:North Ayshire; SCO:West Dunbartonshire,by hand
+UKM32,Dumfries & Galloway,SCO:Dumfries and Galloway,by hand
+UKM33,East Ayrshire and North Ayrshire mainland,SCO:Argyll and Bute; SCO:East Ayrshire; SCO:East Dunbartonshire; SCO:Highland; SCO:Moray; SCO:North Ayshire; SCO:West Dunbartonshire,by hand
+UKM34,Glasgow City,SCO:Glasgow,by hand
+UKM35,"Inverclyde, East Renfrewshire and Renfrewshire",SCO:East Renfrewshire; SCO:Inverclyde; SCO:Renfrewshire,by hand
+UKM36,North Lanarkshire,SCO:North Lanarkshire,by hand
+UKM37,South Ayrshire,SCO:South Ayrshire,by hand
+UKM38,South Lanarkshire,SCO:South Lanarkshire,by hand
+UKM50,Aberdeen City and Aberdeenshire,SCO:Aberdeen; SCO:Aberdeenshire,by hand
+UKM61,Caithness & Sutherland and Ross & Cromarty,SCO:Argyll and Bute; SCO:East Ayrshire; SCO:East Dunbartonshire; SCO:Highland; SCO:Moray; SCO:North Ayshire; SCO:West Dunbartonshire,by hand
+UKM62,"Inverness & Nairn and Moray, Badenoch & Strathspey",SCO:Argyll and Bute; SCO:East Ayrshire; SCO:East Dunbartonshire; SCO:Highland; SCO:Moray; SCO:North Ayshire; SCO:West Dunbartonshire,by hand
+UKM63,"Lochaber, Skye & Lochalsh, Arran & Cumbrae and Argyll & Bute",SCO:Argyll and Bute; SCO:East Ayrshire; SCO:East Dunbartonshire; SCO:Highland; SCO:Moray; SCO:North Ayshire; SCO:West Dunbartonshire,by hand
+UKM64,Eilean Siar (Western Isles),SCO:Eilean Siar,by hand
+UKM65,Orkney Islands,SCO:Orkney,by hand
+UKM66,Shetland Islands,SCO:Shetland Islands,by hand
+UKN01,Belfast,"IRL:Ulster, north-east",by hand
+UKN02,Outer Belfast,"IRL:Ulster, north-east",by hand
+UKN03,East of Northern Ireland,"IRL:Ulster, north-east",by hand
+UKN04,North of Northern Ireland,"IRL:Ulster, north-east",by hand
+UKN05,West and South of Northern Ireland,"IRL:Ulster, north-east",by hand
