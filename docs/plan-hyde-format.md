@@ -10,7 +10,7 @@ Plan of 29 December 2026 for task 3 of the [roadmap](../ROADMAP.md), written aft
 
 **What we make**
 - `popc` (people per cell) and `popd` (people per km²) for 1000, 1100 ... 1800, in three folders `baseline`, `lower` and `upper`, with the file names of HYDE: `popc_1600AD.asc` in `1600AD_pop.zip`.
-- **Europe is ours,** built from the open map, not from the full map. **Everything else is HYDE 3.5 unchanged,** as jaksy9 decided on 29 December 2026, also Japan, Korea and China. HYDE's numbers stand there in all three folders: they are no range.
+- **Europe is ours,** built from the open map, not from the full map. **Everything else is HYDE 3.5 unchanged,** as jaksy9 decided on 29 December 2026, also Japan, Korea and China. HYDE's numbers stand there in all three folders: they are no range. **Changed by jaksy9 on 30 December 2026:** Japan, Korea and Mongolia are ours too, China stays HYDE's, and the release waits until the map reaches 2020.
 - One more grid says for every cell whether the number is ours or HYDE's, and one gives our region.
 - **Not in it:** towns (`urbc`, `rurc`, `uopp`), farmland and the years between the centuries. A program that needs these files of HYDE will not find them.
 - **The readme must warn:** nobody may add up the cells of `lower` or `upper` over several regions. For France in 1600 that gives 10.9 to 31.9 million, the right range is 15.7 to 21.8 million (`python -m hidden_census area France 1600`).
