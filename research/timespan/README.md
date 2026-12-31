@@ -73,7 +73,7 @@ A number in brackets says how many regions are covered, if not all. `?` means th
 | Croatia | 18 | 1805 (7) | 1857 to 2001 | HANZE |
 | Czechia | 13 | 1800 | 1857 | HANZE |
 | Denmark | 5 | 1801 | 19th century, 1850 and 1860? | HANZE |
-| England | 39 | 1801 | 1851, 1861 | 1901, 1951, HANZE |
+| England | 39 | 1801 | 1851, 1861 | 1871 to 1901, 1951, HANZE |
 | Estonia | 15 | 1795 | 1851, 1858 | 1897, HANZE |
 | Faroe Islands | 1 | none | 1850 | 1900 to 1980 |
 | Finland | 24 | 1850 | 1860 | HANZE, 1870 to 1971 |
@@ -103,7 +103,7 @@ A number in brackets says how many regions are covered, if not all. `?` means th
 | Romania | 41 | 1844 (23) | about 1854 (22), 1857 (17), 1865? (1, men only) | HANZE from 1930 |
 | Russia | 51 | 1795 (49) | 1846 to 1861 (1), 1851 (50), 1858 (50) | 1897 (50), 1925 and 1933 (1), 1926 (50), 1939 (50), 1959 to 1974 |
 | San Marino | 1 | none | 1854 | HANZE |
-| Scotland | 32 | 1801 | 1851, 1861 | 1901, 1951, HANZE |
+| Scotland | 32 | 1801 | 1851, 1861 | 1871 to 1901, 1951, HANZE |
 | Serbia | 24 | 1805 (7) | 1857 (7), 1861 (12), total only, 1866? (1, men only) | HANZE from 1948, 1948 to 1971? |
 | Slovakia | 8 | 1800 | 1857 | HANZE from 1960 |
 | Slovenia | 1 | none | 1857 | HANZE |
@@ -112,7 +112,7 @@ A number in brackets says how many regions are covered, if not all. `?` means th
 | Switzerland | 26 | 1822 | about 1854 | HANZE |
 | Turkey | 8 | 1525 (4) |  | 1872?, 2 provinces, 1881 to 1893?, 1914?, 1927, 1950 |
 | Ukraine | 24 | 1805 (1) | 1851 (19), 1857 (5), 1858 (19) | 1897 (19), 1926 (17), 1939 (23), 1959 to 1974 |
-| Wales | 22 | 1801 | 1851, 1861 | 1901, 1951, HANZE |
+| Wales | 22 | 1801 | 1851, 1861 | 1871 to 1901, 1951, HANZE |
 
 ## For jaksy9: one list
 

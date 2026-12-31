@@ -124,8 +124,11 @@ def test_as_many_people_come_out_as_go_in():
 
 
 # part 2: HANZE 2 and single censuses. compared.csv and printed_1900.csv as they were when they had been checked
-CHECKED_2 = {"hanze/printed_1900.csv": "d733ba589e18f6ea", "hanze/units.csv": "7deb5071c6a19425", "hanze/counts.csv": "6fe5dbdff6d194c3", "hanze/places.csv": "c665523c4bc0efe4",
-             "censuses/printed/ireland.csv": "254cb90d42e5e5e8", "hanze/cuts.csv": "6bc6b405f7debd42", "censuses/printed/sweden.csv": "74398caf48c66446", "censuses/printed/greece_1907.csv": "1475c194cae5c506"}
+CHECKED_2 = {"hanze/printed_1900.csv": "d733ba589e18f6ea", "hanze/units.csv": "7deb5071c6a19425", "hanze/counts.csv": "c5f3b76bc98ee218",
+             "hanze/places.csv": "1c14c81b1b04d9f1", "censuses/printed/ireland.csv": "254cb90d42e5e5e8", "hanze/cuts.csv": "6bc6b405f7debd42",
+             "censuses/printed/sweden.csv": "74398caf48c66446", "censuses/printed/greece_1907.csv": "1475c194cae5c506", "censuses/printed/england_wales_1901.csv": "a2f8255d0f56eeb1",
+             "censuses/printed/scotland_1901.csv": "64a66c08d137e244", "censuses/printed/scotland_1951.csv": "a56feed06fbaaf7c", "censuses/printed/portugal_1911.csv": "938fc61d60241300",
+             "censuses/districts_1951.csv": "11bdc8cf78c32f91", "censuses/councils.csv": "76aa7ffa7b105fc2", "hanze/portugal.csv": "0d24fe0ae6ad862b"}
 
 
 def table(path):
@@ -133,7 +136,7 @@ def table(path):
         return list(csv.DictReader(f))
 
 
-def test_part_2_is_the_checked_one():
+def test_parts_2_and_3_are_the_checked_ones():
     now = {n: hashlib.sha256((HERE / n).read_bytes()).hexdigest()[:16] for n in CHECKED_2}
     assert now == CHECKED_2
 

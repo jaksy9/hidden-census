@@ -61,7 +61,7 @@ BY_HAND = {
     ("Deptford", "Hatcham"): "Surrey",                      # the old manor of Hatcham, today New Cross
     ("Deptford", "St. Catherine's"): "Surrey",              # the church of St Catherine stands in Hatcham
     ("Hungerford", "Hungerford"): "Berkshire",              # the IPN has only two cut-off pieces in Wiltshire, but not the town
-    ("Warrington", "Howley"): "Lancashire",                 # north of the Mersey; the point in the IPN lies just across the river
+    ("Warrington", "Howley"): "Lancashire",                 # north of the Mersey; the point in the IPN lies inside its border of Cheshire
     ("Newmarket", "All Saints"): "Cambridgeshire",          # the parish of All Saints; St Mary's is in Suffolk
     ("Todmorden", "Langfield"): "Yorkshire",                # the old township of Langfield
     ("Great Yarmouth", "St. Andrew's"): "Suffolk",          # Gorleston, whose church is St Andrew's
