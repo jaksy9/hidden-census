@@ -203,7 +203,7 @@ def poland():
     adds_up("Galicia 1900", people.values(), total, -450)                             # the book's own mistake
     russian = {r["region_id"]: float(r["part"]) for r in table(HERE.parent / "places.csv") if r["count"] == "districts 1897"}
     inside = {r: 1 - russian[r] if r == "UKR:Ternopil'" else p for r, p in COVERED["Galicia"].items()}
-    by_region("Galicia", people, "Galicia 1900", 1900, "meyers1902", covered=inside)
+    by_region("Galicia", people, "Galicia 1900", 1900, "meyers1904", covered=inside)
     rows = read("poland_1897.csv")
     people = {f"{r['governorate']}: {r['unit']}": int(r["people"]) for r in rows if r["unit"] != "TOTAL"}
     for r in rows:
