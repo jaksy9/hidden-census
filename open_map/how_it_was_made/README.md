@@ -14,6 +14,7 @@ They show how the old books became the tables. They run together with the code i
 | `france_1700.py`, `france_1700.csv`, `france_hearths.csv`, `france_parishes.csv` | France in 1700: the numbers of Vauban beside those of the reports he used, the hearths of 443 tax districts, 20,725 parishes and towns that show where a district lay, and the count that follows from them (without Burgundy, for which no number holds). Runs in the repository, at any time |
 | `hungary_counties.py`, `hungary_counties.csv`, `hungary_parts.csv` | Hungary in 1720 and 1787: the printed table, and how each old county is shared out over the counties of today. Only `place` needs the work folder of the full map |
 | `france_hungary_tests.py`, `france_hungary_tests.csv` | all hidden counts with the map before and after these two |
+| `hyde_rows.py`, `hyde_rows_tests.csv` | takes over what comes from HYDE from such a run into `open_map/`, and nothing else, and all hidden counts with the map before and after HYDE 3.5 came into all years |
 | `china_add.py` | China, only from our own reading of the old books |
 | `china_rows.py` | takes over China from such a run into `open_map/`, and nothing else, and works out its seven hidden counts |
 | `tests.py` | the list of hidden counts |

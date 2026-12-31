@@ -46,7 +46,7 @@ python -m hidden_census rebuild            # works out all 11,538 numbers again 
 python -m hidden_census hide Italy 1595    # takes a count away, works it out from the others, scores it
 ```
 
-We hid 72 counts of 24 countries like this ([tests.csv](tests.csv)). **On average the open map puts 9.1 % of the people into the wrong region, HYDE 14.0 %.** It is closer than HYDE in 65 of 72. HYDE is as good or better for France in 1328 and 1700, Hungary in 1495, the Netherlands in 1795, Korea in 1432, Poland in 1662 and the Venetian lands around 1620. For the Kingdom of Naples in 1669 it is better too, as long as the counts around it are not hidden. Copying the closest other count gives 9.7 %, so most of the gain comes from the counts and not from our rule. The rule was fixed before the old books of this version were read, but it was shaped on similar counts, so this is not a blind test. You can repeat all tests except the seven of China.
+We hid 72 counts of 24 countries like this ([tests.csv](tests.csv)). **On average the open map puts 9.1 % of the people into the wrong region, HYDE 14.1 %.** It is closer than HYDE in 65 of 72. HYDE is as good or better for France in 1328 and 1700, Hungary in 1495, the Netherlands in 1795, Korea in 1432, Poland in 1662 and the Venetian lands around 1620. For the Kingdom of Naples in 1669 it is better too, as long as the counts around it are not hidden. Copying the closest other count gives 9.7 %, so most of the gain comes from the counts and not from our rule. The rule was fixed before the old books of this version were read, but it was shaped on similar counts, so this is not a blind test. You can repeat all tests except the seven of China.
 
 ## Files
 
@@ -246,11 +246,32 @@ The 86 tests of the other countries did not change. 54 of the 255 units of 1393 
 
 Made with the code of commit `337f59bbef6c5a347d41e3de5e947a7c4bea70c9`. Private data set: `c96ac85614ea77914e5aeabc1468c27bd1dac9b4`. The tables in `research/china/` were made with `6d1dd4593ee6fd726b949a3009e4da66ef497e6d` (the maps of 1102 and 1820 there are older and did not change), `counts.csv` and `ming_counties_1461.csv` there with `51c0018e94b784f88f6e9991e99698537be97cd8`. To repeat it: [china_rows.py](how_it_was_made/china_rows.py).
 
+## HYDE 3.5 in all years, since 31 December 2026
+
+Where no old count is near, our rule follows HYDE's pattern, and the totals of a few countries rest on HYDE too. Up to version 2026.12.29.3 `hyde.csv` mixed two versions of HYDE: 3.5 in 1000, 1300, 1400, 1600, 1700 and 1800, and the older 3.2.1 in 1100, 1200, 1500, 1720, 1750 and 1780. They put the people of Russia in different places. So Chelyabinsk and Murmansk had a dip in 1100 and 1200 that came only from the change of version. Now all years are HYDE 3.5, as jaksy9 decided on 30 December 2026.
+
+| People on our map | 1000 | 1100 | 1200 | 1300 | 1400 | 1500 | 1700 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Chelyabinsk, before | 21,600 | 5,650 | 7,100 | 33,000 | 24,000 | 28,300 | 61,500 |
+| Chelyabinsk, now | 21,100 | 29,500 | 39,000 | 33,900 | 27,600 | 27,800 | 55,100 |
+| Murmansk, before | 9,970 | 5,210 | 7,290 | 19,500 | 16,600 | 22,300 | 30,100 |
+| Murmansk, now | 9,790 | 14,500 | 20,700 | 19,900 | 18,500 | 21,900 | 27,600 |
+
+- **These are still rough guesses.** The first count of both regions is from 1678 or later, and the ranges are wide (Chelyabinsk in 1200: 16,000 to 95,300). From 1700 to 1800 Chelyabinsk grows 10.5 times, before it was 9.4 times.
+- **What else moved:** Tatarstan has 8.6 % fewer people in 1300 and 6.7 % fewer in 1100, the other regions of Russia and its neighbours move by at most about 5 %. Their total is 1.8 % lower in 1100, 1200 and 1500, because it rests on HYDE there. Finnmark has up to 2.8 % more people and North Macedonia up to 1.3 % fewer. The rest moves by about 1 % at most, much of it rounding: our rule takes the share of a region in HYDE's people of the whole map, so a change in Russia reaches every country a little.
+- **The hidden counts hardly notice it.** All 72 together: 9.1 % of the people in the wrong region before and now, HYDE 14.0 before and 14.1 % now. We are closer than HYDE in the same 65. A little better: Russia 1678 (1719 hidden too, 14.0 to 13.8 %) and 1795 (14.9 to 14.8 %). A little worse: Korea 1669 (1432, 1678 and 1717 hidden too, 8.4 to 8.5 %) and Italy 1788 (seven others hidden too, 9.0 to 9.1 %). Russia 1719 stays at 9.6 %, but HYDE goes from 22.9 to 26.7 % there ([all tests](how_it_was_made/hyde_rows_tests.csv)).
+- **So this does not show that 3.5 is the better version.** HYDE alone fits the old counts of Russia worse in 3.5 than in 3.2.1. Share of the people in the wrong old unit, 3.2.1 first: 1678 23.2 and 23.3 %, 1719 23.4 and 27.2 %, 1782 16.7 and 20.5 %, 1795 20.7 and 22.2 % (map of the nearest century, code `8ceb906`, private data set `e93c3be`). HYDE 3.5 has 582,000 people in Murmansk in 1800, our map 51,500. The gain is one version in all years, and the one that HYDE gives out today.
+- **The widths of the ranges** (`range.json`) are the same as before.
+
+To repeat it: `bash research/atlas/all.sh open`, then [hyde_rows.py](how_it_was_made/hyde_rows.py), which says the other steps. The first step needs our private data set.
+
+Made with the code of commit `6cd8dd153d9ecdd241d28f155717b6bd3e5fa26e`. Private data set: `a7df91297a65bc918b03930f7be342b26dcc7423` (HYDE's own files, `maps/HYDE 3.5/`).
+
 ## How it differs from the full map
 
 The [full map](../research/atlas/README.md) also uses tables that we may not pass on. In the open map these are replaced by old books: England 1086 and 1377, the Netherlands 1795, Sweden from 1751, Denmark 1801, Ireland 1712 to 1790, Italy from 1505, Austria from 1754, Switzerland from 1678, Hungary 1494 and 1495.
 
-These three numbers are from before the older counts for Italy, Austria, Switzerland, France and Hungary came in and before the repair of China:
+These three numbers are from before the older counts for Italy, Austria, Switzerland, France and Hungary came in, before the repair of China and before HYDE 3.5 in all years:
 
 - The two maps place 1 to 4 % of the people in different regions, depending on the century.
 - 98 % of the open numbers lie inside the range of the full map. The ranges are about as wide.

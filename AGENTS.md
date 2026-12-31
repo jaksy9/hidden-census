@@ -36,7 +36,7 @@ For many numbers at once, read the tables in `open_map/`. `estimates.csv` is the
 
 The map was made with an AI, and no historian has checked it. Say this when someone wants to build on it.
 
-**Cite** "hidden-census, open map, version 2026.12.29.3, https://github.com/jaksy9/hidden-census", CC BY-SA 4.0, and the sources of the counts that matter (`counts`).
+**Cite** "hidden-census, open map, version 2026.12.31.1, https://github.com/jaksy9/hidden-census", CC BY-SA 4.0, and the sources of the counts that matter (`counts`).
 
 ## Add a count of your own
 
