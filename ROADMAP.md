@@ -2,7 +2,7 @@
 
 **Goal.** The best open map of how many people lived where before 1800, with honest ranges, that researchers and their AI use instead of HYDE.
 
-**What we have.** 1,282 regions of Europe and East Asia, 1000 to 1800, every number with a range and its sources. On 70 hidden counts it puts 9.3 % of the people into the wrong region, HYDE 14.2 %.
+**What we have.** 1,282 regions of Europe and East Asia, 1000 to 1800, every number with a range and its sources. On 72 hidden counts it puts 9.1 % of the people into the wrong region, HYDE 14.0 %.
 
 **What we do not build**
 - a game, or a simulation of single people
@@ -17,11 +17,6 @@ Only one task is "now". Order and content are decided by jaksy9.
 A simulation of how states and their people rise, grow and collapse, with rules and without single people. Each theory becomes a set of rules, all start from the same borders and people, and the years after 1400 stay hidden. [Plan of one page](docs/plan-states.md)
 **Starts after** task 3 is done. The [mistakes in the China numbers](open_map/README.md#china-repaired-on-28-december-2026) are repaired.
 **Done when:** one command repeats a table with the miss of every theory and of the simple rule in each hidden century, and one sentence says which theory is closest, or that none beats the simple rule. If the data on old borders turn out too rough for this, a note says so and the task ends.
-
-### 2c. Older counts for Hungary and France
-Printed counts by region from before 1800 that we may pass on. In these two countries the map misses the hidden counts by about as much as HYDE ([tests](open_map/tests.csv)). Before 1800 it has counts of only two years for each: 1495 and 1720 in Hungary (1720 only for three areas), 1328 and 1700 in France.
-**Started** on 29 December 2026.
-**Done when:** every new table adds up to its printed total, the checker has compared the numbers, and the hidden counts are shown before and after for all countries, misses too. If there is nothing we can use, a note says so.
 
 ### 8. A simple viewer for the map
 One file that opens in a browser, without a server and without an app. A slider from 1000 to 1800, the regions coloured by people per km², and a switch between our map, HYDE and the difference.
@@ -45,6 +40,9 @@ Not decided. Add one line each.
 - Hearths of the Kingdom of Naples town by town, 1532 to 1669, and people around 1800: Giustiniani, Dizionario geografico-ragionato, 1797 to 1805 (free of rights). Much finer than the twelve provinces, and it would give every year its own parts instead of those of 1561.
 - The Papal States by diocese from 1656: Corridore 1906. First find out when the author died, and so whether the book is free of rights.
 - The Val Camonica belonged to the province of Bergamo in 1817 (Hassel), but the map puts the whole count into today's borders of Bergamo and Brescia. This was so before task 2b.
+- Slovakia, the Romanian Banat and Transylvania, western Ukraine and Burgenland in 1720 and 1787: the same table of Thirring 1938 has their old counties ([hungary_counties.csv](open_map/how_it_was_made/hungary_counties.csv)). For Slovakia also 1553 and 1598 (Acsády 1889 and 1906), because the Turks never held most of it.
+- The full map (`research/atlas`) still has the old numbers of Hungary in 1720 and France in 1700, and its README says that the table of 1720 by county is not openly online. Thirring 1938 prints it.
+- France by tax district around 1700: the reports of 1696 to 1699 also differ from Vauban in Provence, Poitiers and the Three Bishoprics ([france_1700.csv](open_map/how_it_was_made/france_1700.csv)). Boulainvilliers 1752 (8 volumes, free of rights) prints long extracts of them, often with people by district or town. With it Flanders could be counted inside the borders of today, Soissons by its seven districts, and Burgundy perhaps too.
 - A script for the list of map cells with their regions of today, and for the pictures of the full map. We have only the results.
 - Three names of Chinese regions are misspelt in `research/atlas/atlas_regions_free.csv` (Chengdufu, Lan Zhoufu, Suntian Fu). `open_map/regions.csv` has them right.
 
@@ -62,6 +60,7 @@ Not decided. Add one line each.
   - Made with code `8ceb906` and the private data set `e93c3be`, `maps/HYDE 3.2.1/` and `maps/HYDE 3.5/`.
 
 ## Done
+- 29 December 2026: Hungary with all counties in 1720 and 1787, and France in 1700 in 112 pieces instead of 28, with Soissons and Flanders corrected and Burgundy left out, version 2026.12.29.3. This ends task 2c. [What was read and how it did](open_map/README.md#france-in-1700-and-hungary-in-1720-and-1787)
 - 29 December 2026: the open map in HYDE's own files, Europe ours, HYDE's own numbers everywhere else, as jaksy9 decided (task 3, [plan](docs/plan-hyde-format.md)). [What came out](research/hyde_format/README.md)
 - 29 December 2026: the old provinces of Naples have better borders in both maps, worked out from the towns of 1561, version 2026.12.29.2. [What was wrong and what moved](open_map/README.md#the-old-provinces-of-naples-repaired-on-29-december-2026)
 - 29 December 2026: Swiss counts from before 1800 (around 1678, 1749, 1768 and 1798), version 2026.12.29.1. This ends task 2b. [What was read and how it did](open_map/README.md#swiss-counts-before-1800)
