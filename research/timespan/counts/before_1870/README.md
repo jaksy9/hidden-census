@@ -39,7 +39,7 @@ The sources and their licences stand in [sources.csv](../sources.csv).
 
 ## How the old districts were divided
 
-Nobody has drawn the Austrian districts of 1857 as a free map. We know the town of each district, and tried two ways:
+We found no map of the Austrian districts of 1857 that we may use. The [HistoGIS](https://arche.acdh.oeaw.ac.at/browser/metadata/105578) of the Austrian Academy of Sciences has the counties of 1850 and the districts of 1868, but rests partly on borders that only research without profit may use, so we have not used it. We know the town of each district, and tried two ways:
 
 - **By town:** the whole district goes to the region where its town lies today.
 - **By cells:** every cell of our map goes to the nearest of these towns, and the people of the district are spread like those of HYDE 3.5 in 1800.
@@ -82,7 +82,7 @@ Only by town: Lombardy, Venetia, Tyrol, Carniola and the coast around Trieste, w
 - **Italy:** where a province of today cuts a district of 1861, the provinces share one number, for example Milano has its own but Genova and La Spezia do not. The land around San Miniato counts for Florence, a part of it lies in Pisa today.
 - **The coast of Montenegro** (Kreis Cattaro, 31,209 people) was Austrian and is left out. Our region Cetinje holds it together with land of the principality around the town, which nobody counted then.
 - **Kaliningrad** has 682,000 people here in 1849 and 630,000 in [part 1](../README.md) in 1846. Both are divided by us, in different ways. The new number rests on the printed book, the older one on pages of Wikipedia, so take the new one.
-- **Podlachian and south-western Lithuania** have a second number in part 1, of 1858.
+- **Podlachian and Alytus** are only partly here. Part 1 has the other part in 1858, 42 % of Podlachian and 61 % of Alytus.
 
 ## What is missing
 

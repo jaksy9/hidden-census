@@ -7,8 +7,8 @@ The part of a district in a region is the part of its people there: by the towns
 (romania_villages.csv, made by romania.py), else by the people per cell of HYDE 3.5 in 1800. The 32 districts of the Kingdom of Romania
 kept their borders nearly unchanged until 1930 (OLD_KINGDOM), and so did Bukovina.
 One correction: HYDE has too many people of the Banat on the Romanian side (Timiș came out far above the census of 1930). So its two counties
-that the border cuts, Temes and Torontál, give Serbia as large a part of the Banat as the 1857 census did (before_1870/, districts
-a fourth of the size).
+that the border cuts, Temes and Torontál, give Serbia as large a part of the Banat as the census of 1857 did (before_1870/, mostly
+in much smaller districts).
 Serbia's own districts are divided by serbia_map.py. Here its towns only hold their ground against the Ottoman ones.
 
   python research/timespan/counts/eastern_1900/divide.py FOLDER     FOLDER holds the files of the private data set
