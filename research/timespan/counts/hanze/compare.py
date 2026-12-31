@@ -8,7 +8,8 @@ Regions: printed_1900.csv, copied from the Encyclopaedia Britannica of 1911 (fre
 middle of 1896 and 1906. For Scotland, Wales, Sweden and Portugal in 1900 we did not take HANZE's numbers; the comparison shows why, and for Portugal how well
 portugal.py divides them. Countries: World Population Prospects 2024, United Nations, CC BY 3.0 IGO, https://population.un.org/wpp/.
 odd_1800.csv: every region whose people in the first count after 1850 are at least 2.5 times those of our map in 1800, or at most three quarters of them.
-That count is of 1845 to 1861 (../before_1870/, Great Britain, Ireland, Sweden), 1864 (Portugal), or 1870 (HANZE) where we have none before. "(9 %)" behind a region: only this part of its people was counted. "not taken": HANZE's estimates for parts of the old counties of Scotland and Wales.
+That count is of 1845 to 1861 (../before_1870/, Great Britain, Ireland, Sweden), 1864 (Portugal), or 1870 (HANZE) where we have none before, or of 1881 to 1907 in the south-east (../eastern_1900/). Those of after 1875 stand here
+when they are at least 4 times those of 1800, or no more than them. "(9 %)" behind a region: only this part of its people was counted. "not taken": HANZE's estimates for parts of the old counties of Scotland and Wales.
 """
 import csv
 import gzip
@@ -43,9 +44,18 @@ def odd(parts_of):
         if r["count"] in FIRST:
             first[r["count"], r["unit"]][r["region_id"]] = float(r["part"])
     found += [(int(r["year"]), first[r["count"], r["unit"]], int(r["number"])) for r in read("../censuses/counts.csv") if r["count"] in FIRST]
+    early |= {region for _, regions, _ in found for region in regions}
+    for r in read("../eastern_1900/places.csv"):
+        first[r["count"], r["unit"]][r["region_id"]] = float(r["part"])
+    for r in sorted(read("../eastern_1900/counts.csv"), key=lambda r: int(r["year"])):
+        regions = first[r["count"], r["unit"]]
+        if not early.issuperset(regions):
+            found.append((int(r["year"]), regions, int(r["number"])))
+            early |= set(regions)
     for year, regions, n in found:
         before = sum(old[r] * part for r, part in regions.items())
-        if n >= 2.5 * before or n <= 0.75 * before:
+        late = isinstance(year, int) and year > 1875                # a hundred years after 1800 more growth is normal
+        if n >= (4 if late else 2.5) * before or n <= (1 if late else 0.75) * before:
             names = [r if part > .995 else f"{r} ({100 * part:.0f} %)" for r, part in sorted(regions.items()) if part >= .01]
             rows.append(["; ".join(names), round(before), year, n, f"{n / before:.2f}"])
     return [["region_id", "map_1800", "year", "count", "times"]] + sorted(rows, key=lambda r: -float(r[4]))

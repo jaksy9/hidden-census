@@ -1,0 +1,185 @@
+country,count,year,unit,number,counted,kind,source_id
+Romania,Hungary 1900,1900,ROU:Alba,340237,people,count,meyers1908
+Romania,Hungary 1900,1900,ROU:Arad,388543,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Romania,Hungary 1900,1900,ROU:Bihor,442585,people,count,meyers1908
+Romania,Hungary 1900,1900,ROU:Bistrita-Nasaud,195544,people,count,meyers1908
+Romania,Hungary 1900,1900,ROU:Brasov,228565,people,count,meyers1908
+Romania,Hungary 1900,1900,ROU:Caras-Severin,330610,people,count,meyers1908
+Romania,Hungary 1900,1900,ROU:Cluj,357548,people,count,meyers1908
+Romania,Hungary 1900,1900,ROU:Covasna,125137,people,count,meyers1908
+Romania,Hungary 1900,1900,ROU:Harghita,220282,people,count,meyers1908
+Romania,Hungary 1900,1900,ROU:Hunedoara,292217,people,count,meyers1908
+Romania,Hungary 1900,1900,ROU:Maramures,295938,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Romania,Hungary 1900,1900,ROU:Mures,342170,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Romania,Hungary 1900,1900,ROU:Salaj,199468,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Romania,Hungary 1900,1900,ROU:Satu Mare,191901,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Romania,Hungary 1900,1900,ROU:Sibiu,258266,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Romania,Hungary 1900,1900,ROU:Timis,612726,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Balkans,Hungary 1900,1900,SRB:Južno-Banatski,262887,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Balkans,Hungary 1900,1900,SRB:Južno-Bački,296862,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Balkans,Hungary 1900,1900,SRB:Severno-Banatski,136630,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Balkans,Hungary 1900,1900,SRB:Severno-Bački,176107,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Balkans,Hungary 1900,1900,SRB:Srednje-Banatski,140496,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Balkans,Hungary 1900,1900,SRB:Zapadno-Bački,145562,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+"Russia, Ukraine, Belarus, Baltic",Hungary 1900,1900,UKR:Transcarpathia,495450,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Balkans,Hungary 1900,1900,SRB:Sremski,209146,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Balkans,Hungary 1900,1900,Zemun and the land around it,34976,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Romania,Romania 1899,1899,ROU:Arges,307600,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Bacau,269711,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Botosani,272587,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Braila,146059,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Buzau,273149,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Calarasi,114984,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Constanta,133429,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Dolj,409929,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Dâmbovita,237446,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Galati,231102,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Giurgiu,183524,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Gorj,201601,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Ialomita,136609,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Iasi,309334,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Ilfov,425152,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Mehedinti,220276,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Neamt,212267,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Olt,296851,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Prahova,305914,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Suceava,113786,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Teleorman,262052,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Tulcea,124813,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Vaslui,262280,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Vrancea,216505,people,count,gotha1904
+Romania,Romania 1899,1899,ROU:Vâlcea,231078,people,count,gotha1904
+Romania,Austria 1900,1900,ROU:Suceava,290456,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+"Russia, Ukraine, Belarus, Baltic",Austria 1900,1900,UKR:Chernivtsi,439739,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Burgas,168730,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Dobrich,93582,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Gabrovo,107367,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Haskovo,94902,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Kardzhali,4350,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Kyustendil,100336,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Lovech,105890,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Montana,155876,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Pazardzhik,127823,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Pernik,117260,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Pleven,236842,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Plovdiv,307081,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Razgrad,100147,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Ruse,205966,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Shumen,128862,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Silistra,96047,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Sliven,100960,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Smolyan,12547,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Sofia,316510,people,count,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Stara Zagora,171219,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Targovishte,98337,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Varna,200396,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Veliko Tarnovo,234555,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Vidin,117438,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Vratsa,191196,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,BGR:Yambol,98103,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,SRB:Pcinjski,12985,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1900,1900,SRB:Pirotski,33454,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Burgas,95251,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Dobrich,78777,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Gabrovo,98623,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Haskovo,68992,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Kardzhali,25511,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Kyustendil,76597,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Lovech,79665,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Montana,97195,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Pazardzhik,92894,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Pernik,93674,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Pleven,146086,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Plovdiv,208859,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Razgrad,85352,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Ruse,108434,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Shumen,116676,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Silistra,76334,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Sliven,88181,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Smolyan,11039,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Sofia,207315,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Stara Zagora,147696,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Targovishte,93658,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Varna,147954,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Veliko Tarnovo,224426,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Vidin,97584,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Vratsa,144599,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,BGR:Yambol,75101,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,SRB:Pcinjski,9593,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Bulgaria 1880 and 1881,1881,SRB:Pirotski,18964,"people, estimate where a border of today cuts old districts",estimate,gopcevic1886
+Balkans,Serbia 1900,1900,SRB:Borski,125542,people,count,serbia1905
+Balkans,Serbia 1900,1900,SRB:Branicevski,257825,people,count,serbia1905
+Balkans,Serbia 1900,1900,SRB:Grad Beograd,233497,people,count,serbia1905
+Balkans,Serbia 1900,1900,SRB:Jablanicki,135503,"people, estimate where a border of today cuts old districts",estimate,serbia1905
+Balkans,Serbia 1900,1900,SRB:Kolubarski,125749,people,count,serbia1905
+Balkans,Serbia 1900,1900,SRB:Macvanski,190381,people,count,serbia1905
+Balkans,Serbia 1900,1900,SRB:Moravicki,115302,people,count,serbia1905
+Balkans,Serbia 1900,1900,SRB:Nišavski,167338,"people, estimate where a border of today cuts old districts",estimate,serbia1905
+Balkans,Serbia 1900,1900,SRB:Pcinjski,89697,"people, estimate where a border of today cuts old districts",estimate,serbia1905
+Balkans,Serbia 1900,1900,SRB:Pirotski,92779,people,count,serbia1905
+Balkans,Serbia 1900,1900,SRB:Podunavski,126513,people,count,serbia1905
+Balkans,Serbia 1900,1900,SRB:Pomoravski,286162,people,count,serbia1905
+Balkans,Serbia 1900,1900,SRB:Raški,64322,people,count,serbia1905
+Balkans,Serbia 1900,1900,SRB:Toplicki,72190,"people, estimate where a border of today cuts old districts",estimate,serbia1905
+Balkans,Serbia 1900,1900,SRB:Zajecarski,158962,"people, estimate where a border of today cuts old districts",estimate,serbia1905
+Balkans,Serbia 1900,1900,SRB:Zlatiborski,102005,"people, estimate where a border of today cuts old districts",estimate,serbia1905
+Balkans,Serbia 1900,1900,SRB:Šumadijski,149082,"people, estimate where a border of today cuts old districts",estimate,serbia1905
+Balkans,Serbia 1854,1854,SRB:Borski,72075,"people, estimate where a border of today cuts old districts",estimate,jaksic1855
+Balkans,Serbia 1854,1854,SRB:Branicevski,124208,"people, estimate where a border of today cuts old districts",estimate,jaksic1855
+Balkans,Serbia 1854,1854,SRB:Grad Beograd,107213,"people, estimate where a border of today cuts old districts",estimate,jaksic1855
+Balkans,Serbia 1854,1854,SRB:Kolubarski,55377,"people, estimate where a border of today cuts old districts",estimate,jaksic1855
+Balkans,Serbia 1854,1854,SRB:Macvanski,103782,"people, estimate where a border of today cuts old districts",estimate,jaksic1855
+Balkans,Serbia 1854,1854,SRB:Moravicki,49200,"people, estimate where a border of today cuts old districts",estimate,jaksic1855
+Balkans,Serbia 1854,1854,SRB:Nišavski,29203,"people, estimate where a border of today cuts old districts",estimate,jaksic1855
+Balkans,Serbia 1854,1854,SRB:Podunavski,55199,"people, estimate where a border of today cuts old districts",estimate,jaksic1855
+Balkans,Serbia 1854,1854,SRB:Pomoravski,140843,"people, estimate where a border of today cuts old districts",estimate,jaksic1855
+Balkans,Serbia 1854,1854,SRB:Raški,13630,"people, estimate where a border of today cuts old districts",estimate,jaksic1855
+Balkans,Serbia 1854,1854,SRB:Zajecarski,70530,"people, estimate where a border of today cuts old districts",estimate,jaksic1855
+Balkans,Serbia 1854,1854,SRB:Zlatiborski,90536,"people, estimate where a border of today cuts old districts",estimate,jaksic1855
+Balkans,Serbia 1854,1854,SRB:Šumadijski,71753,"people, estimate where a border of today cuts old districts",estimate,jaksic1855
+Poland,Galicia 1900,1900,POL:Lesser Poland,1417710,people,count,meyers1902
+Poland,Galicia 1900,1900,POL:Silesian,320830,"people, estimate where a border of today cuts old districts",estimate,meyers1902
+Poland,Galicia 1900,1900,POL:Subcarpathian,1572503,people,count,meyers1902
+"Russia, Ukraine, Belarus, Baltic",Galicia 1900,1900,UKR:Ivano-Frankivs'k,1039435,people,count,meyers1902
+"Russia, Ukraine, Belarus, Baltic",Galicia 1900,1900,UKR:L'viv,1705555,"people, estimate where a border of today cuts old districts",estimate,meyers1902
+"Russia, Ukraine, Belarus, Baltic",Galicia 1900,1900,UKR:Ternopil',1099580,people,count,meyers1902
+Poland,Kingdom of Poland 1897,1897,POL:Greater Poland,402779,"people, estimate where a border of today cuts old districts",estimate,russia1897
+Poland,Kingdom of Poland 1897,1897,POL:Kuyavian-Pomeranian,336777,"people, estimate where a border of today cuts old districts",estimate,russia1897
+Poland,Kingdom of Poland 1897,1897,POL:Lesser Poland,169501,"people, estimate where a border of today cuts old districts",estimate,russia1897
+Poland,Kingdom of Poland 1897,1897,POL:Lublin,1533573,people,count,russia1897
+Poland,Kingdom of Poland 1897,1897,POL:Masovian,2931992,people,count,russia1897
+Poland,Kingdom of Poland 1897,1897,POL:Podlachian,414678,"people, estimate where a border of today cuts old districts",estimate,russia1897
+Poland,Kingdom of Poland 1897,1897,POL:Silesian,528400,people,count,russia1897
+Poland,Kingdom of Poland 1897,1897,POL:Łódź,1662115,people,count,russia1897
+Poland,Kingdom of Poland 1897,1897,POL:Świętokrzyskie,805470,people,count,russia1897
+Balkans,Bosnia 1895,1895,BIH:Banja Luka,250018,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bosnia 1895,1895,BIH:Bijeljina,56361,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bosnia 1895,1895,BIH:Central Bosnia,119434,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bosnia 1895,1895,BIH:Doboj,114029,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bosnia 1895,1895,BIH:Foča,77932,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bosnia 1895,1895,BIH:Herzegovina-Neretva,129084,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bosnia 1895,1895,BIH:Sarajevo,67627,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bosnia 1895,1895,BIH:Sarajevo-romanija,35585,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bosnia 1895,1895,BIH:Trebinje,45658,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bosnia 1895,1895,BIH:Tuzla,163524,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bosnia 1895,1895,BIH:Una-Sana,205401,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bosnia 1895,1895,BIH:Vlasenica,69476,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bosnia 1895,1895,BIH:West Bosnia,97236,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bosnia 1895,1895,BIH:West Herzegovina,39093,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Bosnia 1895,1895,BIH:Zenica-Doboj,97654,"people, estimate where a border of today cuts old districts",estimate,gotha1904
+Balkans,Ottoman provinces 1904,1900,Vil. d'Andrinople,1028200,"an estimate of the time, year not printed",estimate,gotha1904
+Balkans,Ottoman provinces 1904,1900,Vil. d'Janina,527100,"an estimate of the time, year not printed",estimate,gotha1904
+Balkans,Ottoman provinces 1904,1900,Vil. de Kossovo,1038100,"an estimate of the time, year not printed",estimate,gotha1904
+Balkans,Ottoman provinces 1904,1900,Vil. de Monastir,848900,"an estimate of the time, year not printed",estimate,gotha1904
+Balkans,Ottoman provinces 1904,1900,Vil. de Salonique,1130800,"an estimate of the time, year not printed",estimate,gotha1904
+Balkans,Ottoman provinces 1904,1900,Vil. de Scutari,294100,"an estimate of the time, year not printed",estimate,gotha1904
+Balkans,Ottoman provinces 1904,1900,Vil. de l'Archipel,322300,"an estimate of the time, year not printed",estimate,gotha1904
+Balkans,Ottoman provinces 1904,1900,TUR:Istanbul,986034,"an estimate of the time, year not printed; the European side by its part in 1927",estimate,gotha1904
+Balkans,Montenegro 1904,1900,Montenegro,227841,"an estimate of the time, year not printed",estimate,gotha1904
+Balkans,Crete 1900,1900,GRC:Kriti,310362,people,count,gotha1904
+Balkans,"Greece 1907, more",1907,Arta,41280,people,count,britannica1911
+Balkans,"Greece 1907, more",1907,Cyclades,130378,people,count,britannica1911
+Italy,Austria 1900,1900,ITA:Bolzano,214759,people,count,meyers1908
+Italy,Austria 1900,1900,ITA:Trento,360179,people,count,meyers1908
+Italy,Austria 1900,1900,ITA:Trieste,178599,"people of the city and its land, in the borders of the time",count,gotha1904
+Italy,Austria 1900,1900,ITA:Gorizia,81754,"people, estimate: the land of Gorizia divided as in 1857",estimate,gotha1904

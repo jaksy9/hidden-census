@@ -6,6 +6,9 @@ its printed area: the distance to each district gets an addition, the same every
 The part of a district in a region is the part of its people there: by the towns and villages of the census of 1930 in Romania
 (romania_villages.csv, made by romania.py), else by the people per cell of HYDE 3.5 in 1800. The 32 districts of the Kingdom of Romania
 kept their borders nearly unchanged until 1930 (OLD_KINGDOM), and so did Bukovina.
+One correction: HYDE has too many people of the Banat on the Romanian side (Timiș came out far above the census of 1930). So its two counties
+that the border cuts, Temes and Torontál, give Serbia as large a part of the Banat as the 1857 census did (before_1870/, districts
+a fourth of the size).
 Serbia's own districts are divided by serbia_map.py. Here its towns only hold their ground against the Ottoman ones.
 
   python research/timespan/counts/eastern_1900/divide.py FOLDER     FOLDER holds the files of the private data set
@@ -49,7 +52,7 @@ OLD_KINGDOM = {"Argeș": "Ardjech", "Bacău": "Bakeou", "Botoșani": "Botoşanĭ
                "Roman": "Roman", "Romanați": "Romanatsi", "Baia": "Soutchava", "Tecuci": "Tecoutchi", "Teleorman": "Teleorman", "Tulcea": "Toultcha", "Tutova": "Toutova",
                "Vaslui": "Vasloui", "Vâlcea": "Viltchea", "Vlașca": "Vlachka"}
 BUKOVINA = "Câmpulung", "Suceava", "Rădăuți"                            # and Cernăuți and Storojineț, in Ukraine today
-APART = "Oradea", "Satu Mare", "Arad", "Timişoara", "Cluj-Napoca", "Târgu-Mureş"      # Hungary counted these towns apart from their counties
+APART = "Oradea", "Satu Mare", "Arad", "Timişoara", "Cluj-Napoca", "Târgu Mureş"      # Hungary counted these towns apart from their counties
 PARTLY = "Pest (Pest-Pilis-Solt-Kis-Kún)", "Jazygien (Jász-Nagy-Kún-Szolnok)", "Zemplin (Zemplén)", "Ung"
 VERST = 1.13806                                                         # km2 in a square verst
 
@@ -72,6 +75,33 @@ def areas():
     for r in table(HERE / "printed" / "poland_1897.csv"):
         out["Kingdom of Poland", f"{r['governorate']}: {r['unit']}"] = float(r["area_sq_verst"]) * VERST
     return out
+
+
+def banat(parts):
+    """Move the border in Temes and Torontál so that Serbia gets the same part of the Banat as in 1857."""
+    old = {(r["land"], r["kreis"], r["district"]): int(r["people"]) for r in table(HERE.parent / "before_1870" / "printed" / "austria_1857.csv")}
+    serbia = whole = 0
+    for r in table(HERE.parent / "before_1870" / "divided.csv"):
+        kreis = r["unit"] if r["kreis"] in ("Regiments", "Towns") else r["kreis"]
+        if "Banat" in r["land"] and kreis.startswith(("Temesv", "Gross-B", "Lugos", "Deutsch-B", "Pancsova", "Illirisch", "Weisskirchen", "Romanen")):
+            n = old[r["land"], r["kreis"], r["unit"]] * float(r["part"])
+            whole += n
+            serbia += n * (r["region_id"][:3] == "SRB")
+    people = {r["unit"]: int(r["people"] or 0) for r in table(HERE / "printed" / "hungary_1900.csv")}
+    cut, towns = ("Temes", "Torontál"), [n for u, n in people.items() if u.startswith(("Versecz", "Pancsova"))]
+    total = sum(n for u, n in people.items() if u.startswith((*cut, "Temesvár", "Versecz", "Pancsova", "Krassó")))
+    target = serbia / whole * total - sum(towns)
+    print(f"Banat: {serbia / whole:.1%} in Serbia in 1857, so {target:,.0f} people of Temes and Torontál in 1900")
+    for k in (3, 4):
+        mine = {u: [r for r in parts if r[:2] == ["Hungary", u]] for u in cut}
+        now = sum(people[u] * r[k] for u in cut for r in mine[u] if r[2][:3] == "SRB")
+        for u in cut:
+            part = {c: sum(r[k] for r in mine[u] if r[2][:3] == c) for c in ("SRB", "ROU")}
+            for r in mine[u]:
+                if r[2][:3] == "SRB":
+                    r[k] = round(r[k] * target / now, 3)
+                elif r[2][:3] == "ROU":
+                    r[k] = round(r[k] * (1 - (target / now - 1) * part["SRB"] / part["ROU"]), 3)
 
 
 def main(folder):
@@ -180,6 +210,7 @@ def main(folder):
         for i, r, m in zip(home, reg, n):                               # the Ottoman provinces one by one, the other lands whole
             if year == "1900" or units[i][0] in ("Bulgaria 1881", "Serbia 1854"):
                 covered[units[i][1] if units[i][0] == "Ottoman Empire" else units[i][0], str(r)] += m
+    banat(parts)
     write("divided.csv", parts)
     for a, r in [k for k in covered if k[1][:3] == "ROU"]:              # Romania by the people of 1930
         del covered[a, r]
