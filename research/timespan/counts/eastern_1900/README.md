@@ -126,4 +126,4 @@ python research/timespan/counts/hanze/compare.py --odd
 
 All books lie in the private data set too.
 
-Made with: code `8ddd2cc89d0884fa7dd8dd2e13400d00164adb3c`, private data set `7fb0138036b672c0d761e9b08af5f1dd1b85d6e0`.
+Made with: code `fb97a4633e1192293ada49bdfc8bf81a2594e356`, private data set `6298e889fcb349d582004bc38e4888777f19d077`.
