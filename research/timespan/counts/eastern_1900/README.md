@@ -87,7 +87,7 @@ Three regions on a plain are a small test, and we had seen it when we chose. In 
 - **Bukovina** is divided like its people in 1930, Gorizia like its people in 1857, and the Serbian part of Syrmia (without our region Vukovar, by HANZE 1900) like its people in 1857.
 - **The almanac of 1902** has 888 people more for Serbia than the census book. We take the book.
 - **Trieste** is the city with its land in the borders of then. The province of today is a little different.
-- **Herța,** Ukrainian today, belonged to the Romanian district of Dorohoi. Its people, about 14,000, are left out of Chernivtsi. So are two more pieces that hold less than 5 % of a region: 34,000 people of the Russian strip in Subcarpathian and 6,000 of the Bulgarian one in Blagoevgrad.
+- **Herța,** Ukrainian today, belonged to the Romanian district of Dorohoi. Its people, about 14,000, are left out of Chernivtsi. So are two more pieces that hold less than 5 % of a region: 34,000 people of the Russian strip in Subcarpathian and 6,000 of the Bulgarian one in Blagoevgrad (4,000 in 1881).
 - **Three regions of Poland have a second number:** Greater Poland, Silesian and Kuyavian-Pomeranian stand in [part 2](../hanze/README.md) as a whole, with an estimate for their Russian and Austrian part. Here are printed numbers for those parts alone.
 
 ## What is missing
@@ -116,4 +116,4 @@ python research/timespan/counts/hanze/compare.py --odd
 
 All books lie in the private data set too.
 
-Made with: code `5d761a6cda68876abe6403e4bf4dcd87f8b57f84`, private data set `d1225ada56da71e135b1c7984fd01a8d16455602`.
+Made with: code `0757d3bec28845c3348f3f1ed04fa8c28f1c75a1`, private data set `d1225ada56da71e135b1c7984fd01a8d16455602`.

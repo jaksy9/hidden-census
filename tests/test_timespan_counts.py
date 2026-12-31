@@ -397,7 +397,7 @@ def test_part_5_fits_the_map():
 
 def test_part_5_loses_nobody():
     """Every district is divided completely, and what comes out of whole countries is what the books print.
-    Only pieces of less than 5 % of a region are left out: Herța in Ukraine, 5,835 people in Blagoevgrad, 34,056 in Subcarpathian."""
+    Only pieces of less than 5 % of a region are left out: Herța in Ukraine, 5,835 people in Blagoevgrad (4,077 in 1881), 34,056 in Subcarpathian."""
     parts = defaultdict(float)
     for r in table("eastern_1900/divided.csv"):
         parts[r["land"], r["unit"]] += float(r["part"])
@@ -406,7 +406,7 @@ def test_part_5_loses_nobody():
     for r in table("eastern_1900/counts.csv"):
         ours[r["count"]] += int(r["number"])
     for count, printed, lost in (("Bulgaria 1900", 3744283, .002), ("Bosnia 1895", 1591036 - 22944, .001), ("Serbia 1900", 2492882, .001), ("Crete 1900", 310362, 0),
-                                 ("Romania 1899", 5912520, .003), ("Bulgaria 1880 and 1881", 2004023 + 815513, .001),
+                                 ("Romania 1899", 5912520, .003), ("Bulgaria 1880 and 1881", 2004023 + 815513, .002),
                                  ("Galicia 1900", 7315489, .0001), ("Kingdom of Poland 1897", 8819340, .004)):
         assert abs(ours[count] / printed - 1) <= lost, (count, ours[count], printed)
 
