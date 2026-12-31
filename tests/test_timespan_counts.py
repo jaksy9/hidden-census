@@ -56,7 +56,8 @@ def test_every_unit_has_a_source_and_a_place():
         assert p["region_id"] in regions and 0 < float(p["part"]) <= 1, p
         places[p["count"], p["unit"]].append(p)
     counts = read(HERE / "counts.csv")
-    assert {c["source_id"] for c in counts} == sources
+    part_2 = {r["source_id"] for f in ("hanze", "censuses") for r in read(HERE / f / "counts.csv")}
+    assert {c["source_id"] for c in counts} | part_2 | {"un_wpp2024", "geoboundaries2026", "hyde321"} == sources
     assert {(c["count"], c["unit"]) for c in counts} == set(places)
     assert all(int(c["number"]) > 0 for c in counts)
 
@@ -120,3 +121,101 @@ def test_as_many_people_come_out_as_go_in():
                          for region, p in parts[r["governorate"], r["unit"]] if region in on_map)
     come_out = sum(int(c["number"]) for c in read(HERE / "counts.csv") if c["count"] == "districts 1897")
     assert abs(come_out / go_in - 1) < .001
+
+
+# part 2: HANZE 2 and single censuses. compared.csv and printed_1900.csv as they were when they had been checked
+CHECKED_2 = {"hanze/printed_1900.csv": "d733ba589e18f6ea", "hanze/units.csv": "7deb5071c6a19425", "hanze/counts.csv": "6fe5dbdff6d194c3", "hanze/places.csv": "c665523c4bc0efe4",
+             "censuses/printed/ireland.csv": "254cb90d42e5e5e8", "hanze/cuts.csv": "6bc6b405f7debd42", "censuses/printed/sweden.csv": "74398caf48c66446", "censuses/printed/greece_1907.csv": "1475c194cae5c506"}
+
+
+def table(path):
+    with open(HERE / path, encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def test_part_2_is_the_checked_one():
+    now = {n: hashlib.sha256((HERE / n).read_bytes()).hexdigest()[:16] for n in CHECKED_2}
+    assert now == CHECKED_2
+
+
+def test_single_censuses_are_up_to_date_and_add_up():
+    run = subprocess.run([sys.executable, str(HERE / "censuses" / "make.py"), "--check"], capture_output=True, text=True)
+    assert run.returncode == 0, run.stdout + run.stderr
+
+
+def test_part_2_fits_the_map_and_its_sources():
+    regions = {r["region_id"] for r in csv.DictReader(open(ROOT / "open_map" / "regions.csv", encoding="utf-8"))}
+    sources = {r["source_id"] for r in table("sources.csv")}
+    for folder in ("hanze", "censuses"):
+        counts, places = table(folder + "/counts.csv"), table(folder + "/places.csv")
+        units = [(r["count"], r["unit"]) for r in counts]
+        assert len(units) == len(set(units)) and set(units) == {(r["count"], r["unit"]) for r in places}
+        assert {r["region_id"] for r in places} <= regions and {r["source_id"] for r in counts} <= sources
+        assert all(int(r["number"]) > 0 for r in counts)
+        # nobody is counted twice: the parts of a region in one count are never more than the whole region
+        parts = defaultdict(float)
+        for r in places:
+            assert 0 < float(r["part"]) <= 1
+            parts[r["count"], r["region_id"]] += float(r["part"])
+        assert max(parts.values()) < 1.0015
+
+
+def test_units_with_other_borders_than_our_regions():
+    cuts, places = table("hanze/cuts.csv"), table("hanze/places.csv")
+    assert len(cuts) == 15 and len({r["region_id"] for r in cuts}) == 12
+    part = {(r["count"][-4:], r["unit"], r["region_id"]): float(r["part"]) for r in places}
+    for r in cuts:
+        for year in ("1870", "2000", "2020"):
+            if (year, r["counted_in"], r["counted_in"]) in part:
+                assert part[year, r["counted_in"], r["region_id"]] == float(r["part_" + year])
+    # Heby lies in our Västmanland, HANZE has it in Uppsala, and so for Knin, which lies in our Zadar
+    assert part["2000", "SWE:Uppsala", "SWE:Västmanland"] == .054 and part["2000", "SWE:Västmanland", "SWE:Västmanland"] == .946
+    assert .6 < part["1870", "HRV:Zadarska", "HRV:Zadarska"] < .7
+    # Heby had 13,653 people in 2000 (Statistics Sweden)
+    west = next(int(r["number"]) for r in table("hanze/counts.csv") if r["year"] == "2000" and r["unit"] == "SWE:Västmanland")
+    assert abs(west * .054 / .946 / 13653 - 1) < .05
+
+
+def test_what_hanze_did_not_count_is_left_out():
+    first = defaultdict(lambda: 9999)
+    for r in table("hanze/places.csv"):
+        if float(r["part"]) < .5:       # a piece that a neighbour's unit holds
+            continue
+        first[r["region_id"]] = min(first[r["region_id"]], int(r["count"][-4:]))
+    for region, year in {"ROU:Cluj": 1930, "BGR:Varna": 1930, "KOS:Prizren": 1930, "ALB:Shkodër": 1930, "LTU:Vilniaus": 1960, "GRC:Kriti": 1930,
+                         "POL:Masovian": 1930, "ITA:Trento": 1930, "AND:Encamp": 1950, "FRA:Nord": 1870, "SWE:Uppsala": 2000}.items():
+        assert first[region] == year, region
+    # Italian provinces that are younger than 1991 have a fixed share in HANZE, so they never stand alone before 1980
+    alone = defaultdict(set)
+    for r in table("hanze/places.csv"):
+        alone[r["count"], r["unit"]].add(r["region_id"])
+    for new in ("Lodi", "Monza e Brianza", "Lecco", "Biella", "Verbano-Cusio-Ossola", "Prato", "Rimini", "Fermo", "Crotone", "Vibo Valentia",
+                "Barletta-Andria-Trani", "Olbia-Tempio", "Ogliastra", "Medio Campidano", "Carbonia-Iglesias"):
+        assert {c for (c, _), regions in alone.items() if regions == {"ITA:" + new}} == {"HANZE 2, 2000", "HANZE 2, 2020"}, new
+    # one number for all of Slovakia before 1960, and none for Greece in 1900
+    slovakia = [r for r in table("hanze/places.csv") if r["count"] == "HANZE 2, 1900" and r["region_id"].startswith("SVK:")]
+    assert len(slovakia) == 8 and len({r["unit"] for r in slovakia}) == 1
+    assert not [r for r in table("hanze/counts.csv") if r["year"] == "1900" and r["unit"].startswith("GRC:")]
+
+
+def test_around_1900_hanze_fits_the_printed_censuses():
+    placed = defaultdict(set)
+    for r in table("hanze/places.csv"):
+        if float(r["part"]) >= .5:
+            placed[r["count"], r["unit"]].add(r["region_id"])
+    ours = [(placed[r["count"], r["unit"]], int(r["number"])) for r in table("hanze/counts.csv") if r["year"] == "1900"]
+    rows = table("hanze/printed_1900.csv")
+    assert len(rows) == 188
+    # Sweden is the miss: up to 19 % off, so its own counties take the place of HANZE (censuses/)
+    sweden = {r["unit"]: int(r["number"]) for r in table("censuses/counts.csv") if r["count"] == "Sweden 1900"}
+    hanze = {r["region_id"]: int(r["number"]) for r in table("hanze/replaced.csv") if r["year"] == "1900" and r["region_id"].startswith("SWE:")}
+    assert set(sweden) == set(hanze) and max(abs(hanze[k] / n - 1) for k, n in sweden.items()) > .19
+    assert not [r for r in table("hanze/counts.csv") if r["unit"].startswith("SWE:") and int(r["year"]) < 2000]
+    off = {}
+    for r in rows:
+        want = set(r["region_id"].split("; "))
+        off[r["region_id"]] = sum(number for regions, number in ours if regions <= want) / int(r["people"]) - 1
+    # two more misses: old counties divided by land. So all of Scotland and Wales is marked as estimated until 1960
+    assert {k for k, d in off.items() if abs(d) >= .06} == {"SCO:Scottish Borders", "WAL:Powys"}
+    britain = [r for r in table("hanze/counts.csv") if r["unit"][:4] in ("SCO:", "WAL:") and int(r["year"]) < 2000]
+    assert len(britain) == 150 and {r["kind"] for r in britain} == {"estimate"}

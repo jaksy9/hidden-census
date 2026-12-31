@@ -1,0 +1,219 @@
+country,count,unit,region_id,part
+Ireland,Ireland 1851,Carlow,IRL:Carlow,1
+Ireland,Ireland 1851,Cavan,IRL:Cavan,1
+Ireland,Ireland 1851,Clare,IRL:Clare,1
+Ireland,Ireland 1851,Cork,IRL:Cork,1
+Ireland,Ireland 1851,Donegal,IRL:Donegal,1
+Ireland,Ireland 1851,Dublin,IRL:Dublin,1
+Ireland,Ireland 1851,Dublin,IRL:Dún Laoghaire–Rathdown,1
+Ireland,Ireland 1851,Dublin,IRL:Fingal,1
+Ireland,Ireland 1851,Dublin,IRL:South Dublin,1
+Ireland,Ireland 1851,Galway,IRL:Galway,1
+Ireland,Ireland 1851,Kerry,IRL:Kerry,1
+Ireland,Ireland 1851,Kildare,IRL:Kildare,1
+Ireland,Ireland 1851,Kilkenny,IRL:Kilkenny,1
+Ireland,Ireland 1851,Laois,IRL:Laois,1
+Ireland,Ireland 1851,Leitrim,IRL:Leitrim,1
+Ireland,Ireland 1851,Limerick,IRL:Limerick,1
+Ireland,Ireland 1851,Longford,IRL:Longford,1
+Ireland,Ireland 1851,Louth,IRL:Louth,1
+Ireland,Ireland 1851,Mayo,IRL:Mayo,1
+Ireland,Ireland 1851,Meath,IRL:Meath,1
+Ireland,Ireland 1851,Monaghan,IRL:Monaghan,1
+Ireland,Ireland 1851,Offaly,IRL:Offaly,1
+Ireland,Ireland 1851,Roscommon,IRL:Roscommon,1
+Ireland,Ireland 1851,Sligo,IRL:Sligo,1
+Ireland,Ireland 1851,Tipperary,IRL:North Tipperary,1
+Ireland,Ireland 1851,Tipperary,IRL:South Tipperary,1
+Ireland,Ireland 1851,Waterford,IRL:Waterford,1
+Ireland,Ireland 1851,Westmeath,IRL:Westmeath,1
+Ireland,Ireland 1851,Wexford,IRL:Wexford,1
+Ireland,Ireland 1851,Wicklow,IRL:Wicklow,1
+Ireland,Ireland 1901,Carlow,IRL:Carlow,1
+Ireland,Ireland 1901,Cavan,IRL:Cavan,1
+Ireland,Ireland 1901,Clare,IRL:Clare,1
+Ireland,Ireland 1901,Cork,IRL:Cork,1
+Ireland,Ireland 1901,Donegal,IRL:Donegal,1
+Ireland,Ireland 1901,Dublin,IRL:Dublin,1
+Ireland,Ireland 1901,Dublin,IRL:Dún Laoghaire–Rathdown,1
+Ireland,Ireland 1901,Dublin,IRL:Fingal,1
+Ireland,Ireland 1901,Dublin,IRL:South Dublin,1
+Ireland,Ireland 1901,Galway,IRL:Galway,1
+Ireland,Ireland 1901,Kerry,IRL:Kerry,1
+Ireland,Ireland 1901,Kildare,IRL:Kildare,1
+Ireland,Ireland 1901,Kilkenny,IRL:Kilkenny,1
+Ireland,Ireland 1901,Laois,IRL:Laois,1
+Ireland,Ireland 1901,Leitrim,IRL:Leitrim,1
+Ireland,Ireland 1901,Limerick,IRL:Limerick,1
+Ireland,Ireland 1901,Longford,IRL:Longford,1
+Ireland,Ireland 1901,Louth,IRL:Louth,1
+Ireland,Ireland 1901,Mayo,IRL:Mayo,1
+Ireland,Ireland 1901,Meath,IRL:Meath,1
+Ireland,Ireland 1901,Monaghan,IRL:Monaghan,1
+Ireland,Ireland 1901,Offaly,IRL:Offaly,1
+Ireland,Ireland 1901,Roscommon,IRL:Roscommon,1
+Ireland,Ireland 1901,Sligo,IRL:Sligo,1
+Ireland,Ireland 1901,Tipperary,IRL:North Tipperary,1
+Ireland,Ireland 1901,Tipperary,IRL:South Tipperary,1
+Ireland,Ireland 1901,Waterford,IRL:Waterford,1
+Ireland,Ireland 1901,Westmeath,IRL:Westmeath,1
+Ireland,Ireland 1901,Wexford,IRL:Wexford,1
+Ireland,Ireland 1901,Wicklow,IRL:Wicklow,1
+Ireland,Ireland 1951,Carlow,IRL:Carlow,1
+Ireland,Ireland 1951,Cavan,IRL:Cavan,1
+Ireland,Ireland 1951,Clare,IRL:Clare,1
+Ireland,Ireland 1951,Cork,IRL:Cork,1
+Ireland,Ireland 1951,Donegal,IRL:Donegal,1
+Ireland,Ireland 1951,Dublin,IRL:Dublin,1
+Ireland,Ireland 1951,Dublin,IRL:Dún Laoghaire–Rathdown,1
+Ireland,Ireland 1951,Dublin,IRL:Fingal,1
+Ireland,Ireland 1951,Dublin,IRL:South Dublin,1
+Ireland,Ireland 1951,Galway,IRL:Galway,1
+Ireland,Ireland 1951,Kerry,IRL:Kerry,1
+Ireland,Ireland 1951,Kildare,IRL:Kildare,1
+Ireland,Ireland 1951,Kilkenny,IRL:Kilkenny,1
+Ireland,Ireland 1951,Laois,IRL:Laois,1
+Ireland,Ireland 1951,Leitrim,IRL:Leitrim,1
+Ireland,Ireland 1951,Limerick,IRL:Limerick,1
+Ireland,Ireland 1951,Longford,IRL:Longford,1
+Ireland,Ireland 1951,Louth,IRL:Louth,1
+Ireland,Ireland 1951,Mayo,IRL:Mayo,1
+Ireland,Ireland 1951,Meath,IRL:Meath,1
+Ireland,Ireland 1951,Monaghan,IRL:Monaghan,1
+Ireland,Ireland 1951,Offaly,IRL:Offaly,1
+Ireland,Ireland 1951,Roscommon,IRL:Roscommon,1
+Ireland,Ireland 1951,Sligo,IRL:Sligo,1
+Ireland,Ireland 1951,Tipperary,IRL:North Tipperary,1
+Ireland,Ireland 1951,Tipperary,IRL:South Tipperary,1
+Ireland,Ireland 1951,Waterford,IRL:Waterford,1
+Ireland,Ireland 1951,Westmeath,IRL:Westmeath,1
+Ireland,Ireland 1951,Wexford,IRL:Wexford,1
+Ireland,Ireland 1951,Wicklow,IRL:Wicklow,1
+Ireland,Ireland 2002,Carlow,IRL:Carlow,1
+Ireland,Ireland 2002,Cavan,IRL:Cavan,1
+Ireland,Ireland 2002,Clare,IRL:Clare,1
+Ireland,Ireland 2002,Cork,IRL:Cork,1
+Ireland,Ireland 2002,Donegal,IRL:Donegal,1
+Ireland,Ireland 2002,Dublin,IRL:Dublin,1
+Ireland,Ireland 2002,Dublin,IRL:Dún Laoghaire–Rathdown,1
+Ireland,Ireland 2002,Dublin,IRL:Fingal,1
+Ireland,Ireland 2002,Dublin,IRL:South Dublin,1
+Ireland,Ireland 2002,Galway,IRL:Galway,1
+Ireland,Ireland 2002,Kerry,IRL:Kerry,1
+Ireland,Ireland 2002,Kildare,IRL:Kildare,1
+Ireland,Ireland 2002,Kilkenny,IRL:Kilkenny,1
+Ireland,Ireland 2002,Laois,IRL:Laois,1
+Ireland,Ireland 2002,Leitrim,IRL:Leitrim,1
+Ireland,Ireland 2002,Limerick,IRL:Limerick,1
+Ireland,Ireland 2002,Longford,IRL:Longford,1
+Ireland,Ireland 2002,Louth,IRL:Louth,1
+Ireland,Ireland 2002,Mayo,IRL:Mayo,1
+Ireland,Ireland 2002,Meath,IRL:Meath,1
+Ireland,Ireland 2002,Monaghan,IRL:Monaghan,1
+Ireland,Ireland 2002,Offaly,IRL:Offaly,1
+Ireland,Ireland 2002,Roscommon,IRL:Roscommon,1
+Ireland,Ireland 2002,Sligo,IRL:Sligo,1
+Ireland,Ireland 2002,Tipperary,IRL:North Tipperary,1
+Ireland,Ireland 2002,Tipperary,IRL:South Tipperary,1
+Ireland,Ireland 2002,Waterford,IRL:Waterford,1
+Ireland,Ireland 2002,Westmeath,IRL:Westmeath,1
+Ireland,Ireland 2002,Wexford,IRL:Wexford,1
+Ireland,Ireland 2002,Wicklow,IRL:Wicklow,1
+Ireland,Ireland 2022,Carlow,IRL:Carlow,1
+Ireland,Ireland 2022,Cavan,IRL:Cavan,1
+Ireland,Ireland 2022,Clare,IRL:Clare,1
+Ireland,Ireland 2022,Cork,IRL:Cork,1
+Ireland,Ireland 2022,Donegal,IRL:Donegal,1
+Ireland,Ireland 2022,Dublin,IRL:Dublin,1
+Ireland,Ireland 2022,Dublin,IRL:Dún Laoghaire–Rathdown,1
+Ireland,Ireland 2022,Dublin,IRL:Fingal,1
+Ireland,Ireland 2022,Dublin,IRL:South Dublin,1
+Ireland,Ireland 2022,Galway,IRL:Galway,1
+Ireland,Ireland 2022,Kerry,IRL:Kerry,1
+Ireland,Ireland 2022,Kildare,IRL:Kildare,1
+Ireland,Ireland 2022,Kilkenny,IRL:Kilkenny,1
+Ireland,Ireland 2022,Laois,IRL:Laois,1
+Ireland,Ireland 2022,Leitrim,IRL:Leitrim,1
+Ireland,Ireland 2022,Limerick,IRL:Limerick,1
+Ireland,Ireland 2022,Longford,IRL:Longford,1
+Ireland,Ireland 2022,Louth,IRL:Louth,1
+Ireland,Ireland 2022,Mayo,IRL:Mayo,1
+Ireland,Ireland 2022,Meath,IRL:Meath,1
+Ireland,Ireland 2022,Monaghan,IRL:Monaghan,1
+Ireland,Ireland 2022,Offaly,IRL:Offaly,1
+Ireland,Ireland 2022,Roscommon,IRL:Roscommon,1
+Ireland,Ireland 2022,Sligo,IRL:Sligo,1
+Ireland,Ireland 2022,Tipperary,IRL:North Tipperary,1
+Ireland,Ireland 2022,Tipperary,IRL:South Tipperary,1
+Ireland,Ireland 2022,Waterford,IRL:Waterford,1
+Ireland,Ireland 2022,Westmeath,IRL:Westmeath,1
+Ireland,Ireland 2022,Wexford,IRL:Wexford,1
+Ireland,Ireland 2022,Wicklow,IRL:Wicklow,1
+Balkans,Greece 1907,GRC:Stereá Elláda,GRC:Stereá Elláda,1
+Balkans,Greece 1907,GRC:Thessalia,GRC:Thessalia,1
+Balkans,Greece 1907,GRC:Ionioi Nisoi,GRC:Ionioi Nisoi,1
+Balkans,Greece 1907,GRC:Dytiki Ellada,GRC:Dytiki Ellada,1
+Balkans,Greece 1907,GRC:Peloponnisos,GRC:Peloponnisos,1
+Sweden,Sweden 1850,SWE:Stockholm,SWE:Stockholm,1
+Sweden,Sweden 1850,SWE:Uppsala,SWE:Uppsala,1
+Sweden,Sweden 1850,SWE:Södermanland,SWE:Södermanland,1
+Sweden,Sweden 1850,SWE:Östergötland,SWE:Östergötland,1
+Sweden,Sweden 1850,SWE:Jönköping,SWE:Jönköping,1
+Sweden,Sweden 1850,SWE:Kronoberg,SWE:Kronoberg,1
+Sweden,Sweden 1850,SWE:Kalmar,SWE:Kalmar,1
+Sweden,Sweden 1850,SWE:Gotland,SWE:Gotland,1
+Sweden,Sweden 1850,SWE:Blekinge,SWE:Blekinge,1
+Sweden,Sweden 1850,SWE:Skåne,SWE:Skåne,1
+Sweden,Sweden 1850,SWE:Halland,SWE:Halland,1
+Sweden,Sweden 1850,SWE:Västra Götaland,SWE:Västra Götaland,1
+Sweden,Sweden 1850,SWE:Värmland,SWE:Värmland,1
+Sweden,Sweden 1850,SWE:Örebro,SWE:Örebro,1
+Sweden,Sweden 1850,SWE:Västmanland,SWE:Västmanland,1
+Sweden,Sweden 1850,SWE:Dalarna,SWE:Dalarna,1
+Sweden,Sweden 1850,SWE:Gävleborg,SWE:Gävleborg,1
+Sweden,Sweden 1850,SWE:Västernorrland,SWE:Västernorrland,1
+Sweden,Sweden 1850,SWE:Jämtland,SWE:Jämtland,1
+Sweden,Sweden 1850,SWE:Västerbotten,SWE:Västerbotten,1
+Sweden,Sweden 1850,SWE:Norrbotten,SWE:Norrbotten,1
+Sweden,Sweden 1900,SWE:Stockholm,SWE:Stockholm,1
+Sweden,Sweden 1900,SWE:Uppsala,SWE:Uppsala,1
+Sweden,Sweden 1900,SWE:Södermanland,SWE:Södermanland,1
+Sweden,Sweden 1900,SWE:Östergötland,SWE:Östergötland,1
+Sweden,Sweden 1900,SWE:Jönköping,SWE:Jönköping,1
+Sweden,Sweden 1900,SWE:Kronoberg,SWE:Kronoberg,1
+Sweden,Sweden 1900,SWE:Kalmar,SWE:Kalmar,1
+Sweden,Sweden 1900,SWE:Gotland,SWE:Gotland,1
+Sweden,Sweden 1900,SWE:Blekinge,SWE:Blekinge,1
+Sweden,Sweden 1900,SWE:Skåne,SWE:Skåne,1
+Sweden,Sweden 1900,SWE:Halland,SWE:Halland,1
+Sweden,Sweden 1900,SWE:Västra Götaland,SWE:Västra Götaland,1
+Sweden,Sweden 1900,SWE:Värmland,SWE:Värmland,1
+Sweden,Sweden 1900,SWE:Örebro,SWE:Örebro,1
+Sweden,Sweden 1900,SWE:Västmanland,SWE:Västmanland,1
+Sweden,Sweden 1900,SWE:Dalarna,SWE:Dalarna,1
+Sweden,Sweden 1900,SWE:Gävleborg,SWE:Gävleborg,1
+Sweden,Sweden 1900,SWE:Västernorrland,SWE:Västernorrland,1
+Sweden,Sweden 1900,SWE:Jämtland,SWE:Jämtland,1
+Sweden,Sweden 1900,SWE:Västerbotten,SWE:Västerbotten,1
+Sweden,Sweden 1900,SWE:Norrbotten,SWE:Norrbotten,1
+Sweden,Sweden 1950,SWE:Stockholm,SWE:Stockholm,1
+Sweden,Sweden 1950,SWE:Uppsala,SWE:Uppsala,1
+Sweden,Sweden 1950,SWE:Södermanland,SWE:Södermanland,1
+Sweden,Sweden 1950,SWE:Östergötland,SWE:Östergötland,1
+Sweden,Sweden 1950,SWE:Jönköping,SWE:Jönköping,1
+Sweden,Sweden 1950,SWE:Kronoberg,SWE:Kronoberg,1
+Sweden,Sweden 1950,SWE:Kalmar,SWE:Kalmar,1
+Sweden,Sweden 1950,SWE:Gotland,SWE:Gotland,1
+Sweden,Sweden 1950,SWE:Blekinge,SWE:Blekinge,1
+Sweden,Sweden 1950,SWE:Skåne,SWE:Skåne,1
+Sweden,Sweden 1950,SWE:Halland,SWE:Halland,1
+Sweden,Sweden 1950,SWE:Västra Götaland,SWE:Västra Götaland,1
+Sweden,Sweden 1950,SWE:Värmland,SWE:Värmland,1
+Sweden,Sweden 1950,SWE:Örebro,SWE:Örebro,1
+Sweden,Sweden 1950,SWE:Västmanland,SWE:Västmanland,1
+Sweden,Sweden 1950,SWE:Dalarna,SWE:Dalarna,1
+Sweden,Sweden 1950,SWE:Gävleborg,SWE:Gävleborg,1
+Sweden,Sweden 1950,SWE:Västernorrland,SWE:Västernorrland,1
+Sweden,Sweden 1950,SWE:Jämtland,SWE:Jämtland,1
+Sweden,Sweden 1950,SWE:Västerbotten,SWE:Västerbotten,1
+Sweden,Sweden 1950,SWE:Norrbotten,SWE:Norrbotten,1

@@ -1,0 +1,105 @@
+year,county,region_id,people
+1850,Stockholms stad,SWE:Stockholm,93070
+1850,Stockholms län,SWE:Stockholm,114643
+1850,Uppsala län,SWE:Uppsala,89323
+1850,Södermanlands län,SWE:Södermanland,120113
+1850,Östergötlands län,SWE:Östergötland,222484
+1850,Jönköpings län,SWE:Jönköping,163426
+1850,Kronobergs län,SWE:Kronoberg,136623
+1850,Kalmar län,SWE:Kalmar,202178
+1850,Gotlands län,SWE:Gotland,44572
+1850,Blekinge län,SWE:Blekinge,107827
+1850,Kristianstads län,SWE:Skåne,189627
+1850,Malmöhus län,SWE:Skåne,253084
+1850,Hallands län,SWE:Halland,105726
+1850,Göteborgs och Bohus län,SWE:Västra Götaland,187583
+1850,Älvsborgs län,SWE:Västra Götaland,246136
+1850,Skaraborgs län,SWE:Västra Götaland,199897
+1850,Värmlands län,SWE:Värmland,221885
+1850,Örebro län,SWE:Örebro,137660
+1850,Västmanlands län,SWE:Västmanland,96691
+1850,Kopparbergs län,SWE:Dalarna,151497
+1850,Gävleborgs län,SWE:Gävleborg,120158
+1850,Västernorrlands län,SWE:Västernorrland,99558
+1850,Jämtlands län,SWE:Jämtland,52271
+1850,Västerbottens län,SWE:Västerbotten,67674
+1850,Norrbottens län,SWE:Norrbotten,58835
+1850,Summa,,3482541
+1870,Stockholms stad,SWE:Stockholm,136016
+1870,Stockholms län,SWE:Stockholm,131244
+1870,Uppsala län,SWE:Uppsala,100519
+1870,Södermanlands län,SWE:Södermanland,136114
+1870,Östergötlands län,SWE:Östergötland,254265
+1870,Jönköpings län,SWE:Jönköping,179873
+1870,Kronobergs län,SWE:Kronoberg,158879
+1870,Kalmar län,SWE:Kalmar,233110
+1870,Gotlands län,SWE:Gotland,54028
+1870,Blekinge län,SWE:Blekinge,126037
+1870,Kristianstads län,SWE:Skåne,221957
+1870,Malmöhus län,SWE:Skåne,316042
+1870,Hallands län,SWE:Halland,127221
+1870,Göteborgs och Bohus län,SWE:Västra Götaland,232389
+1870,Älvsborgs län,SWE:Västra Götaland,279233
+1870,Skaraborgs län,SWE:Västra Götaland,243561
+1870,Värmlands län,SWE:Värmland,260392
+1870,Örebro län,SWE:Örebro,167796
+1870,Västmanlands län,SWE:Västmanland,114033
+1870,Kopparbergs län,SWE:Dalarna,175523
+1870,Gävleborgs län,SWE:Gävleborg,147416
+1870,Västernorrlands län,SWE:Västernorrland,134598
+1870,Jämtlands län,SWE:Jämtland,70463
+1870,Västerbottens län,SWE:Västerbotten,91759
+1870,Norrbottens län,SWE:Norrbotten,76057
+1870,Summa,,4168525
+1900,Stockholms stad,SWE:Stockholm,300624
+1900,Stockholms län,SWE:Stockholm,172852
+1900,Uppsala län,SWE:Uppsala,123863
+1900,Södermanlands län,SWE:Södermanland,167428
+1900,Östergötlands län,SWE:Östergötland,279449
+1900,Jönköpings län,SWE:Jönköping,203036
+1900,Kronobergs län,SWE:Kronoberg,159124
+1900,Kalmar län,SWE:Kalmar,227625
+1900,Gotlands län,SWE:Gotland,52781
+1900,Blekinge län,SWE:Blekinge,146302
+1900,Kristianstads län,SWE:Skåne,219166
+1900,Malmöhus län,SWE:Skåne,409304
+1900,Hallands län,SWE:Halland,141688
+1900,Göteborgs och Bohus län,SWE:Västra Götaland,337175
+1900,Älvsborgs län,SWE:Västra Götaland,279514
+1900,Skaraborgs län,SWE:Västra Götaland,241069
+1900,Värmlands län,SWE:Värmland,254284
+1900,Örebro län,SWE:Örebro,194924
+1900,Västmanlands län,SWE:Västmanland,148271
+1900,Kopparbergs län,SWE:Dalarna,217708
+1900,Gävleborgs län,SWE:Gävleborg,238048
+1900,Västernorrlands län,SWE:Västernorrland,232311
+1900,Jämtlands län,SWE:Jämtland,111391
+1900,Västerbottens län,SWE:Västerbotten,143735
+1900,Norrbottens län,SWE:Norrbotten,134769
+1900,Summa,,5136441
+1950,Stockholms stad,SWE:Stockholm,744143
+1950,Stockholms län,SWE:Stockholm,356874
+1950,Uppsala län,SWE:Uppsala,154660
+1950,Södermanlands län,SWE:Södermanland,214012
+1950,Östergötlands län,SWE:Östergötland,347537
+1950,Jönköpings län,SWE:Jönköping,271443
+1950,Kronobergs län,SWE:Kronoberg,157638
+1950,Kalmar län,SWE:Kalmar,236774
+1950,Gotlands län,SWE:Gotland,58995
+1950,Blekinge län,SWE:Blekinge,146090
+1950,Kristianstads län,SWE:Skåne,258734
+1950,Malmöhus län,SWE:Skåne,582333
+1950,Hallands län,SWE:Halland,163455
+1950,Göteborgs och Bohus län,SWE:Västra Götaland,556799
+1950,Älvsborgs län,SWE:Västra Götaland,358988
+1950,Skaraborgs län,SWE:Västra Götaland,248388
+1950,Värmlands län,SWE:Värmland,281396
+1950,Örebro län,SWE:Örebro,246950
+1950,Västmanlands län,SWE:Västmanland,203553
+1950,Kopparbergs län,SWE:Dalarna,267081
+1950,Gävleborgs län,SWE:Gävleborg,284934
+1950,Västernorrlands län,SWE:Västernorrland,283750
+1950,Jämtlands län,SWE:Jämtland,144063
+1950,Västerbottens län,SWE:Västerbotten,231750
+1950,Norrbottens län,SWE:Norrbotten,241489
+1950,Summa,,7041829
