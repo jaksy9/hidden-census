@@ -43,13 +43,14 @@ def greece():
 
     Left out: Arta and the Cyclades, 171,658 people, because the regions around them were still Ottoman. The department of
     Triphylia goes to the Peloponnese as a whole, but its district of Olympia lies in Dytiki Ellada today.
+    Elassona, about 7 % of Thessaly, was Ottoman until 1912.
     """
     people = {r["department"]: int(r["people"]) for r in read("greece_1907.csv")}
     if sum(people.values()) != 2631952:
         raise SystemExit("Greece 1907: the departments do not add up to the printed total")
     regions = {
         "Stereá Elláda": (["Attica", "Boeotia", "Phthiotis", "Phocis", "Eurytania", "Euboea"], "people"),
-        "Thessalia": (["Trikkala", "Karditsa", "Larissa", "Magnesia"], "people"),
+        "Thessalia": (["Trikkala", "Karditsa", "Larissa", "Magnesia"], "people, without Elassona, which was Ottoman"),
         "Ionioi Nisoi": (["Corfu", "Cephalonia", "Leucas (with Ithaca)", "Zante"], "people"),
         "Dytiki Ellada": (["Aetolia and Acarnania", "Achaea", "Elis"], "people, without the district of Olympia"),
         "Peloponnisos": (["Argolis", "Corinth", "Arcadia", "Triphylia", "Messenia", "Laconia", "Lacedaemon"], "people, with the district of Olympia")}

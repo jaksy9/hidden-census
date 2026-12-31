@@ -47,9 +47,12 @@ The numbers of HANZE are not the printed ones: it moves the censuses to the same
 | Netherlands | 11 | +1.0 % | +0.6 % (Limburg) and +4.5 % (Utrecht) |
 | Norway | 18 | +0.8 % | -1.2 % (Finnmark) and +5.3 % (Aust-Agder) |
 | Spain | 48 | 0.0 % | +0.4 % (Lugo) and -2.9 % (Cádiz, printed with Ceuta) |
+| Austria | 3 | -0.3 % | -0.7 % (Lower Austria with Vienna) and +0.1 % (Upper Austria) |
+| **Scotland** | 6 areas of whole counties | -0.6 % | **-11.6 % (Scottish Borders)** and +0.1 % |
+| **Wales** | 4 areas of whole counties | -3.9 % | **-21.8 % (Powys)** and -1.9 % (Anglesey) |
 | **Sweden** | 21 | 0.0 % | **-7.5 % (Västmanland) and +19.2 % (Uppsala)** |
 
-For France we compare with the middle of 1896 and 1906. In Spain all other provinces are equal to the last person, and Lugo looks like a misprint in the encyclopaedia, because its own sum for Galicia is 2,000 higher and then fits. The other countries have no such test yet, so there we know only that HANZE names its censuses.
+For France we compare with the middle of 1896 and 1906. In Spain all other provinces are equal to the last person, and Lugo looks like a misprint in the encyclopaedia, because its own sum for Galicia is 2,000 higher and then fits. In Austria we compare only the three lands whose borders hardly changed. The other countries have no such test, so there we know only that HANZE names its censuses: Belgium and Finland stand in the encyclopaedia only for 1904, and by other units than ours.
 
 **1950, 1960, 2000 and 2020, against the [United Nations](https://population.un.org/wpp/)** (2024, CC BY 3.0 IGO, estimates and not counts): 96 of 116 totals of countries are within 2 %. In at least 10 of the 116 this is no test, because HANZE itself took its total from an older edition of the same table: Bosnia in all four years, Montenegro in 1950 and 1960, and San Marino, North Macedonia, Bulgaria and Romania in 1950. More than 4 % off are Malta in 1950 (+6 %), Montenegro in 1960 (+5 %) and 2000 (-4 %), Andorra in 1960 (-12 %) and 2020 (+7 %), and three that matter more:
 
@@ -58,17 +61,19 @@ For France we compare with the middle of 1896 and 1906. In Spain all other provi
 
 **Sweden is wrong by county.** HANZE has the right total, but it moved the old counties to the borders of today, and gives Uppsala 19 % too many people and Västmanland 7 % too few in 1870, 1900 and 1950. The piece around Heby, which lies in Uppsala today, explains only about half of that. So we take the counties themselves from the [statistics office](../censuses/printed/sweden.csv) (Historisk statistik för Sverige 1, 1969, table 5), and HANZE only for 2000 and 2020. They do not fit our regions exactly either: until the 1970s [Knivsta](https://sv.wikipedia.org/wiki/Knivsta_landskommun) belonged to Stockholm's county and not to Uppsala's, [Bro and Kungsängen](https://sv.wikipedia.org/wiki/Upplands-Bro_kommun) the other way round, and [Hyltebruk](https://sv.wikipedia.org/wiki/Hylte_kommun) to Jönköping's and not to Halland's. We have not measured how many people that moves. The numbers of 1950 have the borders of 1952.
 
+**Scotland and Wales are rough by region until 1960.** HANZE divides their old counties by land and not by people. In 1900 it gives Powys 108,013 people, but Brecknock, Montgomery and Radnor had 138,089 in 1901. A part of Brecknock lies outside Powys today, so the true gap is smaller, and we have not measured it. The Scottish Borders have 104,377 instead of 118,050, and the four northern counties of Wales together 5.4 % too few. The rest of Scotland and South Wales we have not tested, because HANZE's units cut the counties there, and for the other years we have no test. So all these numbers are marked `estimate`. They stay only until the next part takes the counties from their own censuses.
+
 **Greece in 1900 is wrong in HANZE.** Its units in the Greece of that time together have 2,778,000 people. The census found 2,434,000 in 1896 and 2,632,000 in 1907. We leave it out and take the census of 1907. The numbers of 1870 stay, but we have not compared them with a printed census.
 
 ## Read with care
 
 - **Large cities lie inside the region around them,** as on our map: Vienna in Niederösterreich, Brussels in Flemish Brabant, Berlin in Brandenburg, Hamburg in Schleswig-Holstein, Bremen in Niedersachsen, Prague in Středočeský, Budapest in Pest, Bucharest in Ilfov, Athens in Stereá Elláda.
 - **2000 and 2020** are mostly official yearly numbers out of registers or carried on from a census, not censuses. We mark as `estimate` only where HANZE's notes show that the last census is far away or that only a part was counted.
-- **Scotland and Wales until 1960:** HANZE divides the old counties by their land. Seven Scottish regions, from West Dunbartonshire to the Highland, stay together because its units cut them.
+- **Scotland and Wales until 1960** are marked `estimate`, up to 12 and 22 % too low, see [above](#how-good-is-it). Seven Scottish regions, from West Dunbartonshire to the Highland, stay together because its units cut them.
 - **Partly or wholly estimated,** by HANZE's own notes: Greater Poland, Kuyavian-Pomeranian and Silesian in 1870 and 1900 (the part that was Russian or Austrian), southern Jutland in Denmark and Liège in Belgium in 1870 and 1900 (the part that was German), Montenegro in 1950 and 1960, San Marino in 1950, Albania in 1950 (between the counts of 1927 and 1955), Bosnia in 1900, 2000 and 2020, Kosovo in 2000 and 2020, and North Macedonia in 2020.
 - **Iceland in 1870** is one number for the whole country, because HANZE lets the capital grow like the south of the island.
 - **Bosnia:** the units do not fit our regions everywhere. We placed them by their main towns. Foča shares its number with Sarajevo-romanija, and Bijeljina with Vlasenica.
-- **Greece in 1907:** the district of Olympia counts with the Peloponnese, but lies in Dytiki Ellada today. HANZE has 15,000 more people in Ileia in 1910 than the old department of Elis without Olympia had in 1907.
+- **Greece in 1907:** the district of Olympia counts with the Peloponnese, but lies in Dytiki Ellada today. HANZE has 15,000 more people in Ileia in 1910 than the old department of Elis without Olympia had in 1907. Thessaly is without Elassona, which was [Ottoman until 1912](https://en.wikipedia.org/wiki/Elassona) (26,855 people in the Ottoman count of 1881 to 1893, about 7 %).
 - **Flevoland** is on our map only the old islands, 209 km². The numbers of 2000 and 2020 are those of the whole new province.
 - **Kosovo:** the units are the seven districts with Deçan in the district of Gjakova. Added up like this, the [people of 2011 by municipality](https://en.wikipedia.org/wiki/Municipalities_of_Kosovo) give exactly HANZE's seven numbers of its column "2011 C".
 

@@ -174,3 +174,16 @@ ESP,1900,Biscay (Vizcaya),ESP:Bizkaia,311361
 ESP,1900,Guipúzcoa,ESP:Gipuzkoa,195850
 ESP,1900,Alava,ESP:Álava,96385
 ESP,1900,Balearic Islands,ESP:Baleares,311649
+AUT,1900,Lower Austria (with Vienna),AUT:Niederösterreich,3100493
+AUT,1900,Upper Austria,AUT:Oberösterreich,809918
+AUT,1900,Salzburg,AUT:Salzburg,193247
+SCO,1901,Forfar,SCO:Angus; SCO:Dundee,284082
+SCO,1901,Fife and Clackmannan,SCO:Clackmannanshire; SCO:Fife,250869
+SCO,1901,Orkney,SCO:Orkney,28699
+SCO,1901,Shetland,SCO:Shetland Islands,28166
+SCO,1901,"Dumfries, Kirkcudbright and Wigtown",SCO:Dumfries and Galloway,144639
+SCO,1901,"Berwick, Peebles, Roxburgh and Selkirk",SCO:Scottish Borders,118050
+WAL,1901,Anglesea,WAL:Anglesey,50606
+WAL,1901,"Carnarvon, Merioneth, Denbigh and Flint",WAL:Conwy; WAL:Denbighshire; WAL:Flintshire; WAL:Gwynedd; WAL:Wrexham,387674
+WAL,1901,"Brecon, Montgomery and Radnor",WAL:Powys,138089
+WAL,1901,"Cardigan, Carmarthen and Pembroke",WAL:Carmarthenshire; WAL:Ceredigion; WAL:Pembrokeshire,284300

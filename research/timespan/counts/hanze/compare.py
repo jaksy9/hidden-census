@@ -15,7 +15,7 @@ from collections import defaultdict
 from pathlib import Path
 
 HERE = Path(__file__).parent
-NAMES = {"FRA": "France", "ITA": "Italy", "NLD": "Netherlands", "NOR": "Norway", "ESP": "Spain"}
+NAMES = {"FRA": "France", "ITA": "Italy", "NLD": "Netherlands", "NOR": "Norway", "ESP": "Spain", "AUT": "Austria", "SCO": "Scotland", "WAL": "Wales"}
 NOT_WHOLE = {"ESP": "without the Canary Islands and Ceuta", "SCO": "", "WAL": "", "IRL": ""}
 
 

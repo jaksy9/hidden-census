@@ -50,7 +50,7 @@ Its sheet "Sources" says for every country how the numbers were made. [hanze.py]
 - In 1870 France has one assumed growth rate for six departments around Paris, from 1876 on they are counted.
 - 1940 is often only an older census moved on, also in Czechia, France and Italy. It is not one of the years of our map.
 - For Estonia, Latvia, Lithuania and a part of Poland the Russian census of 1897 closes this gap. It is in the table now, by district.
-- HANZE is compared with printed censuses of about 1900 in six countries. In five it fits [within 5.3 %](counts/hanze/README.md#how-good-is-it) in every area that we could compare. In Sweden it is up to 19 % off, because it moved the counties to the borders of today, so there we use the counties of the statistics office.
+- HANZE is compared with printed censuses of about 1900 in nine countries. In six it fits [within 5.3 %](counts/hanze/README.md#how-good-is-it) in every area that we could compare. In Sweden it is up to 19 % off, because it moved the counties to the borders of today, so there we use the counties of the statistics office. In Scotland and Wales it is up to 12 and 22 % too low, because it divided the old counties by land, so there its numbers until 1960 are marked as estimates.
 - Its units have other borders than 12 of our regions, in Croatia, Bulgaria, Sweden, Hungary and Lithuania. [Where](counts/hanze/README.md#where-the-borders-differ)
 - Greece in 1900 is wrong in HANZE, 14 % above the census of 1896 and still 6 % above that of 1907. We use the census of 1907. Bolzano and Trento are not counted by region in 1910 either.
 - Silesian in Poland is not among the 155: only its east was Russian or Austrian, for the larger Prussian part HANZE has the German censuses by district.

@@ -124,7 +124,7 @@ def test_as_many_people_come_out_as_go_in():
 
 
 # part 2: HANZE 2 and single censuses. compared.csv and printed_1900.csv as they were when they had been checked
-CHECKED_2 = {"hanze/printed_1900.csv": "85a5ff816d8dde88", "hanze/units.csv": "7deb5071c6a19425", "hanze/counts.csv": "06370008fa3e5076", "hanze/places.csv": "c665523c4bc0efe4",
+CHECKED_2 = {"hanze/printed_1900.csv": "d733ba589e18f6ea", "hanze/units.csv": "7deb5071c6a19425", "hanze/counts.csv": "6fe5dbdff6d194c3", "hanze/places.csv": "c665523c4bc0efe4",
              "censuses/printed/ireland.csv": "254cb90d42e5e5e8", "hanze/cuts.csv": "6bc6b405f7debd42", "censuses/printed/sweden.csv": "74398caf48c66446", "censuses/printed/greece_1907.csv": "1475c194cae5c506"}
 
 
@@ -205,13 +205,17 @@ def test_around_1900_hanze_fits_the_printed_censuses():
             placed[r["count"], r["unit"]].add(r["region_id"])
     ours = [(placed[r["count"], r["unit"]], int(r["number"])) for r in table("hanze/counts.csv") if r["year"] == "1900"]
     rows = table("hanze/printed_1900.csv")
-    assert len(rows) == 175
+    assert len(rows) == 188
     # Sweden is the miss: up to 19 % off, so its own counties take the place of HANZE (censuses/)
     sweden = {r["unit"]: int(r["number"]) for r in table("censuses/counts.csv") if r["count"] == "Sweden 1900"}
     hanze = {r["region_id"]: int(r["number"]) for r in table("hanze/replaced.csv") if r["year"] == "1900" and r["region_id"].startswith("SWE:")}
     assert set(sweden) == set(hanze) and max(abs(hanze[k] / n - 1) for k, n in sweden.items()) > .19
     assert not [r for r in table("hanze/counts.csv") if r["unit"].startswith("SWE:") and int(r["year"]) < 2000]
+    off = {}
     for r in rows:
         want = set(r["region_id"].split("; "))
-        n = sum(number for regions, number in ours if regions <= want)
-        assert abs(n / int(r["people"]) - 1) < .06, r["printed_as"]
+        off[r["region_id"]] = sum(number for regions, number in ours if regions <= want) / int(r["people"]) - 1
+    # two more misses: old counties divided by land. So all of Scotland and Wales is marked as estimated until 1960
+    assert {k for k, d in off.items() if abs(d) >= .06} == {"SCO:Scottish Borders", "WAL:Powys"}
+    britain = [r for r in table("hanze/counts.csv") if r["unit"][:4] in ("SCO:", "WAL:") and int(r["year"]) < 2000]
+    assert len(britain) == 150 and {r["kind"] for r in britain} == {"estimate"}

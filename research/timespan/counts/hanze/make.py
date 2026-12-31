@@ -82,7 +82,7 @@ ROUGH = [
     ("KOS:", 2020, 2020, "people, estimated from the census of 2011"),
     ("MKD:", 2020, 2020, "people, estimated long after the last census of 2002"),
     ("FIN:", 1870, 1950, "people, 10 provinces, divided as around 1960"),
-    ("SCO:|WAL:", 1870, 1960, "people, old counties divided by their land"),
+    ("SCO:|WAL:", 1870, 1960, "people, estimated from old counties by their land"),
 ]
 PLAIN = "people"
 
