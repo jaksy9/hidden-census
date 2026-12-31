@@ -360,14 +360,14 @@ def test_part_4_draws_the_old_borders_of_poland_right():
 
 
 # part 5: eastern and south-eastern Europe near 1900
-CHECKED_5 = {"printed/bukovina_1930.csv": "a6b46cbbc3bfe9ae", "printed/bulgaria_1881.csv": "4b39a20f01b6c937",
-             "printed/galicia_1900.csv": "67e6e5c147b3c304", "printed/gotha_1900.csv": "d63846d2a42bcf5c",
-             "printed/hungary_1900.csv": "809d75ebbdcd3aca", "printed/poland_1897.csv": "4c00154136689e6b",
+CHECKED_5 = {"printed/bosnia_1895.csv": "78de5977ea8c7420", "printed/bukovina_1930.csv": "a6b46cbbc3bfe9ae", "printed/bulgaria_1881.csv": "4b39a20f01b6c937",
+             "printed/galicia_1900.csv": "67e6e5c147b3c304", "printed/gotha_1900.csv": "2cc8c1cc74375a66",
+             "printed/hungary_1900.csv": "b2f05ddaca8ae8cd", "printed/poland_1897.csv": "e0c6e174f16722b1",
              "printed/romania_1930.csv": "c7b569f021780965", "printed/serbia_1854.csv": "6ec2ba511c35232b",
              "printed/serbia_1900.csv": "e8f00b3ffe74ba2e", "printed/syrmia_1901.csv": "ceb341907ed09a98",
-             "printed/tyrol_1900.csv": "344c5cf9f4c5e5e3", "seats.csv": "6f0801204e05d036", "romania_villages.csv": "2c471f40cfc33a8f",
-             "serbia_places.csv": "6a9a0d9531108aa7", "serbia_parts.csv": "cdc454e8d93b1481", "divided.csv": "2a8332e586093a31",
-             "covered.csv": "bd76a896bf2b9849"}
+             "printed/tyrol_1900.csv": "344c5cf9f4c5e5e3", "seats.csv": "8e29bcdd6a2c4975", "romania_villages.csv": "2c471f40cfc33a8f",
+             "serbia_places.csv": "6a9a0d9531108aa7", "serbia_parts.csv": "cdc454e8d93b1481", "divided.csv": "069ce894e8d04a2e",
+             "covered.csv": "dd57b50cd12d7a96"}
 
 
 def test_part_5_is_the_checked_one_and_up_to_date():
@@ -396,8 +396,8 @@ def test_part_5_fits_the_map():
 
 
 def test_part_5_loses_nobody():
-    """Every district is divided completely, and what comes out of whole countries is what the books print.
-    Only pieces of less than 5 % of a region are left out: Herța in Ukraine, 5,835 people in Blagoevgrad (4,077 in 1881), 34,056 in Subcarpathian."""
+    """Every district is divided completely, and what comes out of whole countries is what the books print. Only the pieces named here
+    are left out: each is less than 5 % of the people of a region of today, and that region has its number from another table."""
     parts = defaultdict(float)
     for r in table("eastern_1900/divided.csv"):
         parts[r["land"], r["unit"]] += float(r["part"])
@@ -405,10 +405,19 @@ def test_part_5_loses_nobody():
     ours = defaultdict(int)
     for r in table("eastern_1900/counts.csv"):
         ours[r["count"]] += int(r["number"])
-    for count, printed, lost in (("Bulgaria 1900", 3744283, .002), ("Bosnia 1895", 1591036 - 22944, .001), ("Serbia 1900", 2492882, .001), ("Crete 1900", 310362, 0),
-                                 ("Romania 1899", 5912520, .003), ("Bulgaria 1880 and 1881", 2004023 + 815513, .002),
-                                 ("Galicia 1900", 7315489, .0001), ("Kingdom of Poland 1897", 8819340, .004)):
-        assert abs(ours[count] / printed - 1) <= lost, (count, ours[count], printed)
+    people = {r["unit"]: int(r["people"]) for r in table("eastern_1900/printed/hungary_1900.csv") if r["people"]}
+    hungary = sum(people[r["unit"]] * float(r["part"]) for r in table("eastern_1900/divided.csv") if r["land"] == "Hungary" and r["region_id"][:3] in ("ROU", "SRB", "UKR"))
+    syrmia = int(table("eastern_1900/printed/syrmia_1901.csv")[0]["people"])
+    vukovar, = (int(r["number"]) for r in table("hanze/counts.csv") if (r["count"], r["unit"]) == ("HANZE 2, 1900", "HRV:Vukovarsko-Srijemska"))
+    left_out = {"Hungary 1900": 13290, "Romania 1899": 13714, "Bulgaria 1900": 5835, "Bulgaria 1880 and 1881": 4077, "Serbia 1854": 1323, "Kingdom of Poland 1897": 34056}
+    printed = {"Hungary 1900": hungary + syrmia - vukovar, "Romania 1899": 5956690, "Bulgaria 1900": 3744283, "Bulgaria 1880 and 1881": 2004023 + 815513,
+               "Serbia 1854": next(int(r["people"]) for r in table("eastern_1900/printed/serbia_1854.csv") if r["district"] == "Total"),
+               "Kingdom of Poland 1897": 8819340, "Bosnia 1895": 1591036, "Serbia 1900": 2492882, "Crete 1900": 310362, "Galicia 1900": 7315489}
+    for count, n in printed.items():
+        assert abs(ours[count] + left_out.get(count, 0) - n) < .0005 * n, (count, ours[count], n)
+    run = subprocess.run([sys.executable, str(HERE / "eastern_1900" / "make.py"), "--check"], capture_output=True, text=True, encoding="utf-8").stdout
+    page = (HERE / "eastern_1900" / "README.md").read_text(encoding="utf-8")
+    assert all(f"{c}: {n:,} in" in run and f"{n:,}" in page for c, n in left_out.items()) and run.count(" in ") == len(left_out) + 1, run
 
 
 def test_part_5_the_way_of_dividing_beside_hanze_in_hungary():
@@ -417,7 +426,7 @@ def test_part_5_the_way_of_dividing_beside_hanze_in_hungary():
     hanze = {r["unit"]: int(r["number"]) for r in table("hanze/counts.csv") if r["count"] == "HANZE 2, 1900"}
     assert {"HUN:Hajdú-Bihar", "HUN:Szabolcs-Szatmár-Bereg", "HUN:Békés"} <= set(hanze) and len(people) > 80
     run = subprocess.run([sys.executable, str(HERE / "eastern_1900" / "compare.py")], capture_output=True, text=True, encoding="utf-8")
-    assert run.returncode == 0 and "mean miss: with the areas 4.7%, only the nearest town 7.2%" in run.stdout, run.stdout + run.stderr
+    assert run.returncode == 0 and "mean miss: with the areas 4.1%, only the nearest town 8.8%" in run.stdout, run.stdout + run.stderr
 
 
 def test_part_5_the_polish_districts_keep_their_old_border():

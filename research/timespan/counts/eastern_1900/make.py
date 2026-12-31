@@ -214,7 +214,7 @@ def poland():
 
 
 def bosnia():
-    """The census of 22 April 1895 by 52 districts, with the soldiers, like the other Austrian tables."""
+    """The census of 22 April 1895 by 52 districts, soldiers included."""
     rows, people, sums = read("bosnia_1895.csv"), {}, defaultdict(int)
     for r in rows:
         if int(r["soldiers"]) + int(r["civilians"]) != int(r["people"]):

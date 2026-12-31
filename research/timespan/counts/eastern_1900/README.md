@@ -1,6 +1,6 @@
 # The counts after 1800, part 5: eastern and south-eastern Europe near 1900
 
-Step 2 of the [plan](../../../../docs/plan-timespan.md). [HANZE 2](../../README.md#what-hanze-really-counted) has no real counts by region here before 1920 or 1930: it moves one later census back with one growth rate. So this part goes to the printed censuses of the time: 184 numbers for 186 regions, 176 of them with one number of their own.
+Step 2 of the [plan](../../../../docs/plan-timespan.md). [HANZE 2](../../README.md#what-hanze-really-counted) has no real counts by region here before 1920 or 1930: it moves one later census back with one growth rate. So this part goes to the printed censuses of the time: 184 numbers for 186 regions. 129 regions have a number of their own, the other 57 share an estimate for a whole province or country with their neighbours.
 
 **Nothing here changes the map.** `open_map/` still ends in 1800. These files wait for step 3.
 
@@ -11,14 +11,14 @@ Made on 31 December 2026 with an AI model, Claude. No historian has checked it.
 | Land | Year | Numbers | Estimates | What was printed |
 |---|---|---|---|---|
 | Kingdom of Romania | 1899 | 25 | 0 | 32 districts |
-| Transylvania, the Banat, Vojvodina, Transcarpathia | 1900 | 25 | 16 | 63 counties and 26 towns of Hungary, and Syrmia |
+| Transylvania, the Banat, Vojvodina, Transcarpathia | 1900 | 25 | 14 | 63 counties and 26 towns of Hungary, and Syrmia |
 | Bulgaria | 1900 | 28 | 27 | 12 departments |
 | Bulgaria and Eastern Rumelia | 1881, 1880 | 28 | 28 | 14 districts and 6 departments |
 | Serbia | 1900 | 17 | 7 | 81 districts (srez) and Belgrade |
 | Serbia | 1854 | 13 | 13 | 17 districts and Belgrade |
 | Galicia (now Poland and Ukraine) | 1900 | 6 | 1 | 80 districts |
 | Kingdom of Poland | 1897 | 9 | 4 | 77 districts |
-| Bosnia and Herzegovina | 1895 | 15 | 15 | 6 districts (Kreise) |
+| Bosnia and Herzegovina | 1895 | 15 | 6 | 52 districts, 3 of them cities |
 | Provinces of the Ottoman Empire | printed 1904 | 8 | 8 | one estimate for each province: Kosovo, Albania, North Macedonia, northern Greece, Thrace, Istanbul |
 | Montenegro | printed 1904 | 1 | 1 | one number |
 | Bukovina, Bolzano, Trento, Trieste, Gorizia | 1900 | 6 | 3 | Austrian lands, and the districts of Tyrol |
@@ -28,7 +28,7 @@ Made on 31 December 2026 with an AI model, Claude. No historian has checked it.
 |---|---|
 | `printed/` | the tables as they stand in the books, with the pages, the printed totals and notes on misprints |
 | `counts.csv`, `places.csv` | the numbers by region, in the form of `open_map/`. `part` is the part of a region's people that a unit holds: less than 5 % counts as nothing, more than 95 % as all |
-| `seats.csv` | 969 towns of old districts, with their number in GeoNames |
+| `seats.csv` | which towns stand for which old district, with their numbers in GeoNames: 997 rows, 891 places. For 16 Serbian districts it is a landscape or a mountain instead of a town |
 | `divided.csv`, `covered.csv` | which part of each district lies in which region, and which part of each region lay in the old land |
 | `romania_villages.csv` | 8,597 villages and towns of 1930 with their county of then and now, only as weights |
 | `serbia_places.csv`, `serbia_parts.csv` | the 81 Serbian districts: where they stand on the printed map, and which part of them lies in which region |
@@ -39,7 +39,7 @@ The sources and their licences stand in [sources.csv](../sources.csv).
 
 ## Do the tables add up?
 
-`make.py` stops if a table misses its printed total. These fit: Romania 5,912,520, Bulgaria 3,744,283, Bosnia 1,591,036, Serbia 2,492,882, Crete 310,362, all nine governorates of the Kingdom of Poland (8,819,340; the tenth, Suwałki, is in [part 1](../README.md)), and Hungary by its seven parts. Five books are wrong by themselves, and we read every digit of those tables twice:
+`make.py` stops if a table misses its printed total. These fit: Romania 5,956,690, Bulgaria 3,744,283, Bosnia 1,591,036 (each of the six Kreise too, people and land), Serbia 2,492,882, Crete 310,362, all nine governorates of the Kingdom of Poland (8,819,340; the tenth, Suwałki, is in [part 1](../README.md)), and Hungary by its seven parts. Five tables in three books are wrong by themselves, and we read every digit of them twice:
 
 | Table | The rows give | The book prints |
 |---|---|---|
@@ -57,11 +57,11 @@ We found no map of these districts that we may use, only a small printed one of 
 
 - **Serbia 1900:** the census has a drawing of its 81 districts. The script bends it onto the borders of today until all 51 towns that we know lie in their district, and then moves the borders until every district has its printed area.
 - **Kingdom of Romania 1899:** its districts kept nearly the same borders until 1930, and the census of 1930 lists every village. We found 8,597 of them and their county of today. The program misreads some numbers, so they only serve as weights.
-- **All others:** every cell of our map goes to the district with the nearest town. Then districts that come out too small grow and those too large shrink, until each has about its printed area. The people of a district are spread like those of HYDE 3.5 in 1800, inside Romania like those of the villages of 1930. The districts of Bulgaria in 1881 and Serbia in 1854 and the Ottoman provinces have no good areas, so there the nearest town decides alone.
+- **All others:** every cell of our map goes to the district with the nearest town. A city that was counted apart first gets the cells around it, as many as its printed area fills, and its people go to its region whole. Then districts that come out too small grow and those too large shrink, until each has about its printed area. The people of a district are spread like those of HYDE 3.5 in 1800, inside Romania like those of the villages of 1930. The districts of Bulgaria in 1881 and Serbia in 1854 and the Ottoman provinces have no good areas, so there the nearest town decides alone.
 
-**The Banat needed a correction.** With HYDE's people too much of it came out on the Romanian side: 667,000 in Timiș in 1900, against 560,000 in 1930. So the counties of Temes and Torontál now give Serbia the same part of the Banat as in 1857 (35.8 %, [part 4](../before_1870/README.md)). Timiș has 613,000 with that, which is probably still too high.
+**The Banat needed two corrections.** The Tisza is its border: its counties give nothing to the regions west of the river, and the county of Bács-Bodrog gives nothing to those east of it (but Severno-Banatski, which lies on both sides). And with HYDE's people too much of it came out on the Romanian side: 634,000 in Timiș in 1900, against 560,000 in 1930. So the counties of Temes and Torontál now give Serbia the same part of the Banat as in 1857 (35.8 %, [part 4](../before_1870/README.md)). Timiș has 568,000 with that.
 
-**When a number is an `estimate`:** when the step with the areas changes it by more than a tenth, when less than half of it comes from districts that lie mostly inside the region, or when the book itself only estimates. That is so for 122 of the 184 numbers. Bulgaria in 1900 has 12 large departments for 27 regions, so nearly all its numbers rest on where HYDE puts the people.
+**When a number is an `estimate`:** when the step with the areas changes it by more than a tenth, when less than half of it comes from districts that lie mostly inside the region, or when the book itself only estimates. That is so for 112 of the 184 numbers. Bulgaria in 1900 has 12 large departments for 28 regions (26 of today's Bulgaria and 2 in Serbia), so nearly all its numbers rest on where HYDE puts the people.
 
 ## How good is it?
 
@@ -69,39 +69,42 @@ We found no map of these districts that we may use, only a small printed one of 
 
 | Region | HANZE 1900 | With the areas | Only the nearest town |
 |---|---|---|---|
-| Hajdú-Bihar | 364,908 | +4.8 % | -4.8 % |
-| Szabolcs-Szatmár-Bereg | 384,060 | -6.1 % | +6.7 % |
-| Békés | 389,095 | +3.1 % | -10.2 % |
-| Mean miss | | **4.7 %** | 7.2 % |
+| Hajdú-Bihar | 364,908 | +3.1 % | -9.2 % |
+| Szabolcs-Szatmár-Bereg | 384,060 | -3.8 % | +9.5 % |
+| Békés | 389,095 | +5.4 % | -7.7 % |
+| Mean miss | | **4.1 %** | 8.8 % |
 
-Three regions on a plain are a small test, and we had seen it when we chose. In the mountains it may be worse.
+Three regions on a plain are a small test, and we had seen it when we chose the way with the areas. In the mountains it may be worse.
 
-**Growth until 1930.** 73 regions or groups have a number in HANZE 2 in 1930. In the middle they grow by 1.0 % a year. Eight lie outside 0 to 1.8 %: Bucharest with Ilfov, Belgrade and Sofia grew fast as capitals, Constanța and Călărași lie in the south-eastern plain that was settled late, Lovech is an estimate, and Timiș and Caraș-Severin shrank. The last two are the Banat, where our numbers are probably too high.
+**Growth until 1930.** 73 regions or groups have a number in HANZE 2 in 1930. In the middle they grow by 1.0 % a year. Seven lie outside 0 to 1.8 %: Bucharest with Ilfov, Belgrade and Sofia grew fast as capitals, Constanța and Călărași lie in the south-eastern plain that was settled late, Lovech is an estimate, and Caraș-Severin shrank a little. It lies in the Banat like Timiș, which did not grow either.
 
 ## Read with care
 
 - **The Ottoman provinces are estimates of the time, not counts,** and the almanac does not say of which year. Kosovo's 30 regions share one number with parts of Serbia, Montenegro, Albania, Bulgaria and North Macedonia. Which part of a region lay in which province follows the nearest town.
 - **Istanbul** is the European side only. It gets the part that this side had of the province in 1927.
-- **Bosnia** has 6 districts for 15 regions, and 22,944 soldiers are left out.
+- **Bosnia:** the numbers include 22,944 soldiers, each in the district that counted them.
+- **Bulgaria in 1881:** the 14 districts are those of 23 August 1882. The book gives them the people of 1 January 1881.
 - **Serbia in 1854** is rounded in the book, and the border of then, south of Aleksinac and Kruševac, follows the nearest town.
 - **Bukovina** is divided like its people in 1930, Gorizia like its people in 1857, and the Serbian part of Syrmia (without our region Vukovar, by HANZE 1900) like its people in 1857.
 - **The almanac of 1902** has 888 people more for Serbia than the census book. We take the book.
 - **Trieste** is the city with its land in the borders of then. The province of today is a little different.
-- **Herța,** Ukrainian today, belonged to the Romanian district of Dorohoi. Its people, about 14,000, are left out of Chernivtsi. So are two more pieces that hold less than 5 % of a region: 34,000 people of the Russian strip in Subcarpathian and 6,000 of the Bulgarian one in Blagoevgrad (4,000 in 1881).
+- **Left out,** because they are less than 5 % of the people of a region of today, and that region has its number from another table: at least 13,714 people of Herța in Chernivtsi (Ukrainian today, then in the Romanian district of Dorohoi; we did not find all its villages), 34,056 of the Russian strip in Subcarpathian, 13,290 around Orșova in Mehedinți (then Hungarian), 5,835 of the Bulgarian strip in Blagoevgrad in 1900 and 4,077 in 1881, and 1,323 in Toplicki in 1854. `make.py` prints this list.
+- **Numbers that fall where people should grow in number.** Istanbul has 986,034 in 1900 and 623,186 in 1927: the first is an estimate of the almanac, not a count. Satu Mare has 196,055 in 1857 and 188,000 in 1900, Srednje-Banatski 167,002 and 157,025, Zapadno-Bački 149,180 and 146,769. There the old districts were divided in two different ways, so do not read it as a loss.
+- **Bosnia has a second number** in [part 2](../hanze/README.md): HANZE's estimate of 1,657,623 for 1900, for the whole country. Take the census.
 - **Three regions of Poland have a second number:** Greater Poland, Silesian and Kuyavian-Pomeranian stand in [part 2](../hanze/README.md) as a whole, with an estimate for their Russian and Austrian part. Here are printed numbers for those parts alone.
 
 ## What is missing
 
 - **Near 1850:** Bulgaria (its first count here is of 1880 and 1881), southern Serbia, Kosovo, Bosnia, Albania, North Macedonia, Montenegro, northern Greece and Turkey. The Almanach de Gotha of 1855 has one rough number each for some of them. Wallachia, Moldavia and the Dobruja have numbers of 1844 on the open map already.
 - **Near 1900:** with this part nine regions of Europe are left without a number between 1890 and 1911: Balıkesir, Bursa and Yalova in Turkey, Kaliningrad, four in Andorra, and Melilla. The coast of Montenegro, three quarters of our region Cetinje, was Austrian and is left out. So is Samos, a third of Voreio Aigaio.
-- **A better table for Bosnia exists:** the census of 1910 has 54 districts. The [library of Slovenia](https://www.dlib.si/details/URN:NBN:SI:doc-NNGU1FYP) has the book, but its server breaks off our download.
+- **Not used yet:** the [Bosnian census of 1910](https://archive.org/details/bosnienvolkszahlung1910), and the list of all places in that of 1895, with which the districts could be divided better.
 
 ## Our map of 1800 beside these counts
 
-In the middle the numbers near 1900 are 2.2 times those of our map in 1800, and those of 1854 and 1881 1.5 times. [odd_1800.csv](../hanze/odd_1800.csv) gets five more lines, for the repair that jaksy9 decided on 31 December 2026. For counts after 1875 it lists only what is at least 4 times 1800, or no more than 1800:
+In the middle the numbers near 1900 are 2.3 times those of our map in 1800, and those of 1854 and 1881 1.5 times. [odd_1800.csv](../hanze/odd_1800.csv) gets five more lines, for the repair that jaksy9 decided on 31 December 2026. For counts after 1875 it lists only what is at least 4 times 1800, or no more than 1800:
 
 - **Probably too low in 1800:** the islands of the Aegean (6.3 times), Ialomița (5.3), Montenegro (4.7).
-- **Probably too high in 1800:** Burgas and Smolyan. They had fewer people in 1880 than our map gives them in 1800. The war of 1877 is one more reason, and the numbers of 1880 are estimates.
+- **Probably too high in 1800:** Burgas and Smolyan. They had fewer people in 1880 than our map gives them in 1800. The war of 1877 is one more reason, and the numbers of 1880 are estimates. Belgrade is a small case of the same: 107,213 people in 1854 in the 89 % of the region that were Serbian, and 120,768 there on our map in 1800.
 
 ## Repeat it
 
@@ -116,4 +119,4 @@ python research/timespan/counts/hanze/compare.py --odd
 
 All books lie in the private data set too.
 
-Made with: code `d0c9cbe5202c890dd95d1b259874e249c633cebe`, private data set `d1225ada56da71e135b1c7984fd01a8d16455602`.
+Made with: code `be5cb92816de958fcd0dbc6b0561a79a24b6c300`, private data set `eb9a2318c932f505d96d1056852ecb8b75d8afb5`.
