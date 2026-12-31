@@ -1,19 +1,21 @@
 """China in the open map: takes it over from a run of the pipeline, and works out its hidden counts.
 
     bash research/atlas/all.sh open                                             works out the open map in the work folder
-    HIDDEN_CENSUS_MAP=open python open_map/how_it_was_made/china_rows.py        takes over the rows of China, and nothing else
+    python open_map/how_it_was_made/china_rows.py                               takes over the rows of China, and nothing else
     python -m hidden_census rebuild --save                                      works out the map again
-    HIDDEN_CENSUS_MAP=open python open_map/how_it_was_made/china_rows.py tests  the 7 hidden counts of China, into tests.csv
+    python open_map/how_it_was_made/china_rows.py tests                         the 7 hidden counts of China, into tests.csv
 
 Only China, because Italy and Austria have older counts here that the pipeline does not know (older_counts.py).
 The public code cannot repeat the tests of China, because the borders of the old units may not be passed on. The rule is the same. Only the shares in the counted years are worked out here, again for every test, because a hidden count must not leave a trace in them."""
 import json
+import os
 import sys
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
+os.environ["HIDDEN_CENSUS_MAP"] = "open"   # without it the tests would silently be those of the full map
 REPO = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(REPO), str(REPO / "research/atlas")]
 import method

@@ -4,6 +4,7 @@
     python open_map/how_it_was_made/hyde_rows.py                 takes over what comes from HYDE, and nothing else
     python -m hidden_census rebuild --save                       works out the map again
     python open_map/how_it_was_made/hyde_rows.py tests           hides every count again and writes tests.csv
+    python open_map/how_it_was_made/china_rows.py tests          the seven hidden counts of China, into tests.csv
     python open_map/how_it_was_made/hyde_rows.py before          every hidden count with the map before and now, in hyde_rows_tests.csv
 
 What comes from HYDE: the people of HYDE in every region (hyde.csv, and rounded beside our numbers in estimates.csv), the totals of countries that rest on HYDE (countries.csv), and the one
