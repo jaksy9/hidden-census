@@ -17,7 +17,7 @@ HERE = Path(__file__).parent
 OPEN = HERE.parents[3] / "open_map"
 counts = [["country", "count", "year", "unit", "number", "counted", "kind", "source_id"]]
 places = [["country", "count", "unit", "region_id", "part"]]
-AMAMI = 219048 / 917875     # the part of the people of our region Ryukyu that lived on Amami in 1950
+AMAMI_1873 = 108426         # registered people. The register of 1872 has them in Satsuma, our map in Ryukyu
 
 
 def read(name):
@@ -39,52 +39,93 @@ def jpn(region):
     return "JPN:" + region.replace("_", " ")
 
 
-def japan_by_province(count, year, people, amami_with, counted, source):
-    """Until 1950 Amami was counted with a province of Kyushu. On our map it belongs to Ryukyu."""
-    for region, number in people.items():
-        if region == amami_with:
-            add("Japan", count, year, region + " with Amami", number, {jpn(region): 1, "JPN:Ryukyu": AMAMI}, counted, source)
-        elif region == "Ryukyu":
-            add("Japan", count, year, "Ryukyu without Amami", number, {"JPN:Ryukyu": 1 - AMAMI}, counted, source)
+def pieces(prefectures, provinces):
+    """How many people of a province lived in which prefecture, if both totals are known: {(prefecture, province): people}
+
+    A prefecture or a province with only one unknown piece settles this piece. So one follows from the other, and at the end all totals must fit.
+    """
+    found, unknown = {}, {(a, b) for a, (_, inside) in prefectures.items() for b in inside}
+    while unknown:
+        for a, b in sorted(unknown):
+            if sum(x == a for x, _ in unknown) == 1:
+                found[a, b] = prefectures[a][0] - sum(n for (x, _), n in found.items() if x == a)
+            elif sum(y == b for _, y in unknown) == 1:
+                found[a, b] = provinces[b] - sum(n for (_, y), n in found.items() if y == b)
+            else:
+                continue
+            unknown.remove((a, b))
+            break
         else:
-            add("Japan", count, year, region.replace("_", " "), number, [jpn(region)], counted, source)
+            raise SystemExit(f"the totals do not settle {sorted(unknown)}")
+    for a, (number, _) in prefectures.items():
+        same(a, sum(n for (x, _), n in found.items() if x == a), number)
+    for b, number in provinces.items():
+        same(b, sum(n for (_, y), n in found.items() if y == b), number)
+    if min(found.values()) < 0:
+        raise SystemExit("a prefecture has more people than its provinces")
+    return found
 
 
 def japan():
-    rows = read("japan_1872.csv")
-    total, rows = rows[-1], rows[:-1]
-    region = {r["province"]: r["region"] for r in rows}
+    old = read("japan_1872.csv")
+    total, old = old[-1], old[:-1]
+    region = {r["province"]: r["region"] for r in old}
     region |= dict.fromkeys(["磐城", "岩代", "陸前", "陸中"], "Mutsu") | dict.fromkeys(["羽前", "羽後"], "Dewa")
     region |= dict.fromkeys("渡島 後志 石狩 天塩 北見 胆振 日高 十勝 釧路 根室 千島".split(), "Ezo") | {"小笠原島": ""}
-    same("Japan 1872", sum(int(r["registered_1872"]) for r in rows), int(total["registered_1872"]))
-    same("Japan 1873", sum(int(r["registered_1873"]) for r in rows), int(total["registered_1873"]))
-    japan_by_province("Japan 1872", 1872, {r["region"]: int(r["registered_1872"]) for r in rows if r["region"]}, "Satsuma", "registered people", "japan1872")
+    same("Japan 1872", sum(int(r["registered_1872"]) for r in old), int(total["registered_1872"]))
+    same("Japan 1873", sum(int(r["registered_1873"]) for r in old), int(total["registered_1873"]))
 
     rows = read("japan_1898.csv")
     total, rows = rows[-1], rows[:-1]
     for column in ("registered_men", "registered_women", "registered", "present_men", "present_women", "present", "households"):
         same("Japan 1898, " + column, sum(int(r[column]) for r in rows), int(total[column]))
+    # In 1897 some villages of Kagoshima changed their province. Our regions have the borders after that
+    villages = read("japan_1898_kagoshima.csv")
+    for column in ("registered", "present"):
+        for district in ("伊佐", "囎唹"):
+            same(f"Japan 1898, {district}", *(sum(int(r[column]) for r in villages if r["district"] == district and (r["village"] == "total") == t) for t in (False, True)))
+    amami = villages[-1]
+    moved = Counter()
+    for r in villages[:-1]:
+        if r["village"] != "total" and r["province_in_1872"] != r["province_in_1898"]:
+            moved[r["province_in_1872"]] += int(r["registered"])
+
+    people = Counter()
+    for r in old:
+        if r["region"]:
+            people[r["region"]] += int(r["registered_1872"])
+    everybody = sum(people.values())
+    registered = {r["province"]: int(r["registered"]) for r in rows}
+    from_hyuga = moved["日向"] / (registered["日向"] + moved["日向"])
+    from_osumi = moved["大隅"] / (registered["大隅"] - int(amami["registered"]) - moved["日向"] + moved["大隅"])
+    from_hyuga, from_osumi = round(people["Hyuga"] * from_hyuga), round(people["Osumi"] * from_osumi)
+    people["Hyuga"] -= from_hyuga
+    people["Osumi"] += from_hyuga - from_osumi
+    people["Satsuma"] += from_osumi - AMAMI_1873
+    people["Ryukyu"] += AMAMI_1873
+    counted = dict.fromkeys(("Hyuga", "Osumi", "Satsuma"), "registered people, estimate in the borders of 1897") | {"Ryukyu": "registered people, Amami a year later"}
+    same("Japan 1872, regions", sum(people.values()), everybody)
+    for name, number in people.items():
+        add("Japan", "Japan 1872", 1872, name.replace("_", " "), number, [jpn(name)], counted.get(name, "registered people"), "japan1872")
+
     # Where people lived is not where they were registered, in Hokkaido and the cities least of all. But too many people stand in the list of
-    # those present, because moving out was often not reported. The office corrected this by prefecture. A province gets the correction
-    # of its prefecture where the prefecture is made of whole provinces, and that of all other prefectures together where it is not
+    # those present, because moving out was often not reported. The office corrected this by prefecture, and every piece of a province
+    # gets the correction of its prefecture
     table = read("japan_1898_prefectures.csv")
     printed, table = table[-1], table[:-1]
     for column in ("present", "present_corrected"):
         same("Japan 1898 by prefecture, " + column, sum(int(r[column]) for r in table), int(printed[column]))
-    present = {r["province"]: int(r["present"]) for r in rows}
-    right, rest = {}, [0, 0]
-    for r in table:
-        whole = r["whole_provinces"].split()
-        if whole:
-            same("Japan 1898, " + r["prefecture"], sum(present[p] for p in whole), int(r["present"]))
-            right |= dict.fromkeys(whole, int(r["present_corrected"]) / int(r["present"]))
-        else:
-            rest = [rest[0] + int(r["present"]), rest[1] + int(r["present_corrected"])]
+    found = pieces({r["prefecture"]: (int(r["present"]), r["provinces"].split()) for r in table}, {r["province"]: int(r["present"]) for r in rows})
+    correction = {r["prefecture"]: int(r["present_corrected"]) / int(r["present"]) for r in table}
     people = Counter()
-    for p, number in present.items():
-        people[region[p]] += number * right.get(p, rest[1] / rest[0])
+    for (prefecture, province), number in found.items():
+        people[region[province]] += number * correction[prefecture]
+    islands = int(amami["present"]) * correction["鹿児島県"]
+    people["Osumi"] -= islands
+    people["Ryukyu"] += islands
     del people[""]          # Ogasawara lies outside our map
-    japan_by_province("Japan 1898", 1898, {p: round(n) for p, n in people.items()}, "Osumi", "people present, corrected for moves that were not reported", "japan1898")
+    for name, number in people.items():
+        add("Japan", "Japan 1898", 1898, name.replace("_", " "), round(number), [jpn(name)], "people present, corrected for moves that were not reported", "japan1898")
 
     people = Counter()
     for r in read("japan_1950.csv"):
@@ -128,24 +169,23 @@ def japan():
 
 def korea():
     rows = read("korea.csv")
-    # misprint of the year book: rows and columns fit with the second number
-    right = {(1935, "South Keisho", "foreigners"): 1164, (1938, "South Keisho", "koreans"): 2132901, (1938, "North Kankyo", "foreigners"): 7956}
-    slip = {(1938, "koreans"): 100, (1938, "total"): 100}       # the printed sum is too low by this
+    # misprints of the year books: rows and columns fit with these numbers
+    right = {(1935, "South Keisho", "foreigners"): 1164, (1938, "South Keisho", "koreans"): 2132801, (1938, "South Keisho", "total"): 2225467, (1938, "North Kankyo", "foreigners"): 7956}
     for r in rows:
-        for c in ("koreans", "japanese", "foreigners"):
-            r[c] = right.get((int(r["year"]), r["province"], c), int(r[c]))
+        for c in ("koreans", "japanese", "foreigners", "total"):
+            r[c] = right.get((int(r["year"]), r["province"], c), int(r[c] or 0))
     for year in (1911, 1935, 1938):
         table = [r for r in rows if int(r["year"]) == year]
         total, table = table[-1], table[:-1]
         for c in ("koreans", "japanese", "foreigners"):
-            same(f"Korea {year}, {c}", sum(r[c] for r in table), total[c] + slip.get((year, c), 0))
+            same(f"Korea {year}, {c}", sum(r[c] for r in table), total[c])
         people = Counter()
         for r in table:
             people[r["regions"]] += r["koreans"] + r["japanese"] + r["foreigners"]
             if r["total"]:
-                same(f"Korea {year}, {r['province']}", r["koreans"] + r["japanese"] + r["foreigners"], int(r["total"]))
+                same(f"Korea {year}, {r['province']}", r["koreans"] + r["japanese"] + r["foreigners"], r["total"])
         if total["total"]:
-            same(f"Korea {year}", sum(people.values()), int(total["total"]) + slip.get((year, "total"), 0))
+            same(f"Korea {year}", sum(people.values()), total["total"])
         if year != 1935:        # 1935 only checks the other two
             for name, number in people.items():
                 add("Korea", f"Korea {year}", year, name, number, ["KOR:" + n for n in name.split()], "registered people", f"korea{year}")
@@ -188,16 +228,21 @@ def china():
         if r["millions_1850"]:
             group = "Xinjiang, Tibet and Qinghai" if r["province"] in ("Xinjiang", "Tibet", "Qinghai") else "Manchuria and Inner Mongolia" if r["province"] in ("Liaoning", "Jilin", "Heilongjiang", "Inner Mongolia") else "China"
             add(group, "China 1850", 1850, r["province"], round(float(r["millions_1850"]) * 1e6), regions[r["province"]].values(), "people, estimate", "broadberry2026")
+        how = {"Sichuan": "people over 6 years, estimate of the viceroy", "Shanxi": "people over 6 years, estimate, some districts are missing in the reports"}
         if r["people_1910"] and r["province"] in regions:
             # the three provinces of the north-east had other borders than today, so they are one unit here
             if r["province"] not in ("Liaoning", "Jilin", "Heilongjiang"):
-                add("Xinjiang, Tibet and Qinghai" if r["province"] == "Xinjiang" else "China", "China 1910", 1910, r["province"], int(r["people_1910"]), regions[r["province"]].values(), "people over 6 years, estimate from households", "rockhill1912")
+                add("Xinjiang, Tibet and Qinghai" if r["province"] == "Xinjiang" else "China", "China 1910", 1910, r["province"], int(r["people_1910"]), regions[r["province"]].values(), how.get(r["province"], "people over 6 years, estimate from households"), "rockhill1912")
     north = sum(int(r["people_1910"]) for r in rows if r["province"] in ("Liaoning", "Jilin", "Heilongjiang"))
     add("Manchuria and Inner Mongolia", "China 1910", 1910, "Liaoning, Jilin and Heilongjiang", north, ["CHN:Liaoning", "CHN:Jilin", "CHN:Heilongjiang"], "people over 6 years, estimate from households", "rockhill1912")
 
     # 1,704 counties about 1919, added up to the prefectures of 1820
     rows, printed = read("china_1919.csv"), read("china_1919_circuits.csv")
-    slips = {("Honan", "河洛道"): -9000, ("Kwangtung", "粵海道"): -72, ("Shantung", "濟南道"): 100000, ("Kirin", "依蘭道"): 1375}
+    # two misprints. The rate of school children in the next column of the book fits only with the second number, and so does the sum of the circuit
+    right = {("Honan", "宜陽"): 198188, ("Shantung", "霑化"): 154787}
+    slips = {("Kwangtung", "粵海道"): -72, ("Kirin", "依蘭道"): 1375}      # not explained, and the book leaves 寶清 out of its sum
+    for r in rows:
+        r["people"] = right.get((r["province"], r["county"]), int(r["people"]))
     circuit, people, names, fengtien = Counter(), Counter(), {}, Counter()
     for r in rows:
         circuit[r["province"], r["circuit"]] += int(r["people"])
@@ -214,7 +259,7 @@ def china():
             continue                                        # only a corner of them was counted
         north = names[region] in ("Liaoning", "Jilin")
         add("Manchuria and Inner Mongolia" if north else "China", "China 1919", 1919, region, number,
-            {region: 0.875 if names[region] == "Liaoning" else 1}, "people, official estimate", "occupation1922")
+            {region: 0.839 if names[region] == "Liaoning" else 1}, "people, official estimate", "occupation1922")
 
     # the north-east in 1940
     rows = read("manchuria_1940.csv")
@@ -235,13 +280,13 @@ def china():
             number["Liaoning"] += r["people"] - jilin
         else:
             number[r["regions"]] += r["people"]
-    number["Liaoning"] += 1225570           # the leased land of Kwantung (Dalian) at the end of 1938
+    number["Liaoning"] += 1225570           # the leased land of Kwantung (Dalian) at the end of 1938, page 117. Its four parts there add up to 9,000 more
     add("Manchuria and Inner Mongolia", "China 1940", 1940, "Liaoning", number["Liaoning"], {"CHN:Liaoning": 0.93}, "people, estimate where a border of today cuts the province of Fengtien", "manchoukuo1942")
     add("Manchuria and Inner Mongolia", "China 1940", 1940, "Jilin and Heilongjiang", number["Jilin Heilongjiang"], ["CHN:Jilin", "CHN:Heilongjiang"], "people, estimate where a border of today cuts the province of Fengtien", "manchoukuo1942")
 
 
 
-# the counties of the province of Fengtien in 1940 (year book of 1942, pages 153 and 154) that the table of 1919 has
+# the counties of the province of Fengtien in 1940 (year book of 1942, pages 153 to 156) that the table of 1919 has
 FENGTIEN_1940 = set("瀋陽 鐵嶺 開原 東豐 西豐 西安 營口 遼陽 新民 遼中 蓋平 海城 興京 撫順 本溪 海龍 復縣 遼源 昌圖 康平 梨樹 法庫 雙山".split())
 
 

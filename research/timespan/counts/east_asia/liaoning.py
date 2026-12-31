@@ -2,7 +2,7 @@
 
   python research/timespan/counts/east_asia/liaoning.py FOLDER     FOLDER holds the files of the private data set
 
-The west of the province, around Chaoyang, then belonged to Jehol, which stands in neither table: in 1919 without all of it, in 1940 without its western half.
+The west of the province, around Chaoyang and Fuxin, then belonged to Jehol, and Jehol stands in neither table. In 1940 only its western half did.
 The people are those of HYDE 3.5 in 1800, the counties those of geoBoundaries in 2017. make.py uses the two numbers that this script prints.
 Needs numpy and shapely.
 """
@@ -17,8 +17,8 @@ from shapely import contains_xy
 from shapely.geometry import shape
 from shapely.ops import unary_union
 
-WEST = ("Chaoyang", "Beipiao", "Lingyuan", "Jianping", "Harqin", "Kala", "Kelaqin", "Jianchang")
-IN_1940 = ("Chaoyang", "Beipiao")       # then in the province of Chinchow, which the table has
+WEST = ("Chaoyang", "Beipiao", "Lingyuan", "Jianping", "Harqin", "Kala", "Kelaqin", "Jianchang", "Fuxin", "Qinghemen")
+IN_1940 = ("Chaoyang", "Beipiao", "Fuxin", "Qinghemen")       # then in the province of Chinchow, which the table has
 
 
 def main(folder):
