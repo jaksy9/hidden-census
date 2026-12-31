@@ -424,7 +424,8 @@ Western Galicia,Jasło,Strzyzow,POL:Subcarpathian,1.0,1.0,1.0
 Western Galicia,Jasło,Zmigrod,POL:Lesser Poland,0.0,0.627,0.314
 Western Galicia,Jasło,Zmigrod,POL:Subcarpathian,1.0,0.373,0.686
 Western Galicia,Krakau,Chrzanow,POL:Lesser Poland,1.0,1.0,1.0
-Western Galicia,Krakau,Jaworzno,POL:Silesian,1.0,1.0,1.0
+Western Galicia,Krakau,Jaworzno,POL:Lesser Poland,0.0,0.223,0.112
+Western Galicia,Krakau,Jaworzno,POL:Silesian,1.0,0.777,0.888
 Western Galicia,Krakau,Krzeszowice,POL:Lesser Poland,1.0,1.0,1.0
 Western Galicia,Krakau,Liszki,POL:Lesser Poland,1.0,1.0,1.0
 Western Galicia,Krakau,Mogiła,POL:Lesser Poland,1.0,1.0,1.0
@@ -452,8 +453,8 @@ Western Galicia,Sandec,Tymbark,POL:Lesser Poland,1.0,1.0,1.0
 Western Galicia,Tarnów,Dąbrowa,POL:Lesser Poland,1.0,1.0,1.0
 Western Galicia,Tarnów,Dembica,POL:Subcarpathian,1.0,1.0,1.0
 Western Galicia,Tarnów,Kolbuszów,POL:Subcarpathian,1.0,1.0,1.0
-Western Galicia,Tarnów,Mielec,POL:Lesser Poland,0.0,0.093,0.047
-Western Galicia,Tarnów,Mielec,POL:Subcarpathian,1.0,0.907,0.953
+Western Galicia,Tarnów,Mielec,POL:Lesser Poland,0.0,0.068,0.034
+Western Galicia,Tarnów,Mielec,POL:Subcarpathian,1.0,0.932,0.966
 Western Galicia,Tarnów,Pilsno,POL:Lesser Poland,0.0,0.381,0.191
 Western Galicia,Tarnów,Pilsno,POL:Subcarpathian,1.0,0.619,0.809
 Western Galicia,Tarnów,Ropczyce,POL:Subcarpathian,1.0,1.0,1.0
@@ -2102,8 +2103,8 @@ Prussia,Marienwerder,Rosenberg,POL:Kuyavian-Pomeranian,0.0,0.06,0.03
 Prussia,Marienwerder,Rosenberg,POL:Pomeranian,0.0,0.417,0.209
 Prussia,Marienwerder,Rosenberg,POL:Warmian-Masurian,1.0,0.522,0.761
 Prussia,Marienwerder,Löbau,POL:Warmian-Masurian,1.0,1.0,1.0
-Prussia,Marienwerder,Strassburg,POL:Kuyavian-Pomeranian,1.0,0.915,0.957
-Prussia,Marienwerder,Strassburg,POL:Warmian-Masurian,0.0,0.085,0.043
+Prussia,Marienwerder,Strassburg,POL:Kuyavian-Pomeranian,1.0,0.854,0.927
+Prussia,Marienwerder,Strassburg,POL:Warmian-Masurian,0.0,0.146,0.073
 Prussia,Marienwerder,Thorn,POL:Kuyavian-Pomeranian,1.0,1.0,1.0
 Prussia,Marienwerder,Culm,POL:Kuyavian-Pomeranian,1.0,1.0,1.0
 Prussia,Marienwerder,Graudenz,POL:Kuyavian-Pomeranian,1.0,0.89,0.945
@@ -2150,8 +2151,8 @@ Prussia,Bromberg,Wirsitz,POL:Kuyavian-Pomeranian,0.0,0.422,0.211
 Prussia,Bromberg,Bromberg,POL:Kuyavian-Pomeranian,1.0,1.0,1.0
 Prussia,Bromberg,Schubin,POL:Kuyavian-Pomeranian,1.0,1.0,1.0
 Prussia,Bromberg,Inowrazlaw,POL:Kuyavian-Pomeranian,1.0,1.0,1.0
-Prussia,Bromberg,Mogilno,POL:Greater Poland,0.0,0.508,0.254
-Prussia,Bromberg,Mogilno,POL:Kuyavian-Pomeranian,1.0,0.492,0.746
+Prussia,Bromberg,Mogilno,POL:Greater Poland,0.0,0.045,0.022
+Prussia,Bromberg,Mogilno,POL:Kuyavian-Pomeranian,1.0,0.955,0.978
 Prussia,Bromberg,Gnesen,POL:Greater Poland,1.0,0.888,0.944
 Prussia,Bromberg,Gnesen,POL:Kuyavian-Pomeranian,0.0,0.112,0.056
 Prussia,Bromberg,Wongrowiz,POL:Greater Poland,1.0,0.931,0.965

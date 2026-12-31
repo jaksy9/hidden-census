@@ -85,12 +85,12 @@ department_code,department,arrondissement,people_1851,people_1861,remark
 16,CHARENTE,CONFOLENS,71440,,
 16,CHARENTE,RUFFEC,59260,,
 17,CHARENTE-INFERIEURE,,469992,,
-17,CHARENTE-INFERIEURE,ST-JEAN-D'ANGELY,107513,,"the file of Insee has this number and that of the other one of the two swapped: Saintes had 107 513, Saint-Jean-d’Angély 83 031"
+17,CHARENTE-INFERIEURE,ST-JEAN-D'ANGELY,83031,,swapped with the other of the two in column V29 of the file; this is the number of its columns V15 and V19
 17,CHARENTE-INFERIEURE,JONZAC,83706,,
 17,CHARENTE-INFERIEURE,MARENNES,51689,,
 17,CHARENTE-INFERIEURE,ROCHEFORT,61760,,
 17,CHARENTE-INFERIEURE,LAROCHELLE,82293,,
-17,CHARENTE-INFERIEURE,SAINTES,83031,,"the file of Insee has this number and that of the other one of the two swapped: Saintes had 107 513, Saint-Jean-d’Angély 83 031"
+17,CHARENTE-INFERIEURE,SAINTES,107513,,swapped with the other of the two in column V29 of the file; this is the number of its columns V15 and V19
 18,CHER,,306261,,
 18,CHER,ST-AMAND-MONTROND,108530,,
 18,CHER,BOURGES,120146,,

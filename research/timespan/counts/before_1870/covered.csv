@@ -83,9 +83,9 @@ Austria,ITA:Venezia,1.0
 Austria,ITA:Verona,1.0
 Austria,ITA:Vicenza,1.0
 Austria,MNE:Cetinje,1.0
-Austria,POL:Lesser Poland,0.787
+Austria,POL:Lesser Poland,0.85
 Austria,POL:Silesian,0.214
-Austria,POL:Subcarpathian,0.936
+Austria,POL:Subcarpathian,1.0
 Austria,ROU:Alba,1.0
 Austria,ROU:Arad,1.0
 Austria,ROU:Bihor,1.0
@@ -133,7 +133,7 @@ Plock and Augustów,LTU:Alytaus,0.117
 Plock and Augustów,LTU:Kauno,0.046
 Plock and Augustów,LTU:Marijampoles,0.887
 Plock and Augustów,LTU:Taurages,0.166
-Plock and Augustów,POL:Kuyavian-Pomeranian,0.059
+Plock and Augustów,POL:Kuyavian-Pomeranian,0.11
 Plock and Augustów,POL:Masovian,0.211
 Plock and Augustów,POL:Podlachian,0.524
 Plock and Augustów,POL:Warmian-Masurian,0.015
@@ -144,8 +144,8 @@ Prussia,DEU:Mecklenburg-Vorpommern,0.576
 Prussia,DEU:Sachsen,0.336
 Prussia,DEU:Sachsen-Anhalt,0.056
 Prussia,LTU:Klaipedos,0.159
-Prussia,POL:Greater Poland,0.892
-Prussia,POL:Kuyavian-Pomeranian,0.816
+Prussia,POL:Greater Poland,0.773
+Prussia,POL:Kuyavian-Pomeranian,0.697
 Prussia,POL:Lower Silesian,1.0
 Prussia,POL:Lubusz,1.0
 Prussia,POL:Opole,1.0
@@ -156,12 +156,11 @@ Prussia,POL:West Pomeranian,1.0
 Prussia,RUS:Kaliningrad,0.966
 Schleswig,DEU:Schleswig-Holstein,0.229
 Schleswig,DNK:Syddanmark,0.255
-Warsaw and Radom,POL:Greater Poland,0.108
-Warsaw and Radom,POL:Kuyavian-Pomeranian,0.125
-Warsaw and Radom,POL:Lesser Poland,0.213
+Warsaw and Radom,POL:Greater Poland,0.227
+Warsaw and Radom,POL:Kuyavian-Pomeranian,0.193
+Warsaw and Radom,POL:Lesser Poland,0.15
 Warsaw and Radom,POL:Lublin,0.111
 Warsaw and Radom,POL:Masovian,0.664
 Warsaw and Radom,POL:Silesian,0.341
-Warsaw and Radom,POL:Subcarpathian,0.064
 Warsaw and Radom,POL:Łódź,1.0
 Warsaw and Radom,POL:Świętokrzyskie,1.0

@@ -50,20 +50,20 @@ Nobody has drawn the Austrian districts of 1857 as a free map. We know the town 
 |---|---|---|---|
 | Six units in Croatia, and Slovenia, against the statistics offices: mean miss | **2.8 %** | 10.0 % | 5.8 % |
 | Growth until 1870 in HANZE, how far a region is from its country: Austria, 8 regions | 12.5 % | **7.3 %** | 9.6 % |
-| Czechia, 13 regions | 4.7 % | **4.2 %** | **4.2 %** |
+| Czechia, 13 regions | 4.1 % | 3.7 % | **3.5 %** |
 | Hungary, 17 regions | 8.6 % | 6.7 % | **6.6 %** |
 
 The first test has the right answer, but only seven numbers. The second has more regions, but real growth is in it too. We had seen these comparisons when we chose, so they are no blind test of the middle. The worst case in the first test is Šibenik-Knin with 19 % too few, then Krapina-Zagorje with 11 % too few. For both countries we use the numbers of the offices, not ours.
 
 Only by town: Lombardy, Venetia, Tyrol, Carniola and the coast around Trieste, where the borders of today mostly follow the old districts, towns that were counted alone, and Prussian Kreise wholly in Germany. For the land around Gorizia we take the middle, because its town stayed in Italy and most of its villages did not. Only by cells: the Kreis of Ratibor, whose land of Hlučín is Czech today.
 
-Where a region of today lay in several old states, the old border follows the districts of today: in Polish Silesia (Prussia, Austria and Russia) and in Ternopil (Austria and Russia).
+**Old state borders inside a region of today** follow the districts of today (powiat, raion), because the free drawing of 1897 is too rough there: it puts Kalisz (by 9 km) and Konin (by 14 km) into Prussia. This holds for Greater Poland, Kuyavian-Pomeranian, Silesian, Lesser Poland, Subcarpathian, L'viv and Ternopil. A Prussian or Austrian district town never lies in a district that we call Russian. Only the land around Kraków, where the border cuts the district of today, still follows the drawing.
 
-**29 numbers are marked `estimate`.** In 27 of them the two ways differ by more than a tenth, above all in the Banat and the Bačka in Serbia, western Hungary, Burgenland, Mehedinți, and in Kaliningrad and Klaipėda. The other two are the governorates of Płock and Augustów, the second divided between Poland and Lithuania by the people of 1897.
+**28 numbers are marked `estimate`.** In 26 of them the two ways differ by more than a tenth, above all in the Banat and the Bačka in Serbia, western Hungary, Burgenland, Mehedinți, and in Kaliningrad and Klaipėda. The other two are the governorates of Płock and Augustów, the second divided between Poland and Lithuania by the people of 1897.
 
 ## How well does it fit 1870?
 
-338 of 380 groups of regions have a number in HANZE 2 in 1870. In the middle they grow by 0.5 % a year, and 327 of them lie between -0.75 % and +1.75 %. The other eleven:
+338 of 381 groups of regions have a number in HANZE 2 in 1870. In the middle they grow by 0.5 % a year, and 327 of them lie between -0.75 % and +1.75 %. The other eleven:
 
 - **Cities, so probably true:** Paris (2.0 %), Basel (2.4 %), Brandenburg with Berlin (2.3 %), Akershus with Oslo (1.9 %), Genoa with La Spezia and Livorno with Pisa (1.8 %).
 - **The far north of Norway** (2.0 %). We did not look into it.
@@ -71,12 +71,12 @@ Where a region of today lay in several old states, the old border follows the di
 - **Stereá Elláda with Athens (2.5 %).** Not looked into.
 - **Lubusz in Poland falls** from 628,000 in 1849 to 477,000 in 1870.
 
-**HANZE looks doubtful in some German lands in 1870.** Beside Lubusz, Rheinland-Pfalz and Saarland have 1,795,000 people there, but 1,919,000 already around 1850 in the printed tables. We found no printed census of 1871 by province among the free sources to settle it. Step 3 should give the older count more weight there.
+**HANZE looks doubtful in some German lands in 1870.** Beside Lubusz, Rheinland-Pfalz and Saarland have 1,795,000 people there, but 1,919,000 already around 1850 in the printed tables. The Prussian census of 1871 was printed by district and could settle it; we have not opened it. Step 3 should give the older count more weight there.
 
 ## Read with care
 
 - **Not the same kind of people everywhere.** Austria counts the civil people who were present, without soldiers. Prussia counts soldiers too, but 46,174 soldiers and members of their families outside the country are left out. Croatia's office counts residents.
-- **Germany:** the borders of the small states are not those of today. Schaumburg and Schmalkalden stay in Hesse, only the parts Hachenburg and Nassau of the duchy of Nassau go to Rheinland-Pfalz, and Hohenzollern is missing in Baden-Württemberg. The year of Hamburg's number is not printed, Holstein is of 1845. The town of Forst (4,200 people) belonged to the Kreis of Sorau, so it is counted in Lubusz and not in Brandenburg.
+- **Germany:** the borders of the small states are not those of today. Schaumburg and Schmalkalden stay in Hesse, only the parts Hachenburg and Nassau of the duchy of Nassau go to Rheinland-Pfalz, and Hohenzollern is missing in Baden-Württemberg. The year of Hamburg's number is not printed, Holstein is of 1845. The town of Forst (4,200 people) belonged to the Kreis of Sorau, so it is counted in Lubusz and not in Brandenburg. Lubusz also gets 63 % of the Kreis of Fraustadt. The part around the town had only 28,150 people in 1890, after the east with Lissa had become a Kreis of its own, and the whole 62,286 in 1871 ([German Wikipedia](https://de.wikipedia.org/wiki/Kreis_Fraustadt)). So Lubusz may be about 10,000 people too high.
 - **Schleswig** (363,000 people) was one duchy on both sides of the border of today and is left out. So Schleswig-Holstein is counted to 77 %, and Syddanmark to 75 %.
 - **Eupen and Malmedy** (53,356 people, Prussian then, Belgian now) are left out, so Liège is counted to 90 %.
 - **Italy:** where a province of today cuts a district of 1861, the provinces share one number, for example Milano has its own but Genova and La Spezia do not. The land around San Miniato counts for Florence, a part of it lies in Pisa today.
@@ -93,7 +93,7 @@ Where a region of today lay in several old states, the old border follows the di
 
 ## Our map of 1800 beside these counts
 
-In the middle these numbers are 1.4 times those of our map in 1800. At least 2.5 times as many have Kaliningrad, Slovenia, six units in Croatia, the land around Sora in Frosinone, Bistrița-Năsăud, Chernivtsi, Zapadno-Bački, and the Lithuanian south-west and coast. 20 more groups of regions have at least twice as many ([compared.csv](compared.csv)). Less than three quarters have only Stereá Elláda and the Prussian part of Polish Silesia (362,000 people in 1849, 525,000 on our map in 1800). All are in [odd_1800.csv](../hanze/odd_1800.csv), for the repair that jaksy9 decided on 31 December 2026.
+In the middle these numbers are 1.4 times those of our map in 1800. At least 2.5 times as many have Kaliningrad, Slovenia, six units in Croatia, the land around Sora in Frosinone, Bistrița-Năsăud, Chernivtsi, Zapadno-Bački, and the Lithuanian south-west and coast. 20 more groups of regions have at least twice as many ([compared.csv](compared.csv)). Less than three quarters have only Stereá Elláda and the Prussian part of Polish Silesia (362,000 people in 1849, 525,000 on our map in 1800). The Austrian part is low too (216,000 and 253,000), so the map probably has too many people in the whole region. All are in [odd_1800.csv](../hanze/odd_1800.csv), for the repair that jaksy9 decided on 31 December 2026.
 
 ## Repeat it
 

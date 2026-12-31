@@ -288,11 +288,11 @@ def test_portugal_is_divided_well_enough():
 
 
 # part 4: Europe before 1870
-CHECKED_4 = {"printed/austria_1857.csv": "d221ae9ac1f7faa7", "printed/croatia_1857.csv": "af469974c10e9fa5", "printed/france_1851.csv": "e269e2bbb9cf65aa",
+CHECKED_4 = {"printed/austria_1857.csv": "d221ae9ac1f7faa7", "printed/croatia_1857.csv": "af469974c10e9fa5", "printed/france_1851.csv": "339c5715cb5b9993",
              "printed/gotha_1855.csv": "f9631ce758cd755e", "printed/italy_1861.csv": "db1ff3e023165f65", "printed/kolb_prussia_1849.csv": "a3b1ea4b809ffa25",
              "printed/papal_state_1853.csv": "a85a814c634515af", "printed/prussia_1849.csv": "91ce2f31b820bdc5", "printed/slovenia.csv": "666b001a1c369eea",
-             "printed/spain_1857.csv": "6be163089273c6d6", "seats.csv": "7950ceca9a26507b", "divided.csv": "f2c2ef427033d282",
-             "covered.csv": "3bbaa71a080cf5c1"}
+             "printed/spain_1857.csv": "6be163089273c6d6", "seats.csv": "7950ceca9a26507b", "divided.csv": "44e2c1823fb97f63",
+             "covered.csv": "d8e37001704b1bae"}
 
 
 def test_part_4_is_the_checked_one_and_up_to_date():
@@ -311,8 +311,9 @@ def test_part_4_fits_the_map():
     assert {(r["count"], r["unit"]) for r in counts} == set(places) and len(counts) == len(places) == 413 and len(held) == 450
     assert max(held.values()) < 1.02, max(held, key=held.get)
     assert all(r["kind"] == ("estimate" if "estimate" in r["counted"] else "count") and 1845 <= int(r["year"]) <= 1861 for r in counts)
-    # Polish Silesia lay in three states, and together they hold all of it
-    assert abs(held["POL:Silesian"] - 1) < .01
+    # these regions lay in two or three states, and together they hold all of it
+    for region in ("Silesian", "Greater Poland", "Kuyavian-Pomeranian", "Lesser Poland", "Subcarpathian"):
+        assert abs(held["POL:" + region] - 1) < .01, region
     # every region of these countries has a number
     for land in ("AUT", "BEL", "CHE", "CZE", "DEU", "DNK", "FRA", "HRV", "HUN", "ITA", "LUX", "NOR", "POL", "SVK", "SVN"):
         assert {r for r in regions if r.startswith(land + ":")} <= set(held), land
@@ -344,3 +345,12 @@ def test_part_4_the_two_ways_of_dividing_beside_the_offices():
     for region, county, miss in (("HRV:Krapinsko-Zagorska", "Krapinsko-zagorska", .11), ("HRV:Splitsko-Dalmatinska", "Splitsko-dalmatinska", .03),
                                  ("HRV:Šibensko-Kninska", "Šibensko-kninska", .20), ("HRV:Dubrovacko-Neretvanska", "Dubrovačko-neretvanska", .03)):
         assert abs(found[region] / office[county] - 1) < miss, region
+
+
+def test_part_4_draws_the_old_borders_of_poland_right():
+    """Kalisz and Konin were Russian, a fifth to a quarter of Greater Poland. All of Subcarpathian was Austrian. Ternopil fits part 1."""
+    part = {(r["count"], r["unit"], r["region_id"]): float(r["part"]) for r in table("before_1870/places.csv")}
+    assert .7 < part["Prussia 1849", "POL:Greater Poland", "POL:Greater Poland"] < .85
+    assert part["Austria 1857", "POL:Subcarpathian", "POL:Subcarpathian"] == 1
+    assert abs(part["Austria 1857", "UKR:Ternopil'", "UKR:Ternopil'"] + next(float(r["part"]) for r in table("places.csv") if (r["count"], r["region_id"]) == (
+        "districts 1897", "UKR:Ternopil'")) - 1) < .01

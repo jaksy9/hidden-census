@@ -63,9 +63,9 @@ Italy,Austria 1857,ITA:Varese,ITA:Varese,1
 Italy,Austria 1857,ITA:Venezia,ITA:Venezia,1
 Italy,Austria 1857,ITA:Verona,ITA:Verona,1
 Italy,Austria 1857,ITA:Vicenza,ITA:Vicenza,1
-Poland,Austria 1857,POL:Lesser Poland,POL:Lesser Poland,0.787
+Poland,Austria 1857,POL:Lesser Poland,POL:Lesser Poland,0.85
 Poland,Austria 1857,POL:Silesian,POL:Silesian,0.214
-Poland,Austria 1857,POL:Subcarpathian,POL:Subcarpathian,0.936
+Poland,Austria 1857,POL:Subcarpathian,POL:Subcarpathian,1
 Romania,Austria 1857,ROU:Alba,ROU:Alba,1
 Romania,Austria 1857,ROU:Arad,ROU:Arad,1
 Romania,Austria 1857,ROU:Bihor,ROU:Bihor,1
@@ -129,27 +129,26 @@ Balkans,Croatia 1857,HRV:Zagrebacka,HRV:Sisacko-Moslavacka,0.169
 Balkans,Croatia 1857,HRV:Šibensko-Kninska,HRV:Šibensko-Kninska,1.0
 Balkans,Croatia 1857,HRV:Šibensko-Kninska,HRV:Zadarska,0.182
 Balkans,Slovenia 1857,SVN:all,SVN:all,1
-Poland,Poland 1851,Warsaw and Radom,POL:Greater Poland,0.108
-Poland,Poland 1851,Warsaw and Radom,POL:Kuyavian-Pomeranian,0.125
-Poland,Poland 1851,Warsaw and Radom,POL:Lesser Poland,0.213
+Poland,Poland 1851,Warsaw and Radom,POL:Greater Poland,0.227
+Poland,Poland 1851,Warsaw and Radom,POL:Kuyavian-Pomeranian,0.193
+Poland,Poland 1851,Warsaw and Radom,POL:Lesser Poland,0.15
 Poland,Poland 1851,Warsaw and Radom,POL:Lublin,0.111
 Poland,Poland 1851,Warsaw and Radom,POL:Masovian,0.664
 Poland,Poland 1851,Warsaw and Radom,POL:Silesian,0.341
-Poland,Poland 1851,Warsaw and Radom,POL:Subcarpathian,0.064
 Poland,Poland 1851,Warsaw and Radom,POL:Łódź,1
 Poland,Poland 1851,Warsaw and Radom,POL:Świętokrzyskie,1
 Poland,Poland 1851,Lublin,POL:Lublin,0.889
 Poland,Poland 1851,Lublin,POL:Masovian,0.125
 Poland,Poland 1851,Lublin,POL:Podlachian,0.059
-Poland,Poland 1851,Plock and Augustów,POL:Kuyavian-Pomeranian,0.059
+Poland,Poland 1851,Plock and Augustów,POL:Kuyavian-Pomeranian,0.11
 Poland,Poland 1851,Plock and Augustów,POL:Masovian,0.211
 Poland,Poland 1851,Plock and Augustów,POL:Podlachian,0.524
 "Russia, Ukraine, Belarus, Baltic",Poland 1851,"Augustów, the part in Lithuania",LTU:Marijampoles,0.964
 "Russia, Ukraine, Belarus, Baltic",Poland 1851,"Augustów, the part in Lithuania",LTU:Alytaus,0.386
 Czech lands and Slovakia,Prussia 1849,CZE:Moravskoslezský,CZE:Moravskoslezský,0.093
 "Russia, Ukraine, Belarus, Baltic",Prussia 1849,LTU:Klaipedos,LTU:Klaipedos,0.428
-Poland,Prussia 1849,POL:Greater Poland,POL:Greater Poland,0.892
-Poland,Prussia 1849,POL:Kuyavian-Pomeranian,POL:Kuyavian-Pomeranian,0.816
+Poland,Prussia 1849,POL:Greater Poland,POL:Greater Poland,0.773
+Poland,Prussia 1849,POL:Kuyavian-Pomeranian,POL:Kuyavian-Pomeranian,0.697
 Poland,Prussia 1849,POL:Lower Silesian,POL:Lower Silesian,1
 Poland,Prussia 1849,POL:Lubusz,POL:Lubusz,1
 Poland,Prussia 1849,POL:Opole,POL:Opole,1

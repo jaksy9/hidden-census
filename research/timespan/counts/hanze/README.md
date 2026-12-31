@@ -106,7 +106,7 @@ Our regions have the borders of a map that is older than HANZE's units. We laid 
 | Romania and Ukraine | Bistrița-Năsăud 50,000, Chernivtsi (62 %) 92,000 | 160,000 and 282,000 in 1857 | 3.2 and 3.1 times |
 | Kaliningrad and Klaipėda (43 %) | 187,000 and 34,000 | 682,000 and 89,000 in 1849 | 3.6 and 2.6 times |
 | South-western Lithuania | 71,000 | 190,000 in 1851 | 2.7 times, the old number is divided by us |
-| Polish Silesia, the Prussian part | 525,000 | 362,000 in 1849 | 0.7 times, so the map has too many people there |
+| Polish Silesia, the Prussian and the Austrian part | 525,000 and 253,000 | 362,000 in 1849 and 216,000 in 1857 | 0.7 and 0.9 times, so the map probably has too many people in the whole region |
 | Finland | Central Finland 16,000 | 113,000 in 1870 | 6.9 times, the whole country 1.8 times |
 | Sweden | Västernorrland 31,000, Jämtland 75,000 | 100,000 and 52,000 in 1850 | 3.3 and 0.7 times, and they lie side by side. The whole country grows 1.5 times. Örebro (62,000 and 138,000) and Gävleborg (58,000 and 120,000) have more than twice as many, but are not on the list. The same book has 95,000 and 83,000 people there in 1800, so our map divides joined counts wrongly |
 | Scotland | Glasgow 24,000, Falkirk 9,000 | 631,000 and 62,000 in 1870, by HANZE | 27 and 6.9 times. The county of Lanark as a whole grows 3.9 times until 1851, so the map divides it wrongly |

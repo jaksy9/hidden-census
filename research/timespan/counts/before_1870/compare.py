@@ -48,6 +48,9 @@ def ways_1870():
         if r["land"] != "Prussia":
             for way in found:
                 found[way][r["region_id"]] += people[r["land"], r["kreis"], r["unit"]] * (float(r[way]) if way != "middle" else (float(r["by_town"]) + float(r["by_cells"])) / 2)
+    hlucin = next(int(r["number"]) for r in read("counts.csv") if (r["count"], r["unit"]) == ("Prussia 1849", "CZE:Moravskoslezský"))
+    for sums in found.values():
+        sums["CZE:Moravskoslezský"] += hlucin                   # Prussian until 1920, HANZE has it with the rest
     for land in ("AUT", "CZE", "HUN"):
         line = []
         for way, sums in found.items():
