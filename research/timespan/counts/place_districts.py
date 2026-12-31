@@ -38,10 +38,15 @@ DRAWING = "borders/Altes 2019 - Subdivisions of the Russian Empire in 1897 (uyez
 GOVERNORATES = "borders/Sablin and others 2015 - Transcultural Empire, governorates 1897 and provinces 1926.zip"
 THEIR_NAME = {"Область Войска Донского": "Донского Войска область", "Санкт-Петербургская губерния": "Петербургская губерния",
               "Ставропольская губерния": "Ставропольская область", "Эстляндская губерния": "Ревельская губерния"}
-# Borders of today that are the old ones. The Latvian-Lithuanian border of 1921 was drawn from the line between these
-# governorates, only Palanga with its coast and the land around Aknīste changed sides, together under 500 km2
-# (en.wikipedia.org/wiki/Latvia–Lithuania_relations). Bessarabia ended at the Dniester (en.wikipedia.org/wiki/Bessarabia).
-NEVER = {"Ковенская губерния": ("LVA",), "Курляндская губерния": ("LTU",), "Бессарабская губерния": ("UKR:Khmel'nyts'kyy", "UKR:Vinnytsya")}
+# Borders of today that are the old ones, from pages of the English Wikipedia. The Latvian-Lithuanian border of 1921 was drawn
+# from the line between these governorates, only Palanga with its coast and the land around Aknīste changed sides, together
+# under 500 km2 (Latvia–Lithuania relations). Bessarabia ended at the Dniester (Bessarabia), Russia proper at the Bug (Bug
+# (river)). The district of Werro is Võru, most of Põlva and parts of Valga today (Kreis Werro).
+NEVER = {"Ковенская губерния": ("LVA",), "Курляндская губерния": ("LTU",), "Бессарабская губерния": ("UKR:Khmel'nyts'kyy", "UKR:Vinnytsya"),
+         "Гродненская губерния": ("POL:Lublin",), "Верросский": ("LVA",)}
+# towns close to a border, with the 6 km round them. Narva was in the district of Yamburg (ru.wikipedia.org, Ямбургский уезд),
+# Sestroretsk was Russian again from 1864 on (en.wikipedia.org, Sestroretsk)
+TOWNS = [(28.19028, 59.37722, "Yamburgsky"), (29.96378, 60.09801, "Sankt-Peterburgsky")]
 KOLA = ("Кольский", "Кемский")                                          # the only districts on the peninsula, west of the White Sea
 # regions that belonged wholly or partly to Austria, Prussia, Romania, Sweden or Norway
 ABROAD = ("ROU", "SWE", "NOR", "HUN", "SVK", "DEU", "CZE", "RUS:Kaliningrad", "POL:Warmian-Masurian", "UKR:L'viv",
@@ -218,7 +223,7 @@ def main(folder):
         far[:, i] += second[:, gov.index(units[i][0]) if i < len(units) else -1]
         if i < len(units) and units[i][1] not in KOLA:
             far[who == "RUS:Murmansk", i] = 1e6
-        for region in NEVER.get(units[i][0], ()) if i < len(units) else ():
+        for region in NEVER.get(units[i][0], ()) + NEVER.get(units[i][1], ()) if i < len(units) else ():
             far[np.char.startswith(who, region), i] = 1e6
     partly = np.char.startswith(who[:, None], np.array(PARTLY)).any(1)
     abroad = np.full(len(at), 1e5)
@@ -231,6 +236,9 @@ def main(folder):
     lost = sum(cand[s][d[s].argmin()] != o for s, o in zip(seat, own))
     print(f"towns whose cell lies in another district on the drawing (we move the cell): {lost} of {len(towns)}")
     cand[seat, 0], d[seat, 0] = own, -1e4
+    for x, y, name in TOWNS:
+        k = cKDTree(at).query_ball_point(flat(p, [x], [y])[0], 6 / KM)
+        cand[k, 0], d[k, 0] = names.index(name), -1e4
     w, n = np.zeros(len(names)), len(units)
     for i in range(400):
         cost = d - w[cand]
