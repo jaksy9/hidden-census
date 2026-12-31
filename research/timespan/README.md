@@ -2,7 +2,7 @@
 
 Step 1 of the [plan for 1000 to 2020](../../docs/plan-timespan.md), made on 31 December 2026. It is a list only: no number went into the map, and the map has not changed.
 
-**[sources.csv](sources.csv)** has one row for each source and country of today: years, units, rights, how many of our regions it covers, and how far we have read it. The rights stand in `may_we_use_it`: `yes`, `no`, or `ask` when they are open. `yes` means that we read a licence, that the work is free by its age, or that jaksy9 decided it (five old books, see [below](#five-old-books-without-stated-terms), where a Finnish yearbook that the open map already uses is named too). For the Japanese reports on Korea of 1936 and 1939 that is our own reading of the [Copyright Act of Japan](https://www.cric.or.jp/english/clj/cl2.html), article 53. A table in Wikipedia is `yes` under its licence CC BY-SA 4.0, as everywhere in this project, unless we know that the source behind it states no terms or stricter ones. Then it is `ask` like that source.
+**[sources.csv](sources.csv)** has one row for each source and country of today: years, units, rights, how many of our regions it covers, and how far we have read it. The rights stand in `may_we_use_it`: `yes`, `no`, or `ask` when they are open. `yes` means that we read a licence, that the work is free by its age, or that jaksy9 decided it (five old books, see [below](#five-old-books-without-stated-terms), where a Finnish yearbook that the open map already uses is named too). For the Japanese reports on Korea of 1936 and 1939 that is our own reading of the [Copyright Act of Japan](https://www.cric.or.jp/english/clj/cl2.html), article 53. The county table of China of 1922 is free in the United States by its age, for the EU that is our own reading too. A table in Wikipedia is `yes` under its licence CC BY-SA 4.0, as everywhere in this project, unless we know that the source behind it is a protected book or article, or states no terms or stricter ones. Then it is `ask` like that source.
 
 ## Result
 
@@ -10,13 +10,13 @@ Step 1 of the [plan for 1000 to 2020](../../docs/plan-timespan.md), made on 31 D
 - **All other countries have such a number, if the file of HANZE 2 holds what its article says.** We have not seen that file, because its site refuses the cloud machine. For Albania, Bosnia and Herzegovina, Kosovo and Serbia we do not even know how many units it has. If it is only one, the first three join the list.
 - **Without that file the list would have ten countries:** Albania, Andorra, Bosnia and Herzegovina, Iceland, Ireland (its last count on the map is of 1871), Kosovo, Liechtenstein, Montenegro, the Netherlands and North Macedonia. For them we have nothing else, only totals, only large Ottoman provinces of 1872, or only tables whose rights are open. Denmark is not among them only because of a book of 1905 whose later years we have not seen (download 5).
 - **The Ottoman list of 1831 does not count as a number here.** It has districts from Thrace to Kosovo, but only taxable men over 15, for many places only the Muslims, and the page says that whole villages were left out. It stands in the table so that nobody has to look for it again.
-- **The largest gap of the plan is closed.** Russia, Ukraine, Belarus, Moldova and the north-west of Turkey, a fifth of Europe, are not in HANZE. Now there are counts of 1851, 1858 and 1897, for Turkey of 1872, 1881 to 1893, 1914 (only Muslims, Armenians and Greeks), 1927 and 1950.
+- **The largest gap of the plan is closed.** Russia, Ukraine, Belarus, Moldova and the north-west of Turkey, a fifth of Europe, are not in HANZE. Now there are counts of 1851, 1858 and 1897, for Turkey of 1881 to 1893, 1914 (only Muslims, Armenians and Greeks), 1927 and 1950.
 - **Between 1897 and 1975 Russia, Ukraine and Belarus rest on one Soviet volume of 1975,** only Kaliningrad has a German count of 1925 and 1933. It has every oblast in 1959, 1970 and 1974 and most of them in 1926 and 1939. No terms clearly hold for the book itself, and jaksy9 decided on 31 December 2026 that we may use it. For Moldova it has only the total. There the Romanian census of 1930 has 13 of our 14 regions, and later years depend on Pop-stat or Demoscope.
-- **China has free numbers by province in 1850, 1910, 1912, 1928, 1936/37 and 1947 and by county around 1919.** The north-east also has 1940. The censuses of 1953 and 1964 stay open: the bulletin of the statistics office is only for news and reference and nobody else may pass it on, and Wikipedia took its table from there. By prefecture we know only a book whose rights are open.
+- **China has free numbers by province in 1850 and 1910 and by county around 1919. After that nothing is free until 1975, only the north-east in 1940.** Numbers by province exist for 1912, 1928, 1936/37 and 1947. Wikipedia took them from [tables of Hitotsubashi University](https://www.ier.hit-u.ac.jp/COE/Japanese/discussionpapers/DP97.9/fhyo4.htm), which name official Chinese books of 1931 to 1952 as their sources but state no terms, and the [site of the institute](https://www.ier.hit-u.ac.jp/English/) says "All Rights Reserved". We ask the institute first (question 2). The [Chinese Year Book of 1937](https://archive.org/details/chinese-year-book-1937) has a chapter on population that may hold similar numbers, we have not read it. The censuses of 1953 and 1964 stay open too: the bulletin of the statistics office is only for news and reference and nobody else may pass it on, and Wikipedia took its table from there. By prefecture we know only a book whose rights are open.
 - **What stays thin:**
-  - 1850: 116 of the 822 regions in HANZE have no number of their own between the last count and 1870. Eight countries as a whole: Albania, Andorra, Bosnia and Herzegovina, Iceland, Kosovo, Liechtenstein, Montenegro and North Macedonia. 16 regions of Serbia, 10 of Bulgaria, 8 of Greece, and Constanta, Flevoland, Melilla and Silesian. If the Dutch table may not be used, the other 11 Dutch regions join them. For Serbia, Montenegro and Bosnia we found one total each, for Albania and Bulgaria one total without its borders. Turkey has none before 1872, Mongolia none before 1935, and Korea only registers whose terms we have not read.
+  - 1850: 116 of the 822 regions in HANZE have no number of their own between the last count and 1870. Eight countries as a whole: Albania, Andorra, Bosnia and Herzegovina, Iceland, Kosovo, Liechtenstein, Montenegro and North Macedonia. 16 regions of Serbia, 10 of Bulgaria, 8 of Greece, and Constanta, Flevoland, Melilla and Silesian. If the tables whose rights are open may not be used, 30 more join them: 17 of Bulgaria, the other 11 Dutch ones, Nišavski in Serbia and Tulcea in Romania. For Serbia, Montenegro and Bosnia we found one total each, for Albania and Bulgaria one total without its borders. Turkey has none before 1872 (open rights), Mongolia none before 1935, and Korea only registers whose terms we have not read.
   - 1900: Mongolia and Korea have nothing free before 1935, the same Korean registers left aside.
-  - 1950: the north of Korea has its last number in 1938.
+  - 1950: the north of Korea has its last number in 1938, and most of China its last free one around 1919.
   - HANZE itself is partly an estimate: about 950 of 1,360 regions have data of their own in 1870 (read off its figure S3, see the plan). In Andorra, Estonia, Finland, Iceland, Ireland, Liechtenstein, Luxembourg, Montenegro, Scotland and Wales its regions are larger than ours, so something else must divide them.
 
 ## Country by country
@@ -31,8 +31,8 @@ A number in brackets says how many regions are covered, if not all. `?` means th
 | Belarus | 6 | 1795 | 1851, 1858 | 1897, 1926 (4), 1939 to 1974 |
 | Belgium | 10 | 1802 (9) | 1849 | HANZE |
 | Bosnia and Herzegovina | 15 | 1525 | 1844, total only | HANZE, 1961 and 1971? |
-| Bulgaria | 27 | 1525 | 1844, total only, borders not stated, 1865 (17, men only) | HANZE, 1880 (7), 1881 (17) |
-| China | 276 | 1820 (260) | 1850 (275) | 1910 (272), 1912, 1928, 1936/37 and 1947 (273), about 1918 to 1920 (270), 1940 (3), 1953?, 1964? (275) |
+| Bulgaria | 27 | 1525 | 1844, total only, borders not stated, 1865? (17, men only) | HANZE, 1880 (7), 1881 (17) |
+| China | 276 | 1820 (260) | 1850 (275) | 1910 (272), 1912?, 1928?, 1936/37? and 1947? (273), about 1918 to 1920 (270), 1940 (3), 1953?, 1964? (275) |
 | Croatia | 18 | 1805 (7) | 1857 to 2001 | HANZE |
 | Czechia | 13 | 1800 | 1857 | HANZE |
 | Denmark | 5 | 1801 | 19th century, 1850 and 1860? | HANZE |
@@ -63,17 +63,17 @@ A number in brackets says how many regions are covered, if not all. `?` means th
 | Norway | 18 | 1769 | 1845 | HANZE |
 | Poland | 16 | 1817 (10) | 1849 to 1861 (8), 1851 (5), 1857 (2) | HANZE |
 | Portugal | 18 | 1801 (17) | 1864 | HANZE |
-| Romania | 41 | 1844 (23) | about 1854 (22), 1857 (17), 1865 (1, men only) | HANZE |
+| Romania | 41 | 1844 (23) | about 1854 (22), 1857 (17), 1865? (1, men only) | HANZE |
 | Russia | 51 | 1795 (49) | 1849 to 1861 (1), 1851 (50), 1858 (50) | 1897 (50), 1925 and 1933 (1), 1926 (50), 1939 (50), 1959 to 1974 |
 | San Marino | 1 | none | 1854 | HANZE |
 | Scotland | 32 | 1801 | 1851, 1861 | HANZE |
-| Serbia | 24 | 1805 (7) | 1857 (7), 1861 (12), total only, 1866 (1, men only) | HANZE, 1948 to 1971? |
+| Serbia | 24 | 1805 (7) | 1857 (7), 1861 (12), total only, 1866? (1, men only) | HANZE, 1948 to 1971? |
 | Slovakia | 8 | 1800 | 1857 | HANZE |
 | Slovenia | 1 | none | 1857 | HANZE |
 | Spain | 49 | 1797 (48) | 1857 (48) | HANZE |
 | Sweden | 21 | 1860 | 1850 | HANZE |
 | Switzerland | 26 | 1822 | about 1854 | HANZE |
-| Turkey | 8 | 1525 (4) |  | 1872, 2 provinces, 1881 to 1893, 1914, 1927, 1950 |
+| Turkey | 8 | 1525 (4) |  | 1872?, 2 provinces, 1881 to 1893, 1914, 1927, 1950 |
 | Ukraine | 24 | 1805 (1) | 1851 (19), 1857 (5), 1858 (19) | 1897 (19), 1926 (17), 1939 (23), 1959 to 1974 |
 | Wales | 22 | 1801 | 1851, 1861 | HANZE |
 
@@ -94,10 +94,11 @@ A number in brackets says how many regions are covered, if not all. `?` means th
 | | To | Question | How much it helps |
 |---|---|---|---|
 | 1 | Tim Bespyatov, [Pop-stat](https://pop-stat.mashke.org/) | May we pass on the people by municipality or district from the old censuses, with your name? | most of all: Montenegro, Kosovo and Serbia from 1948, Albania from 1950, Moldova from 1959. The page "About" invites mails |
-| 2 | The editors of Demoscope Weekly | May we pass on the numbers of the censuses of 1926, 1939, 1959 and 1970 by region and district under CC BY-SA 4.0, with their name? | some: finer than the Soviet volume of 1975, and Moldova in 1959 and 1970 |
-| 3 | Cao Shuji, or the publisher of the book of 2001 | Does it have the people of each prefecture in 1851, 1910 and 1953, and may we pass these numbers on? | much: China has 276 regions, the free sources mostly have 18 provinces and some lands around them |
-| 4 | National Bureau of Statistics of China | May we pass on its people by province of 1953 and 1964, with its name and address? | some: the free numbers stop in 1947 and start again in 1975 |
-| 5 | Christian Vedel, A perfect storm | Under which licence are the numbers of the Danish parishes, 1787 to 1901? | little, 5 regions |
+| 2 | Institute of Economic Research, Hitotsubashi University | May we pass on your tables of China by province in 1912, 1928, 1936/37 and 1947, with your name and that of the old books? | much: 273 of our regions, nothing else is free between 1919 and 1975 |
+| 3 | The editors of Demoscope Weekly | May we pass on the numbers of the censuses of 1926, 1939, 1959 and 1970 by region and district under CC BY-SA 4.0, with their name? | some: finer than the Soviet volume of 1975, and Moldova in 1959 and 1970 |
+| 4 | Cao Shuji, or the publisher of the book of 2001 | Does it have the people of each prefecture in 1851, 1910 and 1953, and may we pass these numbers on? | much: China has 276 regions, the free sources mostly have 18 provinces and some lands around them |
+| 5 | National Bureau of Statistics of China | May we pass on its people by province of 1953 and 1964, with its name and address? | some: the free numbers stop around 1919 and start again in 1975 |
+| 6 | Christian Vedel, A perfect storm | Under which licence are the numbers of the Danish parishes, 1787 to 1901? | little, 5 regions |
 
 ## Five old books without stated terms
 
@@ -109,7 +110,7 @@ For five old official books we found no terms that clearly hold for the book its
 - the Manchoukuo Year Book of 1942, for the north-east of China
 - an American report of 1945 on the south of Korea. We have seen it only quoted in a mail
 
-The Finnish yearbook of 1972 is a sixth case, and it stays `yes` by an earlier choice: the statistics office of Finland made the book, the office gives what is on its site under CC BY 4.0, and the [sources of the open map](../../open_map/sources.csv) name that licence for its number of 1850. But the page of the office does not name old yearbooks. China's censuses of 1953 and 1964 stay open, because that office forbids others to pass its bulletin on (question 4).
+The Finnish yearbook of 1972 is a sixth case, and it stays `yes` by an earlier choice: the statistics office of Finland made the book, the office gives what is on its site under CC BY 4.0, and the [sources of the open map](../../open_map/sources.csv) name that licence for its number of 1850. But the page of the office does not name old yearbooks. China's censuses of 1953 and 1964 stay open, because that office forbids others to pass its bulletin on (question 5).
 
 ## How the regions are counted
 
@@ -122,7 +123,7 @@ For old states, a region is covered when at least half of its land lay inside th
 ## Traps
 
 - **A title can promise more than the table holds.** Table T117 of Insee is called "1800-1890" but has people only up to 1836. The counts from 1836 to 1866 are in table T01, and that title names only three of them.
-- **The page of Wikipedia on the Ottoman Empire has 1905/06 only for the whole empire.** For the table of 1881 to 1893 it names no source and for that of 1914 a dead link, so both should be compared with a book before they are used. For 1865 and 1866 it has tables that differ a lot.
+- **The page of Wikipedia on the Ottoman Empire has 1905/06 only for the whole empire.** For the table of 1881 to 1893 it names no source and for that of 1914 a dead link, so both should be compared with a book before they are used. For 1865 and 1866 it has tables that differ a lot. Its tables of 1831, 1866 and 1872 come from a protected book (Karpat 1985) and that of 1865 from an article of 2014, so they are `ask`. Those of 1872 go back to Helle von Samo, a writer of that time. We did not find that book on archive.org.
 - The Swiss table by canton ([hsso.ch](https://hsso.ch/de/2012/b/1a)) is CC BY-NC-SA, so it is not for the open map.
 - Wikipedia has the Romanian census of 1930 county by county, but the pages of Bălți and Hotin show two different totals each.
 - In 1858 a strip in the south of Moldova did not belong to Russia, so the table of that year leaves out two regions.
