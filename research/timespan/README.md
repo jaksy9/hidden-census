@@ -11,6 +11,7 @@ Step 1 of the [plan for 1000 to 2020](../../docs/plan-timespan.md), made on 31 D
 - **But HANZE looks finer than it is.** In much of the Balkans, in Slovakia, in Lithuania and in the once Russian and Austrian parts of Poland its early numbers by region are one later census, moved back with one growth rate for many regions. [Where that is so](#what-hanze-really-counted) stands below. Because of this and of a few gaps, 155 of our regions in its countries have no free number of their own near 1900.
 - **HANZE is the only free source by region for seven countries:** Albania, Bosnia and Herzegovina, Iceland, Ireland (its last count on the map is of 1871), Kosovo, the Netherlands and North Macedonia. Otherwise they have only totals, only large Ottoman provinces of 1872, or only tables whose rights are open. Denmark is not among them only because of a book of 1905 whose later years we have not seen (download 5).
 - **The Ottoman list of 1831 does not count as a number here.** It has districts from Thrace to Kosovo, but only taxable men over 15, for many places only the Muslims, and the page says that whole villages were left out. It stands in the table so that nobody has to look for it again.
+- **The numbers themselves:** the counts of the lands that HANZE leaves out, and of the Baltic states, are [here](counts/README.md) since 31 December 2026.
 - **The largest gap of the plan is mostly closed.** Russia, Ukraine, Belarus, Moldova and the north-west of Turkey, a fifth of Europe, are not in HANZE. Now there are counts of 1851, 1858 and 1897, for Turkey of 1927 and 1950. Older numbers for Turkey (1872, 1881 to 1893, 1914) have open rights.
 - **Between 1897 and 1975 Russia, Ukraine and Belarus rest on one Soviet volume of 1975,** only Kaliningrad has a German count of 1925 and 1933. It has every oblast in 1959, 1970 and 1974 and most of them in 1926 and 1939. No terms clearly hold for the book itself, and jaksy9 decided on 31 December 2026 that we may use it. For Moldova it has only the total. There the Romanian census of 1930 has 13 of our 14 regions, and later years depend on Pop-stat or Demoscope.
 - **China has free numbers by province in 1850 and 1910 and by county around 1919. After that nothing is free until 1975, only the north-east in 1940.** Numbers by province exist for 1912, 1928, 1936/37 and 1947. Wikipedia took them from [tables of Hitotsubashi University](https://www.ier.hit-u.ac.jp/COE/Japanese/discussionpapers/DP97.9/fhyo4.htm), which name Chinese books of 1931 to 1952 as their sources but state no terms, and the [site of the institute](https://www.ier.hit-u.ac.jp/English/) says "All Rights Reserved". We ask the institute first (question 2). The [Chinese Year Book of 1937](https://archive.org/details/chinese-year-book-1937) has a chapter on population that may hold similar numbers, we have not read it. The censuses of 1953 and 1964 stay open too: the bulletin of the statistics office is only for news and reference and nobody else may pass it on, and Wikipedia took its table from there. By prefecture we know only a book whose rights are open.
@@ -50,6 +51,8 @@ Its sheet "Sources" says for every country how the numbers were made. [hanze.py]
 - 1940 is often only an older census moved on, also in Czechia, France and Italy. It is not one of the years of our map.
 - For Estonia, Latvia, Lithuania and a part of Poland the Russian census of 1897 closes this gap. It is in the table now, by district.
 - We have not compared the totals of HANZE with printed censuses yet. That is part of step 2.
+- Greece needs a look before its numbers of 1900 are used: all its units together grow by 23 % from 1890 to 1900, and then 49 of 51 lose people by 1910. Bolzano and Trento are not counted by region in 1910 either.
+- Silesian in Poland is not among the 155: only its east was Russian or Austrian, for the larger Prussian part HANZE has the German censuses by district.
 - The article itself says how much is estimated: about 950 of 1,360 regions have data of their own in 1870 (read off its figure S3, see the plan).
 
 ## Country by country
@@ -97,7 +100,7 @@ A number in brackets says how many regions are covered, if not all. `?` means th
 | Poland | 16 | 1817 (10) | 1849 to 1861 (8), 1851 (5), 1857 (2) | 1897 (5), HANZE, in the once Russian and Austrian parts by region from 1931 |
 | Portugal | 18 | 1801 (17) | 1864 | HANZE |
 | Romania | 41 | 1844 (23) | about 1854 (22), 1857 (17), 1865? (1, men only) | HANZE from 1930 |
-| Russia | 51 | 1795 (49) | 1849 to 1861 (1), 1851 (50), 1858 (50) | 1897 (50), 1925 and 1933 (1), 1926 (50), 1939 (50), 1959 to 1974 |
+| Russia | 51 | 1795 (49) | 1846 to 1861 (1), 1851 (50), 1858 (50) | 1897 (50), 1925 and 1933 (1), 1926 (50), 1939 (50), 1959 to 1974 |
 | San Marino | 1 | none | 1854 | HANZE |
 | Scotland | 32 | 1801 | 1851, 1861 | HANZE |
 | Serbia | 24 | 1805 (7) | 1857 (7), 1861 (12), total only, 1866? (1, men only) | HANZE from 1948, 1948 to 1971? |
