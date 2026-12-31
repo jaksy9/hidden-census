@@ -21,6 +21,13 @@ You can ask for any year. Between two centuries the numbers follow steady growth
 
 **Do you work with HYDE's grid?** The open map also comes [in HYDE's own file format](research/hyde_format/README.md), with our numbers in Europe and HYDE's everywhere else.
 
+### Look at it
+The viewer is one file that opens in your browser, without internet and without installing anything: a slider from 1000 to 1800, our map, HYDE and the difference, and a view of where our number is only a rough guess. A click on a region shows its number, its range, the old counts and their sources. China stays empty, because the borders of its old prefectures may not be passed on. The file will lie in the [releases](https://github.com/jaksy9/hidden-census/releases) as soon as jaksy9 publishes it, or make it yourself in half a minute:
+
+```
+python tools/build_viewer.py viewer.html
+```
+
 ### Let your AI ask it
 Connect the map to Claude or another AI, and ask in your own words. It answers with the range, the old counts and their sources:
 
@@ -70,7 +77,7 @@ All scores: [results/README.md](results/README.md).
 
 **How few counts are enough?** One district total per 50 x 50 km halves HYDE's error. Totals of districts are worth far more than single villages: 25 of them do the work of about 250.
 
-**Europe and East Asia from 1000 to 1800, the full map.** [This one](research/atlas/README.md) also uses tables that we may not pass on, so parts of it cannot be shared. The [open map](open_map/README.md) places 1 to 4 % of the people in other regions than this one. 1,282 regions, every century, each number with a range. On 51 hidden counts of 22 countries it is closer than HYDE in 46. On average it puts 10.0 % of the people into the wrong region, HYDE 14.9 %. Copying the closest other count gives 10.2 %, so the gain comes from the counts themselves and not from our rule. Germany before 1816 is built from 21 series of single territories, so the Thirty Years' War is in the data.
+**Europe and East Asia from 1000 to 1800, the full map.** [This one](research/atlas/README.md) also uses tables that we may not pass on, so parts of it cannot be shared. The [open map](open_map/README.md) places 1 to 4 % of the people in other regions than this one. 1,282 regions, every century, each number with a range. On 51 hidden counts of 22 countries it is closer than HYDE in 46. On average it puts 10.0 % of the people into the wrong region, HYDE 14.9 %. Copying the closest other count gives 10.1 %, so the gain comes from the counts themselves and not from our rule. Germany before 1816 is built from 21 series of single territories, so the Thirty Years' War is in the data.
 
 **England around 1086, 1290 and 1377.** [Maps on squares of 10 km, and a test across the Black Death](research/england/README.md). HYDE's totals are close, but 16 to 25 % of the people are in the wrong county, and Norfolk in 1290 has less than a quarter of its people. Hidden counties can be estimated with 7 to 12 % in the wrong place, HYDE has 16 to 21 %. Inside two counties, checked village by village for 1377, HYDE is worse than spreading the people evenly.
 
