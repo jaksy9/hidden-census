@@ -10,6 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MAY_BE_PASSED_ON = re.compile(r"public domain|CC BY(-SA)?\b(?!-N)|Licence Ouverte|free reuse|a few numbers quoted", re.I)
+ACCEPTED = set("ussr1975 romania1930 germany1935 korea1944 manchoukuo1942 nomis1951 nomis2026 hansard1951 dzs2005 surs2021 serbia1905 korea1911 korea1938 occupation1922 kwonshin1977 chakim2012".split())   # sources of the years after 1800 with other words in their licence, each accepted by jaksy9 on 1 January 2027. Only jaksy9 adds one
 NOT_ALLOWED = re.compile(r"NC\b|ND\b|none stated|unclear|personal use|all rights", re.I)
 KINDS = {".py", ".csv", ".md", ".png", ".txt", ".json", ".c", ".toml", ".sh", ".ini", ".gz", ".yml", ".cff", ""}   # no PDFs, spreadsheets, archives, borders or pickles
 LARGEST = 2_000_000
@@ -36,12 +37,13 @@ def problems(strict: bool = False) -> list[str]:
                 out.append(f"{f}: path of one machine")
     s = {r["source_id"]: r for r in csv.DictReader(open(ROOT / "open_map" / "sources.csv", encoding="utf-8"))}
     for k, r in s.items():
-        if not MAY_BE_PASSED_ON.search(r["licence"]) or NOT_ALLOWED.search(r["licence"]):
+        if k not in ACCEPTED and (not MAY_BE_PASSED_ON.search(r["licence"]) or NOT_ALLOWED.search(r["licence"])):
             out.append(f"open_map/sources.csv: {k} has the licence {r['licence']!r}")
         if not r["link"].startswith("http"):
             out.append(f"open_map/sources.csv: {k} has no link")
-    used = {r["source_id"] for r in csv.DictReader(open(ROOT / "open_map" / "counts.csv", encoding="utf-8"))}
-    out += [f"open_map/counts.csv: source {k} is not in sources.csv" for k in sorted(used - set(s))]
+    for f in ("counts.csv", "counts_after_1800.csv", "totals_after_1800.csv"):
+        used = {k for r in csv.DictReader(open(ROOT / "open_map" / f, encoding="utf-8")) for k in r["source_id"].split(";")}
+        out += [f"open_map/{f}: source {k} is not in sources.csv" for k in sorted(used - set(s))]
     for r in csv.DictReader(open(ROOT / "open_map" / "disasters.csv", encoding="utf-8")):
         if not r["source"]:
             out.append(f"open_map/disasters.csv: {r['disaster']} {r['start']} has no source")
