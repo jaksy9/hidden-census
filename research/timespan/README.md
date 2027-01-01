@@ -1,6 +1,6 @@
 # Sources for 1800 to 2020
 
-Step 1 of the [plan for 1000 to 2020](../../docs/plan-timespan.md), made on 31 December 2026. It is a list only: no number went into the map, and the map has not changed.
+Step 1 of the [plan for 1000 to 2020](../../docs/plan-timespan.md), made on 31 December 2026. It is a list only. The numbers went into the map with [step 3](../../open_map/README.md#the-years-after-1800-since-1-january-2027) on 1 January 2027.
 
 **[sources.csv](sources.csv)** has one row for each source and country of today: years, units, rights, how many of our regions it covers, and how far we have read it. The rights stand in `may_we_use_it`: `yes`, `no`, or `ask` when they are open. `yes` means that we read a licence, that the work is free by its age, or that jaksy9 decided it (five old books, see [below](#five-old-books-without-stated-terms), where a Finnish yearbook that the open map already uses is named too). For the Japanese reports on Korea of 1936 and 1939 that is our own reading of the [Copyright Act of Japan](https://www.cric.or.jp/english/clj/cl2.html), article 53. The county table of China of 1922 is free in the United States by its age, for the EU that is our own reading too. A table in Wikipedia is `yes` under its licence CC BY-SA 4.0, as everywhere in this project, unless we know that the source behind it is a protected book or article, or states no terms or stricter ones. Then it is `ask` like that source. An article that gives its own table under an open licence is `yes`, also when it goes back to an older book (China in 1850).
 
@@ -122,7 +122,7 @@ A number in brackets says how many regions are covered, if not all. `?` means th
 |---|---|---|---|---|
 | 1 | HANZE 2, one Excel file: `NUTS3_database_population_land_use` | https://doi.org/10.5281/zenodo.7885990 | 41 countries, 821 of our 1,282 regions, 1870 to 2020 | **done on 31 December 2026** |
 | 2 | HANZE 2, its borders: the shapefile `NUTS2010_final_100m`, inside one of the two ZIP files of the input data. We could not see how large they are | https://doi.org/10.5281/zenodo.6783023 | the borders of its units in Albania, Bosnia and Herzegovina, Kosovo and Serbia, which are not in the list of NUTS and differ from our regions | some |
-| 3 | HYDE 3.5, people per cell: `1850AD_pop.zip`, `1900AD_pop.zip`, `1950AD_pop.zip`, `2000AD_pop.zip`, from the same folder as the files of 29 December, about 39 MB each | https://public.yoda.uu.nl/geo/UU01/F45D44.html | HYDE beside our map in the new years | needed for step 3 |
+| 3 | HYDE 3.5, people per cell: `1850AD_pop.zip`, `1900AD_pop.zip`, `1950AD_pop.zip`, `2000AD_pop.zip`, from the same folder as the files of 29 December, about 39 MB each | https://public.yoda.uu.nl/geo/UU01/F45D44.html | HYDE beside our map in the new years | **done**, jaksy9 downloaded them on 1 January 2027 |
 | 4 | The Korean page, saved as PDF, and the page with its terms of use | https://contents.history.go.kr/mobile/nh/view.do?levelId=nh_033_0020_0010_0020 | provinces of Korea in 1837, 1852, 1864, 1904, 1907 and 1910. Also our eight counts of today come mostly from there | some: shares only |
 | 5 | Befolkningsforholdene i Danmark i det 19. Aarhundrede, 1905, the PDF | https://dst.dk/pubfile/19256/Befolk1905 | counties of Denmark around 1850 | little, 5 regions |
 

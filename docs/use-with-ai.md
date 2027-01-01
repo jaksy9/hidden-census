@@ -56,10 +56,10 @@ claude mcp add --scope user hidden-census -- hidden-census mcp
 | Tool | Answer |
 |---|---|
 | `people` | people of a region, a larger region, a country or several places together in a year, with range, evidence and sources |
-| `people_over_time` | the same for every century, or for the years you want |
+| `people_over_time` | the same for all 14 years of the map (every century up to 1800, then 1850, 1900, 1950, 2000 and 2020), or for the years you want |
 | `list_regions` | the regions of a country with their numbers |
-| `old_counts` | the old counts behind a region, with source, link and licence |
-| `great_disasters` | the plagues, wars and famines of Europe that the map knows, with losses and sources |
+| `old_counts` | the counts behind a region, with source, link and licence |
+| `great_disasters` | the plagues, wars and famines that the map knows, in Europe from 1315 and in East Asia from 1853 on, with losses and sources |
 | `compare_with_hyde` | where the map and HYDE differ |
 | `hide_a_count` | takes a count away, works it out from the others, and shows how far the map is off |
 | `how_reliable` | the map's record on hidden counts, by country, and its weak points |

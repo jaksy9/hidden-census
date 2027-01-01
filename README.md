@@ -7,7 +7,7 @@ Status: early version, 28 December 2026.
 **How it was made.** An AI model, Claude, collected most of the numbers, wrote the code and the texts. jaksy9 directed the work. No historian or demographer has checked it yet. If you find a mistake, please open an issue.
 
 ## Ask the map
-**[The open map](open_map/README.md)**: how many people lived in 1,282 regions of Europe and East Asia, every hundred years from 1000 to 1800. Every number comes with a range, the old counts behind it and their sources. It uses only counts that may be passed on, so anyone can check and rebuild it.
+**[The open map](open_map/README.md)**: how many people lived in 1,282 regions of Europe and East Asia, every hundred years from 1000 to 1800, then 1850, 1900, 1950, 2000 and 2020. Every number comes with a range, the old counts behind it and their sources. It uses only counts that may be passed on, so anyone can check and rebuild it.
 
 ```
 pip install -r requirements.txt
@@ -15,11 +15,11 @@ python -m hidden_census people Florence 1600      # add --json for programs
 python -m hidden_census hide Italy 1595           # hide a count, work it out from the others
 ```
 
-On 72 hidden counts of 24 countries it puts 9.2 % of the people into the wrong region, HYDE 14.3 %. It is closer than HYDE in 65 of them.
+On 72 hidden counts of 24 countries it puts 9.2 % of the people into the wrong region, HYDE 14.3 %. It is closer than HYDE in 65 of them. After 1800 it is 3.7 against 10.0 % on 83 hidden counts of 25 countries, closer in 80 ([all countries, and what is weak](open_map/README.md#the-years-after-1800-since-1-january-2027)).
 
-You can ask for any year. Between two centuries the numbers follow steady growth and a short list of great disasters, such as the Black Death ([how we tested this](research/simulation/README.md)).
+You can ask for any year from 1000 to 2020. Between two years of the map the numbers follow steady growth and a short list of great disasters, such as the Black Death ([how we tested this](research/simulation/README.md)).
 
-**Do you work with HYDE's grid?** The open map also comes [in HYDE's own file format](research/hyde_format/README.md), with our numbers in Europe, Japan, Korea and Mongolia and HYDE's everywhere else.
+**Do you work with HYDE's grid?** The open map also comes [in HYDE's own file format](research/hyde_format/README.md), with our numbers in Europe, Japan, Korea and Mongolia and HYDE's everywhere else. These files end in 1800.
 
 ### Look at it
 The viewer is one file that opens in your browser, without internet and without installing anything: a slider from 1000 to 1800, our map, HYDE and the difference, and a view of where our number is only a rough guess. A click on a region shows its number, its range, the old counts and their sources. China stays empty, because the borders of its old prefectures may not be passed on. The file will lie in the [releases](https://github.com/jaksy9/hidden-census/releases) as soon as jaksy9 publishes it, or make it yourself in half a minute:
@@ -41,7 +41,7 @@ Other programs, and questions to try: [docs/use-with-ai.md](docs/use-with-ai.md)
 ## Why
 Climate models, historians and ecologists use maps of how many people lived where in the past. We found no common test that shows how good these maps are. This is one.
 
-First target: **Europe and East Asia, 1000 to 1800, by region.**
+First target: **Europe and East Asia by region, 1000 to 1800.** Since 1 January 2027 the open map goes on to 2020.
 
 ## Results so far
 How many people does a guess put into the wrong region of a country? Lower is better.
@@ -152,7 +152,7 @@ Two more tables are not part of the test: `england_1570_1801_rickman.csv` (Engla
 | Read more | |
 |---|---|
 | [data/datasets.csv](data/datasets.csv) | the source of each table and how it was checked |
-| [docs/sources.md](docs/sources.md) | everything we read for this project, 653 links; as a table in [docs/sources.csv](docs/sources.csv) |
+| [docs/sources.md](docs/sources.md) | everything we read for this project, 707 links; as a table in [docs/sources.csv](docs/sources.csv) |
 | [DATA_LICENCES.md](DATA_LICENCES.md) | what you may do with the numbers, texts and pictures, and what is left out |
 | [docs/number-check.md](docs/number-check.md) | how well AI helpers copy old tables: 827 of 839 numbers right |
 
@@ -161,7 +161,7 @@ Two more tables are not part of the test: `england_1570_1801_rickman.csv` (Engla
 ## What is in here
 | Folder | Content |
 |---|---|
-| `open_map/` | the map of 1000 to 1800 that everybody may use, with every count behind it |
+| `open_map/` | the map of 1000 to 2020 that everybody may use, with every count behind it |
 | `hidden_census/` | the test, the commands that answer questions about the open map, and the server for AI |
 | `data/` | counts, regions, disasters, hidden years |
 | `baselines/` | HYDE 3.5 summed over our regions |

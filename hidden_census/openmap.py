@@ -398,7 +398,7 @@ def area(places, year: int) -> dict:
     for k in ("people", "low", "high", "hyde_people"):   # parts in several countries: as if all misses went the same way, so rather too wide than too narrow
         out[k] = _three(x[k].sum())
         x[k] = x[k].map(_three)
-    out["percent_with_a_close_count"] = out["percent_with_a_close_number"] = round(float(np.average(x.percent_with_a_close_count, weights=x.people)))
+    out["percent_with_a_close_count"] = out["percent_with_a_close_number"] = round(float(np.average(x.percent_with_a_close_count, weights=x.people if x.people.sum() else None)))   # a few prefectures of China have 0 people in some old centuries
     out["parts"] = x.to_dict("records")
     towns = [f"{p} ({d.region.iloc[0]})" for p, d in found.items() if len(d) == 1 and _key(p) != _key(d.region.iloc[0]) and p != d.region_id.iloc[0]]
     notes = ["The range is meant to hold the true number in 8 of 10 cases." + (" It is that of the sum. Do not add up the ranges of single regions, that gives a range far too wide." if len(r) > 1 else "")]
@@ -790,6 +790,7 @@ def save(m: pd.DataFrame) -> None:
 def hide(name: str, year: int, also=()) -> dict:
     """Take a count away (and others of about the same time), work out its shares from the rest, and compare: percent of the people in the wrong old unit."""
     names = [x for x in table("countries").country.unique() if _key(name) in _key(x)]
+    names = [x for x in names if _key(name) == _key(x)] or names   # Mongolia, not Inner Mongolia
     if len(names) != 1:
         raise LookupError(f"Give one of: {', '.join(table('countries').country.unique())}")
     if names[0] == "China" and year <= 1800:

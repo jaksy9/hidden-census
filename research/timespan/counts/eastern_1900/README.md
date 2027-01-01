@@ -2,7 +2,7 @@
 
 Step 2 of the [plan](../../../../docs/plan-timespan.md). [HANZE 2](../../README.md#what-hanze-really-counted) has no real counts by region here before 1920 or 1930: it moves one later census back with one growth rate. So this part goes to the printed censuses of the time: 186 numbers for 186 regions. 129 regions have a number of their own, the other 57 share an estimate for a whole province or country with their neighbours.
 
-**Nothing here changes the map.** `open_map/` still ends in 1800. These files wait for step 3.
+**These numbers are on the map since 1 January 2027** ([step 3](../../../../open_map/README.md#the-years-after-1800-since-1-january-2027)). This page is from before it, and its comparisons are with the map as it was then.
 
 Made on 31 December 2026 and 1 January 2027 with an AI model, Claude. No historian has checked it.
 

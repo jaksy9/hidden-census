@@ -2,7 +2,7 @@
 
 Step 2 of the [plan](../../../../docs/plan-timespan.md). [Part 1](../README.md) holds the lands that HANZE leaves out. This part holds 710 regions in Europe outside Great Britain and Portugal, 683 of them for the first time. [Part 3](../censuses/README.md) holds Great Britain and Portugal, [part 4](../before_1870/README.md) the counts of Europe before 1870. HANZE 2 is a table of the people of 1,422 units in 42 countries from 1870 to 2020 ([Paprotny and Mengel 2023](https://doi.org/10.5281/zenodo.7885990), CC BY 4.0).
 
-**Nothing here changes the map.** `open_map/` still ends in 1800. These files wait for step 3.
+**These numbers are on the map since 1 January 2027** ([step 3](../../../../open_map/README.md#the-years-after-1800-since-1-january-2027)). This page is from before it, and its comparisons are with the map as it was then.
 
 Made on 31 December 2026 with an AI model, Claude. No historian has checked it.
 

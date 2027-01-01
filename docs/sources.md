@@ -1,9 +1,10 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 December 2026 to 1 January 2027: 698 links.
+Every page, paper and data set behind this project, collected from 24 December 2026 to 1 January 2027: 707 links.
 
+- **The sources of the counts after 1800** stand in [open_map/sources.csv](../open_map/sources.csv) and, with everything we looked at for them, in [research/timespan/sources.csv](../research/timespan/sources.csv). They are not repeated here.
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
-- **265 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
+- **267 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
 - **Everything else was only read online.** Here are the link and what we noted. Such a page can change or disappear.
 - **"Read" says how far a source was read.** Without it, that was not noted. Many papers were read through a tool that returns a summary, so compare a number with the original before you publish it.
 - Titles come from arXiv and Crossref. Where neither knows the source, the short name from the notes is shown.
@@ -13,7 +14,7 @@ Every page, paper and data set behind this project, collected from 24 December 2
 - [Tables of old counts](#tables-of-old-counts): 207
 - [Data sets from GitHub](#data-sets-from-github): 24
 - [Evidence and data on past populations](#evidence-and-data-on-past-populations): 67
-- [Clues and great disasters, 1300 to 1800](#clues-and-great-disasters-1300-to-1800): 11
+- [Clues and great disasters, 1300 to 1961](#clues-and-great-disasters-1300-to-1961): 20
 - [Methods to fill gaps, and HYDE](#methods-to-fill-gaps-and-hyde): 47
 - [How real people reacted to famine, prices and disease](#how-real-people-reacted-to-famine-prices-and-disease): 46
 - [Groups and society](#groups-and-society): 41
@@ -332,7 +333,7 @@ Every page, paper and data set behind this project, collected from 24 December 2
 - Ordnance Survey, 2026: [OS Open Names](https://www.ordnancesurvey.co.uk/products/os-open-names). (Read: file used by code)
 - 2014: [Taxatio database: church tax of 1291](https://www.dhi.ac.uk/taxatio/). a value for every parish, could improve 1290; the site keeps programs out, a copy is at the UK Data Service (study 3897). (Read: description only)
 
-## Clues and great disasters, 1300 to 1800
+## Clues and great disasters, 1300 to 1961
 
 - Büntgen and Ginzler: [Plague outbreaks in Europe, 1347 to 1900 (EnviDat)](https://doi.org/10.16904/envidat.181). 6,929 outbreaks with coordinates; tested as a clue, no gain. Open Database Licence. The columns for latitude and longitude are swapped in the file. (Read: file used. File: `datasets/Simulation clues 1300 to 1800/plague outbreaks EnviDat 181.zip`)
 - Cook and others, 2015: [Old World megadroughts and pluvials during the Common Era (Old World Drought Atlas)](https://doi.org/10.1126/sciadv.1500561). dry and wet summers by place and year; tested as a clue, no gain. (Read: file used)
@@ -345,6 +346,15 @@ Every page, paper and data set behind this project, collected from 24 December 2
 - [Irish Famine (1740-1741) (Wikipedia)](https://en.wikipedia.org/wiki/Irish_Famine_(1740%E2%80%931741)). 13 to 20 % lost, after Dickson 1997. (Read: page read)
 - [Interview with the historian Lenihan on the war of 1641 to 1653 (The Irish Story)](https://www.theirishstory.com/?p=10274). about 20 % lost, Petty thought 40 %. (Read: page read)
 - Ó Gráda and Chevet, 2002: [Famine and Market in Ancien Régime France](https://doi.org/10.1017/S0022050702001055). losses of 1693 and 1709 in France. (Read: abstract or landing page)
+- Cao Shuji, 2005: [1959-1961年中国的人口死亡及其成因 (the deaths of China 1959 to 1961 and their causes)](http://www.yhcw.net/famine/Research/r060628a.html). losses of China by province, 1853 to 1878 and 1959 to 1961; no licence stated, 22 rounded rates used as jaksy9 decided on 1 January 2027. (Read: the two tables. File: `tables/Cao Shuji 2005 - Deaths in great famines of China, with the losses in the wars of 1851 to 1878 (web page yhcw.net).html`)
+- Levchuk, Wolowyna, Rudnytskyi, Kovbasiuk and Kulyk, 2020: [Regional 1932–1933 Famine Losses: A Comparative Analysis of Ukraine and Russia](https://doi.org/10.1017/nps.2019.55). losses of the Soviet famine by region, 1932 to 1934; 11 rounded rates used as jaksy9 decided on 1 January 2027. (Read: the tables. File: `papers/Levchuk, Wolowyna, Rudnytskyi, Kovbasiuk and Kulyk 2020 - Regional 1932-1933 famine losses, Ukraine and Russia (web page).html`)
+- [Northern Chinese Famine of 1876 to 1879 (Wikipedia)](https://en.wikipedia.org/wiki/Northern_Chinese_Famine_of_1876%E2%80%931879). losses by province, after Liu Rentuan in Cao Shuji 2001. (Read: page read)
+- [Chinese famine of 1928 to 1930 (Wikipedia)](https://en.wikipedia.org/wiki/Chinese_famine_of_1928%E2%80%931930). losses in Shaanxi and Gansu. (Read: page read)
+- [Finnish famine of 1866 to 1868 (Wikipedia)](https://en.wikipedia.org/wiki/Finnish_famine_of_1866%E2%80%931868). losses in Finland. (Read: page read)
+- [Great Famine, Ireland (Wikipedia)](https://en.wikipedia.org/wiki/Great_Famine_(Ireland)). losses in Ireland from 1846 to 1851. (Read: page read)
+- [World War I casualties (Wikipedia)](https://en.wikipedia.org/wiki/World_War_I_casualties). losses of Serbia and Romania. (Read: table read)
+- [World War II casualties (Wikipedia)](https://en.wikipedia.org/wiki/World_War_II_casualties). losses by country. (Read: table read)
+- [Korean War (Wikipedia)](https://en.wikipedia.org/wiki/Korean_War). losses of Korea from 1950 to 1953. (Read: page read)
 
 ## Methods to fill gaps, and HYDE
 

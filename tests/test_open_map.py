@@ -245,3 +245,17 @@ def test_the_citation_is_the_same_everywhere():
     cff = dict(re.findall(r'^([a-z-]+): "?(.+?)"?$', (root / "CITATION.cff").read_text(encoding="utf-8"), re.M))
     cite = f'"{cff["title"]}, version {cff["version"]}, {cff["url"]}", {cff["license"].replace("CC-BY-SA-", "CC BY-SA ")}'
     assert cff["version"] == __version__ and cite in (root / "AGENTS.md").read_text(encoding="utf-8")
+
+
+def test_every_table_and_module_is_packed():
+    """The installed map and the one-click file hold only what is named there. Without this the map after 1800 would have been missing in both."""
+    text = (om.DATA.parent / "pyproject.toml").read_text(encoding="utf-8")
+    tables = [f.name for f in (om.DATA.parent / "open_map").iterdir() if f.is_file()]
+    assert not [n for n in tables if f'"open_map/{n}" = "hidden_census/open_map/{n}"' not in text]
+    one_click = (om.DATA.parent / "tools/build_extension.py").read_text(encoding="utf-8")
+    assert all(f'"{n}.py"' in one_click for n in ("__init__", "openmap", "after_1800", "mcp_server"))
+
+
+def test_a_region_where_nobody_lived():
+    d = om.over_time("CHN:318", [1100, 1800, 2020])   # 0 people in 1100
+    assert d.people[0] == 0 < d.people[1] < d.people[2]
