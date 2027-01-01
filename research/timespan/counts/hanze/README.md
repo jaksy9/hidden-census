@@ -104,7 +104,6 @@ Our regions have the borders of a map that is older than HANZE's units. We laid 
 | Croatia | 1,138,000 | 2,181,000 in 1857 | 1.9 times as a whole, but Sisak-Moslavina 4.4, Krapina-Zagorje 4.1, Karlovac 3.9, and Lika-Senj, Zadar and Šibenik-Knin together 3.5 times |
 | Greece | Stereá Elláda with Athens 683,000, Peloponnese 170,000 | 234,000 and 413,000 in 1852 | 0.3 and 2.4 times, so the map divides them wrongly. The Ionian Islands have 56,000 on our map and 212,000 in 1870 |
 | Romania | Bistrița-Năsăud 50,000 | 160,000 in 1857 | 3.2 times |
-| South-western Lithuania | 73,000 | 190,000 in 1851 | 2.6 times. No list around 1800 covers it, so it still rests on HYDE |
 | Polish Silesia, the Prussian and the Austrian part | 522,000 and 253,000 | 362,000 in 1849 and 216,000 in 1857 | 0.7 and 0.9 times, so the map probably has too many people in the whole region |
 | Finland | Central Finland 16,000 | 113,000 in 1870 | 6.9 times, the whole country 1.8 times |
 | Sweden | Västernorrland 31,000, Jämtland 75,000 | 100,000 and 52,000 in 1850 | 3.3 and 0.7 times, and they lie side by side. The whole country grows 1.5 times. Örebro (62,000 and 138,000) and Gävleborg (58,000 and 120,000) have more than twice as many, but are not on the list. The same book has 95,000 and 83,000 people there in 1800, so our map divides joined counts wrongly |
