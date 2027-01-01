@@ -15,8 +15,8 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from hidden_census import after_1800 as A, openmap as om  # noqa: E402
 
-BEHIND = {("Russia, Ukraine, Belarus, Baltic", "districts 1858"), ("Poland", "districts 1858"), ("Poland", "Prussia 1849"), ("Balkans", "Croatia 1857"), ("Balkans", "Slovenia 1857"),
-          *((land, "Austria 1857") for land in ("Austria", "Balkans", "Hungary", "Italy", "Poland", "Romania", "Russia, Ukraine, Belarus, Baltic"))}
+BEHIND = {*((land, f"districts {y}") for land in ("Russia, Ukraine, Belarus, Baltic", "Poland") for y in (1858, 1897)), ("Poland", "Prussia 1849"), ("Balkans", "Croatia 1857"), ("Balkans", "Slovenia 1857"),
+          *((land, "Austria 1857") for land in ("Balkans", "Poland", "Romania", "Russia, Ukraine, Belarus, Baltic"))}
 COLUMNS = ["our_rule", "without_disasters", "closest_number_copied", "HYDE"]
 
 

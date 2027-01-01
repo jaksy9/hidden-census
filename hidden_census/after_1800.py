@@ -263,7 +263,7 @@ def _start(land: str, hide: tuple[int, ...]) -> pd.DataFrame:
 
 def without(land: str, count: str, disasters: bool = True) -> tuple[pd.DataFrame, pd.DataFrame, list[int], After]:
     """The map of a land that does not know a count, nor any other number of the land or published total within NEAR years of it. Back come the rows of the hidden count, of all that is hidden, the old counts that the map of 1800 does not know either, and the map.
-    The map of 1800 is worked out again without the hidden counts after FIRST. Counts up to 1805 stay: they are the map of 1800."""
+    The map of 1800 is worked out again without the hidden counts after FIRST. Counts up to 1805 stay, and so does the total of the land in 1800: they are the map of 1800."""
     t = _tables()
     k = t[(t.country == land) & (t["count"] == count)]
     if k.empty:
