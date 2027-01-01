@@ -330,25 +330,25 @@ Japan,1600,2,Satsuma,0.633,0.61,0.572,1.329
 Japan,1600,2,Iki,0.076,0.081,0.077,0.078
 Japan,1600,2,Tsushima,0.048,0.07,0.063,0.223
 Japan,1600,2,Ezo,0.058,0.083,0.072,3.27
-Russia,1678,1,"Centre, industrial",35.954,25.287,26.167,17.171
-Russia,1678,1,"Centre, farming",16.36,22.896,23.428,15.82
-Russia,1678,1,North,6.272,3.383,3.292,4.632
-Russia,1678,1,Lakes,8.989,8.594,8.668,7.1
-Russia,1678,1,Middle Volga,8.095,8.804,9.031,6.234
-Russia,1678,1,North Urals,2.057,5.69,5.553,11.546
-Russia,1678,1,"Belarus, Lithuania and Smolensk",18.651,19.852,20.072,14.364
-Russia,1678,1,New Russia and the Don,3.622,5.495,3.788,23.133
-Russia,1719,1,"Centre, industrial",25.93,21.018,21.821,13.277
-Russia,1719,1,"Centre, farming",17.295,18.97,19.537,12.186
-Russia,1719,1,North,3.117,2.741,2.745,3.578
-Russia,1719,1,Lakes,6.567,7.071,7.228,5.477
-Russia,1719,1,Middle Volga,8.749,7.292,7.531,4.819
-Russia,1719,1,Lower Volga,1.685,3.402,3.339,5.042
-Russia,1719,1,North Urals,2.632,4.624,4.631,8.925
-Russia,1719,1,South Urals,0.804,1.344,1.294,11.237
-Russia,1719,1,"Belarus, Lithuania and Smolensk",20.483,16.08,16.738,10.756
-Russia,1719,1,Ukraine left of the Dnieper,10.157,13.602,11.978,9.956
-Russia,1719,1,New Russia and the Don,2.578,3.856,3.159,14.748
+Russia,1678,1,"Centre, industrial",35.954,25.369,26.162,18.247
+Russia,1678,1,"Centre, farming",16.36,22.968,23.423,16.756
+Russia,1678,1,North,6.265,3.391,3.288,4.849
+Russia,1678,1,Lakes,8.988,8.622,8.666,7.503
+Russia,1678,1,Middle Volga,8.095,8.836,9.029,6.657
+Russia,1678,1,North Urals,2.065,5.735,5.576,12.148
+Russia,1678,1,"Belarus, Lithuania and Smolensk",18.651,19.907,20.068,15.198
+Russia,1678,1,New Russia and the Don,3.622,5.173,3.787,18.642
+Russia,1719,1,"Centre, industrial",25.939,21.049,21.832,13.686
+Russia,1719,1,"Centre, farming",17.301,18.997,19.547,12.521
+Russia,1719,1,North,3.115,2.742,2.744,3.633
+Russia,1719,1,Lakes,6.569,7.081,7.232,5.613
+Russia,1719,1,Middle Volga,8.752,7.305,7.535,4.992
+Russia,1719,1,Lower Volga,1.671,3.383,3.312,5.095
+Russia,1719,1,North Urals,2.645,4.651,4.653,9.109
+Russia,1719,1,South Urals,0.779,1.302,1.254,11.528
+Russia,1719,1,"Belarus, Lithuania and Smolensk",20.49,16.097,16.747,11.038
+Russia,1719,1,Ukraine left of the Dnieper,10.16,13.627,11.984,10.182
+Russia,1719,1,New Russia and the Don,2.579,3.766,3.161,12.604
 China,1102,1,"1 Qiong Zhou, Changhua Jun, Wan'an Jun, Zh",0.056,0.499,0.442,1.239
 China,1102,1,2 Lei Zhou,0.078,0.423,0.431,0.396
 China,1102,1,3 Hua Zhou,0.053,0.094,0.074,0.301
@@ -1850,63 +1850,63 @@ Bohemia,1702,1,Plzeňský,11.152,11.437,11.46,11.444
 Bohemia,1702,1,Středočeský,15.258,16.664,16.639,18.286
 Bohemia,1702,1,Vysočina,5.982,4.952,4.968,4.498
 Bohemia,1702,1,Ústecký,15.219,13.262,13.174,15.813
-Russia,1795,1,Archangelsk,0.503,1.259,1.243,2.093
-Russia,1795,1,Astrachan,0.414,0.474,0.48,0.702
-Russia,1795,1,Saratow,2.166,1.542,1.559,2.56
-Russia,1795,1,Bessarabia,1.094,0.294,0.31,2.228
-Russia,1795,1,Wilno,2.649,2.76,2.458,1.637
-Russia,1795,1,Minsk,2.691,4.023,3.948,2.757
-Russia,1795,1,Witebsk,1.851,1.45,1.379,0.934
-Russia,1795,1,Wladimir,2.569,2.777,2.77,1.719
-Russia,1795,1,Wologda,1.715,1.234,1.222,1.21
-Russia,1795,1,Wolhynien,3.03,2.34,2.417,2.136
-Russia,1795,1,Woronesh,2.712,3.876,3.923,2.83
-Russia,1795,1,Wjaetka,2.668,1.744,1.759,2.352
-Russia,1795,1,Don,0.632,0.498,0.502,1.739
-Russia,1795,1,Iekaterinoslaw,1.462,1.507,1.537,4.506
-Russia,1795,1,Kasan,2.382,2.795,2.798,1.933
-Russia,1795,1,Kaluga,2.293,1.804,1.8,1.119
-Russia,1795,1,Kiew,3.034,2.578,2.677,2.506
-Russia,1795,1,Kostroma,2.357,2.315,2.308,1.366
-Russia,1795,1,Kurland,1.182,0.935,0.815,0.568
-Russia,1795,1,Kursk,3.278,2.927,2.958,1.86
-Russia,1795,1,Riga,1.649,1.217,1.066,0.741
-Russia,1795,1,Mohilew,2.24,2.827,2.782,1.88
-Russia,1795,1,Moskwa,2.713,5.57,5.545,3.801
-Russia,1795,1,Nishnij,2.425,2.872,2.861,1.756
-Russia,1795,1,Nowgorod,1.731,1.553,1.552,1.256
-Russia,1795,1,Olonez,0.553,0.892,0.891,0.529
-Russia,1795,1,Orenburg,1.904,1.579,1.58,11.217
-Russia,1795,1,Orel,2.827,2.739,2.757,1.72
-Russia,1795,1,Pensa,1.976,1.939,1.945,1.199
-Russia,1795,1,Perm,1.39,2.362,2.383,5.931
-Russia,1795,1,Podolsk,3.224,1.546,1.608,2.382
-Russia,1795,1,Poltawa,3.714,3.39,3.533,2.165
-Russia,1795,1,Pskow,1.764,1.24,1.24,0.877
-Russia,1795,1,Riaesan,2.503,2.775,2.788,1.806
-Russia,1795,1,Simbirsk,2.37,2.512,2.523,1.918
-Russia,1795,1,Petersburg,1.67,2.783,2.786,2.381
-Russia,1795,1,Smolensk,2.658,2.281,2.288,1.502
-Russia,1795,1,Taurien,0.493,0.432,0.433,1.996
-Russia,1795,1,Tambow,2.914,3.215,3.237,2.05
-Russia,1795,1,Twer,2.791,2.557,2.556,1.513
-Russia,1795,1,Tula,2.565,2.49,2.502,1.65
-Russia,1795,1,Slobodsk,2.355,3.234,3.359,2.657
-Russia,1795,1,Nikolajew,0.811,0.331,0.342,1.638
-Russia,1795,1,Tschernigow,2.859,3.063,3.144,1.71
-Russia,1795,1,Reval,0.606,0.777,0.668,0.542
-Russia,1795,1,Iaroslaw,2.294,1.693,1.686,1.037
-Russia,1795,1,Caucasus,0.086,0.743,0.744,1.053
-Russia,1795,1,Wiburg,0.226,0.436,0.437,0.314
-Russia,1795,1,Lemberg,0.36,0.177,0.186,0.19
-Russia,1795,1,Sambor,0.593,0.292,0.305,0.312
-Russia,1795,1,Zloczow,0.478,0.226,0.236,0.243
-Russia,1795,1,Brzezan,0.433,0.192,0.2,0.213
-Russia,1795,1,Stry,0.447,0.215,0.224,0.241
-Russia,1795,1,Stanislawow,0.48,0.217,0.225,0.252
-Russia,1795,1,Kolomea,0.421,0.198,0.205,0.232
-Russia,1795,1,Tarnopol,0.405,0.157,0.163,0.175
-Russia,1795,1,Czortkow,0.389,0.151,0.157,0.168
+Russia,1795,1,Archangelsk,0.501,1.206,1.188,2.072
+Russia,1795,1,Astrachan,0.4,0.451,0.456,0.664
+Russia,1795,1,Saratow,2.161,1.491,1.505,2.536
+Russia,1795,1,Bessarabia,1.083,1.518,1.624,2.252
+Russia,1795,1,Wilno,2.651,2.663,2.368,1.618
+Russia,1795,1,Minsk,2.693,3.996,3.917,2.805
+Russia,1795,1,Witebsk,1.853,1.4,1.328,0.922
+Russia,1795,1,Wladimir,2.572,2.661,2.651,1.694
+Russia,1795,1,Wologda,1.716,1.22,1.207,1.195
+Russia,1795,1,Wolhynien,3.031,2.481,2.561,2.142
+Russia,1795,1,Woronesh,2.715,3.826,3.866,2.856
+Russia,1795,1,Wjaetka,2.67,1.714,1.727,2.348
+Russia,1795,1,Don,0.626,0.492,0.494,1.751
+Russia,1795,1,Iekaterinoslaw,1.448,1.627,1.657,5.051
+Russia,1795,1,Kasan,2.384,2.751,2.75,1.956
+Russia,1795,1,Kaluga,2.295,1.667,1.661,1.059
+Russia,1795,1,Kiew,3.035,2.671,2.77,2.525
+Russia,1795,1,Kostroma,2.359,2.2,2.19,1.338
+Russia,1795,1,Kurland,1.182,0.917,0.798,0.568
+Russia,1795,1,Kursk,3.281,2.827,2.852,1.84
+Russia,1795,1,Riga,1.649,1.193,1.044,0.742
+Russia,1795,1,Mohilew,2.242,2.757,2.71,1.877
+Russia,1795,1,Moskwa,2.716,5.643,5.608,3.956
+Russia,1795,1,Nishnij,2.427,2.869,2.853,1.803
+Russia,1795,1,Nowgorod,1.732,1.538,1.535,1.274
+Russia,1795,1,Olonez,0.553,0.857,0.855,0.511
+Russia,1795,1,Orenburg,1.85,1.488,1.487,11.199
+Russia,1795,1,Orel,2.83,2.703,2.717,1.742
+Russia,1795,1,Pensa,1.978,1.87,1.872,1.195
+Russia,1795,1,Perm,1.408,2.314,2.331,5.888
+Russia,1795,1,Podolsk,3.225,1.879,1.955,2.383
+Russia,1795,1,Poltawa,3.717,3.289,3.423,2.158
+Russia,1795,1,Pskow,1.765,1.215,1.214,0.882
+Russia,1795,1,Riaesan,2.505,2.729,2.738,1.824
+Russia,1795,1,Simbirsk,2.374,2.474,2.481,1.966
+Russia,1795,1,Petersburg,1.672,2.704,2.703,2.372
+Russia,1795,1,Smolensk,2.661,2.199,2.202,1.482
+Russia,1795,1,Taurien,0.515,0.278,0.279,1.361
+Russia,1795,1,Tambow,2.917,3.141,3.158,2.057
+Russia,1795,1,Twer,2.794,2.428,2.423,1.476
+Russia,1795,1,Tula,2.567,2.4,2.407,1.629
+Russia,1795,1,Slobodsk,2.357,3.178,3.296,2.652
+Russia,1795,1,Nikolajew,0.803,0.481,0.5,1.71
+Russia,1795,1,Tschernigow,2.862,2.962,3.036,1.689
+Russia,1795,1,Reval,0.606,0.764,0.656,0.544
+Russia,1795,1,Iaroslaw,2.296,1.661,1.652,1.05
+Russia,1795,1,Caucasus,0.089,0.722,0.722,1.054
+Russia,1795,1,Wiburg,0.226,0.418,0.418,0.31
+Russia,1795,1,Lemberg,0.361,0.196,0.205,0.19
+Russia,1795,1,Sambor,0.594,0.323,0.338,0.312
+Russia,1795,1,Zloczow,0.478,0.251,0.262,0.243
+Russia,1795,1,Brzezan,0.433,0.218,0.227,0.213
+Russia,1795,1,Stry,0.447,0.245,0.255,0.241
+Russia,1795,1,Stanislawow,0.48,0.253,0.262,0.252
+Russia,1795,1,Kolomea,0.422,0.232,0.24,0.232
+Russia,1795,1,Tarnopol,0.406,0.179,0.186,0.175
+Russia,1795,1,Czortkow,0.39,0.172,0.179,0.168
 Romania,1844,1,Putna,4.295,2.746,2.738,2.677
 Romania,1844,1,Ramnic,2.264,3.326,3.321,3.223
 Romania,1844,1,Buzau,2.448,2.957,2.957,2.949

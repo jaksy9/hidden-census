@@ -46,7 +46,7 @@ python -m hidden_census rebuild            # works out all 11,538 numbers again 
 python -m hidden_census hide Italy 1595    # takes a count away, works it out from the others, scores it
 ```
 
-We hid 72 counts of 24 countries like this ([tests.csv](tests.csv)). **On average the open map puts 9.2 % of the people into the wrong region, HYDE 14.2 %.** It is closer than HYDE in 64 of 72. HYDE is as good or better for France in 1328 and 1700, Hungary in 1495, the Netherlands in 1795, Korea in 1432, Poland in 1662, Romania in 1772 and the Venetian lands around 1620. For the Kingdom of Naples in 1669 it is better too, as long as the counts around it are not hidden. Copying the closest other count gives 9.8 %, so most of the gain comes from the counts and not from our rule. The rule was fixed before the old books of this version were read, but it was shaped on similar counts, so this is not a blind test. You can repeat all tests except the seven of China.
+We hid 72 counts of 24 countries like this ([tests.csv](tests.csv)). **On average the open map puts 9.2 % of the people into the wrong region, HYDE 14.1 %.** It is closer than HYDE in 64 of 72. HYDE is as good or better for France in 1328 and 1700, Hungary in 1495, the Netherlands in 1795, Korea in 1432, Poland in 1662, Romania in 1772 and the Venetian lands around 1620. For the Kingdom of Naples in 1669 it is better too, as long as the counts around it are not hidden. Copying the closest other count gives 9.8 %, so most of the gain comes from the counts and not from our rule. The rule was fixed before the old books of this version were read, but it was shaped on similar counts, so this is not a blind test. You can repeat all tests except the seven of China.
 
 ## Files
 
@@ -271,48 +271,60 @@ Made with the code of commit `6cd8dd153d9ecdd241d28f155717b6bd3e5fa26e`. Private
 
 The [counts after 1800](../research/timespan/counts/README.md#what-does-not-fit-our-map-of-1800-in-the-east-of-russia) showed that the map was wrong in the east of Russia: Bashkortostan had 164,000 people in 1800 and 951,000 in 1858, and Chelyabinsk seemed to fall from 581,000 to 321,000. jaksy9 decided on 31 December 2026 to repair this before the map goes to 2020. The guess was that the old provinces were divided wrongly among the regions of today. It was right, and there were four more mistakes:
 
-1. **The old governorates were divided by HYDE**, and HYDE has the people of the east and north in other places than the counts. Now every governorate is divided by its districts of 1858, in the borders it had around 1803 (16 districts changed their governorate in between), and every district among the regions of today as in the counts after 1800.
+1. **The old governorates were divided by HYDE**, and HYDE has the people of the east and north in other places than the counts. Now every governorate is divided by its districts of 1858, in the borders it had around 1803 (16 districts changed their governorate in between).
 2. **The large areas of Bruk and Kabuzan** (1678 to 1795) lay on a hand-made list of regions. Now they consist of their governorates.
-3. **People beyond the edge of our map were pushed inside it.** About 20 % of the southern and 24 % of the northern Urals lay east of the edge, and most of the governorate of the Caucasus south of it.
-4. **The list of governorates was a poor one.** Hassel's list of 1805 does not fit the people of 1795 in Bruk and Kabuzan's large areas: after one common factor, the areas are still 17.9 % apart. Zyablovsky's book of 1807 prints the revision of 1795 itself. It fits with a factor of 1.04, and the areas are 4.2 % apart.
+3. **People beyond the edge of our map were pushed inside it.** About 23 % of the people of the southern and of the northern Urals lived east of the edge, and most of the governorate of the Caucasus lay south of it.
+4. **The list of governorates was a poor one.** Hassel's list of 1805 does not fit the people of 1795 in Bruk and Kabuzan's large areas: after one common factor, the areas are still 18.1 % apart. Zyablovsky's book of 1807 fits with a factor of 1.04, and the areas are 4.2 % apart. Its first part says (page 90) that the fifth revision, that of 1795, gave 36 million people, "as is also shown in the description of the governorates".
 5. **Galicia, Bukovina and East Prussia** were divided by HYDE too. Now their districts do it: those of 1837 by the smaller ones of 1857, and for East Prussia those of about 1816.
 
-| People in 1800 | before | now | counted in 1858 |
+**HYDE still has a part in it.** Many old districts are cut by a border of today: 59 % of the people of 1795 lived in one that has more than a twentieth of its people on the other side. We divide such a district by the middle of two ways, its land and HYDE's people of 1800. This was tested on the census of 1926, which is printed by region: with the middle, the people of 1897 by region are 0.15 off (spread of the logarithms, 64 regions), with HYDE alone 0.19, with land alone 0.18. With one way alone, 1.3 % of all people would live in another region, but Chelyabinsk would have a third more or less and Kalmykia too.
+
+| People in 1800 | before | now | 1858, divided in the same way |
 |---|---:|---:|---:|
-| Bashkortostan | 164,000 | 319,000 | 951,000 |
-| Chelyabinsk (the part on our map) | 581,000 | 117,000 | 321,000 |
-| Orenburg | 104,000 | 166,000 | 430,000 (77 % of it) |
-| Sverdlovsk (the part on our map) | 419,000 | 76,100 | 155,000 |
-| Tatarstan | 567,000 | 798,000 | 1,549,000 |
-| Komi | 285,000 | 67,300 | 99,000 |
-| Karelia | 299,000 | 131,000 | 153,000 (78 % of it) |
-| Arkhangelsk | 179,000 | 314,000 | 450,000 |
-| Kaliningrad | 187,000 | 437,000 | 682,000 (1849) |
-| Kiev, with the land around it | 713,000 | 535,000 | 848,000 |
-| Odessa | 428,000 | 249,000 | 537,000 (without the part that was Moldavian then) |
+| Bashkortostan | 164,000 | 325,000 | 1,006,000 |
+| Chelyabinsk (the part on our map) | 581,000 | 84,900 | 240,000 |
+| Orenburg | 104,000 | 190,000 | 509,000 (77 % of it) |
+| Sverdlovsk (the part on our map) | 419,000 | 102,000 | 207,000 |
+| Tatarstan | 567,000 | 793,000 | 1,539,000 |
+| Komi | 285,000 | 72,600 | 108,000 |
+| Karelia | 299,000 | 136,000 | 159,000 (78 % of it) |
+| Arkhangelsk | 179,000 | 322,000 | 461,000 |
+| Crimea | 98,700 | 163,000 | 329,000 |
+| Kherson | 125,000 | 34,700 | 223,000 |
+| Kaliningrad | 187,000 | 438,000 | 682,000 (1849) |
+| Kiev, with the land around it | 713,000 | 541,000 | 860,000 |
+| Odessa | 428,000 | 247,000 | 601,000 |
 
 - **The people of 1858 are no test of this**, because the districts of 1858 divide the old provinces. What they bring is the place inside a province. How many people a province had comes from 1795.
-- **What moved:** 121 regions of Russia, Ukraine, Belarus, the Baltic lands and Moldova in all centuries, because the earlier ones start from 1800 (in the middle by 16 to 23 %), 55 of them by more than a fifth in 1800. In Romania, Suceava goes from 172,000 to 138,000. The other regions of Romania and Poland move by 6 % at most. All other countries stay as they were.
-- **Fewer people in all:** 39.7 million in Russia and its neighbours in 1800 instead of 40.7, and 18.9 million in 1700 instead of 19.1, because of the people beyond the edge.
+- **What moved in 1800:** all 121 regions of Russia, Ukraine, Belarus, the Baltic lands and Moldova, in the middle by 21 %, and 58 of them by more than a fifth. In Romania, Suceava goes from 172,000 to 138,000. The other regions of Romania and Poland move by 6 % at most. All other countries stay as they were.
+- **What moved before 1800:** the same regions in all centuries, in the middle by 17 to 21 %, because the earlier numbers start from 1800 (five regions keep one or two of their rounded numbers). In 1700 this is large in single places. Less than half of before have Sverdlovsk, Murmansk, Kalmykia, Nenets, the corner of Stavropol, Chelyabinsk, Astrakhan, Komi, Karelia, Saratov and Fălești in Moldova. More than twice as many have Bashkortostan (12,500 to 53,400), Orenburg, Crimea, Arkhangelsk, Rostov, Kaliningrad, Vologda and Rezina in Moldova. Saratov, Samara, Volgograd, Astrakhan and Kalmykia together go from 259,000 to 134,000 people in 1700, and HYDE has 557,000 there.
+- **Fewer people in all:** 39.7 million in Russia and its neighbours in 1800 instead of 40.7, because of the people beyond the edge. In 1700 there are 19.1 million as before.
 - **The hidden counts do not get better, and two get worse.** People in the wrong old unit:
 
 | Hidden count | map before | map now | map before, on the numbers of now | HYDE, on the numbers of now |
 |---|---:|---:|---:|---:|
-| Russia 1678 (1719 hidden too) | 13.8 % | 13.5 % | 15.1 % | 25.9 % |
-| Russia 1719 (1678 hidden too) | 9.6 % | 9.5 % | 12.1 % | 27.5 % |
-| Russia 1795, 118 regions | 14.8 % | **17.5 %** | 17.4 % | 24.9 % |
+| Russia 1678 (1719 hidden too) | 13.8 % | 13.5 % | 14.8 % | 22.5 % |
+| Russia 1719 (1678 hidden too) | 9.6 % | 9.5 % | 11.7 % | 25.8 % |
+| Russia 1795, 118 regions | 14.8 % | **18.2 %** | 17.8 % | 25.2 % |
 | Romania 1772 | 12.2 % | **14.4 %** | 12.2 % | 13.0 % |
 | Romania 1844 (1772 hidden too) | 11.1 % | 11.0 % | 11.0 % | 11.6 % |
 
-- **Why 1795 is further off:** the old numbers of 1795 were divided by HYDE, and so is a map that does not know them. They met too easily. On the numbers of now, the map before is as far off as the map now. In the 57 old governorates and districts, without any division, it goes from 14.2 to 13.2 %.
+- **Why 1795 is further off:** the old numbers of 1795 were divided by HYDE, and so is a map that does not know them. They met too easily. On the numbers of now, the map before is nearly as far off as the map now. On the 57 old governorates themselves, without any division, it is 14.4 % with the map before and 14.7 % now. So the repair puts the numbers of 1795 in the right place, but it does not make the map better at guessing them.
 - **Romania 1772 is a real miss.** The tax list of that year has more people in the north of Moldavia than the new number of Suceava lets expect, and HYDE is closer there now. We did not change anything because of it.
-- All 72 hidden counts together: 9.1 % before, 9.2 % now, HYDE 14.1 and 14.2 %. We are closer than HYDE in 64 instead of 65 ([all tests](how_it_was_made/russia_rows_tests.csv)). The ranges held the hidden number in 51 % of the regions of Russia (before 58 %) and in 61 % of those of Romania (68 %), so they are even more too narrow there. Their width is the same as before.
+- All 72 hidden counts together: 9.1 % before, 9.2 % now, HYDE 14.1 % both times. We are closer than HYDE in 64 instead of 65 ([all tests](how_it_was_made/russia_rows_tests.csv)). The ranges held the hidden number in 50 % of the regions of Russia (before 58 %) and in 61 % of those of Romania (68 %), so they are even more too narrow there. Their width is the same as before.
 
-**What stays weak:** the land inside a governorate filled up between 1795 and 1858, above all in the steppe, and we take the districts to have grown alike. So Bashkortostan, the lower Volga and the coast of the Black Sea can be too high or too low. The Kalmyks have their number of 1858, because we found none of 1800. Zyablovsky leaves out nobles and clergy in four governorates (Vladimir, Simbirsk, Kiev, Chernigov). Which governorates belong to the large areas of Bruk and Kabuzan is not printed: we took those that fit their people of 1858 best. Two lands came to Russia later, Bialystok (number of about 1808) and Bessarabia (1817), and are moved back with 0.8 % a year. In the first round we used Zyablovsky's book of 1810 as a count of 1804 to 1809. The checker found that it is the list of 1795 times 37/30, but not for Moscow, Petersburg and Kiev.
+**What stays weak:**
+- **The land inside a governorate filled up between 1795 and 1858**, above all in the steppe, and we take its districts to have grown alike. So Bashkortostan, the lower Volga and the coast of the Black Sea can be too high or too low.
+- **Crimea and the steppe north of it.** Only here the book helps: of the 255,000 people of the governorate of Taurida, "inside the peninsula they do not even count 200,000" (1810, part 5, page 379). We take 200,000, so the Crimea is at its upper end and the steppe around Melitopol and Kherson at its lower end.
+- **The Kalmyks** have their number of 1858, raised like the lower Volga, because we found none of 1800.
+- **The list is not complete.** Zyablovsky leaves out nobles and clergy in Vladimir, Simbirsk, Kiev and Chernigov. Some numbers are round, and the Don is of 1800.
+- **Which governorates belong to the large areas of Bruk and Kabuzan is not printed.** We took those that fit their people of 1858. New Russia is 5 % off. The land of the Black Sea Cossacks would close that gap, but their table has the northern Caucasus as an area of its own. Bessarabia is in the area of 1795 but not in those of 1678 to 1782, when it was not Russian: they name 180,000 settlers between 1782 and 1795, and without Bessarabia as a new land that leaves a growth of 3.8 % a year.
+- **Bialystok and Bessarabia** came to Russia later. Their numbers of about 1808 and of 1817 are moved back with 0.8 % a year, a little less than the 0.9 % of all large areas from 1782 to 1795.
+- In the first round we used Zyablovsky's book of 1810 as a count of 1804 to 1809. The checker found that it is the list of 1807 times 37/30, but not for Moscow, Petersburg and Kiev.
 
-To repeat it: `bash research/atlas/all.sh open`, then [russia_rows.py](how_it_was_made/russia_rows.py), which says the other steps. The first step needs our private data set. `python research/atlas/russia_1795.py` shows every step of the division from this repository alone.
+To repeat it: `bash research/atlas/all.sh open`, then [russia_rows.py](how_it_was_made/russia_rows.py), which says the other steps. The first step needs our private data set. `python research/atlas/russia_1795.py` shows every step of the division, and the tests named here, from this repository alone.
 
-Made with the code of commit `75d60cd72fb405344e99e1cd5437b0c5e924ae87` (the last three columns of the table of hidden counts with `ace1da2f30756ac355bfb6e87c36a868da4516b0`). Private data set: `acebf945fe2839611fca5a568634226f2df9abfe`.
+Made with the code of commit `c4a21b526c4aa87b5ddbd215dd81aa815cd2f3e9`. Private data set: `acebf945fe2839611fca5a568634226f2df9abfe`.
 
 ## How it differs from the full map
 
@@ -332,7 +344,7 @@ These three numbers are from before the older counts for Italy, Austria, Switzer
 - **France in 1700:** most provinces are divided by the hearths of their tax districts, the others (Brittany, Provence, Dauphiné, Montauban, Béarn, Artois, Flanders, Roussillon, the Three Bishoprics) stay whole. Burgundy has no number, because none of that time holds: the map fills it from its neighbours, and says "before the first count" for Ain, Côte-d'Or and Saône-et-Loire. Yonne says "count within 60 years", but about 40 % of its people lived in Burgundy too. Flanders is only roughly right, because its number holds 55,000 to 70,000 people of today's Belgium, and Berry may be too low. We have no hearths for the towns Orléans and Chartres. Between 1328 and 1700 there is no count.
 - **Hungary in 1720** is a tax list. It has 2.6 million people for Hungary and Transylvania, without Croatia and the military border. [Other estimates](https://en.wikipedia.org/wiki/Demographics_of_Hungary) of 1720 go up to 4.5 million, and nobody knows if the list missed the same part everywhere. It probably missed fewer in the west. In the book, Szatmár includes Kővár, and Bács-Bodrog the border guard.
 - **Hungary in 1495** lacks the south and the lands of the Saxons and Székelys. They kept their tax and are not in the accounts.
-- **The ranges are too narrow** for Russia, Hungary, Romania, China and Poland. There they held only 51 to 65 % of the hidden numbers instead of 80 %. The numbers for Italy (89 %), Austria (100 %), France (87 %) and Hungary (53 %) in `range.json` are from before the older counts came in.
+- **The ranges are too narrow** for Russia, Hungary, Romania, China and Poland. There they held only 50 to 65 % of the hidden numbers instead of 80 %. The numbers for Italy (89 %), Austria (100 %), France (87 %) and Hungary (53 %) in `range.json` are from before the older counts came in.
 - **Between two centuries** the numbers follow steady growth and the [great disasters](disasters.csv). The losses are rough numbers from books, one for a whole area. Where they do not fit the people at the two ends of the century, the map takes a smaller or larger loss; `people` shows both numbers. Smaller plagues, wars and famines are missing, and all of those in East Asia. This brings totals closer to published ones (north and centre of Italy by decade 6.7 % off instead of 8.6 %, Germany 4.1 % instead of 5.4 %, both tested before the older counts for Italy came in), but it does not change where people lived for the better or the worse. [How we tested it](../research/simulation/README.md)
 - **Counts are not the truth.** Hearths, taxpayers and communicants stand for people, and we take the same number of people per hearth everywhere in a country.
 - Old units were placed on today's regions by hand, with rough shares where borders cut through.

@@ -68,19 +68,19 @@ A single region can be further off than that, above all the small ones in Estoni
 
 | Region | Our map of 1800 before | and now | 1858 | 1897 |
 |---|---|---|---|---|
-| Bashkortostan | 164,000 | 319,000 | 951,000 | 1,819,000 |
-| Orenburg (77 % of it) | 80,000 | 128,000 | 430,000 | 858,000 |
-| Chelyabinsk (the part on our map) | 581,000 | 117,000 | 321,000 | 594,000 |
-| Sverdlovsk (the part on our map) | 419,000 | 76,000 | 155,000 | 232,000 |
-| Komi (the part on our map) | 285,000 | 67,000 | 99,000 | 132,000 |
-| Karelia (78 %, the rest was Finnish) | 234,000 | 103,000 | 153,000 | 186,000 |
+| Bashkortostan | 164,000 | 325,000 | 951,000 | 1,819,000 |
+| Orenburg (77 % of it) | 80,000 | 146,000 | 430,000 | 858,000 |
+| Chelyabinsk (the part on our map) | 581,000 | 85,000 | 321,000 | 594,000 |
+| Sverdlovsk (the part on our map) | 419,000 | 102,000 | 155,000 | 232,000 |
+| Komi (the part on our map) | 285,000 | 73,000 | 99,000 | 132,000 |
+| Karelia (78 %, the rest was Finnish) | 234,000 | 106,000 | 153,000 | 186,000 |
 | Murmansk | 52,000 | 6,000 | 9,000 | 12,000 |
-| Nenets | 37,000 | 2,000 | 3,000 | 4,000 |
-| Khanty-Mansiysk (a corner) | 3,000 | 1,500 | 100 | 100 |
-| Kalmykia (84 %, in 1897 93 %) | 126,000 | 29,000 | 32,000 | 71,000 |
-| Kaliningrad, Prussian | 187,000 | 437,000 | 630,000 in 1846 | |
+| Nenets | 37,000 | 5,000 | 3,000 | 4,000 |
+| Khanty-Mansiysk (a corner) | 3,000 | 1,700 | 100 | 100 |
+| Kalmykia (84 %, in 1897 93 %) | 126,000 | 44,000 | 32,000 | 71,000 |
+| Kaliningrad, Prussian | 187,000 | 438,000 | 630,000 in 1846 | |
 
-The guess was that the old governorates of 1795 were divided wrongly. It was right, and people beyond the edge of our map had been pushed inside it. Bashkortostan, Orenburg and Chelyabinsk together now have 563,000 people in 1800 and 1,702,000 in 1858. That is three times as many, like the whole southern Urals in Bruk and Kabuzan (629,000 in 1795, 2,036,000 in 1858). The districts of 1858 divide the old provinces now, so the two years cannot test each other. In the south (Rostov, Crimea, Zaporizhzhya) the numbers of 1858 are about three to four times those of 1800, but there settlers came. The corner of Khanty-Mansiysk still rests on HYDE.
+The guess was that the old governorates of 1795 were divided wrongly. It was right, and people beyond the edge of our map had been pushed inside it. Bashkortostan, Orenburg and Chelyabinsk together now have 556,000 people in 1800 and 1,702,000 in 1858. That is three times as many, like the whole southern Urals in Bruk and Kabuzan (629,000 in 1795, 2,036,000 in 1858). The map of 1800 divides a district that a border of today cuts by the middle of HYDE and land, the numbers of 1858 and 1897 here still by HYDE alone. That is why Chelyabinsk seems to grow more than its neighbours and Nenets and Kalmykia to shrink. Divided in the same way, the three have 240,000, 7,000 and 49,000 people in 1858. The districts of 1858 divide the old provinces now, so the two years cannot test each other. In the south (Rostov, Crimea, Zaporizhzhya) the numbers of 1858 are about three to four times those of 1800, but there settlers came. The corner of Khanty-Mansiysk has no count, its number comes from its land and is a rough guess.
 
 ## What is missing
 

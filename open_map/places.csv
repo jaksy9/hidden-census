@@ -812,107 +812,108 @@ Finland,provinces and landscapes,Russian Finland,FIN:South Karelia,1.0
 Finland,provinces and landscapes,Russian Finland,FIN:Kymenlaakso,0.6
 Finland,provinces and landscapes,Russian Finland,FIN:Southern Savonia,0.25
 "Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Ivanovo,1.0
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Vladimir,0.969
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Moskovskaya,0.769
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Yaroslavl',0.993
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Nizhegorod,0.946
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Ryazan',0.002
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Tver',0.853
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Kaluga,0.953
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Tula,0.096
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Bryansk,0.007
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Orel,0.01
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Smolensk,0.007
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Kostroma,0.943
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Kirov,0.011
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Vologda,0.022
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Chuvash,0.037
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Mariy-El,0.127
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Mordovia,0.071
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Vladimir,0.961
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Moskovskaya,0.778
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Yaroslavl',0.992
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Nizhegorod,0.948
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Ryazan',0.003
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Tver',0.847
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Kaluga,0.948
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Tula,0.088
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Bryansk,0.006
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Orel,0.009
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Smolensk,0.009
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Kostroma,0.944
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Kirov,0.015
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Vologda,0.034
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Chuvash,0.036
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Mariy-El,0.16
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Mordovia,0.079
 "Russia, Ukraine, Belarus, Baltic",regions,"Centre, industrial",RUS:Novgorod,0.019
 "Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Lipetsk,1.0
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Voronezh,0.989
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Belgorod,0.95
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Voronezh,0.991
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Belgorod,0.939
 "Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Tambov,0.998
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Rostov,0.004
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Volgograd,0.029
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",UKR:Luhans'k,0.04
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Kursk,0.975
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Rostov,0.005
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Volgograd,0.043
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",UKR:Luhans'k,0.037
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Kursk,0.974
 "Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",UKR:Kharkiv,0.005
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Orel,0.99
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",UKR:Sumy,0.081
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Kaluga,0.011
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Tula,0.904
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Bryansk,0.421
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Moskovskaya,0.193
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Ryazan',0.998
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Vladimir,0.031
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Saratov,0.01
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Mordovia,0.168
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Nizhegorod,0.024
-"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Penza,0.059
-"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Arkhangel'sk,0.798
-"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Karelia,0.157
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Orel,0.991
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",UKR:Sumy,0.082
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Kaluga,0.016
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Tula,0.912
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Bryansk,0.424
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Moskovskaya,0.188
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Ryazan',0.997
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Vladimir,0.039
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Saratov,0.011
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Mordovia,0.176
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Nizhegorod,0.023
+"Russia, Ukraine, Belarus, Baltic",regions,"Centre, farming",RUS:Penza,0.071
+"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Arkhangel'sk,0.795
+"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Karelia,0.156
 "Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Murmansk,1.0
-"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Komi,0.989
+"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Komi,0.945
 "Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Nenets,1.0
-"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Vologda,0.636
-"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Yaroslavl',0.007
-"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Kostroma,0.057
-"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Kirov,0.075
-"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Perm',0.006
-"Russia, Ukraine, Belarus, Baltic",regions,Lakes,RUS:Leningrad,0.909
+"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Vologda,0.626
+"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Yaroslavl',0.008
+"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Kostroma,0.056
+"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Kirov,0.066
+"Russia, Ukraine, Belarus, Baltic",regions,North,RUS:Perm',0.007
+"Russia, Ukraine, Belarus, Baltic",regions,Lakes,RUS:Leningrad,0.91
 "Russia, Ukraine, Belarus, Baltic",regions,Lakes,RUS:Novgorod,0.981
-"Russia, Ukraine, Belarus, Baltic",regions,Lakes,RUS:Tver',0.079
-"Russia, Ukraine, Belarus, Baltic",regions,Lakes,RUS:Vologda,0.342
-"Russia, Ukraine, Belarus, Baltic",regions,Lakes,RUS:Pskov,0.793
-"Russia, Ukraine, Belarus, Baltic",regions,Lakes,RUS:Arkhangel'sk,0.202
-"Russia, Ukraine, Belarus, Baltic",regions,Lakes,RUS:Karelia,0.685
-"Russia, Ukraine, Belarus, Baltic",regions,Lakes,EST:Põlva,0.115
-"Russia, Ukraine, Belarus, Baltic",regions,Lakes,EST:Võru,0.044
+"Russia, Ukraine, Belarus, Baltic",regions,Lakes,RUS:Tver',0.075
+"Russia, Ukraine, Belarus, Baltic",regions,Lakes,RUS:Vologda,0.34
+"Russia, Ukraine, Belarus, Baltic",regions,Lakes,RUS:Pskov,0.791
+"Russia, Ukraine, Belarus, Baltic",regions,Lakes,RUS:Arkhangel'sk,0.205
+"Russia, Ukraine, Belarus, Baltic",regions,Lakes,RUS:Karelia,0.692
+"Russia, Ukraine, Belarus, Baltic",regions,Lakes,EST:Põlva,0.192
+"Russia, Ukraine, Belarus, Baltic",regions,Lakes,EST:Võru,0.045
 "Russia, Ukraine, Belarus, Baltic",regions,Lakes,LVA:all,0.001
-"Russia, Ukraine, Belarus, Baltic",regions,Lakes,EST:Ida-Viru,0.111
-"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Tatarstan,0.808
-"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Chuvash,0.963
-"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Mariy-El,0.385
-"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Kirov,0.018
-"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Udmurt,0.008
+"Russia, Ukraine, Belarus, Baltic",regions,Lakes,EST:Ida-Viru,0.084
+"Russia, Ukraine, Belarus, Baltic",regions,Lakes,EST:Tartu,0.004
+"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Tatarstan,0.819
+"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Chuvash,0.964
+"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Mariy-El,0.434
+"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Kirov,0.014
+"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Udmurt,0.01
 "Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Ul'yanovsk,0.791
-"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Samara,0.191
-"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Penza,0.742
-"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Mordovia,0.762
-"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Nizhegorod,0.019
+"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Samara,0.208
+"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Penza,0.746
+"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Mordovia,0.745
+"Russia, Ukraine, Belarus, Baltic",regions,Middle Volga,RUS:Nizhegorod,0.02
 "Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Astrakhan',1.0
-"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Kalmyk,0.958
-"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Rostov,0.054
-"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Volgograd,0.584
-"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Samara,0.809
+"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Kalmyk,0.951
+"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Rostov,0.041
+"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Volgograd,0.577
+"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Samara,0.792
 "Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Ul'yanovsk,0.209
-"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Bashkortostan,0.031
-"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Orenburg,0.434
-"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Tatarstan,0.048
-"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Saratov,0.99
-"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Penza,0.199
+"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Bashkortostan,0.027
+"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Orenburg,0.459
+"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Tatarstan,0.044
+"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Saratov,0.988
+"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Penza,0.183
 "Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Tambov,0.002
 "Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Voronezh,0.003
-"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Stavropol',0.026
-"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Kirov,0.896
-"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Perm',0.988
-"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Udmurt,0.989
-"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Tatarstan,0.047
-"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Nizhegorod,0.011
-"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Mariy-El,0.488
-"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Komi,0.011
+"Russia, Ukraine, Belarus, Baltic",regions,Lower Volga,RUS:Stavropol',0.02
+"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Kirov,0.906
+"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Perm',0.986
+"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Udmurt,0.987
+"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Tatarstan,0.044
+"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Nizhegorod,0.01
+"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Mariy-El,0.405
+"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Komi,0.055
 "Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Bashkortostan,0.031
-"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Sverdlovsk,0.998
-"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Chelyabinsk,0.266
-"Russia, Ukraine, Belarus, Baltic",regions,South Urals,RUS:Bashkortostan,0.938
-"Russia, Ukraine, Belarus, Baltic",regions,South Urals,RUS:Chelyabinsk,0.734
-"Russia, Ukraine, Belarus, Baltic",regions,South Urals,RUS:Tatarstan,0.097
-"Russia, Ukraine, Belarus, Baltic",regions,South Urals,RUS:Perm',0.006
-"Russia, Ukraine, Belarus, Baltic",regions,South Urals,RUS:Sverdlovsk,0.002
-"Russia, Ukraine, Belarus, Baltic",regions,South Urals,RUS:Udmurt,0.004
-"Russia, Ukraine, Belarus, Baltic",regions,South Urals,RUS:Orenburg,0.332
+"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Sverdlovsk,0.997
+"Russia, Ukraine, Belarus, Baltic",regions,North Urals,RUS:Chelyabinsk,0.264
+"Russia, Ukraine, Belarus, Baltic",regions,South Urals,RUS:Bashkortostan,0.942
+"Russia, Ukraine, Belarus, Baltic",regions,South Urals,RUS:Chelyabinsk,0.736
+"Russia, Ukraine, Belarus, Baltic",regions,South Urals,RUS:Tatarstan,0.093
+"Russia, Ukraine, Belarus, Baltic",regions,South Urals,RUS:Perm',0.007
+"Russia, Ukraine, Belarus, Baltic",regions,South Urals,RUS:Sverdlovsk,0.003
+"Russia, Ukraine, Belarus, Baltic",regions,South Urals,RUS:Udmurt,0.003
+"Russia, Ukraine, Belarus, Baltic",regions,South Urals,RUS:Orenburg,0.307
 "Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",BLR:Grodno,1.0
 "Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",LTU:Kauno,1.0
 "Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",LTU:Utenos,1.0
@@ -920,74 +921,61 @@ Finland,provinces and landscapes,Russian Finland,FIN:Southern Savonia,0.25
 "Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",BLR:Minsk,1.0
 "Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",BLR:Vitebsk,1.0
 "Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",LTU:Alytaus,0.614
-"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",RUS:Smolensk,0.993
-"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",RUS:Pskov,0.205
-"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",RUS:Tver',0.067
-"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",LVA:all,0.23
-"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",BLR:Brest,0.961
-"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",UKR:Volyn,0.025
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",RUS:Smolensk,0.991
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",RUS:Pskov,0.207
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",RUS:Tver',0.078
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",LVA:all,0.229
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",BLR:Brest,0.963
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",UKR:Volyn,0.032
 "Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",LTU:Taurages,0.809
 "Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",LTU:Panevezio,1.0
 "Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",LTU:Šiauliai,1.0
-"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",LTU:Klaipedos,0.552
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",LTU:Klaipedos,0.526
 "Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",LTU:Telšiai,1.0
-"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",BLR:Gomel,0.946
-"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",BLR:Mogilev,0.968
-"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",UKR:Rivne,0.091
-"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",UKR:Zhytomyr,0.001
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",BLR:Gomel,0.947
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",BLR:Mogilev,0.964
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",UKR:Rivne,0.099
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",UKR:Zhytomyr,0.002
 "Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",UKR:Chernihiv,0.002
-"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",RUS:Bryansk,0.093
-"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",RUS:Moskovskaya,0.039
-"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",RUS:Kaluga,0.035
-"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Kharkiv,0.957
-"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Poltava,0.999
-"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Sumy,0.919
-"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Cherkasy,0.22
-"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Dnipropetrovs'k,0.106
-"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Kirovohrad,0.015
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",RUS:Bryansk,0.099
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",RUS:Moskovskaya,0.034
+"Russia, Ukraine, Belarus, Baltic",regions,"Belarus, Lithuania and Smolensk",RUS:Kaluga,0.036
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Kharkiv,0.955
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Poltava,0.998
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Sumy,0.918
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Cherkasy,0.215
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Dnipropetrovs'k,0.112
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Kirovohrad,0.031
 "Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Chernihiv,0.998
-"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Kiev,0.28
-"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,RUS:Belgorod,0.05
-"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Donets'k,0.375
-"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Luhans'k,0.647
-"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,RUS:Rostov,0.002
-"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,RUS:Voronezh,0.002
-"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,RUS:Kursk,0.025
-"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,RUS:Bryansk,0.478
-"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,BLR:Gomel,0.031
-"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,BLR:Mogilev,0.032
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,MDA:Orhei,0.955
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,MDA:Teleneşti,1.0
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,MDA:Ungheni,1.0
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,MDA:Causeni,1.0
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,MDA:Hîncesti,1.0
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,MDA:Cimişlia,1.0
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,MDA:Ștefan Vodă,1.0
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Odessa,0.662
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,MDA:Comrat,1.0
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,MDA:Rezina,0.239
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,MDA:Edineţ,1.0
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,MDA:Rîşcani,1.0
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,MDA:Sîngerei,1.0
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Chernivtsi,0.191
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,MDA:Făleşti,1.0
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,RUS:Krasnodar,0.288
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,RUS:Rostov,0.879
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,RUS:Volgograd,0.387
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,RUS:Voronezh,0.006
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Luhans'k,0.313
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Donets'k,0.625
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,RUS:Kalmyk,0.002
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,RUS:Stavropol',0.002
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Dnipropetrovs'k,0.894
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Kiev,0.264
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,RUS:Belgorod,0.061
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Donets'k,0.363
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,UKR:Luhans'k,0.659
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,RUS:Rostov,0.003
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,RUS:Voronezh,0.003
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,RUS:Kursk,0.026
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,RUS:Bryansk,0.471
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,BLR:Gomel,0.028
+"Russia, Ukraine, Belarus, Baltic",regions,Ukraine left of the Dnieper,BLR:Mogilev,0.036
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,RUS:Krasnodar,0.399
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,RUS:Rostov,0.895
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,RUS:Volgograd,0.38
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,RUS:Voronezh,0.004
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Luhans'k,0.304
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Donets'k,0.637
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,RUS:Kalmyk,0.004
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,RUS:Stavropol',0.003
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Dnipropetrovs'k,0.888
 "Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Kherson,1.0
 "Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Zaporizhzhya,1.0
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Kirovohrad,0.377
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Poltava,0.001
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Kharkiv,0.038
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Kirovohrad,0.348
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Poltava,0.002
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Kharkiv,0.039
 "Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,RUS:Crimea,1.0
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Mykolayiv,0.806
-"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,MDA:Cahul,1.0
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Mykolayiv,0.819
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,UKR:Odessa,0.314
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,MDA:Orhei,0.152
+"Russia, Ukraine, Belarus, Baltic",regions,New Russia and the Don,MDA:Ștefan Vodă,0.361
 "Russia, Ukraine, Belarus, Baltic",governorates,Arkhangel'sk,RUS:Arkhangel'sk,1.0
 "Russia, Ukraine, Belarus, Baltic",governorates,Karelia,RUS:Karelia,1.0
 "Russia, Ukraine, Belarus, Baltic",governorates,Murmansk,RUS:Murmansk,1.0
