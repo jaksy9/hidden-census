@@ -23,9 +23,9 @@ OWN={# Norway: 1665, 1769 and 1801 counted, 1701 estimated from a list of men; b
 # Czech lands and Slovakia: 1800 from the counts of 1784-1820 with the usual correction for the people they missed; 1700 from the salt census of 1702 in Bohemia and the later size of Moravia, Silesia and Slovakia against Bohemia
 'Hungary':{1495:(1.15e6,1.02e6,1.4e6),1800:(3.1e6,2.95e6,3.5e6)},   # Kubinyi 1996 for 1495 and Schwartner's table of 1805, cut to today's borders
 'Czech lands and Slovakia':{1700:(3.6e6,3.1e6,4.6e6),1800:(6.68e6,6.1e6,7.0e6)},
-# Russia, Ukraine, Belarus, the Baltic lands and Moldova: 1800 = Bruk and Kabuzan 1795 (31.55 million in their areas) + right-bank Ukraine, the Baltic lands, eastern Galicia, Bessarabia, Transcarpathia and Königsberg (7.6 million), grown by 0.8 % a year;
-# 1700 between their numbers of 1678 and 1719 with the same addition for the lands they leave out. The low end keeps close to HYDE and McEvedy and Jones, who are lower
-'Russia, Ukraine, Belarus, Baltic':{1700:(19.1e6,15.5e6,22.5e6),1800:(40.7e6,36e6,43.5e6)},
+# Russia, Ukraine, Belarus, the Baltic lands and Moldova: 1800 = the regions of 1795 in russia_1795.py (Bruk and Kabuzan's people of 1795 without those beyond the edge of our map, and the lands that they leave out), 37.97 million, grown by 0.8 % a year;
+# 1700 between their numbers of 1678 and 1719 with the same addition for the lands they leave out. `python research/atlas/russia_1795.py` shows both sums. The low end keeps close to HYDE and McEvedy and Jones, who are lower
+'Russia, Ukraine, Belarus, Baltic':{1700:(18.8e6,15.5e6,22.1e6),1800:(39.5e6,36e6,42.2e6)},
 'England and Wales':{1086:(1.75e6,1.4e6,2.2e6),1290:(5.05e6,4.3e6,5.8e6),1377:(2.65e6,2.3e6,3.1e6)},   # England from our maps of 1086, 1290, 1377 plus about 5 % for Wales
 'China':{1102:(94.9e6,82e6,110e6),1393:(71.7e6,63e6,84e6),1820:(353.5e6,328e6,392e6)},
 'Korea':{1400:(5.73e6,4.5e6,8e6),1500:(9.42e6,5.5e6,10.5e6),1600:(11.72e6,9e6,14e6),1700:(14.35e6,9.5e6,16e6),1750:(18.65e6,12e6,19.5e6),1790:(18.22e6,12e6,19e6)},
