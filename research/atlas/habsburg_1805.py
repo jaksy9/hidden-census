@@ -17,7 +17,7 @@ HERE = Path(__file__).resolve().parent
 OLD = HERE.parents[1] / "research/timespan/counts/before_1870"
 EDGE = ("SRB:Grad Beograd", "ROU:Mehedinti", "ROU:Suceava")      # the old lands hold only a small part of these regions (11, 8 and below 1 % of their land), so they stay as they were
 # The counties of 1785 in Transylvania, joined to four groups, and the districts of 1857 in each. The reform of 1784 cut the old counties in pieces (Thirring, pages 14 and 15), and the districts of 1857 cross
-# the borders between its counties. In groups this matters little: they grew by 1.26 to 1.41 from 1805 to 1857, the single counties by 1.1 to 1.9, which can only be wrong borders.
+# the borders between its counties. In groups this matters little: they grew by 1.19 to 1.34 from 1805 to 1857, the single counties by 1.1 to 1.9, which can only be wrong borders.
 GROUPS = {
     "Transylvania, south-west": ("Alsó-Fehér Gyulafehérvár Hunyad Szeben Nagyszeben Medgyes Szászváros", ("Erstes Wlachen",),
         "Abrudbánya;Algyógy;Blasendorf;Enyed, Gross-;Karlsburg;Tövis;Broos;Déva;Halmágy;Hatszeg;Illye, Maros-;Körösbánya;Puj;Solymos, Maros-;Vajda-Hunyad;Hermannstadt, Stadt;Hermannstadt, Umgebung;Frek;Orlath;Markt-Schelken;Mediasch;Mühlbach;Reussmarkt"),

@@ -26,6 +26,8 @@ OWN={# Norway: 1665, 1769 and 1801 counted, 1701 estimated from a list of men; b
 # Russia, Ukraine, Belarus, the Baltic lands and Moldova: 1800 = the regions of 1795 in russia_1795.py (Bruk and Kabuzan's people of 1795 without those beyond the edge of our map, and the lands that they leave out), 38.14 million, grown by 0.8 % a year;
 # 1700 between their numbers of 1678 and 1719 with the same addition for the lands they leave out, Bessarabia among them. `python research/atlas/russia_1795.py` shows both sums. The low end keeps close to HYDE and McEvedy and Jones, who are lower
 'Russia, Ukraine, Belarus, Baltic':{1700:(19.1e6,15.5e6,22.5e6),1800:(39.7e6,36e6,42.4e6)},
+# Former Yugoslavia in 1800: about 3.0 million in Slovenia, Croatia, northern Serbia and Cetinje by old counts (habsburg_1805.py), and 2.5 million in the other lands, which nobody counted: as many as before. HYDE and the two books have 4.0 to 4.75 million for all
+'Former Yugoslavia':{1800:(5.5e6,4.8e6,6.3e6)},
 'England and Wales':{1086:(1.75e6,1.4e6,2.2e6),1290:(5.05e6,4.3e6,5.8e6),1377:(2.65e6,2.3e6,3.1e6)},   # England from our maps of 1086, 1290, 1377 plus about 5 % for Wales
 'China':{1102:(94.9e6,82e6,110e6),1393:(71.7e6,63e6,84e6),1820:(353.5e6,328e6,392e6)},
 'Korea':{1400:(5.73e6,4.5e6,8e6),1500:(9.42e6,5.5e6,10.5e6),1600:(11.72e6,9e6,14e6),1700:(14.35e6,9.5e6,16e6),1750:(18.65e6,12e6,19.5e6),1790:(18.22e6,12e6,19e6)},

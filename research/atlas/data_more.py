@@ -30,8 +30,8 @@ Royal Prussia | 297.2 0 | Pomeranian:.8,Kuyavian-Pomeranian:.35,Warmian-Masurian
 PL_B="""Greater Poland | 5 10 26 22 | 57.9 | Greater Poland,Lubusz:.1,Kuyavian-Pomeranian:.55,Łódź:.8,Silesian:.05
 Lesser Poland | 5 8 29 36 | 55.9 | Lesser Poland,Silesian:.35,Świętokrzyskie,Subcarpathian:.35,Masovian:.15,Łódź:.08,Lublin:.65
 Mazovia | 4 8 24 24 | 31.8 | Masovian:.8,Podlachian:.25,Łódź:.12"""
-PL_C="""Silesia | 1942063 | Lower Silesian,Opole,Silesian:.35,Lubusz:.1
-Posen | 820000 | Greater Poland:.75,Kuyavian-Pomeranian:.3,Lubusz:.1
+SILESIA=1942063   # the whole Prussian province; silesia_1817.py divides it
+PL_C="""Posen | 820000 | Greater Poland:.75,Kuyavian-Pomeranian:.3,Lubusz:.1
 West Prussia | 571081 | Pomeranian:.7,Kuyavian-Pomeranian:.35,Warmian-Masurian:.15"""
 # Germany 1816 (states of the German Confederation, Prussian provinces of 1816 and 1819), thousands; parts beyond today's border taken off roughly
 DE="""Holstein, Schleswig and Hamburg | 697 | Schleswig-Holstein
@@ -108,3 +108,7 @@ FI_00={'Turku and Pori with Aland':(485*399.5,{'ALD':1,'Finland Proper':1,'Satak
 # 1800 by old landscape, rounded to ten thousands (Ruehs 1809, pp. 371-403; "Schweden" 1807, pp. 103-121; Uusimaa is 100,000 in one book and 110,000 in the other)
 FI_LS={'Landscape Ostrobothnia':(212000,{'Ostrobothnia':1,'Southern Ostrobothnia':1,'Central Ostrobothnia':1,'Northern Ostrobothnia':1,'Kainuu':1,'Lapland':.5}),'Landscape Savo':(100000,{'Northern Savonia':.9,'Southern Savonia':.75}),'Landscape Karelia':(60000,{'North Karelia':1}),'Landscape Häme':(120000,{'Tavastia Proper':1,'Päijät-Häme':1,'Pirkanmaa':.25,'Central Finland':.9,'Northern Savonia':.1,'Kymenlaakso':.15}),
 'Landscape Uusimaa':(105000,{'Uusimaa':1,'Kymenlaakso':.25}),'Landscape Finland Proper':(130000,{'Finland Proper':1}),'Landscape Satakunta':(90000,{'Satakunta':1,'Pirkanmaa':.75,'Central Finland':.1}),'Landscape Åland':(12000,{'ALD':1}),'Russian Finland':(195000,FI_OLDP)}
+# Sweden in 1805 by county: Statistiska centralbyrån, Historisk statistik för Sverige, del 1, 1969, table 5, page 49 (CC BY 4.0). Counties that lie in one region of today are added up. All together 2,412,772, the printed total
+SE1805={'Stockholm':72652+99377,'Uppsala':84141,'Södermanland':98761,'Östergötland':162859,'Jönköping':117381,'Kronoberg':89631,'Kalmar':136296,'Gotland':32988,'Blekinge':67200,'Skåne':120547+149892,'Halland':73594,
+'Västra Götaland':118429+156271+138410,'Värmland':140100,'Orebro':100428,'Västmanland':84808,'Dalarna':124816,'Gävleborg':84799,'Västernorrland':59684,'Jämtland':31819,'Västerbotten':33872,'Norrbotten':34017}
+assert sum(SE1805.values())==2412772
