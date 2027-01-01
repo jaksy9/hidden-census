@@ -404,6 +404,8 @@ The map now goes on to 2020: **1850, 1900, 1950, 2000 and 2020**, and every year
 3. Where a whole land has no number near a year, a [published total](totals_after_1800.csv) says how many people lived there, and the numbers around it say where: China in 1875, 1900, 1925 and 1950, Korea in 1850 and 1950, Russia, Ukraine, Belarus and Moldova in 1950.
 4. HYDE is not in the rule. It only stands beside it.
 
+The [plan](../docs/plan-timespan.md) said that the rule stays as it is. It does not, because the old rule divides the total of a country and takes four fifths of its starting pattern from HYDE, and here nearly every region has counts of its own. Given the same numbers after 1800, the old rule does worse: 4.7 % of the people in the wrong unit on 82 hidden counts (all but China), the new one 3.7 %. The new one is closer in 60, with 3 ties ([script](how_it_was_made/old_rule_after_1800.py)). Up to 1800 the old rule stays.
+
 **What the numbers rest on.** 6,927 numbers from 59 sources ([counts_after_1800.csv](counts_after_1800.csv)): 2,170 counts, 4,083 out of data sets and 674 estimates. How they were collected stands [here](../research/timespan/counts/README.md). Share of the people whose region has a number within 15 years, in percent:
 
 | `evidence` | 1850 | 1900 | 1950 | 2000 | 2020 |
