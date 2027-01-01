@@ -500,7 +500,7 @@ All countries. Percent of the people in the wrong unit, mean of the tests of a c
 
 To repeat it: [how_it_was_made](how_it_was_made/README.md#the-years-after-1800).
 
-Made with the code of commit `a73ea7baa9bf0edac09763fc97431d57167b954e`. Private data set: HYDE's own files (`maps/HYDE 3.5/`) at `d7aff8afe52c5f52cf18f21adf7874fc94221431`. Private project files: the list of cells in the archive `2 full map, cells4.zip` (SHA-256 begins `f42544ddef753e96`), only for the column of HYDE. The counts come from the tables in [research/timespan/counts](../research/timespan/counts/README.md), which name theirs.
+Made with the code of commit `4f46da313e9118dcd9e9624a768a028a6290b004`. Private data set: HYDE's own files (`maps/HYDE 3.5/`) at `d7aff8afe52c5f52cf18f21adf7874fc94221431`. Private project files: the list of cells in the archive `2 full map, cells4.zip` (SHA-256 begins `f42544ddef753e96`), only for the column of HYDE. The counts come from the tables in [research/timespan/counts](../research/timespan/counts/README.md), which name theirs.
 
 ## How it differs from the full map
 
