@@ -1783,46 +1783,58 @@ Balkans,1525,1,Albania and Ohrid,7.393,6.486,6.486,6.171
 Balkans,1525,1,Epirus and Aetolia,4.462,2.792,2.792,2.4
 Balkans,1525,1,Thessaly and central Greece,10.533,11.205,11.205,11.912
 Balkans,1525,1,Morea,5.143,3.094,3.094,2.659
-Scotland,1755,1,North-east,16.462,14.215,13.205,18.881
-Scotland,1755,1,Angus,5.444,6.472,6.158,5.259
-Scotland,1755,1,Argyll and Bute,5.801,6.327,5.786,4.21
-Scotland,1755,1,Ayr,4.663,4.953,5.235,4.956
-Scotland,1755,1,Highlands,12.354,13.806,11.38,15.42
-Scotland,1755,1,Orkney,1.848,1.642,1.52,0.804
-Scotland,1755,1,Shetland,1.202,1.438,1.391,0.591
-Scotland,1755,1,Perth and Kinross,9.879,9.292,8.226,9.746
-Scotland,1755,1,"Stirling, Clackmannan and Dunbarton",4.732,4.537,5.123,5.421
-Scotland,1755,1,Fife,6.446,5.137,5.828,4.672
-Scotland,1755,1,Lanark,6.459,7.386,9.182,6.288
-Scotland,1755,1,Renfrew,2.106,3.561,4.881,1.554
-Scotland,1755,1,East Lothian,2.348,1.755,1.864,1.447
-Scotland,1755,1,Midlothian,7.145,5.363,7.622,2.166
-Scotland,1755,1,West Lothian,1.33,0.881,1.109,1.273
-Scotland,1755,1,Borders,5.66,5.648,4.853,8.005
-Scotland,1755,1,Dumfries and Galloway,6.121,7.587,6.635,9.308
-Poland,1000,1,Greater Poland,41.583,35.392,37.277,33.818
-Poland,1000,1,Lesser Poland,40.147,42.003,37.357,44.262
-Poland,1000,1,Mazovia,18.271,22.605,25.366,21.92
-Poland,1340,1,Greater Poland,45.213,36.22,37.277,33.825
-Poland,1340,1,Lesser Poland,34.921,40.005,37.357,44.248
-Poland,1340,1,Mazovia,19.866,23.775,25.366,21.927
-Poland,1578,1,Poznan and Kalisz,16.191,19.779,19.1,14.241
-Poland,1578,1,Sieradz and Leczyca,9.958,11.005,10.648,10.525
-Poland,1578,1,Kuyavia and Dobrzyn,6.019,3.603,3.502,3.831
-Poland,1578,1,Krakow,13.041,15.788,16.397,20.407
-Poland,1578,1,Sandomierz,14.155,14.671,15.245,11.316
-Poland,1578,1,Lublin,5.039,4.044,4.163,5.694
-Poland,1578,1,Mazovia,21.888,16.883,16.857,18.538
-Poland,1578,1,Podlasie,5.573,5.319,5.323,4.985
-Poland,1578,1,Royal Prussia,8.135,8.91,8.765,10.462
-Poland,1662,1,Poznan and Kalisz,20.014,16.565,17.626,15.908
-Poland,1662,1,Sieradz and Leczyca,11.159,11.441,10.841,11.756
-Poland,1662,1,Kuyavia and Dobrzyn,3.659,5.21,6.549,4.28
-Poland,1662,1,Krakow,20.941,17.802,14.196,22.772
-Poland,1662,1,Sandomierz,18.402,15.068,15.409,12.642
-Poland,1662,1,Lublin,5.154,6.426,5.486,6.364
-Poland,1662,1,Mazovia,15.395,21.422,23.827,20.71
-Poland,1662,1,Podlasie,5.276,6.066,6.067,5.569
+Scotland,1755,1,North-east without Aberdeen,14.951,12.871,11.297,17.495
+Scotland,1755,1,Angus,4.269,4.724,4.267,5.035
+Scotland,1755,1,Argyll and Bute,6.087,6.841,6.133,4.21
+Scotland,1755,1,Ayr,4.663,5.063,5.235,4.956
+Scotland,1755,1,Highlands without the Outer Hebrides,11.278,12.566,10.038,14.482
+Scotland,1755,1,Orkney,1.848,1.679,1.52,0.804
+Scotland,1755,1,Shetland,1.202,1.47,1.391,0.591
+Scotland,1755,1,Perthshire and Kinross,8.086,8.028,6.875,8.632
+Scotland,1755,1,Stirling,3.037,2.602,2.417,3.712
+Scotland,1755,1,Fife,6.685,5.486,6.094,4.672
+Scotland,1755,1,South Lanarkshire,2.949,2.742,2.761,3.806
+Scotland,1755,1,Renfrewshire,1.034,1.958,2.696,0.762
+Scotland,1755,1,East Lothian,2.715,2.179,2.274,1.447
+Scotland,1755,1,Midlothian,1.11,0.988,1.136,0.922
+Scotland,1755,1,West Lothian,1.091,0.729,0.895,1.273
+Scotland,1755,1,Borders,5.779,5.933,4.989,8.005
+Scotland,1755,1,Dumfries and Galloway,6.121,7.757,6.635,9.308
+Scotland,1755,1,Aberdeen,1.511,1.437,1.908,1.386
+Scotland,1755,1,Dundee,1.175,1.264,1.891,0.224
+Scotland,1755,1,Edinburgh,5.486,3.767,5.89,1.245
+Scotland,1755,1,Falkirk,1.399,1.221,1.616,0.564
+Scotland,1755,1,Glasgow,2.556,2.866,5.332,0.763
+Scotland,1755,1,North Lanarkshire,1.286,0.986,1.377,1.719
+Scotland,1755,1,Inverclyde,0.683,1.444,1.489,0.296
+Scotland,1755,1,East Renfrewshire,0.35,0.428,0.629,0.495
+Scotland,1755,1,West Dunbartonshire,0.384,0.428,0.542,1.407
+Scotland,1755,1,East Dunbartonshire,0.404,0.447,0.573,0.433
+Scotland,1755,1,Clackmannanshire,0.788,0.596,0.757,0.417
+Scotland,1755,1,Eilean Siar,1.077,1.5,1.342,0.938
+Poland,1000,1,Greater Poland,41.583,35.816,37.277,33.818
+Poland,1000,1,Lesser Poland,40.147,41.562,37.357,44.262
+Poland,1000,1,Mazovia,18.271,22.623,25.366,21.92
+Poland,1340,1,Greater Poland,45.213,36.454,37.277,33.825
+Poland,1340,1,Lesser Poland,34.921,39.781,37.357,44.248
+Poland,1340,1,Mazovia,19.866,23.765,25.366,21.927
+Poland,1578,1,Poznan and Kalisz,16.191,19.604,18.929,14.241
+Poland,1578,1,Sieradz and Leczyca,9.958,10.998,10.638,10.525
+Poland,1578,1,Kuyavia and Dobrzyn,6.019,3.579,3.476,3.831
+Poland,1578,1,Krakow,13.041,15.383,16.048,20.407
+Poland,1578,1,Sandomierz,14.155,14.83,15.356,11.316
+Poland,1578,1,Lublin,5.039,4.07,4.179,5.694
+Poland,1578,1,Mazovia,21.888,16.767,16.752,18.538
+Poland,1578,1,Podlasie,5.573,5.29,5.296,4.985
+Poland,1578,1,Royal Prussia,8.135,9.478,9.328,10.462
+Poland,1662,1,Poznan and Kalisz,20.014,16.912,17.626,15.908
+Poland,1662,1,Sieradz and Leczyca,11.159,10.926,10.841,11.756
+Poland,1662,1,Kuyavia and Dobrzyn,3.659,5.346,6.549,4.28
+Poland,1662,1,Krakow,20.941,17.481,14.196,22.772
+Poland,1662,1,Sandomierz,18.402,15.414,15.409,12.642
+Poland,1662,1,Lublin,5.154,6.492,5.486,6.364
+Poland,1662,1,Mazovia,15.395,21.333,23.827,20.71
+Poland,1662,1,Podlasie,5.276,6.096,6.067,5.569
 Norway,1665,1,Akershus,5.984,7.55,7.626,7.48
 Norway,1665,1,Smaalenene,5.612,5.809,5.959,6.001
 Norway,1665,1,Hedemarken,4.491,6.642,6.687,7.363

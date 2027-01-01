@@ -489,41 +489,40 @@ Ireland,counties,Waterford,IRL:Waterford,1.0
 Ireland,counties,Westmeath,IRL:Westmeath,1.0
 Ireland,counties,Wexford,IRL:Wexford,1.0
 Ireland,counties,Wicklow,IRL:Wicklow,1.0
-Scotland,counties,North-east,SCO:Aberdeen,1.0
-Scotland,counties,North-east,SCO:Aberdeenshire,1.0
-Scotland,counties,North-east,SCO:Moray,1.0
+Scotland,counties,North-east without Aberdeen,SCO:Aberdeenshire,1.0
+Scotland,counties,North-east without Aberdeen,SCO:Moray,1.0
 Scotland,counties,Angus,SCO:Angus,1.0
-Scotland,counties,Angus,SCO:Dundee,1.0
 Scotland,counties,Argyll and Bute,SCO:Argyll and Bute,1.0
 Scotland,counties,Argyll and Bute,SCO:Highland,0.05
 Scotland,counties,Argyll and Bute,SCO:North Ayshire,0.05
 Scotland,counties,Ayr,SCO:East Ayrshire,1.0
 Scotland,counties,Ayr,SCO:North Ayshire,0.95
 Scotland,counties,Ayr,SCO:South Ayrshire,1.0
-Scotland,counties,Highlands,SCO:Highland,0.95
-Scotland,counties,Highlands,SCO:Eilean Siar,1.0
+Scotland,counties,Highlands without the Outer Hebrides,SCO:Highland,0.95
 Scotland,counties,Orkney,SCO:Orkney,1.0
 Scotland,counties,Shetland,SCO:Shetland Islands,1.0
-Scotland,counties,Perth and Kinross,SCO:Perthshire and Kinross,1.0
-Scotland,counties,Perth and Kinross,SCO:Stirling,0.3
-Scotland,counties,"Stirling, Clackmannan and Dunbarton",SCO:Stirling,0.7
-Scotland,counties,"Stirling, Clackmannan and Dunbarton",SCO:Falkirk,1.0
-Scotland,counties,"Stirling, Clackmannan and Dunbarton",SCO:Clackmannanshire,1.0
-Scotland,counties,"Stirling, Clackmannan and Dunbarton",SCO:West Dunbartonshire,1.0
-Scotland,counties,"Stirling, Clackmannan and Dunbarton",SCO:East Dunbartonshire,1.0
+Scotland,counties,Perthshire and Kinross,SCO:Perthshire and Kinross,1.0
+Scotland,counties,Stirling,SCO:Stirling,1.0
 Scotland,counties,Fife,SCO:Fife,1.0
-Scotland,counties,Lanark,SCO:Glasgow,1.0
-Scotland,counties,Lanark,SCO:North Lanarkshire,1.0
-Scotland,counties,Lanark,SCO:South Lanarkshire,1.0
-Scotland,counties,Renfrew,SCO:Renfrewshire,1.0
-Scotland,counties,Renfrew,SCO:East Renfrewshire,1.0
-Scotland,counties,Renfrew,SCO:Inverclyde,1.0
+Scotland,counties,South Lanarkshire,SCO:South Lanarkshire,1.0
+Scotland,counties,Renfrewshire,SCO:Renfrewshire,1.0
 Scotland,counties,East Lothian,SCO:East Lothian,1.0
-Scotland,counties,Midlothian,SCO:Edinburgh,1.0
 Scotland,counties,Midlothian,SCO:Midlothian,1.0
 Scotland,counties,West Lothian,SCO:West Lothian,1.0
 Scotland,counties,Borders,SCO:Scottish Borders,1.0
 Scotland,counties,Dumfries and Galloway,SCO:Dumfries and Galloway,1.0
+Scotland,counties,Aberdeen,SCO:Aberdeen,1.0
+Scotland,counties,Dundee,SCO:Dundee,1.0
+Scotland,counties,Edinburgh,SCO:Edinburgh,1.0
+Scotland,counties,Falkirk,SCO:Falkirk,1.0
+Scotland,counties,Glasgow,SCO:Glasgow,1.0
+Scotland,counties,North Lanarkshire,SCO:North Lanarkshire,1.0
+Scotland,counties,Inverclyde,SCO:Inverclyde,1.0
+Scotland,counties,East Renfrewshire,SCO:East Renfrewshire,1.0
+Scotland,counties,West Dunbartonshire,SCO:West Dunbartonshire,1.0
+Scotland,counties,East Dunbartonshire,SCO:East Dunbartonshire,1.0
+Scotland,counties,Clackmannanshire,SCO:Clackmannanshire,1.0
+Scotland,counties,Eilean Siar,SCO:Eilean Siar,1.0
 Poland,voivodeships,Poznan and Kalisz,POL:Greater Poland,0.95
 Poland,voivodeships,Poznan and Kalisz,POL:Lubusz,0.1
 Poland,voivodeships,Poznan and Kalisz,POL:Kuyavian-Pomeranian,0.1
@@ -1094,10 +1093,10 @@ Finland,provinces and landscapes,Russian Finland,FIN:Southern Savonia,0.25
 "Russia, Ukraine, Belarus, Baltic",governorates,L'viv,UKR:L'viv,1.0
 "Russia, Ukraine, Belarus, Baltic",governorates,Ivano-Frankivs'k,UKR:Ivano-Frankivs'k,1.0
 "Russia, Ukraine, Belarus, Baltic",governorates,Kaliningrad,RUS:Kaliningrad,1.0
-Poland,Prussian provinces,Silesia,POL:Lower Silesian,1.0
-Poland,Prussian provinces,Silesia,POL:Opole,1.0
-Poland,Prussian provinces,Silesia,POL:Silesian,0.35
-Poland,Prussian provinces,Silesia,POL:Lubusz,0.1
+Poland,Prussian provinces,"Silesia, now Opole",POL:Opole,1.0
+Poland,Prussian provinces,"Silesia, now Silesian",POL:Silesian,0.442
+Poland,Prussian provinces,"Silesia, now Lower Silesian",POL:Lower Silesian,0.999
+Poland,Prussian provinces,"Silesia, now Lubusz",POL:Lubusz,0.29
 Poland,Prussian provinces,Posen,POL:Greater Poland,0.75
 Poland,Prussian provinces,Posen,POL:Kuyavian-Pomeranian,0.3
 Poland,Prussian provinces,Posen,POL:Lubusz,0.1
@@ -1473,6 +1472,27 @@ Sweden,census,"Gävleborg,Västernorrland,Jämtland",SWE:Västernorrland,1.0
 Sweden,census,"Gävleborg,Västernorrland,Jämtland",SWE:Jämtland,1.0
 Sweden,census,"Norrbotten,Västerbotten",SWE:Norrbotten,1.0
 Sweden,census,"Norrbotten,Västerbotten",SWE:Västerbotten,1.0
+Sweden,single counties,Stockholm,SWE:Stockholm,1.0
+Sweden,single counties,Uppsala,SWE:Uppsala,1.0
+Sweden,single counties,Södermanland,SWE:Södermanland,1.0
+Sweden,single counties,Östergötland,SWE:Östergötland,1.0
+Sweden,single counties,Jönköping,SWE:Jönköping,1.0
+Sweden,single counties,Kronoberg,SWE:Kronoberg,1.0
+Sweden,single counties,Kalmar,SWE:Kalmar,1.0
+Sweden,single counties,Gotland,SWE:Gotland,1.0
+Sweden,single counties,Blekinge,SWE:Blekinge,1.0
+Sweden,single counties,Skåne,SWE:Skåne,1.0
+Sweden,single counties,Halland,SWE:Halland,1.0
+Sweden,single counties,Västra Götaland,SWE:Västra Götaland,1.0
+Sweden,single counties,Värmland,SWE:Värmland,1.0
+Sweden,single counties,Orebro,SWE:Örebro,1.0
+Sweden,single counties,Västmanland,SWE:Västmanland,1.0
+Sweden,single counties,Dalarna,SWE:Dalarna,1.0
+Sweden,single counties,Gävleborg,SWE:Gävleborg,1.0
+Sweden,single counties,Västernorrland,SWE:Västernorrland,1.0
+Sweden,single counties,Jämtland,SWE:Jämtland,1.0
+Sweden,single counties,Västerbotten,SWE:Västerbotten,1.0
+Sweden,single counties,Norrbotten,SWE:Norrbotten,1.0
 Denmark,census of 1801,Hovedstaden,DNK:Hovedstaden,1.0
 Denmark,census of 1801,Sjælland,DNK:Sjælland,1.0
 Denmark,census of 1801,Midtjylland,DNK:Midtjylland,1.0
@@ -1887,31 +1907,28 @@ Romania,part 1495,rest,ROU:Tulcea,1.0
 Romania,part 1495,rest,ROU:Vaslui,1.0
 Romania,part 1495,rest,ROU:Vrancea,1.0
 Romania,part 1495,rest,ROU:Vâlcea,1.0
-Romania,part 1800,Arad,ROU:Arad,0.954
-Romania,part 1800,Bihor,ROU:Bihor,0.989
-Romania,part 1800,Bistrita-Nasaud,ROU:Bistrita-Nasaud,0.102
-Romania,part 1800,Caras-Severin,ROU:Caras-Severin,0.398
-Romania,part 1800,Maramures,ROU:Maramures,0.732
-Romania,part 1800,Satu Mare,ROU:Satu Mare,0.705
-Romania,part 1800,Timis,ROU:Timis,0.991
-Romania,part 1800,Transylvania,ROU:Alba,1.0
-Romania,part 1800,Transylvania,ROU:Bistrita-Nasaud,1.0
-Romania,part 1800,Transylvania,ROU:Brasov,1.0
-Romania,part 1800,Transylvania,ROU:Cluj,1.0
-Romania,part 1800,Transylvania,ROU:Covasna,1.0
-Romania,part 1800,Transylvania,ROU:Harghita,1.0
-Romania,part 1800,Transylvania,ROU:Hunedoara,1.0
-Romania,part 1800,Transylvania,ROU:Mures,1.0
-Romania,part 1800,Transylvania,ROU:Sibiu,1.0
-Romania,part 1800,Transylvania,ROU:Salaj,0.5
-Romania,part 1800,rest,ROU:Arad,0.046
+Romania,part 1800,Alba,ROU:Alba,1.0
+Romania,part 1800,Arad,ROU:Arad,1.0
+Romania,part 1800,Bihor,ROU:Bihor,1.0
+Romania,part 1800,Bistrita-Nasaud,ROU:Bistrita-Nasaud,1.0
+Romania,part 1800,Brasov,ROU:Brasov,1.0
+Romania,part 1800,Caras-Severin,ROU:Caras-Severin,1.0
+Romania,part 1800,Cluj,ROU:Cluj,1.0
+Romania,part 1800,Covasna,ROU:Covasna,1.0
+Romania,part 1800,Harghita,ROU:Harghita,1.0
+Romania,part 1800,Hunedoara,ROU:Hunedoara,1.0
+Romania,part 1800,Maramures,ROU:Maramures,1.0
+Romania,part 1800,Mures,ROU:Mures,1.0
+Romania,part 1800,Salaj,ROU:Salaj,1.0
+Romania,part 1800,Satu Mare,ROU:Satu Mare,1.0
+Romania,part 1800,Sibiu,ROU:Sibiu,1.0
+Romania,part 1800,Timis,ROU:Timis,1.0
 Romania,part 1800,rest,ROU:Arges,1.0
 Romania,part 1800,rest,ROU:Bacau,1.0
 Romania,part 1800,rest,ROU:Botosani,1.0
 Romania,part 1800,rest,ROU:Braila,1.0
 Romania,part 1800,rest,ROU:Buzau,1.0
 Romania,part 1800,rest,ROU:Calarasi,1.0
-Romania,part 1800,rest,ROU:Caras-Severin,0.602
 Romania,part 1800,rest,ROU:Constanta,1.0
 Romania,part 1800,rest,ROU:Dolj,1.0
 Romania,part 1800,rest,ROU:Dâmbovita,1.0
@@ -1921,13 +1938,10 @@ Romania,part 1800,rest,ROU:Gorj,1.0
 Romania,part 1800,rest,ROU:Ialomita,1.0
 Romania,part 1800,rest,ROU:Iasi,1.0
 Romania,part 1800,rest,ROU:Ilfov,1.0
-Romania,part 1800,rest,ROU:Maramures,0.268
 Romania,part 1800,rest,ROU:Mehedinti,1.0
 Romania,part 1800,rest,ROU:Neamt,1.0
 Romania,part 1800,rest,ROU:Olt,1.0
 Romania,part 1800,rest,ROU:Prahova,1.0
-Romania,part 1800,rest,ROU:Salaj,0.5
-Romania,part 1800,rest,ROU:Satu Mare,0.295
 Romania,part 1800,rest,ROU:Suceava,1.0
 Romania,part 1800,rest,ROU:Teleorman,1.0
 Romania,part 1800,rest,ROU:Tulcea,1.0
@@ -2095,170 +2109,159 @@ Balkans,part 1495,rest,TUR:Kirklareli,1.0
 Balkans,part 1495,rest,TUR:Tekirdag,1.0
 Balkans,part 1495,rest,TUR:Yalova,1.0
 Balkans,part 1495,rest,TUR:Çanakkale,1.0
-Balkans,part 1805,Bjelovarsko-bilogorska,HRV:Bjelovarsko-bilogorska,0.083
-Balkans,part 1805,Brodsko-Posavska,HRV:Brodsko-Posavska,0.54
-Balkans,part 1805,Koprivničko-Križevačka,HRV:Koprivničko-Križevačka,0.106
-Balkans,part 1805,Osjecko-Baranjska,HRV:Osjecko-Baranjska,0.977
-Balkans,part 1805,Varaždinska,HRV:Varaždinska,0.338
-Balkans,part 1805,Viroviticko-Podravska,HRV:Viroviticko-Podravska,0.979
-Balkans,part 1805,Vukovarsko-Srijemska,HRV:Vukovarsko-Srijemska,0.411
-Balkans,part 1805,Južno-Backi,SRB:Južno-Bački,0.843
-Balkans,part 1805,Južno-Banatski,SRB:Južno-Banatski,0.177
-Balkans,part 1805,Severno-Backi,SRB:Severno-Bački,1.0
-Balkans,part 1805,Severno-Banatski,SRB:Severno-Banatski,1.0
-Balkans,part 1805,Srednje-Banatski,SRB:Srednje-Banatski,0.912
-Balkans,part 1805,Sremski,SRB:Sremski,0.436
-Balkans,part 1805,Zapadno-Backi,SRB:Zapadno-Bački,1.0
-Balkans,part 1805,rest,ALB:Berat,1.0
-Balkans,part 1805,rest,ALB:Dibër,1.0
-Balkans,part 1805,rest,ALB:Elbasan,1.0
-Balkans,part 1805,rest,ALB:Fier,1.0
-Balkans,part 1805,rest,ALB:Gjirokastër,1.0
-Balkans,part 1805,rest,ALB:Korçë,1.0
-Balkans,part 1805,rest,ALB:Kukës,1.0
-Balkans,part 1805,rest,ALB:Lezhë,1.0
-Balkans,part 1805,rest,ALB:Shkodër,1.0
-Balkans,part 1805,rest,ALB:Tiranë,1.0
-Balkans,part 1805,rest,ALB:Vlorë,1.0
-Balkans,part 1805,rest,BGR:Blagoevgrad,1.0
-Balkans,part 1805,rest,BGR:Burgas,1.0
-Balkans,part 1805,rest,BGR:Dobrich,1.0
-Balkans,part 1805,rest,BGR:Gabrovo,1.0
-Balkans,part 1805,rest,BGR:Haskovo,1.0
-Balkans,part 1805,rest,BGR:Kardzhali,1.0
-Balkans,part 1805,rest,BGR:Kyustendil,1.0
-Balkans,part 1805,rest,BGR:Lovech,1.0
-Balkans,part 1805,rest,BGR:Montana,1.0
-Balkans,part 1805,rest,BGR:Pazardzhik,1.0
-Balkans,part 1805,rest,BGR:Pernik,1.0
-Balkans,part 1805,rest,BGR:Pleven,1.0
-Balkans,part 1805,rest,BGR:Plovdiv,1.0
-Balkans,part 1805,rest,BGR:Razgrad,1.0
-Balkans,part 1805,rest,BGR:Ruse,1.0
-Balkans,part 1805,rest,BGR:Shumen,1.0
-Balkans,part 1805,rest,BGR:Silistra,1.0
-Balkans,part 1805,rest,BGR:Sliven,1.0
-Balkans,part 1805,rest,BGR:Smolyan,1.0
-Balkans,part 1805,rest,BGR:Sofia,1.0
-Balkans,part 1805,rest,BGR:Stara Zagora,1.0
-Balkans,part 1805,rest,BGR:Targovishte,1.0
-Balkans,part 1805,rest,BGR:Varna,1.0
-Balkans,part 1805,rest,BGR:Veliko Tarnovo,1.0
-Balkans,part 1805,rest,BGR:Vidin,1.0
-Balkans,part 1805,rest,BGR:Vratsa,1.0
-Balkans,part 1805,rest,BGR:Yambol,1.0
-Balkans,part 1805,rest,BIH:Banja Luka,1.0
-Balkans,part 1805,rest,BIH:Bijeljina,1.0
-Balkans,part 1805,rest,BIH:Central Bosnia,1.0
-Balkans,part 1805,rest,BIH:Doboj,1.0
-Balkans,part 1805,rest,BIH:Foča,1.0
-Balkans,part 1805,rest,BIH:Herzegovina-Neretva,1.0
-Balkans,part 1805,rest,BIH:Sarajevo,1.0
-Balkans,part 1805,rest,BIH:Sarajevo-romanija,1.0
-Balkans,part 1805,rest,BIH:Trebinje,1.0
-Balkans,part 1805,rest,BIH:Tuzla,1.0
-Balkans,part 1805,rest,BIH:Una-Sana,1.0
-Balkans,part 1805,rest,BIH:Vlasenica,1.0
-Balkans,part 1805,rest,BIH:West Bosnia,1.0
-Balkans,part 1805,rest,BIH:West Herzegovina,1.0
-Balkans,part 1805,rest,BIH:Zenica-Doboj,1.0
-Balkans,part 1805,rest,GRC:Anatoliki Makedonia kai Thraki,1.0
-Balkans,part 1805,rest,GRC:Dytiki Ellada,1.0
-Balkans,part 1805,rest,GRC:Dytiki Makedonia,1.0
-Balkans,part 1805,rest,GRC:Ionioi Nisoi,1.0
-Balkans,part 1805,rest,GRC:Ipeiros,1.0
-Balkans,part 1805,rest,GRC:Kentriki Makedonia,1.0
-Balkans,part 1805,rest,GRC:Kriti,1.0
-Balkans,part 1805,rest,GRC:Notio Aigaio,1.0
-Balkans,part 1805,rest,GRC:Peloponnisos,1.0
-Balkans,part 1805,rest,GRC:Stereá Elláda,1.0
-Balkans,part 1805,rest,GRC:Thessalia,1.0
-Balkans,part 1805,rest,GRC:Voreio Aigaio,1.0
-Balkans,part 1805,rest,HRV:Bjelovarsko-bilogorska,0.917
-Balkans,part 1805,rest,HRV:Brodsko-Posavska,0.46
-Balkans,part 1805,rest,HRV:Dubrovacko-Neretvanska,1.0
-Balkans,part 1805,rest,HRV:Istarska,1.0
-Balkans,part 1805,rest,HRV:Karlovacka,1.0
-Balkans,part 1805,rest,HRV:Koprivničko-Križevačka,0.894
-Balkans,part 1805,rest,HRV:Krapinsko-Zagorska,1.0
-Balkans,part 1805,rest,HRV:Licko-Senjska,1.0
-Balkans,part 1805,rest,HRV:Osjecko-Baranjska,0.023
-Balkans,part 1805,rest,HRV:Primorsko-Goranska,1.0
-Balkans,part 1805,rest,HRV:Sisacko-Moslavacka,1.0
-Balkans,part 1805,rest,HRV:Splitsko-Dalmatinska,1.0
-Balkans,part 1805,rest,HRV:Varaždinska,0.662
-Balkans,part 1805,rest,HRV:Viroviticko-Podravska,0.021
-Balkans,part 1805,rest,HRV:Vukovarsko-Srijemska,0.589
-Balkans,part 1805,rest,HRV:Zadarska,1.0
-Balkans,part 1805,rest,HRV:Zagrebacka,1.0
-Balkans,part 1805,rest,HRV:Šibensko-Kninska,1.0
-Balkans,part 1805,rest,KOS:Dečani,1.0
-Balkans,part 1805,rest,KOS:Dragaš,1.0
-Balkans,part 1805,rest,KOS:Glogovac,1.0
-Balkans,part 1805,rest,KOS:Gnjilane,1.0
-Balkans,part 1805,rest,KOS:Istok,1.0
-Balkans,part 1805,rest,KOS:Kačanik,1.0
-Balkans,part 1805,rest,KOS:Klina,1.0
-Balkans,part 1805,rest,KOS:Kosovo Polje,1.0
-Balkans,part 1805,rest,KOS:Kosovska Kamenica,1.0
-Balkans,part 1805,rest,KOS:Kosovska Mitrovica,1.0
-Balkans,part 1805,rest,KOS:Leposavić,1.0
-Balkans,part 1805,rest,KOS:Lipljan,1.0
-Balkans,part 1805,rest,KOS:Mališevo,1.0
-Balkans,part 1805,rest,KOS:Novo Brdo,1.0
-Balkans,part 1805,rest,KOS:Obilić,1.0
-Balkans,part 1805,rest,KOS:Orahovac,1.0
-Balkans,part 1805,rest,KOS:Peć,1.0
-Balkans,part 1805,rest,KOS:Podujevo,1.0
-Balkans,part 1805,rest,KOS:Prizren,1.0
-Balkans,part 1805,rest,KOS:Priština,1.0
-Balkans,part 1805,rest,KOS:Srbica,1.0
-Balkans,part 1805,rest,KOS:Suva Reka,1.0
-Balkans,part 1805,rest,KOS:Uroševac,1.0
-Balkans,part 1805,rest,KOS:Vitina,1.0
-Balkans,part 1805,rest,KOS:Vučitrn,1.0
-Balkans,part 1805,rest,KOS:Zubin Potok,1.0
-Balkans,part 1805,rest,KOS:Zvečan,1.0
-Balkans,part 1805,rest,KOS:Đakovica,1.0
-Balkans,part 1805,rest,KOS:Štimlje,1.0
-Balkans,part 1805,rest,KOS:Štrpce,1.0
-Balkans,part 1805,rest,MKD:all,1.0
-Balkans,part 1805,rest,MNE:Cetinje,1.0
-Balkans,part 1805,rest,MNE:Kolašin,1.0
-Balkans,part 1805,rest,MNE:Nikšic,1.0
-Balkans,part 1805,rest,MNE:Pljevlja,1.0
-Balkans,part 1805,rest,MNE:Plužine,1.0
-Balkans,part 1805,rest,MNE:Podgorica,1.0
-Balkans,part 1805,rest,SRB:Borski,1.0
-Balkans,part 1805,rest,SRB:Branicevski,1.0
-Balkans,part 1805,rest,SRB:Grad Beograd,1.0
-Balkans,part 1805,rest,SRB:Jablanicki,1.0
-Balkans,part 1805,rest,SRB:Južno-Bački,0.157
-Balkans,part 1805,rest,SRB:Južno-Banatski,0.823
-Balkans,part 1805,rest,SRB:Kolubarski,1.0
-Balkans,part 1805,rest,SRB:Macvanski,1.0
-Balkans,part 1805,rest,SRB:Moravicki,1.0
-Balkans,part 1805,rest,SRB:Nišavski,1.0
-Balkans,part 1805,rest,SRB:Pcinjski,1.0
-Balkans,part 1805,rest,SRB:Pirotski,1.0
-Balkans,part 1805,rest,SRB:Podunavski,1.0
-Balkans,part 1805,rest,SRB:Pomoravski,1.0
-Balkans,part 1805,rest,SRB:Raški,1.0
-Balkans,part 1805,rest,SRB:Srednje-Banatski,0.088
-Balkans,part 1805,rest,SRB:Sremski,0.564
-Balkans,part 1805,rest,SRB:Toplicki,1.0
-Balkans,part 1805,rest,SRB:Zajecarski,1.0
-Balkans,part 1805,rest,SRB:Zlatiborski,1.0
-Balkans,part 1805,rest,SRB:Šumadijski,1.0
-Balkans,part 1805,rest,SVN:all,1.0
-Balkans,part 1805,rest,TUR:Balikesir,1.0
-Balkans,part 1805,rest,TUR:Bursa,1.0
-Balkans,part 1805,rest,TUR:Edirne,1.0
-Balkans,part 1805,rest,TUR:Istanbul,1.0
-Balkans,part 1805,rest,TUR:Kirklareli,1.0
-Balkans,part 1805,rest,TUR:Tekirdag,1.0
-Balkans,part 1805,rest,TUR:Yalova,1.0
-Balkans,part 1805,rest,TUR:Çanakkale,1.0
+Balkans,part 1800,Bjelovarsko-bilogorska,HRV:Bjelovarsko-bilogorska,1.0
+Balkans,part 1800,Brodsko-Posavska,HRV:Brodsko-Posavska,1.0
+Balkans,part 1800,Dubrovacko-Neretvanska,HRV:Dubrovacko-Neretvanska,1.0
+Balkans,part 1800,Istarska,HRV:Istarska,1.0
+Balkans,part 1800,Karlovacka,HRV:Karlovacka,1.0
+Balkans,part 1800,Koprivničko-Križevačka,HRV:Koprivničko-Križevačka,1.0
+Balkans,part 1800,Krapinsko-Zagorska,HRV:Krapinsko-Zagorska,1.0
+Balkans,part 1800,Licko-Senjska,HRV:Licko-Senjska,1.0
+Balkans,part 1800,Osjecko-Baranjska,HRV:Osjecko-Baranjska,1.0
+Balkans,part 1800,Primorsko-Goranska,HRV:Primorsko-Goranska,1.0
+Balkans,part 1800,Sisacko-Moslavacka,HRV:Sisacko-Moslavacka,1.0
+Balkans,part 1800,Splitsko-Dalmatinska,HRV:Splitsko-Dalmatinska,1.0
+Balkans,part 1800,Varaždinska,HRV:Varaždinska,1.0
+Balkans,part 1800,Viroviticko-Podravska,HRV:Viroviticko-Podravska,1.0
+Balkans,part 1800,Vukovarsko-Srijemska,HRV:Vukovarsko-Srijemska,1.0
+Balkans,part 1800,Zadarska,HRV:Zadarska,1.0
+Balkans,part 1800,Zagrebacka,HRV:Zagrebacka,1.0
+Balkans,part 1800,Šibensko-Kninska,HRV:Šibensko-Kninska,1.0
+Balkans,part 1800,Cetinje,MNE:Cetinje,1.0
+Balkans,part 1800,Južno-Banatski,SRB:Južno-Banatski,1.0
+Balkans,part 1800,Južno-Bački,SRB:Južno-Bački,1.0
+Balkans,part 1800,Severno-Banatski,SRB:Severno-Banatski,1.0
+Balkans,part 1800,Severno-Bački,SRB:Severno-Bački,1.0
+Balkans,part 1800,Srednje-Banatski,SRB:Srednje-Banatski,1.0
+Balkans,part 1800,Sremski,SRB:Sremski,1.0
+Balkans,part 1800,Zapadno-Bački,SRB:Zapadno-Bački,1.0
+Balkans,part 1800,Slovenia,SVN:all,1.0
+Balkans,part 1800,rest,ALB:Berat,1.0
+Balkans,part 1800,rest,ALB:Dibër,1.0
+Balkans,part 1800,rest,ALB:Elbasan,1.0
+Balkans,part 1800,rest,ALB:Fier,1.0
+Balkans,part 1800,rest,ALB:Gjirokastër,1.0
+Balkans,part 1800,rest,ALB:Korçë,1.0
+Balkans,part 1800,rest,ALB:Kukës,1.0
+Balkans,part 1800,rest,ALB:Lezhë,1.0
+Balkans,part 1800,rest,ALB:Shkodër,1.0
+Balkans,part 1800,rest,ALB:Tiranë,1.0
+Balkans,part 1800,rest,ALB:Vlorë,1.0
+Balkans,part 1800,rest,BGR:Blagoevgrad,1.0
+Balkans,part 1800,rest,BGR:Burgas,1.0
+Balkans,part 1800,rest,BGR:Dobrich,1.0
+Balkans,part 1800,rest,BGR:Gabrovo,1.0
+Balkans,part 1800,rest,BGR:Haskovo,1.0
+Balkans,part 1800,rest,BGR:Kardzhali,1.0
+Balkans,part 1800,rest,BGR:Kyustendil,1.0
+Balkans,part 1800,rest,BGR:Lovech,1.0
+Balkans,part 1800,rest,BGR:Montana,1.0
+Balkans,part 1800,rest,BGR:Pazardzhik,1.0
+Balkans,part 1800,rest,BGR:Pernik,1.0
+Balkans,part 1800,rest,BGR:Pleven,1.0
+Balkans,part 1800,rest,BGR:Plovdiv,1.0
+Balkans,part 1800,rest,BGR:Razgrad,1.0
+Balkans,part 1800,rest,BGR:Ruse,1.0
+Balkans,part 1800,rest,BGR:Shumen,1.0
+Balkans,part 1800,rest,BGR:Silistra,1.0
+Balkans,part 1800,rest,BGR:Sliven,1.0
+Balkans,part 1800,rest,BGR:Smolyan,1.0
+Balkans,part 1800,rest,BGR:Sofia,1.0
+Balkans,part 1800,rest,BGR:Stara Zagora,1.0
+Balkans,part 1800,rest,BGR:Targovishte,1.0
+Balkans,part 1800,rest,BGR:Varna,1.0
+Balkans,part 1800,rest,BGR:Veliko Tarnovo,1.0
+Balkans,part 1800,rest,BGR:Vidin,1.0
+Balkans,part 1800,rest,BGR:Vratsa,1.0
+Balkans,part 1800,rest,BGR:Yambol,1.0
+Balkans,part 1800,rest,BIH:Banja Luka,1.0
+Balkans,part 1800,rest,BIH:Bijeljina,1.0
+Balkans,part 1800,rest,BIH:Central Bosnia,1.0
+Balkans,part 1800,rest,BIH:Doboj,1.0
+Balkans,part 1800,rest,BIH:Foča,1.0
+Balkans,part 1800,rest,BIH:Herzegovina-Neretva,1.0
+Balkans,part 1800,rest,BIH:Sarajevo,1.0
+Balkans,part 1800,rest,BIH:Sarajevo-romanija,1.0
+Balkans,part 1800,rest,BIH:Trebinje,1.0
+Balkans,part 1800,rest,BIH:Tuzla,1.0
+Balkans,part 1800,rest,BIH:Una-Sana,1.0
+Balkans,part 1800,rest,BIH:Vlasenica,1.0
+Balkans,part 1800,rest,BIH:West Bosnia,1.0
+Balkans,part 1800,rest,BIH:West Herzegovina,1.0
+Balkans,part 1800,rest,BIH:Zenica-Doboj,1.0
+Balkans,part 1800,rest,GRC:Anatoliki Makedonia kai Thraki,1.0
+Balkans,part 1800,rest,GRC:Dytiki Ellada,1.0
+Balkans,part 1800,rest,GRC:Dytiki Makedonia,1.0
+Balkans,part 1800,rest,GRC:Ionioi Nisoi,1.0
+Balkans,part 1800,rest,GRC:Ipeiros,1.0
+Balkans,part 1800,rest,GRC:Kentriki Makedonia,1.0
+Balkans,part 1800,rest,GRC:Kriti,1.0
+Balkans,part 1800,rest,GRC:Notio Aigaio,1.0
+Balkans,part 1800,rest,GRC:Peloponnisos,1.0
+Balkans,part 1800,rest,GRC:Stereá Elláda,1.0
+Balkans,part 1800,rest,GRC:Thessalia,1.0
+Balkans,part 1800,rest,GRC:Voreio Aigaio,1.0
+Balkans,part 1800,rest,KOS:Dečani,1.0
+Balkans,part 1800,rest,KOS:Dragaš,1.0
+Balkans,part 1800,rest,KOS:Glogovac,1.0
+Balkans,part 1800,rest,KOS:Gnjilane,1.0
+Balkans,part 1800,rest,KOS:Istok,1.0
+Balkans,part 1800,rest,KOS:Kačanik,1.0
+Balkans,part 1800,rest,KOS:Klina,1.0
+Balkans,part 1800,rest,KOS:Kosovo Polje,1.0
+Balkans,part 1800,rest,KOS:Kosovska Kamenica,1.0
+Balkans,part 1800,rest,KOS:Kosovska Mitrovica,1.0
+Balkans,part 1800,rest,KOS:Leposavić,1.0
+Balkans,part 1800,rest,KOS:Lipljan,1.0
+Balkans,part 1800,rest,KOS:Mališevo,1.0
+Balkans,part 1800,rest,KOS:Novo Brdo,1.0
+Balkans,part 1800,rest,KOS:Obilić,1.0
+Balkans,part 1800,rest,KOS:Orahovac,1.0
+Balkans,part 1800,rest,KOS:Peć,1.0
+Balkans,part 1800,rest,KOS:Podujevo,1.0
+Balkans,part 1800,rest,KOS:Prizren,1.0
+Balkans,part 1800,rest,KOS:Priština,1.0
+Balkans,part 1800,rest,KOS:Srbica,1.0
+Balkans,part 1800,rest,KOS:Suva Reka,1.0
+Balkans,part 1800,rest,KOS:Uroševac,1.0
+Balkans,part 1800,rest,KOS:Vitina,1.0
+Balkans,part 1800,rest,KOS:Vučitrn,1.0
+Balkans,part 1800,rest,KOS:Zubin Potok,1.0
+Balkans,part 1800,rest,KOS:Zvečan,1.0
+Balkans,part 1800,rest,KOS:Đakovica,1.0
+Balkans,part 1800,rest,KOS:Štimlje,1.0
+Balkans,part 1800,rest,KOS:Štrpce,1.0
+Balkans,part 1800,rest,MKD:all,1.0
+Balkans,part 1800,rest,MNE:Kolašin,1.0
+Balkans,part 1800,rest,MNE:Nikšic,1.0
+Balkans,part 1800,rest,MNE:Pljevlja,1.0
+Balkans,part 1800,rest,MNE:Plužine,1.0
+Balkans,part 1800,rest,MNE:Podgorica,1.0
+Balkans,part 1800,rest,SRB:Borski,1.0
+Balkans,part 1800,rest,SRB:Branicevski,1.0
+Balkans,part 1800,rest,SRB:Grad Beograd,1.0
+Balkans,part 1800,rest,SRB:Jablanicki,1.0
+Balkans,part 1800,rest,SRB:Kolubarski,1.0
+Balkans,part 1800,rest,SRB:Macvanski,1.0
+Balkans,part 1800,rest,SRB:Moravicki,1.0
+Balkans,part 1800,rest,SRB:Nišavski,1.0
+Balkans,part 1800,rest,SRB:Pcinjski,1.0
+Balkans,part 1800,rest,SRB:Pirotski,1.0
+Balkans,part 1800,rest,SRB:Podunavski,1.0
+Balkans,part 1800,rest,SRB:Pomoravski,1.0
+Balkans,part 1800,rest,SRB:Raški,1.0
+Balkans,part 1800,rest,SRB:Toplicki,1.0
+Balkans,part 1800,rest,SRB:Zajecarski,1.0
+Balkans,part 1800,rest,SRB:Zlatiborski,1.0
+Balkans,part 1800,rest,SRB:Šumadijski,1.0
+Balkans,part 1800,rest,TUR:Balikesir,1.0
+Balkans,part 1800,rest,TUR:Bursa,1.0
+Balkans,part 1800,rest,TUR:Edirne,1.0
+Balkans,part 1800,rest,TUR:Istanbul,1.0
+Balkans,part 1800,rest,TUR:Kirklareli,1.0
+Balkans,part 1800,rest,TUR:Tekirdag,1.0
+Balkans,part 1800,rest,TUR:Yalova,1.0
+Balkans,part 1800,rest,TUR:Çanakkale,1.0
 "Russia, Ukraine, Belarus, Baltic",part 1495,Transcarpathia,UKR:Transcarpathia,0.968
 "Russia, Ukraine, Belarus, Baltic",part 1495,rest,BLR:Brest,1.0
 "Russia, Ukraine, Belarus, Baltic",part 1495,rest,BLR:Gomel,1.0

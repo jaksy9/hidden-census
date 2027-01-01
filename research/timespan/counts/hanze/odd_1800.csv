@@ -1,40 +1,28 @@
 region_id,map_1800,year,count,times
-SCO:Glasgow,23600,"1870, not taken",630504,26.72
+SCO:Glasgow,79600,"1870, not taken",630504,7.92
 WAL:Cardiff; WAL:Vale of Glamorgan,15130,"1870, not taken",107686,7.12
 WAL:Blaenau Gwent; WAL:Caerphilly; WAL:Torfaen,20630,"1870, not taken",145658,7.06
 FIN:Central Finland,16300,1870,112824,6.92
-SCO:Falkirk,9010,"1870, not taken",61950,6.88
 WAL:Swansea,10900,"1870, not taken",73421,6.74
-GRC:Notio Aigaio (57 %); GRC:Voreio Aigaio (68 %),50995,1900,322300,6.32
-HRV:Licko-Senjska; HRV:Zadarska (17 %),28656,1857,155467,5.43
+GRC:Notio Aigaio (57 %); GRC:Voreio Aigaio (68 %),50382,1900,322300,6.40
+SCO:North Lanarkshire,20700,"1870, not taken",120774,5.83
 "WAL:Merthyr Tydfil; WAL:Rhondda, Cynon, Taff",21210,"1870, not taken",105932,4.99
-ROU:Ialomita,26300,1899,124761,4.74
-MNE:Cetinje (25 %); MNE:Kolašin (32 %); MNE:Nikšic; MNE:Pljevlja (5 %); MNE:Plužine (70 %); MNE:Podgorica (82 %),48972,1900,227841,4.65
-HRV:Sisacko-Moslavacka (75 %),38049,1857,168292,4.42
-ROU:Braila,38300,1899,158543,4.14
+ROU:Ialomita,27700,1899,124761,4.50
+MNE:Cetinje (25 %); MNE:Kolašin (32 %); MNE:Nikšic; MNE:Pljevlja (5 %); MNE:Plužine (70 %); MNE:Podgorica (82 %),53360,1900,227841,4.27
 WAL:Bridgend; WAL:Neath Port Talbot,21370,"1870, not taken",87111,4.08
-HRV:Krapinsko-Zagorska,24800,1857,100804,4.06
-HRV:Karlovacka; HRV:Sisacko-Moslavacka (8 %),41966,1857,165697,3.95
-SCO:Glasgow; SCO:North Lanarkshire; SCO:South Lanarkshire,137200,1851,530169,3.86
-GRC:Ionioi Nisoi,56100,1870,212227,3.78
-SCO:Edinburgh,73000,"1870, not taken",273159,3.74
+GRC:Ionioi Nisoi,55300,1870,212227,3.84
+SCO:Glasgow; SCO:North Lanarkshire; SCO:South Lanarkshire,141700,1851,530169,3.74
 WAL:Blaenau Gwent (93 %); WAL:Caerphilly (60 %); WAL:Monmouthshire; WAL:Newport; WAL:Torfaen,47496,1851,157418,3.31
-SWE:Västernorrland,30500,1850,99558,3.26
-ROU:Bistrita-Nasaud,49700,1857,160215,3.22
 "WAL:Bridgend; WAL:Caerphilly (40 %); WAL:Cardiff; WAL:Merthyr Tydfil (95 %); WAL:Neath Port Talbot; WAL:Rhondda, Cynon, Taff (99 %); WAL:Swansea; WAL:Vale of Glamorgan",72192,1851,231849,3.21
-HRV:Zadarska (65 %),28209,1857,84091,2.98
+SCO:Edinburgh,88900,"1870, not taken",273159,3.07
+SCO:West Lothian,13500,"1870, not taken",40331,2.99
 ENG:Lancashire,688000,1851,2031236,2.95
-SCO:Eilean Siar,14200,"1870, not taken",41489,2.92
-SRB:Zapadno-Bački,52300,1857,149180,2.85
-SVN:all,388000,1857,1101854,2.84
-SCO:North Lanarkshire,42600,"1870, not taken",120774,2.84
-HRV:Primorsko-Goranska,61200,1857,165503,2.70
 ITA:Frosinone (40 %),50000,1861,132879,2.66
 ENG:Staffordshire (94 %),230618,1851,608716,2.64
-SCO:Angus; SCO:Dundee,91850,"1870, not taken",239310,2.61
+POL:Silesian (21 %),82604,1857,215536,2.61
+SCO:Angus; SCO:Dundee,92000,"1870, not taken",239310,2.60
 WAL:Monmouthshire; WAL:Newport,31040,"1870, not taken",80550,2.60
-BGR:Smolyan (24 %),12412,1881,11039,0.89
-BGR:Burgas (84 %),108102,1881,95251,0.88
-POL:Silesian (44 %),521560,1849,362488,0.70
-SWE:Jämtland,75100,1850,52271,0.70
-GRC:Stereá Elláda,683000,1852,234180,0.34
+SCO:Falkirk,24300,"1870, not taken",61950,2.55
+BGR:Smolyan (24 %),12267,1881,11039,0.90
+BGR:Burgas (84 %),106426,1881,95251,0.89
+GRC:Stereá Elláda,674000,1852,234180,0.35

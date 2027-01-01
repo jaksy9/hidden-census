@@ -35,19 +35,19 @@ China,1393,,255,103,27.9,28.1,30.7,40.6,39.9,no: the borders of the old units ma
 China,1102,1207 1290 1393,284,718,22.7,22.0,22.0,28.6,29.3,no: the borders of the old units may not be passed on
 China,1393,1102 1207 1290,255,427,31.1,28.9,28.9,40.6,39.9,no: the borders of the old units may not be passed on
 Italy,1800,,79,12,13.4,13.5,13.5,14.9,17.3,yes: python -m hidden_census hide
-Sweden,1751,,17,21,2.5,1.8,1.8,15.7,10.8,yes: python -m hidden_census hide
-Sweden,1751,1772,17,49,4.0,3.8,3.8,15.7,10.8,yes: python -m hidden_census hide
+Sweden,1751,,17,21,2.7,1.8,1.8,15.7,10.8,yes: python -m hidden_census hide
+Sweden,1751,1772,17,49,3.9,3.8,3.8,15.7,10.8,yes: python -m hidden_census hide
 Ireland,1712,1725 1732,27,78,4.8,4.7,4.7,15.5,18.5,yes: python -m hidden_census hide
 Ireland,1732,1712 1725,27,58,5.3,7.3,7.3,15.2,18.8,yes: python -m hidden_census hide
 Ireland,1790,,27,31,4.7,4.8,6.0,15.7,16.9,yes: python -m hidden_census hide
 Belgium and Luxembourg,1470,,13,332,10.1,9.7,9.7,15.4,12.5,yes: python -m hidden_census hide
 Romania,1772,,8,28,14.4,14.4,14.4,13.0,13.0,yes: python -m hidden_census hide
-Balkans,1525,,9,30,11.1,11.1,11.1,10.5,12.3,yes: python -m hidden_census hide
-Scotland,1755,,17,46,7.4,8.4,8.4,12.6,12.0,yes: python -m hidden_census hide
-Poland,1000,1340,3,578,6.2,7.1,7.1,7.2,7.8,yes: python -m hidden_census hide
-Poland,1340,1000,3,238,9.0,7.9,7.9,10.8,11.4,yes: python -m hidden_census hide
-Poland,1578,,9,72,8.6,8.7,8.7,9.8,10.9,yes: python -m hidden_census hide
-Poland,1662,1650,8,84,9.9,10.0,12.4,9.3,9.9,yes: python -m hidden_census hide
+Balkans,1525,,9,30,10.9,10.9,10.9,10.5,12.3,yes: python -m hidden_census hide
+Scotland,1755,,29,46,7.7,9.3,9.3,15.7,16.1,yes: python -m hidden_census hide
+Poland,1000,1340,3,578,5.8,7.1,7.1,7.2,7.8,yes: python -m hidden_census hide
+Poland,1340,1000,3,238,8.8,7.9,7.9,10.8,11.4,yes: python -m hidden_census hide
+Poland,1578,,9,72,8.8,8.8,8.8,9.8,10.9,yes: python -m hidden_census hide
+Poland,1662,1650,8,84,9.8,9.9,12.4,9.3,9.9,yes: python -m hidden_census hide
 Norway,1665,,18,104,10.6,11.0,11.0,13.0,12.2,yes: python -m hidden_census hide
 Denmark,1769,1787,3,32,2.3,2.7,2.7,1.8,4.3,yes: python -m hidden_census hide
 Czech lands and Slovakia,1702,,9,98,4.6,4.6,4.6,4.7,5.8,yes: python -m hidden_census hide
