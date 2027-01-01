@@ -3,8 +3,8 @@
   python open_map/how_it_was_made/after_1800.py            writes counts_after_1800.csv, places_after_1800.csv and totals_after_1800.csv
   python open_map/how_it_was_made/after_1800.py --check    says only whether they are up to date
 
-Nothing is counted again here. The seven parts of step 2 are put together, LEFT_OUT drops what a better number replaces, and `raised_by` lifts four tables that
-missed many people to a published total. `kind` says what a number is: count, data set (HANZE 2 and the grid GHS-POP, which are no counts), or estimate."""
+Nothing is counted again here. The seven parts of step 2 are put together, LEFT_OUT drops what a better number replaces, and `raised_by` brings four tables that
+missed many people to a published total (Korea 1911 and 1938, China 1910 and 1919). `kind` says what a number is: count, data set (HANZE 2 and the grid GHS-POP, which are no counts), or estimate."""
 import io
 import sys
 from pathlib import Path
@@ -30,6 +30,7 @@ BOOKS = {  # year: (McEvedy and Jones 1978, Gapminder: China and Taiwan)
     1875: (415_000_000, 361_066_568 + 2_358_645), 1900: (475_000_000, 395_929_430 + 2_809_533), 1925: (530_000_000, 473_684_764 + 3_987_618)}
 UN1950 = {"China": 544_044_358 + 1_978_342 + 196_654 + 7_596_530, "Korea": 19_757_321 + 11_116_736, "Ukraine": 37_310_887, "Belarus": 7_127_595, "Moldova": 2_528_360, "Russia": 103_392_360}
 RSFSR = {1939: 108_377_000, 1959: 117_534_000}     # the whole of Soviet Russia, volume of 1975, page 14
+TAIWAN = {1850: 2_200_492, 1900: 2_809_533, 1910: 3_228_010, 1919: 3_594_336, 1950: 7_596_530}      # Gapminder, and for 1950 the United Nations. Our region Taiwan Fu holds the whole island: the grid counts 16.5 million there in 1975, Gapminder 16.4 on Taiwan
 KOREA = {1910: 16_467_610, 1915: 17_905_283, 1935: 22_899_038, 1940: 24_326_327}      # Cha and Kim 2012, table 3
 
 
@@ -79,13 +80,19 @@ def china_1820():
     return C, pd.DataFrame(dict(country="China", count="China 1820", unit=s.region_id, region_id=s.region_id, part=1., year=1820))
 
 
+def taiwan():
+    """No table of China holds Taiwan between 1820 and 1975, so its own totals stand for it."""
+    C = pd.DataFrame([dict(country="China", count=f"Taiwan {y}", year=y, unit="Taiwan", number=n, counted="people, estimate for the whole island", kind="estimate", source_id="un_wpp2024" if y == 1950 else "gapminder2022") for y, n in TAIWAN.items()])
+    return C, pd.DataFrame(dict(country="China", count=C["count"], unit="Taiwan", region_id="CHN:223", part=1., year=C.year))
+
+
 def raise_china(C, P, T):
     """The tables of 1910 (without children under 6) and 1919 miss many people and contradict each other. Each is raised to the total of its year, and then every one of the 18 provinces gets the middle of both (geometric).
     The lands that a table leaves out are taken off the total before: Taiwan by Gapminder, the others by steady growth between 1850 and 1975."""
     N = P[P.country.isin(CHINA)].merge(C[["country", "count", "unit", "number"]], on=["country", "count", "unit"]).drop_duplicates(["count", "region_id"]).set_index(["count", "region_id"]).number
     steady = lambda r, y: line({1850: N["China 1850", r], 1975: N["grid of 1975", r]}, y)
     prov = P[(P["count"] == "China 1910") & (P.country == "China")].set_index("region_id").unit
-    out = {1910: 3_228_010 + N["China 1910", "CHN:Xinjiang"], 1919: 3_594_336 + steady("CHN:Xinjiang", 1919) + steady("CHN:Heilongjiang", 1919)}
+    out = {1910: TAIWAN[1910] + N["China 1910", "CHN:Xinjiang"], 1919: TAIWAN[1919] + steady("CHN:Xinjiang", 1919) + steady("CHN:Heilongjiang", 1919)}
     share, f = {}, {}
     for y in out:
         k = C[(C["count"] == f"China {y}") & (C.country != CHINA[2])]
@@ -107,7 +114,8 @@ def make() -> dict[str, pd.DataFrame]:
     C, P = parts()
     C, P = korea_1975(C, P)
     c, p = china_1820()
-    C, P = pd.concat([c, C], ignore_index=True), pd.concat([p, P], ignore_index=True)
+    tc, tp = taiwan()
+    C, P = pd.concat([c, tc, C], ignore_index=True), pd.concat([p, tp, P], ignore_index=True)
     one = P.groupby(["country", "count", "unit"]).region_id.agg(lambda x: x.iloc[0] if len(x) == 1 else "")
     for (name, region), _ in LEFT_OUT.items():
         gone = {k for k, v in one[one.index.get_level_values(1) == name].items() if region in (None, v)} if region else set(one[one.index.get_level_values(1) == name].index)
@@ -116,7 +124,7 @@ def make() -> dict[str, pd.DataFrame]:
         P = P[[k not in gone for k in zip(P.country, P["count"], P.unit)]]
     C["raised_by"] = 1.
     C.loc[C["count"].str.startswith("HANZE") | C["count"].str.startswith("grid of") | C.counted.str.contains("grid"), "kind"] = "data set"
-    books = {1850: float(C[(C["count"] == "China 1850")].number.sum()) + 2_200_492, **{y: sum(v) / 2 for y, v in BOOKS.items()}}
+    books = {1850: float(C[(C["count"] == "China 1850")].number.sum()) + TAIWAN[1850], **{y: sum(v) / 2 for y, v in BOOKS.items()}}
     C = raise_china(C, P, books)
     for y, n in ((1911, line({k: KOREA[k] for k in (1910, 1915)}, 1911)), (1938, line({k: KOREA[k] for k in (1935, 1940)}, 1938))):
         i = C["count"] == f"Korea {y}"
@@ -128,16 +136,18 @@ def make() -> dict[str, pd.DataFrame]:
         rows.append((every, y, m, min(min(v), m / 1.08), max(max(v), m * 1.08), "mcevedy1978;gapminder2022", "middle of McEvedy and Jones and Gapminder, the range holds both"))
     un = "un_wpp2024"
     rows.append((every, 1950, UN1950["China"], UN1950["China"] / 1.05, UN1950["China"] * 1.05, un, "United Nations, with Hong Kong, Macau and Taiwan"))
-    rows.append(("Korea", 1850, 16_400_000, 12_000_000, 17_500_000, "kwonshin1977", "Kwon and Shin, the source of our totals before 1800; the low end is near McEvedy and Jones and Gapminder"))
+    rows.append(("Korea", 1850, 16_400_000, 12_000_000, 17_500_000, "kwonshin1977", "Kwon and Shin, the source of our totals before 1800. The range is ours. Gapminder has 14.0 million, inside it, and McEvedy and Jones 9 million, far below it"))
     rows.append(("Korea", 1950, UN1950["Korea"], UN1950["Korea"] / 1.05, UN1950["Korea"] * 1.05, un, "United Nations, both states"))
     R = pd.read_csv(MAP / "regions.csv").set_index("region_id")
     for s in ("Ukraine", "Belarus", "Moldova"):
         rows.append((s + (";RUS:Crimea" if s == "Ukraine" else ""), 1950, UN1950[s], UN1950[s] / 1.05, UN1950[s] * 1.05, un, "United Nations" + (", with Crimea" if s == "Ukraine" else "")))
     k = P[P["count"].str.contains("oblasts of the USSR")].merge(C[["country", "count", "unit", "number"]], on=["country", "count", "unit"])
     k = k[(k.region_id.map(R.state_today) == "Russia") & ~k.region_id.isin(["RUS:Crimea"])]
-    part = [k[k.year == y].drop_duplicates(["count", "unit"]).number.sum() / RSFSR[y] for y in (1939, 1959)]
+    k = k.drop_duplicates(["count", "unit"])
+    cut = k[k["count"].str.startswith("parts of")].number.sum() / RSFSR[1959]      # seven cut oblasts have a number of their own only in 1959
+    part = [k[k["count"] == f"oblasts of the USSR {y}"].number.sum() / RSFSR[y] + cut for y in (1939, 1959)]
     n = UN1950["Russia"] * sum(part) / 2
-    rows.append(("Russia;-RUS:Crimea", 1950, n, n / 1.07, n * 1.07, un + ";ussr1975", f"United Nations for all of Russia, times the part of its people on our map in 1939 and 1959 ({100 * part[0]:.1f} and {100 * part[1]:.1f} %)"))
+    rows.append(("Russia;-RUS:Crimea", 1950, n, n / 1.07, n * 1.07, un + ";ussr1975", f"United Nations for all of Russia, times the part of its people on our map in 1939 and 1959 ({100 * part[0]:.1f} and {100 * part[1]:.1f} %; seven oblasts that the map cuts have their part of 1959 in both)"))
     T = pd.DataFrame(rows, columns=["where", "year", "people", "low", "high", "source_id", "how_we_got_the_number"])
     for c in ("people", "low", "high"):
         T[c] = T[c].round(-3).astype("int64")

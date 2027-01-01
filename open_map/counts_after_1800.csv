@@ -1048,6 +1048,8 @@ China,China 1850,1850,Sichuan,27800000.0,1.0,"people, estimate",estimate,broadbe
 China,China 1850,1850,Yunnan,12000000.0,1.0,"people, estimate",estimate,broadberry2026
 China,China 1850,1850,Zhejiang,28600000.0,1.0,"people, estimate",estimate,broadberry2026
 China,China 1850,1850,Zhili,25600000.0,1.0,"people, estimate",estimate,broadberry2026
+China,Taiwan 1850,1850,Taiwan,2200492.0,1.0,"people, estimate for the whole island",estimate,gapminder2022
+China,Taiwan 1900,1900,Taiwan,2809533.0,1.0,"people, estimate for the whole island",estimate,gapminder2022
 China,China 1910,1910,Anhui,14077683.0,1.449,"people over 6 years, estimate from households",estimate,rockhill1912
 China,China 1910,1910,Fujian,8556678.0,1.7168,"people over 6 years, estimate from households",estimate,rockhill1912
 China,China 1910,1910,Gansu,3807883.0,1.5365,"people over 6 years, estimate from households",estimate,rockhill1912
@@ -1066,6 +1068,7 @@ China,China 1910,1910,Sichuan,54505600.0,1.2907,"people over 6 years, estimate o
 China,China 1910,1910,Yunnan,8049672.0,1.2728,"people over 6 years, estimate from households",estimate,rockhill1912
 China,China 1910,1910,Zhejiang,13942655.0,1.5583,"people over 6 years, estimate from households",estimate,rockhill1912
 China,China 1910,1910,Zhili,22970654.0,1.3256,"people over 6 years, estimate from households",estimate,rockhill1912
+China,Taiwan 1910,1910,Taiwan,3228010.0,1.0,"people, estimate for the whole island",estimate,gapminder2022
 China,China 1919,1919,CHN:100,1840100.0,0.9872,"people, official estimate",estimate,occupation1922
 China,China 1919,1919,CHN:101,1434763.0,1.0383,"people, official estimate",estimate,occupation1922
 China,China 1919,1919,CHN:102,743769.0,1.0309,"people, official estimate",estimate,occupation1922
@@ -1331,6 +1334,8 @@ China,China 1919,1919,CHN:96,4141708.0,1.1556,"people, official estimate",estima
 China,China 1919,1919,CHN:97,924461.0,1.1556,"people, official estimate",estimate,occupation1922
 China,China 1919,1919,CHN:98,1304114.0,1.1605,"people, official estimate",estimate,occupation1922
 China,China 1919,1919,CHN:99,2955706.0,1.1918,"people, official estimate",estimate,occupation1922
+China,Taiwan 1919,1919,Taiwan,3594336.0,1.0,"people, estimate for the whole island",estimate,gapminder2022
+China,Taiwan 1950,1950,Taiwan,7596530.0,1.0,"people, estimate for the whole island",estimate,un_wpp2024
 China,grid of 1975,1975,CHN:100,1521647.0,1.0,"people, estimate of a grid",data set,ghs_pop
 China,grid of 1975,1975,CHN:101,1824131.0,1.0,"people, estimate of a grid",data set,ghs_pop
 China,grid of 1975,1975,CHN:102,852351.0,1.0,"people, estimate of a grid",data set,ghs_pop

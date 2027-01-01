@@ -1,4 +1,4 @@
-"""The open map: people by region of Europe and East Asia, 1000 to 2020, worked out only from counts that may be passed on.
+"""The open map: people by region of Europe and East Asia, 1000 to 2020, worked out only from numbers that may be passed on, or that the owner of this repository decided to use (DATA_LICENCES.md).
 
 Everything is read from the tables in open_map/. Two ways to use it:
 
@@ -245,7 +245,7 @@ def _held_later() -> dict[str, tuple[int, int]]:
 def _rests_on(a, year: int) -> str:
     """One sentence on the closest number after 1800."""
     what = {"count": "a count", "data set": "a data set (HANZE or GHS-POP), which is not a count of its own", "estimate": "an estimate, not a count"}[a.kind]
-    return f"The closest number is of {a.year:.0f} and comes from {what}" + (f". It covers {a.regions} regions together, divided by their finer numbers of other years." if a.regions > 1 else ".")
+    return f"The closest number is of {a.year:.0f} and comes from {what}" + (f". It covers {a.regions} regions together, divided by their finer numbers of other years, or as in 1800 where there are none." if a.regions > 1 else ".")
 
 
 def _people_later(r, town, year: int) -> dict:
@@ -315,10 +315,10 @@ def _area_later(found: dict, r: pd.DataFrame, places: list, year: int) -> dict:
         notes.append("How many died in the great disasters is a rough number from books, made to fit the counts before and after. It is not a finding of the map.")
     if year not in YEARS:
         notes.append(INCOMPLETE)
-    first = {i: A.jump(i, land) for i, land in zip(r.region_id, r.country)} if len(r) <= 60 else {}
-    jumps = [f"{q.region}" for q in r.itertuples() if first.get(q.region_id) and year <= first[q.region_id][1]]
+    first = {i: A.jump(i, land) for i, land in zip(r.region_id, r.country)}
+    jumps = sorted((-abs(np.log(first[q.region_id][0])), q.region) for q in r.itertuples() if first[q.region_id] and year <= first[q.region_id][1])
     if jumps:
-        notes.append("Careful with the years after 1800 here, the number of 1800 and the first count after it may not fit together: " + ", ".join(jumps) + ".")
+        notes.append("Careful with the years after 1800 here, the number of 1800 and the first count after it may not fit together: " + ", ".join(n for _, n in jumps[:12]) + (f" and {len(jumps) - 12} more" if len(jumps) > 12 else "") + ".")
     notes += [v for k, v in PARTLY.items() if k in {str(p) for p in places}]
     notes.append("Places are cut along today's borders" + (", China along those of 1820." if "China" in set(r.country) else "."))
     out["notes"] = notes
@@ -741,15 +741,26 @@ def _three(v: float) -> int:
     return int(float(f"{v:.3g}"))
 
 
+def _people(c: Country, r, y: int) -> pd.DataFrame:
+    """People of every region of a country in a year up to 1800: its total (a row of countries.csv) times the shares, with the range of both."""
+    d = c.at(y)
+    e = np.sqrt(d.width ** 2 + (np.log(r.high / r.low) / 2) ** 2)
+    return pd.DataFrame(dict(region_id=d.region_id, country=c.name, year=y, people=r.people * d.share, low=r.people * d.share / np.exp(e), high=r.people * d.share * np.exp(e), evidence=d.evidence, closest_count=d.closest_count))
+
+
+def at_1800(c: Country) -> pd.DataFrame:
+    """The map of 1800 of one country, for example of Country(name, hide=(1816,)), which does not know a count."""
+    T = table("countries")
+    return _people(c, T[(T.country == c.name) & (T.year == 1800)].iloc[0], 1800)
+
+
 def rebuild(years=YEARS) -> pd.DataFrame:
     """Every number of the map again: up to 1800 from the counts, the places, HYDE and the country totals, after 1800 from those of 1800 and every count since. attrs['countries']: the sums of the lands after 1800."""
     T, out, lands = table("countries"), [], []
     for name in T.country.unique():
         c, t = _country(name), T[T.country == name].set_index("year")
         for y in [y for y in CENTURIES if y in years or y == 1800]:
-            d, r = c.at(y), t.loc[y]
-            e = np.sqrt(d.width ** 2 + (np.log(r.high / r.low) / 2) ** 2)
-            out.append(pd.DataFrame(dict(region_id=d.region_id, country=name, year=y, people=r.people * d.share, low=r.people * d.share / np.exp(e), high=r.people * d.share * np.exp(e), evidence=d.evidence, closest_count=d.closest_count)))
+            out.append(_people(c, t.loc[y], y))
     later = [y for y in years if y > 1800]
     if later:
         A, start = _later(), pd.concat([d for d in out if d.year.iloc[0] == 1800])

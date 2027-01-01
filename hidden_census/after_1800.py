@@ -4,8 +4,8 @@ Before 1800 counts are rare, so the map divides the total of a country (openmap.
 1. Every region starts with its number of 1800 and goes through every count after it.
 2. A number for several regions together is divided by the steady growth of each of them between the finer counts around it.
 3. Between two counts people grow steadily, and the great disasters of disasters.csv are steps.
-4. Where a whole land has no count near a year, a published total (totals_after_1800.csv) says how many people lived there, and the counts around it say where.
-HYDE is nowhere in this rule. It only stands beside it."""
+4. Where a whole land has no table for a year, a published total (totals_after_1800.csv) says how many people lived there, and the counts around it say where.
+HYDE has no step of its own in this rule. It still stands behind some numbers: behind those of 1800 that no count divides, and behind a few shares where a border of today cuts an old district."""
 from __future__ import annotations
 
 from functools import lru_cache
@@ -30,7 +30,7 @@ ROUGH = {("China", "grid of 2020"): .09, ("China", "China 1850"): .15, ("China",
 GRID = .05                                   # the grid beside 713 regions with a count: 2.4 and 3.2 % off in the middle, 85 to 87 % of them less than 10 %
 SHARED = {2: .07, 3: .12}                    # more for a number that 2, or 3 and more, regions share
 PARTLY = .15                                 # more for the part of a region that a count leaves out
-DRIFT = .023, .032                           # before and after 1900: how far people stray from steady growth, times the root of the years. Fitted on hidden counts (.0205 and .029, the same with any one country left out) and taken a little wider
+DRIFT = .023, .032                           # before and after 1900: how far people stray from steady growth, times the root of the years. Fitted on hidden numbers by range_after_1800.py (.0185 and .029, every country the same) and taken a little wider
 TOGETHER = .5                                # which part of the square of an error the regions of one land share: with this the range held 78 % of the hidden totals, and 80 % with the wider DRIFT
 STEADY = "steady change"
 JUMP = 2.                                    # a region that grows twice as much as its land between 1800 and its first number, or half as much, gets a warning
@@ -197,8 +197,11 @@ class After:
             ids = [i for i in _area(t.where) if i in self.anchors]
             if not ids or self.gap and self.gap[0] <= t.year <= self.gap[1]:
                 continue
+            known = [i for i in ids if any(x.kind in KINDS and abs(x.year - t.year) <= 3 for x in self.anchors[i])]     # they keep their number (Taiwan), the others share what is left
+            ids = [i for i in ids if i not in known]
+            own = sum(np.exp(self._log(i, t.year)[0]) for i in known)
             m, v, c = np.array([self._log(i, t.year)[:3] for i in ids]).T
-            up, sd = np.log(t.people / np.exp(m).sum()), np.log(t.high / t.low) / 2 / om.Z80
+            up, sd = np.log((t.people - own) / np.exp(m).sum()), np.log(t.high / t.low) / 2 / om.Z80
             new += [(i, Anchor(t.year, x + up, float(np.sqrt(z + sd ** 2)), sd ** 2, "total", t.how_we_got_the_number, len(ids))) for i, x, z in zip(ids, m, v - c)]
         for i, a in new:
             self.anchors[i] = sorted(self.anchors[i] + [a], key=lambda x: x.year)
@@ -234,22 +237,33 @@ def of(land: str) -> After:
     return _of(CHINA if land in CHINA else (land,))
 
 
+@lru_cache
+def _grown(land: str, year: float) -> float:
+    """How many times as many people a land has in a year as in 1800."""
+    m = of(land)
+    ids = [x for x in m.ids if m.country[x] == land]
+    return float(sum(np.exp(m._log(x, year)[0]) for x in ids) / sum(np.exp(m.anchors[x][0].log) for x in ids))
+
+
 def jump(i: str, land: str) -> tuple[float, int] | None:
     """Where a region leaves the map of 1800 with a jump: how many times as many people its first number after 1800 has, beside the growth of its whole land in the same time; and the year of that number. None where the two fit."""
     m = of(land)
     a = next((x for x in m.anchors[i] if x.kind in KINDS), None)
     if a is None:
         return None
-    b = m.anchors[i][0]
-    ids = [x for x in m.ids if m.country[x] == land]
-    grown = sum(np.exp(m._log(x, a.year)[0]) for x in ids) / sum(np.exp(m.anchors[x][0].log) for x in ids)
-    f = float(np.exp(a.log - b.log) / grown)
+    f = float(np.exp(a.log - m.anchors[i][0].log) / _grown(land, a.year))
     return (f, int(a.year)) if f >= JUMP or f <= 1 / JUMP else None
 
 
-def hidden(land: str, count: str) -> dict:
-    """Hide a count, and every other number of its land and every published total within NEAR years of it, work it out from the rest, and compare. Ours, ours without the great disasters, the closest number that is left, and HYDE.
-    percent of the people in the wrong unit, how far the total is off, and how many units lie in their range."""
+@lru_cache
+def _start(land: str, hide: tuple[int, ...]) -> pd.DataFrame:
+    """The numbers of 1800 of one land, worked out without the counts of some years. Counts soon after 1800 also divide the map of 1800, so a hidden count has to go there too."""
+    return om.at_1800(om.Country(land, hide))
+
+
+def without(land: str, count: str, disasters: bool = True) -> tuple[pd.DataFrame, pd.DataFrame, list[int], After]:
+    """The map of a land that does not know a count, nor any other number of the land or published total within NEAR years of it. Back come the rows of the hidden count, of all that is hidden, the old counts that the map of 1800 does not know either, and the map.
+    The map of 1800 is worked out again without the hidden counts after FIRST. Counts up to 1805 stay: they are the map of 1800."""
     t = _tables()
     k = t[(t.country == land) & (t["count"] == count)]
     if k.empty:
@@ -258,7 +272,19 @@ def hidden(land: str, count: str) -> dict:
     near = t[(t.country == land) & ((t.year - y).abs() <= NEAR)]
     hide, gap = set(zip(near.country, near["count"])), (y - NEAR, y + NEAR)
     lands = CHINA if land in CHINA else (land,)
-    ours, plain = After(lands, hide, gap), After(lands, hide, gap, disasters=False)
+    C = om.table("counts")
+    again = tuple(sorted(int(x) for x in C[(C.country == land) & (C.year >= FIRST) & ((C.year - y).abs() <= NEAR)].year.unique()))
+    start = om.table("estimates")
+    if again:
+        start = pd.concat([start[(start.year == 1800) & (start.country != land)], _start(land, again)])
+    return k, near, list(again), After(lands, hide, gap, start, disasters)
+
+
+def hidden(land: str, count: str) -> dict:
+    """Hide a count (see without), work it out from the rest, and compare. Ours, ours without the great disasters, the closest number that is left, and HYDE.
+    percent of the people in the wrong unit, how far the total is off, and how many units lie in their range."""
+    (k, near, again, ours), plain = without(land, count), without(land, count, disasters=False)[3]
+    y = float(k.year.iloc[0])
     d = ours.at(y, list(k.region_id))
     left = [ours.anchors[i] for i in k.region_id]
     far = np.array([min(abs(x.year - y) for x in a if x.kind != "total") for a in left])
@@ -272,4 +298,4 @@ def hidden(land: str, count: str) -> dict:
     sd = pd.Series({a: whole(g.assign(people=g.people * part[g.index]))[1] for a, g in d.groupby(u)})
     held = np.abs(np.log(n / e["our_rule"])) < om.Z80 * np.sqrt(sd ** 2 + ERROR[k.kind.iloc[0]] ** 2)
     by = pd.DataFrame(dict(unit=n.index, counted=n.round().values, our_rule=e["our_rule"].round().values, HYDE=e["HYDE"].round().values, in_the_range=held.values))
-    return dict(country=land, hidden=count, year=int(y), kind=k.kind.iloc[0], units=len(n), also_hidden=sorted({c for c in near["count"]} - {count}), years_to_closest_number=int(round(np.average(far, weights=d.people))), wrong=wrong if len(n) > 1 else None, total_off=off, ranges_held=int(held.sum()), by_unit=by)
+    return dict(country=land, hidden=count, year=int(y), kind=k.kind.iloc[0], units=len(n), also_hidden=sorted({c for c in near["count"]} - {count}), map_of_1800_without=again, years_to_closest_number=int(round(np.average(far, weights=d.people))), wrong=wrong if len(n) > 1 else None, total_off=off, ranges_held=int(held.sum()), by_unit=by)

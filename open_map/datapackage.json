@@ -1,7 +1,7 @@
 {
  "name": "hidden-census-open-map",
  "title": "People by region of Europe and East Asia, 1000 to 2020",
- "description": "Worked out only from counts that may be passed on. Every number has a range, the counts behind it and their sources. Read README.md for the limits.",
+ "description": "Worked out only from numbers that may be passed on, or that the owner of this repository decided to use (DATA_LICENCES.md). Every number has a range, the counts behind it and their sources. Read README.md for the limits.",
  "homepage": "https://github.com/jaksy9/hidden-census",
  "version": "1.0.0",
  "licenses": [
@@ -197,7 +197,7 @@
   {
    "name": "counts",
    "path": "counts.csv",
-   "title": "Every old count behind the map up to 1800, and some up to 1881",
+   "title": "Every old count behind the map up to 1800. Some are of 1801 to 1871 and also serve the years after 1800",
    "format": "csv",
    "encoding": "utf-8",
    "schema": {
@@ -363,7 +363,7 @@
      {
       "name": "raised_by",
       "type": "number",
-      "description": "the map takes the number times this, where the source counts too few people (China 1910 and 1919, Korea 1911 and 1938)"
+      "description": "the map takes the number times this, so that the table fits a published total (China 1910 and 1919, Korea 1911 and 1938). In most places it is above 1, in four provinces of China in 1919 a little below (Jiangsu, Guangxi, Fujian, Zhejiang)"
      },
      {
       "name": "counted",
@@ -807,6 +807,11 @@
       "name": "ranges_held",
       "type": "integer",
       "description": "units whose number lay in the range"
+     },
+     {
+      "name": "behind_1800",
+      "type": "boolean",
+      "description": "True: the old districts of this number also divide the map of 1800, from which the rule starts, so this test is easier than it looks"
      }
     ]
    }
