@@ -268,10 +268,10 @@ def test_a_hidden_count_does_not_come_back_through_the_map_of_1800():
     assert again == [1817]
     full = A.of("Poland")
     assert any(abs(m.anchors[i][0].log - full.anchors[i][0].log) > .01 for i in k.region_id)
-    t = openmap.table("tests_after_1800").set_index(["country", "hidden"]).our_rule
+    t = om.table("tests_after_1800").set_index(["country", "hidden"]).our_rule
     assert A.hidden("Poland", "Prussian provinces in 1817")["wrong"]["our_rule"] == t["Poland", "Prussian provinces in 1817"]
 
 
 def test_a_published_total_does_not_move_a_region_with_its_own_number():
-    x = openmap.people("Taiwan Fu", 1900)
+    x = om.people("Taiwan Fu", 1900)
     assert 2_700_000 < x["people"] < 2_900_000 and x["closest_kind"] == "estimate"
