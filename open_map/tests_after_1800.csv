@@ -1,6 +1,6 @@
 country,hidden,year,kind,units,years_to_closest_number,our_rule,without_disasters,closest_number_copied,HYDE,our_rule_total_off,without_disasters_total_off,closest_number_copied_total_off,HYDE_total_off,ranges_held,behind_1800
 Austria,lands 1816 in 1816,1816,count,8,16,3.3,3.3,3.5,3.1,9.5,9.5,1.7,10.7,7,False
-Austria,Austria 1857,1857,estimate,8,41,3.2,3.2,8.7,1.3,2.6,2.6,-25.4,2.9,7,True
+Austria,Austria 1857,1857,estimate,8,41,3.2,3.2,8.7,1.3,2.6,2.6,-25.4,2.9,7,False
 Austria,"HANZE 2, 1870",1870,data set,8,30,1.8,1.8,7.0,0.9,1.8,1.8,32.2,2.3,8,False
 Austria,"HANZE 2, 1900",1900,data set,8,30,7.3,7.3,7.0,0.4,-11.5,-11.5,-24.4,1.2,7,False
 Austria,"HANZE 2, 1950",1950,data set,8,50,2.1,2.1,8.7,0.4,-1.4,-1.4,-13.4,1.2,8,False
@@ -46,9 +46,9 @@ China,China 1820,1820,count,260,20,17.0,16.9,21.3,22.4,-6.4,-6.6,-15.2,-15.1,213
 China,China 1850,1850,estimate,18,30,3.7,5.9,2.4,13.9,2.7,-10.9,-11.8,-5.6,16,False
 China,Taiwan 1850,1850,estimate,1,30,,,,,-13.5,-15.1,-32.1,-2.8,1,False
 China,Taiwan 1900,1900,estimate,1,19,,,,,13.1,7.8,27.9,-1.0,1,False
-China,China 1910,1910,estimate,18,60,12.7,13.0,17.4,10.9,-4.1,-2.1,-6.6,-12.7,8,False
-China,Taiwan 1910,1910,estimate,1,40,,,,,39.0,29.8,135.3,4.8,0,False
-China,China 1919,1919,estimate,265,56,15.7,15.4,16.0,15.0,-1.3,-2.1,78.4,-11.8,101,False
+China,China 1910,1910,estimate,18,60,12.6,13.0,17.4,10.9,-4.2,-2.1,-6.6,-12.7,8,False
+China,Taiwan 1910,1910,estimate,1,40,,,,,39.1,29.8,135.3,4.8,0,False
+China,China 1919,1919,estimate,265,56,15.6,15.4,16.0,15.0,-1.3,-2.1,78.4,-11.8,100,False
 China,Taiwan 1919,1919,estimate,1,19,,,,,14.1,14.1,-21.8,12.2,1,False
 China,Taiwan 1950,1950,estimate,1,25,,,,,7.8,8.0,116.7,-2.7,1,False
 China,grid of 1975,1975,data set,269,25,10.0,9.7,10.1,10.1,-10.3,-8.7,37.4,-9.6,105,False
@@ -107,7 +107,7 @@ Germany,"HANZE 2, 1900",1900,data set,13,31,5.3,5.3,6.9,5.3,-5.1,-5.1,-31.0,25.9
 Germany,"HANZE 2, 1950",1950,data set,13,50,4.6,4.6,5.8,1.6,-15.0,-15.0,-37.7,1.0,7,False
 Germany,"HANZE 2, 2000",2000,data set,13,20,1.8,1.8,2.1,0.9,-4.9,-4.9,1.1,-0.1,13,False
 Germany,"HANZE 2, 2020",2020,data set,13,20,2.1,2.1,2.1,2.5,-1.1,-1.1,-1.1,-1.6,13,False
-Hungary,Austria 1857,1857,count,19,43,5.9,5.9,8.1,7.4,5.3,5.3,50.5,6.4,17,True
+Hungary,Austria 1857,1857,count,19,43,5.9,5.9,8.1,7.4,5.3,5.3,50.5,6.4,17,False
 Hungary,"HANZE 2, 1870",1870,data set,19,30,4.4,4.4,6.4,6.0,5.7,5.7,36.0,5.0,17,False
 Hungary,"HANZE 2, 1900",1900,data set,19,30,3.2,3.2,6.4,5.1,-5.8,-8.4,-26.5,-4.5,18,False
 Hungary,"HANZE 2, 1950",1950,data set,19,50,2.8,2.9,6.7,3.7,-14.9,-11.6,-26.9,-0.0,16,False
@@ -137,7 +137,7 @@ Ireland,Ireland 2002,2002,count,26,20,2.3,2.3,2.6,12.6,11.4,11.4,31.4,-3.7,17,Fa
 Ireland,"HANZE 2, 2020",2020,data set,1,20,,,,,-11.2,-11.2,-11.2,-8.6,1,False
 Ireland,Ireland 2022,2022,count,26,20,2.6,2.6,2.6,11.7,-23.9,-23.9,-23.9,-6.8,3,False
 Italy,Papal State 1853,1853,count,2,17,0.8,0.8,0.2,12.7,10.1,10.1,26.7,190.0,1,False
-Italy,Austria 1857,1857,count,24,43,3.6,3.6,5.2,15.2,2.6,2.6,36.5,13.3,24,True
+Italy,Austria 1857,1857,count,24,43,3.6,3.6,5.2,15.2,2.6,2.6,36.5,13.3,24,False
 Italy,Italy 1861,1861,count,63,39,3.2,3.2,4.5,13.3,1.3,1.3,29.1,-13.7,61,False
 Italy,"HANZE 2, 1870",1870,data set,92,30,3.0,3.0,4.5,17.2,-0.9,-0.9,18.5,-4.9,87,False
 Italy,Austria 1900,1900,count,4,30,1.9,1.9,4.6,9.3,3.2,3.2,23.8,-15.8,4,False
@@ -200,7 +200,7 @@ Poland,Austria 1857,1857,count,3,41,0.8,0.8,11.0,11.0,15.3,15.3,1.7,3.8,1,True
 Poland,districts 1858,1858,count,1,39,,,,,10.1,10.1,75.0,-23.5,1,True
 Poland,"HANZE 2, 1870",1870,data set,8,22,3.4,3.4,7.5,12.0,1.1,1.1,-0.8,-4.7,8,False
 Poland,Kingdom of Poland 1897,1897,estimate,9,31,6.3,6.3,5.9,7.5,-4.7,-4.7,30.2,7.3,5,False
-Poland,districts 1897,1897,count,1,33,,,,,-22.9,-22.9,-8.9,-30.0,0,False
+Poland,districts 1897,1897,count,1,33,,,,,-22.9,-22.9,-8.9,-30.0,0,True
 Poland,Austrian Silesia 1900,1900,count,1,30,,,,,52.0,52.0,2.5,135.3,0,False
 Poland,Galicia 1900,1900,count,3,30,3.2,3.2,2.7,10.8,-7.4,-7.4,13.5,10.0,2,False
 Poland,"HANZE 2, 1900",1900,data set,9,30,1.7,1.7,4.8,10.2,-1.2,-1.2,-19.4,8.4,9,False
@@ -225,7 +225,7 @@ Romania,"HANZE 2, 2020",2020,data set,41,20,4.2,4.2,4.2,5.4,16.8,16.8,16.8,7.2,2
 "Russia, Ukraine, Belarus, Baltic",Poland 1851,1851,estimate,1,46,,,,,-20.8,-20.8,39.9,-56.5,1,False
 "Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,count,5,43,4.3,4.3,3.0,9.5,6.2,6.2,55.3,-46.7,4,True
 "Russia, Ukraine, Belarus, Baltic",districts 1858,1858,count,114,39,5.4,5.4,8.7,18.9,7.6,7.6,57.9,-10.6,89,True
-"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,count,117,30,4.8,4.8,6.9,14.9,-5.4,-5.6,24.4,-8.0,85,False
+"Russia, Ukraine, Belarus, Baltic",districts 1897,1897,count,117,30,4.8,4.8,6.9,14.9,-5.4,-5.6,24.4,-8.0,85,True
 "Russia, Ukraine, Belarus, Baltic",Austria 1900,1900,estimate,1,39,,,,,-18.1,-18.1,16.7,-33.8,0,False
 "Russia, Ukraine, Belarus, Baltic",Galicia 1900,1900,count,3,39,1.2,1.2,3.0,5.2,-12.2,-12.2,20.0,-40.1,2,False
 "Russia, Ukraine, Belarus, Baltic",Hungary 1900,1900,count,1,43,,,,,4.9,-5.7,-37.2,12.5,1,False
