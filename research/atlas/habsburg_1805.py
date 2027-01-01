@@ -19,10 +19,10 @@ OLD = HERE.parents[1] / "research/timespan/counts/before_1870"
 # Southern Styria: the Kreis of Marburg reached north to the river Lassnitz until 1849. F. Posch (Mitteilungen des Steiermärkischen Landesarchivs 18, 1968, pages 105 and 106) names the offices of every Kreis in 1849:
 # Seggau, Ehrenhausen, Arnfels, Eibiswald, Schwanberg and Landsberg stand under Marburg, and Strass, Laubegg, Radkersburg, Brunnsee, Weinburg and Wildon under Graz
 NORTH = "Leibnitz", "Arnfels", "Eibiswald", "Landsberg, Deutsch-"
-# Strass and Laubegg lie left of the Mur, Seggau and Ehrenhausen right of it. So we take the river as the border, and the left bank of the district of Leibnitz stays with Graz: Gabersdorf, St. Veit am Vogau, Obervogau,
-# Strass and Vogau, 4,987 of its 29,360 people in 1869 (Historisches Ortslexikon, Steiermark, part 1, Vienna Institute of Demography 2016, pages 142, 145, 164, 168 and 169).
-# The same book gives a check: the Styria of today had 512,300 people in 1800, and the old land 811,114 in 1801. That leaves 298,800 for its part in Slovenia. Here it has 293,000
-LEFT_BANK = 4987 / 29360
+# Strass and Laubegg lie left of the Mur, Seggau and Ehrenhausen right of it. So we take the river as the border, and the left bank of the district of Leibnitz stays with Graz: Gabersdorf, St. Nikolai ob Drassling,
+# St. Veit am Vogau, Obervogau, Strass and Vogau, 6,231 of its 29,360 people in 1869 (Historisches Ortslexikon, Steiermark, part 1, Vienna Institute of Demography 2016, pages 142, 145, 163, 164, 168 and 169).
+# The same book gives a check for 1800: 812,464 people in old Styria (page 4) and 512,300 in the Styria of today (page 2). That leaves 300,000 for its part in Slovenia. Our map has 5 % fewer there, about 285,000
+LEFT_BANK = 6231 / 29360
 # Muraköz, the land between Mura and Drava, belonged to the county of Zala in 1805 and to Croatia in 1857
 MURA = "Čakathurn", "Prelog", "Strigovo"
 EDGE = ("SRB:Grad Beograd", "ROU:Mehedinti", "ROU:Suceava")      # the old lands hold only a small part of these regions (11, 8 and below 1 % of their land), so they stay as they were
@@ -140,8 +140,8 @@ def old_lands(counties):
     P, D = printed(), districts()
     styria = between((1801, P["Steiermark", 1801]), (1810, P["Steiermark", 1810]))
     share = (P["Marburg", 1816] + P["Cilly", 1816]) / sum(P[k, 1816] for k in ("Grätz", "Marburg", "Cilly", "Bruck", "Judenburg"))
-    # Carniola as it was counted in 1817. The count of 1786 is no second end for a line: Carniola then still held the county of Pazin in Istria (D. Juričić-Čargo, Vjesnik istarskog arhiva 2-3, 1993, page 213), and its people
-    # are in the coast of 1816 here
+    # Carniola as it was counted in 1817. The count of 1786 is no second end for a line: the county of Pazin in Istria was run as a part of Carniola (D. Juričić-Čargo, Vjesnik istarskog arhiva 2-3, 1993, page 213). So we
+    # take it that its people were counted there in 1786, and in 1816 they are in the coast
     krain = sum(P[k, 1817] for k in ("Laibach", "Neustädtl", "Adelsberg"))
     coast = P["Trieste", 1816] + P["Görz", 1816] + P["Fiume", 1816] - P["Triester Stadtgebiet", 1816]
     ragusa = P["Dalmatien", 1817] - sum(P[k, 1817] for k in ("Zara", "Spalatro", "Makarska", "Cattaro"))
@@ -209,9 +209,9 @@ def units(counties):
 
 
 def slovenia(lands):
-    """Slovenia in 1754 and 1786 after Goehlert, without the coast at Koper and Piran, which was Venetian and not counted. A check from outside: these counts do not go into the map. It is a rough one. We take it that southern
+    """Slovenia in 1754 and 1786 after Goehlert, without the coast at Koper and Piran, which was Venetian and not counted. A check from outside: these counts do not go into our numbers for Slovenia (for Austria the map uses those of Styria). It is a rough one. We take it that southern
     Styria had the same part of Styria as in 1816, the city of Triest the same part of Görz with Triest as in 1816, and Görz with Triest the same part beside Carniola in 1754 as in 1786. Each land is divided by its districts of
-    1857, as in the map. Prekmurje was Hungarian and not counted either, it stays as around 1805. Carniola still held the county of Pazin, so its part here is a little too high."""
+    1857, as in the map. Prekmurje was Hungarian and not counted either, it stays as around 1805. Carniola probably still held the county of Pazin, so its part here is a little too high."""
     P, part, old = printed(), {}, 0.
     for name, n, p in lands:
         part[name] = p.get("SVN:all", 0) / sum(p.values())
