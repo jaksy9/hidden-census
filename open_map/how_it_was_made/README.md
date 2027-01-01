@@ -28,6 +28,7 @@ They show how the old books became the tables. They run together with the code i
 | `after_1800.py` | puts the seven parts of [research/timespan/counts](../../research/timespan/counts/README.md) together and writes `counts_after_1800.csv`, `places_after_1800.csv` and `totals_after_1800.csv`. It says which numbers are left out and why, and how four tables were raised to a published total. Runs in the repository, at any time; `--check` only compares |
 | `hyde_after_1800.py` | adds up HYDE 3.5 after 1800 in our regions. Needs HYDE's files and the private list of cells. It adds up 1800 again first, as a check |
 | `old_rule_after_1800.py` | the same hidden numbers with the rule of the years before 1800, for comparison. Runs in the repository, 15 seconds |
-| `tests_after_1800.py` | hides every number after 1800 once and writes `tests_after_1800.csv`. Runs in the repository, one minute |
+| `range_after_1800.py` | fits the width of the ranges on the hidden numbers, also without each country in turn. Runs in the repository, 20 seconds, writes nothing |
+| `tests_after_1800.py` | hides every number after 1800 once, also from the map of 1800, and writes `tests_after_1800.csv`. Runs in the repository, one minute |
 
-After a change: the first script, then `python -m hidden_census rebuild --save`, then the third. The rows of `disasters.csv` are written by hand.
+After a change: the first script, then `python -m hidden_census rebuild --save`, then `tests_after_1800.py`. The rows of `disasters.csv` are written by hand.
