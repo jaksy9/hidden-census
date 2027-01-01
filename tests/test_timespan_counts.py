@@ -471,7 +471,7 @@ def test_part_5_the_polish_districts_keep_their_old_border():
         if r["count"] == "Kingdom of Poland 1897" and r["region_id"] in ("POL:Greater Poland", "POL:Kuyavian-Pomeranian", "POL:Silesian"):
             assert abs(west[r["region_id"]] + float(r["part"]) - 1) < .02, (r, west[r["region_id"]])
 
-CHECKED_6 = {"printed/china_1919.csv": "9c8ad485b5a38476", "printed/china_1919_circuits.csv": "721453fa543d2477",
+CHECKED_6 = {"printed/china_1919.csv": "83d290a2b6ce0605", "printed/china_1919_circuits.csv": "0faa3345b9fd1e32",
              "printed/china_provinces.csv": "e0f5b782cf770f47", "printed/japan_1872.csv": "7c34bc638291b15a",
              "printed/japan_1898.csv": "351ebbb846dd85ad", "printed/japan_1898_kagoshima.csv": "2c46a4f050464449",
              "printed/japan_1898_prefectures.csv": "7177c8faba1c6ccc", "printed/japan_1950.csv": "71f6fd9c9d0ec6a8",
@@ -506,13 +506,14 @@ def test_part_6_fits_the_map():
 
 
 def test_part_6_loses_nobody():
-    """What comes out is what the offices print. Only Ogasawara, the south of Gangwon and the corners of Heilongjiang and Inner Mongolia are left out."""
+    """What comes out is what the offices print. Only Ogasawara, the south of Gangwon, the corners of Heilongjiang and Inner Mongolia and the Marches of Sichuan and Yunnan are left out."""
     ours = defaultdict(int)
     for r in table("east_asia/counts.csv"):
         ours[r["count"]] += int(r["number"])
-    printed = {"Japan 1872": 33110825 - 2358, "Japan 1950": 83199637 + 917875, "Japan 2000": 126924204 - 2824, "Japan 2020": 126146099 - 2929,
+    printed = {"Japan 1872": 33110825 - 2358, "Japan 1950": 83199637 + 917875, "Japan 2000": 126925843 - 2824, "Japan 2020": 126146099 - 2929,
                "Korea 1938": 22633751, "Korea 1944": 16415361 - 1000 - 1008859, "China 1919": 438764590 + 9000 - 100000 - 1787590 - 15650,
-               "China 1940": 43233954 + 1225570 - 6680846}
+               "China 1940": 43233954 + 1225570 - 6680846,
+               "China 1850": 411900000, "China 1910": 316817760 - 195496}
     assert {c: ours[c] - n for c, n in printed.items() if abs(ours[c] - n) > 3} == {}
     assert abs(ours["Japan 1898"] / 43716400 - 1) < .001            # the people present as the office corrected them
 
@@ -542,6 +543,8 @@ def test_part_6_every_piece_of_a_province_in_1898():
     office = {r["prefecture"]: r for r in table("east_asia/printed/japan_1898_prefectures.csv")[:-1]}
     found = make.pieces({p: (int(r["present"]), r["provinces"].split()) for p, r in office.items()}, {p: int(r["present"]) for p, r in book.items()})
     assert len(office) == 47 and len(book) == 86 and len(found) == 100 and found["東京府", "伊豆"] == 24625
+    assert {r["unit"] for r in table("east_asia/counts.csv") if r["count"] == "Japan 1898" and r["kind"] == "estimate"} == {
+        "Musashi", "Izu", "Sagami", "Owari", "Mikawa", "Settsu", "Kawachi", "Izumi"}            # they share a prefecture with a very large city
     ours = {r["unit"]: int(r["number"]) for r in table("east_asia/counts.csv") if r["count"] == "Japan 1898"}
     part = {p: int(r["present_corrected"]) / int(r["present"]) for p, r in office.items()}
     assert ours["Musashi"] == round(1175697 * part["埼玉県"] + (926884 - 526739) * part["神奈川県"] + (2101102 - 24625 - 4519) * part["東京府"])
