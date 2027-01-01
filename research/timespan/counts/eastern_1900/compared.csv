@@ -57,19 +57,19 @@ GRC:Ipeiros,1907,41280,count,,,24143,1.71
 GRC:Kriti,1900,310362,count,397381,0.8,112000,2.77
 GRC:Notio Aigaio,1907,130378,count,,,21334,6.11
 GRC:Notio Aigaio; GRC:Voreio Aigaio,1900,322300,estimate,,,50200,6.42
-ITA:Bolzano,1900,226865,count,281309,0.7,168000,1.35
-ITA:Gorizia,1900,78676,estimate,113831,1.2,35900,2.19
-ITA:Trento,1900,349308,count,384746,0.3,210000,1.66
-ITA:Trieste,1900,194823,count,273283,1.1,72000,2.71
+ITA:Bolzano,1900,227238,count,281309,0.7,168000,1.35
+ITA:Gorizia,1900,78595,estimate,113831,1.2,35900,2.19
+ITA:Trento,1900,349748,count,384746,0.3,210000,1.67
+ITA:Trieste,1900,194806,count,273283,1.1,72000,2.71
 MNE:Cetinje; MNE:Kolašin; MNE:Nikšic; MNE:Pljevlja; MNE:Plužine; MNE:Podgorica,1900,227841,estimate,,,55645,4.09
 POL:Greater Poland,1897,402779,estimate,,,173152,2.33
 POL:Kuyavian-Pomeranian,1897,336777,estimate,,,148830,2.26
-POL:Lesser Poland,1900,1577793,estimate,1993119,0.8,1010000,1.56
+POL:Lesser Poland,1900,1576221,estimate,1993119,0.8,1010000,1.56
 POL:Lublin,1897,1533573,count,1991799,0.8,659000,2.33
 POL:Masovian,1897,2931992,count,4029862,1.0,974000,3.01
 POL:Podlachian,1897,414678,estimate,,,136857,3.03
-POL:Silesian,1898,831270,estimate,,,215388,3.86
-POL:Subcarpathian,1900,1592763,count,1744461,0.3,811000,1.96
+POL:Silesian,1898,834076,estimate,,,215388,3.87
+POL:Subcarpathian,1900,1592167,count,1744461,0.3,811000,1.96
 POL:Łódź,1897,1662115,count,2442829,1.2,627000,2.65
 POL:Świętokrzyskie,1897,805470,count,1156794,1.1,362000,2.23
 ROU:Alba,1900,305436,count,346587,0.4,172000,1.78
@@ -117,8 +117,8 @@ SRB:Borski,1854,72075,estimate,,,64000,1.13
 SRB:Borski; SRB:Branicevski; SRB:Jablanicki; SRB:Kolubarski; SRB:Macvanski; SRB:Moravicki; SRB:Nišavski; SRB:Pcinjski; SRB:Pirotski; SRB:Podunavski; SRB:Pomoravski; SRB:Raški; SRB:Toplicki; SRB:Zajecarski; SRB:Zlatiborski; SRB:Šumadijski,1900,2305791,estimate,,,853145,2.70
 SRB:Branicevski,1854,124134,estimate,,,83000,1.50
 SRB:Grad Beograd,1854,107213,estimate,,,117216,0.91
-SRB:Grad Beograd,1900,274293,estimate,473637,1.8,132000,2.08
-SRB:Južno-Banatski; SRB:Južno-Bački; SRB:Severno-Banatski; SRB:Severno-Bački; SRB:Srednje-Banatski; SRB:Sremski; SRB:Zapadno-Bački,1900,1386081,estimate,1624001,0.5,591300,2.34
+SRB:Grad Beograd,1900,273924,estimate,473637,1.8,132000,2.08
+SRB:Južno-Banatski; SRB:Južno-Bački; SRB:Severno-Banatski; SRB:Severno-Bački; SRB:Srednje-Banatski; SRB:Sremski; SRB:Zapadno-Bački,1900,1386451,estimate,1624001,0.5,591300,2.34
 SRB:Kolubarski,1854,55377,estimate,,,36100,1.53
 SRB:Macvanski,1854,103782,estimate,,,63800,1.63
 SRB:Moravicki,1854,43843,estimate,,,34474,1.27
@@ -133,7 +133,7 @@ SRB:Zlatiborski,1854,89693,estimate,,,47145,1.90
 SRB:Šumadijski,1854,70334,estimate,,,48400,1.45
 TUR:Istanbul,1900,986034,estimate,,,257000,3.84
 UKR:Chernivtsi,1900,432720,estimate,,,115692,3.74
-UKR:Ivano-Frankivs'k,1900,1071839,count,,,430000,2.49
-UKR:L'viv,1900,1924903,count,,,873000,2.20
-UKR:Ternopil',1900,1097359,count,,,444288,2.47
+UKR:Ivano-Frankivs'k,1900,1072187,count,,,430000,2.49
+UKR:L'viv,1900,1923761,count,,,873000,2.20
+UKR:Ternopil',1900,1098154,count,,,444288,2.47
 UKR:Transcarpathia,1900,497346,count,,,185000,2.69

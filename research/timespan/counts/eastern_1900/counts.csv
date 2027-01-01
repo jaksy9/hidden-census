@@ -17,14 +17,14 @@ Romania,Hungary 1900,1900,ROU:Satu Mare,234613,"people, estimate where a border 
 Romania,Hungary 1900,1900,ROU:Sibiu,264435,"people, estimate where a border of today cuts old districts",estimate,meyers1908
 Romania,Hungary 1900,1900,ROU:Timis,601538,"people, estimate where a border of today cuts old districts",estimate,meyers1908
 Balkans,Hungary 1900,1900,SRB:Južno-Banatski,246305,"people, estimate where a border of today cuts old districts",estimate,meyers1908
-Balkans,Hungary 1900,1900,SRB:Južno-Bački,272663,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Balkans,Hungary 1900,1900,SRB:Južno-Bački,272069,"people, estimate where a border of today cuts old districts",estimate,meyers1908
 Balkans,Hungary 1900,1900,SRB:Severno-Banatski,145689,"people, estimate where a border of today cuts old districts",estimate,meyers1908
 Balkans,Hungary 1900,1900,SRB:Severno-Bački,153044,people,count,meyers1908
 Balkans,Hungary 1900,1900,SRB:Srednje-Banatski,197166,"people, estimate where a border of today cuts old districts",estimate,meyers1908
 Balkans,Hungary 1900,1900,SRB:Zapadno-Bački,169718,"people, estimate where a border of today cuts old districts",estimate,meyers1908
 "Russia, Ukraine, Belarus, Baltic",Hungary 1900,1900,UKR:Transcarpathia,497346,people,count,meyers1908
-Balkans,Hungary 1900,1900,SRB:Sremski,201496,"people, estimate where a border of today cuts old districts",estimate,meyers1908
-Balkans,Hungary 1900,1900,Zemun and the land around it,40796,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Balkans,Hungary 1900,1900,SRB:Sremski,202460,"people, estimate where a border of today cuts old districts",estimate,meyers1908
+Balkans,Hungary 1900,1900,Zemun and the land around it,40427,"people, estimate where a border of today cuts old districts",estimate,meyers1908
 Romania,Romania 1899,1899,ROU:Arges,309628,people,count,gotha1905
 Romania,Romania 1899,1899,ROU:Bacau,283434,people,count,gotha1905
 Romania,Romania 1899,1899,ROU:Botosani,268199,people,count,gotha1905
@@ -138,13 +138,13 @@ Balkans,Serbia 1854,1854,SRB:Raški,26637,"people, estimate where a border of to
 Balkans,Serbia 1854,1854,SRB:Zajecarski,70530,"people, estimate where a border of today cuts old districts",estimate,jaksic1855
 Balkans,Serbia 1854,1854,SRB:Zlatiborski,89693,"people, estimate where a border of today cuts old districts",estimate,jaksic1855
 Balkans,Serbia 1854,1854,SRB:Šumadijski,70334,"people, estimate where a border of today cuts old districts",estimate,jaksic1855
-Poland,Galicia 1900,1900,POL:Lesser Poland,1408292,people,count,meyers1904
-Poland,Galicia 1900,1900,POL:Silesian,180571,"people, estimate where a border of today cuts old districts",estimate,meyers1904
-Poland,Galicia 1900,1900,POL:Subcarpathian,1592763,people,count,meyers1904
-"Russia, Ukraine, Belarus, Baltic",Galicia 1900,1900,UKR:Ivano-Frankivs'k,1071839,people,count,meyers1904
-"Russia, Ukraine, Belarus, Baltic",Galicia 1900,1900,UKR:L'viv,1924903,people,count,meyers1904
-"Russia, Ukraine, Belarus, Baltic",Galicia 1900,1900,UKR:Ternopil',1097359,people,count,meyers1904
-Poland,Austrian Silesia 1900,1900,POL:Silesian,122299,people,count,meyers1907
+Poland,Galicia 1900,1900,POL:Lesser Poland,1406720,people,count,meyers1904
+Poland,Galicia 1900,1900,POL:Silesian,182193,"people, estimate where a border of today cuts old districts",estimate,meyers1904
+Poland,Galicia 1900,1900,POL:Subcarpathian,1592167,people,count,meyers1904
+"Russia, Ukraine, Belarus, Baltic",Galicia 1900,1900,UKR:Ivano-Frankivs'k,1072187,people,count,meyers1904
+"Russia, Ukraine, Belarus, Baltic",Galicia 1900,1900,UKR:L'viv,1923761,people,count,meyers1904
+"Russia, Ukraine, Belarus, Baltic",Galicia 1900,1900,UKR:Ternopil',1098154,people,count,meyers1904
+Poland,Austrian Silesia 1900,1900,POL:Silesian,123483,people,count,meyers1907
 Poland,Kingdom of Poland 1897,1897,POL:Greater Poland,402779,"people, estimate where a border of today cuts old districts",estimate,russia1897
 Poland,Kingdom of Poland 1897,1897,POL:Kuyavian-Pomeranian,336777,"people, estimate where a border of today cuts old districts",estimate,russia1897
 Poland,Kingdom of Poland 1897,1897,POL:Lesser Poland,169501,"people, estimate where a border of today cuts old districts",estimate,russia1897
@@ -181,7 +181,7 @@ Balkans,Montenegro 1904,1900,Montenegro,227841,"an estimate of the time, year no
 Balkans,Crete 1900,1900,GRC:Kriti,310362,people,count,gotha1904
 Balkans,"Greece 1907, more",1907,Arta,41280,people,count,britannica1911
 Balkans,"Greece 1907, more",1907,Cyclades,130378,people,count,britannica1911
-Italy,Austria 1900,1900,ITA:Bolzano,226865,people,count,meyers1908
-Italy,Austria 1900,1900,ITA:Trento,349308,people,count,meyers1908
-Italy,Austria 1900,1900,ITA:Trieste,194823,"people, the land outside the territory of the city divided as in 1857",count,gotha1904
-Italy,Austria 1900,1900,ITA:Gorizia,78676,"people, estimate: the land of Gorizia divided as in 1857",estimate,gotha1904
+Italy,Austria 1900,1900,ITA:Bolzano,227238,people,count,meyers1908
+Italy,Austria 1900,1900,ITA:Trento,349748,people,count,meyers1908
+Italy,Austria 1900,1900,ITA:Trieste,194806,"people, the land outside the territory of the city divided as in 1857",count,gotha1904
+Italy,Austria 1900,1900,ITA:Gorizia,78595,"people, estimate: the land of Gorizia divided as in 1857",estimate,gotha1904

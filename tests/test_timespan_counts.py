@@ -300,7 +300,7 @@ CHECKED_4 = {"printed/austria_1857.csv": "d221ae9ac1f7faa7", "printed/croatia_18
              "printed/gotha_1855.csv": "f9631ce758cd755e", "printed/italy_1861.csv": "db1ff3e023165f65", "printed/kolb_prussia_1849.csv": "a3b1ea4b809ffa25",
              "printed/papal_state_1853.csv": "a85a814c634515af", "printed/prussia_1849.csv": "91ce2f31b820bdc5", "printed/slovenia.csv": "666b001a1c369eea",
              "printed/spain_1857.csv": "6be163089273c6d6", "seats.csv": "7950ceca9a26507b", "divided.csv": "e27fd82f31e3c4e4",
-             "covered.csv": "3749fca38ffc09f5", "by_map.csv": "f09e99eb49644ab5"}
+             "covered.csv": "3749fca38ffc09f5", "by_map.csv": "c899af8a5a56f4cf"}
 
 
 def test_part_4_is_the_checked_one_and_up_to_date():
@@ -401,7 +401,7 @@ CHECKED_5 = {"printed/bosnia_1895.csv": "78de5977ea8c7420", "printed/bukovina_19
              "printed/serbia_1900.csv": "e8f00b3ffe74ba2e", "printed/syrmia_1901.csv": "ceb341907ed09a98",
              "printed/tyrol_1900.csv": "344c5cf9f4c5e5e3", "seats.csv": "e709d3539ddf5677", "romania_villages.csv": "cb899fedd673614a",
              "serbia_places.csv": "6a9a0d9531108aa7", "serbia_parts.csv": "cdc454e8d93b1481", "divided.csv": "dffcdc7a61218efc",
-             "covered.csv": "c41d13b19c92daa6", "by_map.csv": "176ee1ac9e9e0e51", "printed/silesia_1900.csv": "d54266a6cbc9cc01",
+             "covered.csv": "c41d13b19c92daa6", "by_map.csv": "20a5555cb924753a", "printed/silesia_1900.csv": "d54266a6cbc9cc01",
              "printed/freistadt_1900.csv": "fb0cd7c8f416e03e"}
 
 
@@ -439,7 +439,7 @@ def test_part_5_loses_nobody():
     assert sum(land == "Galicia" for land, _ in parts) == 80 and sum(land == "Austrian Silesia" for land, _ in parts) == 12
     silesia = {r["district"]: int(r["people"]) for r in table("eastern_1900/printed/silesia_1900.csv")}
     assert sum(silesia.values()) == 2 * silesia["Total"] == 2 * 680422
-    # the Polish part of Freistadt is counted by its five municipalities
+    # the Polish part of Freistadt is counted by its five places
     polish = sum(int(r["people"]) for r in table("eastern_1900/printed/freistadt_1900.csv"))
     part, = (float(r["part"]) for r in table("eastern_1900/by_map.csv") if (r["unit"], r["region_id"]) == ("Freistadt", "POL:Silesian"))
     assert polish == 6308 and abs(part * silesia["Freistadt"] - polish) < 70
@@ -451,7 +451,7 @@ def test_part_5_loses_nobody():
     hungary = sum(people[r["unit"]] * float(r["part"]) for r in table("eastern_1900/divided.csv") if r["land"] == "Hungary" and r["region_id"][:3] in ("ROU", "SRB", "UKR"))
     syrmia = int(table("eastern_1900/printed/syrmia_1901.csv")[0]["people"])
     vukovar, = (int(r["number"]) for r in table("hanze/counts.csv") if (r["count"], r["unit"]) == ("HANZE 2, 1900", "HRV:Vukovarsko-Srijemska"))
-    left_out = {"Romania 1899": 20411, "Bulgaria 1900": 5835, "Bulgaria 1880 and 1881": 4077, "Serbia 1854": 1323, "Kingdom of Poland 1897": 34056, "Galicia 1900": 39762}
+    left_out = {"Romania 1899": 20411, "Bulgaria 1900": 5835, "Bulgaria 1880 and 1881": 4077, "Serbia 1854": 1323, "Kingdom of Poland 1897": 34056, "Galicia 1900": 40308}
     printed = {"Hungary 1900": hungary + syrmia - vukovar, "Romania 1899": 5956690, "Bulgaria 1900": 3744283, "Bulgaria 1880 and 1881": 2004023 + 815513,
                "Serbia 1854": next(int(r["people"]) for r in table("eastern_1900/printed/serbia_1854.csv") if r["district"] == "Total"),
                "Kingdom of Poland 1897": 8819340, "Bosnia 1895": 1591036, "Serbia 1900": 2492882, "Crete 1900": 310362, "Galicia 1900": 7315489}

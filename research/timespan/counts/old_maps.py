@@ -33,7 +33,6 @@ from pathlib import Path
 import numpy as np
 import shapefile
 import shapely
-from scipy.spatial import cKDTree
 from shapely.geometry import shape
 
 HERE = Path(__file__).resolve().parent
@@ -116,12 +115,7 @@ class Points:
                     px.append(float(r[5]))
                     py.append(float(r[4]))
                     pr.append(votes[u].most_common(1)[0][0])
-        px, py, pr = np.array(px), np.array(py), np.array(pr)
-        around = pr[cKDTree(np.column_stack([px * FLAT, py])).query(np.column_stack([px * FLAT, py]), 6)[1][:, 1:]]
-        alone = (around != pr[:, None]).all(1) & (around == around[:, :1]).all(1)       # a wrong code: its five neighbours all lie in one other region
-        print(f"GeoNames: {alone.sum()} of {len(pr)} places left out, their five neighbours lie in another region")
-        px, py, pr = px[~alone], py[~alone], pr[~alone]
-        self.region = pr[nearest(tree(px, py), self.x, self.y)[0]]
+        self.region = np.array(pr)[nearest(tree(px, py), self.x, self.y)[0]]
         self.ways = {"by_land": np.cos(np.radians(self.y)), "by_hyde": people[cell] / np.bincount(cell)[cell],
                      "by_places": np.bincount(nearest(self.tree, px, py)[0], minlength=len(self.x)).astype(float)}
 
@@ -293,7 +287,7 @@ def year_1900(folder, points):
         print(f"{land}: {len(mine)} districts, left on the map {[units[i][0] for v in number.values() for i in v]}; their area beside the printed one: "
               f"{np.mean([abs(m) for m, _ in miss]):.1%} off on average, most {', '.join(f'{d} {m:+.0%}' for m, d in sorted(miss, key=lambda m: -abs(m[0]))[:4])}")
         shares.update(spread(points, inside, mine))
-    # The mines of Freistadt lie in the Czech part. So the Polish part is counted by its five municipalities, not by the land
+    # The mines of Freistadt lie in the Czech part. So the Polish part is counted by its five places, not by the land
     here = sum(int(r["people"]) for r in read("eastern_1900/printed/freistadt_1900.csv"))
     here /= next(int(r["people"]) for r in read("eastern_1900/printed/silesia_1900.csv") if r["district"] == "Freistadt")
     shares["Austrian Silesia", "Freistadt"] = {"CZE:Moravskoslezský": [1 - here] * 4, "POL:Silesian": [here] * 4}

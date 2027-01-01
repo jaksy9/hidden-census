@@ -42,7 +42,7 @@ The sources and their licences stand in [sources.csv](../sources.csv).
 
 **Austria-Hungary by old maps, since 1 January 2027.** [HistoGIS](https://hdl.handle.net/21.11115/0000-000C-E12A-7) of the Austrian Academy of Sciences (edited by Dückelmann, Marckhgott-Sanabria and Piechl, 2021, CC BY 4.0) has the borders of the Austrian districts of 1868 and of the Hungarian counties of 1835. It names its own sources: for the districts the data of Peter Teibenbacher's project on Austria's demographic transition (Austrian Science Fund, P 21157) and borders of the project Mosaic, which only research without profit may use, for the counties Anton Floder's map of 1835 from the Woldan Collection and, as a base map, © OpenStreetMap contributors. So jaksy9 decided on 31 December 2026 that we name the Academy, publish no border, only the part of each district in each region (`by_map.csv`), and take these parts out again if Mosaic objects. The archive refuses AI programs, so he downloaded the files himself. [`old_maps.py`](../old_maps.py) does the work:
 
-1. Every cell of our map is cut into 25 points. A point lies in the region of today of the nearest place in GeoNames. In Hungary the place takes its county from the borders in geoBoundaries, because GeoNames still has an old county for some places, for example around Keszthely. 268 places are left out, because their five neighbours all lie in one other region. The borders of Natural Earth, from which our map has its regions, are too rough for this: they put half of the villages of Šibenik-Knin into Zadar.
+1. Every cell of our map is cut into 25 points. A point lies in the region of today of the nearest place in GeoNames. In Hungary the place takes its county from the borders in geoBoundaries, because GeoNames still has an old county for some places, for example around Keszthely. The borders of Natural Earth, from which our map has its regions, are too rough for this: they put half of the villages of Šibenik-Knin into Zadar.
 2. The districts of 1857 were smaller than those of the maps. So inside each old border a point goes to the nearest district town of 1857, in the Hungarian lands to the nearest town of the Kreise that have a town in this county.
 3. The people of a district are spread over its points in three ways, and we take the middle: evenly over the land, like the people of HYDE 3.5 in 1800, and like the places in GeoNames. A place counts for as much land as there is for each place of its country, because the lists of some countries are longer. Inside Romania the people are spread like those of the villages of 1930.
 
@@ -52,9 +52,9 @@ The villages of Romania with their people of 1930 decided about step 3, because 
 
 | Way | People of a district in the wrong region | A region is off on average | At worst |
 |---|---|---|---|
-| Evenly over the land | 4.4 % | 3.6 % | 12 % |
+| Evenly over the land | 4.3 % | 3.6 % | 12 % |
 | Like the people of HYDE | **3.6 %** | 3.6 % | **11 %** |
-| Like the places of GeoNames | 3.8 % | 3.7 % | 19 % |
+| Like the places of GeoNames | 3.8 % | 3.8 % | 18 % |
 | The middle of the three, **used** | 3.7 % | **3.4 %** | 13 % |
 
 HYDE alone is as good as the middle here. We take the middle, because HYDE is the map that ours shall be compared with, and because three ways show where a number is not safe.
@@ -63,14 +63,14 @@ HYDE alone is as good as the middle here. We take the middle, because HYDE is th
 
 | Test | Old maps, **used now** | By town | By cells | Used before |
 |---|---|---|---|---|
-| Six units in Croatia, and Slovenia, against the statistics offices: mean miss (worst) | 3.9 % (8.9 %) | **2.8 %** (6.3 %) | 10.0 % (32.8 %) | 5.5 % (19.0 %) |
+| Six units in Croatia, and Slovenia, against the statistics offices: mean miss (worst) | 4.0 % (8.9 %) | **2.8 %** (6.3 %) | 10.0 % (32.8 %) | 5.5 % (19.0 %) |
 | Growth until 1870 in HANZE, how far a region is from its country: Austria, 8 regions | 8.3 % (13 %) | 12.5 % (37 %) | **7.3 %** (12 %) | 10.0 % (21 %) |
 | Czechia, 13 regions | **2.9 %** (8 %) | 4.1 % (12 %) | 3.7 % (11 %) | 3.5 % (12 %) |
-| Hungary, 17 regions | **5.2 %** (14 %) | 8.6 % (28 %) | 6.7 % (17 %) | 6.9 % (19 %) |
+| Hungary, 17 regions | **5.1 %** (14 %) | 8.6 % (28 %) | 6.7 % (17 %) | 6.9 % (19 %) |
 
-The maps are better than what we used before in all four tests, but not the best in each: in the first, the town alone is still closer. Only this test has the right answer, and it has seven numbers. In the others real growth is in it too. They are no blind tests: we saw them while we worked. The rule for places of different countries came last, after Bukovina and the Banat had looked wrong beside 1930. It made the first test a little worse (3.7 % before, 4.0 % after it), and we kept it, because the reason for it is a good one. For Croatia and Slovenia we use the numbers of the offices, not ours.
+The maps are better than what we used before in all four tests, but not the best in each: in the first, the town alone is still closer. Only this test has the right answer, and it has seven numbers. In the others real growth is in it too. They are no blind tests: we saw them while we worked. The rule for places of different countries came last, after Bukovina and the Banat had looked wrong beside 1930. It made the first test a little worse (3.7 % before), and we kept it, because the reason for it is a good one. For Croatia and Slovenia we use the numbers of the offices, not ours.
 
-87 of the 106 numbers of 1857 changed, 39 of them by more than 5 %, the most in Mehedinți (-32 %), Zala (+26 %), Severno-Bački (+20 %), Zapadno-Bački (-15 %), Severno-Banatski (-14 %) and Veszprém (-14 %). **Two places by hand:** Belgrade's land north of the Danube gets nobody, because it was [marsh with hardly any people until 1945](https://en.wikipedia.org/wiki/Pan%C4%8Deva%C4%8Dki_Rit), and a town that the map puts up to 4 km behind the border of its own land stays with its land (nine towns).
+87 of the 106 numbers of 1857 changed, 39 of them by more than 5 %, the most in Mehedinți (-32 %), Zala (+26 %), Severno-Bački (+20 %), Zapadno-Bački (-15 %), Severno-Banatski (-14 %) and Veszprém (-14 %). **Two places by hand:** Belgrade's land north of the Danube gets nobody, because it was [marsh with hardly any people until 1945](https://en.wikipedia.org/wiki/Pan%C4%8Deva%C4%8Dki_Rit), and a town that the map puts up to 4 km behind the border of its own land stays with its land (nine towns). **Not mended:** between large villages the nearest place can lie across a river. So 8 % of the district of Neu-Becse in the Banat comes out west of the Tisza, and too much of it in Severno-Banatski, together about 6,700 people (measured with the borders of Eurostat).
 
 **Only by town** are still Lombardy and Venetia, where the maps have only whole provinces, towns that were counted alone, and Prussian Kreise wholly in Germany. The Prussian Kreise east of the Oder take the middle of town and cells. Only by cells: the Kreis of Ratibor, whose land of Hlučín is Czech today.
 
@@ -99,7 +99,7 @@ The maps are better than what we used before in all four tests, but not the best
 - **Italy:** where a province of today cuts a district of 1861, the provinces share one number, for example Milano has its own but Genova and La Spezia do not. The land around San Miniato counts for Florence, a part of it lies in Pisa today.
 - **The coast of Montenegro** (Kreis Cattaro, 31,209 people) was Austrian and is left out. Our region Cetinje holds it together with land of the principality around the town, which nobody counted then.
 - **Kaliningrad** has 682,000 people here in 1849 and 630,000 in [part 1](../README.md) in 1846. Both are divided by us, in different ways. The new number rests on the printed book, the older one on pages of Wikipedia, so take the new one.
-- **A strip of Galicia in Lublin** (Bełz, Uhnów and Rawa, about 23,000 people) is left out, because it is less than 5 % of Lublin. The Polish strips of the old counties Szepes and Árva (about 18,000) are in Lesser Poland, and Valvestino, then a part of Tyrol, is in Brescia.
+- **A strip of Galicia in Lublin** (Bełz, Uhnów and Rawa, about 24,000 people) is left out, because it is less than 5 % of Lublin. The Polish strips of the old counties Szepes and Árva (about 19,000) are in Lesser Poland, and Valvestino, then a part of Tyrol, is in Brescia.
 - **Podlachian and Alytus** are only partly here. Part 1 has the other part in 1858, 42 % of Podlachian and 61 % of Alytus.
 
 ## What is missing
@@ -113,7 +113,7 @@ The maps are better than what we used before in all four tests, but not the best
 
 `compared.csv` has the open map of version 2027.1.1.2, after the two repairs of 1 January 2027 ([the first](../../../../open_map/README.md#russia-galicia-and-east-prussia-divided-by-their-districts-since-1-january-2027), [the second](../../../../open_map/README.md#slovenia-croatia-transylvania-silesia-scotland-and-sweden-divided-by-their-own-old-districts-since-1-january-2027)). In the middle these numbers are 1.4 times those of our map in 1800. At least 2.5 times as many has only Chernivtsi, and 11 more groups of regions have at least twice as many ([compared.csv](compared.csv)). Less than three quarters has only Stereá Elláda.
 
-**The map of 1800 still uses the older division.** Inside Austria-Hungary the repairs divide the old lands by `divided.csv`, the middle of town and cells. With `by_map.csv` 18 of 43 regions in Romania and the Balkans would move by more than 5 % around 1805, and five by more than a tenth: Severno-Bački (+20 %), Zapadno-Bački (-15 %), Severno-Banatski (-13 %), Ličko-Senjska (+11 %) and Bihor (-10 %). `compare.py --1805` prints them. Galicia, Bukovina and the Austrian part of Silesian would move too. Nothing here changes the map, so this is left for a task of its own.
+**The map of 1800 still uses the older division.** Inside Austria-Hungary the repairs divide the old lands by `divided.csv`, the middle of town and cells. With `by_map.csv` 18 of 43 regions in Romania and the Balkans would move by more than 5 % around 1805, and four by more than a tenth: Severno-Bački (+20 %), Zapadno-Bački (-15 %), Severno-Banatski (-13 %) and Ličko-Senjska (+11 %). `compare.py --1805` prints them. Galicia, Bukovina and the Austrian part of Silesian would move too. Nothing here changes the map, so this is left for a task of its own.
 
 ## Repeat it
 
