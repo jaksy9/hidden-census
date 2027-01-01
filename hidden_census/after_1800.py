@@ -32,6 +32,8 @@ SHARED = {2: .07, 3: .12}                    # more for a number that 2, or 3 an
 PARTLY = .15                                 # more for the part of a region that a count leaves out
 DRIFT = .023, .032                           # before and after 1900: how far people stray from steady growth, times the root of the years. With this the range holds 80 % of the hidden counts (countries left out one by one)
 TOGETHER = .5                                # which part of the square of an error the regions of one land share: with this the range holds 80 % of the hidden totals
+STEADY = "steady change"
+JUMP = 2.                                    # a region that grows twice as much as its land between 1800 and its first number, or half as much, gets a warning
 GROWTH, WOBBLE = .006, .03                   # usual growth a year between two counts, and how far it strays in the root of a year: this says how much of a loss is made good
 
 
@@ -39,6 +41,7 @@ class Anchor(NamedTuple):
     year: float
     log: float
     sd: float
+    shared: float       # the part of the square of sd that all regions of the land share
     kind: str           # a word of KINDS, "map" for 1800, "total" for a published total
     count: str
     regions: int        # how many regions share the number
@@ -65,13 +68,13 @@ def _tables() -> pd.DataFrame:
 
 
 @lru_cache
-def _steps() -> dict[str, list[tuple[int, int, float, float, float]]]:
-    """For every region the great disasters after 1800: start, end, loss in the books, low, high (log scale)."""
+def _steps() -> dict[str, list[tuple[int, int, int, float, float, float]]]:
+    """For every region the great disasters after 1800: row in disasters.csv, start, end, loss in the books, low, high (log scale)."""
     D, out = om.table("disasters"), {}
     for d in D[D.start > 1800].itertuples():
         for p in d.where.split(";"):
             for i in om._where()[p]:
-                out.setdefault(i, []).append((d.start, d.end, *(-np.log(1 - x) for x in (d.share_lost, d.low, d.high))))
+                out.setdefault(i, []).append((d.Index, d.start, d.end, *(-np.log(1 - x) for x in (d.share_lost, d.low, d.high))))
     return out
 
 
@@ -93,27 +96,30 @@ def _clock(y: float) -> float:
     return DRIFT[0] ** 2 * min(y, 1900) + DRIFT[1] ** 2 * max(y - 1900, 0)
 
 
-def _between(steps, a: Anchor, b: Anchor, y: float) -> tuple[float, float]:
-    """Number (log) and variance in the year y between two anchors. Growth is steady and the losses are steps. Where a loss does not fit the numbers at both ends, loss and growth give way, each by as much as it is uncertain."""
+def _between(steps, a: Anchor, b: Anchor, y: float) -> tuple[float, float, float, dict]:
+    """Between two anchors, in the year y: the number (log), its variance, the part of the variance that the whole land shares, and for every disaster the loss that the map uses (log).
+    Growth is steady and the losses are steps. Where a loss does not fit the numbers at both ends, loss and growth give way, each by as much as it is uncertain."""
     n, w = b.year - a.year, (y - a.year) / (b.year - a.year)
     s, t, e = _clock(a.year), _clock(y), _clock(b.year)
-    m, v = a.log + w * (b.log - a.log), (1 - w) ** 2 * a.sd ** 2 + w ** 2 * b.sd ** 2 + (t - s) * (e - t) / (e - s)
-    hit = [(s, e, *(x * _part(s, e, a.year, b.year) for x in k)) for s, e, *k in steps if s <= b.year and e > a.year]
-    if hit:
-        s, e, loss, low, high = np.array(hit).T
-        var = ((high - low) / 2 / om.Z80) ** 2
-        V = n * WOBBLE ** 2 + var.sum()
-        x = np.clip(loss - var / V * (b.log - a.log + loss.sum() - n * GROWTH), low, high)
-        f = np.array([_part(p, q, a.year, y) / max(_part(p, q, a.year, b.year), 1e-9) for p, q in zip(s, e)])
-        m += w * x.sum() - (x * f).sum()
-        v += ((w - f) ** 2 * var * (1 - var / V)).sum()
-    return m, v
+    way = (t - s) * (e - t) / (e - s)
+    m, v, c = a.log + w * (b.log - a.log), (1 - w) ** 2 * a.sd ** 2 + w ** 2 * b.sd ** 2 + way, (1 - w) ** 2 * a.shared + w ** 2 * b.shared + TOGETHER * way
+    hit = [(k, s, e, *(x * _part(s, e, a.year, b.year) for x in z)) for k, s, e, *z in steps if s <= b.year and e > a.year]
+    if not hit:
+        return m, v, c, {}
+    row, s, e, loss, low, high = np.array(hit).T
+    var = ((high - low) / 2 / om.Z80) ** 2
+    V = n * WOBBLE ** 2 + var.sum()
+    x = np.clip(loss - var / V * (b.log - a.log + loss.sum() - n * GROWTH), low, high)
+    f = np.array([_part(p, q, a.year, y) / max(_part(p, q, a.year, b.year), 1e-9) for p, q in zip(s, e)])
+    more = ((w - f) ** 2 * var * (1 - var / V)).sum()
+    return m + w * x.sum() - (x * f).sum(), v + more, c + more, dict(zip(row.astype(int), x))
 
 
 class After:
-    """The map after 1800, for some lands of the map (countries of regions.csv) or for all. hide: counts that it must not know, as pairs (country, count)."""
+    """The map after 1800, for some lands of the map (countries of regions.csv) or for all. hide: counts that it must not know, as pairs (country, count). gap: no published total between these two years either.
+    start: the numbers of 1800, if they are not those of estimates.csv. disasters: False leaves them out."""
 
-    def __init__(self, lands=None, hide=()):
+    def __init__(self, lands=None, hide=(), gap=None, start=None, disasters=True):
         t, r = _tables(), om.table("regions").set_index("region_id")
         if lands is not None:
             lands = set(lands) | (set(CHINA) if set(lands) & set(CHINA) else set())      # one total holds all three
@@ -121,12 +127,14 @@ class After:
         if hide:
             hide = set(hide)
             t = t[[k not in hide for k in zip(t.country, t["count"])]]
-        e, c = om.table("estimates"), om.table("countries")
-        self.ids, self.country = list(r.index), r.country
+        e, c = om.table("estimates") if start is None else start, om.table("countries")
+        self.ids, self.country, self.steps, self.gap = list(r.index), r.country, _steps() if disasters else {}, gap
         e, c = e[e.year == 1800].set_index("region_id"), c[c.year == 1800].set_index("country")
-        whole = np.log(c.high / c.low) / 2 / om.Z80
-        self.anchors = {i: [Anchor(1800, float(np.log(max(e.people[i], 1))), float(np.log(e.high[i] / e.low[i]) / 2 / om.Q80), "map", "", 1)] for i in self.ids}
-        self.whole = whole
+        whole = (np.log(c.high / c.low) / 2 / om.Z80) ** 2
+        self.anchors = {}
+        for i in self.ids:
+            sd = float(np.log(e.high[i] / e.low[i]) / 2 / om.Z80)
+            self.anchors[i] = [Anchor(1800, float(np.log(max(e.people[i], 1))), sd, float(min(whole[r.country[i]], sd ** 2)), "map", "", 1)]
         t = t.assign(most=t.groupby(["country", "count", "region_id"]).sharing.transform("max"), people=t.number)
         for low, high in ((1, 1), (2, 3), (4, 9), (10, 10 ** 6)):       # the finest numbers first: they divide the coarse ones
             k = (t.sharing >= low) & (t.sharing <= high)
@@ -159,7 +167,7 @@ class After:
             for x in full:
                 own = ROUGH.get((self.country[i], x.count), GRID if x.count.startswith("grid") else ERROR[x.kind])
                 s = own ** 2 + (SHARED[min(x.sharing, 3)] ** 2 if x.sharing > 1 else 0) + (PARTLY * max(0, 1 - x.part)) ** 2
-                self.anchors[i].append(Anchor(float(x.year), float(np.log(max(x.people / x.part, 1))), float(np.sqrt(s)), x.kind, x.count, int(x.sharing)))
+                self.anchors[i].append(Anchor(float(x.year), float(np.log(max(x.people / x.part, 1))), float(np.sqrt(s)), TOGETHER * own ** 2, x.kind, x.count, int(x.sharing)))
             self.anchors[i] = self._best(self.anchors[i])
 
     @staticmethod
@@ -176,30 +184,92 @@ class After:
         k = max(j for j, x in enumerate(a) if x.year <= y)
         return a[k], a[k + 1] if k + 1 < len(a) else None
 
-    def _log(self, i: str, y: float) -> tuple[float, float]:
+    def _log(self, i: str, y: float) -> tuple[float, float, float, dict]:
         a, b = self._around(i, y)
         if b is None:
-            return a.log, a.sd ** 2 + _clock(y) - _clock(a.year)
-        return _between(_steps().get(i, ()), a, b, y)
+            t = _clock(y) - _clock(a.year)
+            return a.log, a.sd ** 2 + t, a.shared + TOGETHER * t, {}
+        return _between(self.steps.get(i, ()), a, b, y)
 
     def _totals(self):
         new = []
         for t in om.table("totals_after_1800").itertuples():
             ids = [i for i in _area(t.where) if i in self.anchors]
-            if not ids:
+            if not ids or self.gap and self.gap[0] <= t.year <= self.gap[1]:
                 continue
-            m, v = np.array([self._log(i, t.year) for i in ids]).T
+            m, v, c = np.array([self._log(i, t.year)[:3] for i in ids]).T
             up, sd = np.log(t.people / np.exp(m).sum()), np.log(t.high / t.low) / 2 / om.Z80
-            new += [(i, Anchor(t.year, x + up, float(np.sqrt(z + sd ** 2)), "total", t.how_we_got_the_number, len(ids))) for i, x, z in zip(ids, m, v)]
+            new += [(i, Anchor(t.year, x + up, float(np.sqrt(z + sd ** 2)), sd ** 2, "total", t.how_we_got_the_number, len(ids))) for i, x, z in zip(ids, m, v - c)]
         for i, a in new:
             self.anchors[i] = sorted(self.anchors[i] + [a], key=lambda x: x.year)
 
+    def closest(self, i: str, y: float) -> Anchor | None:
+        """The closest number of a region after 1800 that is a count, or out of a data set, or an estimate for this region."""
+        return min((x for x in self.anchors[i] if x.kind in KINDS), key=lambda x: (abs(x.year - y), x.sd), default=None)
+
     def at(self, y: int, ids=None) -> pd.DataFrame:
-        """People of every region in a year, the standard error (log scale), the evidence and the year of the closest count."""
+        """People of every region in a year, the standard error (log scale), the part of its square that the land shares, the evidence and the closest number."""
         out = []
         for i in self.ids if ids is None else ids:
-            m, v = self._log(i, y)
-            c = [a for a in self.anchors[i] if a.kind in KINDS]
-            a = min(c, key=lambda x: (abs(x.year - y), x.sd)) if c else None
-            out.append((i, np.exp(m), np.sqrt(v), f"{a.kind} within {NEAR} years" if a and abs(a.year - y) <= NEAR else "steady change", a.year if a else np.nan, a.count if a else "", a.regions if a else 0))
-        return pd.DataFrame(out, columns=["region_id", "people", "sd", "evidence", "closest_count", "count", "regions_in_that_number"])
+            m, v, c, _ = self._log(i, y)
+            a = self.closest(i, y)
+            out.append((i, self.country[i], np.exp(m), np.sqrt(v), c, f"{a.kind} within {NEAR} years" if a and abs(a.year - y) <= NEAR else STEADY, a.year if a else np.nan, a.count if a else "", a.regions if a else 0))
+        return pd.DataFrame(out, columns=["region_id", "country", "people", "sd", "shared", "evidence", "closest_count", "count", "regions_in_that_number"])
+
+
+def whole(d: pd.DataFrame) -> tuple[float, float]:
+    """People of several regions of one land together (rows of After.at), and the standard error of the sum (log scale)."""
+    n = d.people.sum()
+    p = (d.people / n).values
+    return float(n), float(np.sqrt((p @ np.sqrt(d.shared.values)) ** 2 + p ** 2 @ np.maximum(d.sd.values ** 2 - d.shared.values, 0)))
+
+
+@lru_cache
+def _of(lands) -> After:
+    return After(lands)
+
+
+def of(land: str) -> After:
+    """The map after 1800 of one land. The three parts of China hang together, because one total holds all of them."""
+    return _of(CHINA if land in CHINA else (land,))
+
+
+def jump(i: str, land: str) -> tuple[float, int] | None:
+    """Where a region leaves the map of 1800 with a jump: how many times as many people its first number after 1800 has, beside the growth of its whole land in the same time; and the year of that number. None where the two fit."""
+    m = of(land)
+    a = next((x for x in m.anchors[i] if x.kind in KINDS), None)
+    if a is None:
+        return None
+    b = m.anchors[i][0]
+    ids = [x for x in m.ids if m.country[x] == land]
+    grown = sum(np.exp(m._log(x, a.year)[0]) for x in ids) / sum(np.exp(m.anchors[x][0].log) for x in ids)
+    f = float(np.exp(a.log - b.log) / grown)
+    return (f, int(a.year)) if f >= JUMP or f <= 1 / JUMP else None
+
+
+def hidden(land: str, count: str) -> dict:
+    """Hide a count, and every other number of its land and every published total within NEAR years of it, work it out from the rest, and compare. Ours, ours without the great disasters, the closest number that is left, and HYDE.
+    percent of the people in the wrong unit, how far the total is off, and how many units lie in their range."""
+    t = _tables()
+    k = t[(t.country == land) & (t["count"] == count)]
+    if k.empty:
+        raise LookupError(f"No count called {count!r} in {land}.")
+    y = float(k.year.iloc[0])
+    near = t[(t.country == land) & ((t.year - y).abs() <= NEAR)]
+    hide, gap = set(zip(near.country, near["count"])), (y - NEAR, y + NEAR)
+    lands = CHINA if land in CHINA else (land,)
+    ours, plain = After(lands, hide, gap), After(lands, hide, gap, disasters=False)
+    d = ours.at(y, list(k.region_id))
+    left = [ours.anchors[i] for i in k.region_id]
+    far = np.array([min(abs(x.year - y) for x in a if x.kind != "total") for a in left])
+    copied = np.array([np.exp(min((x for x in a if x.kind != "total"), key=lambda x: abs(x.year - y)).log) for a in left])
+    u, part = k.unit.values, k.part.values
+    add = lambda v: pd.Series(np.asarray(v) * part).groupby(u).sum()
+    n = k.groupby("unit").number.first()
+    e = dict(our_rule=add(d.people), without_disasters=add(plain.at(y, list(k.region_id)).people), closest_number_copied=add(copied), HYDE=add(om._hyde_later(k.region_id, y)))
+    wrong = {c: round(float(50 * np.abs(n / n.sum() - v / v.sum()).sum()), 1) for c, v in e.items()}
+    off = {c: round(float(100 * (v.sum() / n.sum() - 1)), 1) for c, v in e.items()}
+    sd = pd.Series({a: whole(g.assign(people=g.people * part[g.index]))[1] for a, g in d.groupby(u)})
+    held = np.abs(np.log(n / e["our_rule"])) < om.Z80 * np.sqrt(sd ** 2 + ERROR[k.kind.iloc[0]] ** 2)
+    by = pd.DataFrame(dict(unit=n.index, counted=n.round().values, our_rule=e["our_rule"].round().values, HYDE=e["HYDE"].round().values, in_the_range=held.values))
+    return dict(country=land, hidden=count, year=int(y), kind=k.kind.iloc[0], units=len(n), also_hidden=sorted({c for c in near["count"]} - {count}), years_to_closest_number=int(round(np.average(far, weights=d.people))), wrong=wrong if len(n) > 1 else None, total_off=off, ranges_held=int(held.sum()), by_unit=by)
