@@ -103,20 +103,17 @@ def olds(tab,pre):
             if x not in BASES.index: bad.add(x); continue
             for t in b.split(','): u,w=(t.split(':')+['1'])[:2]; q.setdefault(u,[]).append((x,float(w)))
     return q
-QU=olds(Z.P_RU,'RUS:'); BK={u:[None if a is None else a[0]/a[1]*1e5 for a in v] for u,(v,p) in O.RU.items()}; fk={u:BK[u][3]/sum(Z.GOV[g] for g in gs) for u,gs in Z.BIG.items()}; f0=sum(BK[u][3] for u in Z.BIG)/sum(Z.GOV[g] for gs in Z.BIG.values() for g in gs); print('Hassel 1805 to Bruk and Kabuzan 1795, by large area:',{u:round(v,2) for u,v in fk.items()},'all',round(f0,3))
-inb={g:u for u,gs in Z.BIG.items() for g in gs}; GV={g:v*fk[inb[g]] if g in inb else v*f0 for g,v in Z.GOV.items()}; GA={k:v*Z.G98 for k,v in Z.GAL.items()}; VU={**GV,**GA,'Bessarabia':Z.BESS*f0,'Dorohoi':5*sum(Z.MOL['Dorohoi'])*.7}; QU['Bukowina'].append(('ROU:Suceava',.6)); QU['Dorohoi'].append(('ROU:Botosani',.5))
-assert not set(QU)-set(VU),set(QU)-set(VU); print('without a place',set(VU)-set(QU)); sr=shared([(VU[u],q) for u,q in QU.items()]); ru={b:v for b,v in sr.items() if b[:3] in ('RUS','UKR','BLR','LTU','LVA','EST','MDA')}; full={b:min(1,sum(w for q in QU.values() for x,w in q if x==b)) for b in sr}
-def big(u):
-    w={}
-    for g in Z.BIG[u]:
-        for b,x in QU.get(g,[]): w[b]=w.get(b,0)+x
-    return [(b,round(min(1,x),3)) for b,x in w.items() if b[:3] in('RUS','UKR','BLR','LTU','LVA','EST','MDA')]
-add('Russia','regions',[1678,1719,1782],{u:(big(u),v[:3]) for u,v in BK.items()},'RUS')
-add('Russia','governorates',[1795],{b:([(b,1.)],[v/full[b]]) for b,v in ru.items()},'RUS'); print('Russian governorates, Galicia and Bessarabia around 1795:',round(sum(ru.values())/1e6,2),'million in',len(ru),'regions')
-g17=Z.G98**((1837-1817)/39); PL17={b:v/full[b]*g17/Z.G98 for b,v in sr.items() if b in('POL:Subcarpathian','POL:Lesser Poland')}; print('Galician part of Poland 1817',{k:round(v) for k,v in PL17.items()}); add('Poland','Prussian provinces',[1817],{**{a:(c,[int(b)]) for a,b,c in L(N.PL_C)},**{b[4:]:([(b,1.)],[v]) for b,v in PL17.items()}},'POL')
-QR=olds(Z.P_RO,'ROU:'); VR={**{k:5.*sum(v) for k,v in {**Z.WAL,**{('Vaslui' if k=='Vaslui' else k):v for k,v in Z.MOL.items()}}.items()},'Bukowina':Z.GAL['Bukowina']}; QR['Bukowina'].append(('UKR:Chernivtsi',.6)); QR['Dorohoi'].append(('UKR:Chernivtsi',.05)); assert set(QR)==set(VR),set(QR)^set(VR); ro={b:v for b,v in shared([(VR[u],q) for u,q in QR.items()]).items() if b[:3]=='ROU'}
+import russia_1795 as R17   # Russia, Ukraine, Belarus, the Baltic lands, Moldova, Galicia: every old province is divided by its districts of 1857 and 1858. HYDE only helps where a border of today cuts a district
+BK={u:[None if a is None else a[0]/a[1]*1e5 for a in v] for u,(v,p) in O.RU.items()}; cf=pd.Series(h18[ced.values]).groupby(C.base.values[ced.values]).sum(); w17=R17.work_out({u:v[3] for u,v in BK.items()},{b:float(n/cf.sum()*(1-so)) for b,n in cf.items() if b in('RUS:Leningrad','RUS:Karelia')})
+print('Zyablovsky 1807 to Bruk and Kabuzan 1795, by large area:',{u:round(v,2) for u,v in w17['factor'].items()},'all',round(w17['general'],3)); ours=lambda b:b[:3] in R17.OURS and w17['cover'][b]>=.1
+assert not [b for b in w17['whole'] if b and b not in BASES.index],'regions of the districts that the map does not know'; ru={b:v for b,v in w17['whole'].items() if ours(b)}
+add('Russia','regions',[1678,1719,1782],{u:([(b,round(min(1,x),3)) for b,x in w17['big'][u][0] if ours(b) and x>=.0005],[None if x is None else x*w17['big'][u][1] for x in v[:3]]) for u,v in BK.items()},'RUS')
+add('Russia','governorates',[1795],{b:([(b,1.)],[v]) for b,v in ru.items()},'RUS'); print('Russian governorates, Galicia, Bessarabia and East Prussia around 1795:',round(sum(ru.values())/1e6,2),'million in',len(ru),'regions; part of every large area inside our map',{u:round(v[1],3) for u,v in w17['big'].items()})
+g17=Z.G98**((1837-1817)/39); PL17={b:w17['whole'][b]*g17/Z.G98 for b in('POL:Subcarpathian','POL:Lesser Poland')}; print('Galician part of Poland 1817',{k:round(v) for k,v in PL17.items()}); add('Poland','Prussian provinces',[1817],{**{a:(c,[int(b)]) for a,b,c in L(N.PL_C)},**{b[4:]:([(b,1.)],[v]) for b,v in PL17.items()}},'POL')
+QR=olds(Z.P_RO,'ROU:'); VR={**{k:5.*sum(v) for k,v in {**Z.WAL,**{('Vaslui' if k=='Vaslui' else k):v for k,v in Z.MOL.items()}}.items()},'Bukowina':Z.GAL['Bukowina']}; del QR['Bukowina']; buk=VR.pop('Bukowina')*w17['galicia']['Bukowina']['ROU:Suceava']; QR['Dorohoi'].append(('UKR:Chernivtsi',.05)); assert set(QR)==set(VR),set(QR)^set(VR); ro={b:v for b,v in shared([(VR[u],q) for u,q in QR.items()]).items() if b[:3]=='ROU'}; ro['ROU:Suceava']+=buk   # Bukovina by its districts of 1857
 add('Romania','districts',[1844],{b:([(b,1.)],[v]) for b,v in ro.items()},'ROU'); print('Wallachia and Moldavia',round(sum(ro.values())/1e6,2),'million in',len(ro),'regions')
-pickle_={'Russia':(1795,{u:(VU[u],q) for u,q in QU.items() if u not in('Bukowina','Dorohoi') and all(b[:3]!='POL' for b,_ in q)}),'Romania':(1844,{u:(VR[u],q) for u,q in QR.items() if u not in('Bukowina','Dorohoi')}),'Poland':(1798,{u:(GA[u],q) for u,q in QU.items() if u in ('Wadowice','Bochnia','Sandec')})}
+raw=lambda us:{u:w17['units'][u] for u in us}
+pickle_={'Russia':(1795,raw([u for u,(_,q) in w17['units'].items() if all(b[:3] in R17.OURS for b,x in q if x>.01) and u!='East Prussia'])),'Romania':(1844,{u:(VR[u],q) for u,q in QR.items() if u!='Dorohoi'}),'Poland':(1798,raw(('Wadowice','Bochnia','Sandec')))}
 import pickle; pickle.dump(pickle_,open(B+'gov_raw.pkl','wb'))
 import data_new as W2   # counts added on 28 December 2026
 ev=lambda b: float(sum(float(x) for x in b.split('+')))

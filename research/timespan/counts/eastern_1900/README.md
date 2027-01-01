@@ -110,7 +110,7 @@ Four regions on a plain are a small test, and it is not a blind one, because we 
 
 ## Our map of 1800 beside these counts
 
-In the middle the numbers near 1900 are 2.3 times those of our map in 1800, and those of 1854 and 1881 1.5 times. [odd_1800.csv](../hanze/odd_1800.csv) gets six more lines, for the repair that jaksy9 decided on 31 December 2026. For counts after 1875 it lists only what is at least 4 times 1800, or no more than 1800:
+This section and `compared.csv` have the map as it was on 31 December 2026. **Since then, on 1 January 2027, Russia, Galicia and East Prussia were [repaired](../../../../open_map/README.md#russia-galicia-and-east-prussia-divided-by-their-districts-since-1-january-2027).** In the middle the numbers near 1900 are 2.3 times those of our map in 1800, and those of 1854 and 1881 1.5 times. [odd_1800.csv](../hanze/odd_1800.csv) gets six more lines, for the repair that jaksy9 decided on 31 December 2026. For counts after 1875 it lists only what is at least 4 times 1800, or no more than 1800:
 
 - **Probably too low in 1800:** the islands of the Aegean (6.3 times), Ialomița (4.8), Montenegro (4.7) and Brăila (4.2).
 - **Probably too high in 1800:** Burgas and Smolyan. They had fewer people in 1880 than our map gives them in 1800. The war of 1877 is one more reason, and the numbers of 1880 are estimates. Belgrade is a small case of the same, and not on the list: 107,213 people in 1854 in the 89 % of the region that were Serbian, and 120,768 there on our map in 1800.

@@ -79,10 +79,10 @@ def tests() -> None:
     print(score(t, ["our_rule", "straight_line", "closest_count_copied", "HYDE"]))
 
 
-def before() -> None:
+def before(tables=("hyde", "countries", "counts", "estimates"), out=HERE / "hyde_rows_tests.csv") -> None:
     from hidden_census import openmap
     now = openmap.table
-    old = {n: pd.read_csv(io.StringIO(subprocess.run(["git", "show", f"{BEFORE}:open_map/{n}.csv"], cwd=MAP, capture_output=True, text=True, check=True).stdout)) for n in ("hyde", "countries", "counts", "estimates")}   # estimates: the great disasters read them
+    old = {n: pd.read_csv(io.StringIO(subprocess.run(["git", "show", f"{BEFORE}:open_map/{n}.csv"], cwd=MAP, capture_output=True, text=True, check=True).stdout)) for n in tables}   # estimates: the great disasters read them
     fresh = lambda: [f.cache_clear() for f in (openmap._ground, openmap._losses, openmap._country)]
     new = again(listed())
     openmap.table = lambda n: old[n] if n in old else now(n)
@@ -91,7 +91,7 @@ def before() -> None:
     openmap.table = now
     fresh()
     d = new[["country", "hidden_year", "also_hidden", "units"]].assign(map_before=a.our_rule, map_now=new.our_rule, HYDE_before=a.HYDE, HYDE_now=new.HYDE)
-    d.to_csv(HERE / "hyde_rows_tests.csv", index=False)
+    d.to_csv(out, index=False)
     print(d[(d.map_before != d.map_now) | (d.HYDE_before != d.HYDE_now)].to_string(index=False))
     print(score(d, ["map_before", "map_now", "HYDE_before", "HYDE_now"]))
 
