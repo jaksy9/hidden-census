@@ -36,6 +36,13 @@ def take_over() -> None:
             assert not was or len(k) == k[-1] - k[0] + 1, "the rows do not stand together"
             old = pd.concat([old.loc[:k[0] - 1] if was else old.loc[:k[-1]], put, old.loc[k[-1] + 1:]], ignore_index=True)
             print(n, country, now, len(k) if was else 0, "rows before,", len(put), "now")
+        if n == "counts":      # the rest of an older count is the country total of that year less the units that were counted, so it moves with the totals
+            at = new[new.unit == "rest"].set_index(["country", "count", "year"]).number
+            for i in old.index[(old.unit == "rest") & old.country.isin(COUNTRIES)]:
+                now = at[tuple(old.loc[i, ["country", "count", "year"]])]
+                if old.at[i, "number"] != now:
+                    print("the rest of", *old.loc[i, ["country", "count"]], old.at[i, "number"], "is now", now)
+                    old.at[i, "number"] = now
         old.to_csv(R.MAP / f"{n}.csv", index=False)
     old, new = read(R.MAP / "countries.csv"), read(run / "countries.csv")
     assert old[["country", "year"]].equals(new[["country", "year"]])

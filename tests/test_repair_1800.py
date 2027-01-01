@@ -55,6 +55,23 @@ def test_slovenia_in_counts_that_the_map_does_not_know():
     assert round(off[1754], 2) == -.05 and round(off[1786], 2) == -.09
 
 
+def test_the_rest_of_a_count_fits_the_total_of_the_country():
+    "a count that covers a part of a country ('part 1495') has a rest: the total of its year, between two centuries by steady growth, less the units that were counted"
+    total, people = {}, {}
+    for r in rows("open_map/countries.csv"):
+        total.setdefault(r["country"], {})[int(r["year"])] = float(r["people"])
+    for r in rows("open_map/counts.csv"):
+        if r["count"].startswith("part "):
+            k = r["country"], int(r["year"])
+            people[k] = people.get(k, 0) + float(r["number"])
+    assert len(people) == 11
+    for (country, year), n in people.items():
+        t, a = total[country], year // 100 * 100
+        b = min(a + 100, max(t))
+        want = t[a] * (t[b] / t[a]) ** ((year - a) / 100) if year <= b else t[b]
+        assert math.isclose(n, want, rel_tol=1e-4), (country, year, n, want)
+
+
 def test_every_line_of_the_list_of_sources_has_all_columns():
     lines = list(csv.reader(open(ROOT / "docs/sources.csv", encoding="utf-8-sig")))
     assert {len(x) for x in lines} == {len(lines[0])}
