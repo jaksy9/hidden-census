@@ -62,7 +62,7 @@ def test_every_unit_has_a_source_and_a_place():
     part_2 = {r["source_id"] for f in ("hanze", "censuses", "before_1870", "eastern_1900", "east_asia", "rest") for r in read(HERE / f / "counts.csv")}
     assert {c["source_id"] for c in counts} | part_2 | {"un_wpp2024", "geoboundaries2026", "hyde321", "ipn2024", "lau2010", "hcbp2026", "hyde35", "geonames2026", "sablin2015",
                                                        "naturalearth2026", "hungarycounties2026", "korea1935", "qingshigao1928", "zhwiki2026",
-                                                       "geoboundaries_china2017"} == sources
+                                                       "geoboundaries_china2017", "last_censuses"} == sources
     assert {(c["count"], c["unit"]) for c in counts} == set(places)
     assert all(int(c["number"]) > 0 for c in counts)
 
@@ -565,7 +565,8 @@ def test_part_6_the_south_of_kyushu_in_1872():
 
 
 CHECKED_7 = {"printed/faroe.csv": "4cad3f116ba6aacf", "printed/melilla.csv": "731510e464d616c7", "printed/russia_2002_2021.csv": "6380322cee6f0844",
-             "printed/turkey_districts.csv": "507ac143479d8e1e", "printed/turkey_provinces.csv": "79bab853cc419475", "people.csv": "8a3bfc1d8ffa4c94"}
+             "printed/turkey_districts.csv": "507ac143479d8e1e", "printed/turkey_provinces.csv": "79bab853cc419475", "people.csv": "6dac4ee076a2f3c1",
+             "printed/last_censuses.csv": "48f49dff423fe3db"}
 
 
 def test_part_7_is_the_checked_one_and_up_to_date():
@@ -594,6 +595,22 @@ def test_part_7_holds_no_sums_of_worldpop():
     """Its terms are not clear yet, so nothing of it may stand here."""
     assert not [c for c in table("rest/people.csv")[0] if not re.fullmatch("region_id|(cells|provinces)_(1975|2000|2020)", c)]
     assert {r["source_id"] for r in table("rest/counts.csv") if "grid" in r["count"]} == {"ghs_pop"}
+
+
+def test_part_7_nobody_from_beyond_the_border_of_china():
+    """Ten old prefectures by the border had up to 28 % too many people, from Vietnam, Myanmar and Laos."""
+    people = {r["region_id"]: r for r in table("rest/people.csv")}
+    china = {y: sum(int(r[f"cells_{y}"]) for n, r in people.items() if n.startswith("CHN:")) for y in ("1975", "2000", "2020")}
+    assert china == {"1975": 936523595, "2000": 1294182809, "2020": 1458311027}
+    assert int(people["CHN:318"]["cells_2020"]) < 1.5e6 and int(people["CHN:231"]["cells_2020"]) < 1.9e6        # Taipingfu and Tengyue Ting
+
+
+def test_part_7_the_lands_that_only_the_grid_fills():
+    """All regions of such a land together are near its last census. Moldova is the worst."""
+    people = table("rest/people.csv")
+    for r in table("rest/printed/last_censuses.csv"):
+        ours = sum(int(n[f"provinces_{r['grid']}"]) for n in people if n["region_id"].startswith(r["regions"] + ":"))
+        assert abs(ours / int(r["people"]) - 1) < (.07 if r["land"] == "Moldova" else .03), r
 
 
 def test_part_7_only_the_part_on_our_map():

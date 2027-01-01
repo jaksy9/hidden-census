@@ -24,7 +24,7 @@ Made with: code `15266e2c8037d545ea0f3b479c444cf60f5618b7`, private data set `23
 
 | File | Content |
 |---|---|
-| `printed/` | the censuses and registers with their totals |
+| `printed/` | the censuses and registers with their totals. `last_censuses.csv` is only for the comparison |
 | `people.csv` | the grid added up in all 1,282 regions |
 | `counts.csv`, `places.csv` | the numbers by region, in the form of `open_map/` |
 | `compared.csv` | every number beside the one before it and beside our map of 1800 |
@@ -47,7 +47,18 @@ A grid of people is not a count. It takes the censuses by district, moves them t
 | GHS-POP 1975 | the Soviet estimate for 1974 | 74 | 4.1 % | 81 % |
 | WorldPop 2020, not used yet | counts of 2018 to 2022 | 713 | 2.2 % | 88 % |
 
-- **GHS-POP is weak for China in 2020.** It carries older numbers forward and misses what happened since. Beside China's census of 2020 it is 6.2 % off in the middle of the 31 provinces, 24 % too high in Heilongjiang and 10 % too low in Guizhou. The numbers of that census may not be passed on, so only these comparisons stand here.
+None of these 713 regions lies in the lands that need the grid most. For them we have only the last census of the whole land (`printed/last_censuses.csv`):
+
+| Land | Grid of 2000 | Grid of 2020 |
+|---|---|---|
+| Belarus | +2.2 % (census of 1999) | +2.4 % (2019) |
+| Ukraine without Crimea | +0.9 % (2001) | no census after 2001 |
+| Moldova with Transnistria | +6.7 % (2004) | -6.8 % (2014 and 2015) |
+| Korea, both states | -0.3 % (south 2000, north 2008) | +2.2 % (south 2020, north 2008) |
+
+In South Korea the census of 2020 by province lets us look closer: Seoul -0.2 %, Gyeonggi with Incheon +2.0 %, Gyeongsang +0.8 %, Chungcheong -4.0 %, Jeolla with Jeju -5.5 %. Its office has not shown us its terms yet (the site refuses our connection), so the numbers themselves are not used here. Some years lie between grid and census, so a part of these differences is real change.
+
+- **GHS-POP is weak for China in 2020.** It carries older numbers forward and misses what happened since. Beside China's census of 2020 it is 6.2 % off in the middle of the 31 provinces, 24 % too high in Heilongjiang, 23 % in Shanghai and 10 % too low in Guizhou. The numbers of that census may not be passed on, so only these comparisons stand here.
 - **WorldPop would be better.** This grid of the University of Southampton is about 1 % off there in the middle, and at most 5.1 %. But its terms contradict each other: the file names CC BY 4.0, and the same page says that everything made with OpenStreetMap or Microsoft's buildings may be passed on only under the ODbL. Its [report](https://data.worldpop.org/repo/prj/Global_2015_2030/R2025A/doc/Global2_Release_Statement_R2025A_v1.pdf) names Microsoft's buildings, and its list of input maps names roads of OpenStreetMap. So its sums stay out until that is settled. `add_up.py --worldpop` makes them.
 - **These tests are kind to the grids.** They were made from the same censuses that we compare them with. A [study of 2025](https://doi.org/10.1038/s41467-025-56906-7) found that such grids miss many people in the countryside.
 
@@ -57,13 +68,14 @@ A grid of people is not a count. It takes the censuses by district, moves them t
 - **Krasnodar and Stavropol in 1959** are without Adygea and Karachay-Cherkessia. The Soviet volume counts them inside, but they are regions of their own today and lie south of our map.
 - **Istanbul and Çanakkale** have only their side in Europe on our map: 25 of the 39 districts of Istanbul in 2020, and Gelibolu, Eceabat and the island of Gökçeada. The districts are counted, so these numbers are counts.
 - **Balıkesir, Bursa and Yalova** have only a strip by the sea on our map, with 0.001 to 7 % of the people of their province. Their part comes from the grid.
-- **China:** the grid is added up inside the prefectures of 1820. The borders may not be passed on, only these sums. Taiwan, Hong Kong and Macau are in them. The drawn prefectures leave gaps, by the sea, along lakes and between each other. People there go to the nearest prefecture, if it is not further than 20 cells of the grid. That is 36 of 1,460 million people in 2020, only 5 million of them outside of the coast of today. Most live in Guangdong, and single regions get a fifth of their people this way (Kaihua Fu and Taipingfu 22 %, Nankang Fu 20 %).
+- **China:** the grid is added up inside the prefectures of 1820. The borders may not be passed on, only these sums. Taiwan, Hong Kong and Macau are in them. The drawn prefectures leave gaps, by the sea, along lakes and between each other. People there go to the nearest prefecture, if it is not further than 20 cells of the grid and they live in China of today. That is 34 of 1,458 million people in 2020, only 5 million of them outside of the coast of today. Most live in Guangdong, and single regions get a fifth of their people this way (Nankang Fu 20 %). Some old prefectures reach into other states of today: 1.2 million people in Myanmar, Vietnam and Laos live inside them and are counted.
 - **Korea, Ukraine, Belarus and Moldova:** whole provinces of today ([Natural Earth](https://www.naturalearthdata.com/), public domain).
 
 ## Read with care
 
 - **Crimea.** Our map lists it under Russia, as it lists every region by one state of today. The census of 2002 did not reach it, then part of Ukraine. So we take the number of the Ukrainian office for 1 January 2003, which is an `estimate` and stands outside of the printed total. The number of 2021 comes from the census that Russia held there after 2014, which Ukraine does not recognise.
 - **China in 1975 is rough.** GHS-POP looks back from later censuses there. In the Soviet Union it is 4.1 % off in the middle for that time, in single regions much more. Use it only until the censuses of 1953 and 1964 are free.
+- **China, about 1919 to 1975:** 20 of 266 regions grow five times or more, most of all in the west and south-west: Songpan Ting 17 times, Qingyang Fu 11 times, Kaihua Fu and Tengyue Ting 9 times. Both numbers are estimates: the book of 1922 rests on rough counts, and the grid of 1975 looks back from later ones. So do not read this as growth.
 - **China, 1975 to 2000:** 14 regions double or more, the prefectures of Guangzhou (3.6 times), Shanghai, Hangzhou bay and other cities among them. Part of that is real, part is the grid looking back.
 - **Moldova loses 27 % from 2000 to 2020,** and Ștefan Vodă, with a part of Transnistria, 42 %. Many people left, but such numbers for single districts are rough.
 - **Ukraine in 2020:** the last census was in 2001, so the grid carries old numbers forward, also where there was war since 2014.

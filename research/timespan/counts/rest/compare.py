@@ -6,8 +6,9 @@
 
 1. The grid beside every region that has a count near 2000 or 2020 which holds the whole region and no other, in all parts of step 2.
 2. GHS-POP in 1975 beside the Soviet volume (its estimate for 1974): how far to trust a grid that looks back.
-3. How many of our regions have a number near each year of the map, in all parts of step 2.
-4. compared.csv: every number of this part beside the number before it and beside our map of 1800. growth_percent is per year.
+3. The grid in the lands that have no other number here, beside the last census of the whole land.
+4. How many of our regions have a number near each year of the map, in all parts of step 2.
+5. compared.csv: every number of this part beside the number before it and beside our map of 1800. growth_percent is per year.
 """
 import csv
 import statistics
@@ -64,6 +65,13 @@ def misses(pairs):
     return f"{len(m)} regions, in the middle {statistics.median(x for x, _ in m):.1%} off, {sum(x < .1 for x, _ in m) / len(m):.0%} less than 10 % off, all together {sum(g for *_, g in pairs) / sum(n for _, n, _ in pairs) - 1:+.1%}"
 
 
+def whole_lands(people):
+    """the lands that only the grid fills: all their regions together beside the last census"""
+    for r in table(HERE / "printed/last_censuses.csv"):
+        ours = sum(int(n[f"provinces_{r['grid']}"]) for region, n in people.items() if region.startswith(r["regions"] + ":"))
+        print(f"{r['land']}: grid of {r['grid']} {ours:,} people, census of {r['year']} {int(r['people']):,}, {ours / int(r['people']) - 1:+.1%}")
+
+
 def main(args):
     counts, people = all_counts(), {r["region_id"]: r for r in table(HERE / "people.csv")}
     state = {r["region_id"]: r["state_today"] for r in table(OPEN / "regions.csv")}
@@ -86,6 +94,7 @@ def main(args):
              if y == 1974 and part == "." and people[region]["provinces_1975"] and region not in CUT and region[:3] != "KOR"]
     print("GHS-POP 1975 beside the Soviet estimate for 1974:", misses(pairs))
 
+    whole_lands(people)
     coverage(state)
     map_1800 = {r["region_id"]: float(r["people"]) for r in table(OPEN / "estimates.csv") if r["year"] == "1800"}
     rows = []
