@@ -131,4 +131,4 @@ python research/timespan/counts/hanze/compare.py --odd
 
 All books lie in the private data set too.
 
-Made with: code `e22950feea1850411bbd6ac79989748fd01e3f38`, private data set `38f4dd3ba7d9c2dbf5d68b3c431ba228f9091ff0`. `serbia_parts.csv` and `serbia_places.csv`: code `2e3568bed5532daf365d5d4ebd41c9ca4ee1d439`, private data set `4feea1930a3be84b55b3b1edfdfe3910cf9406f6`.
+Made with: code `f5848a0c7723fc835318ecd4c9a7b76b007edbb3`, private data set `38f4dd3ba7d9c2dbf5d68b3c431ba228f9091ff0`. `serbia_parts.csv` and `serbia_places.csv`: code `2e3568bed5532daf365d5d4ebd41c9ca4ee1d439`, private data set `4feea1930a3be84b55b3b1edfdfe3910cf9406f6`.
