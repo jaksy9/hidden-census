@@ -20,5 +20,5 @@ def austria_1857():
 
 
 def far_apart(ways, n):
-    """Do the three ways differ by more than a tenth of the number?"""
-    return max(ways) - min(ways) > .1 * n
+    """Do the three ways and the number that we take (n) differ by more than a tenth of it?"""
+    return max(*ways, n) - min(*ways, n) > .1 * n

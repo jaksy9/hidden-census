@@ -101,7 +101,7 @@ def austria():
         if found != n + 2 * (k == "Chrudim"):                   # the book's own mistake
             raise SystemExit(f"Austria 1857: {k} gives {found}, printed {n}")
     adds_up("Austria 1857", kreis.values(), 37129867)
-    done, total = divided(shares.austria_1857(), "Austria", people, "Austria 1857", 1857, "austria1857", ("HRV", "SVN", "MNE", "ITA:Pavia"))
+    done, total = divided(shares.austria_1857(), "Austria", people, "Austria 1857", 1857, "austria1857", ("HRV", "SVN", "MNE", "ITA:Pavia", "POL:Lublin"))
     left = {land for land, *_ in set(people) - done}
     if left != {"Croatian-Slavonian Military Frontier"}:
         raise SystemExit(f"Austria 1857: no region for {left}")

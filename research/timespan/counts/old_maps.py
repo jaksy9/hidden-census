@@ -5,7 +5,7 @@ districts of Austria from 1868 to 1918 and of the counties of Hungary before 184
 without profit may use. So no border is in this repository, only the share of every district in every region (by_map.csv), as jaksy9 decided on 31 December 2026.
 
 Every cell of our map is cut into 5 x 5 points. A point lies in the old district that its border encloses, and in the region of today of the nearest place
-in GeoNames (CC BY 4.0). Natural Earth, from which our map has its regions, is too rough here: it puts half of the villages of Šibenik-Knin into Zadar.
+in GeoNames (CC BY 4.0), in Hungary with the counties of geoBoundaries (CC BY 4.0, Lechner Knowledge Center). Natural Earth, from which our map has its regions, is too rough here: it puts half of the villages of Šibenik-Knin into Zadar.
 
 1857: the districts of that year were smaller than those of the maps. So inside each old border a point goes to the nearest district town (before_1870/seats.csv).
   Austria: a district of 1868 was put together from several of 1857. A point can only go to a town inside the same border.
@@ -33,6 +33,7 @@ from pathlib import Path
 import numpy as np
 import shapefile
 import shapely
+from scipy.spatial import cKDTree
 from shapely.geometry import shape
 
 HERE = Path(__file__).resolve().parent
@@ -40,6 +41,7 @@ sys.path.insert(0, str(HERE / "before_1870"))
 import divide  # noqa: E402
 
 MAPS = "borders/Dückelmann and others 2021 - HistoGIS, old districts of Austria-Hungary and Germany 1815 to 1919.zip"
+COUNTIES_TODAY = "borders/geoBoundaries 2026 - provinces of Croatia, Lithuania, Sweden, Hungary and Bulgaria (simplified).zip"     # CC BY 4.0, Lechner Knowledge Center
 DISTRICTS, COUNTIES = ("106992", "107011", "106986", "107025", "106987"), ("107710",)      # the folders of the collection: districts of Austria, counties of 1835
 NOT_HUNGARY = re.compile("Krain|Tirol|Lombardo|Böhmen|Galizien|Steiermark|Mähren|Küstenland|Kärnten|Österreich (ob|unter)|Dalmatien|schlesien")
 ROOT_OF = {"AT": "AUT", "CZ": "CZE", "SK": "SVK", "HU": "HUN", "HR": "HRV", "SI": "SVN", "PL": "POL", "UA": "UKR", "RO": "ROU", "RS": "SRB", "IT": "ITA", "BA": "BIH", "ME": "MNE"}
@@ -49,8 +51,10 @@ K = 5
 FLAT = np.cos(np.radians(47))                                           # a degree of longitude in degrees of latitude, in the middle of the box
 HUNGARIAN = "Hungary", "Transylvania", "Serbia", "Croatia"              # the lands of 1857 that had counties. "Serbia" is also the Banat and its frontier
 BY_TOWN = "Lombardy", "Venetia"                                         # the maps have only whole provinces there
-LANDS = {**divide.LANDS, "Galicia": "POL:Lesser POL:Subc POL:Silesian UKR:L' UKR:Iv UKR:Tern", "Austrian Silesia": "CZE:Moravsk CZE:Olom POL:Silesian",
-         "Tyrol": "AUT:Tir AUT:Vor ITA:Bolz ITA:Trento ITA:Bell"}
+LANDS = {**divide.LANDS, "Galicia": "POL:Lesser POL:Subc POL:Silesian POL:Lublin UKR:L' UKR:Iv UKR:Tern", "Eastern Galicia": "POL:Subc POL:Lublin UKR:L' UKR:Iv UKR:Tern",
+         "Austrian Silesia": "CZE:Moravsk CZE:Olom POL:Silesian", "Tyrol": "AUT:Tir AUT:Vor ITA:Bolz ITA:Trento ITA:Bell ITA:Bres"}
+for land, more in ("Hungary, Kaschau", "POL:Lesser"), ("Hungary, Pressburg", "POL:Lesser"), ("Tyrol and Vorarlberg", "ITA:Bres"):    # Spiš, Orava, Valvestino
+    LANDS[land] += " " + more
 for frontier in ("Serbia and Temeser Banat", "Serbian-Banat Military Frontier"):                        # north of the Danube and the Sava
     LANDS[frontier] = LANDS[frontier].replace("SRB", "SRB:Severno-B SRB:Srednje SRB:Južno-B SRB:Zapadno SRB:Sremski SRB:Grad")
 # Belgrade's land north of the Danube was marsh with hardly any people until 1945 (https://en.wikipedia.org/wiki/Pančevački_Rit)
@@ -99,6 +103,10 @@ class Points:
                 rows = [r for r in (line.decode("utf-8").split("\t") for line in f) if r[7] in PLACE and r[10]]
             rows = [r for r in rows if BOX[0] < float(r[5]) < BOX[1] and BOX[2] < float(r[4]) < BOX[3]]
             unit = [(r[10], r[11]) if code in ("IT", "RS") else r[10] for r in rows]
+            if code == "HU":                                            # many places there still have the county that they had before 1978
+                with zipfile.ZipFile(folder / COUNTIES_TODAY) as z:
+                    of_today = shapely.STRtree([shape(f["geometry"]) for f in json.loads(z.read("HUN-ADM1_simplified.geojson"))["features"]])
+                unit = of_today.query_nearest(shapely.points([float(r[5]) for r in rows], [float(r[4]) for r in rows]), all_matches=False)[1].tolist()
             at, votes = nearest(self.tree, [r[5] for r in rows], [r[4] for r in rows])[0], defaultdict(Counter)
             for u, i in zip(unit, at):
                 if rough[i].startswith(iso):
@@ -108,7 +116,12 @@ class Points:
                     px.append(float(r[5]))
                     py.append(float(r[4]))
                     pr.append(votes[u].most_common(1)[0][0])
-        self.region = np.array(pr)[nearest(tree(px, py), self.x, self.y)[0]]
+        px, py, pr = np.array(px), np.array(py), np.array(pr)
+        around = pr[cKDTree(np.column_stack([px * FLAT, py])).query(np.column_stack([px * FLAT, py]), 6)[1][:, 1:]]
+        alone = (around != pr[:, None]).all(1) & (around == around[:, :1]).all(1)       # a wrong code: its five neighbours all lie in one other region
+        print(f"GeoNames: {alone.sum()} of {len(pr)} places left out, their five neighbours lie in another region")
+        px, py, pr = px[~alone], py[~alone], pr[~alone]
+        self.region = pr[nearest(tree(px, py), self.x, self.y)[0]]
         self.ways = {"by_land": np.cos(np.radians(self.y)), "by_hyde": people[cell] / np.bincount(cell)[cell],
                      "by_places": np.bincount(nearest(self.tree, px, py)[0], minlength=len(self.x)).astype(float)}
 
@@ -161,7 +174,8 @@ def borders(folder, points, sets, day):
 
 
 def spread(points, owner, units, villages=None):
-    """{unit: {region: [its part in each of the three ways]}}. owner: the number of the unit of every point. villages: weights inside Romania."""
+    """{unit: {region: [its part in each of the three ways, and the part that we take]}}: their middle, but inside Romania by the villages (weights).
+    owner: the number of the unit of every point."""
     out = {}
     for u in units:
         k = np.nonzero(np.isin(owner, units[u]))[0]
@@ -172,26 +186,31 @@ def spread(points, owner, units, villages=None):
                 share[str(r)] += n
             total = sum(share.values())
             share = {r: n / total for r, n in share.items() if n >= .01 * total} if total else {}
-            if villages is not None and (rou := sum(n for r, n in share.items() if r[:3] == "ROU")):
-                there = Counter()
-                for r, n in zip(points.region[k], villages[k]):
-                    if r[:3] == "ROU":
-                        there[str(r)] += n
-                if sum(there.values()):
-                    share = {**{r: n for r, n in share.items() if r[:3] != "ROU"}, **{r: rou * n / sum(there.values()) for r, n in there.items() if n >= .01 * sum(there.values())}}
             ways.append({r: n / sum(share.values()) for r, n in share.items()})
-        ways = [w or next(v for v in ways if v) for w in ways] if any(ways) else []
-        out[u] = {r: [w.get(r, 0) for w in ways] for r in sorted(set().union(*ways))} if ways else {}
+        if not any(ways):
+            out[u] = {}
+            continue
+        ways = [w or next(v for v in ways if v) for w in ways]
+        part = {r: sum(w.get(r, 0) for w in ways) / 3 for r in set().union(*ways)}
+        rou = sum(n for r, n in part.items() if r[:3] == "ROU")
+        if villages is not None and rou:
+            there = Counter()
+            for r, n in zip(points.region[k], villages[k]):
+                there[str(r)] += n * (r[:3] == "ROU")
+            there = {r: n for r, n in there.items() if n and n >= .01 * sum(there.values())}
+            if there:
+                part = {**{r: n for r, n in part.items() if r[:3] != "ROU"}, **{r: rou * n / sum(there.values()) for r, n in there.items()}}
+        out[u] = {r: [*(w.get(r, 0) for w in ways), part.get(r, 0)] for r in sorted({*part, *set().union(*ways)})}
     return out
 
 
 def rows_of(shares):
-    """Three ways and their middle. What is left after rounding goes to the largest part."""
+    """What is left after rounding goes to the largest part."""
     for unit, regions in shares.items():
-        parts = {r: round(sum(w) / 3, 3) for r, w in regions.items()}
+        parts = {r: round(w[3], 3) for r, w in regions.items()}
         parts[max(parts, key=parts.get)] += round(1 - sum(parts.values()), 3)
         for r, w in regions.items():
-            yield [*unit, r, *(round(x, 3) for x in w), round(parts[r], 3)]
+            yield [*unit, r, *(round(x, 3) for x in w[:3]), round(parts[r], 3)]
 
 
 def year_1857(folder, points):
@@ -274,6 +293,10 @@ def year_1900(folder, points):
         print(f"{land}: {len(mine)} districts, left on the map {[units[i][0] for v in number.values() for i in v]}; their area beside the printed one: "
               f"{np.mean([abs(m) for m, _ in miss]):.1%} off on average, most {', '.join(f'{d} {m:+.0%}' for m, d in sorted(miss, key=lambda m: -abs(m[0]))[:4])}")
         shares.update(spread(points, inside, mine))
+    # The mines of Freistadt lie in the Czech part. So the Polish part is counted by its five municipalities, not by the land
+    here = sum(int(r["people"]) for r in read("eastern_1900/printed/freistadt_1900.csv"))
+    here /= next(int(r["people"]) for r in read("eastern_1900/printed/silesia_1900.csv") if r["district"] == "Freistadt")
+    shares["Austrian Silesia", "Freistadt"] = {"CZE:Moravskoslezský": [1 - here] * 4, "POL:Silesian": [here] * 4}
     return shares
 
 

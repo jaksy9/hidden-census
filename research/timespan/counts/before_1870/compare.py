@@ -2,6 +2,7 @@
 
   python research/timespan/counts/before_1870/compare.py           prints both comparisons
   python research/timespan/counts/before_1870/compare.py --write   also saves compared.csv
+  python research/timespan/counts/before_1870/compare.py --1805    how far the old maps would move the counts of 1805 behind our map of 1800
 
 1. The division by the old maps (../old_maps.py), and by the towns alone as before (divide.py), beside the statistics offices of Croatia and Slovenia, which have moved
    the census of 1857 to the counties of today. Only counties without land of the Military Frontier. Then the same ways beside 1870.
@@ -27,16 +28,15 @@ def read(name):
 
 
 def totals():
-    """{way: {region: people of 1857}}: by the old maps, and the three ways of divided.csv that we had before them"""
+    """{way: {region: people of 1857}}: by the old maps, and the ways of divided.csv: by_town, by_cells, and what we took before (mostly their middle)"""
     people = {(r["land"], r["kreis"], r["district"]): int(r["people"]) for r in read("printed/austria_1857.csv")}
-    found = {way: defaultdict(float) for way in ("maps", "by_town", "by_cells", "middle")}
+    found = {way: defaultdict(float) for way in ("maps", "by_town", "by_cells", "before")}
     for r in shares.austria_1857():
         found["maps"][r["region_id"]] += people[r["land"], r["kreis"], r["unit"]] * float(r["part"])
     for r in read("divided.csv"):
         if r["land"] != "Prussia":
-            town, cells = float(r["by_town"]), float(r["by_cells"])
-            for way, part in ("by_town", town), ("by_cells", cells), ("middle", (town + cells) / 2):
-                found[way][r["region_id"]] += people[r["land"], r["kreis"], r["unit"]] * part
+            for way, column in ("by_town", "by_town"), ("by_cells", "by_cells"), ("before", "part"):
+                found[way][r["region_id"]] += people[r["land"], r["kreis"], r["unit"]] * float(r[column])
     return found
 
 
@@ -108,7 +108,22 @@ def groups():
     return rows
 
 
+def in_1805():
+    """research/atlas/habsburg_1805.py divides the lands of 1805 by divided.csv. What if it took the old maps? Nothing is saved."""
+    sys.path.insert(0, str(HERE.parents[2] / "atlas"))
+    import habsburg_1805
+    now, read_rows = habsburg_1805.units(habsburg_1805.counties_1805()), habsburg_1805.rows
+    habsburg_1805.rows = lambda path: shares.austria_1857() if Path(path).name == "divided.csv" else read_rows(path)
+    new = habsburg_1805.units(habsburg_1805.counties_1805())
+    moved = sorted(((new[c][r][0] / now[c][r][0] - 1, r) for c in now for r in now[c] if r in new[c]), key=lambda m: -abs(m[0]))
+    print(f"{len(moved)} regions, {sum(abs(m) > .05 for m, _ in moved)} move by more than 5 %, {sum(abs(m) > .1 for m, _ in moved)} by more than a tenth")
+    for m, r in moved[:12]:
+        print(f"{m:+.1%} {r}")
+
+
 def main(args):
+    if "--1805" in args:
+        return in_1805()
     found = totals()
     ways(found)
     ways_1870(found)
