@@ -115,4 +115,4 @@ python research/timespan/counts/hanze/compare.py --odd
 
 All files lie in the private data set too.
 
-Made with: code `d6bbe1d7b3e5fc71e4c5a33d00595f1c8ac94500`, private data set `adbb864df8b674a9ee1737392eb8231cd517a287`.
+Made with: code `bad973c311d7b73e29466379d0747be5e7a39bc5`, private data set `38f4dd3ba7d9c2dbf5d68b3c431ba228f9091ff0`. `divided.csv`, `covered.csv` and `seats.csv`: code `d6bbe1d7b3e5fc71e4c5a33d00595f1c8ac94500`, private data set `adbb864df8b674a9ee1737392eb8231cd517a287`.
