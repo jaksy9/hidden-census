@@ -6,7 +6,7 @@ Step 2 of the [plan](../../../../docs/plan-timespan.md). Parts 1 to 6 left 390 o
 
 Made on 31 December 2026 with an AI model, Claude. No historian has checked it.
 
-Made with: code `15266e2c8037d545ea0f3b479c444cf60f5618b7`, private data set `23b22bacf1409ea8024e2110dc23243bee309733`, and for China's prefectures `6 China, borders as cells (private).zip` (SHA-256 begins with `6f2b8658e3efa48e`). The grids: `6705bf60cf8cc69f` (GHS-POP 1975), `aa29e843a32a2301` (2000), `b6eec24c613d0787` (2020) and, only for the comparison, `9ee4a4a82efa30ad` (WorldPop 2020).
+Made with: code `ace0c1e2837b785bcb87d5967a155d610bfafcec`, private data set `23b22bacf1409ea8024e2110dc23243bee309733` (the pages with the last censuses: saved in `acebf945fe2839611fca5a568634226f2df9abfe`), and for China's prefectures `6 China, borders as cells (private).zip` (SHA-256 begins with `6f2b8658e3efa48e`). The grids: `6705bf60cf8cc69f` (GHS-POP 1975), `aa29e843a32a2301` (2000), `b6eec24c613d0787` (2020) and, only for the comparison, `9ee4a4a82efa30ad` (WorldPop 2020).
 
 ## What is here
 
