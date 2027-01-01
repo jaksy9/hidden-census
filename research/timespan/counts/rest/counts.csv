@@ -1,0 +1,1071 @@
+country,count,year,unit,number,counted,kind,source_id
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Arkhangel'sk,1294993,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Astrakhan',1005276,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Bashkortostan,4104336,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Belgorod,1511620,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Bryansk,1378941,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Chelyabinsk,1041216,"people, part of a region after a grid",estimate,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Chuvash,1313754,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Crimea 2003,2003,RUS:Crimea,2384900,"people, estimate of the office of Ukraine for 1 January 2003",estimate,crimea2003
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Ivanovo,1148329,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Kaliningrad,955281,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Kalmyk,259644,"people, part of a region after a grid",estimate,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Kaluga,1041641,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Karelia,716281,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Khanty-Mansiy,2122,"people, part of a region after a grid",estimate,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Kirov,1503529,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Komi,872374,"people, part of a region after a grid",estimate,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Kostroma,736641,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Krasnodar,1068425,"people, part of a region after a grid",estimate,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Kursk,1235091,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Leningrad,6330424,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Lipetsk,1213499,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Mariy-El,727979,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Mordovia,888766,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Moskovskaya,17001292,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Murmansk,892534,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Nenets,41546,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Nizhegorod,3524028,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Novgorod,694355,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Orel,860262,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Orenburg,2179551,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Penza,1452941,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Perm',2819421,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Pskov,760810,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Rostov,4404013,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Ryazan',1227910,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Samara,3239737,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Saratov,2668310,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Smolensk,1049574,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Stavropol',172919,"people, part of a region after a grid",estimate,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Sverdlovsk,859071,"people, part of a region after a grid",estimate,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Tambov,1178443,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Tatarstan,3779265,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Tula,1675758,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Tver',1471459,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Udmurt,1570316,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Ul'yanovsk,1382811,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Vladimir,1523990,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Volgograd,2699223,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Vologda,1269568,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Voronezh,2378803,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2002,2002,RUS:Yaroslavl',1367398,people,count,russia2002
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Arkhangel'sk,978873,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Astrakhan',960142,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Bashkortostan,4091423,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Belgorod,1540486,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Bryansk,1169161,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Chelyabinsk,996997,"people, part of a region after a grid",estimate,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Chuvash,1186909,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Crimea,2482450,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Ivanovo,927828,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Kaliningrad,1029966,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Kalmyk,237132,"people, part of a region after a grid",estimate,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Kaluga,1069904,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Karelia,533121,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Khanty-Mansiy,2246,"people, part of a region after a grid",estimate,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Kirov,1153680,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Komi,631468,"people, part of a region after a grid",estimate,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Kostroma,580976,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Krasnodar,1210552,"people, part of a region after a grid",estimate,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Kursk,1082458,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Leningrad,7602908,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Lipetsk,1143224,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Mariy-El,677097,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Mordovia,783552,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Moskovskaya,21534777,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Murmansk,667744,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Nenets,41434,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Nizhegorod,3119115,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Novgorod,583387,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Orel,713374,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Orenburg,1862767,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Penza,1266348,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Perm',2532405,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Pskov,599084,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Rostov,4200729,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Ryazan',1102810,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Samara,3172925,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Saratov,2442575,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Smolensk,888421,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Stavropol',185223,"people, part of a region after a grid",estimate,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Sverdlovsk,812170,"people, part of a region after a grid",estimate,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Tambov,982991,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Tatarstan,4004809,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Tula,1501214,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Tver',1230171,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Udmurt,1452914,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Ul'yanovsk,1196745,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Vladimir,1348134,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Volgograd,2500781,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Vologda,1142827,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Voronezh,2308792,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",Russia 2021,2021,RUS:Yaroslavl',1209811,people,count,russia2021
+"Russia, Ukraine, Belarus, Baltic",parts of oblasts of the USSR,1959,RUS:Chelyabinsk,814282,"people, part of a region after a grid",estimate,ussr1975
+"Russia, Ukraine, Belarus, Baltic",parts of oblasts of the USSR,1959,RUS:Kalmyk,161940,"people, part of a region after a grid",estimate,ussr1975
+"Russia, Ukraine, Belarus, Baltic",parts of oblasts of the USSR,1959,RUS:Khanty-Mansiy,219,"people, part of a region after a grid",estimate,ussr1975
+"Russia, Ukraine, Belarus, Baltic",parts of oblasts of the USSR,1959,RUS:Komi,689612,"people, part of a region after a grid",estimate,ussr1975
+"Russia, Ukraine, Belarus, Baltic",parts of oblasts of the USSR,1959,RUS:Krasnodar,680688,"people, part of a region after a grid",estimate,ussr1975
+"Russia, Ukraine, Belarus, Baltic",parts of oblasts of the USSR,1959,RUS:Stavropol',102234,"people, part of a region after a grid",estimate,ussr1975
+"Russia, Ukraine, Belarus, Baltic",parts of oblasts of the USSR,1959,RUS:Sverdlovsk,743083,"people, part of a region after a grid",estimate,ussr1975
+Balkans,districts of Turkey 1950,1950,TUR:Istanbul,898901,people,count,turkey_districts
+Balkans,districts of Turkey 1950,1950,TUR:Çanakkale,47571,people,count,turkey_districts
+Balkans,districts of Turkey 1950,1950,TUR:Balikesir,3371,"people, part of a province after a grid",estimate,turkey1950
+Balkans,districts of Turkey 1950,1950,TUR:Bursa,22,"people, part of a province after a grid",estimate,turkey1950
+Balkans,districts of Turkey 1950,1950,TUR:Yalova,1528,"people, part of a province after a grid",estimate,turkey_districts
+Balkans,Turkey 2000,2000,TUR:Edirne,402606,people,count,turkey2000
+Balkans,Turkey 2000,2000,TUR:Kirklareli,328461,people,count,turkey2000
+Balkans,Turkey 2000,2000,TUR:Tekirdag,623591,people,count,turkey2000
+Balkans,Turkey 2000,2000,TUR:Istanbul,6541593,people,count,turkey_districts
+Balkans,Turkey 2000,2000,TUR:Çanakkale,65030,people,count,turkey_districts
+Balkans,Turkey 2000,2000,TUR:Balikesir,7608,"people, part of a province after a grid",estimate,turkey2000
+Balkans,Turkey 2000,2000,TUR:Bursa,35,"people, part of a province after a grid",estimate,turkey2000
+Balkans,Turkey 2000,2000,TUR:Yalova,10828,"people, part of a province after a grid",estimate,turkey2000
+Balkans,Turkey 2020,2020,TUR:Edirne,407763,people,count,turkey2020
+Balkans,Turkey 2020,2020,TUR:Kirklareli,361737,people,count,turkey2020
+Balkans,Turkey 2020,2020,TUR:Tekirdag,1081065,people,count,turkey2020
+Balkans,Turkey 2020,2020,TUR:Istanbul,9959793,people,count,turkey_districts
+Balkans,Turkey 2020,2020,TUR:Çanakkale,62550,people,count,turkey_districts
+Balkans,Turkey 2020,2020,TUR:Balikesir,8041,"people, part of a province after a grid",estimate,turkey2020
+Balkans,Turkey 2020,2020,TUR:Bursa,41,"people, part of a province after a grid",estimate,turkey2020
+Balkans,Turkey 2020,2020,TUR:Yalova,15904,"people, part of a province after a grid",estimate,turkey2020
+Spain,Melilla 1900,1900,ESP:Melilla,10182,people,count,melilla
+Spain,Melilla 1950,1950,ESP:Melilla,76247,people,count,melilla
+Spain,Melilla 2001,2001,ESP:Melilla,66411,people,count,melilla
+Spain,Melilla 2021,2021,ESP:Melilla,86450,people,count,melilla
+Denmark,Faroe Islands 2000,2000,FRO:Eysturoyar,45353,people,count,faroe
+Denmark,Faroe Islands 2020,2020,FRO:Eysturoyar,52085,people,count,faroe
+China,grid of 1975,1975,CHN:100,1521647,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:101,1824131,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:102,852351,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:103,1435279,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:104,3713560,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:105,1563126,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:106,1389007,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:107,994190,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:108,1885859,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:11,7142610,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:110,1073942,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:111,1786983,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:112,6088490,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:113,446127,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:114,1054348,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:115,1578149,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:119,8304833,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:12,340536,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:120,1481552,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:122,1277862,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:124,6316559,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:125,5483372,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:126,5648413,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:127,2260885,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:128,1258730,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:129,3253198,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:13,5988864,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:130,1224685,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:131,114440,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:132,472412,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:133,3621380,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:134,2302914,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:135,358970,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:136,3016997,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:137,947714,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:138,1012142,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:139,3251846,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:14,8589292,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:140,2467045,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:141,1453917,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:142,564265,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:143,6203851,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:144,2981051,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:145,2045441,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:146,944086,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:147,238827,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:148,174845,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:149,1253308,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:15,806423,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:150,472593,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:151,2361146,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:153,887046,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:154,4452827,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:155,1075619,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:156,2815915,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:157,370538,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:158,10027006,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:159,2100277,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:16,6945842,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:160,1215380,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:162,1952418,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:163,366073,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:164,2371004,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:165,4054966,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:166,1409514,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:167,2666555,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:168,2815562,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:169,2259613,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:17,3412779,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:170,1353299,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:171,1185180,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:172,978875,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:173,1686913,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:176,1088527,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:177,138464,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:178,2439401,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:179,409777,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:18,4713480,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:181,4800760,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:182,1909511,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:183,2147478,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:184,751436,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:185,4845725,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:186,3573774,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:187,1472733,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:188,5449326,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:189,3114595,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:19,5809078,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:190,127881,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:191,7505893,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:192,3287843,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:193,846693,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:196,1613551,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:197,1976607,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:198,1522997,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:199,617268,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:200,2855997,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:201,1111927,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:202,3177175,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:203,876449,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:204,699661,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:205,2984136,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:206,2251493,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:207,8133177,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:208,12223134,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:209,500998,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:21,1988044,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:210,3778757,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:211,1999364,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:212,348624,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:213,1050513,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:214,3827567,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:215,5020493,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:216,405517,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:217,421254,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:218,3737708,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:219,554798,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:22,1826474,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:220,788417,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:221,5020666,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:223,16463212,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:224,2639422,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:225,2550148,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:227,708568,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:228,3042738,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:229,4267047,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:23,7390988,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:231,1123526,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:232,6620580,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:233,2056603,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:234,4319586,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:235,3159379,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:236,508754,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:237,9041777,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:24,9409116,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:241,5637715,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:242,5162006,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:246,2799515,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:247,6831890,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:248,3046320,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:249,639109,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:250,7948618,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:252,2406743,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:254,303799,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:255,4648894,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:256,712187,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:257,2070468,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:258,1728165,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:259,2723220,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:26,708931,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:260,9967163,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:261,2935036,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:262,1460133,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:263,6949577,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:264,2578846,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:265,2923671,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:266,2173256,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:267,1612183,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:268,1600996,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:269,624553,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:27,1641593,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:270,7473659,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:271,6754768,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:276,9979413,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:277,2785505,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:278,938118,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:279,13693488,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:28,1056508,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:280,678049,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:281,2293282,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:282,819004,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:283,4909163,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:284,1582651,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:285,214305,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:286,5154486,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:287,2494655,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:288,773155,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:289,3606200,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:29,1553224,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:290,591857,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:291,1460815,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:292,2256977,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:293,3073111,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:294,2049492,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:295,2818722,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:296,88037,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:297,1312238,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:299,4356680,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:30,1290561,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:300,3300657,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:301,13691221,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:302,3189834,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:304,1694056,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:305,3793139,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:307,1199528,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:308,1829973,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:309,144723,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:310,1601519,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:311,5444580,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:313,3282038,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:314,12374859,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:315,5915808,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:316,2576394,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:317,4917001,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:318,1350103,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:319,1866230,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:32,6334195,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:321,2168555,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:33,1642801,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:35,4775101,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:36,3066779,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:37,903601,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:38,4529477,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:39,4764212,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:40,1447861,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:41,3310225,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:42,1455043,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:44,2365061,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:46,2243540,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:47,322091,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:48,2954280,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:49,10123336,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:5,3233336,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:51,542287,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:52,127235,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:53,1551584,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:54,4312443,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:55,1751920,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:56,740143,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:57,3119455,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:58,4135728,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:59,4459123,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:6,4508116,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:61,4875550,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:62,845402,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:63,993278,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:64,3981941,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:65,1385735,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:66,2610458,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:67,12335249,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:68,8468573,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:69,2171870,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:7,2735541,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:70,3951271,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:71,3089026,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:72,1467350,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:74,454107,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:75,5504000,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:76,5914558,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:77,2904424,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:78,2655277,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:8,341289,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:80,988097,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:81,3861140,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:82,5106246,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:84,5098178,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:86,1626649,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:87,3467645,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:88,8276933,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:89,7860055,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:90,292915,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:91,1413231,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:92,4211586,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:93,627063,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:94,3308604,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:96,7373310,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:97,1949669,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:98,1492078,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 1975,1975,CHN:99,4346194,"people, estimate of a grid",estimate,ghs_pop
+Manchuria and Inner Mongolia,grid of 1975,1975,CHN:Heilongjiang,28319607,"people, estimate of a grid",estimate,ghs_pop
+Manchuria and Inner Mongolia,grid of 1975,1975,CHN:Inner Mongol,15781474,"people, estimate of a grid",estimate,ghs_pop
+Manchuria and Inner Mongolia,grid of 1975,1975,CHN:Jilin,22344771,"people, estimate of a grid",estimate,ghs_pop
+Manchuria and Inner Mongolia,grid of 1975,1975,CHN:Liaoning,32651953,"people, estimate of a grid",estimate,ghs_pop
+"Xinjiang, Tibet and Qinghai",grid of 1975,1975,CHN:Qinghai,658092,"people, estimate of a grid",estimate,ghs_pop
+"Xinjiang, Tibet and Qinghai",grid of 1975,1975,CHN:Xinjiang,11750150,"people, estimate of a grid",estimate,ghs_pop
+"Xinjiang, Tibet and Qinghai",grid of 1975,1975,CHN:Xizang,1787176,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,BLR:Brest,1580750,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,BLR:Gomel,1559864,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,BLR:Grodno,1203547,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,BLR:Minsk,3186039,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,BLR:Mogilev,1250995,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,BLR:Vitebsk,1481988,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:100,2968203,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:101,3086062,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:102,1081815,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:103,1752893,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:104,6881880,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:105,1921844,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:106,1447823,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:107,1520668,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:108,4583646,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:11,8258442,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:110,1081168,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:111,1927133,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:112,6809087,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:113,521110,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:114,1147142,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:115,2310416,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:119,12095520,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:12,361186,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:120,1816778,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:122,1490156,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:124,5711441,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:125,10820873,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:126,6984165,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:127,3727751,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:128,1187635,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:129,3766099,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:13,7849299,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:130,1492834,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:131,168537,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:132,688169,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:133,5108360,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:134,2750022,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:135,444296,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:136,3735838,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:137,1737844,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:138,1427922,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:139,4688862,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:14,8574318,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:140,2835547,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:141,1320362,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:142,959860,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:143,8398164,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:144,3465364,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:145,2693824,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:146,1772545,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:147,236582,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:148,178067,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:149,1682448,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:15,915444,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:150,572163,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:151,3769326,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:153,1365888,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:154,6901895,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:155,1438174,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:156,4930009,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:157,515674,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:158,12253802,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:159,4888336,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:16,8497068,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:160,1567565,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:162,2386294,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:163,453916,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:164,3727304,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:165,4351513,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:166,1717555,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:167,3235828,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:168,3386050,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:169,3232514,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:17,4165031,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:170,1412440,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:171,1460633,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:172,1006836,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:173,2058935,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:176,1224740,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:177,296724,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:178,2909205,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:179,498935,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:18,9064121,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:181,8521539,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:182,1915474,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:183,2497235,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:184,969484,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:185,7688653,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:186,4973349,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:187,2162836,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:188,8929930,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:189,4412488,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:19,13102472,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:190,132584,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:191,8469591,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:192,4129153,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:193,1307372,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:196,2004039,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:197,2291061,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:198,2925166,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:199,688646,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:200,7464714,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:201,1328859,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:202,3080270,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:203,817741,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:204,547253,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:205,3645652,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:206,2765638,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:207,8393305,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:208,21105481,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:209,914455,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:21,2737246,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:210,4256463,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:211,1925093,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:212,330074,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:213,1172217,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:214,3955541,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:215,11854674,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:216,437092,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:217,408851,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:218,7691466,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:219,882234,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:22,2000507,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:220,861142,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:221,5149090,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:223,22118528,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:224,5380014,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:225,5947201,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:227,659100,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:228,5522536,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:229,6675137,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:23,7822009,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:231,1536194,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:232,9900265,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:233,2306667,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:234,6653657,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:235,3703850,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:236,681879,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:237,8769086,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:24,12770541,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:241,7081694,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:242,8233936,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:246,3772546,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:247,9617452,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:248,4314234,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:249,787446,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:250,12601061,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:252,3502581,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:254,372820,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:255,5939013,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:256,988787,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:257,2572720,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:258,2729386,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:259,2996788,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:26,1196243,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:260,12395574,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:261,4365373,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:262,1469601,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:263,7433872,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:264,3413162,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:265,4301390,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:266,2447554,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:267,2105477,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:268,2156519,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:269,954626,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:27,2123432,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:270,10315282,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:271,10638884,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:276,13344156,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:277,3298364,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:278,1133654,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:279,14778045,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:28,1384588,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:280,834272,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:281,3035469,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:282,984462,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:283,6462808,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:284,1743705,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:285,233803,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:286,5982448,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:287,2247117,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:288,1558448,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:289,4564960,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:29,2276574,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:290,720133,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:291,1933557,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:292,3209839,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:293,4281879,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:294,4782229,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:295,3278159,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:296,89392,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:297,2156843,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:299,5878401,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:30,2196701,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:300,4580672,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:301,18854419,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:302,4117382,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:304,2031463,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:305,7022693,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:307,1340695,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:308,3239388,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:309,170122,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:310,1504137,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:311,8067282,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:313,3066670,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:314,19517049,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:315,6103429,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:316,3901094,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:317,5562947,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:318,1519768,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:319,2954008,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:32,7177088,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:321,2887344,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:33,2183274,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:35,5718307,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:36,4070934,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:37,1231386,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:38,4327020,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:39,9055995,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:40,1844452,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:41,4375095,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:42,1741936,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:44,2421233,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:46,3194700,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:47,353651,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:48,3582799,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:49,12168562,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:5,4364147,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:51,628861,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:52,185924,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:53,2542551,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:54,7024269,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:55,2625315,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:56,1138014,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:57,4500220,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:58,7926384,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:59,4613700,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:6,5196379,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:61,4969327,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:62,840002,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:63,1201631,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:64,5897625,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:65,1694513,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:66,3882671,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:67,44423920,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:68,9521058,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:69,3091348,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:7,3136626,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:70,4899032,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:71,3793169,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:72,1628243,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:74,999753,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:75,6629445,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:76,9559461,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:77,3549732,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:78,5095001,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:8,474169,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:80,998594,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:81,5271809,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:82,7122193,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:84,6538085,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:86,2667001,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:87,4569396,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:88,11530931,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:89,7484839,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:90,309014,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:91,1696502,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:92,8869027,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:93,776133,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:94,4278469,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:96,11236402,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:97,2955371,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:98,2192433,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2000,2000,CHN:99,4853572,"people, estimate of a grid",estimate,ghs_pop
+Manchuria and Inner Mongolia,grid of 2000,2000,CHN:Heilongjiang,36416506,"people, estimate of a grid",estimate,ghs_pop
+Manchuria and Inner Mongolia,grid of 2000,2000,CHN:Inner Mongol,20208516,"people, estimate of a grid",estimate,ghs_pop
+Manchuria and Inner Mongolia,grid of 2000,2000,CHN:Jilin,27253540,"people, estimate of a grid",estimate,ghs_pop
+Manchuria and Inner Mongolia,grid of 2000,2000,CHN:Liaoning,42500916,"people, estimate of a grid",estimate,ghs_pop
+"Xinjiang, Tibet and Qinghai",grid of 2000,2000,CHN:Qinghai,1106148,"people, estimate of a grid",estimate,ghs_pop
+"Xinjiang, Tibet and Qinghai",grid of 2000,2000,CHN:Xinjiang,18718219,"people, estimate of a grid",estimate,ghs_pop
+"Xinjiang, Tibet and Qinghai",grid of 2000,2000,CHN:Xizang,2525538,"people, estimate of a grid",estimate,ghs_pop
+Korea,grid of 2000,2000,KOR:Chungcheong,4693596,"people, estimate of a grid",estimate,ghs_pop
+Korea,grid of 2000,2000,KOR:Gangwon,3095827,"people, estimate of a grid",estimate,ghs_pop
+Korea,grid of 2000,2000,KOR:Gyeonggi,12101380,"people, estimate of a grid",estimate,ghs_pop
+Korea,grid of 2000,2000,KOR:Gyeongsang,12968054,"people, estimate of a grid",estimate,ghs_pop
+Korea,grid of 2000,2000,KOR:Hamgyeong,6117240,"people, estimate of a grid",estimate,ghs_pop
+Korea,grid of 2000,2000,KOR:Hwanghae,4314397,"people, estimate of a grid",estimate,ghs_pop
+Korea,grid of 2000,2000,KOR:Jeolla,5829671,"people, estimate of a grid",estimate,ghs_pop
+Korea,grid of 2000,2000,KOR:Pyeongan,11299157,"people, estimate of a grid",estimate,ghs_pop
+Korea,grid of 2000,2000,KOR:Seoul,9585322,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,MDA:Cahul,115133,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,MDA:Causeni,272416,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,MDA:Cimişlia,116144,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,MDA:Comrat,281236,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,MDA:Edineţ,269261,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,MDA:Făleşti,102039,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,MDA:Hîncesti,986223,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,MDA:Orhei,472890,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,MDA:Rezina,229161,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,MDA:Rîşcani,234822,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,MDA:Sîngerei,402553,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,MDA:Teleneşti,157800,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,MDA:Ungheni,117397,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,MDA:Ștefan Vodă,446379,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Cherkasy,1420422,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Chernihiv,1279424,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Chernivtsi,897871,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Dnipropetrovs'k,3596094,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Donets'k,4890965,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Ivano-Frankivs'k,1440444,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Kharkiv,2940788,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Kherson,1204730,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Khmel'nyts'kyy,1434330,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Kiev,4428073,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Kirovohrad,1146575,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:L'viv,2646457,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Luhans'k,2556008,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Mykolayiv,1275294,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Odessa,2497086,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Poltava,1648653,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Rivne,1200765,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Sumy,1313831,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Ternopil',1169110,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Transcarpathia,1276867,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Vinnytsya,1810614,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Volyn,1049090,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Zaporizhzhya,1948426,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2000,2000,UKR:Zhytomyr,1405632,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,BLR:Brest,1447373,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,BLR:Gomel,1482116,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,BLR:Grodno,1059474,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,BLR:Minsk,3341918,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,BLR:Mogilev,1062690,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,BLR:Vitebsk,1247711,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:100,4273055,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:101,3975490,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:102,1232254,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:103,1565305,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:104,10803178,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:105,2086681,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:106,1364622,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:107,1908951,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:108,6295351,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:11,8180607,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:110,971156,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:111,1700402,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:112,5459230,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:113,532724,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:114,1135755,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:115,2505151,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:119,15374119,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:12,355153,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:120,1976889,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:122,1506610,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:124,4794748,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:125,13134621,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:126,7696190,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:127,4877011,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:128,965359,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:129,3566231,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:13,8237353,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:130,1660602,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:131,206114,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:132,840462,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:133,5558534,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:134,2667739,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:135,488285,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:136,4273713,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:137,2354531,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:138,1540865,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:139,4920915,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:14,7861424,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:140,3027265,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:141,1042101,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:142,859879,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:143,10017746,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:144,3313164,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:145,2936177,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:146,2106885,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:147,225555,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:148,182942,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:149,1748530,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:15,935591,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:150,602603,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:151,3296078,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:153,1764168,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:154,8501959,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:155,1694326,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:156,6463988,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:157,567502,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:158,13678546,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:159,7144420,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:16,8574582,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:160,1845412,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:162,2538989,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:163,476781,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:164,5413989,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:165,4624289,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:166,1903156,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:167,3473763,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:168,3414266,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:169,3918481,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:17,3948372,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:170,1174363,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:171,1585718,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:172,983834,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:173,2258154,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:176,1242537,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:177,301798,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:178,3066088,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:179,538580,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:18,12004441,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:181,10050771,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:182,1626258,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:183,2440368,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:184,1230911,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:185,9599508,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:186,5855177,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:187,2557335,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:188,11293200,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:189,5051316,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:19,16840082,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:190,117935,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:191,7961684,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:192,4060414,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:193,1653987,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:196,1975480,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:197,2204842,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:198,3333309,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:199,635132,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:200,9806951,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:201,1398518,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:202,2674849,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:203,691796,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:204,444153,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:205,3948857,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:206,2984842,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:207,7224819,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:208,33129756,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:209,1132030,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:21,3390365,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:210,4353160,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:211,1637023,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:212,274230,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:213,1183231,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:214,3579306,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:215,21945424,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:216,465275,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:217,349436,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:218,12960567,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:219,966304,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:22,1983734,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:220,838318,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:221,4660002,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:223,23751017,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:224,6529394,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:225,10265172,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:227,561177,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:228,7539233,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:229,6859258,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:23,6964370,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:231,1878484,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:232,14191812,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:233,2146484,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:234,7153174,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:235,3668889,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:236,681251,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:237,7274789,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:24,14206144,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:241,7333882,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:242,10370621,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:246,4280948,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:247,9750745,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:248,5010932,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:249,857942,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:250,14711315,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:252,4298598,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:254,416250,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:255,5283945,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:256,1056779,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:257,2812787,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:258,3646312,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:259,2728782,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:26,1640244,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:260,12350183,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:261,5676616,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:262,1372625,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:263,6197370,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:264,3724818,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:265,4925785,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:266,2653799,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:267,2483296,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:268,1984312,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:269,1351164,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:27,2288069,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:270,11146417,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:271,10257895,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:276,13195579,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:277,3483328,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:278,1227307,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:279,13662182,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:28,1257482,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:280,933135,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:281,3417464,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:282,1064409,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:283,7089446,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:284,1718188,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:285,250218,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:286,5902667,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:287,1894015,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:288,1815647,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:289,4926142,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:29,2708785,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:290,801624,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:291,2238138,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:292,4070965,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:293,4682888,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:294,5608319,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:295,3354402,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:296,90216,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:297,2741890,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:299,6580767,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:30,2343410,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:300,5045911,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:301,22065331,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:302,4813257,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:304,2216438,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:305,9194266,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:307,1363197,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:308,3838666,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:309,175677,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:310,1228420,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:311,9030254,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:313,2587937,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:314,22339734,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:315,4902339,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:316,5452269,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:317,5223795,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:318,1487661,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:319,4098342,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:32,7795070,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:321,3400084,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:33,2279686,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:35,6156434,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:36,4692765,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:37,1293435,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:38,3627057,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:39,9537203,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:40,1995374,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:41,4719833,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:42,1935146,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:44,2084490,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:46,3781903,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:47,348742,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:48,3622143,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:49,12664048,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:5,3849663,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:51,672059,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:52,226915,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:53,2558392,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:54,7943198,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:55,3344490,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:56,1013678,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:57,5840586,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:58,9790323,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:59,4317241,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:6,5217990,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:61,4348529,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:62,741873,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:63,1319395,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:64,7391607,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:65,1861033,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:66,4649172,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:67,60530240,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:68,8891601,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:69,4031808,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:7,3193171,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:70,5488070,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:71,3849479,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:72,1652940,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:74,1189292,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:75,6670696,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:76,10617356,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:77,3427361,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:78,6561311,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:8,505034,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:80,901857,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:81,6167595,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:82,8192024,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:84,7156451,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:86,3143771,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:87,4976835,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:88,11923320,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:89,5931589,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:90,295088,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:91,1766590,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:92,13436246,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:93,862837,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:94,4876708,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:96,13000839,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:97,3129596,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:98,2617289,"people, estimate of a grid",estimate,ghs_pop
+China,grid of 2020,2020,CHN:99,4641606,"people, estimate of a grid",estimate,ghs_pop
+Manchuria and Inner Mongolia,grid of 2020,2020,CHN:Heilongjiang,39386620,"people, estimate of a grid",estimate,ghs_pop
+Manchuria and Inner Mongolia,grid of 2020,2020,CHN:Inner Mongol,21527910,"people, estimate of a grid",estimate,ghs_pop
+Manchuria and Inner Mongolia,grid of 2020,2020,CHN:Jilin,27754312,"people, estimate of a grid",estimate,ghs_pop
+Manchuria and Inner Mongolia,grid of 2020,2020,CHN:Liaoning,45561729,"people, estimate of a grid",estimate,ghs_pop
+"Xinjiang, Tibet and Qinghai",grid of 2020,2020,CHN:Qinghai,1742322,"people, estimate of a grid",estimate,ghs_pop
+"Xinjiang, Tibet and Qinghai",grid of 2020,2020,CHN:Xinjiang,25398242,"people, estimate of a grid",estimate,ghs_pop
+"Xinjiang, Tibet and Qinghai",grid of 2020,2020,CHN:Xizang,3131496,"people, estimate of a grid",estimate,ghs_pop
+Korea,grid of 2020,2020,KOR:Chungcheong,5427161,"people, estimate of a grid",estimate,ghs_pop
+Korea,grid of 2020,2020,KOR:Gangwon,3281016,"people, estimate of a grid",estimate,ghs_pop
+Korea,grid of 2020,2020,KOR:Gyeonggi,16790452,"people, estimate of a grid",estimate,ghs_pop
+Korea,grid of 2020,2020,KOR:Gyeongsang,12971608,"people, estimate of a grid",estimate,ghs_pop
+Korea,grid of 2020,2020,KOR:Hamgyeong,6633331,"people, estimate of a grid",estimate,ghs_pop
+Korea,grid of 2020,2020,KOR:Hwanghae,5067522,"people, estimate of a grid",estimate,ghs_pop
+Korea,grid of 2020,2020,KOR:Jeolla,5425680,"people, estimate of a grid",estimate,ghs_pop
+Korea,grid of 2020,2020,KOR:Pyeongan,12353747,"people, estimate of a grid",estimate,ghs_pop
+Korea,grid of 2020,2020,KOR:Seoul,9571328,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,MDA:Cahul,133484,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,MDA:Causeni,205577,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,MDA:Cimişlia,88446,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,MDA:Comrat,183299,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,MDA:Edineţ,175931,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,MDA:Făleşti,75712,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,MDA:Hîncesti,759420,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,MDA:Orhei,338166,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,MDA:Rezina,183274,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,MDA:Rîşcani,176674,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,MDA:Sîngerei,279504,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,MDA:Teleneşti,112149,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,MDA:Ungheni,86565,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,MDA:Ștefan Vodă,259662,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Cherkasy,1197262,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Chernihiv,1000698,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Chernivtsi,865394,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Dnipropetrovs'k,3140446,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Donets'k,4136579,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Ivano-Frankivs'k,1387146,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Kharkiv,2652221,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Kherson,1042356,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Khmel'nyts'kyy,1241300,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Kiev,4547705,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Kirovohrad,916944,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:L'viv,2475804,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Luhans'k,2090888,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Mykolayiv,1132383,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Odessa,2359529,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Poltava,1372141,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Rivne,1166794,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Sumy,1058264,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Ternopil',1051090,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Transcarpathia,1262682,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Vinnytsya,1569311,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Volyn,1011797,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Zaporizhzhya,1718609,"people, estimate of a grid",estimate,ghs_pop
+"Russia, Ukraine, Belarus, Baltic",grid of 2020,2020,UKR:Zhytomyr,1209541,"people, estimate of a grid",estimate,ghs_pop
