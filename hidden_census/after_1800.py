@@ -253,13 +253,15 @@ class After:
         return min((x for x in self.anchors[i] if x.kind in KINDS), key=lambda x: (abs(x.year - y), x.sd), default=None)
 
     def at(self, y: int, ids=None) -> pd.DataFrame:
-        """People of every region in a year, the standard error (log scale), the part of its square that the land shares, the evidence and the closest number. split: the part of the error that comes from dividing a shared number, unit: that number, mates: the regions in it (units)."""
+        """People of every region in a year, the standard error (log scale), the part of its square that the land shares, the evidence and the closest number. split: the part of the error that comes from dividing a shared number, unit: that number, mates: the regions in it (units), most: the people of all of them, at the upper end of their range."""
         out = []
         for i in self.ids if ids is None else ids:
             m, v, c, _ = self._log(i, y)
             a, (e, u) = self.closest(i, y), self._split(i, y)
-            out.append((i, self.country[i], np.exp(m), np.sqrt(v), c, f"{a.kind} within {NEAR} years" if a and abs(a.year - y) <= NEAR else STEADY, a.year if a else np.nan, a.count if a else "", a.regions if a else 0, e, u, self.units.get(u)))
-        return pd.DataFrame(out, columns=["region_id", "country", "people", "sd", "shared", "evidence", "closest_count", "count", "regions_in_that_number", "split", "unit", "mates"])
+            mates = self.units.get(u)
+            most = np.exp(om.Z80 * np.sqrt(max(v - e ** 2, 0))) * sum(np.exp(self._log(j, y)[0]) for j in mates) if e else np.inf
+            out.append((i, self.country[i], np.exp(m), np.sqrt(v), c, f"{a.kind} within {NEAR} years" if a and abs(a.year - y) <= NEAR else STEADY, a.year if a else np.nan, a.count if a else "", a.regions if a else 0, e, u, mates, most))
+        return pd.DataFrame(out, columns=["region_id", "country", "people", "sd", "shared", "evidence", "closest_count", "count", "regions_in_that_number", "split", "unit", "mates", "most"])
 
 
 def whole(d: pd.DataFrame) -> tuple[float, float]:
@@ -275,6 +277,14 @@ def whole(d: pd.DataFrame) -> tuple[float, float]:
         alone = (1 - q) ** 2 * v + all_ - q ** 2 * v
         var += g.p.sum() ** 2 * max(together, 0) * (g.p ** 2 @ g.split ** 2) / (g.p ** 2 @ alone)
     return float(n), float(np.sqrt(var))
+
+
+def span(d: pd.DataFrame) -> tuple[float, float, float]:
+    """People of several regions of one land together, and the two ends of the range. A part of a shared number cannot be larger than the whole."""
+    n, sd = whole(d)
+    f = np.exp(om.Z80 * sd)
+    part = d.split.values > 0
+    return n, n / f, min(n * f, float(d.people[~part].sum() * f + d[part].groupby("unit").most.max().sum()) if part.any() else np.inf)
 
 
 @lru_cache

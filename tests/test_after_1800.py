@@ -46,6 +46,9 @@ def test_a_part_that_nobody_counted_is_unsure_but_the_whole_is_not(full):
     d = full.at(2020)
     never = ~d.region_id.isin(A.counted_alone())
     assert never.sum() == 65 and d.sd[never & (d.split > 0)].median() > 3 * d.sd[~never & (d.country != "China")].median()
+    e = om.table("estimates").query("year == 2020").set_index("region_id")
+    andorra = e[e.index.str.startswith("AND:")]
+    assert len(andorra) == 4 and andorra.high.max() < 1.1 * andorra.people.sum()      # a part is not larger than the whole
     assert "Nobody counted that part" in " ".join(om.people("IRL:Fingal", 2020)["notes"]) and "Nobody counted" not in " ".join(om.people("Yorkshire", 2000)["notes"])
 
 

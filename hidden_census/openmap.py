@@ -256,8 +256,8 @@ def _people_later(r, town, year: int) -> dict:
     x = m.at(year, [r.region_id]).iloc[0]
     _, _, _, lost = m._log(r.region_id, year)
     a, b = m._around(r.region_id, year)
-    f = np.exp(Z80 * x.sd)
-    out = dict(region_id=r.region_id, region=r.region, country=r.country, year=year, people=_three(x.people), low=_three(x.people / f), high=_three(x.people * f), hyde_people=_three(_hyde_later([r.region_id], year)[0]), interpolated=year not in YEARS, evidence=x.evidence)
+    _, low, high = A.span(x.to_frame().T.infer_objects())
+    out = dict(region_id=r.region_id, region=r.region, country=r.country, year=year, people=_three(x.people), low=_three(low), high=_three(high), hyde_people=_three(_hyde_later([r.region_id], year)[0]), interpolated=year not in YEARS, evidence=x.evidence)
     n = m.closest(r.region_id, year)
     if n:
         out.update(closest_count=int(round(n.year)), closest_kind=n.kind, years_to_closest_count=int(round(abs(n.year - year))), regions_in_that_unit=n.regions)
@@ -295,11 +295,10 @@ def _area_later(found: dict, r: pd.DataFrame, places: list, year: int) -> dict:
     for name, g in r.groupby("country"):
         m = A.of(name)
         d = m.at(year, list(g.region_id))
-        n, sd = A.whole(d)
-        f, near = np.exp(Z80 * sd), d.dropna(subset=["closest_count"])
+        (n, low, high), near = A.span(d), d.dropna(subset=["closest_count"])
         for i in d.region_id:
             lost |= set(m._log(i, year)[3])
-        each.append(dict(country=name, all_of_it=len(d) == int((table("regions").country == name).sum()), regions=len(d), people=n, low=n / f, high=n * f, hyde_people=_hyde_later(d.region_id, year).sum(), evidence=d.groupby("evidence").people.sum().idxmax(),
+        each.append(dict(country=name, all_of_it=len(d) == int((table("regions").country == name).sum()), regions=len(d), people=n, low=low, high=high, hyde_people=_hyde_later(d.region_id, year).sum(), evidence=d.groupby("evidence").people.sum().idxmax(),
                          closest_count=int(round(near.groupby("closest_count").people.sum().idxmax())) if len(near) else None, percent_with_a_close_count=share(d, d.evidence.str.startswith("count")), percent_with_a_close_number=share(d, d.evidence != A.STEADY)))
     x = pd.DataFrame(each)
     for k in ("people", "low", "high", "hyde_people"):
@@ -368,8 +367,8 @@ def country(name: str, year: int) -> dict:
     _covered(year)
     if year > 1800:
         A = _later()
-        n, sd = A.whole(A.of(c[0]).at(year, list(table("regions").query("country == @c[0]").region_id)))
-        return dict(country=c[0], year=int(year), people=_three(n), low=_three(n / np.exp(Z80 * sd)), high=_three(n * np.exp(Z80 * sd)), hyde_people=_three(_hyde_later(table("regions").query("country == @c[0]").region_id, year).sum()), interpolated=year not in YEARS)
+        n, low, high = A.span(A.of(c[0]).at(year, list(table("regions").query("country == @c[0]").region_id)))
+        return dict(country=c[0], year=int(year), people=_three(n), low=_three(low), high=_three(high), hyde_people=_three(_hyde_later(table("regions").query("country == @c[0]").region_id, year).sum()), interpolated=year not in YEARS)
     t = t[t.country == c[0]]
     out = dict(country=c[0], year=int(year), **_at(t, year))
     if year % 100:
@@ -772,10 +771,10 @@ def rebuild(years=YEARS) -> pd.DataFrame:
         for y in later:
             d = m.at(y)
             f = np.exp(Z80 * d.sd)
-            out.append(d.assign(year=y, low=d.people / f, high=d.people * f, closest_count=d.closest_count.round())[["region_id", "country", "year", "people", "low", "high", "evidence", "closest_count"]])
+            out.append(d.assign(year=y, low=d.people / f, high=np.minimum(d.people * f, d.most), closest_count=d.closest_count.round())[["region_id", "country", "year", "people", "low", "high", "evidence", "closest_count"]])
             for name, g in d.groupby("country"):
-                n, sd = A.whole(g)
-                lands.append(dict(country=name, year=y, people=n, low=n / np.exp(Z80 * sd), high=n * np.exp(Z80 * sd), hyde_people=_hyde_later(g.region_id, y).sum()))
+                n, low, high = A.span(g)
+                lands.append(dict(country=name, year=y, people=n, low=low, high=high, hyde_people=_hyde_later(g.region_id, y).sum()))
     m = pd.concat(out, ignore_index=True)
     m = m[m.year.isin(years)].reset_index(drop=True)
     m.attrs["countries"] = pd.DataFrame(lands)

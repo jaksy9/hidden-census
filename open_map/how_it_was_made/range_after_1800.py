@@ -1,4 +1,4 @@
-"""How wide must a range after 1800 be? It hides every number once, as tests_after_1800.py does, and looks for the DRIFT with which 80 % of the regions lie in their range. 20 seconds, writes nothing.
+"""How wide must a range after 1800 be? It hides every number once, as tests_after_1800.py does, and looks for the DRIFT with which 80 % of the regions lie in their range. 30 seconds, writes nothing.
 
     python open_map/how_it_was_made/range_after_1800.py
 

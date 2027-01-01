@@ -58,7 +58,7 @@ Up to 1800 we hid 72 counts of 24 countries like this ([tests.csv](tests.csv)). 
 | `countries.csv` | the country totals that are divided among the regions |
 | `counts.csv` | the 4,490 old numbers that the map up to 1800 uses (982 of them, from 1811 to 1871, also serve the years after 1800), with what was counted and the source (and 16 rests of country totals) |
 | `places.csv` | which regions of today lie in which old unit |
-| `counts_after_1800.csv`, `places_after_1800.csv` | the same after 1800: 6,927 counts, estimates and numbers out of data sets (column `kind`) |
+| `counts_after_1800.csv`, `places_after_1800.csv` | the same after 1800: 6,932 counts, estimates and numbers out of data sets (column `kind`) |
 | `totals_after_1800.csv` | ten published totals, for lands and years without a count |
 | `disasters.csv` | 102 rows: the great disasters of Europe from 1315 to 1945 and of East Asia from 1853 to 1961, with the share of people lost, low, high and source |
 | `sources.csv` | 131 sources with links and licences |
@@ -400,12 +400,12 @@ The map now goes on to 2020: **1850, 1900, 1950, 2000 and 2020**, and every year
 
 **The rule** ([after_1800.py](../hidden_census/after_1800.py)) is simpler than before 1800, because nearly every region was counted:
 1. Each region goes from its number of 1800 through every number after it. In between, its people change steadily, and the great disasters of the [list](disasters.csv) are steps.
-2. A number for several regions together is divided by the finer numbers of these regions from other years. 65 regions have no finer number in any year after 1800, so they are divided as in 1800: 41 on the Balkans (30 of them in Kosovo), 9 in Iceland, 6 in Ireland, 4 in Andorra, 3 in Luxembourg and 2 in Liechtenstein.
+2. A number for several regions together is divided by the finer numbers of these regions from other years. 65 regions have no finer number in any year after 1800, so they are divided as in 1800: 41 on the Balkans (30 of them in Kosovo), 9 in Iceland, 6 in Ireland, 4 in Andorra, 3 in Luxembourg and 2 in Liechtenstein. **Nobody counted their part,** so their ranges are wide: in 2020 the highest number is 15.1 times the lowest in the middle case. All regions of such a number together have a narrow range again.
 3. Where a whole land has no table for a year, a [published total](totals_after_1800.csv) says how many people lived there, and the numbers around it say where: China in 1875, 1900, 1925 and 1950, Korea in 1850 and 1950, Russia, Ukraine, Belarus and Moldova in 1950. In China in 1900 and 1925 and in some of the others, tables of other years lie within 15 years, and the total is used all the same.
 4. HYDE has no step of its own in this rule, but it is not quite out of it. It stands behind the number of 1800 wherever no count divides a land, and it helps to cut old districts at the borders of today: in Russia in 1858 and 1897, in old Austria in 1857, in other lands of the east around 1900, in Liaoning in 1919 and 1940, in Portugal in 1950, and for some numbers out of HANZE.
-5. Of two numbers of a region within 3 years, only the surer one counts. A count that holds less than half of a region is not used for it. Three numbers of HANZE for 1870 are left out (Rheinland-Pfalz, Saarland and Lubusz), because they do not fit the counts of 1849 and 1900, which also stand in the test below. In China in 1820, nine prefectures with 1.4 % of the people are left out, because the count covers less than half of each.
+5. Of two numbers of a region within 3 years, only the surer one counts. A count that holds less than half of a region is not used for it. Three numbers of HANZE for 1870 are left out (Rheinland-Pfalz, Saarland and Lubusz), because they do not fit the counts of 1849 and 1900, which also stand in the test below. In China in 1820, nine prefectures with 1.4 % of the people are left out, because the handbook covers less than half of each.
 
-**What the numbers rest on.** 6,932 numbers from 61 sources ([counts_after_1800.csv](counts_after_1800.csv)): 2,170 counts, 4,083 out of data sets and 679 estimates. How they were collected stands [here](../research/timespan/counts/README.md). Share of the people whose region has a number within 15 years, in percent:
+**What the numbers rest on.** 6,932 numbers from 61 sources ([counts_after_1800.csv](counts_after_1800.csv)): 1,910 counts, 4,083 out of data sets and 939 estimates. How they were collected stands [here](../research/timespan/counts/README.md). Share of the people whose region has a number within 15 years, in percent:
 
 | `evidence` | 1850 | 1900 | 1950 | 2000 | 2020 |
 |---|---:|---:|---:|---:|---:|
@@ -431,17 +431,18 @@ Each number was hidden once, together with every other number of its country and
 
 | Hidden | Our rule | The closest other number copied | HYDE | Ours is closer than HYDE | Our ranges held (should be 80 %) |
 |---|---:|---:|---:|---:|---:|
-| **real counts** with two units or more: 83 in 25 countries | **4.4 %** | 6.6 % | **10.0 %** | in 79 | 80 % |
-| everything, with the data sets and estimates: 235 in 28 countries | 3.9 % | 5.7 % | 7.7 % | in 185, 4 ties | 80 % |
-| real counts without the 7 that still help from behind | 4.5 % | 6.6 % | 9.9 % | in 72 of 76 | 81 % |
+| **real counts** with two units or more: 82 in 24 countries | **3.9 %** | 6.0 % | **9.5 %** | in 78 | 80 % |
+| everything, with the data sets and estimates: 235 in 28 countries | 3.9 % | 5.7 % | 7.7 % | in 185, 4 ties | 81 % |
+| real counts without the 7 that still help from behind | 4.0 % | 6.0 % | 9.4 % | in 71 of 75 | 81 % |
 
 - **HYDE is better for four real counts:** the three departments that came to France in 1860, in 1861 (6.4 against 1.7 %), Austria in 1816 (3.3 against 3.1 %), and the republics of the Soviet Union in 1959 (2.6 against 1.9 %) and 1970 (2.4 against 2.2 %). Among the other numbers it is better 42 times, most often in Austria (6) and Iceland (5).
 - **Seven counts still help from behind** (column `behind_1800`). Their districts of 1849, 1857, 1858 and 1897 showed how the old lands of Russia, Galicia, Transylvania, Croatia and Silesia lie in the regions of today, also for the map of 1800. So their tests are easier than they look. The third row leaves them out.
 - **This is no contest.** HYDE itself was made with many of the later censuses, and between its years (1800, 1850, 1900, 1950, 2000, 2020) we took steady growth.
 - **The second row says less.** A number out of HANZE is hidden there and worked out partly from other numbers out of HANZE.
-- **Totals:** in the middle case the sum of a hidden real count with two units or more is 5.7 % off, HYDE 7.3 %. With everything it is 5.8 and 6.3 %. The worst real count among them is the north-west of Turkey in 1927 (50 % too many), the worst estimate Manchuria and Inner Mongolia in 1850 (79 % too many). Counts with one unit are often further off: Mongolia in 1950 (125 % too many), Melilla in 1900 (90 % too many) and Austrian Silesia in 1900 (52 % too many).
-- **The great disasters do not help to say where people lived:** 4.4 % with and without them.
-- **The width of the ranges was fitted on these same hidden numbers,** so that they hold 80 % is no surprise. It came out nearly the same with any one country left out, and we took it a little wider ([range_after_1800.py](how_it_was_made/range_after_1800.py)). This counts every country the same. If every number counts the same, the ranges up to 1900 hold 87 % and those after 1900 only 75 %, because China has many numbers there. The ranges are too narrow in Mongolia, in Xinjiang, Tibet and Qinghai, Iceland, Ireland, China, Korea, the Balkans and Manchuria.
+- **Totals:** in the middle case the sum of a hidden real count with two units or more is 5.5 % off, HYDE 7.3 %. With everything it is 5.8 and 6.3 %. The worst real count among them is the north-west of Turkey in 1927 (50 % too many), the worst estimate Manchuria and Inner Mongolia in 1850 (79 % too many). Counts with one unit are often further off: Mongolia in 1950 (125 % too many), Melilla in 1900 (90 % too many) and Austrian Silesia in 1900 (52 % too many).
+- **The great disasters do not help to say where people lived:** 3.9 % with and without them.
+- **The width of the ranges was fitted on these same hidden numbers,** so that they hold 80 % is no surprise. It came out nearly the same with any one country left out, and we took it a little wider ([range_after_1800.py](how_it_was_made/range_after_1800.py)). This counts every country the same. If every number counts the same, the ranges up to 1900 hold 88 % and those after 1900 only 76 %, because China has many numbers there. The ranges are too narrow in Mongolia, in Xinjiang, Tibet and Qinghai, Iceland, Ireland, China, Korea, the Balkans and Manchuria.
+- **Regions that nobody counted alone** cannot be tested themselves. So we took regions with a number of their own, put 3 or 8 neighbours together as if only their sum were known, and let the map divide it as in 1800. After 1900 the middle miss of a region is then 22 and 36 %, and the ranges hold 84 and 77 %. Their width after 1900 was set with this test.
 - **The rule of the years before 1800**, which mixes in HYDE's pattern, does a little worse on the same hidden numbers outside China: 4.7 against 3.9 % on 82 real counts, and 3.9 against 3.7 % on all 228 ([old_rule_after_1800.py](how_it_was_made/old_rule_after_1800.py)).
 
 All countries. Percent of the people in the wrong unit, mean of the tests of a country. Only numbers with two units or more are counted here: with one unit there is nothing to put in the wrong place ("-").
@@ -449,17 +450,17 @@ All countries. Percent of the people in the wrong unit, mean of the tests of a c
 | Country | Real counts hidden | Ours | HYDE | All numbers hidden | Ours | HYDE | Ranges held, % |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Austria | 1 | 3.3 | 3.1 | 7 | 3.2 | 1.2 | 95 |
-| Balkans | 8 | 8.0 | 22.5 | 24 | 5.8 | 15.3 | 69 |
-| Belgium and Luxembourg | 1 | 1.6 | 2.5 | 6 | 2.2 | 2.5 | 96 |
-| China | 1 | 17.0 | 22.4 | 7 | 9.7 | 11.8 | 65 |
+| Balkans | 8 | 8.0 | 22.5 | 24 | 5.8 | 15.3 | 70 |
+| Belgium and Luxembourg | 1 | 1.6 | 2.5 | 6 | 2.2 | 2.5 | 93 |
+| China | 0 | - | - | 7 | 9.7 | 11.8 | 67 |
 | Czech lands and Slovakia | 1 | 3.8 | 10.0 | 7 | 3.3 | 5.5 | 90 |
 | Denmark | 1 | 0.2 | 9.2 | 8 | 1.7 | 6.0 | 97 |
-| England and Wales | 3 | 5.1 | 16.8 | 5 | 3.9 | 12.0 | 86 |
-| Finland | 1 | 10.3 | 17.9 | 8 | 3.8 | 12.1 | 78 |
+| England and Wales | 3 | 5.1 | 16.8 | 5 | 3.9 | 12.0 | 87 |
+| Finland | 1 | 10.3 | 17.9 | 8 | 3.8 | 12.1 | 77 |
 | France | 6 | 2.3 | 2.2 | 11 | 2.7 | 2.9 | 93 |
 | Germany | 2 | 3.0 | 10.1 | 7 | 3.1 | 5.2 | 81 |
 | Hungary | 1 | 5.9 | 7.4 | 6 | 3.8 | 4.7 | 91 |
-| Iceland | 0 | - | - | 6 | 6.8 | 5.3 | 54 |
+| Iceland | 0 | - | - | 6 | 6.8 | 5.3 | 46 |
 | Ireland | 11 | 2.9 | 14.7 | 11 | 2.9 | 14.7 | 57 |
 | Italy | 4 | 2.4 | 12.6 | 11 | 2.5 | 10.8 | 97 |
 | Japan | 5 | 3.9 | 10.9 | 10 | 3.0 | 12.2 | 85 |
@@ -473,13 +474,13 @@ All countries. Percent of the people in the wrong unit, mean of the tests of a c
 | Portugal | 2 | 3.2 | 7.5 | 5 | 3.7 | 6.4 | 85 |
 | Romania | 3 | 3.2 | 4.7 | 7 | 3.1 | 3.8 | 76 |
 | Russia, Ukraine, Belarus, Baltic | 12 | 4.4 | 11.7 | 22 | 4.3 | 10.3 | 75 |
-| Scotland | 3 | 4.7 | 20.0 | 5 | 3.9 | 15.8 | 84 |
+| Scotland | 3 | 4.7 | 20.0 | 5 | 3.9 | 15.8 | 85 |
 | Spain | 1 | 3.4 | 3.9 | 6 | 3.9 | 3.4 | 84 |
 | Sweden | 5 | 2.8 | 7.1 | 7 | 2.7 | 7.3 | 89 |
-| Switzerland | 2 | 2.2 | 5.4 | 7 | 2.7 | 6.4 | 90 |
+| Switzerland | 2 | 2.2 | 5.4 | 7 | 2.7 | 6.4 | 89 |
 | Xinjiang, Tibet and Qinghai | 0 | - | - | 4 | 6.1 | 8.0 | 38 |
 
-**Too few real counts for a test:** Iceland, Malta, Mongolia, Manchuria and Inner Mongolia, and Xinjiang, Tibet and Qinghai have none. Austria, Belgium and Luxembourg, China, the Czech lands and Slovakia, Denmark, Finland, Hungary, Korea, Norway and Spain have one. Mongolia and Malta are one region each.
+**Too few real counts for a test:** Iceland, Malta, China, Mongolia, Manchuria and Inner Mongolia, and Xinjiang, Tibet and Qinghai have none. Austria, Belgium and Luxembourg, the Czech lands and Slovakia, Denmark, Finland, Hungary, Korea, Norway and Spain have one. Mongolia and Malta are one region each.
 
 ### Great disasters after 1800
 
@@ -487,18 +488,19 @@ All countries. Percent of the people in the wrong unit, mean of the tests of a c
 
 - 33 rates by province come from two research papers: Cao Shuji 2005 for China from 1853 to 1879 and from 1959 to 1961, and Levchuk and others 2020 for the Soviet famine of 1932 to 1934. jaksy9 decided on 1 January 2027 that they go in with both papers named. If an author objects, they come out again.
 - **Inside a province the losses were uneven.** Where the paper names prefectures that were spared, the dead stand on the others: Jiangsu and Anhui in the Taiping war, Gansu in the war of 1862 to 1873, Henan in the famine of 1876. Otherwise every prefecture of a province has the same rate. For Anhui, Gansu and Henan the paper also prints a rate for every prefecture (from 18 to 94 % in Anhui). We do not use them, because jaksy9 was asked for rates by province only.
-- **Missing:** the Russian civil war and the famine of 1921, the war of 1937 to 1945 in China, Japan's losses in 1945, and all flights and expulsions, such as those after 1945. The world wars are listed only for the Serbia and the Romania of that time (1914 to 1918), and for Poland, the western Soviet Union, Yugoslavia, Greece and Hungary (1939 to 1945). Other countries are missing, among them Germany, Austria and Turkey.
+- **Missing:** the Taiping war in Hunan (by the same paper about 2 million dead, 9.2 %), the provinces of China that lost less than 3.4 % from 1959 to 1961, the Russian civil war and the famine of 1921, the war of 1937 to 1945 in China, Japan's losses in 1945, and all flights and expulsions, such as those after 1945. The world wars are listed only for the Serbia and the Romania of that time (1914 to 1918), and for Poland, the western Soviet Union, Yugoslavia, Greece and Hungary (1939 to 1945). Other countries are missing, among them Germany, Austria and Turkey.
 
 ### What is weak after 1800
 
-- **China** has no count after 1820 that we may use. Its numbers of 1850 are estimates, and those of 1910 and 1919 are old tables that missed many people and contradict each other. So we raised both to a total (steady growth between our totals of 1900 and 1925, which are the middle of Gapminder and McEvedy and Jones 1978, less Taiwan and the lands that a table leaves out), and gave every province the middle of the two (column `raised_by`). In 1919 this takes Jiangsu, Guangxi, Fujian and Zhejiang a little below their table. The registers of Korea in 1911 and 1938 are raised in the same way, by 19 and 5 %, to totals between those of Cha and Kim 2012 for 1910, 1915, 1935 and 1940. Korea's total of 1850 is an estimate of Kwon and Shin 1977 (16.4 million). Gapminder has 14.0 million, McEvedy and Jones 9 million. Around 1950 there is only a rough grid of 1975 and the total of the United Nations, so where people lived in 1950 is steady change between 1919 and 1975. Places that grew fast before 1950 are probably too low: the prefecture with Shanghai has 2.8 million on our map in 1950, and 3.8 million in HYDE.
+- **65 regions have no number of their own after 1800** (point 2 of the rule). Their part is that of the map of 1800. Where a capital drew the people of a whole country, as in Iceland, even the wide ranges can miss. A count for them would help more than any better rule.
+- **China** has no count after 1800 that we may use. In 1820 every province has the number of Broadberry and Guan 2026, between theirs of 1770 and 1850, and only inside a province the handbook of that year divides. Its numbers of 1850 are estimates too, and those of 1910 and 1919 are old tables that missed many people and contradict each other. So we raised both to a total (steady growth between our totals of 1900 and 1925, which are the middle of Gapminder and McEvedy and Jones 1978, less Taiwan and the lands that a table leaves out), and gave every province the middle of the two (column `raised_by`). In 1919 this takes Jiangsu, Guangxi, Fujian and Zhejiang a little below their table. The registers of Korea in 1911 and 1938 are raised in the same way, by 19 and 5 %, to totals between those of Cha and Kim 2012 for 1910, 1915, 1935 and 1940. Korea's total of 1850 is an estimate of Kwon and Shin 1977 (16.4 million). Gapminder has 14.0 million, McEvedy and Jones 9 million. Around 1950 there is only a rough grid of 1975 and the total of the United Nations, so where people lived in 1950 is steady change between 1919 and 1975. Places that grew fast before 1950 are probably too low: the prefecture with Shanghai has 2.8 million on our map in 1950, and 3.8 million in HYDE.
 - **2020 in China, Ukraine, Belarus, Moldova and Korea** comes from the grid GHS-POP. In the middle case it is about 6 % away from China's own census ([how good it is](../research/timespan/counts/rest/README.md#how-good-is-the-grid)).
 - **HANZE in the years before 1950** is often a later census moved back with one growth rate, above all in the Balkans, Slovakia, Lithuania and a part of Poland ([where](../research/timespan/README.md#what-hanze-really-counted)).
 - **Jumps after 1800.** In 29 regions the number of 1800 and the first number after it may not fit together: there the region grows at least twice as much as its country, or at most half as much. `people` and `area` say so. In Albania: Kukës. In Greece: Central Greece, the Ionian Islands, and the islands of the north and the south Aegean. In China: Heilongjiang and Maogong. In Russia: Chelyabinsk, Kalmykia, Khanty-Mansiysk, Krasnodar, Nenets and Stavropol. In Ukraine: Kherson and Zaporizhzhia. In Turkey, where our map has only a strip of some of them: Balıkesir, Bursa, Yalova and Kırklareli. Then Ialomița, Ștefan Vodă, Świętokrzyskie, Central Finland, Melilla, North Lanarkshire, Blaenau Gwent, Caerphilly, Cardiff and Newport. In South Wales and Lanarkshire the old counties as a whole did grow fast. How their people of 1800 lay inside them is less sure. In Tibet, Istanbul and the rest of Manchuria the number of 1800 rests on no count, and Suceava is probably too low in 1800.
 
 To repeat it: [how_it_was_made](how_it_was_made/README.md#the-years-after-1800).
 
-Made with the code of commit `3db1958ee93b1042d7b94e29241fba856ab1fbdd`. Private data set: HYDE's own files (`maps/HYDE 3.5/`) at `d7aff8afe52c5f52cf18f21adf7874fc94221431`. Private project files: the list of cells in the archive `2 full map, cells4.zip` (SHA-256 begins `f42544ddef753e96`), only for the column of HYDE. The counts come from the tables in [research/timespan/counts](../research/timespan/counts/README.md), which name theirs.
+Made with the code of commit `2d88f34ca1fc7864b8d14d088ffe3c7c7c714754`. Private data set: HYDE's own files (`maps/HYDE 3.5/`) at `d7aff8afe52c5f52cf18f21adf7874fc94221431`. Private project files: the list of cells in the archive `2 full map, cells4.zip` (SHA-256 begins `f42544ddef753e96`), only for the column of HYDE. The counts come from the tables in [research/timespan/counts](../research/timespan/counts/README.md), which name theirs.
 
 ## How it differs from the full map
 

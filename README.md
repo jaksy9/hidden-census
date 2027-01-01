@@ -15,7 +15,7 @@ python -m hidden_census people Florence 1600      # add --json for programs
 python -m hidden_census hide Italy 1595           # hide a count, work it out from the others
 ```
 
-On 72 hidden counts of 24 countries it puts 9.2 % of the people into the wrong region, HYDE 14.3 %. It is closer than HYDE in 65 of them. After 1800 it is 4.4 against 10.0 % on 83 hidden counts of 25 countries, closer in 79 ([all countries, and what is weak](open_map/README.md#the-years-after-1800-since-1-january-2027)).
+On 72 hidden counts of 24 countries it puts 9.2 % of the people into the wrong region, HYDE 14.3 %. It is closer than HYDE in 65 of them. After 1800 it is 3.9 against 9.5 % on 82 hidden counts of 24 countries, closer in 78 ([all countries, and what is weak](open_map/README.md#the-years-after-1800-since-1-january-2027)).
 
 You can ask for any year from 1000 to 2020. Between two years of the map the numbers follow steady growth and a short list of great disasters, such as the Black Death ([how we tested this](research/simulation/README.md)).
 

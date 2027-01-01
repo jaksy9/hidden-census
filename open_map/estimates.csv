@@ -1284,9 +1284,9 @@ KOS:Dečani,Dečani,Balkans,1700,2580,654,10200,2630,before the first count,1525
 KOS:Dečani,Dečani,Balkans,1800,3660,812,16500,3100,before the first count,1525,275
 KOS:Dečani,Dečani,Balkans,1850,5350,1230,23300,4440,steady change,1900,50
 KOS:Dečani,Dečani,Balkans,1900,7810,1870,32600,9310,estimate within 15 years,1900,0
-KOS:Dečani,Dečani,Balkans,1950,16500,2210,123000,14800,data set within 15 years,1950,0
-KOS:Dečani,Dečani,Balkans,2000,42400,5570,323000,40200,data set within 15 years,2000,0
-KOS:Dečani,Dečani,Balkans,2020,38900,5070,299000,39000,data set within 15 years,2020,0
+KOS:Dečani,Dečani,Balkans,1950,16500,2210,88200,14800,data set within 15 years,1950,0
+KOS:Dečani,Dečani,Balkans,2000,42400,5570,227000,40200,data set within 15 years,2000,0
+KOS:Dečani,Dečani,Balkans,2020,38900,5070,208000,39000,data set within 15 years,2020,0
 KOS:Dragaš,Dragaš,Balkans,1000,1940,417,9040,1010,before the first count,1525,525
 KOS:Dragaš,Dragaš,Balkans,1100,2670,649,11000,1110,before the first count,1525,425
 KOS:Dragaš,Dragaš,Balkans,1200,2420,574,10200,3160,before the first count,1525,325
@@ -1298,9 +1298,9 @@ KOS:Dragaš,Dragaš,Balkans,1700,2790,727,10700,1590,before the first count,1525
 KOS:Dragaš,Dragaš,Balkans,1800,4290,1010,18300,3060,before the first count,1525,275
 KOS:Dragaš,Dragaš,Balkans,1850,6980,1760,27700,4770,steady change,1900,50
 KOS:Dragaš,Dragaš,Balkans,1900,11400,3070,42000,10300,estimate within 15 years,1900,0
-KOS:Dragaš,Dragaš,Balkans,1950,26900,4310,168000,16800,data set within 15 years,1950,0
-KOS:Dragaš,Dragaš,Balkans,2000,77700,12200,494000,46200,data set within 15 years,2000,0
-KOS:Dragaš,Dragaš,Balkans,2020,79200,12400,507000,45300,data set within 15 years,2020,0
+KOS:Dragaš,Dragaš,Balkans,1950,26900,4310,124000,16800,data set within 15 years,1950,0
+KOS:Dragaš,Dragaš,Balkans,2000,77700,12200,357000,46200,data set within 15 years,2000,0
+KOS:Dragaš,Dragaš,Balkans,2020,79200,12400,364000,45300,data set within 15 years,2020,0
 KOS:Glogovac,Glogovac,Balkans,1000,2940,728,11900,2590,before the first count,1525,525
 KOS:Glogovac,Glogovac,Balkans,1100,4540,1300,15800,2830,before the first count,1525,425
 KOS:Glogovac,Glogovac,Balkans,1200,3750,1020,13800,8250,before the first count,1525,325
@@ -1326,9 +1326,9 @@ KOS:Gnjilane,Gnjilane,Balkans,1700,8350,2950,23600,9860,before the first count,1
 KOS:Gnjilane,Gnjilane,Balkans,1800,12300,3960,38000,12700,before the first count,1525,275
 KOS:Gnjilane,Gnjilane,Balkans,1850,16000,5720,44800,16800,steady change,1900,50
 KOS:Gnjilane,Gnjilane,Balkans,1900,20800,8290,52400,31600,estimate within 15 years,1900,0
-KOS:Gnjilane,Gnjilane,Balkans,1950,38800,10900,138000,44900,data set within 15 years,1950,0
-KOS:Gnjilane,Gnjilane,Balkans,2000,74800,20600,272000,111000,data set within 15 years,2000,0
-KOS:Gnjilane,Gnjilane,Balkans,2020,59900,16400,219000,106000,data set within 15 years,2020,0
+KOS:Gnjilane,Gnjilane,Balkans,1950,38800,10900,109000,44900,data set within 15 years,1950,0
+KOS:Gnjilane,Gnjilane,Balkans,2000,74800,20600,209000,111000,data set within 15 years,2000,0
+KOS:Gnjilane,Gnjilane,Balkans,2020,59900,16400,167000,106000,data set within 15 years,2020,0
 KOS:Istok,Istok,Balkans,1000,4320,1210,15500,3890,before the first count,1525,525
 KOS:Istok,Istok,Balkans,1100,6620,2100,20800,4260,before the first count,1525,425
 KOS:Istok,Istok,Balkans,1200,5470,1650,18100,12400,before the first count,1525,325
@@ -1340,9 +1340,9 @@ KOS:Istok,Istok,Balkans,1700,6140,2010,18800,6120,before the first count,1525,17
 KOS:Istok,Istok,Balkans,1800,9250,2760,31000,9080,before the first count,1525,275
 KOS:Istok,Istok,Balkans,1850,12900,4270,39000,12500,steady change,1900,50
 KOS:Istok,Istok,Balkans,1900,18000,6640,48700,23700,estimate within 15 years,1900,0
-KOS:Istok,Istok,Balkans,1950,36100,9130,143000,33000,data set within 15 years,1950,0
-KOS:Istok,Istok,Balkans,2000,78500,19500,316000,78200,data set within 15 years,2000,0
-KOS:Istok,Istok,Balkans,2020,66100,16300,268000,73200,data set within 15 years,2020,0
+KOS:Istok,Istok,Balkans,1950,36100,9130,102000,33000,data set within 15 years,1950,0
+KOS:Istok,Istok,Balkans,2000,78500,19500,222000,78200,data set within 15 years,2000,0
+KOS:Istok,Istok,Balkans,2020,66100,16300,187000,73200,data set within 15 years,2020,0
 KOS:Kačanik,Kačanik,Balkans,1000,3290,843,12800,3390,before the first count,1525,525
 KOS:Kačanik,Kačanik,Balkans,1100,5090,1510,17200,3690,before the first count,1525,425
 KOS:Kačanik,Kačanik,Balkans,1200,4090,1140,14700,9550,before the first count,1525,325
@@ -1354,9 +1354,9 @@ KOS:Kačanik,Kačanik,Balkans,1700,4630,1400,15300,5330,before the first count,1
 KOS:Kačanik,Kačanik,Balkans,1800,6850,1870,25100,6950,before the first count,1525,275
 KOS:Kačanik,Kačanik,Balkans,1850,9830,3110,31000,9030,steady change,1900,50
 KOS:Kačanik,Kačanik,Balkans,1900,14100,5220,38100,15600,estimate within 15 years,1900,0
-KOS:Kačanik,Kačanik,Balkans,1950,29200,7670,111000,20600,data set within 15 years,1950,0
-KOS:Kačanik,Kačanik,Balkans,2000,80900,20900,312000,42300,data set within 15 years,2000,0
-KOS:Kačanik,Kačanik,Balkans,2020,77300,19900,300000,39400,data set within 15 years,2020,0
+KOS:Kačanik,Kačanik,Balkans,1950,29200,7670,72600,20600,data set within 15 years,1950,0
+KOS:Kačanik,Kačanik,Balkans,2000,80900,20900,201000,42300,data set within 15 years,2000,0
+KOS:Kačanik,Kačanik,Balkans,2020,77300,19900,192000,39400,data set within 15 years,2020,0
 KOS:Klina,Klina,Balkans,1000,2290,521,10100,2050,before the first count,1525,525
 KOS:Klina,Klina,Balkans,1100,3520,935,13300,2240,before the first count,1525,425
 KOS:Klina,Klina,Balkans,1200,2910,730,11600,6540,before the first count,1525,325
@@ -1368,9 +1368,9 @@ KOS:Klina,Klina,Balkans,1700,3260,892,11900,3220,before the first count,1525,175
 KOS:Klina,Klina,Balkans,1800,4960,1220,20100,4940,before the first count,1525,275
 KOS:Klina,Klina,Balkans,1850,6910,1760,27100,6800,steady change,1900,50
 KOS:Klina,Klina,Balkans,1900,9640,2550,36500,12900,estimate within 15 years,1900,0
-KOS:Klina,Klina,Balkans,1950,19300,2970,126000,18100,data set within 15 years,1950,0
-KOS:Klina,Klina,Balkans,2000,42100,6340,280000,42800,data set within 15 years,2000,0
-KOS:Klina,Klina,Balkans,2020,35500,5290,238000,40100,data set within 15 years,2020,0
+KOS:Klina,Klina,Balkans,1950,19300,2970,102000,18100,data set within 15 years,1950,0
+KOS:Klina,Klina,Balkans,2000,42100,6340,222000,42800,data set within 15 years,2000,0
+KOS:Klina,Klina,Balkans,2020,35500,5290,187000,40100,data set within 15 years,2020,0
 KOS:Kosovo Polje,Kosovo Polje,Balkans,1000,634,85,4680,528,before the first count,1525,525
 KOS:Kosovo Polje,Kosovo Polje,Balkans,1100,983,165,5870,578,before the first count,1525,425
 KOS:Kosovo Polje,Kosovo Polje,Balkans,1200,817,128,5230,1680,before the first count,1525,325
@@ -1396,9 +1396,9 @@ KOS:Kosovska Kamenica,Kosovska Kamenica,Balkans,1700,8280,2930,23400,10400,befor
 KOS:Kosovska Kamenica,Kosovska Kamenica,Balkans,1800,12100,3880,37500,12200,before the first count,1525,275
 KOS:Kosovska Kamenica,Kosovska Kamenica,Balkans,1850,15700,5590,44400,14700,steady change,1900,50
 KOS:Kosovska Kamenica,Kosovska Kamenica,Balkans,1900,20500,8080,52000,24400,estimate within 15 years,1900,0
-KOS:Kosovska Kamenica,Kosovska Kamenica,Balkans,1950,38200,10600,138000,29700,data set within 15 years,1950,0
-KOS:Kosovska Kamenica,Kosovska Kamenica,Balkans,2000,73600,20000,271000,58500,data set within 15 years,2000,0
-KOS:Kosovska Kamenica,Kosovska Kamenica,Balkans,2020,59000,15900,219000,52800,data set within 15 years,2020,0
+KOS:Kosovska Kamenica,Kosovska Kamenica,Balkans,1950,38200,10600,109000,29700,data set within 15 years,1950,0
+KOS:Kosovska Kamenica,Kosovska Kamenica,Balkans,2000,73600,20000,209000,58500,data set within 15 years,2000,0
+KOS:Kosovska Kamenica,Kosovska Kamenica,Balkans,2020,59000,15900,167000,52800,data set within 15 years,2020,0
 KOS:Kosovska Mitrovica,Kosovska Mitrovica,Balkans,1000,2940,727,11900,2520,before the first count,1525,525
 KOS:Kosovska Mitrovica,Kosovska Mitrovica,Balkans,1100,4530,1300,15800,2750,before the first count,1525,425
 KOS:Kosovska Mitrovica,Kosovska Mitrovica,Balkans,1200,3760,1020,13800,8020,before the first count,1525,325
@@ -1411,8 +1411,8 @@ KOS:Kosovska Mitrovica,Kosovska Mitrovica,Balkans,1800,6540,1760,24300,6600,befo
 KOS:Kosovska Mitrovica,Kosovska Mitrovica,Balkans,1850,8970,2540,31700,10100,steady change,1900,50
 KOS:Kosovska Mitrovica,Kosovska Mitrovica,Balkans,1900,12300,3690,41000,22400,estimate within 15 years,1900,0
 KOS:Kosovska Mitrovica,Kosovska Mitrovica,Balkans,1950,24300,4490,131000,37700,data set within 15 years,1950,0
-KOS:Kosovska Mitrovica,Kosovska Mitrovica,Balkans,2000,51000,9240,281000,111000,data set within 15 years,2000,0
-KOS:Kosovska Mitrovica,Kosovska Mitrovica,Balkans,2020,43300,7780,240000,110000,data set within 15 years,2020,0
+KOS:Kosovska Mitrovica,Kosovska Mitrovica,Balkans,2000,51000,9240,275000,111000,data set within 15 years,2000,0
+KOS:Kosovska Mitrovica,Kosovska Mitrovica,Balkans,2020,43300,7780,233000,110000,data set within 15 years,2020,0
 KOS:Leposavić,Leposavić,Balkans,1000,3610,953,13700,3810,before the first count,1525,525
 KOS:Leposavić,Leposavić,Balkans,1100,5400,1620,17900,4170,before the first count,1525,425
 KOS:Leposavić,Leposavić,Balkans,1200,4400,1250,15500,12100,before the first count,1525,325
@@ -1424,9 +1424,9 @@ KOS:Leposavić,Leposavić,Balkans,1700,4770,1460,15600,5990,before the first cou
 KOS:Leposavić,Leposavić,Balkans,1800,6760,1840,24800,5820,before the first count,1525,275
 KOS:Leposavić,Leposavić,Balkans,1850,9280,2670,32200,6470,steady change,1900,50
 KOS:Leposavić,Leposavić,Balkans,1900,12700,3880,41700,10000,estimate within 15 years,1900,0
-KOS:Leposavić,Leposavić,Balkans,1950,25100,4760,132000,11400,data set within 15 years,1950,0
-KOS:Leposavić,Leposavić,Balkans,2000,52700,9790,284000,19000,data set within 15 years,2000,0
-KOS:Leposavić,Leposavić,Balkans,2020,44700,8240,242000,16800,data set within 15 years,2020,0
+KOS:Leposavić,Leposavić,Balkans,1950,25100,4760,131000,11400,data set within 15 years,1950,0
+KOS:Leposavić,Leposavić,Balkans,2000,52700,9790,275000,19000,data set within 15 years,2000,0
+KOS:Leposavić,Leposavić,Balkans,2020,44700,8240,233000,16800,data set within 15 years,2020,0
 KOS:Lipljan,Lipljan,Balkans,1000,4570,1300,16100,3970,before the first count,1525,525
 KOS:Lipljan,Lipljan,Balkans,1100,7100,2300,21900,4340,before the first count,1525,425
 KOS:Lipljan,Lipljan,Balkans,1200,5870,1810,19000,12700,before the first count,1525,325
@@ -1452,9 +1452,9 @@ KOS:Mališevo,Mališevo,Balkans,1700,2540,642,10100,2460,before the first count,
 KOS:Mališevo,Mališevo,Balkans,1800,3890,881,17100,3910,before the first count,1525,275
 KOS:Mališevo,Mališevo,Balkans,1850,6330,1520,26300,5450,steady change,1900,50
 KOS:Mališevo,Mališevo,Balkans,1900,10300,2640,40200,10500,estimate within 15 years,1900,0
-KOS:Mališevo,Mališevo,Balkans,1950,24400,3610,165000,14800,data set within 15 years,1950,0
-KOS:Mališevo,Mališevo,Balkans,2000,70500,10200,485000,35200,data set within 15 years,2000,0
-KOS:Mališevo,Mališevo,Balkans,2020,71900,10400,498000,33000,data set within 15 years,2020,0
+KOS:Mališevo,Mališevo,Balkans,1950,24400,3610,124000,14800,data set within 15 years,1950,0
+KOS:Mališevo,Mališevo,Balkans,2000,70500,10200,357000,35200,data set within 15 years,2000,0
+KOS:Mališevo,Mališevo,Balkans,2020,71900,10400,364000,33000,data set within 15 years,2020,0
 KOS:Novo Brdo,Novo Brdo,Balkans,1000,607,80,4580,712,before the first count,1525,525
 KOS:Novo Brdo,Novo Brdo,Balkans,1100,934,153,5700,780,before the first count,1525,425
 KOS:Novo Brdo,Novo Brdo,Balkans,1200,745,112,4960,2270,before the first count,1525,325
@@ -1494,9 +1494,9 @@ KOS:Orahovac,Orahovac,Balkans,1700,4890,1500,15900,4410,before the first count,1
 KOS:Orahovac,Orahovac,Balkans,1800,7540,2120,26800,7530,before the first count,1525,275
 KOS:Orahovac,Orahovac,Balkans,1850,11000,3520,34500,11000,steady change,1900,50
 KOS:Orahovac,Orahovac,Balkans,1900,16100,5860,44100,22100,estimate within 15 years,1900,0
-KOS:Orahovac,Orahovac,Balkans,1950,34000,8570,135000,32700,data set within 15 years,1950,0
-KOS:Orahovac,Orahovac,Balkans,2000,87400,21700,352000,82300,data set within 15 years,2000,0
-KOS:Orahovac,Orahovac,Balkans,2020,80100,19800,325000,78300,data set within 15 years,2020,0
+KOS:Orahovac,Orahovac,Balkans,1950,34000,8570,88200,32700,data set within 15 years,1950,0
+KOS:Orahovac,Orahovac,Balkans,2000,87400,21700,227000,82300,data set within 15 years,2000,0
+KOS:Orahovac,Orahovac,Balkans,2020,80100,19800,208000,78300,data set within 15 years,2020,0
 KOS:Peć,Peć,Balkans,1000,5250,1550,17800,4690,before the first count,1525,525
 KOS:Peć,Peć,Balkans,1100,7970,2660,23900,5140,before the first count,1525,425
 KOS:Peć,Peć,Balkans,1200,6610,2100,20800,15000,before the first count,1525,325
@@ -1508,9 +1508,9 @@ KOS:Peć,Peć,Balkans,1700,7490,2580,21700,7380,before the first count,1525,175
 KOS:Peć,Peć,Balkans,1800,11000,3470,35200,10500,before the first count,1525,275
 KOS:Peć,Peć,Balkans,1850,15300,5500,42800,15200,steady change,1900,50
 KOS:Peć,Peć,Balkans,1900,21400,8820,51800,31600,estimate within 15 years,1900,0
-KOS:Peć,Peć,Balkans,1950,42900,12900,142000,49700,data set within 15 years,1950,0
-KOS:Peć,Peć,Balkans,2000,93400,27700,315000,135000,data set within 15 years,2000,0
-KOS:Peć,Peć,Balkans,2020,78700,23100,267000,131000,data set within 15 years,2020,0
+KOS:Peć,Peć,Balkans,1950,42900,12900,102000,49700,data set within 15 years,1950,0
+KOS:Peć,Peć,Balkans,2000,93400,27700,222000,135000,data set within 15 years,2000,0
+KOS:Peć,Peć,Balkans,2020,78700,23100,187000,131000,data set within 15 years,2020,0
 KOS:Podujevo,Podujevo,Balkans,1000,5400,1610,18200,4810,before the first count,1525,525
 KOS:Podujevo,Podujevo,Balkans,1100,8280,2790,24600,5260,before the first count,1525,425
 KOS:Podujevo,Podujevo,Balkans,1200,6850,2200,21300,15300,before the first count,1525,325
@@ -1523,8 +1523,8 @@ KOS:Podujevo,Podujevo,Balkans,1800,11600,3710,36500,11500,before the first count
 KOS:Podujevo,Podujevo,Balkans,1850,15900,5450,46400,16200,steady change,1900,50
 KOS:Podujevo,Podujevo,Balkans,1900,21800,8070,58900,32300,estimate within 15 years,1900,0
 KOS:Podujevo,Podujevo,Balkans,1950,43000,10600,174000,47800,data set within 15 years,1950,0
-KOS:Podujevo,Podujevo,Balkans,2000,129000,31200,533000,99300,data set within 15 years,2000,0
-KOS:Podujevo,Podujevo,Balkans,2020,126000,30300,525000,94600,data set within 15 years,2020,0
+KOS:Podujevo,Podujevo,Balkans,2000,129000,31200,529000,99300,data set within 15 years,2000,0
+KOS:Podujevo,Podujevo,Balkans,2020,126000,30300,517000,94600,data set within 15 years,2020,0
 KOS:Prizren,Prizren,Balkans,1000,2070,454,9410,1100,before the first count,1525,525
 KOS:Prizren,Prizren,Balkans,1100,2930,733,11700,1200,before the first count,1525,425
 KOS:Prizren,Prizren,Balkans,1200,2640,643,10800,3500,before the first count,1525,325
@@ -1536,9 +1536,9 @@ KOS:Prizren,Prizren,Balkans,1700,3190,866,11800,1730,before the first count,1525
 KOS:Prizren,Prizren,Balkans,1800,4890,1200,19900,4050,before the first count,1525,275
 KOS:Prizren,Prizren,Balkans,1850,7960,2120,29800,7460,steady change,1900,50
 KOS:Prizren,Prizren,Balkans,1900,12900,3770,44400,19900,estimate within 15 years,1900,0
-KOS:Prizren,Prizren,Balkans,1950,30700,5490,172000,40700,data set within 15 years,1950,0
-KOS:Prizren,Prizren,Balkans,2000,88600,15600,504000,145000,data set within 15 years,2000,0
-KOS:Prizren,Prizren,Balkans,2020,90300,15800,518000,152000,data set within 15 years,2020,0
+KOS:Prizren,Prizren,Balkans,1950,30700,5490,124000,40700,data set within 15 years,1950,0
+KOS:Prizren,Prizren,Balkans,2000,88600,15600,357000,145000,data set within 15 years,2000,0
+KOS:Prizren,Prizren,Balkans,2020,90300,15800,364000,152000,data set within 15 years,2020,0
 KOS:Priština,Priština,Balkans,1000,5870,1790,19300,4980,before the first count,1525,525
 KOS:Priština,Priština,Balkans,1100,9050,3120,26300,5450,before the first count,1525,425
 KOS:Priština,Priština,Balkans,1200,7520,2470,22800,15900,before the first count,1525,325
@@ -1550,9 +1550,9 @@ KOS:Priština,Priština,Balkans,1700,8630,3080,24200,7820,before the first count
 KOS:Priština,Priština,Balkans,1800,13100,4320,39900,13200,before the first count,1525,275
 KOS:Priština,Priština,Balkans,1850,18000,6430,50100,20700,steady change,1900,50
 KOS:Priština,Priština,Balkans,1900,24600,9660,62800,46300,estimate within 15 years,1900,0
-KOS:Priština,Priština,Balkans,1950,48600,13100,180000,78000,data set within 15 years,1950,0
-KOS:Priština,Priština,Balkans,2000,146000,38500,551000,227000,data set within 15 years,2000,0
-KOS:Priština,Priština,Balkans,2020,142000,37300,543000,224000,data set within 15 years,2020,0
+KOS:Priština,Priština,Balkans,1950,48600,13100,176000,78000,data set within 15 years,1950,0
+KOS:Priština,Priština,Balkans,2000,146000,38500,529000,227000,data set within 15 years,2000,0
+KOS:Priština,Priština,Balkans,2020,142000,37300,517000,224000,data set within 15 years,2020,0
 KOS:Srbica,Srbica,Balkans,1000,3970,1080,14600,3560,before the first count,1525,525
 KOS:Srbica,Srbica,Balkans,1100,6100,1900,19600,3890,before the first count,1525,425
 KOS:Srbica,Srbica,Balkans,1200,5030,1490,17000,11300,before the first count,1525,325
@@ -1564,9 +1564,9 @@ KOS:Srbica,Srbica,Balkans,1700,5640,1810,17600,5590,before the first count,1525,
 KOS:Srbica,Srbica,Balkans,1800,8580,2510,29300,8530,before the first count,1525,275
 KOS:Srbica,Srbica,Balkans,1850,11800,3720,37200,11600,steady change,1900,50
 KOS:Srbica,Srbica,Balkans,1900,16200,5550,47000,21900,estimate within 15 years,1900,0
-KOS:Srbica,Srbica,Balkans,1950,31900,7190,141000,30100,data set within 15 years,1950,0
-KOS:Srbica,Srbica,Balkans,2000,66900,14800,302000,69800,data set within 15 years,2000,0
-KOS:Srbica,Srbica,Balkans,2020,56700,12500,259000,65000,data set within 15 years,2020,0
+KOS:Srbica,Srbica,Balkans,1950,31900,7190,131000,30100,data set within 15 years,1950,0
+KOS:Srbica,Srbica,Balkans,2000,66900,14800,275000,69800,data set within 15 years,2000,0
+KOS:Srbica,Srbica,Balkans,2020,56700,12500,233000,65000,data set within 15 years,2020,0
 KOS:Suva Reka,Suva Reka,Balkans,1000,2620,625,11000,2000,before the first count,1525,525
 KOS:Suva Reka,Suva Reka,Balkans,1100,3940,1080,14300,2190,before the first count,1525,425
 KOS:Suva Reka,Suva Reka,Balkans,1200,3340,876,12700,6390,before the first count,1525,325
@@ -1578,9 +1578,9 @@ KOS:Suva Reka,Suva Reka,Balkans,1700,3810,1090,13300,3150,before the first count
 KOS:Suva Reka,Suva Reka,Balkans,1800,5870,1530,22500,5510,before the first count,1525,275
 KOS:Suva Reka,Suva Reka,Balkans,1850,9550,2770,32900,8230,steady change,1900,50
 KOS:Suva Reka,Suva Reka,Balkans,1900,15500,5050,47800,17200,estimate within 15 years,1900,0
-KOS:Suva Reka,Suva Reka,Balkans,1950,36800,7760,175000,26700,data set within 15 years,1950,0
-KOS:Suva Reka,Suva Reka,Balkans,2000,106000,22000,513000,71000,data set within 15 years,2000,0
-KOS:Suva Reka,Suva Reka,Balkans,2020,108000,22300,527000,68600,data set within 15 years,2020,0
+KOS:Suva Reka,Suva Reka,Balkans,1950,36800,7760,124000,26700,data set within 15 years,1950,0
+KOS:Suva Reka,Suva Reka,Balkans,2000,106000,22000,357000,71000,data set within 15 years,2000,0
+KOS:Suva Reka,Suva Reka,Balkans,2020,108000,22300,364000,68600,data set within 15 years,2020,0
 KOS:Uroševac,Uroševac,Balkans,1000,2380,550,10300,1980,before the first count,1525,525
 KOS:Uroševac,Uroševac,Balkans,1100,3750,1010,13900,2170,before the first count,1525,425
 KOS:Uroševac,Uroševac,Balkans,1200,3100,795,12100,6320,before the first count,1525,325
@@ -1592,9 +1592,9 @@ KOS:Uroševac,Uroševac,Balkans,1700,3570,1000,12700,3110,before the first count
 KOS:Uroševac,Uroševac,Balkans,1800,5610,1440,21900,5990,before the first count,1525,275
 KOS:Uroševac,Uroševac,Balkans,1850,8050,2310,28100,9430,steady change,1900,50
 KOS:Uroševac,Uroševac,Balkans,1900,11500,3730,35800,20800,estimate within 15 years,1900,0
-KOS:Uroševac,Uroševac,Balkans,1950,23900,5060,113000,34000,data set within 15 years,1950,0
-KOS:Uroševac,Uroševac,Balkans,2000,66200,13800,318000,95000,data set within 15 years,2000,0
-KOS:Uroševac,Uroševac,Balkans,2020,63300,13100,306000,93100,data set within 15 years,2020,0
+KOS:Uroševac,Uroševac,Balkans,1950,23900,5060,72600,34000,data set within 15 years,1950,0
+KOS:Uroševac,Uroševac,Balkans,2000,66200,13800,201000,95000,data set within 15 years,2000,0
+KOS:Uroševac,Uroševac,Balkans,2020,63300,13100,192000,93100,data set within 15 years,2020,0
 KOS:Vitina,Vitina,Balkans,1000,4140,1140,15000,4250,before the first count,1525,525
 KOS:Vitina,Vitina,Balkans,1100,6490,2050,20500,4650,before the first count,1525,425
 KOS:Vitina,Vitina,Balkans,1200,5230,1560,17500,13500,before the first count,1525,325
@@ -1606,9 +1606,9 @@ KOS:Vitina,Vitina,Balkans,1700,5800,1870,18000,6670,before the first count,1525,
 KOS:Vitina,Vitina,Balkans,1800,8670,2540,29600,9160,before the first count,1525,275
 KOS:Vitina,Vitina,Balkans,1850,11300,3500,36400,11900,steady change,1900,50
 KOS:Vitina,Vitina,Balkans,1900,14700,4850,44500,21400,estimate within 15 years,1900,0
-KOS:Vitina,Vitina,Balkans,1950,27400,5800,129000,28200,data set within 15 years,1950,0
-KOS:Vitina,Vitina,Balkans,2000,52700,10900,254000,62900,data set within 15 years,2000,0
-KOS:Vitina,Vitina,Balkans,2020,42200,8690,205000,57900,data set within 15 years,2020,0
+KOS:Vitina,Vitina,Balkans,1950,27400,5800,109000,28200,data set within 15 years,1950,0
+KOS:Vitina,Vitina,Balkans,2000,52700,10900,209000,62900,data set within 15 years,2000,0
+KOS:Vitina,Vitina,Balkans,2020,42200,8690,167000,57900,data set within 15 years,2020,0
 KOS:Vučitrn,Vučitrn,Balkans,1000,3450,897,13200,3010,before the first count,1525,525
 KOS:Vučitrn,Vučitrn,Balkans,1100,5310,1590,17700,3300,before the first count,1525,425
 KOS:Vučitrn,Vučitrn,Balkans,1200,4390,1250,15400,9620,before the first count,1525,325
@@ -1620,9 +1620,9 @@ KOS:Vučitrn,Vučitrn,Balkans,1700,4970,1530,16100,4740,before the first count,1
 KOS:Vučitrn,Vučitrn,Balkans,1800,7570,2130,26900,7570,before the first count,1525,275
 KOS:Vučitrn,Vučitrn,Balkans,1850,10400,3120,34600,10900,steady change,1900,50
 KOS:Vučitrn,Vučitrn,Balkans,1900,14300,4590,44200,21800,estimate within 15 years,1900,0
-KOS:Vučitrn,Vučitrn,Balkans,1950,28100,5770,137000,32700,data set within 15 years,1950,0
-KOS:Vučitrn,Vučitrn,Balkans,2000,59000,11900,293000,84300,data set within 15 years,2000,0
-KOS:Vučitrn,Vučitrn,Balkans,2020,50100,9990,251000,80800,data set within 15 years,2020,0
+KOS:Vučitrn,Vučitrn,Balkans,1950,28100,5770,131000,32700,data set within 15 years,1950,0
+KOS:Vučitrn,Vučitrn,Balkans,2000,59000,11900,275000,84300,data set within 15 years,2000,0
+KOS:Vučitrn,Vučitrn,Balkans,2020,50100,9990,233000,80800,data set within 15 years,2020,0
 KOS:Zubin Potok,Zubin Potok,Balkans,1000,1950,419,9060,2070,before the first count,1525,525
 KOS:Zubin Potok,Zubin Potok,Balkans,1100,2910,726,11600,2270,before the first count,1525,425
 KOS:Zubin Potok,Zubin Potok,Balkans,1200,2370,556,10100,6600,before the first count,1525,325
@@ -1662,9 +1662,9 @@ KOS:Đakovica,Đakovica,Balkans,1700,5000,1550,16200,4140,before the first count
 KOS:Đakovica,Đakovica,Balkans,1800,7640,2160,27000,7120,before the first count,1525,275
 KOS:Đakovica,Đakovica,Balkans,1850,11200,3590,34700,10900,steady change,1900,50
 KOS:Đakovica,Đakovica,Balkans,1900,16300,6000,44300,23600,estimate within 15 years,1900,0
-KOS:Đakovica,Đakovica,Balkans,1950,34400,8810,134000,38500,data set within 15 years,1950,0
-KOS:Đakovica,Đakovica,Balkans,2000,88600,22300,352000,108000,data set within 15 years,2000,0
-KOS:Đakovica,Đakovica,Balkans,2020,81200,20300,325000,106000,data set within 15 years,2020,0
+KOS:Đakovica,Đakovica,Balkans,1950,34400,8810,88200,38500,data set within 15 years,1950,0
+KOS:Đakovica,Đakovica,Balkans,2000,88600,22300,227000,108000,data set within 15 years,2000,0
+KOS:Đakovica,Đakovica,Balkans,2020,81200,20300,208000,106000,data set within 15 years,2020,0
 KOS:Štimlje,Štimlje,Balkans,1000,929,149,5780,730,before the first count,1525,525
 KOS:Štimlje,Štimlje,Balkans,1100,1350,256,7090,799,before the first count,1525,425
 KOS:Štimlje,Štimlje,Balkans,1200,1150,207,6380,2330,before the first count,1525,325
@@ -1676,9 +1676,9 @@ KOS:Štimlje,Štimlje,Balkans,1700,1280,254,6470,1150,before the first count,152
 KOS:Štimlje,Štimlje,Balkans,1800,1900,327,11000,1500,before the first count,1525,275
 KOS:Štimlje,Štimlje,Balkans,1850,2730,474,15700,1930,steady change,1900,50
 KOS:Štimlje,Štimlje,Balkans,1900,3910,689,22200,3420,estimate within 15 years,1900,0
-KOS:Štimlje,Štimlje,Balkans,1950,8100,702,93400,4490,data set within 15 years,1950,0
-KOS:Štimlje,Štimlje,Balkans,2000,22400,1910,264000,10000,data set within 15 years,2000,0
-KOS:Štimlje,Štimlje,Balkans,2020,21400,1810,254000,9250,data set within 15 years,2020,0
+KOS:Štimlje,Štimlje,Balkans,1950,8100,702,72600,4490,data set within 15 years,1950,0
+KOS:Štimlje,Štimlje,Balkans,2000,22400,1910,201000,10000,data set within 15 years,2000,0
+KOS:Štimlje,Štimlje,Balkans,2020,21400,1810,192000,9250,data set within 15 years,2020,0
 KOS:Štrpce,Štrpce,Balkans,1000,952,155,5860,538,before the first count,1525,525
 KOS:Štrpce,Štrpce,Balkans,1100,1310,247,6970,589,before the first count,1525,425
 KOS:Štrpce,Štrpce,Balkans,1200,1180,215,6490,1720,before the first count,1525,325
@@ -1690,9 +1690,9 @@ KOS:Štrpce,Štrpce,Balkans,1700,1340,270,6650,846,before the first count,1525,1
 KOS:Štrpce,Štrpce,Balkans,1800,2040,361,11500,1400,before the first count,1525,275
 KOS:Štrpce,Štrpce,Balkans,1850,2930,525,16300,2000,steady change,1900,50
 KOS:Štrpce,Štrpce,Balkans,1900,4200,766,23000,3920,estimate within 15 years,1900,0
-KOS:Štrpce,Štrpce,Balkans,1950,8700,793,95300,5640,data set within 15 years,1950,0
-KOS:Štrpce,Štrpce,Balkans,2000,24100,2160,269000,13700,data set within 15 years,2000,0
-KOS:Štrpce,Štrpce,Balkans,2020,23000,2050,259000,12900,data set within 15 years,2020,0
+KOS:Štrpce,Štrpce,Balkans,1950,8700,793,72600,5640,data set within 15 years,1950,0
+KOS:Štrpce,Štrpce,Balkans,2000,24100,2160,201000,13700,data set within 15 years,2000,0
+KOS:Štrpce,Štrpce,Balkans,2020,23000,2050,192000,12900,data set within 15 years,2020,0
 MKD:all,North Macedonia,Balkans,1000,156000,88500,274000,140000,before the first count,1525,525
 MKD:all,North Macedonia,Balkans,1100,156000,89100,272000,148000,before the first count,1525,425
 MKD:all,North Macedonia,Balkans,1200,177000,102000,308000,162000,before the first count,1525,325
@@ -16486,11 +16486,11 @@ AND:Encamp,Encamp,Spain,1500,659,68,6320,327,no old count,,
 AND:Encamp,Encamp,Spain,1600,870,91,8320,333,no old count,,
 AND:Encamp,Encamp,Spain,1700,777,81,7420,340,no old count,,
 AND:Encamp,Encamp,Spain,1800,1160,122,11100,654,no old count,,
-AND:Encamp,Encamp,Spain,1850,1290,123,13500,846,steady change,1950,100
-AND:Encamp,Encamp,Spain,1900,1440,114,18000,1040,steady change,1950,50
-AND:Encamp,Encamp,Spain,1950,1600,98,25800,1220,data set within 15 years,1950,0
-AND:Encamp,Encamp,Spain,2000,17000,1040,278000,11300,data set within 15 years,2000,0
-AND:Encamp,Encamp,Spain,2020,21400,1310,351000,12900,data set within 15 years,2020,0
+AND:Encamp,Encamp,Spain,1850,1290,123,11300,846,steady change,1950,100
+AND:Encamp,Encamp,Spain,1900,1440,114,8710,1040,steady change,1950,50
+AND:Encamp,Encamp,Spain,1950,1600,98,6420,1220,data set within 15 years,1950,0
+AND:Encamp,Encamp,Spain,2000,17000,1040,68400,11300,data set within 15 years,2000,0
+AND:Encamp,Encamp,Spain,2020,21400,1310,86100,12900,data set within 15 years,2020,0
 AND:La Massana,La Massana,Spain,1000,598,65,5440,323,no old count,,
 AND:La Massana,La Massana,Spain,1100,637,68,5890,329,no old count,,
 AND:La Massana,La Massana,Spain,1200,719,75,6810,336,no old count,,
@@ -16500,11 +16500,11 @@ AND:La Massana,La Massana,Spain,1500,846,88,8110,357,no old count,,
 AND:La Massana,La Massana,Spain,1600,1110,118,10400,364,no old count,,
 AND:La Massana,La Massana,Spain,1700,962,101,9180,372,no old count,,
 AND:La Massana,La Massana,Spain,1800,1480,156,14100,1030,no old count,,
-AND:La Massana,La Massana,Spain,1850,1650,172,15800,1670,steady change,1950,100
-AND:La Massana,La Massana,Spain,1900,1830,175,19200,2610,steady change,1950,50
-AND:La Massana,La Massana,Spain,1950,2040,166,25000,3930,data set within 15 years,1950,0
-AND:La Massana,La Massana,Spain,2000,21700,1750,269000,46500,data set within 15 years,2000,0
-AND:La Massana,La Massana,Spain,2020,27300,2200,340000,56300,data set within 15 years,2020,0
+AND:La Massana,La Massana,Spain,1850,1650,172,11300,1670,steady change,1950,100
+AND:La Massana,La Massana,Spain,1900,1830,175,8710,2610,steady change,1950,50
+AND:La Massana,La Massana,Spain,1950,2040,166,6420,3930,data set within 15 years,1950,0
+AND:La Massana,La Massana,Spain,2000,21700,1750,68400,46500,data set within 15 years,2000,0
+AND:La Massana,La Massana,Spain,2020,27300,2200,86100,56300,data set within 15 years,2020,0
 AND:Ordino,Ordino,Spain,1000,197,20,1920,92,no old count,,
 AND:Ordino,Ordino,Spain,1100,210,21,2050,94,no old count,,
 AND:Ordino,Ordino,Spain,1200,238,24,2310,96,no old count,,
@@ -16515,10 +16515,10 @@ AND:Ordino,Ordino,Spain,1600,352,36,3370,104,no old count,,
 AND:Ordino,Ordino,Spain,1700,322,33,3080,106,no old count,,
 AND:Ordino,Ordino,Spain,1800,468,49,4460,195,no old count,,
 AND:Ordino,Ordino,Spain,1850,521,42,6400,240,steady change,1950,100
-AND:Ordino,Ordino,Spain,1900,579,32,10200,275,steady change,1950,50
-AND:Ordino,Ordino,Spain,1950,644,23,17400,298,data set within 15 years,1950,0
-AND:Ordino,Ordino,Spain,2000,6870,251,188000,2510,data set within 15 years,2000,0
-AND:Ordino,Ordino,Spain,2020,8640,314,238000,2780,data set within 15 years,2020,0
+AND:Ordino,Ordino,Spain,1900,579,32,8710,275,steady change,1950,50
+AND:Ordino,Ordino,Spain,1950,644,23,6420,298,data set within 15 years,1950,0
+AND:Ordino,Ordino,Spain,2000,6870,251,68400,2510,data set within 15 years,2000,0
+AND:Ordino,Ordino,Spain,2020,8640,314,86100,2780,data set within 15 years,2020,0
 AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1000,740,90,6050,676,no old count,,
 AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1100,757,89,6420,690,no old count,,
 AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1200,810,90,7210,704,no old count,,
@@ -16528,11 +16528,11 @@ AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1500,792,82,7590,748,no ol
 AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1600,1040,109,9980,763,no old count,,
 AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1700,1040,110,9930,779,no old count,,
 AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1800,1380,145,13200,915,no old count,,
-AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1850,1530,155,15200,900,steady change,1950,100
-AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1900,1710,153,19000,830,steady change,1950,50
-AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1950,1900,142,25500,722,data set within 15 years,1950,0
-AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,2000,20200,1490,275000,4900,data set within 15 years,2000,0
-AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,2020,25500,1870,347000,5130,data set within 15 years,2020,0
+AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1850,1530,155,11300,900,steady change,1950,100
+AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1900,1710,153,8710,830,steady change,1950,50
+AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,1950,1900,142,6420,722,data set within 15 years,1950,0
+AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,2000,20200,1490,68400,4900,data set within 15 years,2000,0
+AND:Sant Julià de Lòria,Sant Julià de Lòria,Spain,2020,25500,1870,86100,5130,data set within 15 years,2020,0
 ESP:Albacete,Albacete,Spain,1000,62000,30000,128000,59400,before the first count,1510,510
 ESP:Albacete,Albacete,Spain,1100,67700,33500,137000,66800,before the first count,1510,410
 ESP:Albacete,Albacete,Spain,1200,79000,40300,155000,81700,before the first count,1510,310
@@ -17887,10 +17887,10 @@ LIE:Eschen,Eschen,Switzerland,1600,2760,923,8270,3740,no old count,,
 LIE:Eschen,Eschen,Switzerland,1700,3260,1080,9860,3820,no old count,,
 LIE:Eschen,Eschen,Switzerland,1800,4260,1400,13000,5210,no old count,,
 LIE:Eschen,Eschen,Switzerland,1850,4150,1890,9140,6070,steady change,1870,20
-LIE:Eschen,Eschen,Switzerland,1900,4140,1970,8680,7070,data set within 15 years,1900,0
-LIE:Eschen,Eschen,Switzerland,1950,7520,2620,21600,8230,data set within 15 years,1950,0
-LIE:Eschen,Eschen,Switzerland,2000,18000,6170,52400,20400,data set within 15 years,2000,0
-LIE:Eschen,Eschen,Switzerland,2020,21400,7280,62600,23800,data set within 15 years,2020,0
+LIE:Eschen,Eschen,Switzerland,1900,4140,1970,7860,7070,data set within 15 years,1900,0
+LIE:Eschen,Eschen,Switzerland,1950,7520,2620,14300,8230,data set within 15 years,1950,0
+LIE:Eschen,Eschen,Switzerland,2000,18000,6170,34200,20400,data set within 15 years,2000,0
+LIE:Eschen,Eschen,Switzerland,2020,21400,7280,40600,23800,data set within 15 years,2020,0
 LIE:Triesenberg,Triesenberg,Switzerland,1000,2080,816,5320,3030,no old count,,
 LIE:Triesenberg,Triesenberg,Switzerland,1100,2090,779,5590,3090,no old count,,
 LIE:Triesenberg,Triesenberg,Switzerland,1200,2260,828,6170,3150,no old count,,
@@ -17901,10 +17901,10 @@ LIE:Triesenberg,Triesenberg,Switzerland,1600,2320,739,7260,3420,no old count,,
 LIE:Triesenberg,Triesenberg,Switzerland,1700,2740,867,8690,3490,no old count,,
 LIE:Triesenberg,Triesenberg,Switzerland,1800,3530,1100,11300,4210,no old count,,
 LIE:Triesenberg,Triesenberg,Switzerland,1850,3440,1380,8570,4610,steady change,1870,20
-LIE:Triesenberg,Triesenberg,Switzerland,1900,3430,1400,8380,5050,data set within 15 years,1900,0
-LIE:Triesenberg,Triesenberg,Switzerland,1950,6230,1750,22200,5530,data set within 15 years,1950,0
-LIE:Triesenberg,Triesenberg,Switzerland,2000,14900,4100,54100,12900,data set within 15 years,2000,0
-LIE:Triesenberg,Triesenberg,Switzerland,2020,17700,4830,64800,14800,data set within 15 years,2020,0
+LIE:Triesenberg,Triesenberg,Switzerland,1900,3430,1400,7860,5050,data set within 15 years,1900,0
+LIE:Triesenberg,Triesenberg,Switzerland,1950,6230,1750,14300,5530,data set within 15 years,1950,0
+LIE:Triesenberg,Triesenberg,Switzerland,2000,14900,4100,34200,12900,data set within 15 years,2000,0
+LIE:Triesenberg,Triesenberg,Switzerland,2020,17700,4830,40600,14800,data set within 15 years,2020,0
 CHN:Qinghai,Qinghai,"Xinjiang, Tibet and Qinghai",1000,365000,128000,1050000,87900,no old count,,
 CHN:Qinghai,Qinghai,"Xinjiang, Tibet and Qinghai",1100,383000,194000,758000,217000,no old count,,
 CHN:Qinghai,Qinghai,"Xinjiang, Tibet and Qinghai",1200,401000,203000,792000,248000,no old count,,

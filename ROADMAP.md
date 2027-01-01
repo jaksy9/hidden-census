@@ -2,7 +2,7 @@
 
 **Goal.** The best open map of how many people lived where from 1000 to 2020, with honest ranges, that researchers and their AI use instead of HYDE.
 
-**What we have.** 1,282 regions of Europe and East Asia, 1000 to 2020, every number with a range and its sources. On 72 hidden counts up to 1800 it puts 9.2 % of the people into the wrong region, HYDE 14.3 %. After 1800 it is 4.4 and 10.0 % on 83.
+**What we have.** 1,282 regions of Europe and East Asia, 1000 to 2020, every number with a range and its sources. On 72 hidden counts up to 1800 it puts 9.2 % of the people into the wrong region, HYDE 14.3 %. After 1800 it is 3.9 and 9.5 % on 82.
 
 **What we do not build**
 - a game, or a simulation of single people
@@ -41,6 +41,7 @@ More of the world. Farmland last.
 
 ## Ideas
 Not decided. Add one line each.
+- A count after 1800 for the 65 regions that have none of their own: 30 in Kosovo, 11 more on the Balkans, 9 in Iceland, 6 in Ireland, 4 in Andorra, 3 in Luxembourg, 2 in Liechtenstein. Their part is that of 1800, and the censuses of these countries print it.
 - The counts of 1858 and 1897 (`research/timespan/counts/`) divide a district that a border of today cuts by HYDE alone, the map of 1800 by the middle of HYDE and land. So Chelyabinsk, Kalmykia and Nenets seem to jump between the two. Dividing both in the same way would end that. Until then `people` warns of such jumps.
 - China in the years 2 and 742 as counts. Zheng and Wu 2026 ([article](https://doi.org/10.1038/s41597-026-07086-6)) start from numbers by prefecture for both years. They take them from a collection (Liang 2008) and fill gaps of 742 with modern estimates, so the old books have to be read. The map begins in 1000 in every country, so this waits until it goes further back everywhere.
 - For task 4: the [official record](https://api.datacite.org/dois/10.6084/m9.figshare.30518417) of the data of Zheng and Wu 2026, with the borders of old prefectures, says CC BY 4.0. The page of the data names no licence, and `DATA_LICENCES.md` says so. By their article, the borders of 1820 come from CHGIS, which may not be passed on, and those of 2, 742 and 1102 were traced from the Historical Atlas of China. The authors were asked on 30 December 2026, and nothing is used before the rights are clear.
