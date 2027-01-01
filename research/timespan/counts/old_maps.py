@@ -55,9 +55,9 @@ for frontier in ("Serbia and Temeser Banat", "Serbian-Banat Military Frontier"):
     LANDS[frontier] = LANDS[frontier].replace("SRB", "SRB:Severno-B SRB:Srednje SRB:Južno-B SRB:Zapadno SRB:Sremski SRB:Grad")
 # Belgrade's land north of the Danube was marsh with hardly any people until 1945 (https://en.wikipedia.org/wiki/Pančevački_Rit)
 MARSH = {"Deutsch-Banater": "SRB:Grad Beograd"}
-# printed name: name on the map
+# printed name: name on the map. Of Silesia and Tyrol we take the maps of 1907 and 1908, because a few districts are drawn apart only from 1901, 1904 and 1906 on
 NAMES = {"Dobromil": "Bircza", "Lisko": "Lesko", "Saybusch": "Żywiec", "Stary Sambor": "Stare Miasto", "Limanova": "Limanowa", "Bielitz": "Bielietz", "Bielitz (Stadt)": "Bielietz (Stadt)"}
-TABLES = (("Galicia", "galicia_1900.csv", "1904-01-01"), ("Austrian Silesia", "silesia_1900.csv", "1907-01-01"), ("Tyrol", "tyrol_1900.csv", "1908-01-01"))
+TABLES = (("Galicia", "galicia_1900.csv", "1900-12-31"), ("Austrian Silesia", "silesia_1900.csv", "1907-01-01"), ("Tyrol", "tyrol_1900.csv", "1908-01-01"))
 
 
 def read(path):
