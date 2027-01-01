@@ -2127,7 +2127,7 @@ Balkans,part 1800,Vukovarsko-Srijemska,HRV:Vukovarsko-Srijemska,1.0
 Balkans,part 1800,Zadarska,HRV:Zadarska,1.0
 Balkans,part 1800,Zagrebacka,HRV:Zagrebacka,1.0
 Balkans,part 1800,Šibensko-Kninska,HRV:Šibensko-Kninska,1.0
-Balkans,part 1800,Cetinje,MNE:Cetinje,1.0
+Balkans,part 1800,Cetinje,MNE:Cetinje,0.748
 Balkans,part 1800,Južno-Banatski,SRB:Južno-Banatski,1.0
 Balkans,part 1800,Južno-Bački,SRB:Južno-Bački,1.0
 Balkans,part 1800,Severno-Banatski,SRB:Severno-Banatski,1.0
@@ -2232,6 +2232,7 @@ Balkans,part 1800,rest,KOS:Đakovica,1.0
 Balkans,part 1800,rest,KOS:Štimlje,1.0
 Balkans,part 1800,rest,KOS:Štrpce,1.0
 Balkans,part 1800,rest,MKD:all,1.0
+Balkans,part 1800,rest,MNE:Cetinje,0.252
 Balkans,part 1800,rest,MNE:Kolašin,1.0
 Balkans,part 1800,rest,MNE:Nikšic,1.0
 Balkans,part 1800,rest,MNE:Pljevlja,1.0
