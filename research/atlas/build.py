@@ -105,7 +105,7 @@ def olds(tab,pre):
     return q
 import russia_1795 as R17   # Russia, Ukraine, Belarus, the Baltic lands, Moldova, Galicia: every old province is divided by its districts of 1857 and 1858, not by HYDE
 BK={u:[None if a is None else a[0]/a[1]*1e5 for a in v] for u,(v,p) in O.RU.items()}; cf=pd.Series(h18[ced.values]).groupby(C.base.values[ced.values]).sum(); w17=R17.work_out({u:v[3] for u,v in BK.items()},{b:float(n/cf.sum()*(1-so)) for b,n in cf.items() if b in('RUS:Leningrad','RUS:Karelia')})
-print('Zyablovsky 1810 to Bruk and Kabuzan 1795, by large area:',{u:round(v,2) for u,v in w17['factor'].items()},'all',round(w17['general'],3)); ours=lambda b:b[:3] in R17.OURS and w17['cover'][b]>=.1
+print('Zyablovsky 1807 to Bruk and Kabuzan 1795, by large area:',{u:round(v,2) for u,v in w17['factor'].items()},'all',round(w17['general'],3)); ours=lambda b:b[:3] in R17.OURS and w17['cover'][b]>=.1
 assert not [b for b in w17['whole'] if b and b not in BASES.index],'regions of the districts that the map does not know'; ru={b:v for b,v in w17['whole'].items() if ours(b)}
 add('Russia','regions',[1678,1719,1782],{u:([(b,round(min(1,x),3)) for b,x in w17['big'][u][0] if ours(b) and x>=.0005],[None if x is None else x*w17['big'][u][1] for x in v[:3]]) for u,v in BK.items()},'RUS')
 add('Russia','governorates',[1795],{b:([(b,1.)],[v]) for b,v in ru.items()},'RUS'); print('Russian governorates, Galicia, Bessarabia and East Prussia around 1795:',round(sum(ru.values())/1e6,2),'million in',len(ru),'regions; part of every large area inside our map',{u:round(v[1],3) for u,v in w17['big'].items()})

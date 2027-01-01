@@ -21,7 +21,7 @@ import hyde_rows as H
 
 MAP = HERE.parent
 BEFORE = "72ec303"
-NEW_SOURCES = ("zyablovsky1810", "becher1841", "hassel1819")
+NEW_SOURCES = ("zyablovsky1807", "becher1841", "hassel1819")
 # country, count, units (None: all)
 ROWS = [(H.RUSSIA, "governorates", None), (H.RUSSIA, "regions", None), (H.RUSSIA, "part 1805", ("rest",)), ("Poland", "Prussian provinces", ("Subcarpathian", "Lesser Poland")), ("Romania", "districts", ("Suceava",))]
 

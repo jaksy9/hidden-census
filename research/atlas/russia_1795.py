@@ -2,9 +2,9 @@
 
     python research/atlas/russia_1795.py      shows the checks and the result. Needs only this repository
 
-Zyablovsky (1810) gives the people of every governorate around 1804 to 1809. Each of them is divided by its districts of 1858, in the borders of about 1803, and every district among the
+Zyablovsky (1807) gives the people of every governorate in the revision of 1795. Each of them is divided by its districts of 1858, in the borders of about 1803, and every district among the
 regions of today as in research/timespan/counts. Then the districts of each large area of Bruk and Kabuzan get that area's people of 1795. So nothing here rests on HYDE, and people beyond the edge of our map stay out.
-Galicia and Bukovina: the old districts (Kreise) of 1837, divided by their smaller districts of 1857. Kaliningrad and Klaipeda: the districts of East Prussia of 1816.
+Galicia and Bukovina: the old districts (Kreise) of 1837, divided by their smaller districts of 1857. Kaliningrad and Klaipeda: the districts of East Prussia of about 1816.
 """
 import contextlib
 import csv
@@ -19,7 +19,8 @@ import data_gov as Z
 COUNTS = Path(__file__).resolve().parents[1] / "timespan/counts"
 OURS = ("RUS", "UKR", "BLR", "LTU", "LVA", "EST", "MDA")
 WHOLE = {"RUS:Crimea", "LTU:Klaipedos"}      # wholly covered, whatever the drawings say: Sevastopol has a shape of its own, and Memel's land and Russia touched each other
-KALMYKS = 79323        # of 1858: no number of about 1800 was found, and Zyablovsky's people of Astrakhan leave out the nomads
+KALMYKS = 79323        # of 1858: no number of about 1800 was found. That Zyablovsky's 62,000 people of Astrakhan leave them out is our reading: he names the Kalmyks there, but the number is too small for them
+GROWTH = .008          # a year, between 1795 and 1800 and for the two lands that Russia took later: Bialystok (200,000 about 1808) and Bessarabia (1817)
 # governorate of 1858 (first word) -> name of the old one in data_gov.py
 GOV = dict(x.split(":") for x in """Архангельская:Archangelsk Астраханская:Astrachan Виленская:Wilno Витебская:Witebsk Владимірская:Wladimir Вологодская:Wologda Волынская:Wolhynien Воронежская:Woronesh Вятская:Wjaetka Гродненская:Grodno
 Донскаго:Don Екатеринославская:Iekaterinoslaw Казанская:Kasan Калужская:Kaluga Кіевская:Kiew Ковенская:Wilno Костромская:Kostroma Курляндская:Kurland Курская:Kursk Лифляндская:Riga Минская:Minsk Могилевская:Mohilew Московская:Moskwa
@@ -29,8 +30,9 @@ GOV = dict(x.split(":") for x in """Архангельская:Archangelsk Ас�
 MOVED = {(g, d): old for g, old, ds in (
     ("Самарская", "Orenburg", "Бугульминскій Бугурусланскій Бузулукскій"), ("Самарская", "Simbirsk", "Самарскій Ставропольскій"), ("Самарская", "Saratow", "Николаевскій Новоузенскій"),
     ("Виленская", "Grodno", "Лидскій"), ("Виленская", "Minsk", "Вилейскій Дисненскій"), ("Минская", "Grodno", "Новогрудскій"), ("Харьковская", "Woronesh", "Старобѣльскій"),
-    ("Гродненская", "Bialystok", "Бѣлостокскій Бѣльскій Соколкинскій")) for d in ds.split()}
-# the large areas of Bruk and Kabuzan, made of governorates of 1858. They say that they use the borders of the end of the 19th century, and their people of 1858 fit the book of 1858 only this way
+    ("Гродненская", "Bialystok", "Бѣлостокскій Бѣльскій Соколкинскій"), ("Астраханская", "Saratow", "Царевскій")) for d in ds.split()}
+# the large areas of Bruk and Kabuzan, made of governorates of 1858. They say that they use the borders of the end of the 19th century (page 10), but do not list the governorates.
+# We chose the grouping that fits the book of 1858 best (part 1 of the output): Olonets stands with the Lakes and Penza with the Middle Volga only for that reason. The Lower Volga and the South Urals stay 4 % off
 AREA = {"Centre, industrial": "Московская Владимірская Калужская Костромская Нижегородская Тверская Ярославская", "Centre, farming": "Воронежская Курская Орловская Рязанская Тамбовская Тульская",
         "North": "Архангельская Вологодская", "Lakes": "С. Новгородская Псковская Олонецкая", "Middle Volga": "Казанская Пензенская Симбирская", "Lower Volga": "Саратовская Самарская Астраханская",
         "North Urals": "Вятская Пермская", "South Urals": "Оренбургская", "Belarus, Lithuania and Smolensk": "Витебская Могилевская Минская Гродненская Виленская Ковенская Смоленская",
@@ -68,6 +70,11 @@ def districts():
 def old_name(d):
     g = d[0].split()[0]
     return MOVED.get((g, d[1]), GOV.get(g))
+
+
+def governorates():
+    """People of every old governorate in 1795."""
+    return {**Z.ZYAB, "Bialystok": Z.ZYAB10["Bialystok"] * math.exp(-GROWTH * 13), "Bessarabia": Z.BESS * math.exp(-GROWTH * 22)}
 
 
 def by_area(numbers, gov, names=None):
@@ -112,7 +119,7 @@ def work_out(areas, viipuri):
     Returns: region -> people of the whole region, what the old units cover of it, and for every old unit its people on the map and [(region, part of the region)]."""
     people, parts = districts()[1858]
     people97, parts97 = districts()[1897]
-    v, f, f0, _ = by_area({**Z.ZYAB, "Bessarabia": Z.BESS}, areas)
+    v, f, f0, _ = by_area(governorates(), areas)
     lived, cover = defaultdict(lambda: defaultdict(float)), defaultdict(float)
     of_area, whole_area = defaultdict(lambda: defaultdict(float)), defaultdict(float)
     for d, n in v.items():
@@ -139,7 +146,7 @@ def work_out(areas, viipuri):
             lived[k][r] += n * Z.G98 * p
     for r, p in covers.items():
         cover[r] += p
-    # East Prussia: the districts of 1816 at the size of the province in 1795, between its counts of 1784 and 1802 (the war of 1807 took the growth away)
+    # East Prussia: the districts of about 1816 at the size of the province in 1795, between its counts of 1784 and 1802 (the war of 1807 took the growth away)
     a, b = Z.EASTP_ALL[1784], Z.EASTP_ALL[1802]
     east = a * (b / a) ** ((1795 - 1784) / 18) / sum(Z.EASTP.values())
     km2 = {}
@@ -172,7 +179,7 @@ if __name__ == "__main__":
         print(f"   {a:35s}{r / s * 100:8.0f}{have[a] / 1000:8.0f}{r / s * 1e5 / have[a]:7.3f}")
     print("2. Which list of the governorates fits Bruk and Kabuzan's people of 1795 better?")
     hassel = {**Z.GOV, "Taurien": Z.GOV["Taurien"] + Z.GOV["BlackSea"], "Bessarabia": Z.BESS}
-    for name, l in (("Hassel 1805", hassel), ("Zyablovsky 1810", {**Z.ZYAB, "Bessarabia": Z.BESS})):
+    for name, l in (("Hassel 1805", hassel), ("Zyablovsky 1810", {**Z.ZYAB10, "Bessarabia": Z.BESS}), ("Zyablovsky 1807", governorates())):
         _, f, f0, h = by_area(l, A)
         s = math.sqrt(sum(h[a] * math.log(x / f0) ** 2 for a, x in f.items()) / sum(h[a] for a in f))
         print(f"   {name}: general factor {f0:.3f}, spread of the areas {s:.1%},", {a: round(x, 2) for a, x in f.items()})
