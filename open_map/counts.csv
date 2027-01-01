@@ -2095,13 +2095,13 @@ Finland,provinces and landscapes,1800,Russian Finland,111402.8,people,count,rueh
 "Russia, Ukraine, Belarus, Baltic",regions,1678,Middle Volga,900583.2,people,count,bruk
 "Russia, Ukraine, Belarus, Baltic",regions,1719,Middle Volga,1566161.3,people,count,bruk
 "Russia, Ukraine, Belarus, Baltic",regions,1782,Middle Volga,2072527.1,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1719,Lower Volga,299090.5,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1782,Lower Volga,911075.7,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1719,Lower Volga,299079.4,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1782,Lower Volga,911041.8,people,count,bruk
 "Russia, Ukraine, Belarus, Baltic",regions,1678,North Urals,229789.6,people,count,bruk
 "Russia, Ukraine, Belarus, Baltic",regions,1719,North Urals,473245.0,people,count,bruk
 "Russia, Ukraine, Belarus, Baltic",regions,1782,North Urals,1279932.4,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1719,South Urals,139470.3,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1782,South Urals,344861.9,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1719,South Urals,135660.6,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1782,South Urals,335441.9,people,count,bruk
 "Russia, Ukraine, Belarus, Baltic",regions,1678,"Belarus, Lithuania and Smolensk",2075007.7,people,count,bruk
 "Russia, Ukraine, Belarus, Baltic",regions,1719,"Belarus, Lithuania and Smolensk",3666680.3,people,count,bruk
 "Russia, Ukraine, Belarus, Baltic",regions,1782,"Belarus, Lithuania and Smolensk",4606400.1,people,count,bruk
@@ -2115,18 +2115,18 @@ Finland,provinces and landscapes,1800,Russian Finland,111402.8,people,count,rueh
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Murmansk,5410.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Komi,69780.6,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Nenets,4536.0,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Astrakhan',86774.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kalmyk,50288.0,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Rostov,177541.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Volgograd,253630.7,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Stavropol',22183.4,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Orenburg,182873.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Samara,314792.7,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Saratov,466252.8,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Penza,630549.7,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Tambov,557434.4,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Voronezh,634357.2,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Ul'yanovsk,417874.0,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Astrakhan',87019.4,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kalmyk,50422.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Rostov,177561.5,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Volgograd,254043.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Stavropol',22184.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Orenburg,179009.0,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Samara,314161.6,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Saratov,467551.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Penza,630875.7,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Tambov,557436.8,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Voronezh,634361.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Ul'yanovsk,418119.7,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Orhei,39576.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Teleneşti,19197.0,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Ungheni,11788.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
@@ -2175,7 +2175,7 @@ Finland,provinces and landscapes,1800,Russian Finland,111402.8,people,count,rueh
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Vologda,610861.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Kostroma,515619.8,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Kirov,665256.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Perm',389650.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Perm',389570.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Vinnytsya,743184.5,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Khmel'nyts'kyy,590243.7,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Ternopil',513175.1,"people, old districts of 1837 divided by those of 1857",count,becher1841
@@ -2184,10 +2184,10 @@ Finland,provinces and landscapes,1800,Russian Finland,111402.8,people,count,rueh
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Belgorod,605269.0,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Luhans'k,219045.2,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Kursk,724769.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Udmurt,254636.8,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Tatarstan,762404.8,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Udmurt,254614.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Tatarstan,759944.0,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Mariy-El,166937.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Bashkortostan,312472.5,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Bashkortostan,304287.0,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Krasnodar,50837.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Donets'k,216641.5,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Dnipropetrovs'k,232250.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
@@ -2217,8 +2217,8 @@ Finland,provinces and landscapes,1800,Russian Finland,111402.8,people,count,rueh
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Mordovia,476140.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Leningrad,699422.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Novgorod,394209.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Chelyabinsk,81627.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Sverdlovsk,97589.4,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Chelyabinsk,79985.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Sverdlovsk,97581.2,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Mykolayiv,103510.7,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Crimea,156722.4,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Harju,75488.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807

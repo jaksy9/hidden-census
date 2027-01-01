@@ -51,7 +51,7 @@ Poland,1662,1650,8,84,9.9,10.0,12.4,9.3,9.9,yes: python -m hidden_census hide
 Norway,1665,,18,104,10.6,11.0,11.0,13.0,12.2,yes: python -m hidden_census hide
 Denmark,1769,1787,3,32,2.3,2.7,2.7,1.8,4.3,yes: python -m hidden_census hide
 Czech lands and Slovakia,1702,,9,98,4.6,4.6,4.6,4.7,5.8,yes: python -m hidden_census hide
-"Russia, Ukraine, Belarus, Baltic",1795,,118,10,18.2,18.2,26.1,26.1,25.2,yes: python -m hidden_census hide
+"Russia, Ukraine, Belarus, Baltic",1795,,118,10,18.2,18.2,26.2,26.2,25.2,yes: python -m hidden_census hide
 Romania,1844,1772,23,44,11.0,11.0,11.0,11.0,11.6,yes: python -m hidden_census hide
 Finland,1754,1769,5,46,6.5,6.0,6.0,20.8,20.9,yes: python -m hidden_census hide
 Finland,1800,1754 1769,16,50,7.1,7.2,7.2,14.6,15.2,yes: python -m hidden_census hide

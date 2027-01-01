@@ -292,7 +292,7 @@ Balkans,Voreio Aigaio,1100,15300,5700,41300,11700,no old count
 Balkans,Bjelovarsko-bilogorska,1100,26200,14000,49200,15200,before the first count
 Balkans,Brodsko-Posavska,1100,36600,17800,75600,19700,before the first count
 Balkans,Dubrovacko-Neretvanska,1100,10300,3500,30500,11300,no old count
-Balkans,Istarska,1100,18000,6900,46900,21600,no old count
+Balkans,Istarska,1100,18000,6900,46800,21600,no old count
 Balkans,Karlovacka,1100,10000,3300,29800,15100,no old count
 Balkans,Koprivničko-Križevačka,1100,24500,13000,46500,16400,before the first count
 Balkans,Krapinsko-Zagorska,1100,12100,4200,34400,11100,no old count
@@ -394,7 +394,7 @@ Balkans,Dobrich,1200,29300,13500,63600,30100,before the first count
 Balkans,Gabrovo,1200,18100,7700,42800,19800,before the first count
 Balkans,Haskovo,1200,42300,20700,86400,31800,before the first count
 Balkans,Kardzhali,1200,34400,16300,72600,25000,before the first count
-Balkans,Kyustendil,1200,31900,14900,68200,27700,before the first count
+Balkans,Kyustendil,1200,31900,14900,68300,27700,before the first count
 Balkans,Lovech,1200,22600,10000,51300,22200,before the first count
 Balkans,Montana,1200,24800,11100,55400,25200,before the first count
 Balkans,Pazardzhik,1200,52200,26400,103400,40400,before the first count
@@ -571,7 +571,7 @@ Balkans,Yambol,1300,41800,21300,82000,29500,before the first count
 Balkans,Banja Luka,1300,38100,19100,75900,40800,before the first count
 Balkans,Bijeljina,1300,9100,3500,23600,8900,before the first count
 Balkans,Central Bosnia,1300,23500,10900,50800,31200,before the first count
-Balkans,Doboj,1300,15600,6700,36300,15600,before the first count
+Balkans,Doboj,1300,15600,6700,36400,15600,before the first count
 Balkans,Foča,1300,15600,6700,36300,25600,before the first count
 Balkans,Herzegovina-Neretva,1300,20000,9000,44400,25900,before the first count
 Balkans,Sarajevo,1300,12600,5200,30500,15000,before the first count
@@ -669,7 +669,7 @@ Balkans,Severno-Backi,1300,15200,8300,28100,15600,before the first count
 Balkans,Severno-Banatski,1300,22200,12600,39000,27600,before the first count
 Balkans,Srednje-Banatski,1300,14800,8000,27400,29800,before the first count
 Balkans,Sremski,1300,38100,19400,75000,50000,before the first count
-Balkans,Toplicki,1300,17200,7600,39300,19900,before the first count
+Balkans,Toplicki,1300,17200,7500,39300,19900,before the first count
 Balkans,Zajecarski,1300,24800,11600,53000,30900,before the first count
 Balkans,Zapadno-Backi,1300,19600,11000,35000,22200,before the first count
 Balkans,Zlatiborski,1300,47400,24600,91400,55200,before the first count
@@ -862,7 +862,7 @@ Balkans,Pleven,1500,33300,19000,58200,40800,count within 60 years
 Balkans,Plovdiv,1500,107900,70400,165500,78000,count within 60 years
 Balkans,Razgrad,1500,15200,7800,29700,16900,count within 60 years
 Balkans,Ruse,1500,28000,15600,50000,33400,count within 60 years
-Balkans,Shumen,1500,20100,10800,37600,22800,count within 60 years
+Balkans,Shumen,1500,20100,10800,37700,22800,count within 60 years
 Balkans,Silistra,1500,16000,8300,31000,17700,count within 60 years
 Balkans,Sliven,1500,36500,21100,63200,24400,count within 60 years
 Balkans,Smolyan,1500,29500,16600,52400,20800,count within 60 years
@@ -980,7 +980,7 @@ Balkans,Zajecarski,1500,20900,11200,38800,30800,count within 60 years
 Balkans,Zapadno-Backi,1500,15200,10800,21300,22300,count within 60 years
 Balkans,Zlatiborski,1500,41000,24000,69900,55300,count within 60 years
 Balkans,Šumadijski,1500,21600,11700,40000,25000,count within 60 years
-Balkans,whole country,1500,167200,94700,295200,233900,no old count
+Balkans,whole country,1500,167200,94800,295200,233900,no old count
 Balkans,Balikesir,1500,2900,700,12400,3400,no old count
 Balkans,Bursa,1500,400,0,3300,700,no old count
 Balkans,Edirne,1500,59300,36300,96800,63700,count within 60 years
@@ -1042,7 +1042,7 @@ Balkans,Vlasenica,1600,16700,7900,35500,21200,before the first count
 Balkans,West Bosnia,1600,32500,17000,62200,49800,before the first count
 Balkans,West Herzegovina,1600,8600,3600,20600,6500,before the first count
 Balkans,Zenica-Doboj,1600,24200,12100,48400,24000,before the first count
-Balkans,Anatoliki Makedonia kai Thraki,1600,116100,71500,188700,94400,before the first count
+Balkans,Anatoliki Makedonia kai Thraki,1600,116100,71500,188800,94400,before the first count
 Balkans,Dytiki Ellada,1600,130300,87100,195000,99500,before the first count
 Balkans,Dytiki Makedonia,1600,67900,39200,117500,51300,before the first count
 Balkans,Ionioi Nisoi,1600,39600,16800,93400,40100,no old count
@@ -1307,7 +1307,7 @@ Balkans,Shkodër,1800,41000,18200,92200,33100,before the first count
 Balkans,Tiranë,1800,88500,44900,174700,93900,before the first count
 Balkans,Vlorë,1800,34400,12800,92300,30000,no old count
 Balkans,Blagoevgrad,1800,111200,58400,211900,102900,before the first count
-Balkans,Burgas,1800,128800,69100,240200,121300,before the first count
+Balkans,Burgas,1800,128800,69100,240300,121300,before the first count
 Balkans,Dobrich,1800,71100,34800,145200,64600,before the first count
 Balkans,Gabrovo,1800,43500,19500,96700,42600,before the first count
 Balkans,Haskovo,1800,71400,35000,145800,68600,before the first count
@@ -4160,7 +4160,7 @@ Czech lands and Slovakia,Karlovarský,1800,191800,158200,232400,162900,count wit
 Czech lands and Slovakia,Královéhradecký,1800,378700,321300,446400,284500,count within 60 years
 Czech lands and Slovakia,Liberecký,1800,328000,276700,388800,251800,count within 60 years
 Czech lands and Slovakia,Moravskoslezský,1800,344300,291000,407300,445200,count within 60 years
-Czech lands and Slovakia,Olomoucký,1800,358100,303200,423000,300300,count within 60 years
+Czech lands and Slovakia,Olomoucký,1800,358100,303100,423000,300300,count within 60 years
 Czech lands and Slovakia,Pardubický,1800,298300,250700,355000,212700,count within 60 years
 Czech lands and Slovakia,Plzeňský,1800,351500,297300,415500,279500,count within 60 years
 Czech lands and Slovakia,Středočeský,1800,672800,583400,775900,587200,count within 60 years
@@ -4398,7 +4398,7 @@ France,Alpes-Maritimes,1000,34200,13100,89200,29200,no old count
 France,Alpes-de-Haute-Provence,1000,35900,14700,87600,31600,before the first count
 France,Ardennes,1000,45300,23400,87500,58100,before the first count
 France,Ardèche,1000,50300,22900,110300,64800,before the first count
-France,Ariège,1000,43800,22600,84800,48200,before the first count
+France,Ariège,1000,43800,22600,84900,48200,before the first count
 France,Aube,1000,46400,22300,96200,55400,before the first count
 France,Aude,1000,64000,32100,127600,54100,before the first count
 France,Aveyron,1000,78100,42800,142800,73900,before the first count
@@ -4497,7 +4497,7 @@ France,Ardèche,1100,57500,27200,121500,77200,before the first count
 France,Ariège,1100,51400,28000,94700,57400,before the first count
 France,Aube,1100,54000,27200,107200,66100,before the first count
 France,Aude,1100,77200,40600,146800,64400,before the first count
-France,Aveyron,1100,93700,53900,163000,88100,before the first count
+France,Aveyron,1100,93700,53800,163000,88100,before the first count
 France,Bas-Rhin,1100,69800,31700,153900,122400,before the first count
 France,Bouches-du-Rhône,1100,89100,42000,189300,81500,before the first count
 France,Calvados,1100,110600,57000,214500,122100,before the first count
@@ -4774,7 +4774,7 @@ France,Vendée,1300,135600,73500,249900,144000,count within 60 years
 France,Vienne,1300,132700,71800,245200,143200,count within 60 years
 France,Vosges,1300,162700,86500,306100,174800,before the first count
 France,Yonne,1300,254900,157400,412800,180800,count within 60 years
-France,Yvelines,1300,58800,28900,119800,55700,count within 60 years
+France,Yvelines,1300,58800,28900,119900,55700,count within 60 years
 France,Ain,1400,167200,87800,318200,108800,before the first count
 France,Aisne,1400,229700,146400,360400,171000,between counts
 France,Allier,1400,77600,49800,120800,96300,between counts
@@ -4965,9 +4965,9 @@ France,Vaucluse,1500,105100,58400,189200,101600,before the first count
 France,Vendée,1500,141200,76700,259900,135000,between counts
 France,Vienne,1500,138100,74800,254800,134200,between counts
 France,Vosges,1500,155100,90200,266800,163900,before the first count
-France,Yonne,1500,218300,134400,354800,169500,between counts
+France,Yonne,1500,218300,134300,354800,169500,between counts
 France,Yvelines,1500,67700,33200,138200,52200,between counts
-France,Ain,1600,276100,161100,473300,183000,before the first count
+France,Ain,1600,276100,161100,473400,183000,before the first count
 France,Aisne,1600,506800,366600,700600,287600,between counts
 France,Allier,1600,122600,71600,210000,162000,between counts
 France,Alpes-Maritimes,1600,95600,38500,237300,82600,no old count
@@ -4991,7 +4991,7 @@ France,Creuse,1600,123700,71000,215300,143100,before the first count
 France,Côte-d'Or,1600,317700,188400,535700,229000,before the first count
 France,Côtes-d'Armor,1600,339100,202600,567600,316300,before the first count
 France,Deux-Sèvres,1600,180600,101300,322000,158800,between counts
-France,Dordogne,1600,298100,177500,500300,275900,between counts
+France,Dordogne,1600,298100,177500,500400,275900,between counts
 France,Doubs,1600,85200,42400,171300,159800,before the first count
 France,Drôme,1600,148700,80100,275700,156800,before the first count
 France,Essonne,1600,64000,31000,132300,41200,between counts
@@ -5079,7 +5079,7 @@ France,Bouches-du-Rhône,1700,245500,151400,398000,231300,count within 60 years
 France,Calvados,1700,310600,196400,491300,346500,count within 60 years
 France,Cantal,1700,160100,104700,244900,179100,count within 60 years
 France,Charente,1700,251900,171300,370500,239600,count within 60 years
-France,Charente-Maritime,1700,300600,234000,386100,296600,count within 60 years
+France,Charente-Maritime,1700,300600,234000,386200,296600,count within 60 years
 France,Cher,1700,171600,114100,258100,173400,between counts
 France,Corrèze,1700,215000,130700,353700,192800,count within 60 years
 France,Corse-du-Sud,1700,55700,28300,109600,55500,before the first count
@@ -5125,22 +5125,22 @@ France,Lozère,1700,100700,55900,181400,100500,count within 60 years
 France,Maine-et-Loire,1700,309300,195500,489400,314400,count within 60 years
 France,Manche,1700,364800,234400,567700,394000,count within 60 years
 France,Marne,1700,204400,123600,338100,237500,count within 60 years
-France,Mayenne,1700,252000,155900,407400,247800,count within 60 years
+France,Mayenne,1700,252000,155900,407500,247800,count within 60 years
 France,Meurthe-et-Moselle,1700,234500,157800,348500,264500,before the first count
-France,Meuse,1700,177600,116600,270400,212600,before the first count
+France,Meuse,1700,177600,116600,270500,212600,before the first count
 France,Morbihan,1700,315000,199400,497500,302700,count within 60 years
 France,Moselle,1700,217200,145200,325000,260900,before the first count
 France,Nièvre,1700,143000,92500,221000,198100,count within 60 years
 France,Nord,1700,608400,487500,759100,571600,count within 60 years
 France,Oise,1700,490100,324100,741200,286000,count within 60 years
-France,Orne,1700,279300,174700,446600,310600,count within 60 years
+France,Orne,1700,279300,174700,446700,310600,count within 60 years
 France,Paris,1700,752300,607600,931400,469600,count within 60 years
 France,Pas-de-Calais,1700,276700,214600,356800,390900,count within 60 years
 France,Puy-de-Dôme,1700,368500,258200,526000,389300,count within 60 years
 France,Pyrénées-Atlantiques,1700,387600,272600,551000,286000,count within 60 years
 France,Pyrénées-Orientales,1700,84000,61100,115400,83700,count within 60 years
 France,Rhône,1700,192400,127800,289500,241700,count within 60 years
-France,Sarthe,1700,320100,203000,504600,305000,count within 60 years
+France,Sarthe,1700,320100,203000,504700,305000,count within 60 years
 France,Savoie,1700,133800,56200,318900,123400,no old count
 France,Saône-et-Loire,1700,492500,325800,744500,351500,count within 60 years
 France,Seine-et-Marne,1700,189800,113800,316600,232600,count within 60 years
@@ -5155,13 +5155,13 @@ France,Val-de-Marne,1700,24600,11000,55100,36000,count within 60 years
 France,Var,1700,234000,143600,381400,210700,count within 60 years
 France,Vaucluse,1700,147900,95500,229100,149100,before the first count
 France,Vendée,1700,222600,135800,364700,197900,count within 60 years
-France,Vienne,1700,218200,132900,358300,196900,count within 60 years
+France,Vienne,1700,218200,132800,358300,196900,count within 60 years
 France,Vosges,1700,216900,145000,324500,240300,before the first count
 France,Yonne,1700,273800,170900,438800,248600,count within 60 years
 France,Yvelines,1700,120900,68700,212900,76600,count within 60 years
 France,Ain,1800,308000,240800,394100,270300,count within 60 years
 France,Aisne,1800,443500,353100,557100,429300,count within 60 years
-France,Allier,1800,256300,198400,331100,245900,count within 60 years
+France,Allier,1800,256300,198400,331200,245900,count within 60 years
 France,Alpes-Maritimes,1800,144300,58300,357300,126800,no old count
 France,Alpes-de-Haute-Provence,1800,138600,103500,185600,131900,count within 60 years
 France,Ardennes,1800,268300,208200,345700,254400,count within 60 years
@@ -5172,7 +5172,7 @@ France,Aude,1800,232900,179300,302400,233200,count within 60 years
 France,Aveyron,1800,336100,263900,428000,317800,count within 60 years
 France,Bas-Rhin,1800,461700,368200,578800,441700,count within 60 years
 France,Bouches-du-Rhône,1800,294900,230000,378100,289500,count within 60 years
-France,Calvados,1800,466500,372300,584500,438700,count within 60 years
+France,Calvados,1800,466500,372200,584500,438700,count within 60 years
 France,Cantal,1800,227500,175000,295900,224700,count within 60 years
 France,Charente,1800,309300,241900,395600,302200,count within 60 years
 France,Charente-Maritime,1800,412300,327100,519800,363100,count within 60 years
@@ -5212,10 +5212,10 @@ France,Isère,1800,450300,358800,565200,438700,count within 60 years
 France,Jura,1800,296200,231100,379700,285300,count within 60 years
 France,Landes,1800,232100,178700,301400,211200,count within 60 years
 France,Loir-et-Cher,1800,217400,166800,283400,210800,count within 60 years
-France,Loire,1800,300100,234300,384400,280500,count within 60 years
+France,Loire,1800,300100,234200,384400,280500,count within 60 years
 France,Loire-Atlantique,1800,381800,301700,483100,347900,count within 60 years
-France,Loiret,1800,296300,231100,379700,282800,count within 60 years
-France,Lot,1800,388400,307300,491100,264800,count within 60 years
+France,Loiret,1800,296300,231100,379800,282800,count within 60 years
+France,Lot,1800,388400,307200,491100,264800,count within 60 years
 France,Lot-et-Garonne,1800,335100,263100,426900,294900,count within 60 years
 France,Lozère,1800,130800,97300,175700,125800,count within 60 years
 France,Maine-et-Loire,1800,388400,307200,491000,396100,count within 60 years
@@ -5229,13 +5229,13 @@ France,Moselle,1800,359100,282900,455700,330000,count within 60 years
 France,Nièvre,1800,239800,185000,310900,244200,count within 60 years
 France,Nord,1800,791000,646500,967800,736100,count within 60 years
 France,Oise,1800,364700,287600,462600,359200,count within 60 years
-France,Orne,1800,408700,324100,515400,394600,count within 60 years
+France,Orne,1800,408700,324000,515400,394600,count within 60 years
 France,Paris,1800,514200,335600,787800,611900,count within 60 years
 France,Pas-de-Calais,1800,520900,417800,649300,499000,count within 60 years
 France,Puy-de-Dôme,1800,523900,420400,652900,498100,count within 60 years
-France,Pyrénées-Atlantiques,1800,368800,291000,467400,364100,count within 60 years
+France,Pyrénées-Atlantiques,1800,368800,290900,467500,364100,count within 60 years
 France,Pyrénées-Orientales,1800,114400,84400,155100,104800,count within 60 years
-France,Rhône,1800,308900,241500,395000,304300,count within 60 years
+France,Rhône,1800,308900,241500,395100,304300,count within 60 years
 France,Sarthe,1800,401400,318000,506700,386500,count within 60 years
 France,Savoie,1800,190100,81200,444800,157400,no old count
 France,Saône-et-Loire,1800,469500,374800,588100,448500,count within 60 years
@@ -5264,7 +5264,7 @@ Germany,Niedersachsen,1000,305000,189300,491400,357300,before the first count
 Germany,Nordrhein-Westfalen,1000,510800,329800,791300,703600,before the first count
 Germany,Rheinland-Pfalz,1000,174800,104300,293200,165000,before the first count
 Germany,Saarland,1000,23700,11600,48300,49500,before the first count
-Germany,Sachsen,1000,287600,177700,465200,305500,before the first count
+Germany,Sachsen,1000,287600,177800,465200,305500,before the first count
 Germany,Sachsen-Anhalt,1000,264200,162300,430000,237100,before the first count
 Germany,Schleswig-Holstein,1000,183900,113800,297400,159200,before the first count
 Germany,Thüringen,1000,148500,83100,265300,161100,before the first count
@@ -5282,7 +5282,7 @@ Germany,Sachsen-Anhalt,1100,308700,194800,489100,271400,before the first count
 Germany,Schleswig-Holstein,1100,204000,131400,316700,179800,before the first count
 Germany,Thüringen,1100,169600,96900,296800,184300,before the first count
 Germany,Baden-Württemberg,1200,940400,653200,1354000,599500,before the first count
-Germany,Bayern,1200,1111500,773700,1596800,831500,before the first count
+Germany,Bayern,1200,1111500,773700,1596700,831500,before the first count
 Germany,Brandenburg,1200,212000,133800,336100,285700,before the first count
 Germany,Hessen,1200,363000,233100,565200,400500,before the first count
 Germany,Mecklenburg-Vorpommern,1200,145900,89400,238200,204100,before the first count
@@ -5294,12 +5294,12 @@ Germany,Sachsen,1200,506200,333100,769400,527400,before the first count
 Germany,Sachsen-Anhalt,1200,470900,308200,719400,409400,before the first count
 Germany,Schleswig-Holstein,1200,313400,215900,454900,255800,before the first count
 Germany,Thüringen,1200,251200,147400,428000,278100,before the first count
-Germany,Baden-Württemberg,1300,1463700,1065500,2010600,903200,before the first count
+Germany,Baden-Württemberg,1300,1463700,1065600,2010600,903200,before the first count
 Germany,Bayern,1300,1692700,1227500,2334100,1252500,before the first count
 Germany,Brandenburg,1300,307300,204000,462800,415500,before the first count
 Germany,Hessen,1300,535000,355800,804300,603300,before the first count
 Germany,Mecklenburg-Vorpommern,1300,213600,138200,330200,307400,before the first count
-Germany,Niedersachsen,1300,724700,492800,1065700,912300,before the first count
+Germany,Niedersachsen,1300,724700,492900,1065700,912300,before the first count
 Germany,Nordrhein-Westfalen,1300,1257000,907800,1740500,1828000,before the first count
 Germany,Rheinland-Pfalz,1300,422900,276300,647300,426900,before the first count
 Germany,Saarland,1300,52900,28200,99400,128500,before the first count
@@ -5320,7 +5320,7 @@ Germany,Sachsen,1400,565200,377000,847200,571000,before the first count
 Germany,Sachsen-Anhalt,1400,529300,351800,796300,443200,before the first count
 Germany,Schleswig-Holstein,1400,253600,175000,367700,279300,count within 60 years
 Germany,Thüringen,1400,274300,161800,465200,301000,before the first count
-Germany,Baden-Württemberg,1500,1104600,838400,1455200,900800,count within 60 years
+Germany,Baden-Württemberg,1500,1104600,838400,1455300,900800,count within 60 years
 Germany,Bayern,1500,1305700,981500,1736900,1250600,count within 60 years
 Germany,Brandenburg,1500,237900,173500,326400,420500,count within 60 years
 Germany,Hessen,1500,418200,293600,595500,602300,before the first count
@@ -5341,7 +5341,7 @@ Germany,Mecklenburg-Vorpommern,1600,204100,147500,282400,410200,between counts
 Germany,Niedersachsen,1600,863900,693300,1076300,1218600,count within 60 years
 Germany,Nordrhein-Westfalen,1600,1946400,1607800,2356400,2432400,count within 60 years
 Germany,Rheinland-Pfalz,1600,529700,417400,672300,568900,count within 60 years
-Germany,Saarland,1600,65300,46300,92100,170800,count within 60 years
+Germany,Saarland,1600,65300,46300,92200,170800,count within 60 years
 Germany,Sachsen,1600,896000,720100,1114900,1060200,count within 60 years
 Germany,Sachsen-Anhalt,1600,837000,671000,1044000,822900,count within 60 years
 Germany,Schleswig-Holstein,1600,524800,415900,662200,488000,count within 60 years
@@ -5366,7 +5366,7 @@ Germany,Hessen,1800,1255500,1059800,1487300,1508400,count within 60 years
 Germany,Mecklenburg-Vorpommern,1800,461200,372800,570600,766700,count within 60 years
 Germany,Niedersachsen,1800,1670400,1430900,1950000,2333100,count within 60 years
 Germany,Nordrhein-Westfalen,1800,2270500,1970400,2616300,4604200,count within 60 years
-Germany,Rheinland-Pfalz,1800,1120200,943200,1330300,1069100,count within 60 years
+Germany,Rheinland-Pfalz,1800,1120200,943200,1330400,1069100,count within 60 years
 Germany,Saarland,1800,138700,91400,210500,328100,count within 60 years
 Germany,Sachsen,1800,1159400,977700,1374800,2028900,count within 60 years
 Germany,Sachsen-Anhalt,1800,1045200,810400,1348000,1551300,count within 60 years
@@ -5741,7 +5741,7 @@ Japan,Nagato,1100,30500,18700,49800,68800,count within 60 years
 Japan,Noto,1100,53200,33700,84000,47500,count within 60 years
 Japan,Oki,1100,3900,2000,7700,3800,count within 60 years
 Japan,Omi,1100,209600,140700,312400,97800,count within 60 years
-Japan,Osumi,1100,30100,18500,49200,53100,count within 60 years
+Japan,Osumi,1100,30100,18400,49200,53100,count within 60 years
 Japan,Owari,1100,76300,49200,118400,93700,count within 60 years
 Japan,Ryukyu,1100,33800,13300,85900,23600,no old count
 Japan,Sado,1100,29300,17900,48000,5500,count within 60 years
@@ -5757,7 +5757,7 @@ Japan,Suo,1100,49200,31000,78000,48700,count within 60 years
 Japan,Suruga,1100,61300,39100,96200,54700,count within 60 years
 Japan,Tajima,1100,49100,30900,77800,53400,count within 60 years
 Japan,Tanba,1100,68900,44200,107500,72100,count within 60 years
-Japan,Tango,1100,34200,21100,55300,29100,count within 60 years
+Japan,Tango,1100,34200,21100,55400,29100,count within 60 years
 Japan,Tosa,1100,40200,25100,64500,77700,count within 60 years
 Japan,Totomi,1100,83000,53700,128300,47900,count within 60 years
 Japan,Tsushima,1100,3700,1900,7300,12600,count within 60 years
@@ -5962,7 +5962,7 @@ Japan,Settsu,1400,296600,199000,442100,136300,between counts
 Japan,Shima,1400,22400,12000,41700,10700,between counts
 Japan,Shimotsuke,1400,214200,140800,325800,167400,between counts
 Japan,Shimousa,1400,237000,156800,358200,224400,between counts
-Japan,Shinano,1400,256900,170900,386300,243300,between counts
+Japan,Shinano,1400,256900,170900,386400,243300,between counts
 Japan,Suo,1400,88600,54600,143800,73000,between counts
 Japan,Suruga,1400,101700,63300,163200,82100,between counts
 Japan,Tajima,1400,64900,38900,108200,80100,between counts
@@ -6098,7 +6098,7 @@ Japan,Sado,1600,44000,30100,64300,15100,count within 60 years
 Japan,Sagami,1600,151100,109800,207900,252700,count within 60 years
 Japan,Sanuki,1600,173700,126900,237700,189000,count within 60 years
 Japan,Satsuma,1600,94400,67300,132600,205800,count within 60 years
-Japan,Settsu,1600,1043000,804200,1352500,249200,count within 60 years
+Japan,Settsu,1600,1043000,804200,1352600,249200,count within 60 years
 Japan,Shima,1600,16500,10600,25800,19600,count within 60 years
 Japan,Shimotsuke,1600,269500,200100,362900,306000,count within 60 years
 Japan,Shimousa,1600,275900,205000,371300,410300,count within 60 years
@@ -6136,11 +6136,11 @@ Japan,Higo,1700,650300,516000,819600,638100,count within 60 years
 Japan,Hitachi,1700,742400,593100,929200,484000,count within 60 years
 Japan,Hizen,1700,647400,513600,816100,467600,count within 60 years
 Japan,Hoki,1700,142300,102800,196900,136300,count within 60 years
-Japan,Hyuga,1700,226200,168800,303300,258900,count within 60 years
+Japan,Hyuga,1700,226200,168700,303300,258900,count within 60 years
 Japan,Iga,1700,106700,75500,150800,51900,count within 60 years
 Japan,Iki,1700,21700,13300,35600,19100,count within 60 years
 Japan,Inaba,1700,129800,93200,180800,100900,count within 60 years
-Japan,Ise,1700,605300,478500,765700,442300,count within 60 years
+Japan,Ise,1700,605300,478400,765700,442300,count within 60 years
 Japan,Iwami,1700,221800,165200,297700,182800,count within 60 years
 Japan,Iyo,1700,531800,417400,677500,516700,count within 60 years
 Japan,Izu,1700,103700,73200,147000,211000,count within 60 years
@@ -6155,7 +6155,7 @@ Japan,Kozuke,1700,603300,476800,763400,610400,count within 60 years
 Japan,Mikawa,1700,440100,341800,566600,487800,count within 60 years
 Japan,Mimasaka,1700,202100,149600,272900,219900,count within 60 years
 Japan,Mino,1700,609200,481700,770400,282000,count within 60 years
-Japan,Musashi,1700,1981900,1659700,2366700,1713500,count within 60 years
+Japan,Musashi,1700,1981900,1659600,2366700,1713500,count within 60 years
 Japan,Mutsu,1700,2047500,1717100,2441500,1911000,count within 60 years
 Japan,Nagato,1700,226800,169200,304000,296400,count within 60 years
 Japan,Noto,1700,162000,118200,222200,204400,count within 60 years
@@ -6171,7 +6171,7 @@ Japan,Satsuma,1700,165100,120600,226100,323200,count within 60 years
 Japan,Settsu,1700,1007700,817500,1242100,391400,count within 60 years
 Japan,Shima,1700,34200,21900,53500,30800,count within 60 years
 Japan,Shimotsuke,1700,590500,466100,748000,480500,count within 60 years
-Japan,Shimousa,1700,578200,456000,733300,644400,count within 60 years
+Japan,Shimousa,1700,578200,455900,733300,644400,count within 60 years
 Japan,Shinano,1700,732000,584400,916800,698500,count within 60 years
 Japan,Suo,1700,282600,213800,373500,209500,count within 60 years
 Japan,Suruga,1700,271100,204600,359300,235800,count within 60 years
@@ -6181,7 +6181,7 @@ Japan,Tango,1700,134200,96600,186600,125300,count within 60 years
 Japan,Tosa,1700,374100,287900,486200,334400,count within 60 years
 Japan,Totomi,1700,360600,276900,469600,206300,count within 60 years
 Japan,Tsushima,1700,17100,10200,28900,54100,count within 60 years
-Japan,Wakasa,1700,90000,62800,128900,146200,count within 60 years
+Japan,Wakasa,1700,90000,62800,129000,146200,count within 60 years
 Japan,Yamashiro,1700,710000,566000,890800,160600,count within 60 years
 Japan,Yamato,1700,508800,398400,649700,369600,count within 60 years
 Japan,Aki,1800,588300,476200,726800,260400,count within 60 years
@@ -6206,15 +6206,15 @@ Japan,Higo,1800,793500,651200,966800,671500,count within 60 years
 Japan,Hitachi,1800,584000,472600,721700,480200,count within 60 years
 Japan,Hizen,1800,818200,672500,995600,545400,count within 60 years
 Japan,Hoki,1800,199500,152500,261100,139200,count within 60 years
-Japan,Hyuga,1800,274000,213300,352000,265700,count within 60 years
+Japan,Hyuga,1800,274000,213300,352100,265700,count within 60 years
 Japan,Iga,1800,95900,69900,131600,57000,count within 60 years
-Japan,Iki,1800,29900,19800,45000,14600,count within 60 years
+Japan,Iki,1800,29900,19800,45100,14600,count within 60 years
 Japan,Inaba,1800,151700,114000,201900,108200,count within 60 years
 Japan,Ise,1800,568800,459700,703800,469000,count within 60 years
 Japan,Iwami,1800,294400,230000,376700,152700,count within 60 years
 Japan,Iyo,1800,632400,513700,778600,550500,count within 60 years
 Japan,Izu,1800,130700,97300,175600,198600,count within 60 years
-Japan,Izumi,1800,238400,184100,308700,226800,count within 60 years
+Japan,Izumi,1800,238400,184100,308800,226800,count within 60 years
 Japan,Izumo,1800,326600,256600,415600,207100,count within 60 years
 Japan,Kaga,1800,231200,178200,299900,257600,count within 60 years
 Japan,Kai,1800,364100,287800,460700,291100,count within 60 years
@@ -6226,7 +6226,7 @@ Japan,Mikawa,1800,503700,404700,627000,394900,count within 60 years
 Japan,Mimasaka,1800,185600,141300,244000,178600,count within 60 years
 Japan,Mino,1800,672700,548000,825900,330600,count within 60 years
 Japan,Musashi,1800,1980200,1688800,2321900,1796300,count within 60 years
-Japan,Mutsu,1800,1898600,1616500,2229900,1999600,count within 60 years
+Japan,Mutsu,1800,1898600,1616500,2230000,1999600,count within 60 years
 Japan,Nagato,1800,292700,228600,374700,310600,count within 60 years
 Japan,Noto,1800,197700,151000,258800,180800,count within 60 years
 Japan,Oki,1800,26000,17100,39700,16000,count within 60 years
@@ -6238,7 +6238,7 @@ Japan,Sado,1800,109300,80400,148600,24100,count within 60 years
 Japan,Sagami,1800,330600,259900,420400,410100,count within 60 years
 Japan,Sanuki,1800,471800,377900,589200,335000,count within 60 years
 Japan,Satsuma,1800,281800,219700,361500,390300,count within 60 years
-Japan,Settsu,1800,954200,789600,1153200,521100,count within 60 years
+Japan,Settsu,1800,954200,789500,1153200,521100,count within 60 years
 Japan,Shima,1800,45700,31500,66400,25900,count within 60 years
 Japan,Shimotsuke,1800,488900,392200,609400,505200,count within 60 years
 Japan,Shimousa,1800,575000,464900,711100,773500,count within 60 years
@@ -6248,7 +6248,7 @@ Japan,Suruga,1800,297200,232300,380100,250800,count within 60 years
 Japan,Tajima,1800,197400,150800,258400,147100,count within 60 years
 Japan,Tanba,1800,335500,264000,426400,235600,count within 60 years
 Japan,Tango,1800,175100,132800,230900,94700,count within 60 years
-Japan,Tosa,1800,480000,384700,598800,347800,count within 60 years
+Japan,Tosa,1800,480000,384700,598900,347800,count within 60 years
 Japan,Totomi,1800,415500,330600,522200,236000,count within 60 years
 Japan,Tsushima,1800,16500,10300,26300,38200,count within 60 years
 Japan,Wakasa,1800,93500,68000,128500,135100,count within 60 years
@@ -6274,7 +6274,7 @@ Korea,Pyeongan,1100,608500,407100,909300,506100,before the first count
 Korea,Seoul,1100,155800,93300,260200,277200,before the first count
 Korea,Chungcheong,1200,661300,457300,956400,377100,before the first count
 Korea,Gangwon,1200,226400,146800,349100,244000,before the first count
-Korea,Gyeonggi,1200,425900,287300,631500,277600,before the first count
+Korea,Gyeonggi,1200,425900,287300,631400,277600,before the first count
 Korea,Gyeongsang,1200,1161200,826900,1630600,713900,before the first count
 Korea,Hamgyeong,1200,479600,325800,706200,314700,before the first count
 Korea,Hwanghae,1200,475900,323000,700900,281200,before the first count
@@ -6322,7 +6322,7 @@ Korea,Gangwon,1700,645300,471800,882700,381300,count within 60 years
 Korea,Gyeonggi,1700,1329000,988700,1786600,433700,count within 60 years
 Korea,Gyeongsang,1700,3148200,2382300,4160400,1115400,count within 60 years
 Korea,Hamgyeong,1700,1038700,768400,1404100,487300,count within 60 years
-Korea,Hwanghae,1700,1060400,784900,1432800,439300,count within 60 years
+Korea,Hwanghae,1700,1060400,784800,1432800,439300,count within 60 years
 Korea,Jeolla,1700,2530000,1906800,3356900,702900,count within 60 years
 Korea,Pyeongan,1700,2082900,1563900,2774000,1047300,count within 60 years
 Korea,Seoul,1700,487000,353300,671400,577600,count within 60 years
@@ -6358,7 +6358,7 @@ Manchuria and Inner Mongolia,Jilin,1200,1004500,469600,2149000,2534500,no old co
 Manchuria and Inner Mongolia,Liaoning,1200,1273400,603400,2687700,3354300,no old count
 Manchuria and Inner Mongolia,Heilongjiang,1300,922800,470400,1810400,1415700,no old count
 Manchuria and Inner Mongolia,Inner Mongol,1300,1268400,660400,2436200,1621500,no old count
-Manchuria and Inner Mongolia,Jilin,1300,1050400,540200,2042600,1966500,no old count
+Manchuria and Inner Mongolia,Jilin,1300,1050400,540200,2042500,1966500,no old count
 Manchuria and Inner Mongolia,Liaoning,1300,1331400,695400,2549200,2602700,no old count
 Manchuria and Inner Mongolia,Heilongjiang,1400,964900,491900,1893000,1261600,no old count
 Manchuria and Inner Mongolia,Inner Mongol,1400,1326300,690500,2547300,1444600,no old count
@@ -6371,13 +6371,13 @@ Manchuria and Inner Mongolia,Liaoning,1500,1455800,760300,2787300,2970300,no old
 Manchuria and Inner Mongolia,Heilongjiang,1600,1072300,546600,2103700,1736600,no old count
 Manchuria and Inner Mongolia,Inner Mongol,1600,1473600,767300,2830300,1987900,no old count
 Manchuria and Inner Mongolia,Jilin,1600,1220400,627600,2373200,2411700,no old count
-Manchuria and Inner Mongolia,Liaoning,1600,1546900,807900,2961900,3191500,no old count
-Manchuria and Inner Mongolia,Heilongjiang,1700,1139500,580800,2235500,1761200,no old count
-Manchuria and Inner Mongolia,Inner Mongol,1700,1566000,815400,3007700,2015800,no old count
+Manchuria and Inner Mongolia,Liaoning,1600,1546900,807900,2961800,3191500,no old count
+Manchuria and Inner Mongolia,Heilongjiang,1700,1139500,580900,2235500,1761200,no old count
+Manchuria and Inner Mongolia,Inner Mongol,1700,1566000,815400,3007600,2015800,no old count
 Manchuria and Inner Mongolia,Jilin,1700,1296900,666900,2521900,2445900,no old count
 Manchuria and Inner Mongolia,Liaoning,1700,1643900,858600,3147400,3236300,no old count
 Manchuria and Inner Mongolia,Heilongjiang,1800,1213000,401900,3661100,5131500,no old count
-Manchuria and Inner Mongolia,Inner Mongol,1800,1598600,535600,4771600,5485500,no old count
+Manchuria and Inner Mongolia,Inner Mongol,1800,1598600,535600,4771500,5485500,no old count
 Manchuria and Inner Mongolia,Jilin,1800,1392400,464000,4178800,7191800,no old count
 Manchuria and Inner Mongolia,Liaoning,1800,1796000,604400,5336800,9690500,no old count
 Mongolia,whole country,1000,500000,349800,714600,500300,no old count
@@ -6682,7 +6682,7 @@ Poland,Świętokrzyskie,1700,336100,268400,420800,192500,count within 60 years
 Poland,Greater Poland,1800,727500,571700,925700,835900,count within 60 years
 Poland,Kuyavian-Pomeranian,1800,417500,345500,504500,520600,count within 60 years
 Poland,Lesser Poland,1800,856300,645100,1136700,790100,count within 60 years
-Poland,Lower Silesian,1800,832900,655600,1058100,725000,count within 60 years
+Poland,Lower Silesian,1800,832900,655500,1058100,725000,count within 60 years
 Poland,Lublin,1800,645900,502200,830700,535900,count within 60 years
 Poland,Lubusz,1800,271700,149500,493500,248600,no old count
 Poland,Masovian,1800,984300,839900,1153600,1225900,count within 60 years
@@ -7147,7 +7147,7 @@ Romania,Vâlcea,1600,31300,19700,49800,44200,before the first count
 Romania,Alba,1700,96900,64300,146100,60900,between counts
 Romania,Arad,1700,126500,97000,165000,86000,between counts
 Romania,Arges,1700,58200,40400,83800,69000,before the first count
-Romania,Bacau,1700,43800,31400,60900,65700,before the first count
+Romania,Bacau,1700,43800,31400,61000,65700,before the first count
 Romania,Bihor,1700,119100,91000,155800,90500,between counts
 Romania,Bistrita-Nasaud,1700,26500,15200,46100,37600,between counts
 Romania,Botosani,1700,62000,45600,84400,68200,before the first count
@@ -7230,7 +7230,7 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Gomel,1000,33500,15000,74800,38400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Grodno,1000,34000,15300,75700,27800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Minsk,1000,50000,23700,105200,51500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Mogilev,1000,37500,17100,82300,27900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Mogilev,1000,37500,17100,82400,27900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Vitebsk,1000,49800,23600,104800,25200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Harju,1000,15400,7000,34300,16000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Hiiu,1000,1400,400,5100,300,before the first count
@@ -7256,8 +7256,8 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Telšiai,1000,8300,2900,24000,3600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Utenos,1000,11600,4300,31100,4200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Vilniaus,1000,27900,12200,64100,19100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Šiauliai,1000,17100,6800,42700,8100,before the first count
-"Russia, Ukraine, Belarus, Baltic",whole country,1000,143500,83100,247600,65400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Šiauliai,1000,17100,6900,42700,8100,before the first count
+"Russia, Ukraine, Belarus, Baltic",whole country,1000,143500,83100,247700,65400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Cahul,1000,1000,200,4000,3200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Causeni,1000,2200,700,7200,7900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Cimişlia,1000,1500,400,5400,4200,before the first count
@@ -7274,11 +7274,11 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Ștefan Vodă,1000,2100,700,7000,8200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Arkhangel'sk,1000,55200,26600,114600,21100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Astrakhan',1000,3400,1000,12300,13700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Bashkortostan,1000,18100,7800,41800,63200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Bashkortostan,1000,17700,7600,41200,63200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Belgorod,1000,40500,18700,87900,28800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Bryansk,1000,45200,21200,96500,36000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Chelyabinsk,1000,6400,2300,17800,109700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Chuvash,1000,31000,13700,69900,21900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Bryansk,1000,45200,21200,96600,36000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Chelyabinsk,1000,6300,2200,17600,109700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Chuvash,1000,30900,13700,69800,21900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Crimea,1000,15100,5900,38600,26300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ivanovo,1000,60000,29200,123200,27900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kaliningrad,1000,32500,16200,65200,10700,before the first count
@@ -7291,49 +7291,49 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Kostroma,1000,59600,29000,122400,21100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Krasnodar,1000,5900,2200,15300,21300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kursk,1000,48100,22700,101800,34800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Leningrad,1000,69300,34400,139600,90500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Lipetsk,1000,36800,16700,81000,26800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Leningrad,1000,69300,34400,139700,90500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Lipetsk,1000,36800,16800,81000,26800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Mariy-El,1000,13200,5500,32100,11100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Mordovia,1000,43800,20400,93900,22600,before the first count
-"Russia, Ukraine, Belarus, Baltic",Moskovskaya,1000,160500,88000,293000,168900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Moskovskaya,1000,160600,88000,293100,168900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Murmansk,1000,2400,600,9400,51200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Nenets,1000,1300,300,6100,300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Nizhegorod,1000,126300,67400,236600,68900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Nizhegorod,1000,126300,67400,236700,68900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Novgorod,1000,35000,15800,77700,22400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Orel,1000,45700,21400,97400,33800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Orenburg,1000,9500,3700,24600,27000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Penza,1000,50000,23800,105200,33200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Orenburg,1000,9400,3600,24300,27000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Penza,1000,50000,23700,105200,33200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Perm',1000,19600,8000,47700,41600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Pskov,1000,62700,30700,128000,31400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Rostov,1000,18400,7500,45400,57400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ryazan',1000,54200,26000,112800,39300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Samara,1000,13600,5200,35700,32200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Saratov,1000,15600,6100,39900,46700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Saratov,1000,15700,6200,40000,46700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Smolensk,1000,76800,38600,152700,40300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Stavropol',1000,2400,800,7600,6300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Sverdlovsk,1000,4800,1500,15700,9600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Tambov,1000,39100,17900,85200,36700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Tatarstan,1000,68000,33600,137300,51300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Tatarstan,1000,67900,33600,137200,51300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Tula,1000,53400,25600,111300,34900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Tver',1000,125700,67000,235700,51000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Udmurt,1000,11900,4500,31900,24200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ul'yanovsk,1000,33800,15200,75300,24300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Vladimir,1000,57200,27700,118200,27300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Volgograd,1000,14400,5600,37300,35100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Volgograd,1000,14400,5600,37400,35100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Vologda,1000,85000,43300,166900,31400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Voronezh,1000,46600,22000,99100,53300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Yaroslavl',1000,88400,45200,172700,31200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Cherkasy,1000,46700,24300,90000,32900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Voronezh,1000,46700,22000,99200,53300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Yaroslavl',1000,88400,45200,172800,31200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Cherkasy,1000,46800,24300,90000,32900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Chernihiv,1000,54000,25900,112900,33200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Chernivtsi,1000,17000,7800,37200,16900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Dnipropetrovs'k,1000,24400,10400,57200,59600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Donets'k,1000,25900,11100,60100,92500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Ivano-Frankivs'k,1000,36300,18300,71800,24000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Ivano-Frankivs'k,1000,36300,18300,71900,24000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kharkiv,1000,53200,25400,111400,54100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kherson,1000,4000,1200,13800,17900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Khmel'nyts'kyy,1000,51400,27000,98000,35100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kiev,1000,50800,26600,96800,61400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kirovohrad,1000,19400,9100,41800,26500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Khmel'nyts'kyy,1000,51500,27000,98000,35100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kiev,1000,50800,26600,96900,61400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kirovohrad,1000,19500,9100,41800,26500,before the first count
 "Russia, Ukraine, Belarus, Baltic",L'viv,1000,73500,40100,134900,47200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Luhans'k,1000,24300,10300,57300,52700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Mykolayiv,1000,10600,3900,29100,22400,before the first count
@@ -7343,14 +7343,14 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Sumy,1000,52700,25100,110400,32500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ternopil',1000,42900,22100,83400,23400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Transcarpathia,1000,18500,7700,44500,21500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Vinnytsya,1000,64800,34900,120400,46800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Vinnytsya,1000,64800,34900,120500,46800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Volyn,1000,22600,10800,47600,19000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Zaporizhzhya,1000,8700,3000,24700,32200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Zhytomyr,1000,38500,19600,75800,34500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Brest,1100,51400,23600,111900,35900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Gomel,1100,51200,23500,111600,57500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Grodno,1100,52400,24200,113800,41400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Minsk,1100,76700,37300,157600,77200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Minsk,1100,76700,37400,157700,77200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Mogilev,1100,58000,27100,124100,41800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Vitebsk,1100,77400,37700,158800,37400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Harju,1100,14800,6300,34400,16900,before the first count
@@ -7370,7 +7370,7 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Võru,1100,3600,1200,11200,1600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Alytaus,1100,8600,2800,26300,4800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kauno,1100,22500,9000,56300,16000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Klaipedos,1100,19300,7500,49800,8800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Klaipedos,1100,19400,7500,49800,8800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Marijampoles,1100,9200,2800,30300,4800,no old count
 "Russia, Ukraine, Belarus, Baltic",Panevezio,1100,16300,6100,43400,6900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Taurages,1100,7600,2400,24000,3000,before the first count
@@ -7378,7 +7378,7 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Utenos,1100,12600,4500,35400,4400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Vilniaus,1100,27600,11400,66500,20100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Šiauliai,1100,17800,6800,46500,8500,before the first count
-"Russia, Ukraine, Belarus, Baltic",whole country,1100,148900,85400,259700,68800,before the first count
+"Russia, Ukraine, Belarus, Baltic",whole country,1100,149000,85500,259700,68800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Cahul,1100,1400,400,5700,4800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Causeni,1100,3300,1000,10400,11900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Cimişlia,1100,2200,600,7700,6300,before the first count
@@ -7393,69 +7393,69 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Teleneşti,1100,3300,1000,10300,6200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ungheni,1100,2200,600,7800,6500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ștefan Vodă,1100,3100,1000,10000,12300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Arkhangel'sk,1100,86200,42700,174400,31600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Arkhangel'sk,1100,86300,42700,174400,31600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Astrakhan',1100,4700,1300,17000,20400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Bashkortostan,1100,25600,11200,58600,94800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Belgorod,1100,61900,29200,131000,43200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Bryansk,1100,69200,33200,144300,54000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Chelyabinsk,1100,8800,3100,24500,164500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Chuvash,1100,48200,21900,106100,32900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Bashkortostan,1100,25100,10900,57600,94800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Belgorod,1100,61900,29200,131100,43200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Bryansk,1100,69300,33200,144300,54000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Chelyabinsk,1100,8600,3100,24200,164500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Chuvash,1100,48200,21900,105900,32900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Crimea,1100,22500,9000,56400,39400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ivanovo,1100,95400,47800,190300,41800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kaliningrad,1100,51200,26200,100000,15900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kalmyk,1100,3000,700,12300,5300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kaluga,1100,119700,61800,231800,34800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kalmyk,1100,3000,700,12400,5300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kaluga,1100,119700,61800,231900,34800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Karelia,1100,25100,10200,61500,15100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Khanty-Mansiy,1100,200,0,2200,0,no old count
-"Russia, Ukraine, Belarus, Baltic",Kirov,1100,50300,23000,109800,66700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Komi,1100,25100,10200,61500,9000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kostroma,1100,94400,47300,188600,31700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kirov,1100,50300,23000,109900,66700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Komi,1100,25100,10200,61600,9000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kostroma,1100,94500,47300,188700,31700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Krasnodar,1100,8600,3300,22100,32000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kursk,1100,73400,35500,151800,52100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Leningrad,1100,105500,53600,207700,135600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Leningrad,1100,105500,53600,207800,135600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Lipetsk,1100,56200,26200,120800,40300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Mariy-El,1100,20100,8500,47500,16600,before the first count
-"Russia, Ukraine, Belarus, Baltic",Mordovia,1100,68500,32800,143000,33900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Moskovskaya,1100,249700,140400,444200,253400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Mariy-El,1100,20000,8500,47500,16600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Mordovia,1100,68400,32800,142900,33900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Moskovskaya,1100,249800,140400,444300,253400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Murmansk,1100,3500,900,13500,76800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Nenets,1100,1900,400,9000,500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Nizhegorod,1100,199300,109300,363400,103400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Nizhegorod,1100,199300,109300,363500,103400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Novgorod,1100,53800,24900,116300,33700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Orel,1100,69800,33500,145300,50800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Orenburg,1100,13300,5200,34200,40500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Penza,1100,76800,37400,157800,49800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Orenburg,1100,13100,5100,33800,40500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Penza,1100,76700,37400,157700,49800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Perm',1100,27800,11600,67000,62300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Pskov,1100,97200,48900,193500,47000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Rostov,1100,27000,11200,65400,86100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Ryazan',1100,82600,40600,168000,58900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Pskov,1100,97300,48900,193500,47000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Rostov,1100,27100,11200,65500,86100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Ryazan',1100,82600,40600,168100,58900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Samara,1100,19500,7500,50400,48200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Saratov,1100,21800,8600,55200,70100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Saratov,1100,21900,8700,55400,70100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Smolensk,1100,119200,61500,231100,60500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Stavropol',1100,3500,1100,10900,9500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Sverdlovsk,1100,6800,2100,22000,14400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Tambov,1100,59200,27800,126200,55100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Tatarstan,1100,104500,53000,206000,76900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Tula,1100,82000,40300,166900,52400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Tatarstan,1100,104500,53000,205900,76900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Tula,1100,82000,40300,167000,52400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Tver',1100,198800,109000,362600,76400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Udmurt,1100,17200,6500,45200,36200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ul'yanovsk,1100,51700,23800,112500,36500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Vladimir,1100,90500,45100,181900,40900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Volgograd,1100,20600,8000,52700,52700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Vologda,1100,134700,70500,257100,47000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Voronezh,1100,70300,33800,146100,80000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Yaroslavl',1100,141400,74500,268300,46800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Vladimir,1100,90600,45100,181900,40900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Volgograd,1100,20600,8100,52700,52700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Vologda,1100,134700,70500,257200,47000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Voronezh,1100,70300,33800,146200,80000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Yaroslavl',1100,141400,74500,268400,46800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Cherkasy,1100,71900,38300,135000,49400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Chernihiv,1100,83100,40800,169600,49700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Chernivtsi,1100,25900,12100,55300,25400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Chernivtsi,1100,25900,12100,55400,25400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Dnipropetrovs'k,1100,36200,15700,83300,89400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Donets'k,1100,38100,16700,87100,138800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Donets'k,1100,38200,16700,87100,138800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ivano-Frankivs'k,1100,55900,29000,108100,36000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kharkiv,1100,81100,39600,166000,81200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kherson,1100,5900,1700,19700,26900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Khmel'nyts'kyy,1100,79300,42700,147200,52700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kiev,1100,77100,41400,143600,92200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kirovohrad,1100,29300,13900,61500,39800,before the first count
-"Russia, Ukraine, Belarus, Baltic",L'viv,1100,113600,63500,203200,70400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kirovohrad,1100,29300,14000,61500,39800,before the first count
+"Russia, Ukraine, Belarus, Baltic",L'viv,1100,113600,63500,203300,70400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Luhans'k,1100,36300,15700,84000,79000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Mykolayiv,1100,15800,5900,42400,33500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Odessa,1100,37200,18300,75600,69200,before the first count
@@ -7464,7 +7464,7 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Sumy,1100,81100,39600,166000,48700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ternopil',1100,66500,35100,125900,35200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Transcarpathia,1100,28100,12000,65700,31900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Vinnytsya,1100,99600,54900,180600,70200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Vinnytsya,1100,99700,55000,180700,70200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Volyn,1100,34600,16900,71000,28500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Zaporizhzhya,1100,12700,4500,35600,48300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Zhytomyr,1100,58700,30600,112800,51800,before the first count
@@ -7480,13 +7480,13 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Järva,1200,5600,1900,16500,1500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Jõgeva,1200,7100,2500,19900,1700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Lääne,1200,6100,2100,17700,1200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Lääne-Viru,1200,6000,2100,17500,2800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Lääne-Viru,1200,6000,2100,17600,2800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Pärnu,1200,12200,4900,30800,3700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Põlva,1200,5900,2000,17300,1900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Rapla,1200,5700,1900,16900,1800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Saare,1200,7400,2600,20600,1200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Tartu,1200,12900,5200,32200,5200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Valga,1200,6000,2000,17400,1900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Valga,1200,6000,2000,17500,1900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Viljandi,1200,9500,3600,25200,2400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Võru,1200,5200,1700,15700,1700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Alytaus,1200,12200,4000,36700,5100,before the first count
@@ -7497,9 +7497,9 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Taurages,1200,10700,3500,33400,3200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Telšiai,1200,12300,4100,36900,4000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Utenos,1200,17900,6500,49400,4700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Vilniaus,1200,37800,15800,90000,21300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Vilniaus,1200,37800,15800,90100,21300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Šiauliai,1200,24800,9600,64100,8900,before the first count
-"Russia, Ukraine, Belarus, Baltic",whole country,1200,209000,122800,355700,72500,before the first count
+"Russia, Ukraine, Belarus, Baltic",whole country,1200,209000,122800,355800,72500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Cahul,1200,2000,500,7700,7000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Causeni,1200,4600,1500,14300,17800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Cimişlia,1200,3100,900,10700,9500,before the first count
@@ -7513,89 +7513,89 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Sîngerei,1200,6000,2000,17400,18500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Teleneşti,1200,4700,1500,14500,9300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ungheni,1200,3200,900,10800,9800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Ștefan Vodă,1200,4300,1400,13700,18400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Ștefan Vodă,1200,4400,1400,13700,18400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Arkhangel'sk,1200,133200,68000,260900,47400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Astrakhan',1200,6100,1700,22300,30400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Bashkortostan,1200,34600,15300,78300,142200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Astrakhan',1200,6200,1700,22400,30400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Bashkortostan,1200,33900,14900,76900,142200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Belgorod,1200,91600,44400,189100,64800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Bryansk,1200,102900,50700,208800,81000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Chelyabinsk,1200,11300,4000,31700,246800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Chuvash,1200,73300,34300,156400,49300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Crimea,1200,32400,13200,79400,59200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Bryansk,1200,102900,50700,208900,81000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Chelyabinsk,1200,11200,4000,31300,246800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Chuvash,1200,73200,34300,156200,49300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Crimea,1200,32400,13200,79500,59200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ivanovo,1200,148700,77000,287000,62700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kaliningrad,1200,78100,41300,147900,23700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kalmyk,1200,3900,900,16300,7900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kaluga,1200,188300,100600,352700,52200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kalmyk,1200,4000,1000,16400,7900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kaluga,1200,188400,100600,352700,52200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Karelia,1200,36700,15300,87900,22600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Khanty-Mansiy,1200,300,0,3200,0,no old count
-"Russia, Ukraine, Belarus, Baltic",Kirov,1200,70500,32900,151500,100000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kirov,1200,70600,32900,151500,100000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Komi,1200,37800,15900,90200,13600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kostroma,1200,147400,76300,284800,47500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Krasnodar,1200,12100,4800,30500,48000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kursk,1200,108700,53900,218900,78200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Leningrad,1200,155200,80900,298000,203300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Lipetsk,1200,83100,39700,174100,60400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kursk,1200,108700,54000,218900,78200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Leningrad,1200,155300,80900,298000,203300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Lipetsk,1200,83200,39700,174200,60400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Mariy-El,1200,29500,12800,68000,24900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Mordovia,1200,104600,51700,211900,50900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Moskovskaya,1200,377600,218800,651800,380100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Mordovia,1200,104500,51600,211700,50900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Moskovskaya,1200,377700,218800,651900,380100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Murmansk,1200,4800,1300,18600,115200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Nenets,1200,2900,600,13000,800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Nizhegorod,1200,308000,174500,543900,155100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Nizhegorod,1200,308100,174500,544000,155100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Novgorod,1200,80400,38200,169300,50500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Orel,1200,103300,50900,209600,76100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Orenburg,1200,17800,7000,45400,60700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Penza,1200,114800,57400,229500,74700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Orel,1200,103300,50900,209700,76100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Orenburg,1200,17500,6800,44800,60700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Penza,1200,114600,57300,229200,74700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Perm',1200,37800,15900,90200,93500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Pskov,1200,147100,76100,284300,70500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Rostov,1200,38100,16000,90800,129200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ryazan',1200,122100,61600,242000,88400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Samara,1200,26500,10300,68100,72400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Saratov,1200,28900,11400,72900,105100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Saratov,1200,29000,11500,73200,105100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Smolensk,1200,180500,95900,339800,90700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Stavropol',1200,4900,1600,15100,14300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Sverdlovsk,1200,9200,2900,29800,21600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Tambov,1200,86700,41700,180500,82700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Tatarstan,1200,156300,81500,299700,115400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Tula,1200,122300,61700,242300,78600,before the first count
-"Russia, Ukraine, Belarus, Baltic",Tver',1200,308600,174800,544700,114700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Tula,1200,122300,61700,242400,78600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Tver',1200,308600,174800,544800,114700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Udmurt,1200,23500,9000,61500,54400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ul'yanovsk,1200,76900,36300,163000,54700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Vladimir,1200,140500,72300,273300,61300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Volgograd,1200,28100,11100,71300,79000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Vologda,1200,210500,114000,388700,70600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Vladimir,1200,140600,72300,273300,61300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Volgograd,1200,28200,11100,71500,79000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Vologda,1200,210500,114000,388800,70600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Voronezh,1200,102300,50300,207800,119900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Yaroslavl',1200,222200,121100,407600,70300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Yaroslavl',1200,222200,121100,407700,70300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Cherkasy,1200,107300,58800,195700,74100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Chernihiv,1200,124300,62500,246900,74600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Chernihiv,1200,124300,62600,246900,74600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Chernivtsi,1200,38300,18400,79600,38100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Dnipropetrovs'k,1200,51600,22800,116600,134100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Donets'k,1200,53900,24000,120900,208200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Ivano-Frankivs'k,1200,83800,44600,157300,54100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Ivano-Frankivs'k,1200,83800,44700,157300,54100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kharkiv,1200,119600,59900,239000,121800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kherson,1200,8100,2400,27100,40300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Khmel'nyts'kyy,1200,118500,65700,213800,79000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kiev,1200,113000,62300,204900,138300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kirovohrad,1200,42600,20800,87300,59700,before the first count
-"Russia, Ukraine, Belarus, Baltic",L'viv,1200,169300,97400,294100,105500,before the first count
+"Russia, Ukraine, Belarus, Baltic",L'viv,1200,169300,97400,294200,105500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Luhans'k,1200,52200,23000,118400,118600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Mykolayiv,1200,22600,8600,59400,50300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Odessa,1200,53500,26900,106300,103800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Odessa,1200,53500,27000,106300,103800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Poltava,1200,148700,76700,288300,80500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Rivne,1200,53700,27000,106500,45200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Sumy,1200,121200,60800,241700,73000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Rivne,1200,53700,27000,106600,45200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Sumy,1200,121300,60800,241800,73000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ternopil',1200,100200,54500,184200,52700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Transcarpathia,1200,40900,18100,92300,47800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Vinnytsya,1200,148600,84400,261700,105300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Volyn,1200,51300,25700,102400,42800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Vinnytsya,1200,148600,84400,261800,105300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Volyn,1200,51300,25700,102500,42800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Zaporizhzhya,1200,17800,6400,49200,72500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Zhytomyr,1200,86800,46400,162200,77700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Brest,1300,77100,37400,159000,54500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Brest,1300,77100,37400,159100,54500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Gomel,1300,74100,35700,153800,86300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Grodno,1300,77500,37600,159700,62000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Minsk,1300,112400,57600,219500,115800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Mogilev,1300,86900,42900,176100,62800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Vitebsk,1300,117400,60500,227800,55800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Harju,1300,19700,8800,44100,18700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Harju,1300,19700,8800,44200,18700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Hiiu,1300,2500,700,8800,400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ida-Viru,1300,10200,4100,25900,7300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Järva,1300,5700,2000,16300,1600,before the first count
@@ -7613,14 +7613,14 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Alytaus,1300,12200,4200,35800,5500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kauno,1300,30800,12800,74200,17700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Klaipedos,1300,27500,11200,67700,9800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Marijampoles,1300,13000,3900,43000,5400,no old count
+"Russia, Ukraine, Belarus, Baltic",Marijampoles,1300,13000,4000,43000,5400,no old count
 "Russia, Ukraine, Belarus, Baltic",Panevezio,1300,23300,9200,59300,7600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Taurages,1300,10900,3600,32800,3400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Telšiai,1300,12500,4300,36300,4200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Utenos,1300,18200,6800,48800,4900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Utenos,1300,18300,6800,48800,4900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Vilniaus,1300,37600,16200,87400,22400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Šiauliai,1300,25100,10000,63000,9400,before the first count
-"Russia, Ukraine, Belarus, Baltic",whole country,1300,212800,128800,351400,76300,before the first count
+"Russia, Ukraine, Belarus, Baltic",whole country,1300,212800,128900,351400,76300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Cahul,1300,1800,500,7000,7200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Causeni,1300,4200,1400,12800,17800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Cimişlia,1300,2800,800,9600,9500,before the first count
@@ -7636,17 +7636,17 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Ungheni,1300,2900,800,9800,9800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ștefan Vodă,1300,3900,1200,12200,18400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Arkhangel'sk,1300,140600,74300,266300,49100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Astrakhan',1300,5200,1400,19400,31500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Bashkortostan,1300,30900,13800,69200,147200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Belgorod,1300,91800,45700,184600,67000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Bryansk,1300,103700,52500,204700,83800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Chelyabinsk,1300,9600,3400,27000,255400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Chuvash,1300,76000,36800,157100,51000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Astrakhan',1300,5300,1400,19400,31500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Bashkortostan,1300,30200,13400,68000,147200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Belgorod,1300,91900,45700,184600,67000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Bryansk,1300,103700,52500,204800,83800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Chelyabinsk,1300,9400,3300,26700,255400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Chuvash,1300,75900,36700,156900,51000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Crimea,1300,30400,12600,73500,59200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Ivanovo,1300,159500,85600,297000,64900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kaliningrad,1300,82700,45300,151300,24500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kalmyk,1300,3300,800,14100,8200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kaluga,1300,204500,113300,369000,54000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Ivanovo,1300,159500,85600,297100,64900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kaliningrad,1300,82800,45300,151300,24500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kalmyk,1300,3400,800,14200,8200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kaluga,1300,204500,113300,369100,54000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Karelia,1300,36100,15400,84500,23400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Khanty-Mansiy,1300,300,0,3000,0,no old count
 "Russia, Ukraine, Belarus, Baltic",Kirov,1300,66000,31300,139500,103500,before the first count
@@ -7654,66 +7654,66 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Kostroma,1300,158100,84800,294800,49200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Krasnodar,1300,11400,4600,28200,49700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kursk,1300,109000,55600,213700,80900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Leningrad,1300,155000,82900,289700,210400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Lipetsk,1300,83400,40900,169900,62500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Leningrad,1300,155000,82900,289800,210400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Lipetsk,1300,83400,40900,170000,62500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Mariy-El,1300,29300,13100,65600,25700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Mordovia,1300,109300,55800,214200,52700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Moskovskaya,1300,389800,232900,652500,393300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Mordovia,1300,109200,55700,214000,52700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Moskovskaya,1300,389900,233000,652600,393300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Murmansk,1300,4500,1200,17100,119200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Nenets,1300,2900,700,12600,800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Nizhegorod,1300,326800,191400,557900,160500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Novgorod,1300,81700,39900,167100,52300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Orel,1300,103700,52500,204900,78800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Orenburg,1300,15700,6200,39800,62800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Penza,1300,116500,60000,226400,77300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Nizhegorod,1300,326800,191500,558000,160500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Novgorod,1300,81700,40000,167100,52300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Orel,1300,103800,52600,204900,78800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Orenburg,1300,15400,6000,39300,62800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Penza,1300,116400,59900,226100,77300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Perm',1300,34000,14400,80400,96800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Pskov,1300,151800,81000,284600,73000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Pskov,1300,151900,81000,284700,73000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Rostov,1300,35900,15300,84100,133600,before the first count
-"Russia, Ukraine, Belarus, Baltic",Ryazan',1300,122300,63400,235900,91500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Ryazan',1300,122300,63400,236000,91500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Samara,1300,23900,9400,61100,74900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Saratov,1300,25100,9900,63400,108800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Smolensk,1300,186400,102100,340300,93800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Saratov,1300,25200,10000,63700,108800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Smolensk,1300,186400,102100,340400,93800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Stavropol',1300,4600,1500,13900,14800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Sverdlovsk,1300,8300,2600,26700,22400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Tambov,1300,85900,42300,174400,85600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Tatarstan,1300,158900,85300,296100,119400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Tula,1300,124000,64400,238800,81300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Tver',1300,329000,192900,561200,118700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Tver',1300,329000,192900,561300,118700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Udmurt,1300,21400,8300,55400,56200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Ul'yanovsk,1300,77700,37700,160000,56600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Ul'yanovsk,1300,77600,37700,160000,56600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Vladimir,1300,149900,79800,281500,63500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Volgograd,1300,25400,10100,64100,81800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Vologda,1300,226100,126800,403000,73000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Voronezh,1300,100400,50600,199100,124100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Yaroslavl',1300,240800,136100,426000,72700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Volgograd,1300,25400,10100,64200,81800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Vologda,1300,226100,126800,403100,73000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Voronezh,1300,100400,50600,199200,124100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Yaroslavl',1300,240800,136100,426100,72700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Cherkasy,1300,105600,59400,187600,74100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Chernihiv,1300,122700,63200,238200,74600,before the first count
-"Russia, Ukraine, Belarus, Baltic",Chernivtsi,1300,37100,18300,75400,38100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Chernivtsi,1300,37100,18300,75500,38100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Dnipropetrovs'k,1300,47900,21500,106700,134100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Donets'k,1300,49400,22300,109400,208200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Ivano-Frankivs'k,1300,82900,45300,151400,54100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kharkiv,1300,115900,59300,226900,121800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Ivano-Frankivs'k,1300,82900,45300,151500,54100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kharkiv,1300,116000,59300,226900,121800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kherson,1300,7300,2200,24300,40300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Khmel'nyts'kyy,1300,116900,66500,205300,79000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Khmel'nyts'kyy,1300,116900,66500,205400,79000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kiev,1300,108500,61300,192300,138300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kirovohrad,1300,40600,20200,81400,59700,before the first count
-"Russia, Ukraine, Belarus, Baltic",L'viv,1300,170000,100700,287100,107200,before the first count
+"Russia, Ukraine, Belarus, Baltic",L'viv,1300,170100,100700,287200,107200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Luhans'k,1300,48900,21900,109400,118600,before the first count
-"Russia, Ukraine, Belarus, Baltic",Mykolayiv,1300,21000,8100,54700,50300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Odessa,1300,50300,25800,97900,103800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Poltava,1300,147900,78100,279900,80500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Rivne,1300,52400,27000,101400,45200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Mykolayiv,1300,21100,8100,54700,50300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Odessa,1300,50300,25800,98000,103800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Poltava,1300,147900,78200,279900,80500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Rivne,1300,52400,27000,101500,45200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Sumy,1300,119700,61400,233100,73100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Ternopil',1300,99900,55800,178600,52700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Ternopil',1300,99900,55900,178600,52700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Transcarpathia,1300,40000,18600,86100,48500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Vinnytsya,1300,146100,85200,250600,105300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Volyn,1300,50100,25700,97600,42800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Zaporizhzhya,1300,16200,5900,44400,72500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Zhytomyr,1300,84400,46300,154000,77700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Brest,1400,77400,38400,156000,54500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Gomel,1400,72800,35800,148000,86300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Grodno,1400,77800,38600,156500,62100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Minsk,1400,111500,58200,213400,115800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Brest,1400,77500,38500,156000,54500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Gomel,1400,72900,35800,148100,86300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Grodno,1400,77800,38600,156600,62100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Minsk,1400,111500,58300,213400,115800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Mogilev,1400,87600,44200,173300,62800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Vitebsk,1400,120200,63400,227700,55900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Harju,1400,17500,7800,39000,19700,before the first count
@@ -7721,7 +7721,7 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Ida-Viru,1400,9300,3700,23300,7700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Järva,1400,5500,2000,15300,1700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Jõgeva,1400,7100,2700,18800,1900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Lääne,1400,6100,2200,16600,1300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Lääne,1400,6100,2200,16700,1300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Lääne-Viru,1400,5700,2000,15700,3100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Pärnu,1400,11900,5000,28400,4100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Põlva,1400,5700,2100,15800,2100,before the first count
@@ -7733,7 +7733,7 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Võru,1400,5100,1800,14400,1900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Alytaus,1400,11400,4000,32600,5800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kauno,1400,28000,11800,66700,18600,before the first count
-"Russia, Ukraine, Belarus, Baltic",Klaipedos,1400,25700,10600,62200,10300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Klaipedos,1400,25700,10600,62300,10300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Marijampoles,1400,12200,3600,41000,5600,no old count
 "Russia, Ukraine, Belarus, Baltic",Panevezio,1400,22000,8800,54900,8000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Taurages,1400,10300,3500,30300,3600,before the first count
@@ -7758,62 +7758,62 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Ștefan Vodă,1400,3500,1100,10800,18400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Arkhangel'sk,1400,148200,80400,273400,49100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Astrakhan',1400,4200,1100,16000,31500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Bashkortostan,1400,26100,11600,58600,147200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Belgorod,1400,90100,45700,177600,67000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Bashkortostan,1400,25500,11300,57600,147200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Belgorod,1400,90100,45700,177700,67000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Bryansk,1400,102300,52800,198100,83800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Chelyabinsk,1400,7500,2600,21700,255400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Chuvash,1400,77800,38700,156600,51000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Chelyabinsk,1400,7400,2600,21400,255400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Chuvash,1400,77700,38600,156400,51000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Crimea,1400,28400,12000,67500,59200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Ivanovo,1400,170300,94000,308800,64900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Ivanovo,1400,170400,94000,308800,64900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kaliningrad,1400,87100,48700,155600,24500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kalmyk,1400,2700,600,11700,8200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kaluga,1400,222000,126400,389800,54000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Karelia,1400,34800,15200,79800,23400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kaluga,1400,222000,126400,389900,54000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Karelia,1400,34900,15200,79800,23400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Khanty-Mansiy,1400,300,0,2900,0,no old count
-"Russia, Ukraine, Belarus, Baltic",Kirov,1400,59400,28300,124400,103500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kirov,1400,59400,28300,124500,103500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Komi,1400,39200,17500,88000,14000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kostroma,1400,169300,93300,307100,49200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Krasnodar,1400,10300,4200,25200,49700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kursk,1400,106800,55500,205700,80900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Leningrad,1400,150900,82000,277700,210400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Lipetsk,1400,81700,40900,163200,62500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kursk,1400,106900,55500,205700,80900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Leningrad,1400,150900,82000,277800,210400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Lipetsk,1400,81700,40900,163300,62500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Mariy-El,1400,28400,13100,61900,25700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Mordovia,1400,112900,59100,215700,52700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Moskovskaya,1400,395900,240300,652200,393300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Mordovia,1400,112700,59000,215500,52700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Moskovskaya,1400,396000,240400,652300,393300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Murmansk,1400,4000,1100,15000,119200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Nenets,1400,2900,700,11900,800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Nizhegorod,1400,344300,205900,575700,160500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Nizhegorod,1400,344400,206000,575700,160500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Novgorod,1400,81600,40800,163100,52300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Orel,1400,101800,52500,197300,78800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Orenburg,1400,13100,5100,33400,62800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Penza,1400,116100,61000,221100,77300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Orenburg,1400,12800,5000,32900,62800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Penza,1400,115900,60900,220700,77300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Perm',1400,29000,12300,68600,96800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Pskov,1400,154700,84400,283900,73000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Rostov,1400,32500,14000,75300,133600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Pskov,1400,154800,84400,283900,73000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Rostov,1400,32500,14000,75400,133600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ryazan',1400,119600,63100,226800,91500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Samara,1400,20400,7900,52600,74900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Saratov,1400,20400,7900,52600,108800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Smolensk,1400,189800,106100,339600,93800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Saratov,1400,20600,8000,52900,108800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Smolensk,1400,189900,106100,339700,93800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Stavropol',1400,4200,1400,12500,14800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Sverdlovsk,1400,7100,2200,22800,22400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Tambov,1400,82900,41600,165300,85600,before the first count
-"Russia, Ukraine, Belarus, Baltic",Tatarstan,1400,158600,86700,290000,119400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Tula,1400,123100,65200,232500,81300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Tver',1400,349200,209200,583000,118700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Tambov,1400,82900,41600,165400,85600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Tatarstan,1400,158600,86700,290100,119400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Tula,1400,123100,65200,232600,81300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Tver',1400,349300,209200,583100,118700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Udmurt,1400,18600,7200,47800,56200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ul'yanovsk,1400,76800,38100,154900,56600,before the first count
-"Russia, Ukraine, Belarus, Baltic",Vladimir,1400,159000,87000,290700,63500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Volgograd,1400,21800,8600,55500,81800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Vologda,1400,242800,139700,422100,73000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Voronezh,1400,95700,49000,187100,124100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Vladimir,1400,159000,87000,290800,63500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Volgograd,1400,21900,8600,55600,81800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Vologda,1400,242900,139700,422100,73000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Voronezh,1400,95800,49000,187200,124100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Yaroslavl',1400,260800,151300,449600,72700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Cherkasy,1400,105000,60000,183700,74100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Cherkasy,1400,105000,60000,183800,74100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Chernihiv,1400,122300,64000,233900,74600,before the first count
-"Russia, Ukraine, Belarus, Baltic",Chernivtsi,1400,36300,18200,72400,38100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Dnipropetrovs'k,1400,44200,20100,97100,134100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Chernivtsi,1400,36300,18200,72500,38100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Dnipropetrovs'k,1400,44200,20100,97200,134100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Donets'k,1400,44900,20500,98400,208200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ivano-Frankivs'k,1400,82900,46100,149000,54100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kharkiv,1400,113000,58500,218500,121800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kharkiv,1400,113100,58500,218500,121800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kherson,1400,6500,2000,21300,40300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Khmel'nyts'kyy,1400,116500,67300,201700,79000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kiev,1400,104700,59800,183400,138300,before the first count
@@ -7827,14 +7827,14 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Sumy,1400,119400,62200,229000,73100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ternopil',1400,100900,57400,177400,52700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Transcarpathia,1400,38600,19000,78600,48200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Vinnytsya,1400,145100,85700,245500,105300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Vinnytsya,1400,145100,85800,245600,105300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Volyn,1400,49300,25700,94400,42800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Zaporizhzhya,1400,14500,5300,39300,72500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Zhytomyr,1400,82600,45900,148500,77700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Brest,1500,102300,53700,195000,72400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Gomel,1500,94100,48800,181500,115100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Grodno,1500,102700,53900,195800,82500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Minsk,1500,145700,80200,265000,154400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Gomel,1500,94100,48800,181600,115100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Grodno,1500,102800,53900,195800,82500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Minsk,1500,145800,80200,265000,154400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Mogilev,1500,116500,62200,218100,83600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Vitebsk,1500,162300,90500,291000,74100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Harju,1500,22900,10800,48500,20700,before the first count
@@ -7853,7 +7853,7 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Viljandi,1500,13100,5600,30600,2800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Võru,1500,6900,2600,18300,2000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Alytaus,1500,15100,5700,40200,6100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kauno,1500,37200,16700,83000,19600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kauno,1500,37200,16700,83100,19600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Klaipedos,1500,35200,15600,79400,10900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Marijampoles,1500,16500,5000,54400,6000,no old count
 "Russia, Ukraine, Belarus, Baltic",Panevezio,1500,29900,12900,69400,8400,before the first count
@@ -7862,7 +7862,7 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Utenos,1500,23800,9800,57600,5500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Vilniaus,1500,45300,21000,97700,24800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Šiauliai,1500,31700,13800,72900,10400,before the first count
-"Russia, Ukraine, Belarus, Baltic",whole country,1500,273000,174500,427100,84500,before the first count
+"Russia, Ukraine, Belarus, Baltic",whole country,1500,273000,174500,427200,84500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Cahul,1500,1900,500,6900,9600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Causeni,1500,4300,1500,12700,23700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Cimişlia,1500,3000,900,9600,12600,before the first count
@@ -7877,88 +7877,88 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Teleneşti,1500,4900,1700,14000,12400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ungheni,1500,3000,900,9800,13000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ștefan Vodă,1500,4000,1300,11900,24600,before the first count
-"Russia, Ukraine, Belarus, Baltic",Arkhangel'sk,1500,204800,117500,357000,63300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Astrakhan',1500,4200,1100,15900,40600,before the first count
-"Russia, Ukraine, Belarus, Baltic",Bashkortostan,1500,27500,12500,60200,189600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Arkhangel'sk,1500,204900,117600,357000,63300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Astrakhan',1500,4200,1100,16000,40600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Bashkortostan,1500,26800,12200,59000,189600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Belgorod,1500,113500,60400,213300,86500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Bryansk,1500,129600,70200,239300,108000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Chelyabinsk,1500,7200,2500,20700,329000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Chuvash,1500,102900,54000,196000,65700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Chelyabinsk,1500,7100,2500,20400,329000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Chuvash,1500,102700,53900,195600,65700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Crimea,1500,34700,15400,78500,78900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Ivanovo,1500,237100,138400,406000,83600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Ivanovo,1500,237100,138400,406100,83600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kaliningrad,1500,118800,69800,202000,31500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kalmyk,1500,2700,600,11700,10500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kalmyk,1500,2700,600,11800,10500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kaluga,1500,315400,190200,522900,69600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Karelia,1500,43400,20000,94300,30100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Khanty-Mansiy,1500,400,0,3500,0,no old count
+"Russia, Ukraine, Belarus, Baltic",Khanty-Mansiy,1500,400,0,3400,0,no old count
 "Russia, Ukraine, Belarus, Baltic",Kirov,1500,67400,33300,136600,133400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Komi,1500,52000,24600,109700,18100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kostroma,1500,237100,138400,406100,63300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kostroma,1500,237100,138500,406100,63300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Krasnodar,1500,11700,4900,27900,64000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kursk,1500,134300,73100,246700,104300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kursk,1500,134300,73100,246800,104300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Leningrad,1500,188000,106800,331000,271000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Lipetsk,1500,102500,53800,195400,80500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Mariy-El,1500,35400,17300,72400,33200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Mordovia,1500,151100,83500,273400,67900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Moskovskaya,1500,518000,329400,814600,506700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Mariy-El,1500,35300,17300,72300,33200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Mordovia,1500,150800,83300,273000,67900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Moskovskaya,1500,518100,329400,814700,506700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Murmansk,1500,4500,1200,16100,153600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Nenets,1500,3700,1000,14200,1000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Nizhegorod,1500,471700,297100,749000,206800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Nizhegorod,1500,471700,297100,749100,206800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Novgorod,1500,105100,55300,199600,67300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Orel,1500,128000,69200,236600,101500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Orenburg,1500,13500,5400,33800,80900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Penza,1500,148900,82100,269900,99600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Orel,1500,128000,69200,236700,101500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Orenburg,1500,13300,5300,33300,80900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Penza,1500,148600,81900,269500,99600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Perm',1500,31000,13400,71500,124700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Pskov,1500,203900,117000,355600,94000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Rostov,1500,37200,16700,83100,172300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Ryazan',1500,149900,82800,271600,117800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Pskov,1500,204000,117000,355600,94000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Rostov,1500,37300,16700,83200,172300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Ryazan',1500,150000,82800,271600,117800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Samara,1500,21900,8600,55300,96500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Saratov,1500,20700,8100,52900,140100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Smolensk,1500,249800,146800,425300,120900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Saratov,1500,20800,8100,53200,140100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Smolensk,1500,249900,146800,425300,120900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Stavropol',1500,4800,1700,13800,19000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Sverdlovsk,1500,7600,2400,23700,28800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Tambov,1500,102200,53600,194800,110200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Tatarstan,1500,203700,116800,355200,153800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Tula,1500,157000,87200,282700,104700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Tver',1500,483300,305200,765600,152900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Tambov,1500,102200,53600,194900,110200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Tatarstan,1500,203800,116900,355300,153800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Tula,1500,157000,87200,282800,104700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Tver',1500,483400,305200,765700,152900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Udmurt,1500,20100,8000,50500,72500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ul'yanovsk,1500,97700,50900,187400,72900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Vladimir,1500,219700,127100,379600,81800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Volgograd,1500,23600,9500,58700,105400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Vologda,1500,342000,208100,562000,94100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Voronezh,1500,116400,62200,218000,159900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Yaroslavl',1500,369200,226500,601600,93700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Vladimir,1500,219700,127100,379700,81800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Volgograd,1500,23600,9500,58900,105400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Vologda,1500,342100,208200,562100,94100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Voronezh,1500,116500,62200,218100,159900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Yaroslavl',1500,369200,226600,601700,93700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Cherkasy,1500,138200,82600,231200,98800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Chernihiv,1500,161500,88500,294400,99500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Chernivtsi,1500,46800,24600,89200,50800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Dnipropetrovs'k,1500,53200,25300,111900,178800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Donets'k,1500,53100,25200,111700,277600,before the first count
-"Russia, Ukraine, Belarus, Baltic",Ivano-Frankivs'k,1500,110000,64100,188600,72100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kharkiv,1500,145400,78700,268900,162300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Chernihiv,1500,161500,88600,294400,99500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Chernivtsi,1500,46800,24600,89300,50800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Dnipropetrovs'k,1500,53300,25300,111900,178800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Donets'k,1500,53100,25300,111700,277600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Ivano-Frankivs'k,1500,110000,64100,188700,72100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kharkiv,1500,145500,78700,268900,162300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kherson,1500,7400,2400,23300,53700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Khmel'nyts'kyy,1500,154000,93100,254800,105400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kiev,1500,133100,79300,223600,184300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kirovohrad,1500,48400,25500,91700,79600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kiev,1500,133200,79300,223700,184300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kirovohrad,1500,48400,25500,91800,79600,before the first count
 "Russia, Ukraine, Belarus, Baltic",L'viv,1500,225500,141600,359200,142100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Luhans'k,1500,55800,26200,118900,158100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Mykolayiv,1500,23500,9700,57100,67100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Odessa,1500,57800,31200,107000,138400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Poltava,1500,199100,112200,353500,107300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Odessa,1500,57800,31200,107100,138400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Poltava,1500,199200,112200,353500,107300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Rivne,1500,66700,36600,121300,60200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Sumy,1500,157700,86200,288500,97400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Ternopil',1500,135400,80800,227100,70300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Sumy,1500,157700,86300,288500,97400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Ternopil',1500,135500,80800,227100,70300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Transcarpathia,1500,49200,26600,90700,64000,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Vinnytsya,1500,190800,117900,309000,140400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Vinnytsya,1500,190900,117900,309000,140400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Volyn,1500,64000,35000,117000,57000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Zaporizhzhya,1500,16900,6500,43800,96700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Zhytomyr,1500,106600,62000,183500,103500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Zhytomyr,1500,106700,62000,183600,103500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Brest,1600,120000,66900,215400,90500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Gomel,1600,110300,60800,200100,143800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Grodno,1600,119900,66800,215300,103000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Minsk,1600,170100,98900,292300,193000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Mogilev,1600,136200,77100,240500,104500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Vitebsk,1600,190600,112400,323200,92500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Harju,1600,26900,13700,53100,21800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Grodno,1600,120000,66800,215300,103000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Minsk,1600,170100,98900,292400,193000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Mogilev,1600,136200,77100,240600,104500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Vitebsk,1600,190600,112400,323300,92500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Harju,1600,26900,13700,53200,21800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Hiiu,1600,4200,1500,11700,400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ida-Viru,1600,14600,6700,31800,8500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Järva,1600,9000,3800,21400,1900,before the first count
@@ -7979,11 +7979,11 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Marijampoles,1600,19700,5900,65300,6300,no old count
 "Russia, Ukraine, Belarus, Baltic",Panevezio,1600,35700,16600,76500,8900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Taurages,1600,16800,6800,41300,3900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Telšiai,1600,19000,7900,45600,4900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Telšiai,1600,19000,7900,45700,4900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Utenos,1600,28500,12800,63500,5700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Vilniaus,1600,53600,26700,107600,26200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Vilniaus,1600,53600,26700,107700,26200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Šiauliai,1600,37800,17800,80300,11000,before the first count
-"Russia, Ukraine, Belarus, Baltic",whole country,1600,324500,217600,484100,89000,before the first count
+"Russia, Ukraine, Belarus, Baltic",whole country,1600,324600,217600,484100,89000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Cahul,1600,2400,800,7700,11800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Causeni,1600,5600,2100,14500,29700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Cimişlia,1600,3800,1300,10900,15800,before the first count
@@ -7999,116 +7999,116 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Ungheni,1600,3900,1400,11000,16300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ștefan Vodă,1600,5100,1900,13600,30700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Arkhangel'sk,1600,255200,155500,418800,79100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Astrakhan',1600,5400,1600,18200,50700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Bashkortostan,1600,35300,17600,70600,237000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Belgorod,1600,142600,81200,250400,108100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Bryansk,1600,163100,94400,281700,134900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Chelyabinsk,1600,9400,3700,23800,411300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Chuvash,1600,129000,72600,229400,82100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Astrakhan',1600,5400,1600,18300,50700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Bashkortostan,1600,34500,17200,69200,237000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Belgorod,1600,142600,81200,250500,108100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Bryansk,1600,163100,94400,281800,134900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Chelyabinsk,1600,9200,3600,23500,411300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Chuvash,1600,128800,72400,229000,82100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Crimea,1600,44300,21400,91800,98600,before the first count
-"Russia, Ukraine, Belarus, Baltic",Ivanovo,1600,295700,183100,477600,104500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kaliningrad,1600,148300,92500,237700,39300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kalmyk,1600,3400,900,13200,13100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kaluga,1600,392400,250200,615400,87000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Ivanovo,1600,295700,183100,477700,104500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kaliningrad,1600,148300,92500,237800,39300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kalmyk,1600,3400,900,13300,13100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kaluga,1600,392400,250200,615500,87000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Karelia,1600,54600,27300,109400,37700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Khanty-Mansiy,1600,500,100,4300,0,no old count
 "Russia, Ukraine, Belarus, Baltic",Kirov,1600,85900,45800,161100,166700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Komi,1600,65000,33300,126900,22600,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kostroma,1600,295300,182800,477100,79200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kostroma,1600,295400,182800,477100,79200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Krasnodar,1600,14900,6900,32300,80000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kursk,1600,169100,98300,290900,130300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Leningrad,1600,237200,143400,392400,338800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Lipetsk,1600,129300,72700,229800,100700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Leningrad,1600,237200,143400,392500,338800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Lipetsk,1600,129300,72700,229900,100700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Mariy-El,1600,44600,24000,82800,41500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Mordovia,1600,189200,111400,321200,84900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Moskovskaya,1600,650600,435800,971200,633400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Mordovia,1600,188900,111300,320700,84900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Moskovskaya,1600,650700,435800,971400,633400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Murmansk,1600,5700,1800,18000,192000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Nenets,1600,4700,1400,15500,1300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Nizhegorod,1600,589200,391000,888000,258500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Nizhegorod,1600,589300,391000,888000,258500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Novgorod,1600,132100,74500,234200,84200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Orel,1600,161300,93300,279100,126900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Orenburg,1600,17400,7700,39100,101100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Penza,1600,187300,110200,318300,124600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Orel,1600,161400,93300,279200,126900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Orenburg,1600,17100,7600,38500,101100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Penza,1600,186900,110000,317800,124600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Perm',1600,39700,18800,83700,155800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Pskov,1600,255600,155800,419400,117500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Rostov,1600,47300,23100,97000,215300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Pskov,1600,255700,155800,419500,117500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Rostov,1600,47400,23100,97000,215300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ryazan',1600,189100,111400,321000,147300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Samara,1600,28000,12000,65200,120600,before the first count
-"Russia, Ukraine, Belarus, Baltic",Saratov,1600,26700,11400,62600,175200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Samara,1600,28000,12100,65200,120600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Saratov,1600,26800,11400,63000,175200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Smolensk,1600,313300,195200,503000,151100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Stavropol',1600,6100,2400,15600,23800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Stavropol',1600,6100,2400,15700,23800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Sverdlovsk,1600,9700,3500,26900,36000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Tambov,1600,129100,72600,229600,137800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Tatarstan,1600,256200,156200,420200,192300,before the first count
-"Russia, Ukraine, Belarus, Baltic",Tula,1600,197600,117000,333800,130900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Tver',1600,602900,401000,906600,191100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Udmurt,1600,25800,11400,58500,90600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Tatarstan,1600,256300,156200,420400,192300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Tula,1600,197700,117000,333900,130900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Tver',1600,603000,401000,906700,191100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Udmurt,1600,25800,11400,58600,90600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ul'yanovsk,1600,123000,68700,220000,91100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Vladimir,1600,274200,168400,446400,102200,before the first count
-"Russia, Ukraine, Belarus, Baltic",Volgograd,1600,30200,13200,69300,131700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Vologda,1600,425600,273600,662000,117600,before the first count
-"Russia, Ukraine, Belarus, Baltic",Voronezh,1600,147200,84200,257500,199900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Yaroslavl',1600,459600,297700,709400,117100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Vladimir,1600,274200,168400,446500,102200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Volgograd,1600,30300,13200,69400,131700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Vologda,1600,425600,273600,662100,117600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Voronezh,1600,147300,84200,257600,199900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Yaroslavl',1600,459600,297700,709500,117100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Cherkasy,1600,175100,111000,276100,123400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Chernihiv,1600,204400,118600,352200,124400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Chernivtsi,1600,59500,33500,105500,63500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Chernivtsi,1600,59500,33600,105500,63500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Dnipropetrovs'k,1600,68100,35100,132100,223400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Donets'k,1600,68100,35100,132000,347000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Ivano-Frankivs'k,1600,139200,86300,224600,90100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kharkiv,1600,184800,105900,322300,202900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Donets'k,1600,68100,35100,132100,347000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Ivano-Frankivs'k,1600,139300,86300,224600,90100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kharkiv,1600,184800,105900,322400,202900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kherson,1600,9500,3400,26400,67100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Khmel'nyts'kyy,1600,195000,125000,304400,131700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Khmel'nyts'kyy,1600,195100,125000,304500,131700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kiev,1600,169400,107100,268000,230400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kirovohrad,1600,61600,34900,108700,99500,before the first count
-"Russia, Ukraine, Belarus, Baltic",L'viv,1600,285500,189300,430500,177600,before the first count
-"Russia, Ukraine, Belarus, Baltic",Luhans'k,1600,71300,35800,141600,197600,before the first count
+"Russia, Ukraine, Belarus, Baltic",L'viv,1600,285500,189300,430600,177600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Luhans'k,1600,71300,35900,141600,197600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Mykolayiv,1600,30100,13600,66400,83800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Odessa,1600,73700,42700,127400,173000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Poltava,1600,251800,149800,423300,134100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Rivne,1600,84500,49700,143800,75300,before the first count
+"Russia, Ukraine, Belarus, Baltic",Poltava,1600,251800,149800,423400,134100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Rivne,1600,84600,49700,143900,75300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Sumy,1600,199700,115600,345100,121700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Ternopil',1600,171200,108400,270600,87900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Transcarpathia,1600,62300,31800,122200,80500,between counts
-"Russia, Ukraine, Belarus, Baltic",Vinnytsya,1600,241900,158000,370100,175500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Ternopil',1600,171300,108400,270700,87900,before the first count
+"Russia, Ukraine, Belarus, Baltic",Transcarpathia,1600,62300,31800,122300,80500,between counts
+"Russia, Ukraine, Belarus, Baltic",Vinnytsya,1600,241900,158100,370200,175500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Volyn,1600,81100,47400,138600,71300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Zaporizhzhya,1600,21600,9200,50700,120800,before the first count
-"Russia, Ukraine, Belarus, Baltic",Zhytomyr,1600,135300,83600,218900,129400,before the first count
-"Russia, Ukraine, Belarus, Baltic",Brest,1700,215600,129200,359700,120300,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Gomel,1700,197600,117300,332700,191600,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Zhytomyr,1600,135300,83700,218900,129400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Brest,1700,215600,129200,359800,120300,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Gomel,1700,197600,117300,332800,191600,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Grodno,1700,216900,130100,361700,137100,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Minsk,1700,307500,191100,494700,257400,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Mogilev,1700,244700,148600,402900,139000,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Vitebsk,1700,342500,215100,545300,122400,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Vitebsk,1700,342500,215200,545400,122400,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Harju,1700,40600,22900,71800,23000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Hiiu,1700,6400,2700,14800,500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ida-Viru,1700,21500,11200,41300,9000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Järva,1700,13400,6500,27500,2000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Jõgeva,1700,17400,8800,34400,2200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Jõgeva,1700,17400,8800,34500,2200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Lääne,1700,15400,7700,31000,1600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Lääne-Viru,1700,13400,6500,27500,3600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Pärnu,1700,29400,16000,54200,4800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Põlva,1700,13800,6700,28200,2500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Rapla,1700,13600,6600,27800,2300,before the first count
 "Russia, Ukraine, Belarus, Baltic",Saare,1700,19400,10000,37700,1600,before the first count
-"Russia, Ukraine, Belarus, Baltic",Tartu,1700,29900,16200,54800,6700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Tartu,1700,29900,16300,54900,6700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Valga,1700,14200,7000,28900,2500,before the first count
 "Russia, Ukraine, Belarus, Baltic",Viljandi,1700,23600,12500,44800,3100,before the first count
 "Russia, Ukraine, Belarus, Baltic",Võru,1700,12300,5900,25600,2200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Alytaus,1700,30600,14100,66400,6900,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Kauno,1700,77900,41300,146800,21700,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Klaipedos,1700,69900,36600,133800,12000,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Klaipedos,1700,70000,36600,133800,12000,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Marijampoles,1700,31200,9500,101700,6700,no old count
 "Russia, Ukraine, Belarus, Baltic",Panevezio,1700,62800,32300,121900,9300,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Taurages,1700,29000,13200,63400,4100,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Telšiai,1700,33400,15600,71500,5100,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Utenos,1700,50000,24900,100400,6000,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Utenos,1700,50100,24900,100400,6000,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Vilniaus,1700,94800,51600,174100,27700,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Šiauliai,1700,66700,34600,128400,11600,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",whole country,1700,518500,366000,734400,93700,before the first count
+"Russia, Ukraine, Belarus, Baltic",whole country,1700,518600,366100,734500,93700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Cahul,1700,3900,1500,10100,15700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Causeni,1700,8800,4000,19400,39600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Cimişlia,1700,6300,2700,14800,21000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Comrat,1700,9300,4200,20200,36800,before the first count
+"Russia, Ukraine, Belarus, Baltic",Comrat,1700,9300,4300,20200,36800,before the first count
 "Russia, Ukraine, Belarus, Baltic",Edineţ,1700,20600,10600,39700,41900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Făleşti,1700,2900,1000,7900,18900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Hîncesti,1700,24800,13200,46700,57200,before the first count
@@ -8119,202 +8119,202 @@ Romania,Vâlcea,1800,93100,69800,124100,121500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Teleneşti,1700,10000,4600,21500,20700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ungheni,1700,6600,2800,15200,21700,before the first count
 "Russia, Ukraine, Belarus, Baltic",Ștefan Vodă,1700,8000,3600,17900,40900,before the first count
-"Russia, Ukraine, Belarus, Baltic",Arkhangel'sk,1700,263000,161000,429900,89600,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Astrakhan',1700,7400,2500,21700,57400,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Bashkortostan,1700,53400,30100,94700,268600,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Belgorod,1700,229300,138300,380100,123400,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Bryansk,1700,250100,152200,410800,153300,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Chelyabinsk,1700,14500,6800,30800,466100,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Chuvash,1700,206000,122900,345400,93100,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Arkhangel'sk,1700,263100,161000,429900,89600,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Astrakhan',1700,7500,2500,21800,57400,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Bashkortostan,1700,52100,29300,92700,268600,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Belgorod,1700,229400,138400,380200,123400,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Bryansk,1700,250100,152300,410900,153300,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Chelyabinsk,1700,14300,6700,30400,466100,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Chuvash,1700,205600,122600,344800,93100,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Crimea,1700,57800,29400,113600,131500,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Ivanovo,1700,375100,237700,592100,118400,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Kaliningrad,1700,220300,146500,331400,44500,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kalmyk,1700,4700,1400,15600,14900,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Kaluga,1700,506000,329500,777100,98600,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Ivanovo,1700,375200,237700,592200,118400,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Kaliningrad,1700,220400,146500,331500,44500,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kalmyk,1700,4800,1500,15600,14900,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Kaluga,1700,506100,329600,777200,98600,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Karelia,1700,70200,36700,134200,42900,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Khanty-Mansiy,1700,700,100,6400,0,no old count
-"Russia, Ukraine, Belarus, Baltic",Kirov,1700,147900,85000,257300,189000,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Kirov,1700,148000,85000,257400,189000,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Komi,1700,64500,33300,124800,25600,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Kostroma,1700,370800,234700,585800,89700,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Kostroma,1700,370800,234700,585900,89700,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Krasnodar,1700,19300,9900,37500,90700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kursk,1700,272100,167100,443200,148100,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Leningrad,1700,319300,199200,511900,384100,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Lipetsk,1700,208000,124200,348300,114100,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Mariy-El,1700,72600,43000,122800,47000,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Mordovia,1700,299200,185500,482700,96200,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Moskovskaya,1700,856600,583300,1258100,717900,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Kursk,1700,272200,167100,443300,148100,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Leningrad,1700,319400,199300,511900,384100,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Lipetsk,1700,208000,124200,348400,114100,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Mariy-El,1700,72600,42900,122700,47000,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Mordovia,1700,298700,185100,482000,96200,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Moskovskaya,1700,856800,583400,1258300,717900,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Murmansk,1700,5300,1700,16500,217600,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Nenets,1700,4500,1400,14700,1400,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Nizhegorod,1700,755700,509300,1121300,292900,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Nizhegorod,1700,755800,509400,1121500,292900,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Novgorod,1700,179700,105600,305800,95400,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Orel,1700,258700,158100,423500,143800,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Orenburg,1700,25800,13200,50300,114600,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Penza,1700,298000,184700,480900,141200,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Orel,1700,258800,158100,423700,143800,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Orenburg,1700,25300,12900,49400,114600,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Penza,1700,297400,184300,480100,141200,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Perm',1700,72700,38200,138400,176600,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Pskov,1700,360200,227400,570800,133200,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Pskov,1700,360300,227400,570800,133200,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Rostov,1700,58600,29900,114900,244900,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Ryazan',1700,304400,189000,490300,166900,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Samara,1700,42300,20300,88200,136700,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Saratov,1700,38800,18300,81900,198500,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Smolensk,1700,515400,336200,790200,171400,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Ryazan',1700,304500,189100,490400,166900,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Samara,1700,42400,20300,88300,136700,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Saratov,1700,39000,18500,82400,198500,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Smolensk,1700,515500,336200,790300,171400,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Stavropol',1700,8500,3800,18800,27000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Sverdlovsk,1700,17800,7500,42600,40800,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Tambov,1700,207400,123800,347400,156200,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Tatarstan,1700,413400,264300,646500,217900,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Tula,1700,310500,193200,499000,148400,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Tver',1700,786400,531800,1163100,216600,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Tambov,1700,207400,123800,347500,156200,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Tatarstan,1700,413600,264400,646800,217900,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Tula,1700,310600,193200,499200,148400,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Tver',1700,786500,531800,1163200,216600,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Udmurt,1700,47400,23400,95800,102700,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Ul'yanovsk,1700,195900,116200,330200,103300,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Vladimir,1700,351200,221200,557800,115800,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Volgograd,1700,40400,19200,84700,149300,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Vologda,1700,461300,297900,714300,133300,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Voronezh,1700,235900,142800,389900,226800,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Yaroslavl',1700,583100,384500,884400,132700,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Cherkasy,1700,261600,176200,388300,164600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Ul'yanovsk,1700,195800,116200,330200,103300,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Vladimir,1700,351300,221200,557900,115800,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Volgograd,1700,40500,19300,84900,149300,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Vologda,1700,461400,298000,714400,133300,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Voronezh,1700,236000,142800,390100,226800,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Yaroslavl',1700,583200,384500,884500,132700,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Cherkasy,1700,261600,176200,388400,164600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Chernihiv,1700,316700,196000,511700,165800,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Chernivtsi,1700,89400,55000,145400,84600,before the first count
 "Russia, Ukraine, Belarus, Baltic",Dnipropetrovs'k,1700,90200,48800,166700,297900,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Donets'k,1700,92700,50300,170800,462400,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Ivano-Frankivs'k,1700,212000,140600,319900,120100,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kharkiv,1700,276100,168500,452400,270600,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Ivano-Frankivs'k,1700,212100,140600,320000,120100,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kharkiv,1700,276200,168600,452500,270600,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Kherson,1700,12300,4800,31600,89500,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Khmel'nyts'kyy,1700,298200,202800,438500,175600,before the first count
-"Russia, Ukraine, Belarus, Baltic",Kiev,1700,258000,173600,383500,307200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Khmel'nyts'kyy,1700,298300,202800,438600,175600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Kiev,1700,258100,173600,383600,307200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Kirovohrad,1700,86300,52900,140900,132700,before the first count
-"Russia, Ukraine, Belarus, Baltic",L'viv,1700,438800,306400,628300,235900,before the first count
+"Russia, Ukraine, Belarus, Baltic",L'viv,1700,438900,306500,628400,235900,before the first count
 "Russia, Ukraine, Belarus, Baltic",Luhans'k,1700,102300,55700,187900,263000,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Mykolayiv,1700,39800,19100,82700,111800,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Odessa,1700,101800,63400,163500,230700,before the first count
-"Russia, Ukraine, Belarus, Baltic",Poltava,1700,378600,238500,601200,178900,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Rivne,1700,133600,85200,209400,100400,before the first count
+"Russia, Ukraine, Belarus, Baltic",Odessa,1700,101800,63400,163600,230700,before the first count
+"Russia, Ukraine, Belarus, Baltic",Poltava,1700,378700,238500,601200,178900,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Rivne,1700,133600,85200,209500,100400,before the first count
 "Russia, Ukraine, Belarus, Baltic",Sumy,1700,311600,192500,504300,162300,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Ternopil',1700,262600,176900,389800,117200,before the first count
+"Russia, Ukraine, Belarus, Baltic",Ternopil',1700,262700,177000,389900,117200,before the first count
 "Russia, Ukraine, Belarus, Baltic",Transcarpathia,1700,92800,47200,182600,106100,between counts
-"Russia, Ukraine, Belarus, Baltic",Vinnytsya,1700,362500,249900,525800,234000,before the first count
-"Russia, Ukraine, Belarus, Baltic",Volyn,1700,127800,81200,201200,95000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Vinnytsya,1700,362600,250000,525900,234000,before the first count
+"Russia, Ukraine, Belarus, Baltic",Volyn,1700,127900,81200,201200,95000,before the first count
 "Russia, Ukraine, Belarus, Baltic",Zaporizhzhya,1700,28100,12700,61800,161100,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Zhytomyr,1700,208800,138300,315400,172600,before the first count
-"Russia, Ukraine, Belarus, Baltic",Brest,1800,396600,306600,513000,288300,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Gomel,1800,365500,281300,474900,462400,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Grodno,1800,398800,308400,515700,333600,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Minsk,1800,565700,445700,718000,627200,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Mogilev,1800,452500,352300,581100,338200,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Vitebsk,1800,629700,498800,795000,299400,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Zhytomyr,1700,208900,138300,315500,172600,before the first count
+"Russia, Ukraine, Belarus, Baltic",Brest,1800,396700,306700,513200,288300,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Gomel,1800,365600,281400,475000,462400,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Grodno,1800,398900,308500,515900,333600,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Minsk,1800,565900,445800,718300,627200,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Mogilev,1800,452600,352500,581300,338200,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Vitebsk,1800,630000,499000,795300,299400,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Harju,1800,78600,54500,113200,109100,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Hiiu,1800,12200,7000,21200,2100,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Hiiu,1800,12200,7100,21200,2100,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Ida-Viru,1800,42200,27800,64100,43400,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Järva,1800,25800,16200,41100,9200,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Jõgeva,1800,33600,21700,52200,10700,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Lääne,1800,29300,18600,46200,5900,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Lääne-Viru,1800,25700,16100,41000,17100,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Pärnu,1800,56600,38200,83800,21400,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Lääne-Viru,1800,25700,16100,41100,17100,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Pärnu,1800,56600,38300,83900,21400,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Põlva,1800,27300,17200,43300,10500,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Rapla,1800,26100,16400,41600,10900,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Saare,1800,37400,24300,57400,7500,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Tartu,1800,57700,39000,85300,31800,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Rapla,1800,26200,16400,41700,10900,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Saare,1800,37400,24300,57500,7500,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Tartu,1800,57700,39100,85300,31800,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Valga,1800,27300,17200,43300,11200,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Viljandi,1800,45500,30200,68700,14600,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Võru,1800,24000,14900,38500,10300,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Alytaus,1800,57300,38700,84700,30600,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Kauno,1800,143400,104100,197500,102700,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Klaipedos,1800,131500,94900,182300,56800,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Marijampoles,1800,60800,18500,199400,31000,no old count
-"Russia, Ukraine, Belarus, Baltic",Panevezio,1800,115400,82500,161400,44500,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Alytaus,1800,57300,38800,84800,30600,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Kauno,1800,143400,104100,197600,102700,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Klaipedos,1800,131600,94900,182300,56800,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Marijampoles,1800,60800,18500,199500,31000,no old count
+"Russia, Ukraine, Belarus, Baltic",Panevezio,1800,115400,82500,161500,44500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Taurages,1800,53400,35900,79500,18300,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Telšiai,1800,61400,41800,90300,24200,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Utenos,1800,91700,64400,130500,27900,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Vilniaus,1800,174400,128300,237100,127800,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Šiauliai,1800,122400,87900,170600,54200,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",whole country,1800,986200,798000,1218600,437200,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Utenos,1800,91700,64400,130600,27900,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Vilniaus,1800,174500,128300,237200,127800,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Šiauliai,1800,122500,87900,170600,54200,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",whole country,1800,986500,798300,1219100,437200,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Cahul,1800,7600,4100,14100,21200,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Causeni,1800,17700,10700,29500,56000,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Causeni,1800,17800,10700,29500,56000,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Cimişlia,1800,12200,7000,21100,26900,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Comrat,1800,18700,11300,30900,53100,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Edineţ,1800,38800,25400,59500,57500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Făleşti,1800,5400,2800,10500,25100,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Hîncesti,1800,50900,34100,76100,86900,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Orhei,1800,41200,27000,62700,86500,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Hîncesti,1800,51000,34100,76100,86900,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Orhei,1800,41200,27000,62800,86500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Rezina,1800,53800,36200,80000,56600,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Rîşcani,1800,24000,14900,38600,52800,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Rîşcani,1800,24000,15000,38600,52800,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Sîngerei,1800,23500,14600,37900,59400,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Teleneşti,1800,20000,12200,32700,30300,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Ungheni,1800,12300,7100,21300,28200,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Ștefan Vodă,1800,17100,10200,28500,55000,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Arkhangel'sk,1800,321800,245800,421100,239700,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Astrakhan',1800,90300,63400,128700,154200,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Bashkortostan,1800,325100,248600,425300,723600,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Belgorod,1800,629800,498900,795100,326900,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Bryansk,1800,603500,477000,763500,411600,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Chelyabinsk,1800,84900,59300,121600,1235100,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Chuvash,1800,308200,234900,404400,251600,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Crimea,1800,163100,119400,222700,237400,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Ivanovo,1800,557800,439100,708500,317700,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Kaliningrad,1800,437700,340200,563100,119200,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Kalmyk,1800,52300,35100,78000,37800,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Kaluga,1800,762900,610000,954200,263700,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Karelia,1800,135600,98000,187500,113100,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Arkhangel'sk,1800,321900,245900,421300,239700,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Astrakhan',1800,90600,63600,129100,154200,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Bashkortostan,1800,316700,241800,414900,723600,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Belgorod,1800,630000,499000,795400,326900,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Bryansk,1800,603700,477200,763800,411600,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Chelyabinsk,1800,83300,58100,119400,1235100,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Chuvash,1800,308300,235000,404500,251600,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Crimea,1800,163100,119500,222800,237400,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Ivanovo,1800,558000,439300,708700,317700,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Kaliningrad,1800,437800,340300,563300,119200,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Kalmyk,1800,52500,35200,78200,37800,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Kaluga,1800,763200,610300,954500,263700,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Karelia,1800,135600,98100,187600,113100,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Khanty-Mansiy,1800,1700,200,15100,100,no old count
-"Russia, Ukraine, Belarus, Baltic",Kirov,1800,692200,550900,869800,504600,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Kirov,1800,692500,551100,870100,504600,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Komi,1800,72600,50100,105300,68700,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Kostroma,1800,536500,421500,682900,238600,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Kostroma,1800,536700,421700,683100,238600,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Krasnodar,1800,52900,35500,78800,229200,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Kursk,1800,754100,602700,943700,391600,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Leningrad,1800,727800,580600,912300,1022000,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Lipetsk,1800,580600,458000,736000,307600,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Mariy-El,1800,173700,127700,236200,126700,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Mordovia,1800,495400,387600,633200,261500,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Moskovskaya,1800,1434200,1180000,1743200,1957900,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Murmansk,1800,5600,2900,10800,581900,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Kursk,1800,754400,602900,944000,391600,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Leningrad,1800,728100,580800,912600,1022000,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Lipetsk,1800,580800,458200,736200,307600,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Mariy-El,1800,173800,127800,236300,126700,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Mordovia,1800,495600,387800,633400,261500,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Moskovskaya,1800,1434800,1180400,1743900,1957900,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Murmansk,1800,5600,2900,10900,581900,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Nenets,1800,4700,2400,9300,3800,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Nizhegorod,1800,1149600,936800,1410800,793400,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Novgorod,1800,410200,317700,529600,254600,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Orel,1800,718100,572500,900700,387100,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Orenburg,1800,190300,140800,257200,298100,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Penza,1800,656100,520800,826600,376600,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Perm',1800,405400,313800,523800,474800,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Pskov,1800,785000,628600,980500,355700,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Rostov,1800,184700,136400,250200,648800,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Ryazan',1800,846400,680100,1053300,442600,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Samara,1800,327500,250500,428300,369600,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Saratov,1800,485100,379200,620700,529100,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Smolensk,1800,961200,776900,1189200,451000,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Stavropol',1800,23100,14300,37200,62400,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Sverdlovsk,1800,101500,71900,143400,118900,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Tambov,1800,580000,457500,735300,419100,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Tatarstan,1800,793300,635500,990300,588200,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Tula,1800,814400,653200,1015400,396000,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Tver',1800,1219000,995900,1492100,571700,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Udmurt,1800,264900,200100,350800,275000,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Ul'yanovsk,1800,434800,337800,559600,274700,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Vladimir,1800,532700,418300,678200,307800,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Volgograd,1800,263900,199300,349500,399700,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Vologda,1800,635600,503700,802100,359400,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Voronezh,1800,660100,524100,831400,606800,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Yaroslavl',1800,863900,694800,1074000,357500,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Cherkasy,1800,560400,441200,711600,299100,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Chernihiv,1800,667200,530000,839900,302200,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Chernivtsi,1800,185600,137100,251300,153700,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Dnipropetrovs'k,1800,241700,181500,321700,542100,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Donets'k,1800,225400,168600,301400,847800,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Ivano-Frankivs'k,1800,429700,333600,553300,218500,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Kharkiv,1800,573300,452000,727200,491200,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Nizhegorod,1800,1150000,937100,1411300,793400,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Novgorod,1800,410300,317800,529800,254600,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Orel,1800,718300,572700,901000,387100,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Orenburg,1800,186300,137700,252200,298100,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Penza,1800,656700,521200,827300,376600,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Perm',1800,405500,313900,523900,474800,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Pskov,1800,785300,628800,980800,355700,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Rostov,1800,184800,136500,250300,648800,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Ryazan',1800,846700,680300,1053700,442600,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Samara,1800,327000,250100,427600,369600,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Saratov,1800,486700,380400,622600,529100,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Smolensk,1800,961500,777200,1189600,451000,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Stavropol',1800,23100,14300,37300,62400,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Sverdlovsk,1800,101600,71900,143500,118900,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Tambov,1800,580200,457700,735600,419100,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Tatarstan,1800,791000,633600,987600,588200,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Tula,1800,814700,653500,1015700,396000,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Tver',1800,1219400,996200,1492600,571700,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Udmurt,1800,265000,200200,350900,275000,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Ul'yanovsk,1800,435200,338200,560100,274700,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Vladimir,1800,532900,418500,678500,307800,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Volgograd,1800,264400,199700,350100,399700,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Vologda,1800,635900,503900,802400,359400,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Voronezh,1800,660300,524300,831700,606800,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Yaroslavl',1800,864200,695100,1074400,357500,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Cherkasy,1800,560600,441400,711900,299100,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Chernihiv,1800,667400,530200,840200,302200,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Chernivtsi,1800,185700,137200,251400,153700,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Dnipropetrovs'k,1800,241800,181600,321900,542100,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Donets'k,1800,225500,168700,301500,847800,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Ivano-Frankivs'k,1800,429800,333800,553500,218500,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Kharkiv,1800,573500,452100,727500,491200,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Kherson,1800,34700,22400,53700,162900,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Khmel'nyts'kyy,1800,614200,485900,776300,319200,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Kiev,1800,541400,425600,688800,558600,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Kirovohrad,1800,207300,154200,278700,240800,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",L'viv,1800,873000,702500,1084900,424300,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Luhans'k,1800,227900,170600,304600,481700,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Khmel'nyts'kyy,1800,614400,486000,776600,319200,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Kiev,1800,541600,425800,689100,558600,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Kirovohrad,1800,207400,154300,278800,240800,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",L'viv,1800,873300,702800,1085300,424300,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Luhans'k,1800,228000,170600,304700,481700,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Mykolayiv,1800,107700,76600,151500,201800,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Odessa,1800,247100,185900,328600,409100,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Poltava,1800,779300,623700,973600,324100,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Rivne,1800,260900,196900,345700,182900,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Sumy,1800,664200,527500,836300,295900,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Ternopil',1800,534000,419400,679800,212500,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Odessa,1800,247200,185900,328700,409100,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Poltava,1800,779600,624000,974000,324100,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Rivne,1800,261000,196900,345800,182900,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Sumy,1800,664400,527700,836600,295900,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Ternopil',1800,534200,419600,680000,212500,count within 60 years
 "Russia, Ukraine, Belarus, Baltic",Transcarpathia,1800,185400,103200,333100,188800,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Vinnytsya,1800,773300,618700,966500,423700,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Volyn,1800,247600,186200,329100,173800,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Zaporizhzhya,1800,79000,54900,113800,290500,count within 60 years
-"Russia, Ukraine, Belarus, Baltic",Zhytomyr,1800,428800,332900,552300,313300,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Vinnytsya,1800,773600,618900,966900,423700,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Volyn,1800,247700,186300,329200,173800,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Zaporizhzhya,1800,79100,54900,113900,290500,count within 60 years
+"Russia, Ukraine, Belarus, Baltic",Zhytomyr,1800,428900,333000,552500,313300,count within 60 years
 Scotland,Aberdeen,1000,2000,900,4500,2200,before the first count
 Scotland,Aberdeenshire,1000,25600,15400,42600,32000,before the first count
 Scotland,Angus,1000,11900,6800,20600,11800,before the first count
@@ -8395,7 +8395,7 @@ Scotland,Eilean Siar,1200,5400,2600,11100,6700,before the first count
 Scotland,Falkirk,1200,1600,600,4200,2400,before the first count
 Scotland,Fife,1200,20500,11900,35300,24100,before the first count
 Scotland,Glasgow,1200,2100,800,5200,2300,before the first count
-Scotland,Highland,1200,73900,45900,119000,125600,before the first count
+Scotland,Highland,1200,73900,45900,118900,125600,before the first count
 Scotland,Inverclyde,1200,1700,700,4400,1800,before the first count
 Scotland,Midlothian,1200,7200,3600,14200,4700,before the first count
 Scotland,Moray,1200,16700,8900,31500,28100,before the first count
@@ -8876,7 +8876,7 @@ Switzerland,Triesenberg,1800,3500,1100,10600,4200,no old count
 "Xinjiang, Tibet and Qinghai",Qinghai,1600,486500,235000,1007300,235600,no old count
 "Xinjiang, Tibet and Qinghai",Xinjiang,1600,1600900,825700,3103700,861500,no old count
 "Xinjiang, Tibet and Qinghai",Xizang,1600,569300,277800,1166800,216700,no old count
-"Xinjiang, Tibet and Qinghai",Qinghai,1700,517000,244600,1092800,238900,no old count
+"Xinjiang, Tibet and Qinghai",Qinghai,1700,517000,244600,1092700,238900,no old count
 "Xinjiang, Tibet and Qinghai",Xinjiang,1700,1701200,857800,3373800,873800,no old count
 "Xinjiang, Tibet and Qinghai",Xizang,1700,605000,289100,1266100,220700,no old count
 "Xinjiang, Tibet and Qinghai",Qinghai,1800,477100,239100,951900,558900,no old count

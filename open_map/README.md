@@ -269,35 +269,36 @@ Made with the code of commit `6cd8dd153d9ecdd241d28f155717b6bd3e5fa26e`. Private
 
 ## Russia, Galicia and East Prussia divided by their districts, since 1 January 2027
 
-The [counts after 1800](../research/timespan/counts/README.md#what-does-not-fit-our-map-of-1800-in-the-east-of-russia) showed that the map was wrong in the east of Russia: Bashkortostan had 164,000 people in 1800 and 951,000 in 1858, and Chelyabinsk seemed to fall from 581,000 to 321,000. jaksy9 decided on 31 December 2026 to repair this before the map goes to 2020. The guess was that the old provinces were divided wrongly among the regions of today. It was right, and there were four more mistakes:
+The [counts after 1800](../research/timespan/counts/README.md#what-does-not-fit-our-map-of-1800-in-the-east-of-russia) showed that the map was wrong in the east of Russia: Bashkortostan had 164,000 people in 1800 and 951,000 in 1858, and Chelyabinsk seemed to fall from 581,000 to 321,000. jaksy9 decided on 31 December 2026 to repair this before the map goes to 2020. The guess was that the old provinces were divided wrongly among the regions of today. It was right, and there were four more mistakes. The older sections of this page, such as the one above, still have the numbers from before this repair.
 
 1. **The old governorates were divided by HYDE**, and HYDE has the people of the east and north in other places than the counts. Now every governorate is divided by its districts of 1858, in the borders it had around 1803 (16 districts changed their governorate in between).
 2. **The large areas of Bruk and Kabuzan** (1678 to 1795) lay on a hand-made list of regions. Now they consist of their governorates.
-3. **People beyond the edge of our map were pushed inside it.** About 23 % of the people of the southern and of the northern Urals lived east of the edge, and most of the governorate of the Caucasus lay south of it.
+3. **People beyond the edge of our map were pushed inside it.** About a quarter of the people of the southern and of the northern Urals lived beyond the edge (25 and 23 %), and most of the governorate of the Caucasus lay south of it.
 4. **The list of governorates was a poor one.** Hassel's list of 1805 does not fit the people of 1795 in Bruk and Kabuzan's large areas: after one common factor, the areas are still 18.1 % apart. Zyablovsky's book of 1807 fits with a factor of 1.04, and the areas are 4.2 % apart. Its first part says (page 90) that the fifth revision, that of 1795, gave 36 million people, "as is also shown in the description of the governorates".
 5. **Galicia, Bukovina and East Prussia** were divided by HYDE too. Now their districts do it: those of 1837 by the smaller ones of 1857, and for East Prussia those of about 1816.
 
-**HYDE still has a part in it.** Many old districts are cut by a border of today: 59 % of the people of 1795 lived in one that has more than a twentieth of its people on the other side. We divide such a district by the middle of two ways, its land and HYDE's people of 1800. This was tested on the census of 1926, which is printed by region: with the middle, the people of 1897 by region are 0.15 off (spread of the logarithms, 64 regions), with HYDE alone 0.19, with land alone 0.18. With one way alone, 1.3 % of all people would live in another region, but Chelyabinsk would have a third more or less and Kalmykia too.
+**HYDE still has a part in it.** Many old districts are cut by a border of today: 59 % of the people of 1795 lived in one that has more than a twentieth of its people on the other side. We divide such a district by the middle of two ways, its land and HYDE's people of 1800, as we did for [Europe before 1870](../research/timespan/counts/before_1870/README.md). We chose this after looking at the census of 1926, which is printed by region: beside it, the people of 1897 by region are 0.14 off with the middle (spread of the logarithms, 64 regions), 0.18 with HYDE alone and 0.17 with land alone. The gain over HYDE alone comes from one place, the tundra of Nenets. Without it both are 0.14 off, and land alone 0.16. So this is no proof that the middle is better. Chelyabinsk, Sverdlovsk, Kalmykia and Komi are not among the 64, and nothing tests the choice there. With one way alone, 1.3 % of all people would live in another region, but Chelyabinsk would have a third more or less and Kalmykia too.
 
 | People in 1800 | before | now | 1858, divided in the same way |
 |---|---:|---:|---:|
-| Bashkortostan | 164,000 | 325,000 | 1,006,000 |
-| Chelyabinsk (the part on our map) | 581,000 | 84,900 | 240,000 |
-| Orenburg | 104,000 | 190,000 | 509,000 (77 % of it) |
+| Bashkortostan | 164,000 | 317,000 | 1,006,000 |
+| Chelyabinsk (the part on our map) | 581,000 | 83,300 | 240,000 |
+| Orenburg | 104,000 | 186,000 | 509,000 (77 % of it) |
 | Sverdlovsk (the part on our map) | 419,000 | 102,000 | 207,000 |
-| Tatarstan | 567,000 | 793,000 | 1,539,000 |
+| Tatarstan | 567,000 | 791,000 | 1,539,000 |
 | Komi | 285,000 | 72,600 | 108,000 |
 | Karelia | 299,000 | 136,000 | 159,000 (78 % of it) |
 | Arkhangelsk | 179,000 | 322,000 | 461,000 |
 | Crimea | 98,700 | 163,000 | 329,000 |
 | Kherson | 125,000 | 34,700 | 223,000 |
 | Kaliningrad | 187,000 | 438,000 | 682,000 (1849) |
-| Kiev, with the land around it | 713,000 | 541,000 | 860,000 |
-| Odessa | 428,000 | 247,000 | 601,000 |
+| Kiev, with the land around it | 713,000 | 542,000 | 860,000 |
+| Odessa | 428,000 | 247,000 | 601,000 (69,000 of it worked back from 1897) |
 
 - **The people of 1858 are no test of this**, because the districts of 1858 divide the old provinces. What they bring is the place inside a province. How many people a province had comes from 1795.
-- **What moved in 1800:** 120 of the 121 regions of Russia, Ukraine, Belarus, the Baltic lands and Moldova, in the middle by 21 %, and 58 of them by more than a fifth. In Romania, Suceava goes from 172,000 to 138,000. The other regions of Romania and Poland move by 6 % at most. All other countries stay as they were.
-- **What moved before 1800:** the same regions in all centuries, in the middle by 17 to 21 %, because the earlier numbers start from 1800. In 1700 this is large in single places. Less than half of before have Sverdlovsk, Murmansk, Kalmykia, Nenets, the corner of Stavropol, Chelyabinsk, Astrakhan, Komi, Karelia, Saratov and Fălești in Moldova. More than twice as many have Bashkortostan (12,500 to 53,400), Orenburg, Crimea, Arkhangelsk, Rostov, Kaliningrad, Vologda and Rezina in Moldova. Saratov, Samara, Volgograd, Astrakhan and Kalmykia together go from 259,000 to 134,000 people in 1700, and HYDE has 557,000 there.
+- **What moved in 1800:** 120 of the 121 regions of Russia, Ukraine, Belarus, the Baltic lands and Moldova, in the middle by 18 %, and 58 of them by more than a fifth. In Romania, Suceava goes from 172,000 to 138,000. The other regions of Romania and Poland move by 6 % at most. All other countries stay as they were.
+- **What moved before 1800:** the same regions in all centuries, in the middle by 15 to 20 %, because the earlier numbers start from 1800. In 1700 this is large in single places. Less than half of before have Sverdlovsk, Murmansk, Kalmykia, Nenets, the corner of Stavropol, Chelyabinsk, Astrakhan, Komi, Karelia, Saratov, Samara and Fălești in Moldova. More than twice as many have Bashkortostan (12,500 to 52,100), Orenburg, Crimea, Arkhangelsk, Rostov, Kaliningrad, Vologda and Rezina in Moldova. Saratov, Samara, Volgograd, Astrakhan and Kalmykia together go from 259,000 to 134,000 people in 1700, and HYDE has 557,000 there.
+- **From 1700 to 1800 the south-east grows very fast now:** Saratov 12.5 times, Astrakhan 12.1, Kalmykia 11, Samara 7.7, Orenburg 7.4, Volgograd 6.5, Bashkortostan 6.1, Chelyabinsk 5.8, Sverdlovsk, Perm and Udmurtia about 5.6, Kirov 4.7 and Rostov 3.2 times. HYDE has 2.5 to 2.9 times for all of them. That follows from Bruk and Kabuzan's people of the large areas. Before the repair Bashkortostan, Orenburg and Chelyabinsk grew 10 to 13 times, and the five on the lower Volga 4 to 7 times. In all, 57 of the 121 regions more than double.
 - **Fewer people in all:** 39.7 million in Russia and its neighbours in 1800 instead of 40.7, because of the people beyond the edge. In 1700 there are 19.1 million as before.
 - **The hidden counts do not get better, and two get worse.** People in the wrong old unit:
 
@@ -314,17 +315,18 @@ The [counts after 1800](../research/timespan/counts/README.md#what-does-not-fit-
 - All 72 hidden counts together: 9.1 % before, 9.2 % now, HYDE 14.1 % both times. We are closer than HYDE in 64 instead of 65 ([all tests](how_it_was_made/russia_rows_tests.csv)). The ranges held the hidden number in 50 % of the regions of Russia (before 58 %) and in 61 % of those of Romania (68 %), so they are even more too narrow there. Their width is the same as before.
 
 **What stays weak:**
-- **The land inside a governorate filled up between 1795 and 1858**, above all in the steppe, and we take its districts to have grown alike. So Bashkortostan, the lower Volga and the coast of the Black Sea can be too high or too low.
-- **Crimea and the steppe north of it.** Only here the book helps: of the 255,000 people of the governorate of Taurida, "inside the peninsula they do not even count 200,000" (1810, part 5, page 379). We take 200,000, so the Crimea is at its upper end and the steppe around Melitopol and Kherson at its lower end.
+- **The land inside a governorate filled up between 1795 and 1858**, above all in the steppe, and we take its districts to have grown alike. Only for Taurida and for the Ural Cossacks (30,227 people, 1807, part 2, page 153) do the books say more. So Bashkortostan, the lower Volga and the coast of the Black Sea can be too high or too low.
+- **Crimea and the steppe north of it.** Of the 254,931 people of the governorate of Taurida, "inside the peninsula they do not even count 200,000" (1810, part 5, pages 378 and 379). We take 200,000, so the Crimea is at its upper end and the steppe around Melitopol and Kherson at its lower end.
+- **Crimea before Russia took it in 1783 is too low.** The same page says that up to half a million people were counted there before, and that more than 300,000 Tatars left. Our map has 57,800 people in 1700 (29,000 to 115,000), because there is no count of the Crimea alone before 1795. HYDE has 131,000.
 - **The Kalmyks** have their number of 1858, raised like the lower Volga, because we found none of 1800.
 - **The list is not complete.** Zyablovsky leaves out nobles and clergy in Vladimir, Simbirsk, Kiev and Chernigov. Some numbers are round, and the Don is of 1800.
-- **Which governorates belong to the large areas of Bruk and Kabuzan is not printed.** We took those that fit their people of 1858. New Russia is 5 % off. The land of the Black Sea Cossacks would close that gap, but their table has the northern Caucasus as an area of its own. Bessarabia is in the area of 1795 but not in those of 1678 to 1782, when it was not Russian: they name 180,000 settlers between 1782 and 1795, and without Bessarabia as a new land that leaves a growth of 3.8 % a year.
-- **Bialystok and Bessarabia** came to Russia later. Their numbers of about 1808 and of 1817 are moved back with 0.8 % a year, a little less than the 0.9 % of all large areas from 1782 to 1795.
+- **Which governorates belong to the large areas of Bruk and Kabuzan is not printed.** We took those that fit their people of 1858. New Russia is 5 % off. The land of the Black Sea Cossacks would close that gap, but their table has the northern Caucasus as an area of its own. They say that all years are in the borders of the end of the 19th century, so Bessarabia should be in all of them. We take it out of 1678, 1719 and 1782, which is our reading and not theirs: New Russia grows from 869,000 to 1,613,000 people between 1782 and 1795, and the 180,000 settlers that they name leave a growth of 3.8 % a year. If Bessarabia is new in 1795, it is 1.4 %.
+- **Bialystok and Bessarabia** came to Russia later. Their numbers of about 1808 and of 1817 are moved back with 0.8 % a year, like the growth of all large areas from 1782 to 1795 without Bessarabia.
 - In the first round we used Zyablovsky's book of 1810 as a count of 1804 to 1809. The checker found that it is the list of 1807 times 37/30, but not for Moscow, Petersburg and Kiev.
 
 To repeat it: `bash research/atlas/all.sh open`, then [russia_rows.py](how_it_was_made/russia_rows.py), which says the other steps. The first step needs our private data set. `python research/atlas/russia_1795.py` shows every step of the division, and the tests named here, from this repository alone.
 
-Made with the code of commit `c4a21b526c4aa87b5ddbd215dd81aa815cd2f3e9`. Private data set: `acebf945fe2839611fca5a568634226f2df9abfe`.
+Made with the code of commit `51af0e35cdd932dc9cc00e869bb5fdc481e45dd8`. Private data set: `acebf945fe2839611fca5a568634226f2df9abfe`.
 
 ## How it differs from the full map
 
