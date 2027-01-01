@@ -3,7 +3,7 @@
     python research/atlas/russia_1795.py      shows the checks and the result. Needs only this repository
 
 Zyablovsky (1807) gives the people of every governorate in the revision of 1795. Each of them is divided by its districts of 1858, in the borders of about 1803. A district that a
-border of today cuts is divided by the middle of two ways, its land and HYDE's people of 1800 (part 5 of the output tests this). Then the districts of each large area of Bruk and Kabuzan get that area's people of 1795. People beyond
+border of today cuts is divided by the middle of two ways, its land and HYDE's people of 1800 (part 5 of the output shows why). Then the districts of each large area of Bruk and Kabuzan get that area's people of 1795. People beyond
 the edge of our map stay out.
 Galicia and Bukovina: the old districts (Kreise) of 1837, divided by their smaller districts of 1857. Kaliningrad and Klaipeda: the districts of East Prussia of about 1816.
 """
@@ -97,11 +97,11 @@ def by_area(numbers, gov, names=None):
         whole = sum(people[d] for d in a)
         v.update({d: numbers["Astrachan"] * people[d] / whole for d in a})
         v[k] = KALMYKS
-    # Taurida by what the book says, because the steppe and the land of the Cossacks filled up after 1795
-    t = {d: "peninsula" if d[1] in PENINSULA else "Cossacks" if d[0].startswith("Черномор") else "steppe" for d in v if old_name(d) == "Taurien"}
-    for where, p in {**Z.TAURIDA, "steppe": 1 - sum(Z.TAURIDA.values())}.items():
-        here = [d for d in t if t[d] == where]
-        v.update({d: numbers["Taurien"] * p * people[d] / sum(people[x] for x in here) for d in here})
+    # Taurida and Orenburg by what the books say, because their steppe filled up after 1795
+    for gov_, known, place in (("Taurien", Z.TAURIDA, lambda d: "peninsula" if d[1] in PENINSULA else "Cossacks" if d[0].startswith("Черномор") else ""), ("Orenburg", {"Ural": Z.URAL}, lambda d: "Ural" if d == URAL else "")):
+        for where, p in {**known, "": 1 - sum(known.values())}.items():
+            here = [d for d in v if old_name(d) == gov_ and place(d) == where]
+            v.update({d: numbers[gov_] * p * people[d] / sum(people[x] for x in here) for d in here})
     have = defaultdict(float)
     for d, n in v.items():
         have[AREA.get(d[0].split()[0])] += n
@@ -136,7 +136,7 @@ def work_out(areas, viipuri):
     lived, cover = defaultdict(lambda: defaultdict(float)), defaultdict(float)
     of_area, whole_area = defaultdict(lambda: defaultdict(float)), defaultdict(float)
     for d, n in v.items():
-        a = AREA.get(d[0].split()[0]) if old_name(d) != "Bessarabia" else None      # it was not Russian in 1678, 1719 and 1782, see part 6 of the output
+        a = AREA.get(d[0].split()[0]) if old_name(d) != "Bessarabia" else None      # we read it as missing in their numbers of 1678, 1719 and 1782, see part 6 of the output
         whole_area[a] += n
         for region, p, of in parts[d]:
             if region:
@@ -222,7 +222,8 @@ if __name__ == "__main__":
     y1700 = y1678 * (y1719 / y1678) ** (22 / 41)
     print(f"   Bruk and Kabuzan's areas inside our map: 1678 {y1678:,.0f}, 1719 {y1719:,.0f}, so 1700 {y1700:,.0f}; with the other lands as in 1795: {y1700 * now / y1795:,.0f}")
     print("5. Districts that a border of today cuts: 1897 by region of today against the census of 1926 (64 regions, the median growth of every country taken out)")
-    c26 = {r["unit"]: float(r["number"]) for r in read("counts.csv") if r["count"] == "oblasts of the USSR 1926"}
+    part = {(r["unit"], r["region_id"]): float(r["part"]) for r in read("places.csv") if r["count"] == "oblasts of the USSR 1926"}
+    c26 = {r["unit"]: float(r["number"]) / part[r["unit"], r["unit"]] for r in read("counts.csv") if r["count"] == "oblasts of the USSR 1926"}
     for name, hyde in (("only HYDE's people of 1800", 1), ("only land", 0), ("the middle of both", .5)):
         p97, t97, n97 = *districts(hyde)[1897], defaultdict(float)
         for d, n in p97.items():
@@ -230,9 +231,10 @@ if __name__ == "__main__":
                 n97[r] += n * p
         g = {r: math.log(n / n97[r]) for r, n in c26.items() if n97.get(r)}
         m = {c: statistics.median(x for r, x in g.items() if r[:3] == c) for c in {r[:3] for r in g}}
-        e = [x - m[r[:3]] for r, x in g.items()]
-        print(f"   {name:28s} spread {math.sqrt(sum(x * x for x in e) / len(e)):.3f}, mean miss {sum(map(abs, e)) / len(e):.3f}, {len(e)} regions")
+        e = {r: x - m[r[:3]] for r, x in g.items()}
+        spread = lambda e: math.sqrt(sum(x * x for x in e) / len(e))
+        print(f"   {name:28s} spread {spread(e.values()):.3f}, mean miss {sum(map(abs, e.values())) / len(e):.3f}, {len(e)} regions; without the tundra of Nenets {spread([x for r, x in e.items() if r != 'RUS:Nenets']):.3f}")
     b82, b95 = (O.RU["New Russia and the Don"][0][i] for i in (2, 3))
     b82, b95 = b82[0] / b82[1] * 1e5, b95[0] / b95[1] * 1e5
-    print(f"6. Was Bessarabia in their numbers before 1795? New Russia and the Don: {b82:,.0f} in 1782, {b95:,.0f} in 1795. They name 180,000 settlers in between (table 4). "
+    print(f"6. Was Bessarabia in their numbers before 1795? They give all years in the borders of the end of the 19th century, but: New Russia and the Don: {b82:,.0f} in 1782, {b95:,.0f} in 1795. They name 180,000 settlers in between (table 4). "
           f"Without them it grew by {math.log((b95 - 180000) / b82) / 13:.1%} a year, and by {math.log((b95 - bess - 180000) / b82) / 13:.1%} if Bessarabia ({bess:,.0f}) is new in 1795")

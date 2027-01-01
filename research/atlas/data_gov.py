@@ -18,8 +18,10 @@ Iaroslaw 4 7 992994|Kostroma 4 43 1013640|Wjaetka 4 70 1120190|Kasan 4 101 10490
 Riaesan 5 132 1087790|Tula 5 153 1115000|Kaluga 5 180 986946|Orel 5 210 1228200|Kursk 5 239 1424900|Slobodsk 5 271 1030000|Iekaterinoslaw 5 306 666163|Nikolajew 5 341 370430|Taurien 5 380 254931|Caucasus 5 440 122400|Astrachan 5 478 76000
 Kiew 6 7 997049|Poltawa 6 36 1625000|Tschernigow 6 69 1260000|Mohilew 6 96 1002000|Witebsk 6 118 828800|Reval 6 145 263300|Riga 6 181 715395|Wiburg 6 219 234165|Kurland 6 262 510000|Wilno 6 310 1186000|Grodno 6 327 753300|Minsk 6 346 1205200|Wolhynien 6 366 1312846|Podolsk 6 389 1397787|Don 6 430 250000|Bialystok 6 448 200000"""
 ZYAB10={l.split()[0]:float(l.split()[3]) for l in ZYAB10.replace('\n','|').split('|')}
-# the governorate of Taurida: "inside the peninsula they do not even count 200,000" of its 254,931 people (1810, part 5, page 379), and 14,500 men in the land of the Black Sea Cossacks (1807, page 115), here with as many women
+# what the books say about the place inside a governorate. Taurida: 254,931 people (1810, part 5, page 378), but "inside the peninsula they do not even count 200,000" (page 379), an upper end that we take as the number,
+# and 14,500 men in the land of the Black Sea Cossacks (1807, page 115), here with as many women. Orenburg: 30,227 people in the villages of the Ural Cossacks (1807, page 153, the last digit is worn), whom we take to be among its 639,426 "of all estates"
 TAURIDA={'peninsula':200000/254931,'Cossacks':2*14500/207000}
+URAL=30227/639426
 # East Prussia: people of the districts about 1816 (G. Hassel, Vollstaendige und neueste Erdbeschreibung der Preussischen Monarchie, 1819, pages 542 to 568; the year stands only at Memel), with the names of the list of 1867.
 # His districts have the borders of 1818, those of 1867 differ by some parishes that moved on 1 April 1819
 EASTP="""Königsberg Stadt 65000|Memel 32932|Fischhausen 26745|Königsberg Land 25090|Labiau 24755|Welau 22598|Friedland 22574|Preussisch Eilau 20487|Heiligenbeil 22907|Gerdauen 27650|Rastenburg 23348|Braunsberg 24173|Heilsberg 26966|Rössel 22824|Allenstein 21635|Preussisch Holland 25213|Morungen 28691|Osterode 27135|Neidenburg 20539|Ortelsburg 30932

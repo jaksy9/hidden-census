@@ -23,7 +23,7 @@ OWN={# Norway: 1665, 1769 and 1801 counted, 1701 estimated from a list of men; b
 # Czech lands and Slovakia: 1800 from the counts of 1784-1820 with the usual correction for the people they missed; 1700 from the salt census of 1702 in Bohemia and the later size of Moravia, Silesia and Slovakia against Bohemia
 'Hungary':{1495:(1.15e6,1.02e6,1.4e6),1800:(3.1e6,2.95e6,3.5e6)},   # Kubinyi 1996 for 1495 and Schwartner's table of 1805, cut to today's borders
 'Czech lands and Slovakia':{1700:(3.6e6,3.1e6,4.6e6),1800:(6.68e6,6.1e6,7.0e6)},
-# Russia, Ukraine, Belarus, the Baltic lands and Moldova: 1800 = the regions of 1795 in russia_1795.py (Bruk and Kabuzan's people of 1795 without those beyond the edge of our map, and the lands that they leave out), 38.15 million, grown by 0.8 % a year;
+# Russia, Ukraine, Belarus, the Baltic lands and Moldova: 1800 = the regions of 1795 in russia_1795.py (Bruk and Kabuzan's people of 1795 without those beyond the edge of our map, and the lands that they leave out), 38.14 million, grown by 0.8 % a year;
 # 1700 between their numbers of 1678 and 1719 with the same addition for the lands they leave out, Bessarabia among them. `python research/atlas/russia_1795.py` shows both sums. The low end keeps close to HYDE and McEvedy and Jones, who are lower
 'Russia, Ukraine, Belarus, Baltic':{1700:(19.1e6,15.5e6,22.5e6),1800:(39.7e6,36e6,42.4e6)},
 'England and Wales':{1086:(1.75e6,1.4e6,2.2e6),1290:(5.05e6,4.3e6,5.8e6),1377:(2.65e6,2.3e6,3.1e6)},   # England from our maps of 1086, 1290, 1377 plus about 5 % for Wales
