@@ -256,10 +256,10 @@ Hungary,Bihar,ROU:Arad,0.041,0.066
 Hungary,Bihar,ROU:Bihor,0.739,0.724
 Hungary,Bihar,ROU:Satu Mare,0.0,0.018
 Hungary,Bistritz-Naszód (Besztercze-N.),ROU:Bistrita-Nasaud,1.0,1.0
-Hungary,Bács-Bodrog,HUN:Bács-Kiskun,0.191,0.22
-Hungary,Bács-Bodrog,SRB:Južno-Bački,0.378,0.434
+Hungary,Bács-Bodrog,HUN:Bács-Kiskun,0.183,0.22
+Hungary,Bács-Bodrog,SRB:Južno-Bački,0.38,0.434
 Hungary,Bács-Bodrog,SRB:Severno-Banatski,0.09,0.075
-Hungary,Bács-Bodrog,SRB:Severno-Bački,0.109,0.094
+Hungary,Bács-Bodrog,SRB:Severno-Bački,0.115,0.094
 Hungary,Bács-Bodrog,SRB:Zapadno-Bački,0.232,0.177
 Hungary,Békés,HUN:Békés,0.952,0.922
 Hungary,Békés,HUN:Csongrád,0.031,0.049
@@ -344,17 +344,17 @@ Hungary,Szolnok-Doboka,ROU:Salaj,0.178,0.171
 Hungary,Temes,ROU:Arad,0.095,0.101
 Hungary,Temes,ROU:Caras-Severin,0.043,0.046
 Hungary,Temes,ROU:Timis,0.691,0.682
-Hungary,Temes,SRB:Južno-Banatski,0.172,0.171
+Hungary,Temes,SRB:Južno-Banatski,0.171,0.171
 Hungary,Temesvár (Stadt),ROU:Timis,1,1
 Hungary,Torda-Aranyos,ROU:Alba,0.314,0.292
 Hungary,Torda-Aranyos,ROU:Cluj,0.536,0.564
 Hungary,Torda-Aranyos,ROU:Hunedoara,0.026,0.0
 Hungary,Torda-Aranyos,ROU:Mures,0.125,0.144
-Hungary,Torontál,HUN:Csongrád,0.031,0.0
-Hungary,Torontál,ROU:Timis,0.277,0.413
-Hungary,Torontál,SRB:Južno-Banatski,0.228,0.211
-Hungary,Torontál,SRB:Severno-Banatski,0.137,0.131
-Hungary,Torontál,SRB:Srednje-Banatski,0.328,0.245
+Hungary,Torontál,HUN:Csongrád,0.029,0.0
+Hungary,Torontál,ROU:Timis,0.264,0.413
+Hungary,Torontál,SRB:Južno-Banatski,0.227,0.211
+Hungary,Torontál,SRB:Severno-Banatski,0.146,0.131
+Hungary,Torontál,SRB:Srednje-Banatski,0.334,0.245
 Hungary,Udvarhely,ROU:Brasov,0.0,0.015
 Hungary,Udvarhely,ROU:Covasna,0.042,0.04
 Hungary,Udvarhely,ROU:Harghita,0.838,0.782

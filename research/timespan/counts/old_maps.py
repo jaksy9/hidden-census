@@ -15,8 +15,8 @@ in GeoNames (CC BY 4.0). Natural Earth, from which our map has its regions, is t
 1900: Galicia, Austrian Silesia and Tyrol by the districts themselves.
 
 How the people of a district are spread inside it: the middle of three ways. by_land: evenly. by_hyde: like the people of HYDE 3.5 in 1800, without the cities that
-were counted alone. by_places: as many in every place of GeoNames, and each country of today
-its part of the land, because GeoNames has more small places in some countries than in others. The villages of Romania with their people of 1930 decided this (weights_test). In 1857 the part in Romania is spread like the people of these villages.
+were counted alone. by_places: as many in every place of GeoNames in a country of today.
+GeoNames has more small places in some countries than in others, so a place counts for as much land as there is for each place of its country in the old empire. The villages of Romania with their people of 1930 decided this (weights_test). In 1857 the part in Romania is spread like the people of these villages.
 
   python research/timespan/counts/old_maps.py FOLDER           FOLDER holds the files of the private data set. Writes by_map.csv in before_1870/ and eastern_1900/
   python research/timespan/counts/old_maps.py FOLDER --test    only prints how well the three ways spread the people of 1930
@@ -112,6 +112,14 @@ class Points:
         self.ways = {"by_land": np.cos(np.radians(self.y)), "by_hyde": people[cell] / np.bincount(cell)[cell],
                      "by_places": np.bincount(nearest(self.tree, px, py)[0], minlength=len(self.x)).astype(float)}
 
+    def same_places(self, inside):
+        """Every country has a list of places of its own. So that they compare, a place counts for the land per place in its part of the old empire."""
+        country = np.char.partition(self.region, ":")[:, 0]
+        for c in np.unique(country):
+            k = (country == c) & inside
+            if self.ways["by_places"][k].any():
+                self.ways["by_places"][country == c] *= self.ways["by_land"][k].sum() / self.ways["by_places"][k].sum()
+
     def without_cities(self, cities):
         """The people of a city that was counted alone do not belong to the district around it. So within .1 degrees of its centre HYDE may not
         have more people than in the middle of the ring around that."""
@@ -157,17 +165,11 @@ def spread(points, owner, units, villages=None):
     out = {}
     for u in units:
         k = np.nonzero(np.isin(owner, units[u]))[0]
-        ways, by_land = [], Counter()
-        for way, weight in points.ways.items():
+        ways = []
+        for weight in points.ways.values():
             share = Counter()
             for r, n in zip(points.region[k], weight[k]):
                 share[str(r)] += n
-                by_land[r[:3]] += n * (way == "by_land")
-            if way == "by_places":                                      # every country has a list of its own, so their numbers of places do not compare
-                places = Counter()
-                for r, n in share.items():
-                    places[r[:3]] += n
-                share = Counter({r: n / places[r[:3]] * by_land[r[:3]] for r, n in share.items() if places[r[:3]]})
             total = sum(share.values())
             share = {r: n / total for r, n in share.items() if n >= .01 * total} if total else {}
             if villages is not None and (rou := sum(n for r, n in share.items() if r[:3] == "ROU")):
@@ -198,6 +200,7 @@ def year_1857(folder, points):
     in_austria, austria = borders(folder, points, DISTRICTS, "1868-12-31")
     in_hungary, hungary = borders(folder, points, COUNTIES, "1849-01-01")
     inside = np.where(in_austria >= 0, in_austria, np.where(in_hungary >= 0, in_hungary + len(austria), -1))
+    points.same_places(inside >= 0)
 
     def border_of(rows, units):
         k = np.nonzero(np.isin(inside, units))[0]

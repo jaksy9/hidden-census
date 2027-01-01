@@ -23,8 +23,8 @@ Galicia,Cieszanów,POL:Subcarpathian,1.0,1.0,1.0,1.0
 Galicia,Czortków,UKR:Ternopil',1.0,1.0,1.0,1.0
 Galicia,Dabrowa,POL:Lesser Poland,0.98,0.988,0.986,0.985
 Galicia,Dabrowa,POL:Subcarpathian,0.02,0.012,0.014,0.015
-Galicia,Dobromil,POL:Subcarpathian,0.76,0.758,0.76,0.759
-Galicia,Dobromil,UKR:L'viv,0.24,0.242,0.24,0.241
+Galicia,Dobromil,POL:Subcarpathian,0.76,0.758,0.63,0.716
+Galicia,Dobromil,UKR:L'viv,0.24,0.242,0.37,0.284
 Galicia,Dolina,UKR:Ivano-Frankivs'k,0.916,0.887,0.918,0.907
 Galicia,Dolina,UKR:L'viv,0.084,0.113,0.082,0.093
 Galicia,Drohobycz,UKR:L'viv,1.0,1.0,1.0,1.0
@@ -38,8 +38,8 @@ Galicia,Husiatyn,UKR:Ternopil',1.0,1.0,1.0,1.0
 Galicia,Jaroslau,POL:Subcarpathian,1.0,1.0,1.0,1.0
 Galicia,Jaslo,POL:Lesser Poland,0.097,0.085,0.053,0.078
 Galicia,Jaslo,POL:Subcarpathian,0.903,0.915,0.947,0.922
-Galicia,Jaworów,POL:Subcarpathian,0.132,0.167,0.132,0.144
-Galicia,Jaworów,UKR:L'viv,0.868,0.833,0.868,0.856
+Galicia,Jaworów,POL:Subcarpathian,0.132,0.167,0.108,0.136
+Galicia,Jaworów,UKR:L'viv,0.868,0.833,0.892,0.864
 Galicia,Kalusz,UKR:Ivano-Frankivs'k,1.0,1.0,1.0,1.0
 Galicia,Kamionka Strumilowa,UKR:L'viv,1.0,1.0,1.0,1.0
 Galicia,Kolbuszówa,POL:Subcarpathian,1.0,1.0,1.0,1.0
@@ -53,8 +53,8 @@ Galicia,Limanova,POL:Lesser Poland,1.0,1.0,1.0,1.0
 Galicia,Lisko,POL:Subcarpathian,1.0,1.0,1.0,1.0
 Galicia,Mielec,POL:Lesser Poland,0.013,0.01,0,0.008
 Galicia,Mielec,POL:Subcarpathian,0.987,0.99,1.0,0.992
-Galicia,Mościska,POL:Subcarpathian,0.038,0.044,0.038,0.04
-Galicia,Mościska,UKR:L'viv,0.962,0.956,0.962,0.96
+Galicia,Mościska,POL:Subcarpathian,0.038,0.044,0.022,0.035
+Galicia,Mościska,UKR:L'viv,0.962,0.956,0.978,0.965
 Galicia,Myślenice,POL:Lesser Poland,1.0,1.0,1.0,1.0
 Galicia,Nadwórna,UKR:Ivano-Frankivs'k,1.0,1.0,1.0,1.0
 Galicia,Neumarkt,POL:Lesser Poland,1.0,1.0,1.0,1.0
@@ -66,12 +66,12 @@ Galicia,Pilzno,POL:Subcarpathian,0.923,0.92,0.944,0.929
 Galicia,Podgórze,POL:Lesser Poland,1.0,1.0,1.0,1.0
 Galicia,Podhajce,UKR:Ivano-Frankivs'k,0,0.012,0,0.004
 Galicia,Podhajce,UKR:Ternopil',1.0,0.988,1.0,0.996
-Galicia,Przemysl,POL:Subcarpathian,0.813,0.861,0.813,0.829
-Galicia,Przemysl,UKR:L'viv,0.187,0.139,0.187,0.171
+Galicia,Przemysl,POL:Subcarpathian,0.813,0.861,0.689,0.787
+Galicia,Przemysl,UKR:L'viv,0.187,0.139,0.311,0.213
 Galicia,Przemyslany,UKR:L'viv,1.0,1.0,1.0,1.0
 Galicia,Przeworsk,POL:Subcarpathian,1.0,1.0,1.0,1.0
-Galicia,Rawa Ruska,POL:Subcarpathian,0.121,0.132,0.121,0.125
-Galicia,Rawa Ruska,UKR:L'viv,0.879,0.868,0.879,0.875
+Galicia,Rawa Ruska,POL:Subcarpathian,0.121,0.132,0.058,0.104
+Galicia,Rawa Ruska,UKR:L'viv,0.879,0.868,0.942,0.896
 Galicia,Rohatyn,UKR:Ivano-Frankivs'k,0.947,0.949,0.978,0.958
 Galicia,Rohatyn,UKR:L'viv,0.035,0.034,0.011,0.027
 Galicia,Rohatyn,UKR:Ternopil',0.018,0.017,0.011,0.015
@@ -86,8 +86,8 @@ Galicia,Skalat,UKR:Ternopil',1.0,1.0,1.0,1.0
 Galicia,Sniatyn,UKR:Ivano-Frankivs'k,1.0,1.0,1.0,1.0
 Galicia,Sokal,UKR:L'viv,1.0,1.0,1.0,1.0
 Galicia,Stanislau,UKR:Ivano-Frankivs'k,1.0,1.0,1.0,1.0
-Galicia,Stary Sambor,POL:Subcarpathian,0.018,0.017,0.018,0.018
-Galicia,Stary Sambor,UKR:L'viv,0.982,0.983,0.982,0.982
+Galicia,Stary Sambor,POL:Subcarpathian,0.018,0.017,0.021,0.019
+Galicia,Stary Sambor,UKR:L'viv,0.982,0.983,0.979,0.981
 Galicia,Stryj,UKR:L'viv,1.0,1.0,1.0,1.0
 Galicia,Strzyżów,POL:Subcarpathian,1.0,1.0,1.0,1.0
 Galicia,Tarnobrzeg,POL:Subcarpathian,1.0,1.0,1.0,1.0
@@ -97,8 +97,8 @@ Galicia,Tarnów,POL:Subcarpathian,0.049,0.027,0.033,0.036
 Galicia,Tlumacz,UKR:Ivano-Frankivs'k,0.966,0.968,0.966,0.967
 Galicia,Tlumacz,UKR:Ternopil',0.034,0.032,0.034,0.033
 Galicia,Trembowla,UKR:Ternopil',1.0,1.0,1.0,1.0
-Galicia,Turka,POL:Subcarpathian,0.094,0.086,0.094,0.092
-Galicia,Turka,UKR:L'viv,0.906,0.914,0.906,0.908
+Galicia,Turka,POL:Subcarpathian,0.094,0.086,0.028,0.069
+Galicia,Turka,UKR:L'viv,0.906,0.914,0.972,0.931
 Galicia,Wadowice,POL:Lesser Poland,0.973,0.977,0.985,0.979
 Galicia,Wadowice,POL:Silesian,0.027,0.023,0.015,0.021
 Galicia,Wieliczka,POL:Lesser Poland,1.0,1.0,1.0,1.0
@@ -114,16 +114,16 @@ Austrian Silesia,"Troppau, Stadt",CZE:Moravskoslezský,1.0,1.0,1.0,1.0
 Austrian Silesia,"Bielitz, Stadt",POL:Silesian,1.0,1.0,1.0,1.0
 Austrian Silesia,"Friedek, Stadt",CZE:Moravskoslezský,1.0,1.0,1.0,1.0
 Austrian Silesia,Bielitz,POL:Silesian,1.0,1.0,1.0,1.0
-Austrian Silesia,Freistadt,CZE:Moravskoslezský,0.8,0.849,0.8,0.816
-Austrian Silesia,Freistadt,POL:Silesian,0.2,0.151,0.2,0.184
+Austrian Silesia,Freistadt,CZE:Moravskoslezský,0.8,0.849,0.747,0.798
+Austrian Silesia,Freistadt,POL:Silesian,0.2,0.151,0.253,0.202
 Austrian Silesia,Freiwaldau,CZE:Moravskoslezský,0.059,0.038,0.019,0.039
 Austrian Silesia,Freiwaldau,CZE:Olomoucký,0.941,0.962,0.981,0.961
 Austrian Silesia,Freudenthal,CZE:Moravskoslezský,0.974,1.0,1.0,0.991
 Austrian Silesia,Freudenthal,CZE:Olomoucký,0.026,0,0,0.009
 Austrian Silesia,Friedek,CZE:Moravskoslezský,1.0,1.0,1.0,1.0
 Austrian Silesia,Jägerndorf,CZE:Moravskoslezský,1.0,1.0,1.0,1.0
-Austrian Silesia,Teschen,CZE:Moravskoslezský,0.767,0.719,0.767,0.751
-Austrian Silesia,Teschen,POL:Silesian,0.233,0.281,0.233,0.249
+Austrian Silesia,Teschen,CZE:Moravskoslezský,0.767,0.719,0.69,0.726
+Austrian Silesia,Teschen,POL:Silesian,0.233,0.281,0.31,0.274
 Austrian Silesia,Troppau,CZE:Moravskoslezský,0.983,0.983,1.0,0.989
 Austrian Silesia,Troppau,CZE:Olomoucký,0.017,0.017,0,0.011
 Austrian Silesia,Wagstadt,CZE:Moravskoslezský,1.0,1.0,1.0,1.0
@@ -151,12 +151,12 @@ Tyrol,Innsbruck,AUT:Tirol,0.989,1.0,1.0,0.996
 Tyrol,Innsbruck,ITA:Bolzano,0.011,0,0,0.004
 Tyrol,Kitzbühel,AUT:Tirol,1.0,1.0,1.0,1.0
 Tyrol,Kufstein,AUT:Tirol,1.0,1.0,1.0,1.0
-Tyrol,Landeck,AUT:Tirol,0.797,0.951,0.838,0.862
+Tyrol,Landeck,AUT:Tirol,0.797,0.951,0.83,0.859
 Tyrol,Landeck,AUT:Vorarlberg,0.043,0.013,0,0.019
-Tyrol,Landeck,ITA:Bolzano,0.161,0.036,0.162,0.119
-Tyrol,Lienz,AUT:Tirol,0.88,0.896,0.88,0.886
+Tyrol,Landeck,ITA:Bolzano,0.161,0.036,0.17,0.122
+Tyrol,Lienz,AUT:Tirol,0.88,0.896,0.918,0.898
 Tyrol,Lienz,ITA:Belluno,0.012,0,0,0.004
-Tyrol,Lienz,ITA:Bolzano,0.108,0.104,0.12,0.11
+Tyrol,Lienz,ITA:Bolzano,0.108,0.104,0.082,0.098
 Tyrol,Meran,ITA:Bolzano,1.0,1.0,1.0,1.0
 Tyrol,Mezolombardo,ITA:Trento,1.0,1.0,1.0,1.0
 Tyrol,Primiero,ITA:Belluno,0.028,0.027,0,0.018
