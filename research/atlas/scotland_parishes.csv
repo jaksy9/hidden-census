@@ -6,7 +6,7 @@ North-east,Aberdeen,Newhills,Aberdeen,959,1305,51 to 54,367 and 368
 North-east,Aberdeen,Peterculter,Aberdeen,755,871,51 to 54,367 and 368
 North-east,Aberdeen,Dyce,Aberdeen,383,347,51 to 54,367 and 368
 North-east,Kincardine,Nigg,Aberdeen,1289,1143,54,389
-Angus,Angus,Dundee,Dundee,12477,26804,46 to 49,384 and 385
+Angus,Angus,Dundee,Dundee,12477,26084,46 to 49,"13 (page 384 prints 26,804, a slip: the shire adds up only with 26,084)"
 Angus,Angus,Liff and Benvie,Dundee,1311,2194,46 to 49,384 and 385
 Angus,Angus,Mains,Dundee,709,939,46 to 49,384 and 385
 Angus,Angus,Strathmartine,Dundee,368,503,46 to 49,384 and 385
@@ -58,6 +58,7 @@ Lanark,Lanark,Govan,Glasgow,4389,6701,29 and 30,392
 Lanark,Lanark,Bothwell,North Lanarkshire,1561,3017,28 to 30,392
 Lanark,Lanark,Cadder,North Lanarkshire,2396,2120,28 to 30,392
 Lanark,Lanark,Cambusnethan,North Lanarkshire,1419,1972,28 to 30,392
+Lanark,Lanark,Carmunnock,Glasgow,471,700,29,392
 Lanark,Lanark,Dalziel,North Lanarkshire,351,611,28 to 30,392
 Lanark,Lanark,New Monkland (East),North Lanarkshire,2713,4613,28 to 30,392
 Lanark,Lanark,Old Monkland (West),North Lanarkshire,1813,4006,28 to 30,392
@@ -67,7 +68,7 @@ Renfrew,Renfrew,Innerkip,Inverclyde,1590,1367,31 and 32,400
 Renfrew,Renfrew,Kilmalcolm,Inverclyde,1495,1130,31 and 32,400
 Renfrew,Renfrew,Port Glasgow,Inverclyde,1695,3865,31 and 32,400
 Renfrew,Renfrew,Eaglesham,East Renfrewshire,1103,1176,31 and 32,400
-Renfrew,Renfrew,Eastwood,East Renfrewshire,1142,3375,31 and 32,400
+Renfrew,Renfrew,Eastwood,Glasgow,1142,3375,31 and 32,400
 Renfrew,Renfrew,Mearns,East Renfrewshire,886,1714,31 and 32,400
 Renfrew,Renfrew,Neilston,East Renfrewshire,1299,3796,31 and 32,400
 Renfrew,Renfrew,Cathcart,Glasgow,499,1059,32,400
@@ -111,7 +112,8 @@ Perth and Kinross,Perth,Kilmadock,Stirling,2730,3044,42 to 45,398 and 399
 Perth and Kinross,Perth,Kincardine in Menteith,Stirling,1250,2212,42 to 45,398 and 399
 Perth and Kinross,Perth,Kippen (part),Stirling,1799,474,42 to 45,398 and 399
 Perth and Kinross,Perth,Lecropt (part),Stirling,577,260,42 to 45,398 and 399
-Perth and Kinross,Perth,Logie (part),Stirling,1985,421,42 to 45,398 and 399
+Perth and Kinross,Perth,"Logie (part): in 1755 the whole parish had 1,985 people, divided here like the 2,166 of 1801",Stirling,1001,421,42 to 45,398 and 399
+Perth and Kinross,Perth,Logie (the part in Clackmannan in 1755),Clackmannanshire,984,,42 to 45,377
 Perth and Kinross,Perth,Port of Menteith,Stirling,1865,1569,42 to 45,398 and 399
 Perth and Kinross,Perth,Culross,Fife,1695,1502,43 and 46,398 and 399
 Perth and Kinross,Perth,Tulliallan,Fife,1321,2800,43 and 46,398 and 399

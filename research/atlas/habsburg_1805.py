@@ -15,9 +15,15 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 OLD = HERE.parents[1] / "research/timespan/counts/before_1870"
+# Three borders between old lands moved between 1805 and 1857, so these districts of 1857 go back to their old land.
+# Southern Styria: the Kreis of Marburg reached north to the river Lassnitz until 1849. F. Posch (Mitteilungen des Steiermärkischen Landesarchivs 18, 1968, pages 105 and 106) names the offices of every Kreis in 1849:
+# Seggau, Arnfels, Eibiswald, Schwanberg and Landsberg stand under Marburg, Radkersburg, Brunnsee, Weinburg and Wildon under Graz
+NORTH = "Leibnitz", "Arnfels", "Eibiswald", "Landsberg, Deutsch-"
+# Muraköz, the land between Mura and Drava, belonged to the county of Zala in 1805 and to Croatia in 1857
+MURA = "Čakathurn", "Prelog", "Strigovo"
 EDGE = ("SRB:Grad Beograd", "ROU:Mehedinti", "ROU:Suceava")      # the old lands hold only a small part of these regions (11, 8 and below 1 % of their land), so they stay as they were
 # The counties of 1785 in Transylvania, joined to four groups, and the districts of 1857 in each. The reform of 1784 cut the old counties in pieces (Thirring, pages 14 and 15), and the districts of 1857 cross
-# the borders between its counties. In groups this matters little: they grew by 1.19 to 1.34 from 1805 to 1857, the single counties by 1.1 to 1.9, which can only be wrong borders.
+# the borders between its counties. In groups this matters little: they grew by 1.19 to 1.34 from 1805 to 1857.
 GROUPS = {
     "Transylvania, south-west": ("Alsó-Fehér Gyulafehérvár Hunyad Szeben Nagyszeben Medgyes Szászváros", ("Erstes Wlachen",),
         "Abrudbánya;Algyógy;Blasendorf;Enyed, Gross-;Karlsburg;Tövis;Broos;Déva;Halmágy;Hatszeg;Illye, Maros-;Körösbánya;Puj;Solymos, Maros-;Vajda-Hunyad;Hermannstadt, Stadt;Hermannstadt, Umgebung;Frek;Orlath;Markt-Schelken;Mediasch;Mühlbach;Reussmarkt"),
@@ -83,8 +89,9 @@ def croatia():
 
 
 def fit_croatia(lands):
-    """Adds the frontier to the old lands, and fits the table of old lands by regions inside Croatia to both sums: the people of 1857 of every old land (the Austrian book) and of every region (the statistics office).
-    The office moved the villages to the borders of today, so its sums are better than our division of the districts. Returns {old land: {region: people of 1857}}, and how far our division was off in each region."""
+    """Adds the frontier to the old lands, and fits the table of old lands by regions inside Croatia to two sums as well as they agree: the people of 1857 of every old land (the Austrian book) and of every region (the statistics office).
+    The office moved the villages to the borders of today, so its sums are better than our division of the districts. The old lands are met exactly, the regions to within 7.3 %, because a regiment goes only to the
+    regions in TOUCH. Returns {old land: {region: people of 1857}}, and how far our division was off in each region."""
     n = {r["district"]: float(r["people"]) for r in rows(OLD / "printed/austria_1857.csv") if r["land"] == "Croatian-Slavonian Military Frontier"}
     m = {(k, r): x for k, p in lands.items() for r, x in p.items() if r[:3] == "HRV" and x > .02 * sum(p.values())}      # no slivers: the fitting would blow them up
     row = defaultdict(float)
@@ -109,41 +116,49 @@ def fit_croatia(lands):
     return out, f, {r: first[r] / (col[r] * f) for r in col}
 
 
+def between(a, b, y=1805):
+    "steady growth between two counts (year, people)"
+    return math.exp(math.log(a[1]) + (math.log(b[1]) - math.log(a[1])) * (y - a[0]) / (b[0] - a[0]))
+
+
 def frontier(P, regiments):
-    "the people of regiments in 1802: the number of their frontier, divided by the regiments of 1815"
-    out = 0
+    "the people of regiments in 1805: the number of their frontier in 1802, grown like the whole frontier between its counts of 1803 and 1807, and divided by the regiments of 1815"
+    out, whole = 0, between((1803, P["Die Militärgränze", 1803]), (1807, P["Die Militärgränze", 1807])) / P["Mindössze", 1802]
     for g in regiments:
         a = AREA[g]
         number = next(v for (u, y), v in P.items() if y == 1802 and u.startswith(a))
-        out += number * P[g, 1815] / sum(P[x, 1815] for x, b in AREA.items() if b == a)
+        out += whole * number * P[g, 1815] / sum(P[x, 1815] for x, b in AREA.items() if b == a)
     return out
 
 
 def old_lands(counties):
     """[(old land, its people, {region: people of 1857})]. counties: the counties of Hungary in 1805 after Schwartner."""
     P, D = printed(), districts()
-    at = lambda a, b, y=1805: math.exp(math.log(a[1]) + (math.log(b[1]) - math.log(a[1])) * (y - a[0]) / (b[0] - a[0]))      # between two counts
-    styria = at((1801, P["Steiermark", 1801]), (1810, P["Steiermark", 1810]))
+    styria = between((1801, P["Steiermark", 1801]), (1810, P["Steiermark", 1810]))
     share = (P["Marburg", 1816] + P["Cilly", 1816]) / sum(P[k, 1816] for k in ("Grätz", "Marburg", "Cilly", "Bruck", "Judenburg"))
-    krain = at((1786, P["Krain", 1786]), (1817, sum(P[k, 1817] for k in ("Laibach", "Neustädtl", "Adelsberg"))))
+    krain = between((1786, P["Krain", 1786]), (1817, sum(P[k, 1817] for k in ("Laibach", "Neustädtl", "Adelsberg"))))
     coast = P["Trieste", 1816] + P["Görz", 1816] + P["Fiume", 1816] - P["Triester Stadtgebiet", 1816]
     ragusa = P["Dalmatien", 1817] - sum(P[k, 1817] for k in ("Zara", "Spalatro", "Makarska", "Cattaro"))
     cs, sb, mf, gw = "Croatia-Slavonia", "Serbia and Temeser Banat", "Serbian-Banat Military Frontier", "Hungary, Grosswardein"
     syrmia = "Vukovar", "Illok", "Ruma"
     essek = [u for (a, b, u) in D if a == cs and b == "Essek" and u not in syrmia]
     bacs = [u for (a, b, u) in D if a == sb and b.split(",")[0] in ("Zombor", "Neusatz") and u not in syrmia]
-    assert all(any(k[2] == s for k in D) for s in syrmia), [k for k in D if k[:2] == (cs, "Essek")]
-    out = [("Styria, south", styria * share, of_1857(D, ("Styria", "Marburg", None))), ("Carniola", krain, of_1857(D, ("Carniola", None, None))),
+    croatian = [u for (a, b, u) in D if a == cs and b in ("Agram", "Warasdin") and u not in MURA]
+    assert all(any(k[2] == s for k in D) for s in syrmia + MURA + NORTH)
+    out = [("Styria, south", styria * share, of_1857(D, ("Styria", "Marburg", None), ("Styria", "Gratz", NORTH))), ("Carniola", krain, of_1857(D, ("Carniola", None, None))),
            ("Görz, Istria and Fiume", coast, of_1857(D, ("Littoral", "Görz", None), ("Littoral", "Istria", None), (cs, "Fiume", None))),
-           ("Croatia", P["Das Kroatische Provinzial", 1805] + P["Karlstadt", 1816], of_1857(D, (cs, "Agram", None), (cs, "Warasdin", None))),
+           ("Croatia", P["Das Kroatische Provinzial", 1805] + P["Karlstadt", 1816], of_1857(D, (cs, "Agram", croatian), (cs, "Warasdin", croatian))),
            ("Posega and Veröcz", P["Posega", 1805] + P["Veröcz", 1805], of_1857(D, (cs, "Požega", None), (cs, "Essek", essek))), ("Syrmia", P["Syrmien", 1805], of_1857(D, (cs, "Essek", syrmia), (sb, "Neusatz", syrmia))),
            ("Dalmatia, Zara", P["Zara", 1817], of_1857(D, ("Dalmatia", "Zara", None))), ("Dalmatia, Spalato", P["Spalatro", 1817] + P["Makarska", 1817], of_1857(D, ("Dalmatia", "Spalato", None))),
            ("Dalmatia, Ragusa", ragusa, of_1857(D, ("Dalmatia", "Ragusa", None))), ("Dalmatia, Cattaro", P["Cattaro", 1817], of_1857(D, ("Dalmatia", "Cattaro", None))),
            ("Bács", counties["Bacs"], of_1857(D, (sb, "Zombor", None), (sb, "Neusatz", bacs))), ("Torontal", counties["Torontal"], of_1857(D, (sb, "Gross-Becskerek", None))),
            ("Temes", counties["Temesvar"], of_1857(D, (sb, "Temesvár", None))), ("Krassó", counties["Krasso"], of_1857(D, (sb, "Lugos", None))),
-           ("Arad", counties["Arad"], of_1857(D, (gw, "Arad", None))), ("Bihar", counties["Bihar"], of_1857(D, (gw, "Nord-Bihar", None), (gw, "Süd-Bihar", None), (gw, "Grosswardein", None))),
+           ("Arad", counties["Arad"], of_1857(D, (gw, "Arad", None))), 
+           # the Kreise of 1857 cross the borders of these counties, so they stay together
+           ("Bihar, Szabolcs and the Hajdú towns", counties["Bihar"] + counties["Szabolcs"] + counties["Haiduken"], of_1857(D, *((gw, k, None) for k in ("Nord-Bihar", "Süd-Bihar", "Grosswardein", "Szabolcs")))),
+           ("Bereg and Ugocsa", counties["Beregh"] + counties["Ugocsa"], of_1857(D, ("Hungary, Kaschau", "Beregh-Ugocsa", None))),
            ("Szatmár", counties["Szathmar"], of_1857(D, (gw, "Szathmár", None))), ("Máramaros", counties["Marmaros"], of_1857(D, ("Hungary, Kaschau", "Marmaros", None))),
-           ("Vas", counties["Eisenburg"], of_1857(D, ("Hungary, Oedenburg", "Eisenburg", None))), ("Zala", counties["Szala"], of_1857(D, ("Hungary, Oedenburg", "Zala", None))),
+           ("Vas", counties["Eisenburg"], of_1857(D, ("Hungary, Oedenburg", "Eisenburg", None))), ("Zala", counties["Szala"], of_1857(D, ("Hungary, Oedenburg", "Zala", None), (cs, "Warasdin", MURA))),
            ("Baranya", counties["Baranya"], of_1857(D, ("Hungary, Oedenburg", "Baranya", None))),
            ("Peterwardein regiment", frontier(P, ("Peterwardein",)), of_1857(D, (mf, None, ("Peterwardeiner", "Karlowitz", "Peterwardein", "Semlin")))),
            ("Banat frontier", frontier(P, ("Deutsch Banat", "Wlachisch Banat")), of_1857(D, (mf, None, ("Deutsch-Banater", "Romanen-Banater", "Illirisch-Banater", "Pancsova", "Weisskirchen")))),
@@ -159,7 +174,9 @@ def old_lands(counties):
     return out
 
 
-TRANSYLVANIA = 1440986 * math.exp(.006 * 18)      # the census of 1787 without the frontier (Thirring, page 36), grown to 1805 by 0.6 % a year, as before
+# The census of 1785 and 1786 (Thirring, pages 122 and 125), grown to 1805 by 0.6 % a year, as before. It left out the frontier, whose people of 1802 we add. Thirring says on page 16 that only about 60,000 people were left
+# out. So up to 72,000 people, 4 % of Transylvania, may stand here twice
+TRANSYLVANIA = 1440986 * math.exp(.006 * 18)
 
 
 def work_out(counties):
@@ -184,16 +201,19 @@ def units(counties):
 
 
 def slovenia(lands):
-    """Slovenia in 1754 and 1786 after Goehlert, a check from outside: these counts do not go into the map. We take it that southern Styria had the same part of Styria as in 1816, and Görz with Triest the same part beside Carniola as in 1786.
-    The part that was Hungarian (Prekmurje) was not counted in either year, so it stays as around 1805."""
+    """Slovenia in 1754 and 1786 after Goehlert, a check from outside: these counts do not go into the map. We take it that southern Styria had the same part of Styria as in 1816, the city of Triest the same part of Görz with Triest
+    as in 1816, and Görz with Triest the same part beside Carniola in 1754 as in 1786. Two parts of Slovenia were not counted in either year: Prekmurje was Hungarian, it stays as around 1805. The coast at Koper and Piran was
+    Venetian (about 44,000 people in 1857), it is missing here."""
     P, part, old = printed(), {}, 0.
     for name, n, p in lands:
         part[name] = p.get("SVN:all", 0) / sum(p.values())
         old += n * part[name] if name in ("Vas", "Zala") else 0
+    goerz_1857 = of_1857(districts(), ("Littoral", "Görz", None))
+    inland = goerz_1857["SVN:all"] / sum(goerz_1857.values()) * P["Görz", 1816] / (P["Görz", 1816] + P["Triester Stadtgebiet", 1816])
     south = (P["Marburg", 1816] + P["Cilly", 1816]) / sum(P[k, 1816] for k in ("Grätz", "Marburg", "Cilly", "Bruck", "Judenburg"))
     krain, goerz = P["Krain", 1786], P["Görz, Gradisca und Triest", 1786]
     both = P["Krayn mit Görz und Gradisca", 1754]
-    f = lambda styria, k, g: styria * south * part["Styria, south"] + k * part["Carniola"] + g * part["Görz, Istria and Fiume"] + old
+    f = lambda styria, k, g: styria * south * part["Styria, south"] + k * part["Carniola"] + g * inland + old
     return {1754: f(P["Steiermarkt", 1754], both * krain / (krain + goerz), both * goerz / (krain + goerz)), 1786: f(P["Steiermark", 1786], krain, goerz)}
 
 

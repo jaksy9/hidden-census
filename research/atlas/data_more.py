@@ -30,7 +30,7 @@ Royal Prussia | 297.2 0 | Pomeranian:.8,Kuyavian-Pomeranian:.35,Warmian-Masurian
 PL_B="""Greater Poland | 5 10 26 22 | 57.9 | Greater Poland,Lubusz:.1,Kuyavian-Pomeranian:.55,Łódź:.8,Silesian:.05
 Lesser Poland | 5 8 29 36 | 55.9 | Lesser Poland,Silesian:.35,Świętokrzyskie,Subcarpathian:.35,Masovian:.15,Łódź:.08,Lublin:.65
 Mazovia | 4 8 24 24 | 31.8 | Masovian:.8,Podlachian:.25,Łódź:.12"""
-SILESIA=1942063   # the whole Prussian province; silesia_1817.py divides it
+SILESIA=1942063   # the whole Prussian province in 1816, like the numbers of the other provinces below; silesia_1817.py divides it
 PL_C="""Posen | 820000 | Greater Poland:.75,Kuyavian-Pomeranian:.3,Lubusz:.1
 West Prussia | 571081 | Pomeranian:.7,Kuyavian-Pomeranian:.35,Warmian-Masurian:.15"""
 # Germany 1816 (states of the German Confederation, Prussian provinces of 1816 and 1819), thousands; parts beyond today's border taken off roughly

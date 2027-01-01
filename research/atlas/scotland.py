@@ -2,10 +2,13 @@
 
     python research/atlas/scotland.py      shows the people of every region in both years
 
-The people of the shires are those in Kyd's book (scotland.txt). Before, HYDE divided the shires, and it put 5,750 people into Dundee, where the census of 1801 counted 26,804.
+The people of the shires are those in Kyd's book (scotland.txt). Before, HYDE divided the shires, and it put 5,750 people into Dundee, where the census of 1801 counted 26,084.
 Now the parishes in scotland_parishes.csv go to the region of today where most of them lies, and the rest of a shire goes to the region that is left.
 1755: A. Webster, in J. G. Kyd, Scottish Population Statistics, 1952, pages 14 to 62. 1801: Comparative account of the population of Great Britain in the years 1801, 1811, 1821 and 1831, London 1831, pages 367 to 404.
-That book moved a few parishes between the shires, so its parishes of 1801 are set to the shires of Kyd (by at most 2.3 %)."""
+The sums of the shires in that book differ a little from Kyd's (1,599,068 and 1,608,420 people in the whole country), among other things because it prints a dash for a few parishes such as Dalserf and Resolis.
+So its parishes of 1801 are set to the shires of Kyd (by at most 2.3 %).
+Weak points: a parish goes to one region as a whole, and for some on the edge of Dundee (Strathmartine, Mains, Liff and Benvie) and for Cardross no source says how many of its people lived on which side of the border of today.
+Kettins, Duthil and Abernethy lay in Angus and Elgin and lie in other regions today (about 3,500 people together in 1801), they stay with their old shire."""
 import csv
 from collections import defaultdict
 from pathlib import Path

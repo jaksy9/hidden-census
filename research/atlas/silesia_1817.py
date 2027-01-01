@@ -2,9 +2,12 @@
 
     python research/atlas/silesia_1817.py      shows the result. Needs only this repository
 
-Until now one number stood for the whole province, and HYDE divided it. HYDE puts 27 % of it into the part of today's region Silesian, where the industry grew only later.
-Hassel (1819) gives the people of the four government districts in 1817 and of their Kreise, most of them in 1816 (silesia_1817.csv). The Kreise of the east go to today's regions Opole and Silesian. The rest of the province, which lies further west,
-is divided like its people of 1849 (research/timespan/counts/before_1870). Where a border of today cuts a Kreis, the parts of 1849 hold there too.
+Until now one number stood for the whole province, and HYDE divided it, with too many people where the industry grew only later.
+Hassel (1819) gives the people of the four government districts in 1817 and of their Kreise, most of them in 1816 (silesia_1817.csv). The year is not printed beside Breslau and Liegnitz: we take it from the other two.
+The Kreise of the east go to today's regions Opole and Silesian. The rest of the province, which lies further west, is divided like its people of 1849 (research/timespan/counts/before_1870).
+Where a border of today cuts a Kreis, the parts of 1849 hold there too.
+The size of the province is its count of 1816, 1,942,063 people, which stands in our list of the Prussian provinces under 1817. Hassel's four districts add up to 1,992,598 (2.6 % more) a year later.
+The parts in Saxony (4 %), Greater Poland (1.5 %) and the Czech lands (1 %) are left out: other counts hold those regions.
 """
 import csv
 from collections import defaultdict
@@ -12,7 +15,6 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 COUNTS = HERE.parent / "timespan/counts/before_1870"
-WEST = ("POL:Lower Silesian", "POL:Lubusz", "DEU:Sachsen", "POL:Greater Poland")
 
 
 def rows(path):
@@ -28,7 +30,7 @@ def divide():
     book = rows(HERE / "silesia_1817.csv")
     whole = {r["name"]: float(r["people"]) for r in book if r["part_of"] == "district"}
     kreise = [(r["part_of"], float(r["people"]), parts[r["district_1849_or_note"]]) for r in book if r["part_of"] != "district"]
-    printed = sum(n for d, n, _ in kreise if d == "Oppeln")      # a few of its Kreise have numbers of 1803 and 1806, and the soldiers are missing: all are raised alike to the printed total
+    printed = sum(n for d, n, _ in kreise if d == "Oppeln")      # a few of its Kreise have numbers of 1803 and 1806 (Gross-Strehlitz from before it got 22 places from its neighbours, page 253), and the soldiers are missing: all are raised alike to the printed total
     out = defaultdict(float)
     for d, n, p in kreise:
         for r, w in p.items():
