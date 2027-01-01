@@ -29,12 +29,38 @@ def test_the_tables_are_those_the_script_makes_from_the_seven_parts():
 def test_every_number_has_a_source_a_kind_and_a_place():
     c, p, s = om.table("counts_after_1800"), om.table("places_after_1800"), set(om.table("sources").source_id)
     key = ["country", "count", "unit"]
-    assert set(c.source_id) <= s and {k for v in om.table("totals_after_1800").source_id for k in v.split(";")} <= s
+    assert {k for v in c.source_id for k in v.split(";")} <= s and {k for v in om.table("totals_after_1800").source_id for k in v.split(";")} <= s
     assert set(c.kind) == set(A.KINDS) and not c.duplicated([*key, "year"]).any() and (c.number > 0).all() and c.year.between(1801, 2022).all()
     assert set(map(tuple, c[key].values)) == set(map(tuple, p[key].values)) and set(p.region_id) <= set(om.table("regions").region_id)
     assert p.part.between(0, 1).all() and p.groupby(["country", "count", "region_id"]).part.sum().max() < 1.02   # nobody lives in two units
     data = c[c.source_id.isin(["hanze2023", "ghspop2023"]) | c["count"].str.startswith(("HANZE", "grid"))]
     assert len(data) > 3000 and not (data.kind == "count").any()      # HANZE and GHS-POP are never called a count
+    assert set(c.kind[c["count"] == "China 1820"]) == {"estimate"}      # its provinces are not those of the handbook
+
+
+def test_a_part_that_nobody_counted_is_unsure_but_the_whole_is_not(full):
+    """Dublin, its two neighbours and Dún Laoghaire only have one number together after 1800, and it is divided as in 1800."""
+    d = A.of("Ireland").at(2020)
+    unit = d[d.unit.map(lambda u: bool(u) and u[2] == "Dublin")]
+    assert len(unit) == 4 and (unit.sd > .3).all() and A.whole(unit)[1] < .12 and A.whole(unit.iloc[:2])[1] > .15
+    d = full.at(2020)
+    never = ~d.region_id.isin(A.counted_alone())
+    assert never.sum() == 65 and d.sd[never & (d.split > 0)].median() > 3 * d.sd[~never & (d.country != "China")].median()
+    assert "Nobody counted that part" in " ".join(om.people("IRL:Fingal", 2020)["notes"]) and "Nobody counted" not in " ".join(om.people("Yorkshire", 2000)["notes"])
+
+
+def test_old_counts_after_1800_can_still_be_hidden():
+    """Counts that only the map up to 1800 uses, such as Scotland 1801, are hidden there, and with the result of tests.csv."""
+    t = om.table("tests")
+    t = t[(t.hidden_year > 1800) & t.can_be_repeated.str.startswith("yes")]
+    assert len(t)
+    for r in t.itertuples():
+        also = [int(float(y)) for y in str(r.also_hidden).split(";")] if isinstance(r.also_hidden, str) or r.also_hidden == r.also_hidden else []
+        assert om.hide(r.country, r.hidden_year, also)["our_rule"] == r.our_rule, r.country
+    for land, year in (("Belgium", 1802), ("Denmark", 1801), ("England", 1801), ("France", 1801), ("Hungary", 1805), ("Japan", 1804), ("Korea", 1807), ("Portugal", 1801), ("Russia", 1805), ("Scotland", 1801), ("Sweden", 1805)):
+        assert om.hide(land, year)["units"] > 1
+    with pytest.raises(LookupError, match="within 15 years"):
+        om.hide("Italy", 1861, also=(1850,))
 
 
 def test_every_region_goes_through_its_numbers(full):

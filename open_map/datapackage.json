@@ -358,7 +358,7 @@
      {
       "name": "number",
       "type": "number",
-      "description": "number as in the source"
+      "description": "number as in the source. Only China 1820 is worked out: every province by Broadberry and Guan 2026, inside a province the shares of the handbook of 1820"
      },
      {
       "name": "raised_by",
@@ -378,7 +378,7 @@
      {
       "name": "source_id",
       "type": "string",
-      "description": "see sources.csv"
+      "description": "see sources.csv, two of them with ; between"
      }
     ]
    }

@@ -69,14 +69,14 @@ def korea_1975(C, P):
 
 
 def china_1820():
-    """The registers of 1820 as they are in china_shares.csv, because the borders of the old units may not be passed on."""
+    """The shares of 1820 as they are in china_shares.csv, because the borders of the old units may not be passed on. An estimate and not a count: the provinces have the totals of Broadberry and Guan, between their 1770 and 1850, and only inside a province the handbook of 1820 divides."""
     s = pd.read_csv(MAP / "china_shares.csv")
     s = s[(s.year == 1820) & (s.covered >= .5)]
     c = pd.read_csv(MAP / "counts.csv")
     c = c[(c.country == "China") & (c.year == 1820)]
     all_ = pd.read_csv(MAP / "china_shares.csv").query("year == 1820").share.sum()
     n = (s.share / all_ * c.number.sum()).round(0)
-    C = pd.DataFrame(dict(country="China", count="China 1820", year=1820, unit=s.region_id, number=n, counted="people of all ages with the garrisons, by the shares of china_shares.csv", kind="count", source_id=c.source_id.iloc[0]))
+    C = pd.DataFrame(dict(country="China", count="China 1820", year=1820, unit=s.region_id, number=n, counted="people of all ages with the garrisons: every province by Broadberry and Guan 2026, between their numbers of 1770 and 1850, and inside a province the handbook of 1820 (china_shares.csv)", kind="estimate", source_id="qing;broadberry2026"))
     return C, pd.DataFrame(dict(country="China", count="China 1820", unit=s.region_id, region_id=s.region_id, part=1., year=1820))
 
 

@@ -99,6 +99,7 @@ def test_the_tools_know_the_years_after_1800():
     text = ask("hide_a_count", country="Spain", year=1857)[1]
     assert "Percent of the people in the wrong unit: our_rule" in text and "Hidden too:" in text
     assert "only one unit" in ask("hide_a_count", country="Mongolia", year=1950)[1]   # and not Inner Mongolia
+    assert "HYDE 18.7" in ask("hide_a_count", country="Scotland", year=1801)[1]      # a count that only the map up to 1800 uses
     text = ask("hide_a_count", country="Italy", year=1900)[1]
     assert "a number out of a data set" in text
 

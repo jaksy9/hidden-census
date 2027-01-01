@@ -49,7 +49,7 @@ def test_regions_add_up_to_the_country_and_ranges_hold_the_estimate():
 
 def test_every_count_has_a_source_and_a_place():
     c, p, s = om.table("counts"), om.table("places"), om.table("sources")
-    assert set(c.source_id) | set(om.table("counts_after_1800").source_id) <= set(s.source_id) and s.link.str.startswith("http").all() and s.licence.notna().all()
+    assert set(c.source_id) | {k for v in om.table("counts_after_1800").source_id for k in v.split(";")} <= set(s.source_id) and s.link.str.startswith("http").all() and s.licence.notna().all()
     assert set(p.region_id) <= set(om.table("regions").region_id)
     own = c[(c.country != "China") & (c.unit != "rest")]
     assert set(map(tuple, own[["country", "count", "unit"]].values)) <= set(map(tuple, p[["country", "count", "unit"]].values))

@@ -150,7 +150,7 @@ def hide_a_count(country: CountryName, year: Annotated[int, Field(description="T
     """Tests the map: takes one count away, works it out from the others, and shows how many percent of the people land in the wrong region, for our rule and for HYDE. Up to 1800 not for China, whose old borders may not be passed on. With a wrong year it answers with the years that exist."""
     x = _ask(openmap.hide, country, year, also_hide)
     d = x.pop("by_unit")
-    if year > 1800:
+    if "ranges_held" in x:      # a number that came in with the years after 1800
         d["percent_off"] = (100 * (d.our_rule / d.counted - 1)).round(1)
         d = d.sort_values("percent_off", key=abs, ascending=False)
         for k in ("counted", "our_rule", "HYDE"):

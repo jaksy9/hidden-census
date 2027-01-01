@@ -26,9 +26,10 @@ KINDS = ("count", "data set", "estimate")
 REGISTERS = "common people registered"       # Japan: without nobles, servants and small children. Raised by what was missing in 1804
 # log scale, one standard deviation
 ERROR = {"count": .02, "data set": .03, "estimate": .08}      # the number itself
-ROUGH = {("China", "grid of 2020"): .09, ("China", "China 1850"): .15, ("China", "China 1910"): .15, ("China", "China 1919"): .15}      # the grid beside China's census: 6 % off in the middle; the tables of 1910 and 1919: 15 % apart
+ROUGH = {("China", "grid of 2020"): .09, ("China", "China 1820"): .15, ("China", "China 1850"): .15, ("China", "China 1910"): .15, ("China", "China 1919"): .15}      # the grid beside China's census: 6 % off in the middle; the tables of 1910 and 1919: 15 % apart; 1820 has its provinces from the same paper as 1850
 GRID = .05                                   # the grid beside 713 regions with a count: 2.4 and 3.2 % off in the middle, 85 to 87 % of them less than 10 %
-SHARED = {2: .07, 3: .12}                    # more for a number that 2, or 3 and more, regions share
+SHARED = {2: .07, 3: .12}                    # more for a number that 2, or 3 and more, regions share: the least, see _divide
+NEVER_ALONE = 1.4                            # after 1900 the part of a region without any number of its own is this much less sure than DRIFT says: neighbours grow apart for a whole century. Fitted by range_after_1800.py on regions whose true part is known
 PARTLY = .15                                 # more for the part of a region that a count leaves out
 DRIFT = .023, .032                           # before and after 1900: how far people stray from steady growth, times the root of the years. Fitted on hidden numbers by range_after_1800.py (.0185 and .029, every country the same) and taken a little wider
 TOGETHER = .5                                # which part of the square of an error the regions of one land share: with this the range held 78 % of the hidden totals, and 80 % with the wider DRIFT
@@ -45,6 +46,8 @@ class Anchor(NamedTuple):
     kind: str           # a word of KINDS, "map" for 1800, "total" for a published total
     count: str
     regions: int        # how many regions share the number
+    split: float = 0.   # the error of the region's part of a shared number, where it is more than SHARED. It is not in sd, because it hangs together over the years and cancels out where all regions of the unit are added up
+    unit: tuple = ()    # the shared number that this part comes from
 
 
 @lru_cache
@@ -102,7 +105,7 @@ def _between(steps, a: Anchor, b: Anchor, y: float) -> tuple[float, float, float
     n, w = b.year - a.year, (y - a.year) / (b.year - a.year)
     s, t, e = _clock(a.year), _clock(y), _clock(b.year)
     way = (t - s) * (e - t) / (e - s)
-    m, v, c = a.log + w * (b.log - a.log), (1 - w) ** 2 * a.sd ** 2 + w ** 2 * b.sd ** 2 + way, (1 - w) ** 2 * a.shared + w ** 2 * b.shared + TOGETHER * way
+    m, v, c = a.log + w * (b.log - a.log), (1 - w) ** 2 * a.sd ** 2 + w ** 2 * b.sd ** 2 + way + ((1 - w) * a.split + w * b.split) ** 2, (1 - w) ** 2 * a.shared + w ** 2 * b.shared + TOGETHER * way
     hit = [(k, s, e, *(x * _part(s, e, a.year, b.year) for x in z)) for k, s, e, *z in steps if s <= b.year and e > a.year]
     if not hit:
         return m, v, c, {}
@@ -131,11 +134,11 @@ class After:
         self.ids, self.country, self.steps, self.gap = list(r.index), r.country, _steps() if disasters else {}, gap
         e, c = e[e.year == 1800].set_index("region_id"), c[c.year == 1800].set_index("country")
         whole = (np.log(c.high / c.low) / 2 / om.Z80) ** 2
-        self.anchors = {}
+        self.anchors, self.units = {}, {}
         for i in self.ids:
             sd = float(np.log(e.high[i] / e.low[i]) / 2 / om.Z80)
             self.anchors[i] = [Anchor(1800, float(np.log(max(e.people[i], 1))), sd, float(min(whole[r.country[i]], sd ** 2)), "map", "", 1)]
-        t = t.assign(most=t.groupby(["country", "count", "region_id"]).sharing.transform("max"), people=t.number)
+        t = t.assign(most=t.groupby(["country", "count", "region_id"]).sharing.transform("max"), people=t.number, error=0.)
         for low, high in ((1, 1), (2, 3), (4, 9), (10, 10 ** 6)):       # the finest numbers first: they divide the coarse ones
             k = (t.sharing >= low) & (t.sharing <= high)
             if high > 1 and k.any():
@@ -146,35 +149,64 @@ class After:
                 known = size.fillna(0).groupby(unit).transform("sum")
                 free = size.isna().groupby(unit).transform("any")
                 size *= np.where(free, np.minimum(1, .9 * whole / known.clip(lower=1)), whole / known.clip(lower=1))
-                x = pd.Series(d.part.values * np.exp([self._log(i, y)[0] for i, y in zip(d.region_id, d.year)]), d.index).where(size.isna(), 0)
+                guess = np.array([self._log(i, y)[:3] for i, y in zip(d.region_id, d.year)])
+                x = pd.Series(d.part.values * np.exp(guess[:, 0]), d.index).where(size.isna(), 0)
+                never = [y > 1900 and all(a.split or a.kind == "map" for a in self.anchors[i]) for i, y in zip(d.region_id, d.year)]
+                t.loc[k, "error"] = self._divide(d.assign(x=x, v=np.maximum(guess[:, 1] - guess[:, 2], 0) * np.where(never, NEVER_ALONE ** 2, 1)))
                 left = whole - size.fillna(0).groupby(unit).transform("sum")
                 t.loc[k, "people"] = size.fillna(left * x / x.groupby(unit).transform("sum").clip(lower=1e-9))
             self._add(t[(t.most >= low) & (t.most <= high)])
+        self._same_as_1800()
         self._totals()
 
+    def _divide(self, d) -> pd.Series:
+        """The square of the error of every region's part in a shared number (log scale): the part is as unsure as the numbers by which the whole is divided. d.x: what each part weighs, d.v: the square of the error of that weight.
+        units: for every shared number its regions, the part of each and the square of the error of its weight."""
+        out = pd.Series(0., d.index)
+        for u, g in d[d.x > 0].groupby(["country", "count", "unit"]):
+            if len(g) > 1:
+                q = g.x / g.x.sum()
+                all_ = (q ** 2 * g.v).sum()
+                out[g.index] = (1 - q) ** 2 * g.v + all_ - q ** 2 * g.v
+                self.units[u] = dict(zip(g.region_id, zip(q, g.v)))
+        return out
+
     def _add(self, d):
-        g = d.groupby(["region_id", "country", "count"]).agg(year=("year", "first"), people=("people", "sum"), part=("part", "sum"), kind=("kind", lambda k: max(k, key=KINDS.index)), sharing=("sharing", "max")).reset_index()
-        for i, k in g.groupby("region_id"):
-            new = list(k.itertuples())
-            full, partly = [x for x in new if x.part >= .9], [x for x in new if x.part < .9]
+        d = d.assign(key=list(zip(d.country, d["count"], d.unit)))
+        for i, r in d.groupby("region_id"):
+            full, partly = [], []
+            for c, g in r.groupby("count"):
+                x = SimpleNamespace(year=g.year.iloc[0], people=g.people.sum(), part=g.part.sum(), kind=max(g.kind, key=KINDS.index), sharing=int(g.sharing.max()), count=c, rows=g)
+                (full if x.part >= .9 else partly).append(x)
             partly.sort(key=lambda x: x.year)
             while partly:       # parts of a region in the tables of several old states
                 a = [x for x in partly if x.year - partly[0].year <= JOIN]
                 partly = partly[len(a):]
                 n, p = sum(x.people for x in a), sum(x.part for x in a)
                 if p >= .5:
-                    full.append(SimpleNamespace(year=sum(x.year * x.part for x in a) / p, people=n, part=p, kind=max((x.kind for x in a), key=KINDS.index), sharing=max(x.sharing for x in a), count="; ".join(x.count for x in a)))
+                    full.append(SimpleNamespace(year=sum(x.year * x.part for x in a) / p, people=n, part=p, kind=max((x.kind for x in a), key=KINDS.index), sharing=max(x.sharing for x in a), count="; ".join(x.count for x in a), rows=pd.concat([x.rows for x in a])))
             for x in full:
                 own = ROUGH.get((self.country[i], x.count), GRID if x.count.startswith("grid") else ERROR[x.kind])
-                s = own ** 2 + (SHARED[min(x.sharing, 3)] ** 2 if x.sharing > 1 else 0) + (PARTLY * max(0, 1 - x.part)) ** 2
-                self.anchors[i].append(Anchor(float(x.year), float(np.log(max(x.people / x.part, 1))), float(np.sqrt(s)), TOGETHER * own ** 2, x.kind, x.count, int(x.sharing)))
+                s, least = own ** 2 + (PARTLY * max(0, 1 - x.part)) ** 2, SHARED[min(x.sharing, 3)] ** 2 if x.sharing > 1 else 0
+                e = (x.rows.people / max(x.people, 1)) ** 2 * x.rows.error
+                more = float(e.sum()) > least
+                self.anchors[i].append(Anchor(float(x.year), float(np.log(max(x.people / x.part, 1))), float(np.sqrt(s if more else s + least)), TOGETHER * own ** 2, x.kind, x.count, x.sharing, *((float(np.sqrt(e.sum())), x.rows.key[e.idxmax()]) if more else ())))
             self.anchors[i] = self._best(self.anchors[i])
+
+    def _same_as_1800(self):
+        """Where the first number after 1800 is divided like the map of 1800, both have the same error in the part of each region. So it goes into split in 1800 too, and does not shrink between the two."""
+        own = {i: a[0].sd ** 2 - a[0].shared for i, a in self.anchors.items()}
+        for i, a in self.anchors.items():
+            if len(a) > 1 and a[1].split:
+                unit = self.units[a[1].unit]
+                all_ = min(own[i], sum(q ** 2 * own[j] for j, (q, _) in unit.items()))       # the error that all regions of the unit have together
+                a[0] = a[0]._replace(sd=float(np.sqrt(a[0].shared + all_)), split=float(np.sqrt(own[i] - all_)), unit=a[1].unit)
 
     @staticmethod
     def _best(a: list[Anchor]) -> list[Anchor]:
         """Of two numbers of nearly the same year only the surer one stays."""
         out = []
-        for x in sorted(a, key=lambda x: (x.sd, x.year)):
+        for x in sorted(a, key=lambda x: (np.hypot(x.sd, x.split), x.year)):
             if x.kind == "map" or all(abs(x.year - z.year) > 3 or z.kind == "map" for z in out):
                 out.append(x)
         return sorted(out, key=lambda x: x.year)
@@ -188,8 +220,16 @@ class After:
         a, b = self._around(i, y)
         if b is None:
             t = _clock(y) - _clock(a.year)
-            return a.log, a.sd ** 2 + t, a.shared + TOGETHER * t, {}
+            return a.log, a.sd ** 2 + a.split ** 2 + t, a.shared + TOGETHER * t, {}
         return _between(self.steps.get(i, ()), a, b, y)
+
+    def _split(self, i: str, y: float) -> tuple[float, tuple]:
+        """The error in the year y that comes from dividing a shared number, and which number that was."""
+        a, b = self._around(i, y)
+        if b is None:
+            return a.split, a.unit
+        w = (y - a.year) / (b.year - a.year)
+        return (1 - w) * a.split + w * b.split, b.unit if b.split and (w > .5 or not a.split) else a.unit
 
     def _totals(self):
         new = []
@@ -202,7 +242,9 @@ class After:
             own = sum(np.exp(self._log(i, t.year)[0]) for i in known)
             m, v, c = np.array([self._log(i, t.year)[:3] for i in ids]).T
             up, sd = np.log((t.people - own) / np.exp(m).sum()), np.log(t.high / t.low) / 2 / om.Z80
-            new += [(i, Anchor(t.year, x + up, float(np.sqrt(z + sd ** 2)), sd ** 2, "total", t.how_we_got_the_number, len(ids))) for i, x, z in zip(ids, m, v - c)]
+            for i, x, z in zip(ids, m, v - c):
+                e, unit = self._split(i, t.year)
+                new.append((i, Anchor(t.year, x + up, float(np.sqrt(max(z - e ** 2, 0) + sd ** 2)), sd ** 2, "total", t.how_we_got_the_number, len(ids), e, unit)))
         for i, a in new:
             self.anchors[i] = sorted(self.anchors[i] + [a], key=lambda x: x.year)
 
@@ -211,20 +253,35 @@ class After:
         return min((x for x in self.anchors[i] if x.kind in KINDS), key=lambda x: (abs(x.year - y), x.sd), default=None)
 
     def at(self, y: int, ids=None) -> pd.DataFrame:
-        """People of every region in a year, the standard error (log scale), the part of its square that the land shares, the evidence and the closest number."""
+        """People of every region in a year, the standard error (log scale), the part of its square that the land shares, the evidence and the closest number. split: the part of the error that comes from dividing a shared number, unit: that number, mates: the regions in it (units)."""
         out = []
         for i in self.ids if ids is None else ids:
             m, v, c, _ = self._log(i, y)
-            a = self.closest(i, y)
-            out.append((i, self.country[i], np.exp(m), np.sqrt(v), c, f"{a.kind} within {NEAR} years" if a and abs(a.year - y) <= NEAR else STEADY, a.year if a else np.nan, a.count if a else "", a.regions if a else 0))
-        return pd.DataFrame(out, columns=["region_id", "country", "people", "sd", "shared", "evidence", "closest_count", "count", "regions_in_that_number"])
+            a, (e, u) = self.closest(i, y), self._split(i, y)
+            out.append((i, self.country[i], np.exp(m), np.sqrt(v), c, f"{a.kind} within {NEAR} years" if a and abs(a.year - y) <= NEAR else STEADY, a.year if a else np.nan, a.count if a else "", a.regions if a else 0, e, u, self.units.get(u)))
+        return pd.DataFrame(out, columns=["region_id", "country", "people", "sd", "shared", "evidence", "closest_count", "count", "regions_in_that_number", "split", "unit", "mates"])
 
 
 def whole(d: pd.DataFrame) -> tuple[float, float]:
     """People of several regions of one land together (rows of After.at), and the standard error of the sum (log scale)."""
     n = d.people.sum()
     p = (d.people / n).values
-    return float(n), float(np.sqrt((p @ np.sqrt(d.shared.values)) ** 2 + p ** 2 @ np.maximum(d.sd.values ** 2 - d.shared.values, 0)))
+    var = (p @ np.sqrt(d.shared.values)) ** 2 + p ** 2 @ np.maximum(d.sd.values ** 2 - d.shared.values - d.split.values ** 2, 0)
+    for _, g in d.assign(p=p)[d.split.values > 0].groupby("unit"):       # what one region of a shared number has too much, the others have too little: all of them together have no such error
+        unit = g.mates.iloc[0]
+        q, v = np.array([unit[i] for i in g.region_id]).T
+        here, all_ = (q ** 2 * v).sum(), sum(a ** 2 * b for a, b in unit.values())
+        together = (1 - q.sum()) ** 2 * here / q.sum() ** 2 + all_ - here
+        alone = (1 - q) ** 2 * v + all_ - q ** 2 * v
+        var += g.p.sum() ** 2 * max(together, 0) * (g.p ** 2 @ g.split ** 2) / (g.p ** 2 @ alone)
+    return float(n), float(np.sqrt(var))
+
+
+@lru_cache
+def counted_alone() -> frozenset:
+    """Regions with at least one number after 1800 that is for them alone, or for most of them."""
+    t = _tables()
+    return frozenset(t.region_id[(t.sharing == 1) & (t.part >= .5)])
 
 
 @lru_cache

@@ -159,8 +159,10 @@ def counts(place: str | None = None, lat: float | None = None, lon: float | None
         up = (x.raised_by - 1).abs() > .0005
         x = x.assign(number=x.number * x.raised_by, counted=x.counted + np.where(up, ", raised by " + x.raised_by.map("{:.3f}".format), ""))
         p, c = pd.concat([p, table("places_after_1800")]), pd.concat([c, x[c.columns]])
-    p = p[p.region_id == rid].merge(c, on=["country", "count", "unit"]).merge(table("sources")[["source_id", "source", "link", "licence"]], on="source_id")
-    return p.sort_values("year")[["year", "unit", "part", "number", "counted", "kind", "source", "link", "licence"]].reset_index(drop=True)
+    p, s = p[p.region_id == rid].merge(c, on=["country", "count", "unit"]), table("sources").set_index("source_id")
+    for k in ("source", "link", "licence"):     # a number can rest on two sources
+        p[k] = [" and ".join(dict.fromkeys(s[k][i] for i in x.split(";"))) if k != "link" else s[k][x.split(";")[0]] for x in p.source_id]
+    return p.sort_values("year", kind="stable")[["year", "unit", "part", "number", "counted", "kind", "source", "link", "licence"]].reset_index(drop=True)
 
 
 def _whole(r, town=None) -> str:
@@ -245,7 +247,7 @@ def _held_later() -> dict[str, tuple[int, int]]:
 def _rests_on(a, year: int) -> str:
     """One sentence on the closest number after 1800."""
     what = {"count": "a count", "data set": "a data set (HANZE or GHS-POP), which is not a count of its own", "estimate": "an estimate, not a count"}[a.kind]
-    return f"The closest number is of {a.year:.0f} and comes from {what}" + (f". It covers {a.regions} regions together, divided by their finer numbers of other years, or as in 1800 where there are none." if a.regions > 1 else ".")
+    return f"The closest number is of {a.year:.0f} and comes from {what}" + (f". It covers {a.regions} regions together, divided by their finer numbers of other years, where there are any." if a.regions > 1 else ".")
 
 
 def _people_later(r, town, year: int) -> dict:
@@ -266,6 +268,8 @@ def _people_later(r, town, year: int) -> dict:
     notes = [_whole(r, town), "The range is meant to hold the true number in 8 of 10 cases. " + (f"On hidden numbers of this country after 1800 it held {100 * held / tried:.0f} %." if tried else "It was not tested in this country after 1800.")]
     if n:
         notes.append(_rests_on(n, year))
+        if x.split and r.region_id not in A.counted_alone():
+            notes.append("No number after 1800 is for this region alone. Its part of the number for several regions is that of the map of 1800, carried along. Nobody counted that part, so it can be far off, and the range is wide.")
     if x.evidence == A.STEADY:
         ends = [f"{q.year:.0f}" for q in (a, b) if q is not None]
         notes.append(f"No number of this region lies within {A.NEAR} years. Between {' and '.join(ends)} its people change steadily" + ("." if not lost else ", and the listed great disasters are steps."))
@@ -806,12 +810,18 @@ def hide(name: str, year: int, also=()) -> dict:
         raise LookupError(f"Give one of: {', '.join(table('countries').country.unique())}")
     if names[0] == "China" and year <= 1800:
         raise LookupError("The counts of China cannot be hidden here, because the borders of the old units may not be passed on. The results are in open_map/tests.csv.")
-    if year > 1800:
-        return _hide_later(names[0], year)
+    later = _later()._tables()
+    later = later[later.country == names[0]]
+    if (later.year == year).any():
+        if also:
+            raise LookupError("No other counts can be named after 1800: all numbers of this country within 15 years are hidden by themselves.")
+        return _hide_later(names[0], later, year)
+    if names[0] == "China":
+        raise LookupError(f"No number of China in {year}. Years after 1800: {sorted({int(y) for y in later.year})}")
     full = Country(names[0])
     c = [a for a in full.counts if a[0] == year]
     if not c:
-        raise LookupError(f"No count in {year}. Years: {sorted({a[0] for a in full.counts})}")
+        raise LookupError(f"No number in {year}. Years: {sorted({a[0] for a in full.counts} | {int(y) for y in later.year})}")
     un, v, W = sum((a[1] for a in c), []), np.concatenate([a[2] for a in c]), np.vstack([a[3] for a in c])
     less = Country(names[0], hide=(year, *also))   # log_shares leaves the great disasters out: some of them rest on the same sources as the hidden counts
     _, H = _ground()
@@ -834,12 +844,8 @@ def hide(name: str, year: int, also=()) -> dict:
     return out
 
 
-def _hide_later(land: str, year: int) -> dict:
-    t = _later()._tables()
-    t = t[t.country == land]
+def _hide_later(land: str, t, year: int) -> dict:
     c = list(dict.fromkeys(t["count"][t.year == year]))
-    if not c:
-        raise LookupError(f"No count in {year}. Years after 1800: {sorted({int(y) for y in t.year})}")
     c = max(c, key=lambda n: t[t["count"] == n].unit.nunique())      # the finest one
     return _later().hidden(land, c)
 
