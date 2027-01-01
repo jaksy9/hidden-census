@@ -1,0 +1,257 @@
+country,count,unit,region_id,part
+Romania,Hungary 1900,ROU:Alba,ROU:Alba,1
+Romania,Hungary 1900,ROU:Arad,ROU:Arad,1
+Romania,Hungary 1900,ROU:Bihor,ROU:Bihor,1
+Romania,Hungary 1900,ROU:Bistrita-Nasaud,ROU:Bistrita-Nasaud,1
+Romania,Hungary 1900,ROU:Brasov,ROU:Brasov,1
+Romania,Hungary 1900,ROU:Caras-Severin,ROU:Caras-Severin,1
+Romania,Hungary 1900,ROU:Cluj,ROU:Cluj,1
+Romania,Hungary 1900,ROU:Covasna,ROU:Covasna,1
+Romania,Hungary 1900,ROU:Harghita,ROU:Harghita,1
+Romania,Hungary 1900,ROU:Hunedoara,ROU:Hunedoara,1
+Romania,Hungary 1900,ROU:Maramures,ROU:Maramures,1
+Romania,Hungary 1900,ROU:Mures,ROU:Mures,1
+Romania,Hungary 1900,ROU:Salaj,ROU:Salaj,1
+Romania,Hungary 1900,ROU:Satu Mare,ROU:Satu Mare,1
+Romania,Hungary 1900,ROU:Sibiu,ROU:Sibiu,1
+Romania,Hungary 1900,ROU:Timis,ROU:Timis,1
+Balkans,Hungary 1900,SRB:Južno-Banatski,SRB:Južno-Banatski,1
+Balkans,Hungary 1900,SRB:Južno-Bački,SRB:Južno-Bački,1
+Balkans,Hungary 1900,SRB:Severno-Banatski,SRB:Severno-Banatski,1
+Balkans,Hungary 1900,SRB:Severno-Bački,SRB:Severno-Bački,1
+Balkans,Hungary 1900,SRB:Srednje-Banatski,SRB:Srednje-Banatski,1
+Balkans,Hungary 1900,SRB:Zapadno-Bački,SRB:Zapadno-Bački,1
+"Russia, Ukraine, Belarus, Baltic",Hungary 1900,UKR:Transcarpathia,UKR:Transcarpathia,1
+Balkans,Hungary 1900,SRB:Sremski,SRB:Sremski,1
+Balkans,Hungary 1900,Zemun and the land around it,SRB:Grad Beograd,0.112
+Romania,Romania 1899,ROU:Arges,ROU:Arges,1
+Romania,Romania 1899,ROU:Bacau,ROU:Bacau,1
+Romania,Romania 1899,ROU:Botosani,ROU:Botosani,1
+Romania,Romania 1899,ROU:Braila,ROU:Braila,1
+Romania,Romania 1899,ROU:Buzau,ROU:Buzau,1
+Romania,Romania 1899,ROU:Calarasi,ROU:Calarasi,1
+Romania,Romania 1899,ROU:Constanta,ROU:Constanta,1
+Romania,Romania 1899,ROU:Dolj,ROU:Dolj,1
+Romania,Romania 1899,ROU:Dâmbovita,ROU:Dâmbovita,1
+Romania,Romania 1899,ROU:Galati,ROU:Galati,1
+Romania,Romania 1899,ROU:Giurgiu,ROU:Giurgiu,1
+Romania,Romania 1899,ROU:Gorj,ROU:Gorj,1
+Romania,Romania 1899,ROU:Ialomita,ROU:Ialomita,1
+Romania,Romania 1899,ROU:Iasi,ROU:Iasi,1
+Romania,Romania 1899,ROU:Ilfov,ROU:Ilfov,1
+Romania,Romania 1899,ROU:Mehedinti,ROU:Mehedinti,1
+Romania,Romania 1899,ROU:Neamt,ROU:Neamt,1
+Romania,Romania 1899,ROU:Olt,ROU:Olt,1
+Romania,Romania 1899,ROU:Prahova,ROU:Prahova,1
+Romania,Romania 1899,ROU:Suceava,ROU:Suceava,0.268
+Romania,Romania 1899,ROU:Teleorman,ROU:Teleorman,1
+Romania,Romania 1899,ROU:Tulcea,ROU:Tulcea,1
+Romania,Romania 1899,ROU:Vaslui,ROU:Vaslui,1
+Romania,Romania 1899,ROU:Vrancea,ROU:Vrancea,1
+Romania,Romania 1899,ROU:Vâlcea,ROU:Vâlcea,1
+Romania,Austria 1900,ROU:Suceava,ROU:Suceava,0.732
+"Russia, Ukraine, Belarus, Baltic",Austria 1900,UKR:Chernivtsi,UKR:Chernivtsi,0.622
+Balkans,Bulgaria 1900,BGR:Burgas,BGR:Burgas,0.838
+Balkans,Bulgaria 1900,BGR:Dobrich,BGR:Dobrich,1
+Balkans,Bulgaria 1900,BGR:Gabrovo,BGR:Gabrovo,1
+Balkans,Bulgaria 1900,BGR:Haskovo,BGR:Haskovo,0.812
+Balkans,Bulgaria 1900,BGR:Kardzhali,BGR:Kardzhali,0.05
+Balkans,Bulgaria 1900,BGR:Kyustendil,BGR:Kyustendil,0.826
+Balkans,Bulgaria 1900,BGR:Lovech,BGR:Lovech,1
+Balkans,Bulgaria 1900,BGR:Montana,BGR:Montana,1
+Balkans,Bulgaria 1900,BGR:Pazardzhik,BGR:Pazardzhik,1
+Balkans,Bulgaria 1900,BGR:Pernik,BGR:Pernik,1
+Balkans,Bulgaria 1900,BGR:Pleven,BGR:Pleven,1
+Balkans,Bulgaria 1900,BGR:Plovdiv,BGR:Plovdiv,1
+Balkans,Bulgaria 1900,BGR:Razgrad,BGR:Razgrad,1
+Balkans,Bulgaria 1900,BGR:Ruse,BGR:Ruse,1
+Balkans,Bulgaria 1900,BGR:Shumen,BGR:Shumen,1
+Balkans,Bulgaria 1900,BGR:Silistra,BGR:Silistra,1
+Balkans,Bulgaria 1900,BGR:Sliven,BGR:Sliven,1
+Balkans,Bulgaria 1900,BGR:Smolyan,BGR:Smolyan,0.186
+Balkans,Bulgaria 1900,BGR:Sofia,BGR:Sofia,1
+Balkans,Bulgaria 1900,BGR:Stara Zagora,BGR:Stara Zagora,1
+Balkans,Bulgaria 1900,BGR:Targovishte,BGR:Targovishte,1
+Balkans,Bulgaria 1900,BGR:Varna,BGR:Varna,1
+Balkans,Bulgaria 1900,BGR:Veliko Tarnovo,BGR:Veliko Tarnovo,1
+Balkans,Bulgaria 1900,BGR:Vidin,BGR:Vidin,1
+Balkans,Bulgaria 1900,BGR:Vratsa,BGR:Vratsa,1
+Balkans,Bulgaria 1900,BGR:Yambol,BGR:Yambol,1
+Balkans,Bulgaria 1900,SRB:Pcinjski,SRB:Pcinjski,0.115
+Balkans,Bulgaria 1900,SRB:Pirotski,SRB:Pirotski,0.302
+Balkans,Bulgaria 1880 and 1881,BGR:Burgas,BGR:Burgas,0.838
+Balkans,Bulgaria 1880 and 1881,BGR:Dobrich,BGR:Dobrich,1
+Balkans,Bulgaria 1880 and 1881,BGR:Gabrovo,BGR:Gabrovo,1
+Balkans,Bulgaria 1880 and 1881,BGR:Haskovo,BGR:Haskovo,0.78
+Balkans,Bulgaria 1880 and 1881,BGR:Kardzhali,BGR:Kardzhali,0.386
+Balkans,Bulgaria 1880 and 1881,BGR:Kyustendil,BGR:Kyustendil,0.784
+Balkans,Bulgaria 1880 and 1881,BGR:Lovech,BGR:Lovech,1
+Balkans,Bulgaria 1880 and 1881,BGR:Montana,BGR:Montana,1
+Balkans,Bulgaria 1880 and 1881,BGR:Pazardzhik,BGR:Pazardzhik,1
+Balkans,Bulgaria 1880 and 1881,BGR:Pernik,BGR:Pernik,1
+Balkans,Bulgaria 1880 and 1881,BGR:Pleven,BGR:Pleven,1
+Balkans,Bulgaria 1880 and 1881,BGR:Plovdiv,BGR:Plovdiv,1
+Balkans,Bulgaria 1880 and 1881,BGR:Razgrad,BGR:Razgrad,1
+Balkans,Bulgaria 1880 and 1881,BGR:Ruse,BGR:Ruse,1
+Balkans,Bulgaria 1880 and 1881,BGR:Shumen,BGR:Shumen,1
+Balkans,Bulgaria 1880 and 1881,BGR:Silistra,BGR:Silistra,1
+Balkans,Bulgaria 1880 and 1881,BGR:Sliven,BGR:Sliven,1
+Balkans,Bulgaria 1880 and 1881,BGR:Smolyan,BGR:Smolyan,0.241
+Balkans,Bulgaria 1880 and 1881,BGR:Sofia,BGR:Sofia,1
+Balkans,Bulgaria 1880 and 1881,BGR:Stara Zagora,BGR:Stara Zagora,1
+Balkans,Bulgaria 1880 and 1881,BGR:Targovishte,BGR:Targovishte,1
+Balkans,Bulgaria 1880 and 1881,BGR:Varna,BGR:Varna,1
+Balkans,Bulgaria 1880 and 1881,BGR:Veliko Tarnovo,BGR:Veliko Tarnovo,1
+Balkans,Bulgaria 1880 and 1881,BGR:Vidin,BGR:Vidin,1
+Balkans,Bulgaria 1880 and 1881,BGR:Vratsa,BGR:Vratsa,1
+Balkans,Bulgaria 1880 and 1881,BGR:Yambol,BGR:Yambol,1
+Balkans,Bulgaria 1880 and 1881,SRB:Pcinjski,SRB:Pcinjski,0.098
+Balkans,Bulgaria 1880 and 1881,SRB:Pirotski,SRB:Pirotski,0.254
+Balkans,Serbia 1900,SRB:Borski,SRB:Borski,1
+Balkans,Serbia 1900,SRB:Branicevski,SRB:Branicevski,1
+Balkans,Serbia 1900,SRB:Grad Beograd,SRB:Grad Beograd,0.888
+Balkans,Serbia 1900,SRB:Jablanicki,SRB:Jablanicki,1
+Balkans,Serbia 1900,SRB:Kolubarski,SRB:Kolubarski,1
+Balkans,Serbia 1900,SRB:Macvanski,SRB:Macvanski,1
+Balkans,Serbia 1900,SRB:Moravicki,SRB:Moravicki,1
+Balkans,Serbia 1900,SRB:Nišavski,SRB:Nišavski,1
+Balkans,Serbia 1900,SRB:Pcinjski,SRB:Pcinjski,0.671
+Balkans,Serbia 1900,SRB:Pirotski,SRB:Pirotski,0.698
+Balkans,Serbia 1900,SRB:Podunavski,SRB:Podunavski,1
+Balkans,Serbia 1900,SRB:Pomoravski,SRB:Pomoravski,1
+Balkans,Serbia 1900,SRB:Raški,SRB:Raški,0.609
+Balkans,Serbia 1900,SRB:Toplicki,SRB:Toplicki,1
+Balkans,Serbia 1900,SRB:Zajecarski,SRB:Zajecarski,1
+Balkans,Serbia 1900,SRB:Zlatiborski,SRB:Zlatiborski,0.584
+Balkans,Serbia 1900,SRB:Šumadijski,SRB:Šumadijski,1
+Balkans,Serbia 1854,SRB:Borski,SRB:Borski,1
+Balkans,Serbia 1854,SRB:Branicevski,SRB:Branicevski,1
+Balkans,Serbia 1854,SRB:Grad Beograd,SRB:Grad Beograd,0.888
+Balkans,Serbia 1854,SRB:Kolubarski,SRB:Kolubarski,1
+Balkans,Serbia 1854,SRB:Macvanski,SRB:Macvanski,1
+Balkans,Serbia 1854,SRB:Moravicki,SRB:Moravicki,0.815
+Balkans,Serbia 1854,SRB:Nišavski,SRB:Nišavski,0.366
+Balkans,Serbia 1854,SRB:Podunavski,SRB:Podunavski,1
+Balkans,Serbia 1854,SRB:Pomoravski,SRB:Pomoravski,1
+Balkans,Serbia 1854,SRB:Raški,SRB:Raški,0.386
+Balkans,Serbia 1854,SRB:Zajecarski,SRB:Zajecarski,1
+Balkans,Serbia 1854,SRB:Zlatiborski,SRB:Zlatiborski,0.513
+Balkans,Serbia 1854,SRB:Šumadijski,SRB:Šumadijski,1
+Poland,Galicia 1900,POL:Lesser Poland,POL:Lesser Poland,0.85
+Poland,Galicia 1900,POL:Silesian,POL:Silesian,0.123
+Poland,Galicia 1900,POL:Subcarpathian,POL:Subcarpathian,1
+"Russia, Ukraine, Belarus, Baltic",Galicia 1900,UKR:Ivano-Frankivs'k,UKR:Ivano-Frankivs'k,1
+"Russia, Ukraine, Belarus, Baltic",Galicia 1900,UKR:L'viv,UKR:L'viv,1
+"Russia, Ukraine, Belarus, Baltic",Galicia 1900,UKR:Ternopil',UKR:Ternopil',0.832
+Poland,Kingdom of Poland 1897,POL:Greater Poland,POL:Greater Poland,0.224
+Poland,Kingdom of Poland 1897,POL:Kuyavian-Pomeranian,POL:Kuyavian-Pomeranian,0.33
+Poland,Kingdom of Poland 1897,POL:Lesser Poland,POL:Lesser Poland,0.15
+Poland,Kingdom of Poland 1897,POL:Lublin,POL:Lublin,1
+Poland,Kingdom of Poland 1897,POL:Masovian,POL:Masovian,1
+Poland,Kingdom of Poland 1897,POL:Podlachian,POL:Podlachian,0.399
+Poland,Kingdom of Poland 1897,POL:Silesian,POL:Silesian,0.344
+Poland,Kingdom of Poland 1897,POL:Łódź,POL:Łódź,1
+Poland,Kingdom of Poland 1897,POL:Świętokrzyskie,POL:Świętokrzyskie,1
+Balkans,Bosnia 1895,BIH:Banja Luka,BIH:Banja Luka,1
+Balkans,Bosnia 1895,BIH:Bijeljina,BIH:Bijeljina,1
+Balkans,Bosnia 1895,BIH:Central Bosnia,BIH:Central Bosnia,1
+Balkans,Bosnia 1895,BIH:Doboj,BIH:Doboj,1
+Balkans,Bosnia 1895,BIH:Foča,BIH:Foča,1
+Balkans,Bosnia 1895,BIH:Herzegovina-Neretva,BIH:Herzegovina-Neretva,1
+Balkans,Bosnia 1895,BIH:Sarajevo,BIH:Sarajevo,1
+Balkans,Bosnia 1895,BIH:Sarajevo-romanija,BIH:Sarajevo-romanija,1
+Balkans,Bosnia 1895,BIH:Trebinje,BIH:Trebinje,1
+Balkans,Bosnia 1895,BIH:Tuzla,BIH:Tuzla,1
+Balkans,Bosnia 1895,BIH:Una-Sana,BIH:Una-Sana,1
+Balkans,Bosnia 1895,BIH:Vlasenica,BIH:Vlasenica,1
+Balkans,Bosnia 1895,BIH:West Bosnia,BIH:West Bosnia,1
+Balkans,Bosnia 1895,BIH:West Herzegovina,BIH:West Herzegovina,1
+Balkans,Bosnia 1895,BIH:Zenica-Doboj,BIH:Zenica-Doboj,1
+Balkans,Ottoman provinces 1904,Vil. d'Andrinople,BGR:Burgas,0.162
+Balkans,Ottoman provinces 1904,Vil. d'Andrinople,BGR:Haskovo,0.188
+Balkans,Ottoman provinces 1904,Vil. d'Andrinople,BGR:Kardzhali,0.95
+Balkans,Ottoman provinces 1904,Vil. d'Andrinople,BGR:Smolyan,0.552
+Balkans,Ottoman provinces 1904,Vil. d'Andrinople,GRC:Anatoliki Makedonia kai Thraki,0.6
+Balkans,Ottoman provinces 1904,Vil. d'Andrinople,TUR:Edirne,1
+Balkans,Ottoman provinces 1904,Vil. d'Andrinople,TUR:Kirklareli,1
+Balkans,Ottoman provinces 1904,Vil. d'Andrinople,TUR:Tekirdag,0.949
+Balkans,Ottoman provinces 1904,Vil. d'Andrinople,TUR:Çanakkale,1
+Balkans,Ottoman provinces 1904,Vil. d'Janina,ALB:Berat,0.942
+Balkans,Ottoman provinces 1904,Vil. d'Janina,ALB:Elbasan,0.15
+Balkans,Ottoman provinces 1904,Vil. d'Janina,ALB:Fier,1
+Balkans,Ottoman provinces 1904,Vil. d'Janina,ALB:Gjirokastër,1
+Balkans,Ottoman provinces 1904,Vil. d'Janina,ALB:Vlorë,1
+Balkans,Ottoman provinces 1904,Vil. d'Janina,GRC:Ipeiros,0.719
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,ALB:Kukës,0.912
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,ALB:Shkodër,0.088
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,BGR:Blagoevgrad,0.062
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Dečani,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Dragaš,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Glogovac,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Gnjilane,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Istok,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Kačanik,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Klina,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Kosovo Polje,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Kosovska Kamenica,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Kosovska Mitrovica,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Leposavić,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Lipljan,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Mališevo,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Novo Brdo,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Obilić,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Orahovac,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Peć,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Podujevo,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Prizren,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Priština,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Srbica,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Suva Reka,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Uroševac,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Vitina,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Vučitrn,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Zubin Potok,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Zvečan,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Đakovica,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Štimlje,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,KOS:Štrpce,1
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,MKD:all,0.487
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,MNE:Kolašin,0.685
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,MNE:Pljevlja,0.947
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,MNE:Plužine,0.303
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,SRB:Pcinjski,0.215
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,SRB:Raški,0.391
+Balkans,Ottoman provinces 1904,Vil. de Kossovo,SRB:Zlatiborski,0.416
+Balkans,Ottoman provinces 1904,Vil. de Monastir,ALB:Berat,0.058
+Balkans,Ottoman provinces 1904,Vil. de Monastir,ALB:Dibër,0.853
+Balkans,Ottoman provinces 1904,Vil. de Monastir,ALB:Elbasan,0.85
+Balkans,Ottoman provinces 1904,Vil. de Monastir,ALB:Korçë,1
+Balkans,Ottoman provinces 1904,Vil. de Monastir,GRC:Dytiki Makedonia,1
+Balkans,Ottoman provinces 1904,Vil. de Monastir,MKD:all,0.302
+Balkans,Ottoman provinces 1904,Vil. de Salonique,BGR:Blagoevgrad,0.922
+Balkans,Ottoman provinces 1904,Vil. de Salonique,BGR:Kyustendil,0.143
+Balkans,Ottoman provinces 1904,Vil. de Salonique,BGR:Smolyan,0.262
+Balkans,Ottoman provinces 1904,Vil. de Salonique,GRC:Anatoliki Makedonia kai Thraki,0.4
+Balkans,Ottoman provinces 1904,Vil. de Salonique,GRC:Kentriki Makedonia,1
+Balkans,Ottoman provinces 1904,Vil. de Salonique,MKD:all,0.211
+Balkans,Ottoman provinces 1904,Vil. de Scutari,ALB:Dibër,0.147
+Balkans,Ottoman provinces 1904,Vil. de Scutari,ALB:Lezhë,1
+Balkans,Ottoman provinces 1904,Vil. de Scutari,ALB:Shkodër,0.912
+Balkans,Ottoman provinces 1904,Vil. de Scutari,ALB:Tiranë,1
+Balkans,Ottoman provinces 1904,Vil. de Scutari,MNE:Podgorica,0.173
+Balkans,Ottoman provinces 1904,Vil. de l'Archipel,GRC:Notio Aigaio,0.569
+Balkans,Ottoman provinces 1904,Vil. de l'Archipel,GRC:Voreio Aigaio,0.678
+Balkans,Ottoman provinces 1904,TUR:Istanbul,TUR:Istanbul,1
+Balkans,Montenegro 1904,Montenegro,MNE:Cetinje,0.252
+Balkans,Montenegro 1904,Montenegro,MNE:Kolašin,0.315
+Balkans,Montenegro 1904,Montenegro,MNE:Nikšic,1
+Balkans,Montenegro 1904,Montenegro,MNE:Pljevlja,0.053
+Balkans,Montenegro 1904,Montenegro,MNE:Plužine,0.697
+Balkans,Montenegro 1904,Montenegro,MNE:Podgorica,0.815
+Balkans,Crete 1900,GRC:Kriti,GRC:Kriti,1
+Balkans,"Greece 1907, more",Arta,GRC:Ipeiros,0.263
+Balkans,"Greece 1907, more",Cyclades,GRC:Notio Aigaio,0.431
+Italy,Austria 1900,ITA:Bolzano,ITA:Bolzano,1
+Italy,Austria 1900,ITA:Trento,ITA:Trento,1
+Italy,Austria 1900,ITA:Trieste,ITA:Trieste,1
+Italy,Austria 1900,ITA:Gorizia,ITA:Gorizia,1

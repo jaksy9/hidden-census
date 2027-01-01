@@ -1,0 +1,812 @@
+land,unit,region_id,part,part_before
+Bosnia,Banjaluka,BIH:Banja Luka,1.0,1.0
+Bosnia,Bihać,BIH:Una-Sana,1.0,1.0
+Bosnia,Bilek,BIH:Trebinje,1.0,1.0
+Bosnia,Bjelina,BIH:Bijeljina,1.0,1.0
+Bosnia,Bos. Gradiška,BIH:Banja Luka,1.0,1.0
+Bosnia,Bos. Kostajnica,BIH:Banja Luka,0.733,1.0
+Bosnia,Bos. Kostajnica,BIH:Una-Sana,0.267,0.0
+Bosnia,Brčka,BIH:Bijeljina,0.164,0.192
+Bosnia,Brčka,BIH:Doboj,0.543,0.463
+Bosnia,Brčka,BIH:Tuzla,0.294,0.345
+Bosnia,Bugojno,BIH:Banja Luka,0.03,0.021
+Bosnia,Bugojno,BIH:Central Bosnia,0.791,0.861
+Bosnia,Bugojno,BIH:West Bosnia,0.178,0.117
+Bosnia,Cazin,BIH:Una-Sana,1.0,1.0
+Bosnia,Dervent,BIH:Banja Luka,0.088,0.12
+Bosnia,Dervent,BIH:Doboj,0.912,0.88
+Bosnia,Dônja Tuzla,BIH:Bijeljina,0.032,0.034
+Bosnia,Dônja Tuzla,BIH:Tuzla,0.968,0.966
+Bosnia,Fojnica,BIH:Central Bosnia,1.0,1.0
+Bosnia,Foča,BIH:Foča,0.911,0.962
+Bosnia,Foča,BIH:Herzegovina-Neretva,0.019,0.0
+Bosnia,Foča,BIH:Sarajevo-romanija,0.069,0.038
+Bosnia,Gacko,BIH:Foča,0.095,0.166
+Bosnia,Gacko,BIH:Trebinje,0.905,0.834
+Bosnia,Glamoč,BIH:Banja Luka,0.0,0.057
+Bosnia,Glamoč,BIH:West Bosnia,1.0,0.943
+Bosnia,Gradačac,BIH:Doboj,0.64,0.663
+Bosnia,Gradačac,BIH:Tuzla,0.36,0.337
+Bosnia,Gračanica,BIH:Doboj,0.161,0.199
+Bosnia,Gračanica,BIH:Tuzla,0.839,0.801
+Bosnia,Jajce,BIH:Banja Luka,0.504,0.372
+Bosnia,Jajce,BIH:Central Bosnia,0.469,0.628
+Bosnia,Jajce,BIH:West Bosnia,0.027,0.0
+Bosnia,Kladanj,BIH:Sarajevo,0.0,0.054
+Bosnia,Kladanj,BIH:Sarajevo-romanija,0.0,0.041
+Bosnia,Kladanj,BIH:Tuzla,0.711,0.519
+Bosnia,Kladanj,BIH:Vlasenica,0.0,0.07
+Bosnia,Kladanj,BIH:Zenica-Doboj,0.289,0.317
+Bosnia,Ključ,BIH:Banja Luka,0.159,0.315
+Bosnia,Ključ,BIH:Una-Sana,0.81,0.622
+Bosnia,Ključ,BIH:West Bosnia,0.031,0.063
+Bosnia,Konjica (Konjic),BIH:Central Bosnia,0.028,0.028
+Bosnia,Konjica (Konjic),BIH:Herzegovina-Neretva,0.774,0.776
+Bosnia,Konjica (Konjic),BIH:Sarajevo,0.197,0.195
+Bosnia,Kotor-Varoš,BIH:Banja Luka,1.0,1.0
+Bosnia,Krupa,BIH:Banja Luka,0.037,0.087
+Bosnia,Krupa,BIH:Una-Sana,0.963,0.913
+Bosnia,Livno,BIH:West Bosnia,1.0,1.0
+Bosnia,Ljubinje,BIH:Herzegovina-Neretva,0.615,0.616
+Bosnia,Ljubinje,BIH:Trebinje,0.385,0.384
+Bosnia,Ljubuški,BIH:Herzegovina-Neretva,0.113,0.231
+Bosnia,Ljubuški,BIH:West Herzegovina,0.887,0.769
+Bosnia,Maglaj,BIH:Doboj,0.046,0.07
+Bosnia,Maglaj,BIH:Tuzla,0.208,0.18
+Bosnia,Maglaj,BIH:Zenica-Doboj,0.746,0.75
+Bosnia,Mostar,BIH:Herzegovina-Neretva,0.608,0.753
+Bosnia,Mostar,BIH:West Bosnia,0.033,0.0
+Bosnia,Mostar,BIH:West Herzegovina,0.359,0.247
+Bosnia,Nevesinje,BIH:Foča,0.014,0.014
+Bosnia,Nevesinje,BIH:Herzegovina-Neretva,0.418,0.425
+Bosnia,Nevesinje,BIH:Trebinje,0.568,0.56
+Bosnia,Petrovac,BIH:Una-Sana,0.744,0.66
+Bosnia,Petrovac,BIH:West Bosnia,0.256,0.34
+Bosnia,Prijedor,BIH:Banja Luka,1.0,1.0
+Bosnia,Prnjavor,BIH:Banja Luka,0.892,0.826
+Bosnia,Prnjavor,BIH:Doboj,0.108,0.174
+Bosnia,Prozor,BIH:Central Bosnia,0.239,0.295
+Bosnia,Prozor,BIH:Herzegovina-Neretva,0.693,0.575
+Bosnia,Prozor,BIH:West Bosnia,0.068,0.08
+Bosnia,Prozor,BIH:West Herzegovina,0.0,0.05
+Bosnia,Rogatica,BIH:Foča,0.321,0.337
+Bosnia,Rogatica,BIH:Sarajevo-romanija,0.631,0.663
+Bosnia,Rogatica,BIH:Vlasenica,0.048,0.0
+Bosnia,Sanski most,BIH:Banja Luka,0.0,0.089
+Bosnia,Sanski most,BIH:Una-Sana,1.0,0.911
+Bosnia,Sarajevo,BIH:Central Bosnia,0.041,0.0
+Bosnia,Sarajevo,BIH:Sarajevo,0.763,0.825
+Bosnia,Sarajevo,BIH:Sarajevo-romanija,0.134,0.175
+Bosnia,Sarajevo,BIH:Zenica-Doboj,0.062,0.0
+Bosnia,Srebrenica,BIH:Vlasenica,1.0,1.0
+Bosnia,Stadt Banjaluka,BIH:Banja Luka,1,1
+Bosnia,Stadt Mostar,BIH:Herzegovina-Neretva,1,1
+Bosnia,Stadt Sarajevo,BIH:Sarajevo,1,1
+Bosnia,Stolac,BIH:Herzegovina-Neretva,0.954,0.951
+Bosnia,Stolac,BIH:Trebinje,0.046,0.049
+Bosnia,Tešanj,BIH:Banja Luka,0.326,0.286
+Bosnia,Tešanj,BIH:Doboj,0.346,0.23
+Bosnia,Tešanj,BIH:Zenica-Doboj,0.328,0.484
+Bosnia,Travnik,BIH:Banja Luka,0.139,0.112
+Bosnia,Travnik,BIH:Central Bosnia,0.818,0.85
+Bosnia,Travnik,BIH:Zenica-Doboj,0.042,0.038
+Bosnia,Trebinje,BIH:Herzegovina-Neretva,0.464,0.34
+Bosnia,Trebinje,BIH:Trebinje,0.536,0.66
+Bosnia,Visoko,BIH:Central Bosnia,0.181,0.084
+Bosnia,Visoko,BIH:Sarajevo,0.098,0.258
+Bosnia,Visoko,BIH:Zenica-Doboj,0.721,0.658
+Bosnia,Višegrad,BIH:Foča,0.844,0.844
+Bosnia,Višegrad,BIH:Sarajevo-romanija,0.156,0.156
+Bosnia,Vlasenica,BIH:Sarajevo-romanija,0.149,0.176
+Bosnia,Vlasenica,BIH:Tuzla,0.164,0.0
+Bosnia,Vlasenica,BIH:Vlasenica,0.634,0.824
+Bosnia,Vlasenica,BIH:Zenica-Doboj,0.053,0.0
+Bosnia,Zenica,BIH:Central Bosnia,0.427,0.357
+Bosnia,Zenica,BIH:Zenica-Doboj,0.573,0.643
+Bosnia,Zvornik,BIH:Bijeljina,0.081,0.0
+Bosnia,Zvornik,BIH:Tuzla,0.369,0.256
+Bosnia,Zvornik,BIH:Vlasenica,0.55,0.744
+Bosnia,Čajnica (Čajniče),BIH:Foča,1.0,1.0
+Bosnia,Žepče,BIH:Banja Luka,0.0,0.082
+Bosnia,Žepče,BIH:Zenica-Doboj,1.0,0.918
+Bosnia,Županjac,BIH:West Bosnia,0.93,0.764
+Bosnia,Županjac,BIH:West Herzegovina,0.07,0.236
+Bulgaria 1881,Burgas,BGR:Burgas,0.909,0.909
+Bulgaria 1881,Burgas,BGR:Varna,0.014,0.014
+Bulgaria 1881,Burgas,BGR:Yambol,0.077,0.077
+Bulgaria 1881,Eski Zara,BGR:Haskovo,0.021,0.021
+Bulgaria 1881,Eski Zara,BGR:Sliven,0.22,0.22
+Bulgaria 1881,Eski Zara,BGR:Stara Zagora,0.758,0.758
+Bulgaria 1881,Hasköj,BGR:Haskovo,0.457,0.457
+Bulgaria 1881,Hasköj,BGR:Kardzhali,0.19,0.19
+Bulgaria 1881,Hasköj,BGR:Plovdiv,0.24,0.24
+Bulgaria 1881,Hasköj,BGR:Stara Zagora,0.113,0.113
+Bulgaria 1881,Köstendil,BGR:Kyustendil,0.535,0.535
+Bulgaria 1881,Köstendil,BGR:Pernik,0.398,0.398
+Bulgaria 1881,Köstendil,SRB:Pcinjski,0.067,0.067
+Bulgaria 1881,Lompalanka,BGR:Montana,0.842,0.842
+Bulgaria 1881,Lompalanka,BGR:Vidin,0.051,0.051
+Bulgaria 1881,Lompalanka,BGR:Vratsa,0.089,0.089
+Bulgaria 1881,Lompalanka,SRB:Pirotski,0.017,0.017
+Bulgaria 1881,Pleven,BGR:Lovech,0.37,0.37
+Bulgaria 1881,Pleven,BGR:Pleven,0.577,0.577
+Bulgaria 1881,Pleven,BGR:Sofia,0.017,0.017
+Bulgaria 1881,Pleven,BGR:Vratsa,0.035,0.035
+Bulgaria 1881,Plovdiv,BGR:Pazardzhik,0.036,0.036
+Bulgaria 1881,Plovdiv,BGR:Plovdiv,0.859,0.859
+Bulgaria 1881,Plovdiv,BGR:Smolyan,0.059,0.059
+Bulgaria 1881,Plovdiv,BGR:Stara Zagora,0.046,0.046
+Bulgaria 1881,Rasgrad,BGR:Razgrad,0.529,0.529
+Bulgaria 1881,Rasgrad,BGR:Ruse,0.054,0.054
+Bulgaria 1881,Rasgrad,BGR:Shumen,0.062,0.062
+Bulgaria 1881,Rasgrad,BGR:Silistra,0.047,0.047
+Bulgaria 1881,Rasgrad,BGR:Targovishte,0.308,0.308
+Bulgaria 1881,Rusčuk,BGR:Razgrad,0.131,0.131
+Bulgaria 1881,Rusčuk,BGR:Ruse,0.7,0.7
+Bulgaria 1881,Rusčuk,BGR:Silistra,0.112,0.112
+Bulgaria 1881,Rusčuk,BGR:Veliko Tarnovo,0.056,0.056
+Bulgaria 1881,Sevljevo,BGR:Gabrovo,0.618,0.618
+Bulgaria 1881,Sevljevo,BGR:Lovech,0.187,0.187
+Bulgaria 1881,Sevljevo,BGR:Pleven,0.014,0.014
+Bulgaria 1881,Sevljevo,BGR:Veliko Tarnovo,0.182,0.182
+Bulgaria 1881,Silistra,BGR:Dobrich,0.305,0.305
+Bulgaria 1881,Silistra,BGR:Shumen,0.065,0.065
+Bulgaria 1881,Silistra,BGR:Silistra,0.551,0.551
+Bulgaria 1881,Silistra,BGR:Varna,0.079,0.079
+Bulgaria 1881,Sliven,BGR:Burgas,0.061,0.061
+Bulgaria 1881,Sliven,BGR:Haskovo,0.033,0.033
+Bulgaria 1881,Sliven,BGR:Shumen,0.012,0.012
+Bulgaria 1881,Sliven,BGR:Sliven,0.369,0.369
+Bulgaria 1881,Sliven,BGR:Yambol,0.525,0.525
+Bulgaria 1881,Sofija,BGR:Blagoevgrad,0.018,0.018
+Bulgaria 1881,Sofija,BGR:Pernik,0.162,0.162
+Bulgaria 1881,Sofija,BGR:Sofia,0.744,0.744
+Bulgaria 1881,Sofija,SRB:Pirotski,0.076,0.076
+Bulgaria 1881,Svištov,BGR:Pleven,0.633,0.633
+Bulgaria 1881,Svištov,BGR:Ruse,0.053,0.053
+Bulgaria 1881,Svištov,BGR:Veliko Tarnovo,0.314,0.314
+Bulgaria 1881,Tatar-Bazardžik,BGR:Pazardzhik,0.736,0.736
+Bulgaria 1881,Tatar-Bazardžik,BGR:Plovdiv,0.136,0.136
+Bulgaria 1881,Tatar-Bazardžik,BGR:Sofia,0.128,0.128
+Bulgaria 1881,Tărnovo,BGR:Gabrovo,0.115,0.115
+Bulgaria 1881,Tărnovo,BGR:Ruse,0.023,0.023
+Bulgaria 1881,Tărnovo,BGR:Sliven,0.024,0.024
+Bulgaria 1881,Tărnovo,BGR:Stara Zagora,0.016,0.016
+Bulgaria 1881,Tărnovo,BGR:Targovishte,0.032,0.032
+Bulgaria 1881,Tărnovo,BGR:Veliko Tarnovo,0.79,0.79
+Bulgaria 1881,Varna,BGR:Burgas,0.043,0.043
+Bulgaria 1881,Varna,BGR:Dobrich,0.283,0.283
+Bulgaria 1881,Varna,BGR:Shumen,0.016,0.016
+Bulgaria 1881,Varna,BGR:Varna,0.658,0.658
+Bulgaria 1881,Vidin,BGR:Montana,0.076,0.076
+Bulgaria 1881,Vidin,BGR:Vidin,0.924,0.924
+Bulgaria 1881,Vraca,BGR:Montana,0.018,0.018
+Bulgaria 1881,Vraca,BGR:Pleven,0.04,0.04
+Bulgaria 1881,Vraca,BGR:Sofia,0.132,0.132
+Bulgaria 1881,Vraca,BGR:Vratsa,0.81,0.81
+Bulgaria 1881,Šumen,BGR:Razgrad,0.021,0.021
+Bulgaria 1881,Šumen,BGR:Shumen,0.55,0.55
+Bulgaria 1881,Šumen,BGR:Targovishte,0.276,0.276
+Bulgaria 1881,Šumen,BGR:Varna,0.153,0.153
+Bulgaria 1900,Bourgas,BGR:Burgas,0.54,0.517
+Bulgaria 1900,Bourgas,BGR:Sliven,0.151,0.176
+Bulgaria 1900,Bourgas,BGR:Varna,0.034,0.016
+Bulgaria 1900,Bourgas,BGR:Yambol,0.276,0.291
+Bulgaria 1900,Choumen,BGR:Razgrad,0.027,0.019
+Bulgaria 1900,Choumen,BGR:Ruse,0.039,0.028
+Bulgaria 1900,Choumen,BGR:Shumen,0.486,0.487
+Bulgaria 1900,Choumen,BGR:Targovishte,0.37,0.431
+Bulgaria 1900,Choumen,BGR:Varna,0.059,0.0
+Bulgaria 1900,Choumen,BGR:Veliko Tarnovo,0.019,0.034
+Bulgaria 1900,Kustendil,BGR:Kyustendil,0.51,0.496
+Bulgaria 1900,Kustendil,BGR:Pernik,0.424,0.443
+Bulgaria 1900,Kustendil,SRB:Pcinjski,0.066,0.062
+Bulgaria 1900,Pleven,BGR:Lovech,0.329,0.337
+Bulgaria 1900,Pleven,BGR:Pleven,0.625,0.625
+Bulgaria 1900,Pleven,BGR:Sofia,0.0,0.013
+Bulgaria 1900,Pleven,BGR:Vratsa,0.046,0.026
+Bulgaria 1900,Plodiv (Philippople),BGR:Pazardzhik,0.326,0.331
+Bulgaria 1900,Plodiv (Philippople),BGR:Plovdiv,0.62,0.642
+Bulgaria 1900,Plodiv (Philippople),BGR:Smolyan,0.032,0.017
+Bulgaria 1900,Plodiv (Philippople),BGR:Sofia,0.022,0.01
+Bulgaria 1900,Routsé (Roustchouk),BGR:Razgrad,0.259,0.248
+Bulgaria 1900,Routsé (Roustchouk),BGR:Ruse,0.482,0.5
+Bulgaria 1900,Routsé (Roustchouk),BGR:Silistra,0.234,0.196
+Bulgaria 1900,Routsé (Roustchouk),BGR:Veliko Tarnovo,0.025,0.056
+Bulgaria 1900,Sophia,BGR:Blagoevgrad,0.015,0.015
+Bulgaria 1900,Sophia,BGR:Pernik,0.087,0.082
+Bulgaria 1900,Sophia,BGR:Plovdiv,0.012,0.014
+Bulgaria 1900,Sophia,BGR:Sofia,0.771,0.81
+Bulgaria 1900,Sophia,BGR:Vratsa,0.029,0.015
+Bulgaria 1900,Sophia,SRB:Pirotski,0.086,0.064
+Bulgaria 1900,Stara-Zagora,BGR:Haskovo,0.24,0.241
+Bulgaria 1900,Stara-Zagora,BGR:Kardzhali,0.011,0.0
+Bulgaria 1900,Stara-Zagora,BGR:Plovdiv,0.15,0.164
+Bulgaria 1900,Stara-Zagora,BGR:Sliven,0.136,0.117
+Bulgaria 1900,Stara-Zagora,BGR:Stara Zagora,0.433,0.466
+Bulgaria 1900,Stara-Zagora,BGR:Yambol,0.03,0.011
+Bulgaria 1900,Tirnovo,BGR:Gabrovo,0.268,0.296
+Bulgaria 1900,Tirnovo,BGR:Lovech,0.014,0.015
+Bulgaria 1900,Tirnovo,BGR:Pleven,0.099,0.098
+Bulgaria 1900,Tirnovo,BGR:Ruse,0.056,0.024
+Bulgaria 1900,Tirnovo,BGR:Sliven,0.0,0.011
+Bulgaria 1900,Tirnovo,BGR:Targovishte,0.012,0.0
+Bulgaria 1900,Tirnovo,BGR:Veliko Tarnovo,0.551,0.555
+Bulgaria 1900,Varna,BGR:Dobrich,0.327,0.301
+Bulgaria 1900,Varna,BGR:Shumen,0.021,0.044
+Bulgaria 1900,Varna,BGR:Silistra,0.041,0.057
+Bulgaria 1900,Varna,BGR:Varna,0.611,0.599
+Bulgaria 1900,Vidin,BGR:Montana,0.404,0.437
+Bulgaria 1900,Vidin,BGR:Vidin,0.596,0.563
+Bulgaria 1900,Vratza,BGR:Montana,0.297,0.253
+Bulgaria 1900,Vratza,BGR:Pleven,0.026,0.031
+Bulgaria 1900,Vratza,BGR:Sofia,0.031,0.036
+Bulgaria 1900,Vratza,BGR:Vratsa,0.646,0.669
+Bulgaria 1900,Vratza,SRB:Pirotski,0.0,0.01
+Galicia,Biala,POL:Lesser Poland,0.224,0.213
+Galicia,Biala,POL:Silesian,0.776,0.787
+Galicia,Bochnia,POL:Lesser Poland,1.0,1.0
+Galicia,Bohorodczany,UKR:Ivano-Frankivs'k,1.0,1.0
+Galicia,Borszczów,UKR:Ternopil',1.0,1.0
+Galicia,Brody,UKR:L'viv,0.793,0.762
+Galicia,Brody,UKR:Ternopil',0.207,0.238
+Galicia,Brzesko,POL:Lesser Poland,1.0,1.0
+Galicia,Brzezany,UKR:Ivano-Frankivs'k,0.0,0.034
+Galicia,Brzezany,UKR:L'viv,0.044,0.0
+Galicia,Brzezany,UKR:Ternopil',0.956,0.966
+Galicia,Brzozów,POL:Subcarpathian,1.0,1.0
+Galicia,Buczacz,UKR:Ivano-Frankivs'k,0.103,0.079
+Galicia,Buczacz,UKR:Ternopil',0.897,0.921
+Galicia,Bóbrka,UKR:Ivano-Frankivs'k,0.0,0.098
+Galicia,Bóbrka,UKR:L'viv,1.0,0.902
+Galicia,Chrzanów,POL:Lesser Poland,0.705,0.705
+Galicia,Chrzanów,POL:Silesian,0.295,0.295
+Galicia,Cieszanów,POL:Subcarpathian,1.0,1.0
+Galicia,Czortków,UKR:Ternopil',1.0,1.0
+Galicia,Dabrowa,POL:Lesser Poland,1.0,1.0
+Galicia,Dobromil,POL:Subcarpathian,0.837,0.608
+Galicia,Dobromil,UKR:L'viv,0.163,0.392
+Galicia,Dolina,UKR:Ivano-Frankivs'k,0.822,0.889
+Galicia,Dolina,UKR:L'viv,0.178,0.111
+Galicia,Drohobycz,UKR:L'viv,1.0,1.0
+Galicia,Gorlice,POL:Lesser Poland,0.945,0.926
+Galicia,Gorlice,POL:Subcarpathian,0.055,0.074
+Galicia,Grodek,UKR:L'viv,1.0,1.0
+Galicia,Grybów,POL:Lesser Poland,1.0,1.0
+Galicia,Horodenka,UKR:Ivano-Frankivs'k,0.945,1.0
+Galicia,Horodenka,UKR:Ternopil',0.055,0.0
+Galicia,Husiatyn,UKR:Ternopil',1.0,1.0
+Galicia,Jaroslau,POL:Subcarpathian,1.0,1.0
+Galicia,Jaslo,POL:Lesser Poland,0.381,0.304
+Galicia,Jaslo,POL:Subcarpathian,0.619,0.696
+Galicia,Jaworów,POL:Subcarpathian,0.385,0.292
+Galicia,Jaworów,UKR:L'viv,0.615,0.708
+Galicia,Kalusz,UKR:Ivano-Frankivs'k,0.94,1.0
+Galicia,Kalusz,UKR:L'viv,0.06,0.0
+Galicia,Kamionka Strumilowa,UKR:L'viv,1.0,1.0
+Galicia,Kolbuszówa,POL:Subcarpathian,1.0,1.0
+Galicia,Kolomea,UKR:Ivano-Frankivs'k,1.0,1.0
+Galicia,Kosów,UKR:Ivano-Frankivs'k,1.0,1.0
+Galicia,Krakau (Stadt),POL:Lesser Poland,1,1
+Galicia,Krakau (Umgebung),POL:Lesser Poland,1.0,1.0
+Galicia,Krosno,POL:Lesser Poland,0.075,0.0
+Galicia,Krosno,POL:Subcarpathian,0.925,1.0
+Galicia,Lemberg (Stadt),UKR:L'viv,1,1
+Galicia,Lemberg (Umgebung),UKR:L'viv,1.0,1.0
+Galicia,Limanova,POL:Lesser Poland,1.0,1.0
+Galicia,Lisko,POL:Subcarpathian,0.94,0.841
+Galicia,Lisko,UKR:L'viv,0.06,0.159
+Galicia,Mielec,POL:Lesser Poland,0.275,0.175
+Galicia,Mielec,POL:Subcarpathian,0.725,0.825
+Galicia,Mościska,UKR:L'viv,1.0,1.0
+Galicia,Myślenice,POL:Lesser Poland,1.0,1.0
+Galicia,Nadwórna,UKR:Ivano-Frankivs'k,1.0,1.0
+Galicia,Neu-Sandec,POL:Lesser Poland,1.0,1.0
+Galicia,Neumarkt,POL:Lesser Poland,1.0,1.0
+Galicia,Nisko,POL:Subcarpathian,1.0,1.0
+Galicia,Peczeniżyn,UKR:Ivano-Frankivs'k,1.0,1.0
+Galicia,Pilzno,POL:Lesser Poland,0.478,0.326
+Galicia,Pilzno,POL:Subcarpathian,0.522,0.674
+Galicia,Podgórze,POL:Lesser Poland,1.0,1.0
+Galicia,Podhajce,UKR:Ternopil',1.0,1.0
+Galicia,Przemysl,POL:Subcarpathian,0.902,0.807
+Galicia,Przemysl,UKR:L'viv,0.098,0.193
+Galicia,Przemyslany,UKR:L'viv,1.0,1.0
+Galicia,Przeworsk,POL:Subcarpathian,1.0,1.0
+Galicia,Rawa Ruska,POL:Subcarpathian,0.38,0.337
+Galicia,Rawa Ruska,UKR:L'viv,0.62,0.663
+Galicia,Rohatyn,UKR:Ivano-Frankivs'k,0.855,0.904
+Galicia,Rohatyn,UKR:L'viv,0.145,0.096
+Galicia,Ropczyce,POL:Subcarpathian,1.0,1.0
+Galicia,Rudki,UKR:L'viv,1.0,1.0
+Galicia,Rzeszów,POL:Subcarpathian,1.0,1.0
+Galicia,Sambor,UKR:L'viv,1.0,1.0
+Galicia,Sanok,POL:Subcarpathian,1.0,1.0
+Galicia,Saybusch,POL:Lesser Poland,0.087,0.061
+Galicia,Saybusch,POL:Silesian,0.913,0.939
+Galicia,Skalat,UKR:Ternopil',1.0,1.0
+Galicia,Sniatyn,UKR:Ivano-Frankivs'k,1.0,1.0
+Galicia,Sokal,UKR:L'viv,1.0,1.0
+Galicia,Stanislau,UKR:Ivano-Frankivs'k,0.898,0.95
+Galicia,Stanislau,UKR:Ternopil',0.102,0.05
+Galicia,Stary Sambor,POL:Subcarpathian,0.068,0.0
+Galicia,Stary Sambor,UKR:L'viv,0.932,1.0
+Galicia,Stryj,UKR:Ivano-Frankivs'k,0.015,0.047
+Galicia,Stryj,UKR:L'viv,0.985,0.953
+Galicia,Strzyżów,POL:Subcarpathian,1.0,1.0
+Galicia,Tarnobrzeg,POL:Subcarpathian,1.0,1.0
+Galicia,Tarnopol,UKR:Ternopil',1.0,1.0
+Galicia,Tarnów,POL:Lesser Poland,1.0,1.0
+Galicia,Tlumacz,UKR:Ivano-Frankivs'k,0.873,0.949
+Galicia,Tlumacz,UKR:Ternopil',0.127,0.051
+Galicia,Trembowla,UKR:Ternopil',1.0,1.0
+Galicia,Turka,POL:Subcarpathian,0.051,0.025
+Galicia,Turka,UKR:L'viv,0.949,0.975
+Galicia,Wadowice,POL:Lesser Poland,1.0,1.0
+Galicia,Wieliczka,POL:Lesser Poland,1.0,1.0
+Galicia,Zaleszczyki,UKR:Ivano-Frankivs'k,0.12,0.0
+Galicia,Zaleszczyki,UKR:Ternopil',0.88,1.0
+Galicia,Zbaraż,UKR:Ternopil',1.0,1.0
+Galicia,Zloczów,UKR:L'viv,0.772,0.776
+Galicia,Zloczów,UKR:Ternopil',0.228,0.224
+Galicia,Łańcut,POL:Subcarpathian,1.0,1.0
+Galicia,Żolkiew,UKR:L'viv,1.0,1.0
+Galicia,Żydaczów,UKR:Ivano-Frankivs'k,0.107,0.151
+Galicia,Żydaczów,UKR:L'viv,0.893,0.849
+Hungary,Arad,HUN:Békés,0.066,0.087
+Hungary,Arad,ROU:Alba,0.0,0.011
+Hungary,Arad,ROU:Arad,0.902,0.876
+Hungary,Arad,ROU:Bihor,0.01,0.011
+Hungary,Arad,ROU:Hunedoara,0.022,0.015
+Hungary,Arad (Stadt),ROU:Arad,1,1
+Hungary,Baja (Stadt),HUN:Bács-Kiskun,1,1
+Hungary,Bereg,HUN:Szabolcs-Szatmár-Bereg,0.225,0.193
+Hungary,Bereg,UKR:Transcarpathia,0.775,0.807
+Hungary,Bihar,HUN:Békés,0.045,0.022
+Hungary,Bihar,HUN:Hajdú-Bihar,0.175,0.17
+Hungary,Bihar,ROU:Arad,0.034,0.067
+Hungary,Bihar,ROU:Bihor,0.747,0.723
+Hungary,Bihar,ROU:Satu Mare,0.0,0.018
+Hungary,Bistritz-Naszód (Besztercze-N.),ROU:Bistrita-Nasaud,1.0,1.0
+Hungary,Bács-Bodrog,HUN:Bács-Kiskun,0.166,0.22
+Hungary,Bács-Bodrog,SRB:Južno-Bački,0.38,0.434
+Hungary,Bács-Bodrog,SRB:Severno-Banatski,0.091,0.075
+Hungary,Bács-Bodrog,SRB:Severno-Bački,0.079,0.094
+Hungary,Bács-Bodrog,SRB:Zapadno-Bački,0.283,0.177
+Hungary,Békés,HUN:Békés,0.952,0.922
+Hungary,Békés,HUN:Csongrád,0.031,0.049
+Hungary,Békés,HUN:Hajdú-Bihar,0.017,0.015
+Hungary,Békés,HUN:Jász-Nagykun-Szolnok,0.0,0.014
+Hungary,Csanád,HUN:Békés,0.511,0.482
+Hungary,Csanád,HUN:Csongrád,0.376,0.376
+Hungary,Csanád,ROU:Arad,0.113,0.142
+Hungary,Csik,ROU:Harghita,1.0,1.0
+Hungary,Csongrád,HUN:Bács-Kiskun,0.11,0.061
+Hungary,Csongrád,HUN:Csongrád,0.754,0.868
+Hungary,Csongrád,HUN:Jász-Nagykun-Szolnok,0.097,0.042
+Hungary,Csongrád,SRB:Severno-Banatski,0.039,0.028
+Hungary,Debreczin (Stadt),HUN:Hajdú-Bihar,1,1
+Hungary,Fogaras,ROU:Brasov,0.834,0.838
+Hungary,Fogaras,ROU:Sibiu,0.166,0.162
+Hungary,Großkokelburg (Nagy Küküllö),ROU:Alba,0.018,0.0
+Hungary,Großkokelburg (Nagy Küküllö),ROU:Brasov,0.318,0.26
+Hungary,Großkokelburg (Nagy Küküllö),ROU:Mures,0.151,0.204
+Hungary,Großkokelburg (Nagy Küküllö),ROU:Sibiu,0.512,0.536
+Hungary,"Großwardein (Nagyvárad, Stadt)",ROU:Bihor,1,1
+Hungary,Hajdu,HUN:Borsod-Abaúj-Zemplén,0.0,0.048
+Hungary,Hajdu,HUN:Hajdú-Bihar,1.0,0.868
+Hungary,Hajdu,HUN:Szabolcs-Szatmár-Bereg,0.0,0.084
+Hungary,Hermannstadt (Komitat Szeben),ROU:Alba,0.222,0.239
+Hungary,Hermannstadt (Komitat Szeben),ROU:Sibiu,0.778,0.761
+Hungary,Hunyad,ROU:Alba,0.01,0.046
+Hungary,Hunyad,ROU:Arad,0.011,0.011
+Hungary,Hunyad,ROU:Hunedoara,0.968,0.943
+Hungary,Hunyad,ROU:Timis,0.011,0.0
+Hungary,Háromszék,ROU:Brasov,0.137,0.085
+Hungary,Háromszék,ROU:Covasna,0.863,0.915
+Hungary,Hódmezö-Vásárhely (Stadt),HUN:Csongrád,1,1
+Hungary,Jazygien (Jász-Nagy-Kún-Szolnok),HUN:Borsod-Abaúj-Zemplén,0.208,0.219
+Hungary,Jazygien (Jász-Nagy-Kún-Szolnok),HUN:Bács-Kiskun,0.0,0.014
+Hungary,Jazygien (Jász-Nagy-Kún-Szolnok),HUN:Békés,0.028,0.0
+Hungary,Jazygien (Jász-Nagy-Kún-Szolnok),HUN:Hajdú-Bihar,0.078,0.077
+Hungary,Jazygien (Jász-Nagy-Kún-Szolnok),HUN:Jász-Nagykun-Szolnok,0.686,0.689
+Hungary,"Klausenburg (Kolozs, Komitat)",ROU:Bihor,0.024,0.0
+Hungary,"Klausenburg (Kolozs, Komitat)",ROU:Bistrita-Nasaud,0.059,0.089
+Hungary,"Klausenburg (Kolozs, Komitat)",ROU:Cluj,0.711,0.669
+Hungary,"Klausenburg (Kolozs, Komitat)",ROU:Mures,0.058,0.098
+Hungary,"Klausenburg (Kolozs, Komitat)",ROU:Salaj,0.147,0.144
+Hungary,"Klausenburg (Kolozsvár, Stadt)",ROU:Cluj,1,1
+Hungary,Kleinkokelburg (Kis-Küküllö),ROU:Alba,0.254,0.19
+Hungary,Kleinkokelburg (Kis-Küküllö),ROU:Mures,0.508,0.579
+Hungary,Kleinkokelburg (Kis-Küküllö),ROU:Sibiu,0.238,0.231
+Hungary,Krassó-Szörény,ROU:Arad,0.031,0.031
+Hungary,Krassó-Szörény,ROU:Caras-Severin,0.675,0.672
+Hungary,Krassó-Szörény,ROU:Mehedinti,0.03,0.03
+Hungary,Krassó-Szörény,ROU:Timis,0.264,0.268
+Hungary,Kronstadt (Brassó),ROU:Brasov,0.982,0.945
+Hungary,Kronstadt (Brassó),ROU:Covasna,0.018,0.055
+Hungary,"Maria Theresiopel (Szabadka, Stadt)",SRB:Severno-Bački,1,1
+Hungary,Maros-Torda,ROU:Bistrita-Nasaud,0.011,0.0
+Hungary,Maros-Torda,ROU:Mures,0.989,1.0
+Hungary,Maros-Vásárhely (Stadt),ROU:Mures,1,1
+Hungary,Máramaros,ROU:Maramures,0.456,0.448
+Hungary,Máramaros,ROU:Satu Mare,0.029,0.026
+Hungary,Máramaros,UKR:Transcarpathia,0.514,0.527
+Hungary,"Neusatz (Ujvidék, Stadt)",SRB:Južno-Bački,1,1
+Hungary,Pancsova (Stadt),SRB:Južno-Banatski,1,1
+Hungary,Pest (Pest-Pilis-Solt-Kis-Kún),HUN:Bács-Kiskun,1.0,0.978
+Hungary,Pest (Pest-Pilis-Solt-Kis-Kún),HUN:Csongrád,0.0,0.022
+Hungary,Szabolcs,HUN:Borsod-Abaúj-Zemplén,0.235,0.137
+Hungary,Szabolcs,HUN:Hajdú-Bihar,0.073,0.024
+Hungary,Szabolcs,HUN:Szabolcs-Szatmár-Bereg,0.691,0.829
+Hungary,Szabolcs,UKR:Transcarpathia,0.0,0.01
+Hungary,Szatmár,HUN:Szabolcs-Szatmár-Bereg,0.392,0.375
+Hungary,Szatmár,ROU:Maramures,0.226,0.235
+Hungary,Szatmár,ROU:Satu Mare,0.382,0.39
+Hungary,Szatmár-Németi (Stadt),ROU:Satu Mare,1,1
+Hungary,"Szegedin (Szeged, Stadt)",HUN:Csongrád,1,1
+Hungary,Szilágy,ROU:Bihor,0.064,0.0
+Hungary,Szilágy,ROU:Maramures,0.066,0.079
+Hungary,Szilágy,ROU:Salaj,0.663,0.716
+Hungary,Szilágy,ROU:Satu Mare,0.208,0.205
+Hungary,Szolnok-Doboka,ROU:Bistrita-Nasaud,0.275,0.314
+Hungary,Szolnok-Doboka,ROU:Cluj,0.426,0.395
+Hungary,Szolnok-Doboka,ROU:Maramures,0.125,0.124
+Hungary,Szolnok-Doboka,ROU:Salaj,0.173,0.167
+Hungary,Temes,ROU:Arad,0.106,0.111
+Hungary,Temes,ROU:Caras-Severin,0.043,0.045
+Hungary,Temes,ROU:Timis,0.694,0.673
+Hungary,Temes,SRB:Južno-Banatski,0.158,0.171
+Hungary,Temesvár (Stadt),ROU:Timis,1,1
+Hungary,Torda-Aranyos,ROU:Alba,0.318,0.296
+Hungary,Torda-Aranyos,ROU:Cluj,0.529,0.557
+Hungary,Torda-Aranyos,ROU:Hunedoara,0.026,0.0
+Hungary,Torda-Aranyos,ROU:Mures,0.127,0.147
+Hungary,Torontál,HUN:Csongrád,0.026,0.0
+Hungary,Torontál,ROU:Timis,0.237,0.412
+Hungary,Torontál,SRB:Južno-Banatski,0.209,0.211
+Hungary,Torontál,SRB:Severno-Banatski,0.179,0.131
+Hungary,Torontál,SRB:Srednje-Banatski,0.349,0.245
+Hungary,Udvarhely,ROU:Brasov,0.0,0.015
+Hungary,Udvarhely,ROU:Covasna,0.042,0.04
+Hungary,Udvarhely,ROU:Harghita,0.84,0.786
+Hungary,Udvarhely,ROU:Mures,0.118,0.159
+Hungary,Ugocsa,ROU:Satu Mare,0.29,0.418
+Hungary,Ugocsa,UKR:Transcarpathia,0.71,0.582
+Hungary,Ung,SVK:Košický,0.212,0.454
+Hungary,Ung,SVK:Prešov,0.021,0.062
+Hungary,Ung,UKR:Transcarpathia,0.766,0.484
+Hungary,Unter-Weißenburg (Alsó-Fehér),ROU:Alba,0.882,0.888
+Hungary,Unter-Weißenburg (Alsó-Fehér),ROU:Hunedoara,0.025,0.013
+Hungary,Unter-Weißenburg (Alsó-Fehér),ROU:Sibiu,0.094,0.099
+Hungary,Versecz (Stadt),SRB:Južno-Banatski,1,1
+Hungary,Zemplin (Zemplén),HUN:Borsod-Abaúj-Zemplén,0.295,0.321
+Hungary,Zemplin (Zemplén),SVK:Košický,0.363,0.339
+Hungary,Zemplin (Zemplén),SVK:Prešov,0.342,0.34
+Hungary,Zombor (Stadt),SRB:Zapadno-Bački,1,1
+Kingdom of Poland,Варшавская: Блонский,POL:Masovian,1.0,1.0
+Kingdom of Poland,Варшавская: Варшавский,POL:Masovian,1.0,1.0
+Kingdom of Poland,Варшавская: Влоцлавский,POL:Kuyavian-Pomeranian,1.0,1.0
+Kingdom of Poland,Варшавская: Гостынский,POL:Kuyavian-Pomeranian,0.272,0.338
+Kingdom of Poland,Варшавская: Гостынский,POL:Masovian,0.728,0.662
+Kingdom of Poland,Варшавская: Гроецкий,POL:Masovian,1.0,1.0
+Kingdom of Poland,Варшавская: Кутновский,POL:Greater Poland,0.035,0.0
+Kingdom of Poland,Варшавская: Кутновский,POL:Kuyavian-Pomeranian,0.045,0.135
+Kingdom of Poland,Варшавская: Кутновский,POL:Masovian,0.0,0.058
+Kingdom of Poland,Варшавская: Кутновский,POL:Łódź,0.92,0.807
+Kingdom of Poland,Варшавская: Ловичский,POL:Masovian,0.173,0.2
+Kingdom of Poland,Варшавская: Ловичский,POL:Łódź,0.827,0.8
+Kingdom of Poland,Варшавская: Нешавский,POL:Kuyavian-Pomeranian,1.0,1.0
+Kingdom of Poland,Варшавская: Новоминский,POL:Masovian,1.0,1.0
+Kingdom of Poland,Варшавская: Плонский,POL:Masovian,1.0,1.0
+Kingdom of Poland,Варшавская: Пултуский,POL:Masovian,1.0,1.0
+Kingdom of Poland,Варшавская: Радиминский,POL:Masovian,1.0,1.0
+Kingdom of Poland,Варшавская: Скерневицкий,POL:Masovian,0.325,0.253
+Kingdom of Poland,Варшавская: Скерневицкий,POL:Łódź,0.675,0.747
+Kingdom of Poland,Варшавская: Сохачевский,POL:Masovian,1.0,1.0
+Kingdom of Poland,Калишская: Велюнский,POL:Silesian,0.059,0.053
+Kingdom of Poland,Калишская: Велюнский,POL:Łódź,0.941,0.947
+Kingdom of Poland,Калишская: Калишский,POL:Greater Poland,0.752,1.0
+Kingdom of Poland,Калишская: Калишский,POL:Łódź,0.248,0.0
+Kingdom of Poland,Калишская: Кольский,POL:Greater Poland,0.876,0.819
+Kingdom of Poland,Калишская: Кольский,POL:Kuyavian-Pomeranian,0.094,0.181
+Kingdom of Poland,Калишская: Кольский,POL:Łódź,0.03,0.0
+Kingdom of Poland,Калишская: Конинский,POL:Greater Poland,0.962,0.964
+Kingdom of Poland,Калишская: Конинский,POL:Kuyavian-Pomeranian,0.038,0.036
+Kingdom of Poland,Калишская: Ленчицкий,POL:Greater Poland,0.0,0.066
+Kingdom of Poland,Калишская: Ленчицкий,POL:Łódź,1.0,0.934
+Kingdom of Poland,Калишская: Серадзский,POL:Greater Poland,0.0,0.027
+Kingdom of Poland,Калишская: Серадзский,POL:Łódź,1.0,0.973
+Kingdom of Poland,Калишская: Слупецкий,POL:Greater Poland,1.0,1.0
+Kingdom of Poland,Калишская: Турекский,POL:Greater Poland,0.691,0.805
+Kingdom of Poland,Калишская: Турекский,POL:Łódź,0.309,0.195
+Kingdom of Poland,Келецкая: Андреевский,POL:Silesian,0.094,0.0
+Kingdom of Poland,Келецкая: Андреевский,POL:Świętokrzyskie,0.906,1.0
+Kingdom of Poland,Келецкая: Влощовский,POL:Silesian,0.36,0.424
+Kingdom of Poland,Келецкая: Влощовский,POL:Łódź,0.141,0.201
+Kingdom of Poland,Келецкая: Влощовский,POL:Świętokrzyskie,0.499,0.375
+Kingdom of Poland,Келецкая: Келецкий,POL:Świętokrzyskie,1.0,1.0
+Kingdom of Poland,Келецкая: Меховской,POL:Lesser Poland,0.897,0.798
+Kingdom of Poland,Келецкая: Меховской,POL:Silesian,0.071,0.102
+Kingdom of Poland,Келецкая: Меховской,POL:Świętokrzyskie,0.032,0.1
+Kingdom of Poland,Келецкая: Олькушский,POL:Lesser Poland,0.589,0.345
+Kingdom of Poland,Келецкая: Олькушский,POL:Silesian,0.411,0.655
+Kingdom of Poland,Келецкая: Пинчовский,POL:Świętokrzyskie,1.0,1.0
+Kingdom of Poland,Келецкая: Стопницкий,POL:Świętokrzyskie,1.0,1.0
+Kingdom of Poland,Ломжинская: Кольненский,POL:Masovian,0.0,0.083
+Kingdom of Poland,Ломжинская: Кольненский,POL:Podlachian,1.0,0.917
+Kingdom of Poland,Ломжинская: Ломжинский,POL:Podlachian,1.0,1.0
+Kingdom of Poland,Ломжинская: Мазовецкий,POL:Masovian,0.0,0.082
+Kingdom of Poland,Ломжинская: Мазовецкий,POL:Podlachian,1.0,0.918
+Kingdom of Poland,Ломжинская: Маковский,POL:Masovian,1.0,1.0
+Kingdom of Poland,Ломжинская: Островский,POL:Masovian,0.753,0.917
+Kingdom of Poland,Ломжинская: Островский,POL:Podlachian,0.247,0.083
+Kingdom of Poland,Ломжинская: Остроленский,POL:Masovian,0.706,0.903
+Kingdom of Poland,Ломжинская: Остроленский,POL:Podlachian,0.294,0.097
+Kingdom of Poland,Ломжинская: Щучинский,POL:Podlachian,1.0,1.0
+Kingdom of Poland,Люблинская: Белгорайский,POL:Lublin,0.762,0.768
+Kingdom of Poland,Люблинская: Белгорайский,POL:Subcarpathian,0.238,0.232
+Kingdom of Poland,Люблинская: Грубешовский,POL:Lublin,1.0,1.0
+Kingdom of Poland,Люблинская: Замостский,POL:Lublin,1.0,1.0
+Kingdom of Poland,Люблинская: Красноставский,POL:Lublin,1.0,1.0
+Kingdom of Poland,Люблинская: Любартовский,POL:Lublin,1.0,1.0
+Kingdom of Poland,Люблинская: Люблинский,POL:Lublin,1.0,1.0
+Kingdom of Poland,Люблинская: Ново-Александрийский,POL:Lublin,0.854,0.834
+Kingdom of Poland,Люблинская: Ново-Александрийский,POL:Masovian,0.146,0.166
+Kingdom of Poland,Люблинская: Томашевский,POL:Lublin,1.0,1.0
+Kingdom of Poland,Люблинская: Холмский,POL:Lublin,1.0,1.0
+Kingdom of Poland,Люблинская: Яновский,POL:Lublin,0.905,0.93
+Kingdom of Poland,Люблинская: Яновский,POL:Subcarpathian,0.095,0.07
+Kingdom of Poland,Петроковская: Бендинский,POL:Silesian,1.0,1.0
+Kingdom of Poland,Петроковская: Брезинский,POL:Łódź,1.0,1.0
+Kingdom of Poland,Петроковская: Лаский,POL:Łódź,1.0,1.0
+Kingdom of Poland,Петроковская: Лодзинский,POL:Łódź,1.0,1.0
+Kingdom of Poland,Петроковская: Новорадомский,POL:Silesian,0.243,0.143
+Kingdom of Poland,Петроковская: Новорадомский,POL:Łódź,0.757,0.857
+Kingdom of Poland,Петроковская: Петроковский,POL:Łódź,1.0,1.0
+Kingdom of Poland,Петроковская: Равский,POL:Masovian,0.146,0.082
+Kingdom of Poland,Петроковская: Равский,POL:Łódź,0.854,0.918
+Kingdom of Poland,Петроковская: Ченстоховский,POL:Silesian,0.976,0.972
+Kingdom of Poland,Петроковская: Ченстоховский,POL:Łódź,0.024,0.028
+Kingdom of Poland,Плоцкая: Липновский,POL:Kuyavian-Pomeranian,0.81,1.0
+Kingdom of Poland,Плоцкая: Липновский,POL:Masovian,0.19,0.0
+Kingdom of Poland,Плоцкая: Млавский,POL:Masovian,1.0,1.0
+Kingdom of Poland,Плоцкая: Плоцкий,POL:Masovian,1.0,1.0
+Kingdom of Poland,Плоцкая: Праснышский,POL:Masovian,1.0,1.0
+Kingdom of Poland,Плоцкая: Рыпинский,POL:Kuyavian-Pomeranian,0.728,0.904
+Kingdom of Poland,Плоцкая: Рыпинский,POL:Masovian,0.272,0.096
+Kingdom of Poland,Плоцкая: Серпецкий,POL:Kuyavian-Pomeranian,0.0,0.112
+Kingdom of Poland,Плоцкая: Серпецкий,POL:Masovian,1.0,0.888
+Kingdom of Poland,Плоцкая: Цехановский,POL:Masovian,1.0,1.0
+Kingdom of Poland,Радомская: Илжецкий,POL:Lublin,0.052,0.0
+Kingdom of Poland,Радомская: Илжецкий,POL:Masovian,0.661,0.723
+Kingdom of Poland,Радомская: Илжецкий,POL:Świętokrzyskie,0.287,0.277
+Kingdom of Poland,Радомская: Козеницкий,POL:Lublin,0.179,0.111
+Kingdom of Poland,Радомская: Козеницкий,POL:Masovian,0.821,0.889
+Kingdom of Poland,Радомская: Конский,POL:Masovian,0.242,0.274
+Kingdom of Poland,Радомская: Конский,POL:Łódź,0.091,0.13
+Kingdom of Poland,Радомская: Конский,POL:Świętokrzyskie,0.667,0.596
+Kingdom of Poland,Радомская: Опатовский,POL:Masovian,0.0,0.025
+Kingdom of Poland,Радомская: Опатовский,POL:Świętokrzyskie,1.0,0.975
+Kingdom of Poland,Радомская: Опоченский,POL:Masovian,0.222,0.182
+Kingdom of Poland,Радомская: Опоченский,POL:Łódź,0.778,0.818
+Kingdom of Poland,Радомская: Радомский,POL:Masovian,1.0,1.0
+Kingdom of Poland,Радомская: Сандомирский,POL:Lublin,0.261,0.329
+Kingdom of Poland,Радомская: Сандомирский,POL:Subcarpathian,0.0,0.036
+Kingdom of Poland,Радомская: Сандомирский,POL:Świętokrzyskie,0.739,0.634
+Kingdom of Poland,Седлецкая: Бельский,POL:Lublin,0.937,0.951
+Kingdom of Poland,Седлецкая: Бельский,POL:Masovian,0.063,0.049
+Kingdom of Poland,Седлецкая: Венгровский,POL:Masovian,1.0,1.0
+Kingdom of Poland,Седлецкая: Влодавский,POL:Lublin,1.0,1.0
+Kingdom of Poland,Седлецкая: Гарволинский,POL:Lublin,0.077,0.091
+Kingdom of Poland,Седлецкая: Гарволинский,POL:Masovian,0.923,0.909
+Kingdom of Poland,Седлецкая: Константиновский,POL:Lublin,0.417,0.418
+Kingdom of Poland,Седлецкая: Константиновский,POL:Masovian,0.28,0.269
+Kingdom of Poland,Седлецкая: Константиновский,POL:Podlachian,0.303,0.314
+Kingdom of Poland,Седлецкая: Луковский,POL:Lublin,0.816,0.907
+Kingdom of Poland,Седлецкая: Луковский,POL:Masovian,0.184,0.093
+Kingdom of Poland,Седлецкая: Радинский,POL:Lublin,1.0,1.0
+Kingdom of Poland,Седлецкая: Седлецкий,POL:Lublin,0.0,0.02
+Kingdom of Poland,Седлецкая: Седлецкий,POL:Masovian,1.0,0.98
+Kingdom of Poland,Седлецкая: Соколовский,POL:Masovian,0.766,0.844
+Kingdom of Poland,Седлецкая: Соколовский,POL:Podlachian,0.234,0.156
+Kingdom of Romania,Ardjech,ROU:Arges,0.816,0.816
+Kingdom of Romania,Ardjech,ROU:Vâlcea,0.184,0.184
+Kingdom of Romania,Bakeou,ROU:Bacau,1.0,1.0
+Kingdom of Romania,Botoşanĭ,ROU:Botosani,0.85,0.85
+Kingdom of Romania,Botoşanĭ,ROU:Iasi,0.042,0.042
+Kingdom of Romania,Botoşanĭ,ROU:Suceava,0.108,0.108
+Kingdom of Romania,Braïla,ROU:Braila,0.981,0.981
+Kingdom of Romania,Braïla,ROU:Buzau,0.019,0.019
+Kingdom of Romania,Buzéu,ROU:Buzau,0.943,0.943
+Kingdom of Romania,Buzéu,ROU:Prahova,0.057,0.057
+Kingdom of Romania,Constantza (Kustendjé),ROU:Constanta,0.989,0.989
+Kingdom of Romania,Constantza (Kustendjé),ROU:Tulcea,0.011,0.011
+Kingdom of Romania,Covourloui,ROU:Galati,0.98,0.98
+Kingdom of Romania,Covourloui,ROU:Vaslui,0.02,0.02
+Kingdom of Romania,Dambovitsa,ROU:Arges,0.027,0.027
+Kingdom of Romania,Dambovitsa,ROU:Dâmbovita,0.958,0.958
+Kingdom of Romania,Dambovitsa,ROU:Prahova,0.015,0.015
+Kingdom of Romania,Dolji,ROU:Dolj,0.951,0.951
+Kingdom of Romania,Dolji,ROU:Gorj,0.049,0.049
+Kingdom of Romania,Dorohoi,ROU:Botosani,0.767,0.767
+Kingdom of Romania,Dorohoi,ROU:Suceava,0.106,0.106
+Kingdom of Romania,Dorohoi,UKR:Chernivtsi,0.128,0.128
+Kingdom of Romania,Faltchiou,ROU:Iasi,0.2,0.2
+Kingdom of Romania,Faltchiou,ROU:Vaslui,0.8,0.8
+Kingdom of Romania,Gorji,ROU:Gorj,1.0,1.0
+Kingdom of Romania,Ilfov,ROU:Calarasi,0.087,0.087
+Kingdom of Romania,Ilfov,ROU:Dâmbovita,0.019,0.019
+Kingdom of Romania,Ilfov,ROU:Giurgiu,0.076,0.076
+Kingdom of Romania,Ilfov,ROU:Ialomita,0.05,0.05
+Kingdom of Romania,Ilfov,ROU:Ilfov,0.768,0.768
+Kingdom of Romania,Jalomitsa,ROU:Calarasi,0.48,0.48
+Kingdom of Romania,Jalomitsa,ROU:Ialomita,0.52,0.52
+Kingdom of Romania,Jassy,ROU:Iasi,1.0,1.0
+Kingdom of Romania,Mehedintsi,ROU:Dolj,0.02,0.02
+Kingdom of Romania,Mehedintsi,ROU:Gorj,0.081,0.081
+Kingdom of Romania,Mehedintsi,ROU:Mehedinti,0.899,0.899
+Kingdom of Romania,Mouştchel,ROU:Arges,0.972,0.972
+Kingdom of Romania,Mouştchel,ROU:Dâmbovita,0.028,0.028
+Kingdom of Romania,Neamtsou,ROU:Bacau,0.072,0.072
+Kingdom of Romania,Neamtsou,ROU:Neamt,0.928,0.928
+Kingdom of Romania,Oltou,ROU:Arges,0.045,0.045
+Kingdom of Romania,Oltou,ROU:Olt,0.889,0.889
+Kingdom of Romania,Oltou,ROU:Teleorman,0.041,0.041
+Kingdom of Romania,Oltou,ROU:Vâlcea,0.025,0.025
+Kingdom of Romania,Poutna,ROU:Bacau,0.119,0.119
+Kingdom of Romania,Poutna,ROU:Vrancea,0.881,0.881
+Kingdom of Romania,Prahova,ROU:Dâmbovita,0.052,0.052
+Kingdom of Romania,Prahova,ROU:Prahova,0.948,0.948
+Kingdom of Romania,Rimnicoul Serat,ROU:Braila,0.117,0.117
+Kingdom of Romania,Rimnicoul Serat,ROU:Buzau,0.439,0.439
+Kingdom of Romania,Rimnicoul Serat,ROU:Vrancea,0.443,0.443
+Kingdom of Romania,Roman,ROU:Bacau,0.078,0.078
+Kingdom of Romania,Roman,ROU:Iasi,0.167,0.167
+Kingdom of Romania,Roman,ROU:Neamt,0.755,0.755
+Kingdom of Romania,Romanatsi,ROU:Dolj,0.23,0.23
+Kingdom of Romania,Romanatsi,ROU:Olt,0.756,0.756
+Kingdom of Romania,Romanatsi,ROU:Teleorman,0.014,0.014
+Kingdom of Romania,Soutchava,ROU:Iasi,0.409,0.409
+Kingdom of Romania,Soutchava,ROU:Neamt,0.086,0.086
+Kingdom of Romania,Soutchava,ROU:Suceava,0.505,0.505
+Kingdom of Romania,Tecoutchi,ROU:Bacau,0.311,0.311
+Kingdom of Romania,Tecoutchi,ROU:Galati,0.633,0.633
+Kingdom of Romania,Tecoutchi,ROU:Vrancea,0.056,0.056
+Kingdom of Romania,Teleorman,ROU:Arges,0.066,0.066
+Kingdom of Romania,Teleorman,ROU:Olt,0.029,0.029
+Kingdom of Romania,Teleorman,ROU:Teleorman,0.906,0.906
+Kingdom of Romania,Toultcha,ROU:Tulcea,1.0,1.0
+Kingdom of Romania,Toutova,ROU:Bacau,0.074,0.074
+Kingdom of Romania,Toutova,ROU:Galati,0.125,0.125
+Kingdom of Romania,Toutova,ROU:Vaslui,0.789,0.789
+Kingdom of Romania,Toutova,ROU:Vrancea,0.012,0.012
+Kingdom of Romania,Vasloui,ROU:Bacau,0.039,0.039
+Kingdom of Romania,Vasloui,ROU:Iasi,0.166,0.166
+Kingdom of Romania,Vasloui,ROU:Vaslui,0.795,0.795
+Kingdom of Romania,Viltchea,ROU:Dolj,0.013,0.013
+Kingdom of Romania,Viltchea,ROU:Vâlcea,0.987,0.987
+Kingdom of Romania,Vlachka,ROU:Dâmbovita,0.033,0.033
+Kingdom of Romania,Vlachka,ROU:Giurgiu,0.654,0.654
+Kingdom of Romania,Vlachka,ROU:Teleorman,0.313,0.313
+Montenegro,Total,MNE:Cetinje,0.04,0.04
+Montenegro,Total,MNE:Kolašin,0.232,0.232
+Montenegro,Total,MNE:Nikšic,0.176,0.176
+Montenegro,Total,MNE:Pljevlja,0.018,0.018
+Montenegro,Total,MNE:Plužine,0.117,0.117
+Montenegro,Total,MNE:Podgorica,0.418,0.418
+Ottoman Empire,Mut. Tchataldja,TUR:Istanbul,0.962,0.962
+Ottoman Empire,Mut. Tchataldja,TUR:Tekirdag,0.038,0.038
+Ottoman Empire,Vil. d'Andrinople,BGR:Burgas,0.035,0.035
+Ottoman Empire,Vil. d'Andrinople,BGR:Haskovo,0.023,0.029
+Ottoman Empire,Vil. d'Andrinople,BGR:Kardzhali,0.086,0.088
+Ottoman Empire,Vil. d'Andrinople,BGR:Smolyan,0.044,0.047
+Ottoman Empire,Vil. d'Andrinople,GRC:Anatoliki Makedonia kai Thraki,0.144,0.142
+Ottoman Empire,Vil. d'Andrinople,TUR:Edirne,0.177,0.174
+Ottoman Empire,Vil. d'Andrinople,TUR:Istanbul,0.016,0.016
+Ottoman Empire,Vil. d'Andrinople,TUR:Kirklareli,0.287,0.283
+Ottoman Empire,Vil. d'Andrinople,TUR:Tekirdag,0.165,0.163
+Ottoman Empire,Vil. d'Andrinople,TUR:Çanakkale,0.023,0.022
+Ottoman Empire,Vil. d'Janina,ALB:Berat,0.156,0.156
+Ottoman Empire,Vil. d'Janina,ALB:Elbasan,0.038,0.038
+Ottoman Empire,Vil. d'Janina,ALB:Fier,0.248,0.248
+Ottoman Empire,Vil. d'Janina,ALB:Gjirokastër,0.088,0.088
+Ottoman Empire,Vil. d'Janina,ALB:Vlorë,0.172,0.172
+Ottoman Empire,Vil. d'Janina,GRC:Dytiki Makedonia,0.012,0.012
+Ottoman Empire,Vil. d'Janina,GRC:Ipeiros,0.286,0.286
+Ottoman Empire,Vil. de Constantinople,TUR:Istanbul,0.982,0.982
+Ottoman Empire,Vil. de Constantinople,TUR:Yalova,0.018,0.018
+Ottoman Empire,Vil. de Kossovo,ALB:Kukës,0.046,0.046
+Ottoman Empire,Vil. de Kossovo,BGR:Blagoevgrad,0.015,0.015
+Ottoman Empire,Vil. de Kossovo,KOS:Glogovac,0.015,0.015
+Ottoman Empire,Vil. de Kossovo,KOS:Gnjilane,0.03,0.03
+Ottoman Empire,Vil. de Kossovo,KOS:Istok,0.021,0.021
+Ottoman Empire,Vil. de Kossovo,KOS:Kačanik,0.016,0.016
+Ottoman Empire,Vil. de Kossovo,KOS:Klina,0.012,0.012
+Ottoman Empire,Vil. de Kossovo,KOS:Kosovska Kamenica,0.029,0.028
+Ottoman Empire,Vil. de Kossovo,KOS:Kosovska Mitrovica,0.015,0.015
+Ottoman Empire,Vil. de Kossovo,KOS:Leposavić,0.014,0.014
+Ottoman Empire,Vil. de Kossovo,KOS:Lipljan,0.025,0.025
+Ottoman Empire,Vil. de Kossovo,KOS:Orahovac,0.018,0.018
+Ottoman Empire,Vil. de Kossovo,KOS:Peć,0.024,0.024
+Ottoman Empire,Vil. de Kossovo,KOS:Podujevo,0.027,0.027
+Ottoman Empire,Vil. de Kossovo,KOS:Priština,0.031,0.031
+Ottoman Empire,Vil. de Kossovo,KOS:Srbica,0.02,0.02
+Ottoman Empire,Vil. de Kossovo,KOS:Suva Reka,0.013,0.013
+Ottoman Empire,Vil. de Kossovo,KOS:Uroševac,0.014,0.014
+Ottoman Empire,Vil. de Kossovo,KOS:Vitina,0.021,0.021
+Ottoman Empire,Vil. de Kossovo,KOS:Vučitrn,0.018,0.018
+Ottoman Empire,Vil. de Kossovo,KOS:Đakovica,0.017,0.017
+Ottoman Empire,Vil. de Kossovo,MKD:all,0.348,0.348
+Ottoman Empire,Vil. de Kossovo,MNE:Kolašin,0.035,0.035
+Ottoman Empire,Vil. de Kossovo,MNE:Pljevlja,0.022,0.022
+Ottoman Empire,Vil. de Kossovo,SRB:Pcinjski,0.025,0.026
+Ottoman Empire,Vil. de Kossovo,SRB:Raški,0.049,0.049
+Ottoman Empire,Vil. de Kossovo,SRB:Zlatiborski,0.083,0.083
+Ottoman Empire,Vil. de Monastir,ALB:Dibër,0.069,0.069
+Ottoman Empire,Vil. de Monastir,ALB:Elbasan,0.157,0.157
+Ottoman Empire,Vil. de Monastir,ALB:Korçë,0.146,0.146
+Ottoman Empire,Vil. de Monastir,ALB:Tiranë,0.014,0.014
+Ottoman Empire,Vil. de Monastir,GRC:Dytiki Makedonia,0.265,0.265
+Ottoman Empire,Vil. de Monastir,MKD:all,0.35,0.35
+Ottoman Empire,Vil. de Salonique,BGR:Blagoevgrad,0.162,0.161
+Ottoman Empire,Vil. de Salonique,BGR:Kyustendil,0.012,0.014
+Ottoman Empire,Vil. de Salonique,BGR:Smolyan,0.02,0.024
+Ottoman Empire,Vil. de Salonique,GRC:Anatoliki Makedonia kai Thraki,0.093,0.093
+Ottoman Empire,Vil. de Salonique,GRC:Kentriki Makedonia,0.603,0.6
+Ottoman Empire,Vil. de Salonique,MKD:all,0.11,0.109
+Ottoman Empire,Vil. de Scutari,ALB:Dibër,0.021,0.021
+Ottoman Empire,Vil. de Scutari,ALB:Lezhë,0.132,0.132
+Ottoman Empire,Vil. de Scutari,ALB:Shkodër,0.202,0.202
+Ottoman Empire,Vil. de Scutari,ALB:Tiranë,0.628,0.628
+Ottoman Empire,Vil. de Scutari,MNE:Podgorica,0.018,0.018
+Ottoman Empire,Vil. de l'Archipel,GRC:Notio Aigaio,0.609,0.609
+Ottoman Empire,Vil. de l'Archipel,GRC:Voreio Aigaio,0.391,0.391
+Serbia 1854,Aleksinac,SRB:Nišavski,0.694,0.694
+Serbia 1854,Aleksinac,SRB:Pomoravski,0.04,0.04
+Serbia 1854,Aleksinac,SRB:Zajecarski,0.266,0.266
+Serbia 1854,Belgrade,SRB:Grad Beograd,1.0,1.0
+Serbia 1854,Crna Reka,SRB:Borski,0.386,0.386
+Serbia 1854,Crna Reka,SRB:Branicevski,0.019,0.019
+Serbia 1854,Crna Reka,SRB:Zajecarski,0.595,0.595
+Serbia 1854,Gurgusovac,SRB:Nišavski,0.151,0.151
+Serbia 1854,Gurgusovac,SRB:Zajecarski,0.849,0.849
+Serbia 1854,Jagodina,SRB:Branicevski,0.225,0.225
+Serbia 1854,Jagodina,SRB:Pomoravski,0.775,0.775
+Serbia 1854,Kragujevac,SRB:Branicevski,0.033,0.033
+Serbia 1854,Kragujevac,SRB:Podunavski,0.189,0.189
+Serbia 1854,Kragujevac,SRB:Pomoravski,0.035,0.035
+Serbia 1854,Kragujevac,SRB:Raški,0.077,0.077
+Serbia 1854,Kragujevac,SRB:Šumadijski,0.665,0.665
+Serbia 1854,Krajina,SRB:Borski,0.961,0.961
+Serbia 1854,Krajina,SRB:Zajecarski,0.039,0.039
+Serbia 1854,Kruševac,SRB:Nišavski,0.035,0.035
+Serbia 1854,Kruševac,SRB:Pomoravski,0.865,0.865
+Serbia 1854,Kruševac,SRB:Raški,0.078,0.078
+Serbia 1854,Kruševac,SRB:Toplicki,0.021,0.021
+Serbia 1854,Podrinje,SRB:Kolubarski,0.047,0.047
+Serbia 1854,Podrinje,SRB:Macvanski,0.953,0.953
+Serbia 1854,Požarevac,SRB:Branicevski,0.877,0.877
+Serbia 1854,Požarevac,SRB:Podunavski,0.123,0.123
+Serbia 1854,Rudnik,SRB:Grad Beograd,0.08,0.08
+Serbia 1854,Rudnik,SRB:Kolubarski,0.068,0.068
+Serbia 1854,Rudnik,SRB:Moravicki,0.356,0.356
+Serbia 1854,Rudnik,SRB:Šumadijski,0.496,0.496
+Serbia 1854,Smederevo,SRB:Branicevski,0.023,0.023
+Serbia 1854,Smederevo,SRB:Grad Beograd,0.427,0.427
+Serbia 1854,Smederevo,SRB:Podunavski,0.55,0.55
+Serbia 1854,Užice,SRB:Zlatiborski,1.0,1.0
+Serbia 1854,Valjevo,SRB:Grad Beograd,0.189,0.189
+Serbia 1854,Valjevo,SRB:Kolubarski,0.695,0.695
+Serbia 1854,Valjevo,SRB:Macvanski,0.086,0.086
+Serbia 1854,Valjevo,SRB:Zlatiborski,0.03,0.03
+Serbia 1854,Ćuprija,SRB:Branicevski,0.17,0.17
+Serbia 1854,Ćuprija,SRB:Nišavski,0.025,0.025
+Serbia 1854,Ćuprija,SRB:Pomoravski,0.778,0.778
+Serbia 1854,Ćuprija,SRB:Zajecarski,0.027,0.027
+Serbia 1854,Čačak,SRB:Moravicki,0.585,0.585
+Serbia 1854,Čačak,SRB:Raški,0.322,0.322
+Serbia 1854,Čačak,SRB:Zlatiborski,0.092,0.092
+Serbia 1854,Šabac,SRB:Grad Beograd,0.046,0.046
+Serbia 1854,Šabac,SRB:Kolubarski,0.021,0.021
+Serbia 1854,Šabac,SRB:Macvanski,0.933,0.933

@@ -1,6 +1,6 @@
 """Which part of every Austrian district of 1857 and of every eastern Prussian Kreis of 1849 lies in which region of today?
 
-Nobody has drawn the districts of 1857 as a free map. So there are two ways, and seats.csv helps in both. It names the town of
+We found no map of the districts of 1857 that we may use. So there are two ways, and seats.csv helps in both. It names the town of
 every district, with its number in GeoNames (CC BY 4.0) and its region of today.
   by_town: the whole district goes to the region of its town.
   by_cells: every cell of our map belongs to the nearest of these towns, among the towns of the old land that it lay in (LANDS).
@@ -62,7 +62,7 @@ RUSSIAN = "POL:Łódź", "POL:Masovian", "POL:Lublin", "POL:Podl", "POL:Święt"
 SIDES = {"POL:Silesian": ("PL", "83", "Prussia", {"Austria": "2402 2403 2417 2461 2468",                # Bielsko, Cieszyn, Żywiec, Jaworzno
                                                   "Петроковская": "2401 2404 2406 2409 2416 2464 2465 2475 241306"}),   # Będzin, Częstochowa, Kłobuck, Myszków, Zawiercie, Dąbrowa, Sosnowiec; Ożarowice
          "POL:Greater Poland": ("PL", "86", "Prussia", {"Калишская": "3007 3009 3010 3023 3027 3061 3062 302001 303004",      # Kalisz, Koło, Konin, Słupca, Turek; Chocz, Pyzdry
-                                                       "Prussia": "302305 302307"}),                              # Powidz, Strzałkowo
+                                                       "Prussia": "302303 302305 302307"}),                       # Orchowo, Powidz, Strzałkowo
          "POL:Kuyavian-Pomeranian": ("PL", "73", "Prussia", {"Варшавская": "0401 0411 0418 0464",       # Aleksandrów, Radziejów, Włocławek
                                                              "Плоцкая": "0405 0408 0412 040208 040209 041503 041507",    # Golub-Dobrzyń, Lipno, Rypin; Osiek, Świedziebnia, Czernikowo, Obrowo
                                                              "Prussia": "040504"}),                      # Kowalewo

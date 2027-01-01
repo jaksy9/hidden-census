@@ -1,0 +1,139 @@
+regions,year,people,kind,people_1930,growth_percent,map_1800,times
+ALB:Berat; ALB:Dibër; ALB:Elbasan; ALB:Korçë; GRC:Dytiki Makedonia; MKD:all,1900,848900,estimate,,,314507,2.70
+ALB:Berat; ALB:Elbasan; ALB:Fier; ALB:Gjirokastër; ALB:Vlorë; GRC:Ipeiros,1900,527100,estimate,,,212696,2.48
+ALB:Dibër; ALB:Lezhë; ALB:Shkodër; ALB:Tiranë; MNE:Podgorica,1900,294100,estimate,,,156390,1.88
+ALB:Kukës; ALB:Shkodër; BGR:Blagoevgrad; KOS:Dečani; KOS:Dragaš; KOS:Glogovac; KOS:Gnjilane; KOS:Istok; KOS:Kačanik; KOS:Klina; KOS:Kosovo Polje; KOS:Kosovska Kamenica; KOS:Kosovska Mitrovica; KOS:Leposavić; KOS:Lipljan; KOS:Mališevo; KOS:Novo Brdo; KOS:Obilić; KOS:Orahovac; KOS:Peć; KOS:Podujevo; KOS:Prizren; KOS:Priština; KOS:Srbica; KOS:Suva Reka; KOS:Uroševac; KOS:Vitina; KOS:Vučitrn; KOS:Zubin Potok; KOS:Zvečan; KOS:Đakovica; KOS:Štimlje; KOS:Štrpce; MKD:all; MNE:Kolašin; MNE:Pljevlja; MNE:Plužine; SRB:Pcinjski; SRB:Raški; SRB:Zlatiborski,1900,1038100,estimate,,,508836,2.04
+BGR:Blagoevgrad; BGR:Kyustendil; BGR:Smolyan; GRC:Anatoliki Makedonia kai Thraki; GRC:Kentriki Makedonia; MKD:all,1900,1130800,estimate,,,613984,1.84
+BGR:Burgas,1881,95251,estimate,,,108102,0.88
+BGR:Burgas; BGR:Haskovo; BGR:Kardzhali; BGR:Smolyan; GRC:Anatoliki Makedonia kai Thraki; TUR:Edirne; TUR:Kirklareli; TUR:Tekirdag; TUR:Çanakkale,1900,1028200,estimate,,,588816,1.75
+BGR:Burgas; BGR:Haskovo; BGR:Kardzhali; BGR:Yambol,1900,366085,estimate,,,236059,1.55
+BGR:Dobrich,1881,78777,estimate,,,71100,1.11
+BGR:Dobrich,1900,93582,estimate,157757,1.8,71100,1.32
+BGR:Gabrovo,1881,98623,estimate,,,43500,2.27
+BGR:Gabrovo,1900,107367,estimate,139228,0.9,43500,2.47
+BGR:Haskovo,1881,68992,estimate,,,55692,1.24
+BGR:Kardzhali,1881,25511,estimate,,,22234,1.15
+BGR:Kyustendil,1881,76597,estimate,,,40376,1.90
+BGR:Kyustendil,1900,100336,estimate,,,42539,2.36
+BGR:Lovech,1881,79665,estimate,,,54700,1.46
+BGR:Lovech,1900,105890,estimate,201941,2.2,54700,1.94
+BGR:Montana,1881,97195,estimate,,,62400,1.56
+BGR:Montana,1900,155876,estimate,219596,1.1,62400,2.50
+BGR:Pazardzhik,1881,92894,estimate,,,88000,1.06
+BGR:Pazardzhik,1900,127823,estimate,212030,1.7,88000,1.45
+BGR:Pernik,1881,93674,estimate,,,43400,2.16
+BGR:Pernik,1900,117260,estimate,149479,0.8,43400,2.70
+BGR:Pleven,1881,146086,estimate,,,99800,1.46
+BGR:Pleven; BGR:Vratsa,1900,428038,estimate,576821,1.0,180500,2.37
+BGR:Plovdiv,1881,208859,estimate,,,190000,1.10
+BGR:Plovdiv,1900,307081,estimate,443227,1.2,190000,1.62
+BGR:Razgrad,1881,85352,estimate,,,45700,1.87
+BGR:Razgrad; BGR:Ruse,1900,306113,estimate,320112,0.1,129800,2.36
+BGR:Ruse,1881,108434,estimate,,,84100,1.29
+BGR:Shumen,1881,116676,estimate,,,60400,1.93
+BGR:Shumen,1900,128862,estimate,179038,1.1,60400,2.13
+BGR:Silistra,1881,76334,estimate,,,48100,1.59
+BGR:Silistra,1900,96047,estimate,120238,0.8,48100,2.00
+BGR:Sliven,1881,88181,estimate,,,64200,1.37
+BGR:Sliven,1900,100960,estimate,152895,1.4,64200,1.57
+BGR:Smolyan,1881,11039,estimate,,,12412,0.89
+BGR:Smolyan,1900,12547,estimate,,,9579,1.31
+BGR:Sofia,1881,207315,estimate,,,105000,1.97
+BGR:Sofia,1900,316510,count,697635,2.7,105000,3.01
+BGR:Stara Zagora,1881,147696,estimate,,,104000,1.42
+BGR:Stara Zagora,1900,171219,estimate,280404,1.7,104000,1.65
+BGR:Targovishte,1881,93658,estimate,,,44400,2.11
+BGR:Targovishte,1900,98337,estimate,148692,1.4,44400,2.21
+BGR:Varna,1881,147954,estimate,,,121000,1.22
+BGR:Varna,1900,200396,estimate,216677,0.3,121000,1.66
+BGR:Veliko Tarnovo,1881,224426,estimate,,,92400,2.43
+BGR:Veliko Tarnovo,1900,234555,estimate,325050,1.1,92400,2.54
+BGR:Vidin,1881,97584,estimate,,,45100,2.16
+BGR:Vidin,1900,117438,estimate,180549,1.4,45100,2.60
+BGR:Vratsa,1881,144599,estimate,,,80700,1.79
+BGR:Yambol,1881,75101,estimate,,,67100,1.12
+BIH:Banja Luka; BIH:Bijeljina; BIH:Central Bosnia; BIH:Doboj; BIH:Foča; BIH:Herzegovina-Neretva; BIH:Sarajevo; BIH:Sarajevo-romanija; BIH:Trebinje; BIH:Tuzla; BIH:Una-Sana; BIH:Vlasenica; BIH:West Bosnia; BIH:West Herzegovina; BIH:Zenica-Doboj,1895,1590952,estimate,2323556,1.1,758700,2.10
+GRC:Ipeiros,1907,41280,count,,,24512,1.68
+GRC:Kriti,1900,310362,count,397381,0.8,114000,2.72
+GRC:Notio Aigaio,1907,130378,count,,,21679,6.01
+GRC:Notio Aigaio; GRC:Voreio Aigaio,1900,322300,estimate,,,50995,6.32
+ITA:Bolzano,1900,214759,count,281309,0.9,168000,1.28
+ITA:Gorizia,1900,81754,estimate,113831,1.1,35900,2.28
+ITA:Trento,1900,360179,count,384746,0.2,210000,1.72
+ITA:Trieste,1900,178599,count,273283,1.4,72000,2.48
+MNE:Cetinje; MNE:Kolašin; MNE:Nikšic; MNE:Pljevlja; MNE:Plužine; MNE:Podgorica,1900,227841,estimate,,,48972,4.65
+POL:Greater Poland,1897,402779,estimate,,,162176,2.48
+POL:Kuyavian-Pomeranian,1897,336777,estimate,,,136950,2.46
+POL:Lesser Poland,1900,1628165,estimate,1993119,0.7,835000,1.95
+POL:Lublin,1897,1533573,count,1991799,0.8,653000,2.35
+POL:Masovian,1897,2931992,count,4029862,1.0,982000,2.99
+POL:Podlachian,1897,414678,estimate,,,135261,3.07
+POL:Silesian,1898,733526,count,,,551060,1.33
+POL:Subcarpathian,1900,1591954,count,1744461,0.3,749000,2.13
+POL:Łódź,1897,1662115,count,2442829,1.2,672000,2.47
+POL:Świętokrzyskie,1897,805470,count,1156794,1.1,360000,2.24
+ROU:Alba,1900,308639,count,346587,0.4,196000,1.57
+ROU:Arad,1900,446783,count,488355,0.3,254000,1.76
+ROU:Arges,1899,309298,count,394286,0.8,116000,2.67
+ROU:Bacau,1899,283271,count,375048,0.9,125000,2.27
+ROU:Bihor,1900,465417,count,527219,0.4,238000,1.96
+ROU:Bistrita-Nasaud,1900,198242,count,223530,0.4,49700,3.99
+ROU:Botosani,1899,268028,count,351791,0.9,114000,2.35
+ROU:Braila,1899,158543,count,237560,1.3,37700,4.21
+ROU:Brasov,1900,236200,count,265425,0.4,150000,1.57
+ROU:Buzau,1899,271518,count,377480,1.1,88900,3.05
+ROU:Calarasi,1899,137269,estimate,228184,1.7,35600,3.86
+ROU:Caras-Severin,1900,316140,count,319281,0.0,196000,1.61
+ROU:Cluj,1900,380561,count,475547,0.7,270000,1.41
+ROU:Constanta,1899,139504,count,261044,2.0,75700,1.84
+ROU:Covasna,1900,125144,count,152564,0.7,80900,1.55
+ROU:Dolj,1899,402009,count,533898,0.9,140000,2.87
+ROU:Dâmbovita,1899,238954,count,354489,1.3,102000,2.34
+ROU:Galati,1899,232162,count,324510,1.1,102000,2.28
+ROU:Giurgiu,1899,173734,estimate,269591,1.4,67600,2.57
+ROU:Gorj,1899,209438,count,253821,0.6,90300,2.32
+ROU:Harghita,1900,227733,count,250197,0.3,154000,1.48
+ROU:Hunedoara,1900,310856,count,319925,0.1,197000,1.58
+ROU:Ialomita,1899,124761,estimate,205856,1.6,25900,4.82
+ROU:Iasi,1899,309246,count,420492,1.0,159000,1.94
+ROU:Ilfov,1899,415626,count,768861,2.0,119000,3.49
+ROU:Maramures,1900,261495,estimate,317305,0.6,111000,2.36
+ROU:Mehedinti,1899,224470,count,282447,0.7,122000,1.84
+ROU:Mures,1900,319250,estimate,425732,1.0,232000,1.38
+ROU:Neamt,1899,234498,count,311128,0.9,108000,2.17
+ROU:Olt,1899,288849,count,380683,0.9,126000,2.29
+ROU:Prahova,1899,307109,count,472276,1.4,112000,2.74
+ROU:Salaj,1900,208501,count,240785,0.5,109000,1.91
+ROU:Satu Mare,1900,233281,estimate,301109,0.9,144000,1.62
+ROU:Sibiu,1900,264960,estimate,306993,0.5,174000,1.52
+ROU:Suceava,1900,400646,estimate,472101,0.5,172000,2.33
+ROU:Teleorman,1899,288411,count,418671,1.2,109000,2.65
+ROU:Timis,1900,589452,estimate,559600,-0.2,357000,1.65
+ROU:Tulcea,1899,128304,count,186784,1.2,62200,2.06
+ROU:Vaslui,1899,257358,count,321943,0.7,180000,1.43
+ROU:Vrancea,1899,202088,count,262568,0.8,106000,1.91
+ROU:Vâlcea,1899,230217,count,295575,0.8,91700,2.51
+SRB:Borski,1854,72075,estimate,,,64700,1.11
+SRB:Borski; SRB:Branicevski; SRB:Jablanicki; SRB:Kolubarski; SRB:Macvanski; SRB:Moravicki; SRB:Nišavski; SRB:Pcinjski; SRB:Pirotski; SRB:Podunavski; SRB:Pomoravski; SRB:Raški; SRB:Toplicki; SRB:Zajecarski; SRB:Zlatiborski; SRB:Šumadijski,1900,2305791,estimate,,,865030,2.67
+SRB:Branicevski,1854,124134,estimate,,,83600,1.48
+SRB:Grad Beograd,1854,107213,estimate,,,120768,0.89
+SRB:Grad Beograd,1900,268473,estimate,473637,1.9,136000,1.97
+SRB:Južno-Banatski; SRB:Južno-Bački; SRB:Severno-Banatski; SRB:Severno-Bački; SRB:Srednje-Banatski; SRB:Sremski; SRB:Zapadno-Bački,1900,1414101,estimate,1624001,0.5,554800,2.55
+SRB:Kolubarski,1854,55377,estimate,,,36600,1.51
+SRB:Macvanski,1854,103782,estimate,,,65000,1.60
+SRB:Moravicki,1854,43843,estimate,,,34964,1.25
+SRB:Nišavski,1854,29014,estimate,,,24595,1.18
+SRB:Pcinjski,1881,9593,estimate,,,5223,1.84
+SRB:Pirotski,1881,18964,estimate,,,8585,2.21
+SRB:Podunavski,1854,54751,estimate,,,43200,1.27
+SRB:Pomoravski,1854,136106,estimate,,,111000,1.23
+SRB:Raški,1854,26637,estimate,,,22427,1.19
+SRB:Zajecarski,1854,70530,estimate,,,47100,1.50
+SRB:Zlatiborski,1854,89693,estimate,,,47658,1.88
+SRB:Šumadijski,1854,70334,estimate,,,49400,1.42
+TUR:Istanbul,1900,986034,estimate,,,259000,3.81
+UKR:Chernivtsi,1900,431423,estimate,,,91434,4.72
+UKR:Ivano-Frankivs'k,1900,1047596,count,,,445000,2.35
+UKR:L'viv,1900,1912896,count,,,873000,2.19
+UKR:Ternopil',1900,1099253,count,,,402688,2.73
+UKR:Transcarpathia,1900,497346,count,,,192000,2.59

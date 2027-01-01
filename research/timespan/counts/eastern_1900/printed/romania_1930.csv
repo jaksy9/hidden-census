@@ -1,0 +1,259 @@
+pdf_page,county,place,people
+65,Alba,all,212749
+65,Alba,Alba-Iulia,12282
+65,Alba,Abrud,2468
+65,Alba,Aiud,9478
+65,Alba,Sebeș,9137
+65,Alba,villages,179384
+68,Arad,all,423649
+68,Arad,Arad,77181
+68,Arad,villages,346468
+72,Argeș,all,257378
+72,Argeș,Pitești,19532
+72,Argeș,Curtea-de-Argeș,6809
+72,Argeș,villages,231037
+79,Bacău,all,261019
+79,Bacău,Bacău,31138
+79,Bacău,Moinești,6616
+79,Bacău,Târgu-Ocna,12588
+79,Bacău,villages,210677
+85,Baia,all,157501
+85,Baia,Fălticeni,14096
+85,Baia,Pașcani,13968
+85,Baia,villages,129437
+93,Bihor,all,510318
+93,Bihor,Oradea,82687
+93,Bihor,Beiuș,4293
+93,Bihor,Salonta,15297
+93,Bihor,villages,408041
+100,Botoșani,all,218258
+100,Botoșani,Botoșani,32355
+100,Botoșani,Ștefănești,8891
+100,Botoșani,Hârlău,9074
+100,Botoșani,villages,167938
+104,Brăila,all,219831
+104,Brăila,Brăila,68347
+104,Brăila,villages,151484
+106,Brașov,all,168125
+106,Brașov,Brașov,59232
+106,Brașov,villages,108893
+107,Buzău,all,309405
+107,Buzău,Buzău,35687
+107,Buzău,Mizil,6440
+107,Buzău,villages,267278
+121,Câmpulung,all,94816
+121,Câmpulung,Câmpulung Moldovenesc,10071
+121,Câmpulung,Gura-Humorului,6042
+121,Câmpulung,Vama,5315
+121,Câmpulung,Vatra Dornei,9826
+121,Câmpulung,villages,63562
+122,Caraș,all,200929
+122,Caraș,Oravița,9585
+122,Caraș,Reșița,19868
+122,Caraș,villages,171476
+129,Ciuc,all,145806
+129,Ciuc,Miercurea-Ciuc,4807
+129,Ciuc,Gheorgheni,10355
+129,Ciuc,villages,130644
+130,Cluj,all,334991
+130,Cluj,Cluj-Napoca,100844
+130,Cluj,Huedin,5401
+130,Cluj,villages,228746
+134,Constanța,all,253093
+134,Constanța,Constanța,59164
+134,Constanța,Eforie,872
+134,Constanța,Cernavodă,6744
+134,Constanța,Hârșova,3665
+134,Constanța,Mangalia,2764
+134,Constanța,Medgidia,6466
+134,Constanța,Techirghiol,1956
+134,Constanța,villages,171462
+138,Covurlui,all,210006
+138,Covurlui,Galați,100611
+138,Covurlui,villages,109395
+140,Dâmbovița,all,309676
+140,Dâmbovița,Târgoviște,22298
+140,Dâmbovița,Găești,5328
+140,Dâmbovița,Pucioasa,5772
+140,Dâmbovița,villages,276278
+146,Dolj,all,485149
+146,Dolj,Craiova,63215
+146,Dolj,Băilești,13169
+146,Dolj,Calafat,7633
+146,Dolj,Plenița,7771
+146,Dolj,villages,393361
+152,Dorohoi,all,211354
+152,Dorohoi,Dorohoi,15866
+152,Dorohoi,Darabani,10748
+152,Dorohoi,Herța,8454
+152,Dorohoi,Mihăileni,3686
+152,Dorohoi,Săveni,4953
+152,Dorohoi,villages,167647
+159,Făgăraș,all,86039
+159,Făgăraș,Făgăraș,7841
+159,Făgăraș,villages,78198
+161,Fălciu,all,115055
+161,Fălciu,Huși,17130
+161,Fălciu,villages,97925
+164,Gorj,all,206339
+164,Gorj,Târgu Jiu,13030
+164,Gorj,villages,193309
+175,Hunedoara,all,332118
+175,Hunedoara,Deva,10509
+175,Hunedoara,Hațeg,3383
+175,Hunedoara,Hunedoara,4600
+175,Hunedoara,Orăștie,7337
+175,Hunedoara,Petroșani,15405
+175,Hunedoara,villages,290884
+182,Ialomița,all,293352
+182,Ialomița,Călărași,18053
+182,Ialomița,Slobozia,7591
+182,Ialomița,Urziceni,8616
+182,Ialomița,villages,259092
+186,Iași,all,275796
+186,Iași,Iași,102872
+186,Iași,Târgu Frumos,4932
+186,Iași,villages,167992
+191,Ilfov,all,999562
+191,Ilfov,Bucharest,639040
+191,Ilfov,Oltenița,10389
+191,Ilfov,villages,350133
+201,Maramureș,all,161575
+201,Maramureș,Sighetu Marmației,27270
+201,Maramureș,villages,134305
+202,Mehedinți,all,303878
+202,Mehedinți,Drobeta-Turnu Severin,21107
+202,Mehedinți,Baia de Aramă,1461
+202,Mehedinți,Strehaia,7870
+202,Mehedinți,villages,273440
+208,Mureș,all,289546
+208,Mureș,Târgu-Mureș,38517
+208,Mureș,Reghin,9290
+208,Mureș,villages,241739
+212,Muscel,all,149797
+212,Muscel,Câmpulung,13868
+212,Muscel,villages,135929
+215,Năsăud,all,144131
+215,Năsăud,Bistrița,14128
+215,Năsăud,Năsăud,3512
+215,Năsăud,villages,126491
+217,Neamț,all,198223
+217,Neamț,Piatra Neamț,29827
+217,Neamț,Buhuși,8655
+217,Neamț,Târgu Neamț,9475
+217,Neamț,villages,150266
+221,Odorhei,all,130282
+221,Odorhei,Odorheiu Secuiesc,8518
+221,Odorhei,villages,121764
+224,Olt,all,183595
+224,Olt,Slatina,11243
+224,Olt,villages,172352
+232,Prahova,all,477750
+232,Prahova,Ploiești,79149
+232,Prahova,Câmpina,16918
+232,Prahova,Filipeștii de Târg,1915
+232,Prahova,Sinaia,4072
+232,Prahova,Slănic,6306
+232,Prahova,Urlați,5501
+232,Prahova,Vălenii de Munte,4237
+232,Prahova,villages,359652
+238,Putna,all,194105
+238,Putna,Focșani,32481
+238,Putna,Adjud,6748
+238,Putna,Mărășești,4532
+238,Putna,Odobești,8106
+238,Putna,Panciu,6816
+238,Putna,villages,135422
+241,Rădăuți,all,160778
+241,Rădăuți,Rădăuți,16788
+241,Rădăuți,Siret,9905
+241,Rădăuți,villages,134085
+243,Râmnicu Sărat,all,184956
+243,Râmnicu Sărat,Râmnicu Sărat,15007
+243,Râmnicu Sărat,villages,169949
+247,Roman,all,151550
+247,Roman,Roman,28823
+247,Roman,villages,122727
+251,Romanați,all,271096
+251,Romanați,Caracal,14950
+251,Romanați,Balș,5501
+251,Romanați,Corabia,8857
+251,Romanați,villages,241788
+255,Sălaj,all,343347
+255,Sălaj,Zalău,8340
+255,Sălaj,Carei,16042
+255,Sălaj,Șimleu Silvaniei,7448
+255,Sălaj,villages,311517
+260,Satu Mare,all,294875
+260,Satu Mare,Satu Mare,51495
+260,Satu Mare,Baia Mare,13904
+260,Satu Mare,Baia Sprie,4127
+260,Satu Mare,villages,225349
+264,Severin,all,239586
+264,Severin,Lugoj,23593
+264,Severin,Caransebeș,8704
+264,Severin,Orșova,8159
+264,Severin,villages,199130
+268,Sibiu,all,194619
+268,Sibiu,Sibiu,49345
+268,Sibiu,villages,145274
+270,Someș,all,219355
+270,Someș,Dej,15110
+270,Someș,Gherla,6608
+270,Someș,villages,197637
+280,Suceava,all,121327
+280,Suceava,Suceava,17028
+280,Suceava,Solca,2822
+280,Suceava,villages,101477
+282,Târnava Mare,all,147994
+282,Târnava Mare,Sighișoara,13033
+282,Târnava Mare,Mediaș,15505
+282,Târnava Mare,villages,119456
+284,Târnava Mică,all,149482
+284,Târnava Mică,Târnăveni,6567
+284,Târnava Mică,Blaj,4618
+284,Târnava Mică,Dumbrăveni,4067
+284,Târnava Mică,villages,134230
+287,Tecuci,all,156405
+287,Tecuci,Tecuci,17172
+287,Tecuci,villages,139233
+291,Teleorman,all,347294
+291,Teleorman,Turnu Măgurele,16950
+291,Teleorman,Alexandria,19350
+291,Teleorman,Roșiorii de Vede,11453
+291,Teleorman,Zimnicea,10879
+291,Teleorman,villages,288662
+297,Timiș-Torontal,all,499443
+297,Timiș-Torontal,Timișoara,91580
+297,Timiș-Torontal,Lipova,6000
+297,Timiș-Torontal,villages,401863
+301,Trei Scaune,all,136122
+301,Trei Scaune,Sfântu Gheorghe,10818
+301,Trei Scaune,Târgu Secuiesc,5107
+301,Trei Scaune,villages,120197
+303,Tulcea,all,184038
+303,Tulcea,Tulcea,20403
+303,Tulcea,Babadag,4626
+303,Tulcea,Isaccea,4576
+303,Tulcea,Măcin,5628
+303,Tulcea,Sulina,6399
+303,Tulcea,villages,142406
+305,Turda,all,183282
+305,Turda,Turda,20023
+305,Turda,villages,163259
+307,Tutova,all,144821
+307,Tutova,Bârlad,26204
+307,Tutova,villages,118617
+311,Vâlcea,all,246713
+311,Vâlcea,Râmnicu Vâlcea,15648
+311,Vâlcea,Băile Govora,910
+311,Vâlcea,Călimănești,2876
+311,Vâlcea,Drăgășani,7002
+311,Vâlcea,Ocnele Mari,7223
+311,Vâlcea,villages,213054
+316,Vaslui,all,139503
+316,Vaslui,Vaslui,15310
+316,Vaslui,villages,124193
+319,Vlașca,all,296412
+319,Vlașca,Giurgiu,31016
+319,Vlașca,villages,265396
