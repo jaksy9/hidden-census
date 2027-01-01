@@ -103,7 +103,7 @@ class Points:
                 rows = [r for r in (line.decode("utf-8").split("\t") for line in f) if r[7] in PLACE and r[10]]
             rows = [r for r in rows if BOX[0] < float(r[5]) < BOX[1] and BOX[2] < float(r[4]) < BOX[3]]
             unit = [(r[10], r[11]) if code in ("IT", "RS") else r[10] for r in rows]
-            if code == "HU":                                            # many places there still have the county that they had before 1978
+            if code == "HU":                                            # many places there still have an old county
                 with zipfile.ZipFile(folder / COUNTIES_TODAY) as z:
                     of_today = shapely.STRtree([shape(f["geometry"]) for f in json.loads(z.read("HUN-ADM1_simplified.geojson"))["features"]])
                 unit = of_today.query_nearest(shapely.points([float(r[5]) for r in rows], [float(r[4]) for r in rows]), all_matches=False)[1].tolist()
