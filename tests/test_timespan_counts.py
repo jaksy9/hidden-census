@@ -506,6 +506,11 @@ def test_part_5_the_polish_districts_keep_their_old_border():
     for r in table("eastern_1900/places.csv"):
         if r["count"] == "Kingdom of Poland 1897" and r["region_id"] in ("POL:Greater Poland", "POL:Kuyavian-Pomeranian", "POL:Silesian"):
             assert abs(west[r["region_id"]] + float(r["part"]) - 1) < .02, (r, west[r["region_id"]])
+    # a region of Romania that was partly Austrian: the same strip in 1857 and near 1900
+    kingdom = {r["region_id"]: float(r["part"]) for r in table("eastern_1900/places.csv") if r["count"] == "Romania 1899"}
+    austrian = {r["region_id"]: float(r["part"]) for r in table("before_1870/places.csv") if r["count"] == "Austria 1857" and r["region_id"][:3] == "ROU"}
+    assert {r for r in austrian if r in kingdom} == {"ROU:Mehedinti", "ROU:Suceava"}
+    assert all(abs(part + kingdom.get(r, 0) - 1) < .002 for r, part in austrian.items())
     # the Austrian part of Silesian in 1857 is Galicia and Austrian Silesia in 1900
     austrian = sum(float(r["part"]) for r in table("eastern_1900/places.csv") if r["count"] in ("Galicia 1900", "Austrian Silesia 1900") and r["region_id"] == "POL:Silesian")
     assert abs(austrian - next(float(r["part"]) for r in table("before_1870/places.csv") if (r["count"], r["region_id"]) == ("Austria 1857", "POL:Silesian"))) < .002

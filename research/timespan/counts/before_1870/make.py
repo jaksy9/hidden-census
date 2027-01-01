@@ -56,8 +56,12 @@ def adds_up(name, parts, total):
 
 
 def covered(state):
-    """Which part of each region lay in this old state. More than 95 % is all of it, less than 5 % nothing."""
+    """Which part of each region lay in this old state. More than 95 % is all of it, less than 5 % nothing. Inside Romania the villages of 1930
+    say it, as they divide the districts there and as in part 5: HYDE gave 7.9 instead of 5.1 % of Mehedinți and 88 instead of 73 % of Suceava to Austria."""
     parts = {r["region_id"]: float(r["of_region"]) for r in table(HERE / "covered.csv") if r["state"] == state}
+    if state == "Austria":
+        parts.update({r["region_id"]: float(r["of_region"]) for r in table(HERE.parent / "eastern_1900" / "covered.csv")
+                      if r["region_id"][:3] == "ROU" and r["land"] in ("Hungary", "Bukovina")})
     return {r: 1 if p > .95 else p for r, p in parts.items() if p >= .05}
 
 

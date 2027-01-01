@@ -1,6 +1,6 @@
 """Which part of every Austrian district of 1857 and of every eastern Prussian Kreis of 1849 lies in which region of today?
 
-We found no map of the districts of 1857 that we may use. So there are two ways, and seats.csv helps in both. It names the town of
+Since 1 January 2027 ../old_maps.py does this better for most of Austria-Hungary. Here are the two ways without a map, and seats.csv helps in both. It names the town of
 every district, with its number in GeoNames (CC BY 4.0) and its region of today.
   by_town: the whole district goes to the region of its town.
   by_cells: every cell of our map belongs to the nearest of these towns, among the towns of the old land that it lay in (LANDS).

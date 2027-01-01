@@ -11,7 +11,7 @@ in GeoNames (CC BY 4.0), in Hungary with the counties of geoBoundaries (CC BY 4.
   Austria: a district of 1868 was put together from several of 1857. A point can only go to a town inside the same border.
   Hungary, Transylvania, Croatia and the Banat: the Kreise of 1857 mostly followed the old counties. A point can go to every town of a Kreis that has a town
   in the same county.
-  A town that the map puts up to 4 km behind the border of its own land belongs to its own land.
+  A town that the map puts up to 4.4 km behind the border of its own land belongs to its own land.
 1900: Galicia, Austrian Silesia and Tyrol by the districts themselves.
 
 How the people of a district are spread inside it: the middle of three ways. by_land: evenly. by_hyde: like the people of HYDE 3.5 in 1800, without the cities that
