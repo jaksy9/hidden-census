@@ -1895,63 +1895,63 @@ Ireland,counties,1841,Wicklow,126143.0,people,count,irecensus
 Ireland,counties,1851,Wicklow,98979.0,people,count,irecensus
 Ireland,counties,1861,Wicklow,86479.0,people,count,irecensus
 Ireland,counties,1871,Wicklow,78697.0,people,count,irecensus
-Scotland,counties,1755,North-east without Aberdeen,189191.0,people,count,kyd
+Scotland,counties,1755,North-east without Aberdeen,189191.0,people,count,sinclair1798
 Scotland,counties,1801,North-east without Aberdeen,181708.1,people,count,parishes1831
-Scotland,counties,1755,Angus,54018.0,people,count,kyd
+Scotland,counties,1755,Angus,54018.0,people,count,sinclair1798
 Scotland,counties,1801,Angus,69355.2,people,count,parishes1831
-Scotland,counties,1755,Argyll and Bute,77024.0,people,count,kyd
+Scotland,counties,1755,Argyll and Bute,77024.0,people,count,sinclair1798
 Scotland,counties,1801,Argyll and Bute,98642.0,people,count,parishes1831
-Scotland,counties,1755,Ayr,59009.0,people,count,kyd
+Scotland,counties,1755,Ayr,59009.0,people,count,sinclair1798
 Scotland,counties,1801,Ayr,84207.0,people,count,parishes1831
-Scotland,counties,1755,Highlands without the Outer Hebrides,142707.0,people,count,kyd
+Scotland,counties,1755,Highlands without the Outer Hebrides,142707.0,people,count,sinclair1798
 Scotland,counties,1801,Highlands without the Outer Hebrides,161455.6,people,count,parishes1831
-Scotland,counties,1755,Orkney,23381.0,people,count,kyd
+Scotland,counties,1755,Orkney,23381.0,people,count,sinclair1798
 Scotland,counties,1801,Orkney,24445.0,people,count,parishes1831
-Scotland,counties,1755,Shetland,15210.0,people,count,kyd
+Scotland,counties,1755,Shetland,15210.0,people,count,sinclair1798
 Scotland,counties,1801,Shetland,22379.0,people,count,parishes1831
-Scotland,counties,1755,Perthshire and Kinross,102315.0,people,count,kyd
+Scotland,counties,1755,Perthshire and Kinross,102315.0,people,count,sinclair1798
 Scotland,counties,1801,Perthshire and Kinross,110586.4,people,count,parishes1831
-Scotland,counties,1755,Stirling,37443.0,people,count,kyd
+Scotland,counties,1755,Stirling,37443.0,people,count,sinclair1798
 Scotland,counties,1801,Stirling,38875.6,people,count,parishes1831
-Scotland,counties,1755,Fife,84586.0,people,count,kyd
+Scotland,counties,1755,Fife,84586.0,people,count,sinclair1798
 Scotland,counties,1801,Fife,98018.3,people,count,parishes1831
-Scotland,counties,1755,South Lanarkshire,36840.0,people,count,kyd
+Scotland,counties,1755,South Lanarkshire,36840.0,people,count,sinclair1798
 Scotland,counties,1801,South Lanarkshire,43704.8,people,count,parishes1831
-Scotland,counties,1755,Renfrewshire,13078.0,people,count,kyd
+Scotland,counties,1755,Renfrewshire,13078.0,people,count,sinclair1798
 Scotland,counties,1801,Renfrewshire,43361.8,people,count,parishes1831
-Scotland,counties,1755,East Lothian,34354.0,people,count,kyd
+Scotland,counties,1755,East Lothian,34354.0,people,count,sinclair1798
 Scotland,counties,1801,East Lothian,36570.8,people,count,parishes1831
-Scotland,counties,1755,Midlothian,14043.0,people,count,kyd
+Scotland,counties,1755,Midlothian,14043.0,people,count,sinclair1798
 Scotland,counties,1801,Midlothian,18266.8,people,count,parishes1831
-Scotland,counties,1755,West Lothian,13802.0,people,count,kyd
+Scotland,counties,1755,West Lothian,13802.0,people,count,sinclair1798
 Scotland,counties,1801,West Lothian,14388.5,people,count,parishes1831
-Scotland,counties,1755,Borders,73123.0,people,count,kyd
+Scotland,counties,1755,Borders,73123.0,people,count,sinclair1798
 Scotland,counties,1801,Borders,80239.6,people,count,parishes1831
-Scotland,counties,1755,Dumfries and Galloway,77459.0,people,count,kyd
+Scotland,counties,1755,Dumfries and Galloway,77459.0,people,count,sinclair1798
 Scotland,counties,1801,Dumfries and Galloway,106726.0,people,count,parishes1831
-Scotland,counties,1755,Aberdeen,19116.0,people,count,kyd
+Scotland,counties,1755,Aberdeen,19116.0,people,count,sinclair1798
 Scotland,counties,1801,Aberdeen,30681.9,people,count,parishes1831
-Scotland,counties,1755,Dundee,14865.0,people,count,kyd
+Scotland,counties,1755,Dundee,14865.0,people,count,sinclair1798
 Scotland,counties,1801,Dundee,29697.8,people,count,parishes1831
-Scotland,counties,1755,Edinburgh,69416.0,people,count,kyd
+Scotland,counties,1755,Edinburgh,69416.0,people,count,sinclair1798
 Scotland,counties,1801,Edinburgh,94728.2,people,count,parishes1831
-Scotland,counties,1755,Falkirk,17707.0,people,count,kyd
+Scotland,counties,1755,Falkirk,17707.0,people,count,sinclair1798
 Scotland,counties,1801,Falkirk,25988.0,people,count,parishes1831
-Scotland,counties,1755,Glasgow,33952.0,people,count,kyd
+Scotland,counties,1755,Glasgow,33952.0,people,count,sinclair1798
 Scotland,counties,1801,Glasgow,89855.4,people,count,parishes1831
-Scotland,counties,1755,North Lanarkshire,16273.0,people,count,kyd
+Scotland,counties,1755,North Lanarkshire,16273.0,people,count,sinclair1798
 Scotland,counties,1801,North Lanarkshire,22148.0,people,count,parishes1831
-Scotland,counties,1755,Inverclyde,8638.0,people,count,kyd
+Scotland,counties,1755,Inverclyde,8638.0,people,count,sinclair1798
 Scotland,counties,1801,Inverclyde,23955.8,people,count,parishes1831
-Scotland,counties,1755,East Renfrewshire,3288.0,people,count,kyd
+Scotland,counties,1755,East Renfrewshire,3288.0,people,count,sinclair1798
 Scotland,counties,1801,East Renfrewshire,6724.1,people,count,parishes1831
-Scotland,counties,1755,West Dunbartonshire,4855.0,people,count,kyd
+Scotland,counties,1755,West Dunbartonshire,4855.0,people,count,sinclair1798
 Scotland,counties,1801,West Dunbartonshire,8724.0,people,count,parishes1831
-Scotland,counties,1755,East Dunbartonshire,5106.0,people,count,kyd
+Scotland,counties,1755,East Dunbartonshire,5106.0,people,count,sinclair1798
 Scotland,counties,1801,East Dunbartonshire,9224.0,people,count,parishes1831
-Scotland,counties,1755,Clackmannanshire,10958.0,people,count,kyd
+Scotland,counties,1755,Clackmannanshire,10958.0,people,count,sinclair1798
 Scotland,counties,1801,Clackmannanshire,12179.7,people,count,parishes1831
-Scotland,counties,1755,Eilean Siar,13623.0,people,count,kyd
+Scotland,counties,1755,Eilean Siar,13623.0,people,count,sinclair1798
 Scotland,counties,1801,Eilean Siar,21582.4,people,count,parishes1831
 Poland,voivodeships,1578,Poznan and Kalisz,591500.0,"people, estimated by historians",estimate,gus
 Poland,voivodeships,1662,Poznan and Kalisz,475300.0,"people, estimated by historians",estimate,gus

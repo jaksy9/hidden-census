@@ -386,7 +386,7 @@ What was wrong is the same everywhere: one number stood for a large old land, or
 
 To repeat it: `bash research/atlas/all.sh open`, then [rows_1800.py](how_it_was_made/rows_1800.py), which says the other steps. The first step needs our private data set. The three scripts named above show every step of the division from this repository alone. `habsburg_1805.py` also shows the test for Slovenia.
 
-Made with the code of commit `03c792fbc0bb03d7eb9a67e94f9359bc53322d10`. Private data set: `acebf945fe2839611fca5a568634226f2df9abfe`.
+Made with the code of commit `f029e4fb2807817aea32dc39ff7091cb7b01b83d`. Private data set: `acebf945fe2839611fca5a568634226f2df9abfe`.
 
 ## How it differs from the full map
 
