@@ -15,15 +15,19 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 OLD = HERE.parents[1] / "research/timespan/counts/before_1870"
-# Three borders between old lands moved between 1805 and 1857, so these districts of 1857 go back to their old land.
+# Two borders between old lands moved between 1805 and 1857, so these districts of 1857 go back to their old land.
 # Southern Styria: the Kreis of Marburg reached north to the river Lassnitz until 1849. F. Posch (Mitteilungen des Steiermärkischen Landesarchivs 18, 1968, pages 105 and 106) names the offices of every Kreis in 1849:
-# Seggau, Arnfels, Eibiswald, Schwanberg and Landsberg stand under Marburg, Radkersburg, Brunnsee, Weinburg and Wildon under Graz
+# Seggau, Ehrenhausen, Arnfels, Eibiswald, Schwanberg and Landsberg stand under Marburg, and Strass, Laubegg, Radkersburg, Brunnsee, Weinburg and Wildon under Graz
 NORTH = "Leibnitz", "Arnfels", "Eibiswald", "Landsberg, Deutsch-"
+# Strass and Laubegg lie left of the Mur, Seggau and Ehrenhausen right of it. So we take the river as the border, and the left bank of the district of Leibnitz stays with Graz: Gabersdorf, St. Veit am Vogau, Obervogau,
+# Strass and Vogau, 4,987 of its 29,360 people in 1869 (Historisches Ortslexikon, Steiermark, part 1, Vienna Institute of Demography 2016, pages 142, 145, 164, 168 and 169).
+# The same book gives a check: the Styria of today had 512,300 people in 1800, and the old land 811,114 in 1801. That leaves 298,800 for its part in Slovenia. Here it has 293,000
+LEFT_BANK = 4987 / 29360
 # Muraköz, the land between Mura and Drava, belonged to the county of Zala in 1805 and to Croatia in 1857
 MURA = "Čakathurn", "Prelog", "Strigovo"
 EDGE = ("SRB:Grad Beograd", "ROU:Mehedinti", "ROU:Suceava")      # the old lands hold only a small part of these regions (11, 8 and below 1 % of their land), so they stay as they were
 # The counties of 1785 in Transylvania, joined to four groups, and the districts of 1857 in each. The reform of 1784 cut the old counties in pieces (Thirring, pages 14 and 15), and the districts of 1857 cross
-# the borders between its counties. In groups this matters little: they grew by 1.19 to 1.34 from 1805 to 1857.
+# the borders between its counties. In groups this matters little: they grew by 1.19 to 1.32 from 1805 to 1857.
 GROUPS = {
     "Transylvania, south-west": ("Alsó-Fehér Gyulafehérvár Hunyad Szeben Nagyszeben Medgyes Szászváros", ("Erstes Wlachen",),
         "Abrudbánya;Algyógy;Blasendorf;Enyed, Gross-;Karlsburg;Tövis;Broos;Déva;Halmágy;Hatszeg;Illye, Maros-;Körösbánya;Puj;Solymos, Maros-;Vajda-Hunyad;Hermannstadt, Stadt;Hermannstadt, Umgebung;Frek;Orlath;Markt-Schelken;Mediasch;Mühlbach;Reussmarkt"),
@@ -136,16 +140,20 @@ def old_lands(counties):
     P, D = printed(), districts()
     styria = between((1801, P["Steiermark", 1801]), (1810, P["Steiermark", 1810]))
     share = (P["Marburg", 1816] + P["Cilly", 1816]) / sum(P[k, 1816] for k in ("Grätz", "Marburg", "Cilly", "Bruck", "Judenburg"))
-    krain = between((1786, P["Krain", 1786]), (1817, sum(P[k, 1817] for k in ("Laibach", "Neustädtl", "Adelsberg"))))
+    # Carniola as it was counted in 1817. The count of 1786 is no second end for a line: Carniola then still held the county of Pazin in Istria (D. Juričić-Čargo, Vjesnik istarskog arhiva 2-3, 1993, page 213), and its people
+    # are in the coast of 1816 here
+    krain = sum(P[k, 1817] for k in ("Laibach", "Neustädtl", "Adelsberg"))
     coast = P["Trieste", 1816] + P["Görz", 1816] + P["Fiume", 1816] - P["Triester Stadtgebiet", 1816]
     ragusa = P["Dalmatien", 1817] - sum(P[k, 1817] for k in ("Zara", "Spalatro", "Makarska", "Cattaro"))
     cs, sb, mf, gw = "Croatia-Slavonia", "Serbia and Temeser Banat", "Serbian-Banat Military Frontier", "Hungary, Grosswardein"
     syrmia = "Vukovar", "Illok", "Ruma"
+    south = of_1857(D, ("Styria", "Marburg", None), ("Styria", "Gratz", NORTH))
+    south["AUT:Steiermark"] -= LEFT_BANK * D["Styria", "Gratz", "Leibnitz"]["AUT:Steiermark"]
     essek = [u for (a, b, u) in D if a == cs and b == "Essek" and u not in syrmia]
     bacs = [u for (a, b, u) in D if a == sb and b.split(",")[0] in ("Zombor", "Neusatz") and u not in syrmia]
     croatian = [u for (a, b, u) in D if a == cs and b in ("Agram", "Warasdin") and u not in MURA]
     assert all(any(k[2] == s for k in D) for s in syrmia + MURA + NORTH)
-    out = [("Styria, south", styria * share, of_1857(D, ("Styria", "Marburg", None), ("Styria", "Gratz", NORTH))), ("Carniola", krain, of_1857(D, ("Carniola", None, None))),
+    out = [("Styria, south", styria * share, south), ("Carniola", krain, of_1857(D, ("Carniola", None, None))),
            ("Görz, Istria and Fiume", coast, of_1857(D, ("Littoral", "Görz", None), ("Littoral", "Istria", None), (cs, "Fiume", None))),
            ("Croatia", P["Das Kroatische Provinzial", 1805] + P["Karlstadt", 1816], of_1857(D, (cs, "Agram", croatian), (cs, "Warasdin", croatian))),
            ("Posega and Veröcz", P["Posega", 1805] + P["Veröcz", 1805], of_1857(D, (cs, "Požega", None), (cs, "Essek", essek))), ("Syrmia", P["Syrmien", 1805], of_1857(D, (cs, "Essek", syrmia), (sb, "Neusatz", syrmia))),
@@ -201,9 +209,9 @@ def units(counties):
 
 
 def slovenia(lands):
-    """Slovenia in 1754 and 1786 after Goehlert, a check from outside: these counts do not go into the map. We take it that southern Styria had the same part of Styria as in 1816, the city of Triest the same part of Görz with Triest
-    as in 1816, and Görz with Triest the same part beside Carniola in 1754 as in 1786. Two parts of Slovenia were not counted in either year: Prekmurje was Hungarian, it stays as around 1805. The coast at Koper and Piran was
-    Venetian (about 44,000 people in 1857), it is missing here."""
+    """Slovenia in 1754 and 1786 after Goehlert, without the coast at Koper and Piran, which was Venetian and not counted. A check from outside: these counts do not go into the map. It is a rough one. We take it that southern
+    Styria had the same part of Styria as in 1816, the city of Triest the same part of Görz with Triest as in 1816, and Görz with Triest the same part beside Carniola in 1754 as in 1786. Each land is divided by its districts of
+    1857, as in the map. Prekmurje was Hungarian and not counted either, it stays as around 1805. Carniola still held the county of Pazin, so its part here is a little too high."""
     P, part, old = printed(), {}, 0.
     for name, n, p in lands:
         part[name] = p.get("SVN:all", 0) / sum(p.values())
@@ -215,6 +223,13 @@ def slovenia(lands):
     both = P["Krayn mit Görz und Gradisca", 1754]
     f = lambda styria, k, g: styria * south * part["Styria, south"] + k * part["Carniola"] + g * inland + old
     return {1754: f(P["Steiermarkt", 1754], both * krain / (krain + goerz), both * goerz / (krain + goerz)), 1786: f(P["Steiermark", 1786], krain, goerz)}
+
+
+def without_coast(lands):
+    "the part of the people of Slovenia around 1805 who did not live on the Venetian coast: the map times this part has the ground of slovenia()"
+    n, p = next((n, p) for name, n, p in lands if name == "Görz, Istria and Fiume")
+    coast = of_1857(districts(), ("Littoral", "Istria", ("Capo d'Istria", "Pirano")))["SVN:all"] * n / sum(p.values())
+    return 1 - coast / sum(n * p.get("SVN:all", 0) / sum(p.values()) for _, n, p in lands)
 
 
 def counties_1805():
@@ -238,4 +253,5 @@ if __name__ == "__main__":
                 print(f"{b:32}{r[b]:12,.0f}{float(now[b]['people']):12,.0f}{float(now[b]['hyde_people']):12,.0f}")
         for c in ("SVN", "HRV", "SRB", "ROU"):
             print(c, f"{sum(v for b, v in r.items() if b[:3] == c):,.0f}")
-        print("3. Slovenia in counts that the map does not know:", {y: round(n) for y, n in slovenia(lands).items()}, "python -m hidden_census people SVN:all 1754 shows the map")
+        print("3. Slovenia without its Venetian coast in counts that the map does not know:", {y: round(n) for y, n in slovenia(lands).items()}, "the map has there",
+              f"{without_coast(lands):.3f} of what `python -m hidden_census people SVN:all 1754` shows")
