@@ -283,8 +283,11 @@ def span(d: pd.DataFrame) -> tuple[float, float, float]:
     """People of several regions of one land together, and the two ends of the range. A part of a shared number cannot be larger than the whole."""
     n, sd = whole(d)
     f = np.exp(om.Z80 * sd)
-    part = d.split.values > 0
-    return n, n / f, min(n * f, float(d.people[~part].sum() * f + d[part].groupby("unit").most.max().sum()) if part.any() else np.inf)
+    high = n * f
+    for _, g in d[d.split.values > 0].groupby("unit"):
+        if len(g) < len(g.mates.iloc[0]):
+            high -= max(0, g.people.sum() * f - g.most.max())
+    return n, n / f, float(high)
 
 
 @lru_cache
