@@ -6,7 +6,7 @@ Step 2 of the [plan](../../../../docs/plan-timespan.md). Parts 1 to 6 left 390 o
 
 Made on 31 December 2026 with an AI model, Claude. No historian has checked it.
 
-Made with: code `0c2c36db63acfcabb4bc41cea4457cc9f47ebcc6`, private data set `23b22bacf1409ea8024e2110dc23243bee309733`, and for China's prefectures `6 China, borders as cells (private).zip` (SHA-256 begins with `6f2b8658e3efa48e`). The grids: `6705bf60cf8cc69f` (GHS-POP 1975), `aa29e843a32a2301` (2000), `b6eec24c613d0787` (2020) and, only for the comparison, `9ee4a4a82efa30ad` (WorldPop 2020).
+Made with: code `15266e2c8037d545ea0f3b479c444cf60f5618b7`, private data set `23b22bacf1409ea8024e2110dc23243bee309733`, and for China's prefectures `6 China, borders as cells (private).zip` (SHA-256 begins with `6f2b8658e3efa48e`). The grids: `6705bf60cf8cc69f` (GHS-POP 1975), `aa29e843a32a2301` (2000), `b6eec24c613d0787` (2020) and, only for the comparison, `9ee4a4a82efa30ad` (WorldPop 2020).
 
 ## What is here
 
@@ -77,7 +77,7 @@ A grid of people is not a count. It takes the censuses by district, moves them t
 | Near | Years | Regions with a number | with one of their own | with a count of their own | Without any |
 |---|---|---|---|---|---|
 | 1850 | 1845 to 1872 | 1,131 | 742 | 704 | Kosovo 30, Bulgaria 27, Romania 23, Bosnia and Herzegovina 15, Albania 11, Korea 9, Greece 8, Turkey 8, Montenegro 6, Serbia 4, Andorra 4, and one each in six countries |
-| 1900 | 1876 to 1920 | 1,269 | 1,077 | 751 | China 4, Andorra 4, Turkey 3, Mongolia 1, Russia 1 |
+| 1900 | 1876 to 1920 | 1,269 | 1,077 | 743 | China 4, Andorra 4, Turkey 3, Mongolia 1, Russia 1 |
 | 1950 | 1926 to 1975 | 1,282 | 1,127 | 828 | none, but China has only 1975 |
 | 2000 | 2000 to 2003 | 1,282 | 1,179 | 735 | none |
 | 2020 | 2018 to 2022 | 1,282 | 1,179 | 735 | none |
