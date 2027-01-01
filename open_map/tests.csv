@@ -43,7 +43,7 @@ Ireland,1790,,27,31,4.7,4.8,6.0,15.7,16.9,yes: python -m hidden_census hide
 Belgium and Luxembourg,1470,,13,332,10.1,9.7,9.7,15.4,12.5,yes: python -m hidden_census hide
 Romania,1772,,8,28,14.4,14.4,14.4,13.0,13.0,yes: python -m hidden_census hide
 Balkans,1525,,9,30,10.9,10.9,10.9,10.5,12.3,yes: python -m hidden_census hide
-Scotland,1755,,29,46,7.7,9.3,9.3,15.7,16.1,yes: python -m hidden_census hide
+Scotland,1755,,29,46,7.6,9.3,9.3,15.9,16.3,yes: python -m hidden_census hide
 Poland,1000,1340,3,578,5.8,7.1,7.1,7.2,7.8,yes: python -m hidden_census hide
 Poland,1340,1000,3,238,8.8,7.9,7.9,10.8,11.4,yes: python -m hidden_census hide
 Poland,1578,,9,72,8.8,8.8,8.8,9.8,10.9,yes: python -m hidden_census hide

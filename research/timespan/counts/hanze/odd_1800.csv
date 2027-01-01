@@ -1,17 +1,18 @@
 region_id,map_1800,year,count,times
-SCO:Glasgow,79600,"1870, not taken",630504,7.92
+SCO:Glasgow,83400,"1870, not taken",630504,7.56
 WAL:Cardiff; WAL:Vale of Glamorgan,15130,"1870, not taken",107686,7.12
 WAL:Blaenau Gwent; WAL:Caerphilly; WAL:Torfaen,20630,"1870, not taken",145658,7.06
 FIN:Central Finland,16300,1870,112824,6.92
 WAL:Swansea,10900,"1870, not taken",73421,6.74
-GRC:Notio Aigaio (57 %); GRC:Voreio Aigaio (68 %),50257,1900,322300,6.41
+GRC:Notio Aigaio (57 %); GRC:Voreio Aigaio (68 %),50200,1900,322300,6.42
 SCO:North Lanarkshire,20700,"1870, not taken",120774,5.83
 "WAL:Merthyr Tydfil; WAL:Rhondda, Cynon, Taff",21210,"1870, not taken",105932,4.99
-ROU:Ialomita,27700,1899,124761,4.50
-MNE:Cetinje (25 %); MNE:Kolašin (32 %); MNE:Nikšic; MNE:Pljevlja (5 %); MNE:Plužine (70 %); MNE:Podgorica (82 %),55691,1900,227841,4.09
+ROU:Ialomita,27200,1899,124761,4.59
+MNE:Cetinje (25 %); MNE:Kolašin (32 %); MNE:Nikšic; MNE:Pljevlja (5 %); MNE:Plužine (70 %); MNE:Podgorica (82 %),55638,1900,227841,4.10
 WAL:Bridgend; WAL:Neath Port Talbot,21370,"1870, not taken",87111,4.08
-GRC:Ionioi Nisoi,55300,1870,212227,3.84
-SCO:Glasgow; SCO:North Lanarkshire; SCO:South Lanarkshire,141700,1851,530169,3.74
+ROU:Braila,39500,1899,158543,4.01
+GRC:Ionioi Nisoi,55100,1870,212227,3.85
+SCO:Glasgow; SCO:North Lanarkshire; SCO:South Lanarkshire,144900,1851,530169,3.66
 WAL:Blaenau Gwent (93 %); WAL:Caerphilly (60 %); WAL:Monmouthshire; WAL:Newport; WAL:Torfaen,47496,1851,157418,3.31
 "WAL:Bridgend; WAL:Caerphilly (40 %); WAL:Cardiff; WAL:Merthyr Tydfil (95 %); WAL:Neath Port Talbot; WAL:Rhondda, Cynon, Taff (99 %); WAL:Swansea; WAL:Vale of Glamorgan",72192,1851,231849,3.21
 SCO:Edinburgh,88900,"1870, not taken",273159,3.07
@@ -23,6 +24,6 @@ POL:Silesian (21 %),82604,1857,215536,2.61
 SCO:Angus; SCO:Dundee,92000,"1870, not taken",239310,2.60
 WAL:Monmouthshire; WAL:Newport,31040,"1870, not taken",80550,2.60
 SCO:Falkirk,24300,"1870, not taken",61950,2.55
-BGR:Smolyan (24 %),12243,1881,11039,0.90
-BGR:Burgas (84 %),106426,1881,95251,0.89
-GRC:Stereá Elláda,673000,1852,234180,0.35
+BGR:Burgas (84 %),105588,1881,95251,0.90
+BGR:Smolyan (24 %),12219,1881,11039,0.90
+GRC:Stereá Elláda,671000,1852,234180,0.35
