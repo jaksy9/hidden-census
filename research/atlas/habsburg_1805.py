@@ -3,7 +3,8 @@
     python research/atlas/habsburg_1805.py      shows the checks and the result. Needs only this repository
 
 Before, HYDE divided these lands, and most of them had no count at all: Carniola, southern Styria, Istria, Dalmatia, civil Croatia and the whole Military Frontier.
-Now every old land has the people of a printed count (habsburg_printed.csv: Hassel 1823, Thirring 1938, Goehlert 1854). Inside the land they are divided by its districts of 1857
+Now every old land has the people of a printed count (habsburg_printed.csv: Hassel 1823 and Thirring 1938, and hungary1805.txt: Schwartner 1811; Goehlert 1854 is only for the test). The numbers of 1816 and 1817 stand for 1805 unchanged, because Styria
+shrank in between (open_map/README.md, "What stays weak"). Inside the land they are divided by its districts of 1857
 (research/timespan/counts/before_1870). So we take it that the districts of one old land grew alike between about 1805 and 1857.
 """
 import csv

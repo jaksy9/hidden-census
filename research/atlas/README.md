@@ -17,7 +17,7 @@ The pictures on this page are of 28 December 2026, so the repairs of 1 January 2
 
 ![Our rule and HYDE on hidden counts](atlas_tests.png)
 
-We hid 51 old counts of 22 countries, one after the other, and worked them out from the other counts. The settings were chosen on the other countries only. Our rule was closer to the hidden count than HYDE in 47 of 51. Averaged over the countries, it puts 9.7 % of the people into the wrong region, HYDE 15.2 %. HYDE is as good as we are, or better, for France and Austria in 1700, Korea in 1432 and Romania in 1772. (Worked out again on 1 January 2027. The pictures are older.)
+We hid 51 old counts of 22 countries, one after the other, and worked them out from the other counts. The settings were chosen on the other countries only. Our rule was closer to the hidden count than HYDE in 47 of 51. Averaged over the countries, it puts 9.7 % of the people into the wrong region, HYDE 15.2 %. HYDE is as good as we are, or better, for France and Austria in 1700, Korea in 1432 and Romania in 1772. (Worked out again on 1 January 2027. The pictures are older.) Before the second repair of that day it was 10.0 % and 46 of 51. **Nearly all of this gain is not from the repair.** The setting for a country is the one that does best on all others, and with the new numbers another setting wins for two countries without any new count: the Netherlands go from 15.2 to 7.2 % in 1500 and from 6.6 to 9.0 % in 1650, Austria from 4.4 to 3.3 % in 1527 and from 5.5 to 1.4 % in 1700. With the old values for these two it would still be 10.0 %.
 
 ![Our rule, the closest count copied, and HYDE, by country](test_by_country.png)
 
@@ -56,7 +56,7 @@ These had no old count by region, or a single rough one. Now they have:
 |---|---|---|
 | Kingdom of Hungary (today Hungary, Slovakia, Transylvania and the Banat, parts of Serbia, Croatia and Ukraine) | 1495 by county | Kubinyi 1996, from the tax accounts of the king's treasurer |
 | the same, without Transylvania and most of Croatia | 1805 by county | Schwartner 1811 |
-| Slovenia, Croatia, northern Serbia, Transylvania and the Banat | 1785 to 1817 by old land, moved to 1800 and divided by their districts of 1857 ([habsburg_1805.py](habsburg_1805.py)) | Hassel 1823, Thirring 1938, Schwartner 1811; the numbers and pages: [habsburg_printed.csv](habsburg_printed.csv) |
+| Slovenia, Croatia, northern Serbia, Transylvania and the Banat | 1785 to 1817 by old land, set to 1805 (those of 1816 and 1817 unchanged), moved to 1800 by 0.6 % a year and divided by their districts of 1857 ([habsburg_1805.py](habsburg_1805.py)) | Hassel 1823, Thirring 1938, Schwartner 1811; the numbers and pages: [habsburg_printed.csv](habsburg_printed.csv) |
 | Bohemia | 1702 by district (salt census, people over ten years old); 1820 by district | Czech Wikipedia after Maur and Píšová 1994; Ponfikl 1822 |
 | Moravia | 1775 by district | Schwoy 1793 and 1794 |
 | Wales | 1801 by county, and all of Wales in 1292, 1536, 1620 and 1770 | census report of 1861, Demography of Wales |
