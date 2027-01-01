@@ -78,7 +78,7 @@ ALB:Berat,Berat,Balkans,1300,18700,6590,53000,15500,no old count,,
 ALB:Berat,Berat,Balkans,1400,17900,6380,50100,15500,no old count,,
 ALB:Berat,Berat,Balkans,1500,17700,6300,49700,15500,no old count,,
 ALB:Berat,Berat,Balkans,1600,23100,8200,64800,15500,no old count,,
-ALB:Berat,Berat,Balkans,1700,20300,6980,59200,23300,no old count,,
+ALB:Berat,Berat,Balkans,1700,20300,6970,59200,23300,no old count,,
 ALB:Berat,Berat,Balkans,1800,32300,11100,93900,31700,no old count,,
 ALB:Dibër,Dibër,Balkans,1000,13000,4840,35100,10200,before the first count,1525,525
 ALB:Dibër,Dibër,Balkans,1100,12700,4730,34000,10200,before the first count,1525,425
@@ -97,15 +97,15 @@ ALB:Elbasan,Elbasan,Balkans,1400,28200,14000,57000,23500,before the first count,
 ALB:Elbasan,Elbasan,Balkans,1500,28000,15200,51500,23500,count within 60 years,1525,25
 ALB:Elbasan,Elbasan,Balkans,1600,36500,18900,70500,23500,before the first count,1525,75
 ALB:Elbasan,Elbasan,Balkans,1700,32400,15300,68900,35300,before the first count,1525,175
-ALB:Elbasan,Elbasan,Balkans,1800,51500,23000,115000,48700,before the first count,1525,275
+ALB:Elbasan,Elbasan,Balkans,1800,51400,23000,115000,48700,before the first count,1525,275
 ALB:Fier,Fier,Balkans,1000,23900,9260,61900,23100,no old count,,
 ALB:Fier,Fier,Balkans,1100,22700,8600,59900,23100,no old count,,
 ALB:Fier,Fier,Balkans,1200,24000,8980,64300,23100,no old count,,
 ALB:Fier,Fier,Balkans,1300,26700,10200,69600,23100,no old count,,
 ALB:Fier,Fier,Balkans,1400,25600,9950,66100,23100,no old count,,
-ALB:Fier,Fier,Balkans,1500,25400,9830,65600,23100,no old count,,
+ALB:Fier,Fier,Balkans,1500,25400,9830,65500,23100,no old count,,
 ALB:Fier,Fier,Balkans,1600,33200,12900,85700,23100,no old count,,
-ALB:Fier,Fier,Balkans,1700,29300,11000,78000,34600,no old count,,
+ALB:Fier,Fier,Balkans,1700,29300,11000,77900,34600,no old count,,
 ALB:Fier,Fier,Balkans,1800,46700,17600,124000,48600,no old count,,
 ALB:Gjirokastër,Gjirokastër,Balkans,1000,14100,5320,37300,8440,before the first count,1525,525
 ALB:Gjirokastër,Gjirokastër,Balkans,1100,14100,5360,36800,8440,before the first count,1525,425
@@ -120,8 +120,8 @@ ALB:Korçë,Korçë,Balkans,1000,22500,9400,54100,18600,before the first count,1
 ALB:Korçë,Korçë,Balkans,1100,21800,9110,52100,18600,before the first count,1525,425
 ALB:Korçë,Korçë,Balkans,1200,23100,9760,54900,18600,before the first count,1525,325
 ALB:Korçë,Korçë,Balkans,1300,25600,11500,56600,18600,before the first count,1525,225
-ALB:Korçë,Korçë,Balkans,1400,24300,11800,50400,18600,before the first count,1525,125
-ALB:Korçë,Korçë,Balkans,1500,24200,12900,45600,18600,count within 60 years,1525,25
+ALB:Korçë,Korçë,Balkans,1400,24300,11800,50300,18600,before the first count,1525,125
+ALB:Korçë,Korçë,Balkans,1500,24200,12900,45500,18600,count within 60 years,1525,25
 ALB:Korçë,Korçë,Balkans,1600,31600,16000,62400,18600,before the first count,1525,75
 ALB:Korçë,Korçë,Balkans,1700,28200,13000,61500,27900,before the first count,1525,175
 ALB:Korçë,Korçë,Balkans,1800,44600,19400,103000,39200,before the first count,1525,275
@@ -131,12 +131,12 @@ ALB:Kukës,Kukës,Balkans,1200,15300,5940,39500,11300,before the first count,152
 ALB:Kukës,Kukës,Balkans,1300,17000,7120,40800,10600,before the first count,1525,225
 ALB:Kukës,Kukës,Balkans,1400,15800,7090,35300,10500,before the first count,1525,125
 ALB:Kukës,Kukës,Balkans,1500,16000,8010,32000,10600,count within 60 years,1525,25
-ALB:Kukës,Kukës,Balkans,1600,19900,9320,42400,10700,before the first count,1525,75
+ALB:Kukës,Kukës,Balkans,1600,19900,9310,42400,10700,before the first count,1525,75
 ALB:Kukës,Kukës,Balkans,1700,16800,6970,40600,15800,before the first count,1525,175
 ALB:Kukës,Kukës,Balkans,1800,26100,10200,67200,21500,before the first count,1525,275
 ALB:Lezhë,Lezhë,Balkans,1000,11500,4130,31800,9870,before the first count,1525,525
 ALB:Lezhë,Lezhë,Balkans,1100,11000,3980,30500,9870,before the first count,1525,425
-ALB:Lezhë,Lezhë,Balkans,1200,11700,4270,32000,9870,before the first count,1525,325
+ALB:Lezhë,Lezhë,Balkans,1200,11700,4270,31900,9870,before the first count,1525,325
 ALB:Lezhë,Lezhë,Balkans,1300,12900,5080,32700,9870,before the first count,1525,225
 ALB:Lezhë,Lezhë,Balkans,1400,12300,5230,28700,9870,before the first count,1525,125
 ALB:Lezhë,Lezhë,Balkans,1500,12200,5810,25500,9870,count within 60 years,1525,25
@@ -168,7 +168,7 @@ ALB:Vlorë,Vlorë,Balkans,1300,19800,7070,55300,14900,no old count,,
 ALB:Vlorë,Vlorë,Balkans,1400,18800,6800,52100,14900,no old count,,
 ALB:Vlorë,Vlorë,Balkans,1500,18700,6760,51900,14900,no old count,,
 ALB:Vlorë,Vlorë,Balkans,1600,24200,8710,67300,14900,no old count,,
-ALB:Vlorë,Vlorë,Balkans,1700,21300,7410,61300,22400,no old count,,
+ALB:Vlorë,Vlorë,Balkans,1700,21300,7400,61300,22400,no old count,,
 ALB:Vlorë,Vlorë,Balkans,1800,33600,11700,96800,30000,no old count,,
 BGR:Blagoevgrad,Blagoevgrad,Balkans,1000,53600,26100,110000,40900,before the first count,1525,525
 BGR:Blagoevgrad,Blagoevgrad,Balkans,1100,55600,27500,112000,44400,before the first count,1525,425
@@ -177,7 +177,7 @@ BGR:Blagoevgrad,Blagoevgrad,Balkans,1300,70200,37400,132000,51000,before the fir
 BGR:Blagoevgrad,Blagoevgrad,Balkans,1400,59400,32800,108000,28500,before the first count,1525,125
 BGR:Blagoevgrad,Blagoevgrad,Balkans,1500,63800,38500,106000,41100,count within 60 years,1525,25
 BGR:Blagoevgrad,Blagoevgrad,Balkans,1600,83900,48900,144000,63900,before the first count,1525,75
-BGR:Blagoevgrad,Blagoevgrad,Balkans,1700,73400,39400,136000,63900,before the first count,1525,175
+BGR:Blagoevgrad,Blagoevgrad,Balkans,1700,73300,39400,136000,63900,before the first count,1525,175
 BGR:Blagoevgrad,Blagoevgrad,Balkans,1800,109000,55600,214000,103000,before the first count,1525,275
 BGR:Burgas,Burgas,Balkans,1000,59500,29500,120000,51600,before the first count,1525,525
 BGR:Burgas,Burgas,Balkans,1100,60400,30200,121000,55300,before the first count,1525,425
@@ -185,7 +185,7 @@ BGR:Burgas,Burgas,Balkans,1200,71800,36600,141000,59300,before the first count,1
 BGR:Burgas,Burgas,Balkans,1300,74600,40100,139000,63900,before the first count,1525,225
 BGR:Burgas,Burgas,Balkans,1400,61600,34200,111000,35700,before the first count,1525,125
 BGR:Burgas,Burgas,Balkans,1500,64700,39100,107000,51300,count within 60 years,1525,25
-BGR:Burgas,Burgas,Balkans,1600,90300,53100,154000,79600,before the first count,1525,75
+BGR:Burgas,Burgas,Balkans,1600,90200,53100,154000,79600,before the first count,1525,75
 BGR:Burgas,Burgas,Balkans,1700,84700,46500,154000,79800,before the first count,1525,175
 BGR:Burgas,Burgas,Balkans,1800,127000,66100,242000,121000,before the first count,1525,275
 BGR:Dobrich,Dobrich,Balkans,1000,25600,10900,59800,25800,before the first count,1525,525
@@ -199,16 +199,16 @@ BGR:Dobrich,Dobrich,Balkans,1700,44400,22100,89400,40900,before the first count,
 BGR:Dobrich,Dobrich,Balkans,1800,69700,33000,147000,64600,before the first count,1525,275
 BGR:Gabrovo,Gabrovo,Balkans,1000,15800,6100,40700,17000,before the first count,1525,525
 BGR:Gabrovo,Gabrovo,Balkans,1100,15800,6200,40500,18500,before the first count,1525,425
-BGR:Gabrovo,Gabrovo,Balkans,1200,18400,7410,45600,19800,before the first count,1525,325
+BGR:Gabrovo,Gabrovo,Balkans,1200,18400,7400,45600,19800,before the first count,1525,325
 BGR:Gabrovo,Gabrovo,Balkans,1300,18500,7850,43600,21200,before the first count,1525,225
 BGR:Gabrovo,Gabrovo,Balkans,1400,14600,6420,33000,11700,before the first count,1525,125
 BGR:Gabrovo,Gabrovo,Balkans,1500,14600,7180,29600,17000,count within 60 years,1525,25
 BGR:Gabrovo,Gabrovo,Balkans,1600,23800,11500,49200,26600,before the first count,1525,75
 BGR:Gabrovo,Gabrovo,Balkans,1700,27200,12400,59600,26600,before the first count,1525,175
 BGR:Gabrovo,Gabrovo,Balkans,1800,42600,18400,98800,42600,before the first count,1525,275
-BGR:Haskovo,Haskovo,Balkans,1000,34600,15600,76500,27300,before the first count,1525,525
+BGR:Haskovo,Haskovo,Balkans,1000,34600,15600,76400,27300,before the first count,1525,525
 BGR:Haskovo,Haskovo,Balkans,1100,35800,16400,78000,29700,before the first count,1525,425
-BGR:Haskovo,Haskovo,Balkans,1200,43000,20200,91300,31800,before the first count,1525,325
+BGR:Haskovo,Haskovo,Balkans,1200,43000,20200,91200,31800,before the first count,1525,325
 BGR:Haskovo,Haskovo,Balkans,1300,45400,22600,91000,34100,before the first count,1525,225
 BGR:Haskovo,Haskovo,Balkans,1400,38000,19700,73400,18800,before the first count,1525,125
 BGR:Haskovo,Haskovo,Balkans,1500,41000,23400,71700,27300,count within 60 years,1525,25
@@ -219,7 +219,7 @@ BGR:Kardzhali,Kardzhali,Balkans,1000,28300,12300,65000,21500,before the first co
 BGR:Kardzhali,Kardzhali,Balkans,1100,29300,13000,66300,23400,before the first count,1525,425
 BGR:Kardzhali,Kardzhali,Balkans,1200,34900,15900,76800,25000,before the first count,1525,325
 BGR:Kardzhali,Kardzhali,Balkans,1300,36800,17700,76500,26800,before the first count,1525,225
-BGR:Kardzhali,Kardzhali,Balkans,1400,31000,15600,61700,14800,before the first count,1525,125
+BGR:Kardzhali,Kardzhali,Balkans,1400,31000,15600,61600,14800,before the first count,1525,125
 BGR:Kardzhali,Kardzhali,Balkans,1500,33100,18400,59600,21500,count within 60 years,1525,25
 BGR:Kardzhali,Kardzhali,Balkans,1600,43800,23300,82200,33600,before the first count,1525,75
 BGR:Kardzhali,Kardzhali,Balkans,1700,38400,18600,79200,33600,before the first count,1525,175
@@ -244,14 +244,14 @@ BGR:Lovech,Lovech,Balkans,1700,34200,16200,72000,29900,before the first count,15
 BGR:Lovech,Lovech,Balkans,1800,53600,24200,119000,47800,before the first count,1525,275
 BGR:Montana,Montana,Balkans,1000,21100,8710,51400,21600,before the first count,1525,525
 BGR:Montana,Montana,Balkans,1100,21300,8880,51200,23500,before the first count,1525,425
-BGR:Montana,Montana,Balkans,1200,25200,10800,58700,25200,before the first count,1525,325
+BGR:Montana,Montana,Balkans,1200,25100,10800,58700,25200,before the first count,1525,325
 BGR:Montana,Montana,Balkans,1300,24800,11100,55200,27900,before the first count,1525,225
 BGR:Montana,Montana,Balkans,1400,21000,9890,44500,16200,before the first count,1525,125
 BGR:Montana,Montana,Balkans,1500,20900,10900,40200,23800,count within 60 years,1525,25
 BGR:Montana,Montana,Balkans,1600,33400,17100,65400,35100,before the first count,1525,75
 BGR:Montana,Montana,Balkans,1700,38500,18700,79400,36100,before the first count,1525,175
 BGR:Montana,Montana,Balkans,1800,61200,28300,132000,58400,before the first count,1525,275
-BGR:Pazardzhik,Pazardzhik,Balkans,1000,42500,19900,90800,34700,before the first count,1525,525
+BGR:Pazardzhik,Pazardzhik,Balkans,1000,42500,19900,90700,34700,before the first count,1525,525
 BGR:Pazardzhik,Pazardzhik,Balkans,1100,44000,20900,92500,37700,before the first count,1525,425
 BGR:Pazardzhik,Pazardzhik,Balkans,1200,53000,25800,109000,40400,before the first count,1525,325
 BGR:Pazardzhik,Pazardzhik,Balkans,1300,56000,28900,109000,43400,before the first count,1525,225
@@ -261,14 +261,14 @@ BGR:Pazardzhik,Pazardzhik,Balkans,1600,66800,37800,118000,54200,before the first
 BGR:Pazardzhik,Pazardzhik,Balkans,1700,58000,30100,112000,54200,before the first count,1525,175
 BGR:Pazardzhik,Pazardzhik,Balkans,1800,86200,42300,176000,87500,before the first count,1525,275
 BGR:Pernik,Pernik,Balkans,1000,15800,6110,40700,16800,before the first count,1525,525
-BGR:Pernik,Pernik,Balkans,1100,15800,6210,40500,18300,before the first count,1525,425
+BGR:Pernik,Pernik,Balkans,1100,15800,6200,40500,18300,before the first count,1525,425
 BGR:Pernik,Pernik,Balkans,1200,18300,7390,45500,20200,before the first count,1525,325
 BGR:Pernik,Pernik,Balkans,1300,18900,8060,44300,21100,before the first count,1525,225
 BGR:Pernik,Pernik,Balkans,1400,14600,6430,33000,11700,before the first count,1525,125
 BGR:Pernik,Pernik,Balkans,1500,14600,7170,29600,16900,count within 60 years,1525,25
 BGR:Pernik,Pernik,Balkans,1600,23700,11400,49000,26300,before the first count,1525,75
 BGR:Pernik,Pernik,Balkans,1700,27200,12400,59600,26300,before the first count,1525,175
-BGR:Pernik,Pernik,Balkans,1800,42600,18300,98700,41700,before the first count,1525,275
+BGR:Pernik,Pernik,Balkans,1800,42500,18300,98700,41700,before the first count,1525,275
 BGR:Pleven,Pleven,Balkans,1000,34600,15600,76500,38100,before the first count,1525,525
 BGR:Pleven,Pleven,Balkans,1100,34700,15900,76100,41500,before the first count,1525,425
 BGR:Pleven,Pleven,Balkans,1200,41000,19200,87800,44500,before the first count,1525,325
@@ -277,7 +277,7 @@ BGR:Pleven,Pleven,Balkans,1400,33500,17000,65800,27800,before the first count,15
 BGR:Pleven,Pleven,Balkans,1500,33500,18600,60100,40800,count within 60 years,1525,25
 BGR:Pleven,Pleven,Balkans,1600,54000,29600,98400,61200,before the first count,1525,75
 BGR:Pleven,Pleven,Balkans,1700,62000,32500,118000,62400,before the first count,1525,175
-BGR:Pleven,Pleven,Balkans,1800,97900,49100,195000,99900,before the first count,1525,275
+BGR:Pleven,Pleven,Balkans,1800,97800,49100,195000,99900,before the first count,1525,275
 BGR:Plovdiv,Plovdiv,Balkans,1000,91000,48100,172000,78000,before the first count,1525,525
 BGR:Plovdiv,Plovdiv,Balkans,1100,93900,50200,176000,84800,before the first count,1525,425
 BGR:Plovdiv,Plovdiv,Balkans,1200,114000,62200,210000,90700,before the first count,1525,325
@@ -299,14 +299,14 @@ BGR:Razgrad,Razgrad,Balkans,1800,44800,19500,103000,43000,before the first count
 BGR:Ruse,Ruse,Balkans,1000,28400,12400,65200,31300,before the first count,1525,525
 BGR:Ruse,Ruse,Balkans,1100,28600,12600,64900,34100,before the first count,1525,425
 BGR:Ruse,Ruse,Balkans,1200,34000,15400,75200,36500,before the first count,1525,325
-BGR:Ruse,Ruse,Balkans,1300,33800,16000,71100,40000,before the first count,1525,225
+BGR:Ruse,Ruse,Balkans,1300,33700,16000,71100,40000,before the first count,1525,225
 BGR:Ruse,Ruse,Balkans,1400,27900,13800,56500,22800,before the first count,1525,125
 BGR:Ruse,Ruse,Balkans,1500,28100,15300,51700,33400,count within 60 years,1525,25
 BGR:Ruse,Ruse,Balkans,1600,45300,24300,84700,50300,before the first count,1525,75
 BGR:Ruse,Ruse,Balkans,1700,51800,26400,102000,51200,before the first count,1525,175
 BGR:Ruse,Ruse,Balkans,1800,82200,40000,169000,87200,before the first count,1525,275
 BGR:Shumen,Shumen,Balkans,1000,21800,9040,52700,22800,before the first count,1525,525
-BGR:Shumen,Shumen,Balkans,1100,22000,9200,52400,24800,before the first count,1525,425
+BGR:Shumen,Shumen,Balkans,1100,22000,9190,52400,24800,before the first count,1525,425
 BGR:Shumen,Shumen,Balkans,1200,25400,10900,59200,26600,before the first count,1525,325
 BGR:Shumen,Shumen,Balkans,1300,25600,11600,56700,28500,before the first count,1525,225
 BGR:Shumen,Shumen,Balkans,1400,20200,9470,43200,15700,before the first count,1525,125
@@ -326,7 +326,7 @@ BGR:Silistra,Silistra,Balkans,1800,47100,20700,107000,44100,before the first cou
 BGR:Sliven,Sliven,Balkans,1000,30900,13700,69800,24400,before the first count,1525,525
 BGR:Sliven,Sliven,Balkans,1100,32000,14400,71200,26600,before the first count,1525,425
 BGR:Sliven,Sliven,Balkans,1200,38500,17800,83300,28400,before the first count,1525,325
-BGR:Sliven,Sliven,Balkans,1300,40700,19900,83100,30500,before the first count,1525,225
+BGR:Sliven,Sliven,Balkans,1300,40700,19900,83000,30500,before the first count,1525,225
 BGR:Sliven,Sliven,Balkans,1400,34100,17400,66900,16800,before the first count,1525,125
 BGR:Sliven,Sliven,Balkans,1500,36800,20700,65300,24400,count within 60 years,1525,25
 BGR:Sliven,Sliven,Balkans,1600,48600,26300,89900,38200,before the first count,1525,75
@@ -337,7 +337,7 @@ BGR:Smolyan,Smolyan,Balkans,1100,27000,11800,61900,22600,before the first count,
 BGR:Smolyan,Smolyan,Balkans,1200,32000,14300,71500,24200,before the first count,1525,325
 BGR:Smolyan,Smolyan,Balkans,1300,33600,15900,70800,26000,before the first count,1525,225
 BGR:Smolyan,Smolyan,Balkans,1400,28000,13800,56600,14300,before the first count,1525,125
-BGR:Smolyan,Smolyan,Balkans,1500,29700,16300,54300,20800,count within 60 years,1525,25
+BGR:Smolyan,Smolyan,Balkans,1500,29700,16300,54200,20800,count within 60 years,1525,25
 BGR:Smolyan,Smolyan,Balkans,1600,39500,20700,75400,32500,before the first count,1525,75
 BGR:Smolyan,Smolyan,Balkans,1700,34900,16600,73200,32500,before the first count,1525,175
 BGR:Smolyan,Smolyan,Balkans,1800,50700,22600,114000,45600,before the first count,1525,275
@@ -375,11 +375,11 @@ BGR:Varna,Varna,Balkans,1300,52000,26500,102000,65000,before the first count,152
 BGR:Varna,Varna,Balkans,1400,40500,21200,77300,35800,before the first count,1525,125
 BGR:Varna,Varna,Balkans,1500,40500,23100,71000,52000,count within 60 years,1525,25
 BGR:Varna,Varna,Balkans,1600,66600,37600,118000,81300,before the first count,1525,75
-BGR:Varna,Varna,Balkans,1700,75800,41000,140000,81300,before the first count,1525,175
+BGR:Varna,Varna,Balkans,1700,75800,40900,140000,81300,before the first count,1525,175
 BGR:Varna,Varna,Balkans,1800,118000,61300,229000,127000,before the first count,1525,275
 BGR:Veliko Tarnovo,Veliko Tarnovo,Balkans,1000,32800,14700,73300,34600,before the first count,1525,525
 BGR:Veliko Tarnovo,Veliko Tarnovo,Balkans,1100,33000,14900,73000,37600,before the first count,1525,425
-BGR:Veliko Tarnovo,Veliko Tarnovo,Balkans,1200,38500,17800,83200,40200,before the first count,1525,325
+BGR:Veliko Tarnovo,Veliko Tarnovo,Balkans,1200,38400,17800,83200,40200,before the first count,1525,325
 BGR:Veliko Tarnovo,Veliko Tarnovo,Balkans,1300,38600,18700,79400,43500,before the first count,1525,225
 BGR:Veliko Tarnovo,Veliko Tarnovo,Balkans,1400,30900,15500,61500,24200,before the first count,1525,125
 BGR:Veliko Tarnovo,Veliko Tarnovo,Balkans,1500,31000,17100,56200,35300,count within 60 years,1525,25
@@ -389,7 +389,7 @@ BGR:Veliko Tarnovo,Veliko Tarnovo,Balkans,1800,90500,44800,183000,89600,before t
 BGR:Vidin,Vidin,Balkans,1000,15800,6130,40800,15900,before the first count,1525,525
 BGR:Vidin,Vidin,Balkans,1100,15900,6240,40600,17400,before the first count,1525,425
 BGR:Vidin,Vidin,Balkans,1200,18500,7480,45900,20200,before the first count,1525,325
-BGR:Vidin,Vidin,Balkans,1300,19400,8310,45300,20500,before the first count,1525,225
+BGR:Vidin,Vidin,Balkans,1300,19400,8310,45200,20500,before the first count,1525,225
 BGR:Vidin,Vidin,Balkans,1400,15300,6830,34400,11900,before the first count,1525,125
 BGR:Vidin,Vidin,Balkans,1500,15200,7520,30600,17400,count within 60 years,1525,25
 BGR:Vidin,Vidin,Balkans,1600,24200,11700,50000,25700,before the first count,1525,75
@@ -407,7 +407,7 @@ BGR:Vratsa,Vratsa,Balkans,1800,79200,38300,164000,77300,before the first count,1
 BGR:Yambol,Yambol,Balkans,1000,32100,14300,71900,23600,before the first count,1525,525
 BGR:Yambol,Yambol,Balkans,1100,33300,15100,73600,25600,before the first count,1525,425
 BGR:Yambol,Yambol,Balkans,1200,39800,18500,85700,27400,before the first count,1525,325
-BGR:Yambol,Yambol,Balkans,1300,42200,20800,85700,29500,before the first count,1525,225
+BGR:Yambol,Yambol,Balkans,1300,42200,20800,85600,29500,before the first count,1525,225
 BGR:Yambol,Yambol,Balkans,1400,35700,18300,69500,16200,before the first count,1525,125
 BGR:Yambol,Yambol,Balkans,1500,38500,21800,67900,23600,count within 60 years,1525,25
 BGR:Yambol,Yambol,Balkans,1600,50500,27500,92900,36800,before the first count,1525,75
@@ -437,8 +437,8 @@ BIH:Central Bosnia,Central Bosnia,Balkans,1200,22600,9500,53900,29700,before the
 BIH:Central Bosnia,Central Bosnia,Balkans,1300,23800,10600,53300,31200,before the first count,1525,225
 BIH:Central Bosnia,Central Bosnia,Balkans,1400,21700,10300,45800,32700,before the first count,1525,125
 BIH:Central Bosnia,Central Bosnia,Balkans,1500,21400,11200,41000,34200,count within 60 years,1525,25
-BIH:Central Bosnia,Central Bosnia,Balkans,1600,33300,17000,65200,41800,before the first count,1525,75
-BIH:Central Bosnia,Central Bosnia,Balkans,1700,40700,19900,83000,41800,before the first count,1525,175
+BIH:Central Bosnia,Central Bosnia,Balkans,1600,33300,17000,65100,41800,before the first count,1525,75
+BIH:Central Bosnia,Central Bosnia,Balkans,1700,40600,19900,83000,41800,before the first count,1525,175
 BIH:Central Bosnia,Central Bosnia,Balkans,1800,66300,31100,141000,65500,before the first count,1525,275
 BIH:Doboj,Doboj,Balkans,1000,13600,5080,36200,13300,before the first count,1525,525
 BIH:Doboj,Doboj,Balkans,1100,13400,5050,35500,14100,before the first count,1525,425
@@ -462,9 +462,9 @@ BIH:Herzegovina-Neretva,Herzegovina-Neretva,Balkans,1000,18400,7360,46000,22100,
 BIH:Herzegovina-Neretva,Herzegovina-Neretva,Balkans,1100,17800,7160,44400,23300,before the first count,1525,425
 BIH:Herzegovina-Neretva,Herzegovina-Neretva,Balkans,1200,19400,7910,47600,24600,before the first count,1525,325
 BIH:Herzegovina-Neretva,Herzegovina-Neretva,Balkans,1300,20200,8700,46700,25900,before the first count,1525,225
-BIH:Herzegovina-Neretva,Herzegovina-Neretva,Balkans,1400,18100,8320,39400,27100,before the first count,1525,125
+BIH:Herzegovina-Neretva,Herzegovina-Neretva,Balkans,1400,18100,8310,39400,27100,before the first count,1525,125
 BIH:Herzegovina-Neretva,Herzegovina-Neretva,Balkans,1500,17500,8890,34600,28400,count within 60 years,1525,25
-BIH:Herzegovina-Neretva,Herzegovina-Neretva,Balkans,1600,27600,13700,55800,34700,before the first count,1525,75
+BIH:Herzegovina-Neretva,Herzegovina-Neretva,Balkans,1600,27600,13700,55700,34700,before the first count,1525,75
 BIH:Herzegovina-Neretva,Herzegovina-Neretva,Balkans,1700,34300,16300,72100,34700,before the first count,1525,175
 BIH:Herzegovina-Neretva,Herzegovina-Neretva,Balkans,1800,54300,24500,120000,46400,before the first count,1525,275
 BIH:Sarajevo,Sarajevo,Balkans,1000,11000,3940,30900,12800,before the first count,1525,525
@@ -474,26 +474,26 @@ BIH:Sarajevo,Sarajevo,Balkans,1300,12700,4990,32400,15000,before the first count
 BIH:Sarajevo,Sarajevo,Balkans,1400,11800,5010,27800,15700,before the first count,1525,125
 BIH:Sarajevo,Sarajevo,Balkans,1500,11800,5630,24900,16500,count within 60 years,1525,25
 BIH:Sarajevo,Sarajevo,Balkans,1600,18300,8440,39600,20100,before the first count,1525,75
-BIH:Sarajevo,Sarajevo,Balkans,1700,22300,9770,50700,20100,before the first count,1525,175
+BIH:Sarajevo,Sarajevo,Balkans,1700,22300,9760,50700,20100,before the first count,1525,175
 BIH:Sarajevo,Sarajevo,Balkans,1800,36700,15300,87700,37600,before the first count,1525,275
 BIH:Sarajevo-romanija,Sarajevo-romanija,Balkans,1000,8880,3010,26200,11800,before the first count,1525,525
 BIH:Sarajevo-romanija,Sarajevo-romanija,Balkans,1100,8550,2900,25200,12500,before the first count,1525,425
 BIH:Sarajevo-romanija,Sarajevo-romanija,Balkans,1200,9260,3210,26700,13200,before the first count,1525,325
-BIH:Sarajevo-romanija,Sarajevo-romanija,Balkans,1300,9540,3510,25900,13900,before the first count,1525,225
+BIH:Sarajevo-romanija,Sarajevo-romanija,Balkans,1300,9530,3510,25900,13900,before the first count,1525,225
 BIH:Sarajevo-romanija,Sarajevo-romanija,Balkans,1400,8490,3360,21400,14500,before the first count,1525,125
-BIH:Sarajevo-romanija,Sarajevo-romanija,Balkans,1500,8120,3610,18300,15200,count within 60 years,1525,25
+BIH:Sarajevo-romanija,Sarajevo-romanija,Balkans,1500,8110,3610,18300,15200,count within 60 years,1525,25
 BIH:Sarajevo-romanija,Sarajevo-romanija,Balkans,1600,12900,5570,29800,18600,before the first count,1525,75
 BIH:Sarajevo-romanija,Sarajevo-romanija,Balkans,1700,16100,6630,39200,18600,before the first count,1525,175
 BIH:Sarajevo-romanija,Sarajevo-romanija,Balkans,1800,25100,9680,65200,21400,before the first count,1525,275
 BIH:Trebinje,Trebinje,Balkans,1000,7850,2580,23900,7270,before the first count,1525,525
-BIH:Trebinje,Trebinje,Balkans,1100,7730,2560,23400,7690,before the first count,1525,425
+BIH:Trebinje,Trebinje,Balkans,1100,7730,2560,23300,7690,before the first count,1525,425
 BIH:Trebinje,Trebinje,Balkans,1200,8310,2800,24600,8100,before the first count,1525,325
 BIH:Trebinje,Trebinje,Balkans,1300,8590,3090,23900,8520,before the first count,1525,225
 BIH:Trebinje,Trebinje,Balkans,1400,7620,2950,19700,8930,before the first count,1525,125
 BIH:Trebinje,Trebinje,Balkans,1500,7340,3200,16800,9350,count within 60 years,1525,25
 BIH:Trebinje,Trebinje,Balkans,1600,11600,4910,27400,11400,before the first count,1525,75
 BIH:Trebinje,Trebinje,Balkans,1700,14400,5780,35900,11400,before the first count,1525,175
-BIH:Trebinje,Trebinje,Balkans,1800,22700,8570,60400,14700,before the first count,1525,275
+BIH:Trebinje,Trebinje,Balkans,1800,22700,8560,60400,14700,before the first count,1525,275
 BIH:Tuzla,Tuzla,Balkans,1000,20300,8310,49800,22000,before the first count,1525,525
 BIH:Tuzla,Tuzla,Balkans,1100,19900,8190,48500,23200,before the first count,1525,425
 BIH:Tuzla,Tuzla,Balkans,1200,22300,9320,53200,24500,before the first count,1525,325
@@ -501,17 +501,17 @@ BIH:Tuzla,Tuzla,Balkans,1300,23800,10600,53400,25800,before the first count,1525
 BIH:Tuzla,Tuzla,Balkans,1400,22300,10600,46800,27000,before the first count,1525,125
 BIH:Tuzla,Tuzla,Balkans,1500,22600,11900,42800,28300,count within 60 years,1525,25
 BIH:Tuzla,Tuzla,Balkans,1600,34300,17600,66900,34600,before the first count,1525,75
-BIH:Tuzla,Tuzla,Balkans,1700,41100,20100,83700,34600,before the first count,1525,175
+BIH:Tuzla,Tuzla,Balkans,1700,41000,20100,83700,34600,before the first count,1525,175
 BIH:Tuzla,Tuzla,Balkans,1800,69900,33100,148000,71500,before the first count,1525,275
 BIH:Una-Sana,Una-Sana,Balkans,1000,30400,13400,68800,41400,before the first count,1525,525
 BIH:Una-Sana,Una-Sana,Balkans,1100,29200,12900,66100,43800,before the first count,1525,425
 BIH:Una-Sana,Una-Sana,Balkans,1200,32100,14400,71600,46200,before the first count,1525,325
 BIH:Una-Sana,Una-Sana,Balkans,1300,33500,15900,70600,48500,before the first count,1525,225
-BIH:Una-Sana,Una-Sana,Balkans,1400,30400,15200,60700,50900,before the first count,1525,125
+BIH:Una-Sana,Una-Sana,Balkans,1400,30400,15200,60600,50900,before the first count,1525,125
 BIH:Una-Sana,Una-Sana,Balkans,1500,29600,16200,54000,53300,count within 60 years,1525,25
 BIH:Una-Sana,Una-Sana,Balkans,1600,46400,24900,86300,65100,before the first count,1525,75
 BIH:Una-Sana,Una-Sana,Balkans,1700,57200,29600,110000,65100,before the first count,1525,175
-BIH:Una-Sana,Una-Sana,Balkans,1800,91600,45500,185000,90700,before the first count,1525,275
+BIH:Una-Sana,Una-Sana,Balkans,1800,91600,45400,185000,90700,before the first count,1525,275
 BIH:Vlasenica,Vlasenica,Balkans,1000,10800,3840,30400,13500,before the first count,1525,525
 BIH:Vlasenica,Vlasenica,Balkans,1100,10500,3730,29300,14200,before the first count,1525,425
 BIH:Vlasenica,Vlasenica,Balkans,1200,11500,4170,31500,15000,before the first count,1525,325
@@ -529,7 +529,7 @@ BIH:West Bosnia,West Bosnia,Balkans,1400,21200,10000,44900,39000,before the firs
 BIH:West Bosnia,West Bosnia,Balkans,1500,20200,10400,38900,40800,count within 60 years,1525,25
 BIH:West Bosnia,West Bosnia,Balkans,1600,32200,16400,63400,49800,before the first count,1525,75
 BIH:West Bosnia,West Bosnia,Balkans,1700,40500,19800,82700,49800,before the first count,1525,175
-BIH:West Bosnia,West Bosnia,Balkans,1800,62500,29000,135000,53400,before the first count,1525,275
+BIH:West Bosnia,West Bosnia,Balkans,1800,62400,29000,135000,53400,before the first count,1525,275
 BIH:West Herzegovina,West Herzegovina,Balkans,1000,5160,1510,17600,4120,before the first count,1525,525
 BIH:West Herzegovina,West Herzegovina,Balkans,1100,5150,1530,17300,4350,before the first count,1525,425
 BIH:West Herzegovina,West Herzegovina,Balkans,1200,5660,1730,18500,4590,before the first count,1525,325
@@ -541,7 +541,7 @@ BIH:West Herzegovina,West Herzegovina,Balkans,1700,10500,3910,28000,6470,before 
 BIH:West Herzegovina,West Herzegovina,Balkans,1800,17200,6070,48900,14300,before the first count,1525,275
 BIH:Zenica-Doboj,Zenica-Doboj,Balkans,1000,14700,5610,38600,15300,before the first count,1525,525
 BIH:Zenica-Doboj,Zenica-Doboj,Balkans,1100,14400,5540,37600,16100,before the first count,1525,425
-BIH:Zenica-Doboj,Zenica-Doboj,Balkans,1200,16000,6250,40800,17000,before the first count,1525,325
+BIH:Zenica-Doboj,Zenica-Doboj,Balkans,1200,16000,6240,40800,17000,before the first count,1525,325
 BIH:Zenica-Doboj,Zenica-Doboj,Balkans,1300,16900,7040,40500,17900,before the first count,1525,225
 BIH:Zenica-Doboj,Zenica-Doboj,Balkans,1400,15600,6950,34800,18700,before the first count,1525,125
 BIH:Zenica-Doboj,Zenica-Doboj,Balkans,1500,15500,7730,31200,19600,count within 60 years,1525,25
@@ -555,11 +555,11 @@ GRC:Anatoliki Makedonia kai Thraki,Anatoliki Makedonia kai Thraki,Balkans,1300,9
 GRC:Anatoliki Makedonia kai Thraki,Anatoliki Makedonia kai Thraki,Balkans,1400,90000,52400,155000,56300,before the first count,1525,125
 GRC:Anatoliki Makedonia kai Thraki,Anatoliki Makedonia kai Thraki,Balkans,1500,94100,59200,150000,63000,count within 60 years,1525,25
 GRC:Anatoliki Makedonia kai Thraki,Anatoliki Makedonia kai Thraki,Balkans,1600,115000,69700,190000,94400,before the first count,1525,75
-GRC:Anatoliki Makedonia kai Thraki,Anatoliki Makedonia kai Thraki,Balkans,1700,108000,61100,190000,94400,before the first count,1525,175
+GRC:Anatoliki Makedonia kai Thraki,Anatoliki Makedonia kai Thraki,Balkans,1700,108000,61100,189000,94400,before the first count,1525,175
 GRC:Anatoliki Makedonia kai Thraki,Anatoliki Makedonia kai Thraki,Balkans,1800,161000,87100,296000,136000,before the first count,1525,275
 GRC:Dytiki Ellada,Dytiki Ellada,Balkans,1000,86700,47900,157000,66300,before the first count,1525,525
 GRC:Dytiki Ellada,Dytiki Ellada,Balkans,1100,89600,50100,160000,71600,before the first count,1525,425
-GRC:Dytiki Ellada,Dytiki Ellada,Balkans,1200,108000,61500,190000,77600,before the first count,1525,325
+GRC:Dytiki Ellada,Dytiki Ellada,Balkans,1200,108000,61400,190000,77600,before the first count,1525,325
 GRC:Dytiki Ellada,Dytiki Ellada,Balkans,1300,115000,69700,190000,82900,before the first count,1525,225
 GRC:Dytiki Ellada,Dytiki Ellada,Balkans,1400,108000,68200,170000,59700,before the first count,1525,125
 GRC:Dytiki Ellada,Dytiki Ellada,Balkans,1500,117000,80600,169000,66300,count within 60 years,1525,25
@@ -571,8 +571,8 @@ GRC:Dytiki Makedonia,Dytiki Makedonia,Balkans,1100,47300,22800,98300,37100,befor
 GRC:Dytiki Makedonia,Dytiki Makedonia,Balkans,1200,55100,27000,112000,40100,before the first count,1525,325
 GRC:Dytiki Makedonia,Dytiki Makedonia,Balkans,1300,57700,29900,111000,42800,before the first count,1525,225
 GRC:Dytiki Makedonia,Dytiki Makedonia,Balkans,1400,53000,28800,97400,31300,before the first count,1525,125
-GRC:Dytiki Makedonia,Dytiki Makedonia,Balkans,1500,55200,32700,93000,34700,count within 60 years,1525,25
-GRC:Dytiki Makedonia,Dytiki Makedonia,Balkans,1600,67300,38100,119000,51300,before the first count,1525,75
+GRC:Dytiki Makedonia,Dytiki Makedonia,Balkans,1500,55100,32700,93000,34700,count within 60 years,1525,25
+GRC:Dytiki Makedonia,Dytiki Makedonia,Balkans,1600,67200,38000,119000,51300,before the first count,1525,75
 GRC:Dytiki Makedonia,Dytiki Makedonia,Balkans,1700,63200,33200,120000,51700,before the first count,1525,175
 GRC:Dytiki Makedonia,Dytiki Makedonia,Balkans,1800,94200,46900,189000,72600,before the first count,1525,275
 GRC:Ionioi Nisoi,Ionioi Nisoi,Balkans,1000,26800,10600,67600,26700,no old count,,
@@ -580,7 +580,7 @@ GRC:Ionioi Nisoi,Ionioi Nisoi,Balkans,1100,27100,10700,68800,28800,no old count,
 GRC:Ionioi Nisoi,Ionioi Nisoi,Balkans,1200,32600,13000,81700,31300,no old count,,
 GRC:Ionioi Nisoi,Ionioi Nisoi,Balkans,1300,33800,13700,83700,33400,no old count,,
 GRC:Ionioi Nisoi,Ionioi Nisoi,Balkans,1400,30800,12400,76200,24000,no old count,,
-GRC:Ionioi Nisoi,Ionioi Nisoi,Balkans,1500,32200,13200,79000,26700,no old count,,
+GRC:Ionioi Nisoi,Ionioi Nisoi,Balkans,1500,32200,13100,79000,26700,no old count,,
 GRC:Ionioi Nisoi,Ionioi Nisoi,Balkans,1600,39000,15700,97200,40100,no old count,,
 GRC:Ionioi Nisoi,Ionioi Nisoi,Balkans,1700,36800,14500,93000,40100,no old count,,
 GRC:Ionioi Nisoi,Ionioi Nisoi,Balkans,1800,55200,21600,141000,58600,no old count,,
@@ -605,7 +605,7 @@ GRC:Kentriki Makedonia,Kentriki Makedonia,Balkans,1800,347000,210000,576000,3380
 GRC:Kriti,Kriti,Balkans,1000,55000,25100,121000,48800,no old count,,
 GRC:Kriti,Kriti,Balkans,1100,56000,25500,123000,52700,no old count,,
 GRC:Kriti,Kriti,Balkans,1200,66300,30300,145000,57100,no old count,,
-GRC:Kriti,Kriti,Balkans,1300,69000,32100,148000,61000,no old count,,
+GRC:Kriti,Kriti,Balkans,1300,68900,32100,148000,61000,no old count,,
 GRC:Kriti,Kriti,Balkans,1400,62500,29000,135000,43900,no old count,,
 GRC:Kriti,Kriti,Balkans,1500,65100,30500,139000,48800,no old count,,
 GRC:Kriti,Kriti,Balkans,1600,79600,36900,172000,73200,no old count,,
@@ -614,7 +614,7 @@ GRC:Kriti,Kriti,Balkans,1800,112000,50800,248000,102000,no old count,,
 GRC:Notio Aigaio,Notio Aigaio,Balkans,1000,23700,9130,61300,19800,no old count,,
 GRC:Notio Aigaio,Notio Aigaio,Balkans,1100,24100,9280,62800,21400,no old count,,
 GRC:Notio Aigaio,Notio Aigaio,Balkans,1200,28400,11000,73300,23200,no old count,,
-GRC:Notio Aigaio,Notio Aigaio,Balkans,1300,29600,11600,75400,24800,no old count,,
+GRC:Notio Aigaio,Notio Aigaio,Balkans,1300,29600,11600,75300,24800,no old count,,
 GRC:Notio Aigaio,Notio Aigaio,Balkans,1400,26800,10500,68400,17800,no old count,,
 GRC:Notio Aigaio,Notio Aigaio,Balkans,1500,27800,11000,70400,19800,no old count,,
 GRC:Notio Aigaio,Notio Aigaio,Balkans,1600,34500,13500,88200,29700,no old count,,
@@ -623,17 +623,17 @@ GRC:Notio Aigaio,Notio Aigaio,Balkans,1800,49500,18900,130000,43000,no old count
 GRC:Peloponnisos,Peloponnisos,Balkans,1000,96000,56700,163000,64300,before the first count,1525,525
 GRC:Peloponnisos,Peloponnisos,Balkans,1100,99900,60000,166000,69500,before the first count,1525,425
 GRC:Peloponnisos,Peloponnisos,Balkans,1200,120000,72600,197000,75300,before the first count,1525,325
-GRC:Peloponnisos,Peloponnisos,Balkans,1300,128000,83600,197000,80400,before the first count,1525,225
+GRC:Peloponnisos,Peloponnisos,Balkans,1300,128000,83500,197000,80400,before the first count,1525,225
 GRC:Peloponnisos,Peloponnisos,Balkans,1400,120000,82500,176000,57900,before the first count,1525,125
 GRC:Peloponnisos,Peloponnisos,Balkans,1500,131000,99300,172000,64300,count within 60 years,1525,25
 GRC:Peloponnisos,Peloponnisos,Balkans,1600,143000,103000,198000,96500,before the first count,1525,75
-GRC:Peloponnisos,Peloponnisos,Balkans,1700,116000,76300,175000,96500,before the first count,1525,175
+GRC:Peloponnisos,Peloponnisos,Balkans,1700,116000,76200,175000,96500,before the first count,1525,175
 GRC:Peloponnisos,Peloponnisos,Balkans,1800,167000,104000,269000,137000,before the first count,1525,275
 GRC:Stereá Elláda,Stereá Elláda,Balkans,1000,276000,174000,436000,335000,before the first count,1525,525
 GRC:Stereá Elláda,Stereá Elláda,Balkans,1100,274000,174000,430000,362000,before the first count,1525,425
 GRC:Stereá Elláda,Stereá Elláda,Balkans,1200,323000,206000,507000,392000,before the first count,1525,325
 GRC:Stereá Elláda,Stereá Elláda,Balkans,1300,326000,220000,483000,419000,before the first count,1525,225
-GRC:Stereá Elláda,Stereá Elláda,Balkans,1400,286000,198000,414000,301000,before the first count,1525,125
+GRC:Stereá Elláda,Stereá Elláda,Balkans,1400,286000,198000,413000,301000,before the first count,1525,125
 GRC:Stereá Elláda,Stereá Elláda,Balkans,1500,287000,212000,389000,335000,count within 60 years,1525,25
 GRC:Stereá Elláda,Stereá Elláda,Balkans,1600,393000,285000,540000,502000,before the first count,1525,75
 GRC:Stereá Elláda,Stereá Elláda,Balkans,1700,435000,306000,618000,502000,before the first count,1525,175
@@ -647,12 +647,12 @@ GRC:Thessalia,Thessalia,Balkans,1500,76300,50900,114000,72100,count within 60 ye
 GRC:Thessalia,Thessalia,Balkans,1600,105000,67800,163000,108000,before the first count,1525,75
 GRC:Thessalia,Thessalia,Balkans,1700,116000,70700,189000,108000,before the first count,1525,175
 GRC:Thessalia,Thessalia,Balkans,1800,179000,104000,305000,158000,before the first count,1525,275
-GRC:Voreio Aigaio,Voreio Aigaio,Balkans,1000,15200,5290,43600,10900,no old count,,
+GRC:Voreio Aigaio,Voreio Aigaio,Balkans,1000,15200,5280,43600,10900,no old count,,
 GRC:Voreio Aigaio,Voreio Aigaio,Balkans,1100,15600,5390,44800,11700,no old count,,
 GRC:Voreio Aigaio,Voreio Aigaio,Balkans,1200,18000,6300,51600,12700,no old count,,
 GRC:Voreio Aigaio,Voreio Aigaio,Balkans,1300,18800,6650,53300,13600,no old count,,
 GRC:Voreio Aigaio,Voreio Aigaio,Balkans,1400,17000,6010,48300,9770,no old count,,
-GRC:Voreio Aigaio,Voreio Aigaio,Balkans,1500,17600,6260,49600,10900,no old count,,
+GRC:Voreio Aigaio,Voreio Aigaio,Balkans,1500,17600,6260,49500,10900,no old count,,
 GRC:Voreio Aigaio,Voreio Aigaio,Balkans,1600,22200,7820,63000,16300,no old count,,
 GRC:Voreio Aigaio,Voreio Aigaio,Balkans,1700,21500,7500,61800,16300,no old count,,
 GRC:Voreio Aigaio,Voreio Aigaio,Balkans,1800,32500,11200,94400,23900,no old count,,
@@ -667,7 +667,7 @@ HRV:Bjelovarsko-bilogorska,Bjelovarsko-bilogorska,Balkans,1700,41600,27200,63500
 HRV:Bjelovarsko-bilogorska,Bjelovarsko-bilogorska,Balkans,1800,63600,47400,85400,32600,count within 60 years,1800,0
 HRV:Brodsko-Posavska,Brodsko-Posavska,Balkans,1000,34700,15900,75700,18600,before the first count,1495,495
 HRV:Brodsko-Posavska,Brodsko-Posavska,Balkans,1100,34600,16000,75000,19700,before the first count,1495,395
-HRV:Brodsko-Posavska,Brodsko-Posavska,Balkans,1200,39000,18400,82900,20800,before the first count,1495,295
+HRV:Brodsko-Posavska,Brodsko-Posavska,Balkans,1200,39000,18400,83000,20800,before the first count,1495,295
 HRV:Brodsko-Posavska,Brodsko-Posavska,Balkans,1300,42500,21300,84500,21800,before the first count,1495,195
 HRV:Brodsko-Posavska,Brodsko-Posavska,Balkans,1400,40500,21600,75700,22900,before the first count,1495,95
 HRV:Brodsko-Posavska,Brodsko-Posavska,Balkans,1500,43300,25500,73600,24000,count within 60 years,1495,5
@@ -746,9 +746,9 @@ HRV:Primorsko-Goranska,Primorsko-Goranska,Balkans,1500,47900,27600,83200,34200,b
 HRV:Primorsko-Goranska,Primorsko-Goranska,Balkans,1600,67100,41100,109000,41700,before the first count,1800,200
 HRV:Primorsko-Goranska,Primorsko-Goranska,Balkans,1700,71700,47900,107000,41700,before the first count,1800,100
 HRV:Primorsko-Goranska,Primorsko-Goranska,Balkans,1800,109000,83700,142000,58700,count within 60 years,1800,0
-HRV:Sisacko-Moslavacka,Sisacko-Moslavacka,Balkans,1000,39700,18600,84700,19900,before the first count,1495,495
+HRV:Sisacko-Moslavacka,Sisacko-Moslavacka,Balkans,1000,39700,18600,84800,19900,before the first count,1495,495
 HRV:Sisacko-Moslavacka,Sisacko-Moslavacka,Balkans,1100,38700,18200,82300,21000,before the first count,1495,395
-HRV:Sisacko-Moslavacka,Sisacko-Moslavacka,Balkans,1200,42100,20100,88400,22200,before the first count,1495,295
+HRV:Sisacko-Moslavacka,Sisacko-Moslavacka,Balkans,1200,42100,20100,88500,22200,before the first count,1495,295
 HRV:Sisacko-Moslavacka,Sisacko-Moslavacka,Balkans,1300,43900,22100,86900,23300,before the first count,1495,195
 HRV:Sisacko-Moslavacka,Sisacko-Moslavacka,Balkans,1400,39400,21000,74000,24500,before the first count,1495,95
 HRV:Sisacko-Moslavacka,Sisacko-Moslavacka,Balkans,1500,42700,25100,72800,25600,count within 60 years,1495,5
@@ -824,8 +824,8 @@ KOS:Dečani,Dečani,Balkans,1200,2260,524,9790,5340,before the first count,1525,
 KOS:Dečani,Dečani,Balkans,1300,2440,616,9640,2150,before the first count,1525,225
 KOS:Dečani,Dečani,Balkans,1400,2180,614,7770,1670,before the first count,1525,125
 KOS:Dečani,Dečani,Balkans,1500,2240,752,6690,2150,count within 60 years,1525,25
-KOS:Dečani,Dečani,Balkans,1600,2840,858,9410,2630,before the first count,1525,75
-KOS:Dečani,Dečani,Balkans,1700,2580,653,10200,2630,before the first count,1525,175
+KOS:Dečani,Dečani,Balkans,1600,2840,857,9410,2630,before the first count,1525,75
+KOS:Dečani,Dečani,Balkans,1700,2570,653,10200,2630,before the first count,1525,175
 KOS:Dečani,Dečani,Balkans,1800,3660,812,16500,3100,before the first count,1525,275
 KOS:Dragaš,Dragaš,Balkans,1000,1930,415,9020,1010,before the first count,1525,525
 KOS:Dragaš,Dragaš,Balkans,1100,2660,645,11000,1110,before the first count,1525,425
@@ -833,7 +833,7 @@ KOS:Dragaš,Dragaš,Balkans,1200,2410,570,10200,3160,before the first count,1525
 KOS:Dragaš,Dragaš,Balkans,1300,2650,689,10200,1290,before the first count,1525,225
 KOS:Dragaš,Dragaš,Balkans,1400,2470,719,8470,1010,before the first count,1525,125
 KOS:Dragaš,Dragaš,Balkans,1500,2630,918,7540,1290,count within 60 years,1525,25
-KOS:Dragaš,Dragaš,Balkans,1600,3190,996,10200,1570,before the first count,1525,75
+KOS:Dragaš,Dragaš,Balkans,1600,3190,995,10200,1570,before the first count,1525,75
 KOS:Dragaš,Dragaš,Balkans,1700,2790,726,10700,1590,before the first count,1525,175
 KOS:Dragaš,Dragaš,Balkans,1800,4290,1010,18300,3060,before the first count,1525,275
 KOS:Glogovac,Glogovac,Balkans,1000,2930,724,11900,2590,before the first count,1525,525
@@ -842,7 +842,7 @@ KOS:Glogovac,Glogovac,Balkans,1200,3730,1010,13800,8250,before the first count,1
 KOS:Glogovac,Glogovac,Balkans,1300,4090,1210,13800,3330,before the first count,1525,225
 KOS:Glogovac,Glogovac,Balkans,1400,3750,1230,11500,2590,before the first count,1525,125
 KOS:Glogovac,Glogovac,Balkans,1500,3960,1520,10300,3330,count within 60 years,1525,25
-KOS:Glogovac,Glogovac,Balkans,1600,4860,1690,14000,4070,before the first count,1525,75
+KOS:Glogovac,Glogovac,Balkans,1600,4850,1690,14000,4070,before the first count,1525,75
 KOS:Glogovac,Glogovac,Balkans,1700,4220,1250,14300,4070,before the first count,1525,175
 KOS:Glogovac,Glogovac,Balkans,1800,6460,1730,24100,6490,before the first count,1525,275
 KOS:Gnjilane,Gnjilane,Balkans,1000,5970,1820,19500,6270,before the first count,1525,525
@@ -855,7 +855,7 @@ KOS:Gnjilane,Gnjilane,Balkans,1600,9400,3810,23200,9860,before the first count,1
 KOS:Gnjilane,Gnjilane,Balkans,1700,8340,2950,23600,9860,before the first count,1525,175
 KOS:Gnjilane,Gnjilane,Balkans,1800,12300,3960,38000,12700,before the first count,1525,275
 KOS:Istok,Istok,Balkans,1000,4300,1200,15500,3890,before the first count,1525,525
-KOS:Istok,Istok,Balkans,1100,6590,2090,20800,4260,before the first count,1525,425
+KOS:Istok,Istok,Balkans,1100,6590,2090,20700,4260,before the first count,1525,425
 KOS:Istok,Istok,Balkans,1200,5440,1640,18000,12400,before the first count,1525,325
 KOS:Istok,Istok,Balkans,1300,5940,1940,18100,5010,before the first count,1525,225
 KOS:Istok,Istok,Balkans,1400,5410,1940,15100,3890,before the first count,1525,125
@@ -888,7 +888,7 @@ KOS:Kosovo Polje,Kosovo Polje,Balkans,1300,899,158,5120,679,before the first cou
 KOS:Kosovo Polje,Kosovo Polje,Balkans,1400,832,169,4080,528,before the first count,1525,125
 KOS:Kosovo Polje,Kosovo Polje,Balkans,1500,889,229,3460,679,count within 60 years,1525,25
 KOS:Kosovo Polje,Kosovo Polje,Balkans,1600,1080,240,4870,830,before the first count,1525,75
-KOS:Kosovo Polje,Kosovo Polje,Balkans,1700,931,162,5340,830,before the first count,1525,175
+KOS:Kosovo Polje,Kosovo Polje,Balkans,1700,930,162,5340,830,before the first count,1525,175
 KOS:Kosovo Polje,Kosovo Polje,Balkans,1800,1450,223,9460,1490,before the first count,1525,275
 KOS:Kosovska Kamenica,Kosovska Kamenica,Balkans,1000,6070,1860,19800,6650,before the first count,1525,525
 KOS:Kosovska Kamenica,Kosovska Kamenica,Balkans,1100,9400,3270,27100,7280,before the first count,1525,425
@@ -899,7 +899,7 @@ KOS:Kosovska Kamenica,Kosovska Kamenica,Balkans,1500,7400,3230,16900,8550,count 
 KOS:Kosovska Kamenica,Kosovska Kamenica,Balkans,1600,9290,3750,23000,10400,before the first count,1525,75
 KOS:Kosovska Kamenica,Kosovska Kamenica,Balkans,1700,8280,2920,23400,10400,before the first count,1525,175
 KOS:Kosovska Kamenica,Kosovska Kamenica,Balkans,1800,12100,3880,37500,12200,before the first count,1525,275
-KOS:Kosovska Mitrovica,Kosovska Mitrovica,Balkans,1000,2930,723,11800,2520,before the first count,1525,525
+KOS:Kosovska Mitrovica,Kosovska Mitrovica,Balkans,1000,2920,723,11800,2520,before the first count,1525,525
 KOS:Kosovska Mitrovica,Kosovska Mitrovica,Balkans,1100,4510,1290,15800,2750,before the first count,1525,425
 KOS:Kosovska Mitrovica,Kosovska Mitrovica,Balkans,1200,3740,1010,13800,8020,before the first count,1525,325
 KOS:Kosovska Mitrovica,Kosovska Mitrovica,Balkans,1300,4110,1220,13900,3230,before the first count,1525,225
@@ -908,7 +908,7 @@ KOS:Kosovska Mitrovica,Kosovska Mitrovica,Balkans,1500,4010,1540,10400,3230,coun
 KOS:Kosovska Mitrovica,Kosovska Mitrovica,Balkans,1600,4920,1720,14100,3950,before the first count,1525,75
 KOS:Kosovska Mitrovica,Kosovska Mitrovica,Balkans,1700,4290,1270,14500,3950,before the first count,1525,175
 KOS:Kosovska Mitrovica,Kosovska Mitrovica,Balkans,1800,6540,1760,24300,6600,before the first count,1525,275
-KOS:Leposavić,Leposavić,Balkans,1000,3590,948,13600,3810,before the first count,1525,525
+KOS:Leposavić,Leposavić,Balkans,1000,3590,947,13600,3810,before the first count,1525,525
 KOS:Leposavić,Leposavić,Balkans,1100,5370,1610,17900,4170,before the first count,1525,425
 KOS:Leposavić,Leposavić,Balkans,1200,4380,1240,15400,12100,before the first count,1525,325
 KOS:Leposavić,Leposavić,Balkans,1300,4660,1430,15200,4900,before the first count,1525,225
@@ -917,11 +917,11 @@ KOS:Leposavić,Leposavić,Balkans,1500,4150,1610,10700,4900,count within 60 year
 KOS:Leposavić,Leposavić,Balkans,1600,5270,1870,14800,5990,before the first count,1525,75
 KOS:Leposavić,Leposavić,Balkans,1700,4770,1460,15600,5990,before the first count,1525,175
 KOS:Leposavić,Leposavić,Balkans,1800,6760,1840,24800,5820,before the first count,1525,275
-KOS:Lipljan,Lipljan,Balkans,1000,4560,1290,16100,3970,before the first count,1525,525
+KOS:Lipljan,Lipljan,Balkans,1000,4550,1290,16100,3970,before the first count,1525,525
 KOS:Lipljan,Lipljan,Balkans,1100,7070,2290,21900,4340,before the first count,1525,425
 KOS:Lipljan,Lipljan,Balkans,1200,5840,1800,19000,12700,before the first count,1525,325
 KOS:Lipljan,Lipljan,Balkans,1300,6430,2150,19200,5100,before the first count,1525,225
-KOS:Lipljan,Lipljan,Balkans,1400,5930,2170,16200,3970,before the first count,1525,125
+KOS:Lipljan,Lipljan,Balkans,1400,5920,2170,16200,3970,before the first count,1525,125
 KOS:Lipljan,Lipljan,Balkans,1500,6300,2670,14900,5100,count within 60 years,1525,25
 KOS:Lipljan,Lipljan,Balkans,1600,7680,2980,19800,6230,before the first count,1525,75
 KOS:Lipljan,Lipljan,Balkans,1700,6650,2220,19900,6230,before the first count,1525,175
@@ -936,18 +936,18 @@ KOS:Mališevo,Mališevo,Balkans,1600,2920,888,9600,2460,before the first count,1
 KOS:Mališevo,Mališevo,Balkans,1700,2540,641,10100,2460,before the first count,1525,175
 KOS:Mališevo,Mališevo,Balkans,1800,3890,881,17100,3910,before the first count,1525,275
 KOS:Novo Brdo,Novo Brdo,Balkans,1000,605,80,4570,712,before the first count,1525,525
-KOS:Novo Brdo,Novo Brdo,Balkans,1100,930,152,5690,780,before the first count,1525,425
+KOS:Novo Brdo,Novo Brdo,Balkans,1100,929,152,5690,780,before the first count,1525,425
 KOS:Novo Brdo,Novo Brdo,Balkans,1200,741,111,4950,2270,before the first count,1525,325
 KOS:Novo Brdo,Novo Brdo,Balkans,1300,788,131,4740,916,before the first count,1525,225
 KOS:Novo Brdo,Novo Brdo,Balkans,1400,693,132,3650,712,before the first count,1525,125
 KOS:Novo Brdo,Novo Brdo,Balkans,1500,698,166,2940,916,count within 60 years,1525,25
-KOS:Novo Brdo,Novo Brdo,Balkans,1600,887,183,4300,1120,before the first count,1525,75
+KOS:Novo Brdo,Novo Brdo,Balkans,1600,887,183,4290,1120,before the first count,1525,75
 KOS:Novo Brdo,Novo Brdo,Balkans,1700,800,136,4700,1120,before the first count,1525,175
 KOS:Novo Brdo,Novo Brdo,Balkans,1800,1140,171,7560,1110,before the first count,1525,275
 KOS:Obilić,Obilić,Balkans,1000,716,103,5000,558,before the first count,1525,525
 KOS:Obilić,Obilić,Balkans,1100,1120,198,6340,610,before the first count,1525,425
 KOS:Obilić,Obilić,Balkans,1200,937,155,5660,1780,before the first count,1525,325
-KOS:Obilić,Obilić,Balkans,1300,1050,196,5610,717,before the first count,1525,225
+KOS:Obilić,Obilić,Balkans,1300,1050,196,5600,717,before the first count,1525,225
 KOS:Obilić,Obilić,Balkans,1400,983,213,4540,558,before the first count,1525,125
 KOS:Obilić,Obilić,Balkans,1500,1070,291,3920,717,count within 60 years,1525,25
 KOS:Obilić,Obilić,Balkans,1600,1280,302,5440,876,before the first count,1525,75
@@ -959,7 +959,7 @@ KOS:Orahovac,Orahovac,Balkans,1200,4280,1210,15200,8940,before the first count,1
 KOS:Orahovac,Orahovac,Balkans,1300,4720,1450,15300,3600,before the first count,1525,225
 KOS:Orahovac,Orahovac,Balkans,1400,4350,1480,12800,2800,before the first count,1525,125
 KOS:Orahovac,Orahovac,Balkans,1500,4620,1840,11600,3600,count within 60 years,1525,25
-KOS:Orahovac,Orahovac,Balkans,1600,5640,2040,15600,4410,before the first count,1525,75
+KOS:Orahovac,Orahovac,Balkans,1600,5640,2030,15600,4410,before the first count,1525,75
 KOS:Orahovac,Orahovac,Balkans,1700,4880,1500,15900,4410,before the first count,1525,175
 KOS:Orahovac,Orahovac,Balkans,1800,7540,2120,26800,7530,before the first count,1525,275
 KOS:Peć,Peć,Balkans,1000,5230,1540,17800,4690,before the first count,1525,525
@@ -976,10 +976,10 @@ KOS:Podujevo,Podujevo,Balkans,1100,8240,2770,24500,5260,before the first count,1
 KOS:Podujevo,Podujevo,Balkans,1200,6810,2190,21200,15300,before the first count,1525,325
 KOS:Podujevo,Podujevo,Balkans,1300,7440,2580,21500,6180,before the first count,1525,225
 KOS:Podujevo,Podujevo,Balkans,1400,6790,2560,18000,4810,before the first count,1525,125
-KOS:Podujevo,Podujevo,Balkans,1500,7140,3100,16400,6180,count within 60 years,1525,25
+KOS:Podujevo,Podujevo,Balkans,1500,7130,3100,16400,6180,count within 60 years,1525,25
 KOS:Podujevo,Podujevo,Balkans,1600,8800,3520,22000,7550,before the first count,1525,75
 KOS:Podujevo,Podujevo,Balkans,1700,7720,2680,22200,7550,before the first count,1525,175
-KOS:Podujevo,Podujevo,Balkans,1800,11600,3710,36600,11500,before the first count,1525,275
+KOS:Podujevo,Podujevo,Balkans,1800,11600,3710,36500,11500,before the first count,1525,275
 KOS:Prizren,Prizren,Balkans,1000,2060,451,9390,1100,before the first count,1525,525
 KOS:Prizren,Prizren,Balkans,1100,2910,728,11700,1200,before the first count,1525,425
 KOS:Prizren,Prizren,Balkans,1200,2630,638,10800,3500,before the first count,1525,325
@@ -992,10 +992,10 @@ KOS:Prizren,Prizren,Balkans,1800,4890,1200,19900,4050,before the first count,152
 KOS:Priština,Priština,Balkans,1000,5850,1780,19200,4980,before the first count,1525,525
 KOS:Priština,Priština,Balkans,1100,9010,3100,26200,5450,before the first count,1525,425
 KOS:Priština,Priština,Balkans,1200,7480,2460,22800,15900,before the first count,1525,325
-KOS:Priština,Priština,Balkans,1300,8230,2930,23200,6400,before the first count,1525,225
+KOS:Priština,Priština,Balkans,1300,8230,2930,23100,6400,before the first count,1525,225
 KOS:Priština,Priština,Balkans,1400,7580,2930,19600,4980,before the first count,1525,125
 KOS:Priština,Priština,Balkans,1500,8050,3570,18100,6400,count within 60 years,1525,25
-KOS:Priština,Priština,Balkans,1600,9880,4050,24100,7820,before the first count,1525,75
+KOS:Priština,Priština,Balkans,1600,9880,4040,24100,7820,before the first count,1525,75
 KOS:Priština,Priština,Balkans,1700,8630,3080,24200,7820,before the first count,1525,175
 KOS:Priština,Priština,Balkans,1800,13100,4320,39900,13200,before the first count,1525,275
 KOS:Srbica,Srbica,Balkans,1000,3950,1070,14600,3560,before the first count,1525,525
@@ -1011,12 +1011,12 @@ KOS:Suva Reka,Suva Reka,Balkans,1000,2610,621,11000,2000,before the first count,
 KOS:Suva Reka,Suva Reka,Balkans,1100,3920,1070,14300,2190,before the first count,1525,425
 KOS:Suva Reka,Suva Reka,Balkans,1200,3320,870,12700,6390,before the first count,1525,325
 KOS:Suva Reka,Suva Reka,Balkans,1300,3660,1050,12800,2580,before the first count,1525,225
-KOS:Suva Reka,Suva Reka,Balkans,1400,3380,1080,10600,2000,before the first count,1525,125
+KOS:Suva Reka,Suva Reka,Balkans,1400,3380,1070,10600,2000,before the first count,1525,125
 KOS:Suva Reka,Suva Reka,Balkans,1500,3600,1350,9580,2580,count within 60 years,1525,25
 KOS:Suva Reka,Suva Reka,Balkans,1600,4390,1490,12900,3150,before the first count,1525,75
 KOS:Suva Reka,Suva Reka,Balkans,1700,3810,1090,13300,3150,before the first count,1525,175
 KOS:Suva Reka,Suva Reka,Balkans,1800,5870,1530,22500,5510,before the first count,1525,275
-KOS:Uroševac,Uroševac,Balkans,1000,2370,547,10300,1980,before the first count,1525,525
+KOS:Uroševac,Uroševac,Balkans,1000,2370,546,10300,1980,before the first count,1525,525
 KOS:Uroševac,Uroševac,Balkans,1100,3730,1010,13800,2170,before the first count,1525,425
 KOS:Uroševac,Uroševac,Balkans,1200,3080,789,12100,6320,before the first count,1525,325
 KOS:Uroševac,Uroševac,Balkans,1300,3430,963,12200,2550,before the first count,1525,225
@@ -1027,12 +1027,12 @@ KOS:Uroševac,Uroševac,Balkans,1700,3570,1000,12700,3110,before the first count
 KOS:Uroševac,Uroševac,Balkans,1800,5610,1440,21900,5990,before the first count,1525,275
 KOS:Vitina,Vitina,Balkans,1000,4120,1130,15000,4250,before the first count,1525,525
 KOS:Vitina,Vitina,Balkans,1100,6460,2040,20500,4650,before the first count,1525,425
-KOS:Vitina,Vitina,Balkans,1200,5210,1550,17400,13500,before the first count,1525,325
+KOS:Vitina,Vitina,Balkans,1200,5200,1550,17400,13500,before the first count,1525,325
 KOS:Vitina,Vitina,Balkans,1300,5650,1830,17500,5460,before the first count,1525,225
 KOS:Vitina,Vitina,Balkans,1400,5110,1800,14500,4250,before the first count,1525,125
 KOS:Vitina,Vitina,Balkans,1500,5310,2170,13000,5460,count within 60 years,1525,25
 KOS:Vitina,Vitina,Balkans,1600,6590,2470,17600,6670,before the first count,1525,75
-KOS:Vitina,Vitina,Balkans,1700,5800,1870,18000,6670,before the first count,1525,175
+KOS:Vitina,Vitina,Balkans,1700,5790,1870,18000,6670,before the first count,1525,175
 KOS:Vitina,Vitina,Balkans,1800,8670,2540,29600,9160,before the first count,1525,275
 KOS:Vučitrn,Vučitrn,Balkans,1000,3430,893,13200,3010,before the first count,1525,525
 KOS:Vučitrn,Vučitrn,Balkans,1100,5280,1580,17700,3300,before the first count,1525,425
@@ -1049,7 +1049,7 @@ KOS:Zubin Potok,Zubin Potok,Balkans,1200,2360,552,10100,6600,before the first co
 KOS:Zubin Potok,Zubin Potok,Balkans,1300,2500,639,9810,2660,before the first count,1525,225
 KOS:Zubin Potok,Zubin Potok,Balkans,1400,2200,622,7820,2070,before the first count,1525,125
 KOS:Zubin Potok,Zubin Potok,Balkans,1500,2220,741,6630,2660,count within 60 years,1525,25
-KOS:Zubin Potok,Zubin Potok,Balkans,1600,2820,850,9370,3250,before the first count,1525,75
+KOS:Zubin Potok,Zubin Potok,Balkans,1600,2820,849,9360,3250,before the first count,1525,75
 KOS:Zubin Potok,Zubin Potok,Balkans,1700,2550,646,10100,3250,before the first count,1525,175
 KOS:Zubin Potok,Zubin Potok,Balkans,1800,3620,800,16400,3060,before the first count,1525,275
 KOS:Zvečan,Zvečan,Balkans,1000,426,55,3290,446,before the first count,1525,525
@@ -1072,7 +1072,7 @@ KOS:Đakovica,Đakovica,Balkans,1700,5000,1550,16100,4140,before the first count
 KOS:Đakovica,Đakovica,Balkans,1800,7640,2160,27000,7120,before the first count,1525,275
 KOS:Štimlje,Štimlje,Balkans,1000,926,149,5770,730,before the first count,1525,525
 KOS:Štimlje,Štimlje,Balkans,1100,1340,254,7070,799,before the first count,1525,425
-KOS:Štimlje,Štimlje,Balkans,1200,1140,206,6370,2330,before the first count,1525,325
+KOS:Štimlje,Štimlje,Balkans,1200,1140,206,6360,2330,before the first count,1525,325
 KOS:Štimlje,Štimlje,Balkans,1300,1240,247,6220,939,before the first count,1525,225
 KOS:Štimlje,Štimlje,Balkans,1400,1120,255,4940,730,before the first count,1525,125
 KOS:Štimlje,Štimlje,Balkans,1500,1160,325,4160,939,count within 60 years,1525,25
@@ -1084,7 +1084,7 @@ KOS:Štrpce,Štrpce,Balkans,1100,1310,245,6950,589,before the first count,1525,4
 KOS:Štrpce,Štrpce,Balkans,1200,1170,213,6470,1720,before the first count,1525,325
 KOS:Štrpce,Štrpce,Balkans,1300,1290,260,6360,692,before the first count,1525,225
 KOS:Štrpce,Štrpce,Balkans,1400,1180,273,5120,538,before the first count,1525,125
-KOS:Štrpce,Štrpce,Balkans,1500,1250,356,4380,692,count within 60 years,1525,25
+KOS:Štrpce,Štrpce,Balkans,1500,1250,356,4370,692,count within 60 years,1525,25
 KOS:Štrpce,Štrpce,Balkans,1600,1530,382,6120,846,before the first count,1525,75
 KOS:Štrpce,Štrpce,Balkans,1700,1340,270,6650,846,before the first count,1525,175
 KOS:Štrpce,Štrpce,Balkans,1800,2040,361,11500,1400,before the first count,1525,275
@@ -1109,7 +1109,7 @@ MNE:Cetinje,Cetinje,Balkans,1800,37900,20100,71500,4620,count within 60 years,18
 MNE:Kolašin,Kolašin,Balkans,1000,15600,6040,40400,14300,before the first count,1525,525
 MNE:Kolašin,Kolašin,Balkans,1100,22200,9310,52900,15600,before the first count,1525,425
 MNE:Kolašin,Kolašin,Balkans,1200,18700,7540,46100,45600,before the first count,1525,325
-MNE:Kolašin,Kolašin,Balkans,1300,19700,8480,45900,18400,before the first count,1525,225
+MNE:Kolašin,Kolašin,Balkans,1300,19700,8480,45800,18400,before the first count,1525,225
 MNE:Kolašin,Kolašin,Balkans,1400,17300,7870,37900,14300,before the first count,1525,125
 MNE:Kolašin,Kolašin,Balkans,1500,17300,8730,34100,18400,count within 60 years,1525,25
 MNE:Kolašin,Kolašin,Balkans,1600,22900,11000,47700,22500,before the first count,1525,75
@@ -1126,18 +1126,18 @@ MNE:Nikšic,Nikšic,Balkans,1700,7870,2750,22600,5220,before the first count,152
 MNE:Nikšic,Nikšic,Balkans,1800,11500,3640,36200,5480,before the first count,1525,275
 MNE:Pljevlja,Pljevlja,Balkans,1000,7330,2370,22700,7640,before the first count,1525,525
 MNE:Pljevlja,Pljevlja,Balkans,1100,10500,3740,29400,8320,before the first count,1525,425
-MNE:Pljevlja,Pljevlja,Balkans,1200,8620,2940,25300,22200,before the first count,1525,325
-MNE:Pljevlja,Pljevlja,Balkans,1300,8970,3260,24700,9700,before the first count,1525,225
+MNE:Pljevlja,Pljevlja,Balkans,1200,8620,2930,25300,22200,before the first count,1525,325
+MNE:Pljevlja,Pljevlja,Balkans,1300,8970,3250,24700,9700,before the first count,1525,225
 MNE:Pljevlja,Pljevlja,Balkans,1400,7980,3120,20400,7880,before the first count,1525,125
-MNE:Pljevlja,Pljevlja,Balkans,1500,7840,3460,17700,9820,count within 60 years,1525,25
+MNE:Pljevlja,Pljevlja,Balkans,1500,7830,3460,17700,9820,count within 60 years,1525,25
 MNE:Pljevlja,Pljevlja,Balkans,1600,10400,4290,25100,12000,before the first count,1525,75
 MNE:Pljevlja,Pljevlja,Balkans,1700,10200,3790,27500,12000,before the first count,1525,175
-MNE:Pljevlja,Pljevlja,Balkans,1800,14400,4860,42800,9860,before the first count,1525,275
+MNE:Pljevlja,Pljevlja,Balkans,1800,14400,4850,42800,9860,before the first count,1525,275
 MNE:Plužine,Plužine,Balkans,1000,5060,1480,17300,5000,before the first count,1525,525
 MNE:Plužine,Plužine,Balkans,1100,7030,2270,21800,5450,before the first count,1525,425
 MNE:Plužine,Plužine,Balkans,1200,5870,1810,19000,14800,before the first count,1525,325
 MNE:Plužine,Plužine,Balkans,1300,6080,2000,18400,6360,before the first count,1525,225
-MNE:Plužine,Plužine,Balkans,1400,5340,1900,15000,5120,before the first count,1525,125
+MNE:Plužine,Plužine,Balkans,1400,5330,1900,15000,5120,before the first count,1525,125
 MNE:Plužine,Plužine,Balkans,1500,5190,2110,12800,6420,count within 60 years,1525,25
 MNE:Plužine,Plužine,Balkans,1600,6970,2640,18400,7850,before the first count,1525,75
 MNE:Plužine,Plužine,Balkans,1700,6910,2330,20500,7850,before the first count,1525,175
@@ -1166,13 +1166,13 @@ SRB:Branicevski,Branicevski,Balkans,1200,41700,19500,89000,139000,before the fir
 SRB:Branicevski,Branicevski,Balkans,1300,43800,21700,88300,56700,before the first count,1525,225
 SRB:Branicevski,Branicevski,Balkans,1400,37900,19600,73200,44200,before the first count,1525,125
 SRB:Branicevski,Branicevski,Balkans,1500,37200,21000,65900,57000,count within 60 years,1525,25
-SRB:Branicevski,Branicevski,Balkans,1600,52800,28900,96600,69400,before the first count,1525,75
+SRB:Branicevski,Branicevski,Balkans,1600,52800,28900,96500,69400,before the first count,1525,75
 SRB:Branicevski,Branicevski,Balkans,1700,55300,28500,107000,69700,before the first count,1525,175
 SRB:Branicevski,Branicevski,Balkans,1800,83000,40500,170000,82500,before the first count,1525,275
 SRB:Grad Beograd,Grad Beograd,Balkans,1000,44900,21200,95000,42600,before the first count,1525,525
 SRB:Grad Beograd,Grad Beograd,Balkans,1100,70300,36000,137000,46700,before the first count,1525,425
 SRB:Grad Beograd,Grad Beograd,Balkans,1200,57000,28100,116000,136000,before the first count,1525,325
-SRB:Grad Beograd,Grad Beograd,Balkans,1300,62200,32600,119000,54800,before the first count,1525,225
+SRB:Grad Beograd,Grad Beograd,Balkans,1300,62200,32500,119000,54800,before the first count,1525,225
 SRB:Grad Beograd,Grad Beograd,Balkans,1400,56500,31000,103000,42600,before the first count,1525,125
 SRB:Grad Beograd,Grad Beograd,Balkans,1500,59100,35300,98900,54800,count within 60 years,1525,25
 SRB:Grad Beograd,Grad Beograd,Balkans,1600,80100,46400,138000,67000,before the first count,1525,75
@@ -1183,7 +1183,7 @@ SRB:Jablanicki,Jablanicki,Balkans,1100,33700,15300,74200,28300,before the first 
 SRB:Jablanicki,Jablanicki,Balkans,1200,26900,11700,62000,82500,before the first count,1525,325
 SRB:Jablanicki,Jablanicki,Balkans,1300,28300,13000,61600,33300,before the first count,1525,225
 SRB:Jablanicki,Jablanicki,Balkans,1400,24700,11900,50900,25900,before the first count,1525,125
-SRB:Jablanicki,Jablanicki,Balkans,1500,24500,13100,45900,33300,count within 60 years,1525,25
+SRB:Jablanicki,Jablanicki,Balkans,1500,24500,13000,45900,33300,count within 60 years,1525,25
 SRB:Jablanicki,Jablanicki,Balkans,1600,34500,17700,67200,40700,before the first count,1525,75
 SRB:Jablanicki,Jablanicki,Balkans,1700,35900,17200,74900,40700,before the first count,1525,175
 SRB:Jablanicki,Jablanicki,Balkans,1800,54600,24700,121000,53700,before the first count,1525,275
@@ -1214,7 +1214,7 @@ SRB:Kolubarski,Kolubarski,Balkans,1500,16200,8100,32300,19600,count within 60 ye
 SRB:Kolubarski,Kolubarski,Balkans,1600,22700,10900,47300,23900,before the first count,1525,75
 SRB:Kolubarski,Kolubarski,Balkans,1700,23500,10400,53000,23900,before the first count,1525,175
 SRB:Kolubarski,Kolubarski,Balkans,1800,36100,15000,86600,33400,before the first count,1525,275
-SRB:Macvanski,Macvanski,Balkans,1000,24800,10600,58400,26600,before the first count,1525,525
+SRB:Macvanski,Macvanski,Balkans,1000,24800,10500,58400,26600,before the first count,1525,525
 SRB:Macvanski,Macvanski,Balkans,1100,37600,17400,81200,29100,before the first count,1525,425
 SRB:Macvanski,Macvanski,Balkans,1200,30300,13400,68400,84900,before the first count,1525,325
 SRB:Macvanski,Macvanski,Balkans,1300,32200,15200,68500,34200,before the first count,1525,225
@@ -1222,25 +1222,25 @@ SRB:Macvanski,Macvanski,Balkans,1400,28400,14100,57300,26600,before the first co
 SRB:Macvanski,Macvanski,Balkans,1500,28600,15600,52500,34200,count within 60 years,1525,25
 SRB:Macvanski,Macvanski,Balkans,1600,39900,20900,75900,41800,before the first count,1525,75
 SRB:Macvanski,Macvanski,Balkans,1700,40900,20100,83500,41800,before the first count,1525,175
-SRB:Macvanski,Macvanski,Balkans,1800,63900,29700,137000,63900,before the first count,1525,275
+SRB:Macvanski,Macvanski,Balkans,1800,63800,29700,137000,63900,before the first count,1525,275
 SRB:Moravicki,Moravicki,Balkans,1000,17100,6750,43500,18300,before the first count,1525,525
 SRB:Moravicki,Moravicki,Balkans,1100,25400,10900,59000,20100,before the first count,1525,425
 SRB:Moravicki,Moravicki,Balkans,1200,20600,8510,50000,58400,before the first count,1525,325
 SRB:Moravicki,Moravicki,Balkans,1300,21800,9550,49700,23500,before the first count,1525,225
 SRB:Moravicki,Moravicki,Balkans,1400,19000,8820,41100,18300,before the first count,1525,125
-SRB:Moravicki,Moravicki,Balkans,1500,19000,9730,36900,23500,count within 60 years,1525,25
+SRB:Moravicki,Moravicki,Balkans,1500,18900,9730,36900,23500,count within 60 years,1525,25
 SRB:Moravicki,Moravicki,Balkans,1600,26600,13100,54100,28800,before the first count,1525,75
-SRB:Moravicki,Moravicki,Balkans,1700,27700,12700,60500,28800,before the first count,1525,175
+SRB:Moravicki,Moravicki,Balkans,1700,27700,12600,60500,28800,before the first count,1525,175
 SRB:Moravicki,Moravicki,Balkans,1800,42300,18200,98200,39200,before the first count,1525,275
 SRB:Nišavski,Nišavski,Balkans,1000,25000,10600,58800,27000,before the first count,1525,525
-SRB:Nišavski,Nišavski,Balkans,1100,38400,17800,82700,29600,before the first count,1525,425
+SRB:Nišavski,Nišavski,Balkans,1100,38400,17800,82600,29600,before the first count,1525,425
 SRB:Nišavski,Nišavski,Balkans,1200,30800,13700,69300,86100,before the first count,1525,325
 SRB:Nišavski,Nišavski,Balkans,1300,32900,15500,69600,34700,before the first count,1525,225
-SRB:Nišavski,Nišavski,Balkans,1400,29100,14500,58600,27000,before the first count,1525,125
-SRB:Nišavski,Nišavski,Balkans,1500,29500,16200,54000,34700,count within 60 years,1525,25
+SRB:Nišavski,Nišavski,Balkans,1400,29100,14500,58500,27000,before the first count,1525,125
+SRB:Nišavski,Nišavski,Balkans,1500,29500,16200,53900,34700,count within 60 years,1525,25
 SRB:Nišavski,Nišavski,Balkans,1600,40900,21600,77600,42400,before the first count,1525,75
-SRB:Nišavski,Nišavski,Balkans,1700,41700,20500,84900,42400,before the first count,1525,175
-SRB:Nišavski,Nišavski,Balkans,1800,65900,30900,141000,68700,before the first count,1525,275
+SRB:Nišavski,Nišavski,Balkans,1700,41700,20500,84800,42400,before the first count,1525,175
+SRB:Nišavski,Nišavski,Balkans,1800,65900,30800,141000,68700,before the first count,1525,275
 SRB:Pcinjski,Pcinjski,Balkans,1000,22600,9420,54100,27800,before the first count,1525,525
 SRB:Pcinjski,Pcinjski,Balkans,1100,33900,15400,74600,30500,before the first count,1525,425
 SRB:Pcinjski,Pcinjski,Balkans,1200,26900,11700,62000,88700,before the first count,1525,325
@@ -1258,7 +1258,7 @@ SRB:Pirotski,Pirotski,Balkans,1400,15200,6780,34200,15500,before the first count
 SRB:Pirotski,Pirotski,Balkans,1500,15000,7430,30300,19900,count within 60 years,1525,25
 SRB:Pirotski,Pirotski,Balkans,1600,21200,10100,44800,24400,before the first count,1525,75
 SRB:Pirotski,Pirotski,Balkans,1700,22200,9740,50600,24400,before the first count,1525,175
-SRB:Pirotski,Pirotski,Balkans,1800,33500,13700,81700,29800,before the first count,1525,275
+SRB:Pirotski,Pirotski,Balkans,1800,33500,13700,81600,29800,before the first count,1525,275
 SRB:Podunavski,Podunavski,Balkans,1000,15700,6090,40600,17000,before the first count,1525,525
 SRB:Podunavski,Podunavski,Balkans,1100,24400,10400,57100,18700,before the first count,1525,425
 SRB:Podunavski,Podunavski,Balkans,1200,19500,7950,47800,54400,before the first count,1525,325
@@ -1268,7 +1268,7 @@ SRB:Podunavski,Podunavski,Balkans,1500,18900,9720,36900,21900,count within 60 ye
 SRB:Podunavski,Podunavski,Balkans,1600,26100,12800,53200,26800,before the first count,1525,75
 SRB:Podunavski,Podunavski,Balkans,1700,26400,12000,58300,26800,before the first count,1525,175
 SRB:Podunavski,Podunavski,Balkans,1800,42300,18200,98200,45500,before the first count,1525,275
-SRB:Pomoravski,Pomoravski,Balkans,1000,43300,20400,92100,48700,before the first count,1525,525
+SRB:Pomoravski,Pomoravski,Balkans,1000,43300,20300,92100,48700,before the first count,1525,525
 SRB:Pomoravski,Pomoravski,Balkans,1100,65800,33400,130000,53400,before the first count,1525,425
 SRB:Pomoravski,Pomoravski,Balkans,1200,52700,25600,108000,155000,before the first count,1525,325
 SRB:Pomoravski,Pomoravski,Balkans,1300,55800,28800,108000,62700,before the first count,1525,225
@@ -1277,14 +1277,14 @@ SRB:Pomoravski,Pomoravski,Balkans,1500,49100,28700,83900,62700,count within 60 y
 SRB:Pomoravski,Pomoravski,Balkans,1600,68600,38900,121000,76600,before the first count,1525,75
 SRB:Pomoravski,Pomoravski,Balkans,1700,70800,37800,132000,76600,before the first count,1525,175
 SRB:Pomoravski,Pomoravski,Balkans,1800,109000,55900,214000,111000,before the first count,1525,275
-SRB:Raški,Raški,Balkans,1000,23200,9710,55200,24500,before the first count,1525,525
+SRB:Raški,Raški,Balkans,1000,23200,9700,55200,24500,before the first count,1525,525
 SRB:Raški,Raški,Balkans,1100,34300,15600,75400,26900,before the first count,1525,425
 SRB:Raški,Raški,Balkans,1200,27900,12200,63900,78300,before the first count,1525,325
 SRB:Raški,Raški,Balkans,1300,29500,13700,63600,31600,before the first count,1525,225
 SRB:Raški,Raški,Balkans,1400,25800,12600,52800,24500,before the first count,1525,125
 SRB:Raški,Raški,Balkans,1500,25700,13800,47900,31600,count within 60 years,1525,25
 SRB:Raški,Raški,Balkans,1600,36100,18700,69800,38600,before the first count,1525,75
-SRB:Raški,Raški,Balkans,1700,37500,18100,77700,38600,before the first count,1525,175
+SRB:Raški,Raški,Balkans,1700,37500,18100,77600,38600,before the first count,1525,175
 SRB:Raški,Raški,Balkans,1800,57300,26200,126000,53200,before the first count,1525,275
 SRB:Severno-Banatski,Severno-Banatski,Balkans,1000,8350,2730,25600,21500,before the first count,1720,720
 SRB:Severno-Banatski,Severno-Banatski,Balkans,1100,11700,4150,32900,23500,before the first count,1720,620
@@ -1324,13 +1324,13 @@ SRB:Sremski,Sremski,Balkans,1700,64800,42800,97900,61200,before the first count,
 SRB:Sremski,Sremski,Balkans,1800,99900,76400,131000,87400,count within 60 years,1800,0
 SRB:Toplicki,Toplicki,Balkans,1000,13800,5200,36700,15500,before the first count,1525,525
 SRB:Toplicki,Toplicki,Balkans,1100,20500,8470,49600,16900,before the first count,1525,425
-SRB:Toplicki,Toplicki,Balkans,1200,16500,6530,42000,49300,before the first count,1525,325
+SRB:Toplicki,Toplicki,Balkans,1200,16500,6530,41900,49300,before the first count,1525,325
 SRB:Toplicki,Toplicki,Balkans,1300,17400,7290,41500,19900,before the first count,1525,225
 SRB:Toplicki,Toplicki,Balkans,1400,15100,6710,34000,15500,before the first count,1525,125
 SRB:Toplicki,Toplicki,Balkans,1500,14900,7380,30200,19900,count within 60 years,1525,25
-SRB:Toplicki,Toplicki,Balkans,1600,21100,9980,44500,24300,before the first count,1525,75
+SRB:Toplicki,Toplicki,Balkans,1600,21100,9970,44500,24300,before the first count,1525,75
 SRB:Toplicki,Toplicki,Balkans,1700,22000,9610,50200,24300,before the first count,1525,175
-SRB:Toplicki,Toplicki,Balkans,1800,33300,13700,81300,30600,before the first count,1525,275
+SRB:Toplicki,Toplicki,Balkans,1800,33300,13600,81300,30600,before the first count,1525,275
 SRB:Zajecarski,Zajecarski,Balkans,1000,20300,8290,49700,24000,before the first count,1525,525
 SRB:Zajecarski,Zajecarski,Balkans,1100,29900,13300,67300,26300,before the first count,1525,425
 SRB:Zajecarski,Zajecarski,Balkans,1200,24000,10200,56500,76300,before the first count,1525,325
@@ -1358,9 +1358,9 @@ SRB:Zlatiborski,Zlatiborski,Balkans,1500,41200,23600,72100,55300,count within 60
 SRB:Zlatiborski,Zlatiborski,Balkans,1600,58100,32200,105000,67500,before the first count,1525,75
 SRB:Zlatiborski,Zlatiborski,Balkans,1700,60600,31600,116000,67500,before the first count,1525,175
 SRB:Zlatiborski,Zlatiborski,Balkans,1800,91900,45600,185000,85200,before the first count,1525,275
-SRB:Šumadijski,Šumadijski,Balkans,1000,18600,7440,46300,19400,before the first count,1525,525
+SRB:Šumadijski,Šumadijski,Balkans,1000,18500,7430,46300,19400,before the first count,1525,525
 SRB:Šumadijski,Šumadijski,Balkans,1100,28100,12400,64000,21300,before the first count,1525,425
-SRB:Šumadijski,Šumadijski,Balkans,1200,22700,9560,54100,62000,before the first count,1525,325
+SRB:Šumadijski,Šumadijski,Balkans,1200,22700,9550,54100,62000,before the first count,1525,325
 SRB:Šumadijski,Šumadijski,Balkans,1300,24300,10800,54200,25000,before the first count,1525,225
 SRB:Šumadijski,Šumadijski,Balkans,1400,21500,10100,45300,19400,before the first count,1525,125
 SRB:Šumadijski,Šumadijski,Balkans,1500,21700,11400,41400,25000,count within 60 years,1525,25
@@ -1368,25 +1368,25 @@ SRB:Šumadijski,Šumadijski,Balkans,1600,30100,15100,59900,30500,before the firs
 SRB:Šumadijski,Šumadijski,Balkans,1700,30800,14400,66000,30500,before the first count,1525,175
 SRB:Šumadijski,Šumadijski,Balkans,1800,48400,21400,110000,48800,before the first count,1525,275
 SVN:all,Slovenia,Balkans,1000,295000,192000,454000,191000,before the first count,1800,800
-SVN:all,Slovenia,Balkans,1100,289000,189000,443000,199000,before the first count,1800,700
+SVN:all,Slovenia,Balkans,1100,290000,189000,444000,199000,before the first count,1800,700
 SVN:all,Slovenia,Balkans,1200,331000,214000,511000,209000,before the first count,1800,600
-SVN:all,Slovenia,Balkans,1300,363000,247000,533000,221000,before the first count,1800,500
-SVN:all,Slovenia,Balkans,1400,344000,237000,501000,224000,before the first count,1800,400
-SVN:all,Slovenia,Balkans,1500,353000,249000,499000,234000,before the first count,1800,300
+SVN:all,Slovenia,Balkans,1300,364000,248000,534000,221000,before the first count,1800,500
+SVN:all,Slovenia,Balkans,1400,345000,237000,501000,224000,before the first count,1800,400
+SVN:all,Slovenia,Balkans,1500,353000,250000,499000,234000,before the first count,1800,300
 SVN:all,Slovenia,Balkans,1600,465000,342000,632000,245000,before the first count,1800,200
-SVN:all,Slovenia,Balkans,1700,515000,399000,665000,254000,before the first count,1800,100
-SVN:all,Slovenia,Balkans,1800,804000,671000,965000,378000,count within 60 years,1800,0
+SVN:all,Slovenia,Balkans,1700,516000,400000,666000,254000,before the first count,1800,100
+SVN:all,Slovenia,Balkans,1800,805000,671000,966000,378000,count within 60 years,1800,0
 TUR:Balikesir,Balikesir,Balkans,1000,3330,743,14900,3940,no old count,,
 TUR:Balikesir,Balikesir,Balkans,1100,2400,468,12300,2880,no old count,,
 TUR:Balikesir,Balikesir,Balkans,1200,2890,582,14400,3400,no old count,,
 TUR:Balikesir,Balikesir,Balkans,1300,3370,709,16000,3910,no old count,,
-TUR:Balikesir,Balikesir,Balkans,1400,3130,663,14800,3150,no old count,,
+TUR:Balikesir,Balikesir,Balkans,1400,3130,662,14800,3150,no old count,,
 TUR:Balikesir,Balikesir,Balkans,1500,2880,590,14100,3400,no old count,,
 TUR:Balikesir,Balikesir,Balkans,1600,3690,748,18200,4350,no old count,,
 TUR:Balikesir,Balikesir,Balkans,1700,3830,782,18800,4620,no old count,,
-TUR:Balikesir,Balikesir,Balkans,1800,5620,1120,28400,5440,no old count,,
+TUR:Balikesir,Balikesir,Balkans,1800,5620,1110,28400,5440,no old count,,
 TUR:Bursa,Bursa,Balkans,1000,503,52,4840,763,no old count,,
-TUR:Bursa,Bursa,Balkans,1100,356,37,3430,558,no old count,,
+TUR:Bursa,Bursa,Balkans,1100,356,37,3420,558,no old count,,
 TUR:Bursa,Bursa,Balkans,1200,417,43,4020,658,no old count,,
 TUR:Bursa,Bursa,Balkans,1300,471,49,4500,758,no old count,,
 TUR:Bursa,Bursa,Balkans,1400,418,43,4000,610,no old count,,
@@ -1422,9 +1422,9 @@ TUR:Kirklareli,Kirklareli,Balkans,1600,112000,67500,185000,131000,before the fir
 TUR:Kirklareli,Kirklareli,Balkans,1700,109000,62300,192000,139000,before the first count,1525,175
 TUR:Kirklareli,Kirklareli,Balkans,1800,156000,84500,290000,160000,before the first count,1525,275
 TUR:Tekirdag,Tekirdag,Balkans,1000,64900,32600,129000,70400,before the first count,1525,525
-TUR:Tekirdag,Tekirdag,Balkans,1100,47600,22900,98800,51500,before the first count,1525,425
+TUR:Tekirdag,Tekirdag,Balkans,1100,47600,22900,98700,51500,before the first count,1525,425
 TUR:Tekirdag,Tekirdag,Balkans,1200,57500,28400,117000,60700,before the first count,1525,325
-TUR:Tekirdag,Tekirdag,Balkans,1300,67700,35900,128000,69900,before the first count,1525,225
+TUR:Tekirdag,Tekirdag,Balkans,1300,67600,35900,128000,69900,before the first count,1525,225
 TUR:Tekirdag,Tekirdag,Balkans,1400,63600,35400,114000,56300,before the first count,1525,125
 TUR:Tekirdag,Tekirdag,Balkans,1500,59700,35700,99800,60700,count within 60 years,1525,25
 TUR:Tekirdag,Tekirdag,Balkans,1600,73000,41700,128000,77700,before the first count,1525,75
@@ -1444,7 +1444,7 @@ TUR:Çanakkale,Çanakkale,Balkans,1100,6760,1870,24400,7090,no old count,,
 TUR:Çanakkale,Çanakkale,Balkans,1200,8070,2280,28600,8360,no old count,,
 TUR:Çanakkale,Çanakkale,Balkans,1300,9380,2760,32000,9630,no old count,,
 TUR:Çanakkale,Çanakkale,Balkans,1400,8720,2580,29500,7760,no old count,,
-TUR:Çanakkale,Çanakkale,Balkans,1500,8160,2360,28200,8360,no old count,,
+TUR:Çanakkale,Çanakkale,Balkans,1500,8150,2360,28200,8360,no old count,,
 TUR:Çanakkale,Çanakkale,Balkans,1600,10200,2920,35900,10700,no old count,,
 TUR:Çanakkale,Çanakkale,Balkans,1700,10200,2910,36000,11400,no old count,,
 TUR:Çanakkale,Çanakkale,Balkans,1800,14700,4070,53400,12600,no old count,,

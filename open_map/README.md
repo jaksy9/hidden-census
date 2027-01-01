@@ -341,7 +341,7 @@ What was wrong is the same everywhere: one number stood for a large old land, or
 
 | People in 1800 | before | now | later count |
 |---|---:|---:|---:|
-| Slovenia | 388,000 | 804,000 | 1,102,000 (1857) |
+| Slovenia | 388,000 | 805,000 | 1,102,000 (1857) |
 | Croatia | 1,138,000 | 1,598,000 | 2,181,000 (1857) |
 | Lika-Senj | 21,200 | 83,400 | with a part of Zadar 155,000 (1857) |
 | Zagreb county | 215,000 | 108,000 | |
@@ -356,10 +356,10 @@ What was wrong is the same everywhere: one number stood for a large old land, or
 | Västernorrland | 30,500 | 55,500 | 99,600 (1850) |
 | Örebro | 61,700 | 94,000 | 138,000 (1850) |
 
-- **Slovenia has a rough test from outside.** Goehlert (1854) prints the counts of 1754 and 1786 for Styria, Carniola and Görz. For Slovenia the map does not use them. Divided like the count around 1800, and without the coast at Koper and Piran, which was Venetian, they give Slovenia 671,000 and 804,000 people. On the same ground the map now says 636,000 and 729,000, which is 5 and 9 % less. Before, it said 307,000 and 351,000. This tests the number of people, not the way we divide them, because both use the same districts of 1857. Two things explain a part of it. Old Styria had fewer people in 1816 (767,297) than in 1786 (819,449), and a map with steady growth cannot show that. And Carniola probably still held a county in Istria in 1786, so the two old numbers are a little too high. A list of places of the Austrian Academy of Sciences gives the Slovenian part of Styria 300,000 people in 1800, and there too the map has 5 % fewer.
+- **Slovenia has a rough test from outside.** Goehlert (1854) prints the counts of 1754 and 1786 for Styria, Carniola and Görz. For Slovenia the map does not use them. Divided like the count around 1800, and without the coast at Koper and Piran, which was Venetian, they give Slovenia 671,000 and 805,000 people. On the same ground the map now says 637,000 and 730,000, which is 5 and 9 % less. Before, it said 307,000 and 351,000. This tests the number of people, not the way we divide them, because both use the same districts of 1857. Two things explain a part of it. Old Styria had fewer people in 1816 (767,297) than in 1786 (819,449), and a map with steady growth cannot show that. And Carniola probably still held a county in Istria in 1786, so the two old numbers are a little too high. A list of places of the Austrian Academy of Sciences gives the Slovenian part of Styria 300,000 people in 1800, and there too the map has 5 % fewer.
 - **The countries.** Scotland, Poland, Romania and Sweden have as many people as before, only in other places. The Balkans have 10.7 million in 1800 instead of 9.9. All of this comes from the lands of former Yugoslavia, which now have 5.5 million: 3.03 million in Slovenia, Croatia, northern Serbia and on the coast of Montenegro by the counts, and 2.42 million (before 2.46) in the other lands, which nobody counted.
 - **Before 1800, former Yugoslavia is raised too, by 17 %.** Nobody counted it then. Its total came from HYDE and two books, and in 1800 these are too low. So the earlier total keeps its shape and grows by the same factor. Otherwise the other Balkan lands would lose 5 to 10 % of their people, Albania up to 11 %, without any new count. Now they move by 3 % at most in 1700. This is a choice of ours. The test of 1754 and 1786 fits it, because without it Slovenia would be still lower then, but it does not prove it.
-- **What moved before 1800.** The earlier numbers start from 1800, so the same places move in all centuries. In 1700 Slovenia goes from 250,000 to 515,000, Silesian from 677,000 to 232,000, Lower Silesian from 532,000 to 657,000, Glasgow from 6,110 to 14,800 and Bistrița-Năsăud from 26,700 to 62,000. In 1800, 11 % of the people of Scotland live in another region than before, 9 % in the Balkans and 9 % in Poland, and in 1700 5, 9 and 8 %. Since the total of Poland stays, Lesser Poland, Lower Silesian and Lubusz get most of what Silesian loses.
+- **What moved before 1800.** The earlier numbers start from 1800, so the same places move in all centuries. In 1700 Slovenia goes from 250,000 to 516,000, Silesian from 677,000 to 232,000, Lower Silesian from 532,000 to 657,000, Glasgow from 6,110 to 14,800 and Bistrița-Năsăud from 26,700 to 62,000. In 1800, 11 % of the people of Scotland live in another region than before, 9 % in the Balkans and 9 % in Poland, and in 1700 5, 9 and 8 %. Since the total of Poland stays, Lesser Poland, Lower Silesian and Lubusz get most of what Silesian loses.
 - **The hidden counts stay as good as they were.** People in the wrong old unit:
 
 | Hidden count | map before | map now | map before, on the numbers of now | HYDE, on the numbers of now |
@@ -386,7 +386,7 @@ What was wrong is the same everywhere: one number stood for a large old land, or
 
 To repeat it: `bash research/atlas/all.sh open`, then [rows_1800.py](how_it_was_made/rows_1800.py), which says the other steps. The first step needs our private data set. The three scripts named above show every step of the division from this repository alone. `habsburg_1805.py` also shows the test for Slovenia.
 
-Made with the code of commit `828da74107e5a6f734bc6a678e6767e4901c19cc`. Private data set: `acebf945fe2839611fca5a568634226f2df9abfe`.
+Made with the code of commit `fb59a02d5c48783fc18f059181d09db529144ec5`. Private data set: `acebf945fe2839611fca5a568634226f2df9abfe`.
 
 ## How it differs from the full map
 

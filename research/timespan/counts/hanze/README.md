@@ -104,7 +104,7 @@ What is still there, and what was repaired:
 
 | Where | Our map, 1800, before | and now | Count | What we see |
 |---|---|---|---|---|
-| Slovenia | 388,000 | 804,000 | 1,102,000 in 1857 | repaired, 1.4 times |
+| Slovenia | 388,000 | 805,000 | 1,102,000 in 1857 | repaired, 1.4 times |
 | Croatia | 1,138,000 | 1,598,000 | 2,181,000 in 1857 | repaired, 1.4 times |
 | Romania | Bistrița-Năsăud 50,000 | 128,000 | 160,000 in 1857 | repaired, 1.3 times |
 | Sweden | Västernorrland 31,000, Jämtland 75,000 | 55,500 and 29,600 | 100,000 and 52,000 in 1850 | repaired, 1.8 times both |
@@ -129,4 +129,4 @@ python research/timespan/counts/censuses/make.py
 
 All files lie in the private data set too.
 
-Made with: code `0476e6e20d513ad30670b87155ab537e838132d6`, private data set `70d1f5b4e12f7619b0f296c4b92f9182411a75b3`. `odd_1800.csv`: code `828da74107e5a6f734bc6a678e6767e4901c19cc` with the map of version 2027.1.1.2, private data set not used.
+Made with: code `0476e6e20d513ad30670b87155ab537e838132d6`, private data set `70d1f5b4e12f7619b0f296c4b92f9182411a75b3`. `odd_1800.csv`: code `fb59a02d5c48783fc18f059181d09db529144ec5` with the map of version 2027.1.1.2, private data set not used.

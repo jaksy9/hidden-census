@@ -73,17 +73,17 @@ Austria,Tirol,1800,225000,195800,258500,230700,count within 60 years
 Austria,Vorarlberg,1800,76500,63600,92100,77100,count within 60 years
 Balkans,Berat,1000,16800,6300,45000,15500,no old count
 Balkans,Dibër,1000,13100,5100,34000,10200,before the first count
-Balkans,Elbasan,1000,26500,11700,60100,23500,before the first count
+Balkans,Elbasan,1000,26500,11700,60000,23500,before the first count
 Balkans,Fier,1000,24100,9700,59900,23100,no old count
-Balkans,Gjirokastër,1000,14200,5600,36100,8400,before the first count
+Balkans,Gjirokastër,1000,14200,5500,36100,8400,before the first count
 Balkans,Korçë,1000,22700,9700,52900,18600,before the first count
 Balkans,Kukës,1000,14200,5600,36100,10500,before the first count
 Balkans,Lezhë,1000,11500,4300,30700,9900,before the first count
 Balkans,Shkodër,1000,20400,8600,48400,16100,before the first count
-Balkans,Tiranë,1000,45300,21800,94000,46000,before the first count
+Balkans,Tiranë,1000,45300,21800,93900,46000,before the first count
 Balkans,Vlorë,1000,17600,6600,46700,14900,no old count
-Balkans,Blagoevgrad,1000,54000,26700,109000,40900,before the first count
-Balkans,Burgas,1000,59900,30100,119100,51600,before the first count
+Balkans,Blagoevgrad,1000,53900,26700,109000,40900,before the first count
+Balkans,Burgas,1000,59800,30100,119100,51600,before the first count
 Balkans,Dobrich,1000,25700,11300,58600,25800,before the first count
 Balkans,Gabrovo,1000,15900,6400,39600,17000,before the first count
 Balkans,Haskovo,1000,34800,16000,75300,27300,before the first count
@@ -106,7 +106,7 @@ Balkans,Stara Zagora,1000,51100,25100,104100,41600,before the first count
 Balkans,Targovishte,1000,16300,6600,40400,16800,before the first count
 Balkans,Varna,1000,44600,21400,92800,52000,before the first count
 Balkans,Veliko Tarnovo,1000,33000,15100,72100,34600,before the first count
-Balkans,Vidin,1000,15900,6400,39700,15900,before the first count
+Balkans,Vidin,1000,15900,6400,39600,15900,before the first count
 Balkans,Vratsa,1000,28300,12600,63400,29500,before the first count
 Balkans,Yambol,1000,32300,14700,70800,23600,before the first count
 Balkans,Banja Luka,1000,34300,15800,74400,34800,before the first count
@@ -121,7 +121,7 @@ Balkans,Trebinje,1000,7900,2700,22900,7300,before the first count
 Balkans,Tuzla,1000,20500,8600,48600,22000,before the first count
 Balkans,Una-Sana,1000,30600,13800,67600,41400,before the first count
 Balkans,Vlasenica,1000,10900,4000,29300,13500,before the first count
-Balkans,West Bosnia,1000,22700,9700,52900,31700,before the first count
+Balkans,West Bosnia,1000,22700,9700,52800,31700,before the first count
 Balkans,West Herzegovina,1000,5200,1600,16600,4100,before the first count
 Balkans,Zenica-Doboj,1000,14800,5900,37400,15300,before the first count
 Balkans,Anatoliki Makedonia kai Thraki,1000,79400,41500,151800,63200,before the first count
@@ -142,7 +142,7 @@ Balkans,Dubrovacko-Neretvanska,1000,16900,7900,36400,10700,before the first coun
 Balkans,Istarska,1000,27900,14000,55600,20400,before the first count
 Balkans,Karlovacka,1000,14800,6700,32600,14300,before the first count
 Balkans,Koprivničko-Križevačka,1000,29000,15300,55200,15500,before the first count
-Balkans,Krapinsko-Zagorska,1000,17500,8200,37400,10500,before the first count
+Balkans,Krapinsko-Zagorska,1000,17500,8200,37500,10500,before the first count
 Balkans,Licko-Senjska,1000,26300,13100,52900,5200,before the first count
 Balkans,Osjecko-Baranjska,1000,46600,26000,83600,33200,before the first count
 Balkans,Primorsko-Goranska,1000,38500,20200,73400,26600,before the first count
@@ -152,10 +152,10 @@ Balkans,Varaždinska,1000,34700,16200,74300,26300,before the first count
 Balkans,Viroviticko-Podravska,1000,20300,10200,40500,10100,before the first count
 Balkans,Vukovarsko-Srijemska,1000,27500,12300,61100,19300,before the first count
 Balkans,Zadarska,1000,30100,15200,59400,12100,before the first count
-Balkans,Zagrebacka,1000,58600,29700,115900,101900,before the first count
+Balkans,Zagrebacka,1000,58700,29700,115900,101900,before the first count
 Balkans,Šibensko-Kninska,1000,14900,6800,32800,11600,before the first count
 Balkans,Dečani,1000,1800,400,8000,1700,before the first count
-Balkans,Dragaš,1000,1900,500,8300,1000,before the first count
+Balkans,Dragaš,1000,1900,500,8200,1000,before the first count
 Balkans,Glogovac,1000,2900,800,11000,2600,before the first count
 Balkans,Gnjilane,1000,6000,1900,18500,6300,before the first count
 Balkans,Istok,1000,4300,1300,14500,3900,before the first count
@@ -201,12 +201,12 @@ Balkans,Kolubarski,1000,14600,5800,37000,15200,before the first count
 Balkans,Macvanski,1000,23800,10300,54900,26600,before the first count
 Balkans,Moravicki,1000,17200,7000,42300,18300,before the first count
 Balkans,Nišavski,1000,25200,11000,57600,27000,before the first count
-Balkans,Pcinjski,1000,22700,9700,53000,27800,before the first count
+Balkans,Pcinjski,1000,22700,9700,52900,27800,before the first count
 Balkans,Pirotski,1000,14100,5500,36100,15500,before the first count
 Balkans,Podunavski,1000,15800,6300,39500,17000,before the first count
-Balkans,Pomoravski,1000,43500,20800,91000,48700,before the first count
+Balkans,Pomoravski,1000,43500,20800,90900,48700,before the first count
 Balkans,Raški,1000,23300,10000,54000,24500,before the first count
-Balkans,Severno-Backi,1000,11500,5300,24900,11800,before the first count
+Balkans,Severno-Backi,1000,11500,5300,25000,11800,before the first count
 Balkans,Severno-Banatski,1000,16800,8200,34400,21500,before the first count
 Balkans,Srednje-Banatski,1000,13700,6500,29000,23200,before the first count
 Balkans,Sremski,1000,31600,14500,68800,38900,before the first count
@@ -215,8 +215,8 @@ Balkans,Zajecarski,1000,20400,8600,48500,24000,before the first count
 Balkans,Zapadno-Backi,1000,16600,8100,34000,17000,before the first count
 Balkans,Zlatiborski,1000,38300,18000,81700,43000,before the first count
 Balkans,Šumadijski,1000,18700,7700,45100,19400,before the first count
-Balkans,whole country,1000,297000,194000,454500,191200,before the first count
-Balkans,Balikesir,1000,3400,800,13600,3900,no old count
+Balkans,whole country,1000,297200,194200,454900,191200,before the first count
+Balkans,Balikesir,1000,3300,800,13600,3900,no old count
 Balkans,Bursa,1000,500,100,4300,800,no old count
 Balkans,Edirne,1000,65800,33500,129200,73800,before the first count
 Balkans,Istanbul,1000,156000,85100,285800,211100,no old count
@@ -237,14 +237,14 @@ Balkans,Tiranë,1100,42600,20500,88500,46000,before the first count
 Balkans,Vlorë,1100,17000,6300,45700,14900,no old count
 Balkans,Blagoevgrad,1100,55900,28000,111400,44400,before the first count
 Balkans,Burgas,1100,60700,30800,119600,55300,before the first count
-Balkans,Dobrich,1100,25900,11500,58500,28100,before the first count
+Balkans,Dobrich,1100,25900,11500,58400,28100,before the first count
 Balkans,Gabrovo,1100,15900,6500,39300,18500,before the first count
 Balkans,Haskovo,1100,36000,16800,76800,29700,before the first count
 Balkans,Kardzhali,1100,29500,13400,65100,23400,before the first count
 Balkans,Kyustendil,1100,26500,11800,59500,22700,before the first count
 Balkans,Lovech,1100,20100,8500,47500,20800,before the first count
 Balkans,Montana,1100,21400,9200,50000,23500,before the first count
-Balkans,Pazardzhik,1100,44200,21400,91400,37700,before the first count
+Balkans,Pazardzhik,1100,44200,21400,91300,37700,before the first count
 Balkans,Pernik,1100,15900,6500,39300,18300,before the first count
 Balkans,Pleven,1100,34900,16300,74900,41500,before the first count
 Balkans,Plovdiv,1100,94500,51000,175000,84800,before the first count
@@ -254,8 +254,8 @@ Balkans,Shumen,1100,22100,9500,51300,24800,before the first count
 Balkans,Silistra,1100,17000,7000,41400,18200,before the first count
 Balkans,Sliven,1100,32200,14800,70000,26600,before the first count
 Balkans,Smolyan,1100,27100,12100,60700,22600,before the first count
-Balkans,Sofia,1100,42100,20300,87700,51800,before the first count
-Balkans,Stara Zagora,1100,52800,26300,106200,45200,before the first count
+Balkans,Sofia,1100,42100,20200,87700,51800,before the first count
+Balkans,Stara Zagora,1100,52800,26300,106100,45200,before the first count
 Balkans,Targovishte,1100,16400,6700,40200,18300,before the first count
 Balkans,Varna,1100,44600,21600,92000,56600,before the first count
 Balkans,Veliko Tarnovo,1100,33200,15300,71800,37600,before the first count
@@ -285,8 +285,8 @@ Balkans,Ipeiros,1100,52400,26000,105500,36400,before the first count
 Balkans,Kentriki Makedonia,1100,174000,101400,298500,171100,before the first count
 Balkans,Kriti,1100,56300,26300,120800,52700,no old count
 Balkans,Notio Aigaio,1100,24300,9700,60700,21400,no old count
-Balkans,Peloponnisos,1100,100500,61000,165500,69500,before the first count
-Balkans,Stereá Elláda,1100,275200,175700,431000,361700,before the first count
+Balkans,Peloponnisos,1100,100400,61000,165500,69500,before the first count
+Balkans,Stereá Elláda,1100,275100,175600,431000,361700,before the first count
 Balkans,Thessalia,1100,74100,40900,134100,77900,before the first count
 Balkans,Voreio Aigaio,1100,15600,5700,42900,11700,no old count
 Balkans,Bjelovarsko-bilogorska,1100,31500,17000,58400,15200,before the first count
@@ -337,7 +337,7 @@ Balkans,Zvečan,1100,600,100,4000,500,before the first count
 Balkans,Đakovica,1100,5200,1600,16400,2900,before the first count
 Balkans,Štimlje,1100,1300,300,6400,800,before the first count
 Balkans,Štrpce,1100,1300,300,6300,600,before the first count
-Balkans,whole country,1100,155900,89700,270900,147900,before the first count
+Balkans,whole country,1100,155800,89700,270900,147900,before the first count
 Balkans,Cetinje,1100,16900,7000,41000,1800,before the first count
 Balkans,Kolašin,1100,22300,9600,51700,15600,before the first count
 Balkans,Nikšic,1100,7300,2500,21200,3600,before the first count
@@ -351,7 +351,7 @@ Balkans,Jablanicki,1100,33900,15700,73000,28300,before the first count
 Balkans,Južno-Backi,1100,47500,26900,83800,36900,before the first count
 Balkans,Južno-Banatski,1100,22600,9900,51600,39700,before the first count
 Balkans,Kolubarski,1100,21600,9300,50400,16700,before the first count
-Balkans,Macvanski,1100,35800,16700,76400,29100,before the first count
+Balkans,Macvanski,1100,35700,16700,76400,29100,before the first count
 Balkans,Moravicki,1100,25600,11300,57800,20100,before the first count
 Balkans,Nišavski,1100,38600,18300,81500,29600,before the first count
 Balkans,Pcinjski,1100,34100,15800,73400,30500,before the first count
@@ -367,8 +367,8 @@ Balkans,Toplicki,1100,20600,8800,48500,16900,before the first count
 Balkans,Zajecarski,1100,30100,13700,66200,26300,before the first count
 Balkans,Zapadno-Backi,1100,24600,12900,47000,18600,before the first count
 Balkans,Zlatiborski,1100,56900,28600,113200,47000,before the first count
-Balkans,Šumadijski,1100,28300,12700,62900,21300,before the first count
-Balkans,whole country,1100,291000,190700,443800,199500,before the first count
+Balkans,Šumadijski,1100,28300,12700,62800,21300,before the first count
+Balkans,whole country,1100,291200,190900,444200,199500,before the first count
 Balkans,Balikesir,1100,2400,500,11100,2900,no old count
 Balkans,Bursa,1100,400,0,3200,600,no old count
 Balkans,Edirne,1100,47600,23300,97200,54200,before the first count
@@ -380,7 +380,7 @@ Balkans,Çanakkale,1100,6800,2000,22800,7100,no old count
 Balkans,Berat,1200,17000,6200,47000,15500,no old count
 Balkans,Dibër,1200,13600,5300,34600,10200,before the first count
 Balkans,Elbasan,1200,26900,12000,60600,23500,before the first count
-Balkans,Fier,1200,24200,9400,62200,23100,no old count
+Balkans,Fier,1200,24200,9400,62100,23100,no old count
 Balkans,Gjirokastër,1200,15400,6200,38300,8400,before the first count
 Balkans,Korçë,1200,23300,10100,53800,18600,before the first count
 Balkans,Kukës,1200,15400,6200,38400,11300,before the first count
@@ -397,17 +397,17 @@ Balkans,Kardzhali,1200,35200,16300,75800,25000,before the first count
 Balkans,Kyustendil,1200,32700,15000,71200,27700,before the first count
 Balkans,Lovech,1200,23100,10000,53400,22200,before the first count
 Balkans,Montana,1200,25300,11100,57600,25200,before the first count
-Balkans,Pazardzhik,1200,53500,26400,108000,40400,before the first count
-Balkans,Pernik,1200,18500,7700,44500,20200,before the first count
-Balkans,Pleven,1200,41400,19700,86800,44500,before the first count
-Balkans,Plovdiv,1200,115200,63200,210100,90700,before the first count
+Balkans,Pazardzhik,1200,53400,26400,108000,40400,before the first count
+Balkans,Pernik,1200,18500,7700,44400,20200,before the first count
+Balkans,Pleven,1200,41300,19700,86800,44500,before the first count
+Balkans,Plovdiv,1200,115200,63100,210100,90700,before the first count
 Balkans,Razgrad,1200,19300,8100,46100,19600,before the first count
 Balkans,Ruse,1200,34300,15900,74100,36500,before the first count
 Balkans,Shumen,1200,25600,11300,58100,26600,before the first count
 Balkans,Silistra,1200,19800,8300,47100,19500,before the first count
 Balkans,Sliven,1200,38800,18300,82300,28400,before the first count
 Balkans,Smolyan,1200,32200,14800,70400,24200,before the first count
-Balkans,Sofia,1200,47900,23300,98500,55400,before the first count
+Balkans,Sofia,1200,47900,23300,98400,55400,before the first count
 Balkans,Stara Zagora,1200,63700,32300,125600,48300,before the first count
 Balkans,Targovishte,1200,18900,7900,45300,19600,before the first count
 Balkans,Varna,1200,52200,25800,105900,60500,before the first count
@@ -439,13 +439,13 @@ Balkans,Kentriki Makedonia,1200,207700,122000,353600,185300,before the first cou
 Balkans,Kriti,1200,66800,31300,142700,57100,no old count
 Balkans,Notio Aigaio,1200,28600,11500,71000,23200,no old count
 Balkans,Peloponnisos,1200,120500,73900,196500,75300,before the first count
-Balkans,Stereá Elláda,1200,325700,208100,509700,391800,before the first count
+Balkans,Stereá Elláda,1200,325600,208100,509700,391800,before the first count
 Balkans,Thessalia,1200,85900,48000,153800,84400,before the first count
 Balkans,Voreio Aigaio,1200,18200,6700,49500,12700,no old count
 Balkans,Bjelovarsko-bilogorska,1200,37600,20800,67900,16000,before the first count
 Balkans,Brodsko-Posavska,1200,40600,19600,84300,20800,before the first count
 Balkans,Dubrovacko-Neretvanska,1200,19500,9200,41300,12100,before the first count
-Balkans,Istarska,1200,31500,15900,62200,22700,before the first count
+Balkans,Istarska,1200,31500,15900,62300,22700,before the first count
 Balkans,Karlovacka,1200,13700,6100,30700,15900,before the first count
 Balkans,Koprivničko-Križevačka,1200,35200,19400,64100,17300,before the first count
 Balkans,Krapinsko-Zagorska,1200,18700,8800,39900,11700,before the first count
@@ -507,7 +507,7 @@ Balkans,Kolubarski,1200,17600,7300,42800,48500,before the first count
 Balkans,Macvanski,1200,28700,12900,63800,84900,before the first count
 Balkans,Moravicki,1200,20800,8800,48900,58400,before the first count
 Balkans,Nišavski,1200,31000,14100,68200,86100,before the first count
-Balkans,Pcinjski,1200,27100,12100,61000,88700,before the first count
+Balkans,Pcinjski,1200,27100,12100,60900,88700,before the first count
 Balkans,Pirotski,1200,16900,6900,41300,49500,before the first count
 Balkans,Podunavski,1200,19600,8300,46700,54400,before the first count
 Balkans,Pomoravski,1200,53100,26200,107400,155500,before the first count
@@ -519,21 +519,21 @@ Balkans,Sremski,1200,36800,17500,77500,123500,before the first count
 Balkans,Toplicki,1200,16700,6800,40900,49300,before the first count
 Balkans,Zajecarski,1200,24200,10600,55500,76300,before the first count
 Balkans,Zapadno-Backi,1200,19700,10100,38500,52200,before the first count
-Balkans,Zlatiborski,1200,45900,22200,95000,135600,before the first count
+Balkans,Zlatiborski,1200,45900,22200,94900,135600,before the first count
 Balkans,Šumadijski,1200,22900,9900,53000,62000,before the first count
-Balkans,whole country,1200,333100,216300,512900,208800,before the first count
+Balkans,whole country,1200,333400,216600,513300,208800,before the first count
 Balkans,Balikesir,1200,2900,700,13000,3400,no old count
 Balkans,Bursa,1200,400,0,3800,700,no old count
 Balkans,Edirne,1200,58000,29000,115800,63800,before the first count
-Balkans,Istanbul,1200,129900,67200,250900,182000,no old count
+Balkans,Istanbul,1200,129800,67200,250900,182000,no old count
 Balkans,Kirklareli,1200,89000,47200,167700,102500,before the first count
-Balkans,Tekirdag,1200,58000,29000,115800,60700,before the first count
+Balkans,Tekirdag,1200,57900,29000,115800,60700,before the first count
 Balkans,Yalova,1200,2000,400,10000,2500,no old count
 Balkans,Çanakkale,1200,8100,2500,26800,8400,no old count
 Balkans,Berat,1300,18900,7000,50800,15500,no old count
 Balkans,Dibër,1300,15000,6300,35700,10200,before the first count
 Balkans,Elbasan,1300,29800,14200,62800,23500,before the first count
-Balkans,Fier,1300,27000,10800,67300,23100,no old count
+Balkans,Fier,1300,26900,10800,67300,23100,no old count
 Balkans,Gjirokastër,1300,17300,7500,40100,8400,before the first count
 Balkans,Korçë,1300,25800,12000,55700,18600,before the first count
 Balkans,Kukës,1300,17200,7400,39900,10600,before the first count
@@ -546,9 +546,9 @@ Balkans,Burgas,1300,75300,41000,138300,63900,before the first count
 Balkans,Dobrich,1300,30100,14300,63400,32500,before the first count
 Balkans,Gabrovo,1300,18700,8200,42600,21200,before the first count
 Balkans,Haskovo,1300,45800,23300,90300,34100,before the first count
-Balkans,Kardzhali,1300,37200,18300,75700,26800,before the first count
+Balkans,Kardzhali,1300,37200,18300,75600,26800,before the first count
 Balkans,Kyustendil,1300,35500,17300,72700,26200,before the first count
-Balkans,Lovech,1300,23400,10600,51300,23900,before the first count
+Balkans,Lovech,1300,23300,10600,51300,23900,before the first count
 Balkans,Montana,1300,25000,11500,54300,27900,before the first count
 Balkans,Pazardzhik,1300,56500,29600,108000,43400,before the first count
 Balkans,Pernik,1300,19100,8400,43400,21100,before the first count
@@ -557,14 +557,14 @@ Balkans,Plovdiv,1300,121800,70500,210300,97500,before the first count
 Balkans,Razgrad,1300,19500,8600,44200,21100,before the first count
 Balkans,Ruse,1300,34100,16500,70300,40000,before the first count
 Balkans,Shumen,1300,25900,12000,55800,28500,before the first count
-Balkans,Silistra,1300,19800,8800,44700,21300,before the first count
+Balkans,Silistra,1300,19800,8700,44700,21300,before the first count
 Balkans,Sliven,1300,41100,20500,82300,30500,before the first count
 Balkans,Smolyan,1300,33900,16400,69900,26000,before the first count
-Balkans,Sofia,1300,47600,24300,93200,59600,before the first count
+Balkans,Sofia,1300,47500,24300,93200,59600,before the first count
 Balkans,Stara Zagora,1300,67300,36100,125600,52000,before the first count
 Balkans,Targovishte,1300,19100,8400,43400,21100,before the first count
 Balkans,Varna,1300,52500,27200,101400,65000,before the first count
-Balkans,Veliko Tarnovo,1300,38900,19300,78700,43500,before the first count
+Balkans,Veliko Tarnovo,1300,38900,19300,78600,43500,before the first count
 Balkans,Vidin,1300,19600,8600,44300,20500,before the first count
 Balkans,Vratsa,1300,33200,16100,68800,37600,before the first count
 Balkans,Yambol,1300,42600,21400,84900,29500,before the first count
@@ -573,7 +573,7 @@ Balkans,Bijeljina,1300,9300,3500,24300,8900,before the first count
 Balkans,Central Bosnia,1300,24000,11000,52400,31200,before the first count
 Balkans,Doboj,1300,15900,6800,37500,15600,before the first count
 Balkans,Foča,1300,15900,6800,37500,25600,before the first count
-Balkans,Herzegovina-Neretva,1300,20400,9000,45800,25900,before the first count
+Balkans,Herzegovina-Neretva,1300,20300,9000,45800,25900,before the first count
 Balkans,Sarajevo,1300,12800,5200,31500,15000,before the first count
 Balkans,Sarajevo-romanija,1300,9600,3700,25000,13900,before the first count
 Balkans,Trebinje,1300,8700,3300,23100,8500,before the first count
@@ -587,10 +587,10 @@ Balkans,Anatoliki Makedonia kai Thraki,1300,100100,56500,177100,78600,before the
 Balkans,Dytiki Ellada,1300,116300,71000,190700,82900,before the first count
 Balkans,Dytiki Makedonia,1300,58300,30600,110900,42800,before the first count
 Balkans,Ionioi Nisoi,1300,34100,14300,81400,33400,no old count
-Balkans,Ipeiros,1300,66800,35700,124600,42100,before the first count
+Balkans,Ipeiros,1300,66700,35700,124600,42100,before the first count
 Balkans,Kentriki Makedonia,1300,216200,133900,349200,197900,before the first count
 Balkans,Kriti,1300,69600,33200,145900,61000,no old count
-Balkans,Notio Aigaio,1300,29900,12200,73100,24800,no old count
+Balkans,Notio Aigaio,1300,29900,12200,73000,24800,no old count
 Balkans,Peloponnisos,1300,129400,85100,196800,80400,before the first count
 Balkans,Stereá Elláda,1300,328900,222300,486500,418600,before the first count
 Balkans,Thessalia,1300,87400,51700,147900,90100,before the first count
@@ -643,7 +643,7 @@ Balkans,Zvečan,1300,600,100,3400,600,before the first count
 Balkans,Đakovica,1300,4800,1600,14700,3400,before the first count
 Balkans,Štimlje,1300,1300,300,5600,900,before the first count
 Balkans,Štrpce,1300,1300,300,5800,700,before the first count
-Balkans,whole country,1300,195200,119500,318900,164000,before the first count
+Balkans,whole country,1300,195200,119400,318900,164000,before the first count
 Balkans,Cetinje,1300,19100,8400,43100,2100,before the first count
 Balkans,Kolašin,1300,19900,8800,44900,18400,before the first count
 Balkans,Nikšic,1300,7000,2500,19500,4200,before the first count
@@ -651,7 +651,7 @@ Balkans,Pljevlja,1300,9100,3400,23800,9700,before the first count
 Balkans,Plužine,1300,6100,2100,17600,6400,before the first count
 Balkans,Podgorica,1300,12700,5200,31200,9400,before the first count
 Balkans,Borski,1300,22500,10200,49700,37800,before the first count
-Balkans,Branicevski,1300,26800,12500,57400,56700,before the first count
+Balkans,Branicevski,1300,26700,12500,57400,56700,before the first count
 Balkans,Grad Beograd,1300,53600,27800,103100,54800,before the first count
 Balkans,Jablanicki,1300,28600,13500,60700,33300,before the first count
 Balkans,Južno-Backi,1300,43000,25900,71200,43400,before the first count
@@ -669,17 +669,17 @@ Balkans,Severno-Backi,1300,15500,8300,29000,15600,before the first count
 Balkans,Severno-Banatski,1300,22300,12500,39900,27600,before the first count
 Balkans,Srednje-Banatski,1300,14900,8000,28100,29800,before the first count
 Balkans,Sremski,1300,37700,18900,75200,50000,before the first count
-Balkans,Toplicki,1300,17600,7600,40600,19900,before the first count
+Balkans,Toplicki,1300,17600,7600,40500,19900,before the first count
 Balkans,Zajecarski,1300,25300,11700,54700,30900,before the first count
 Balkans,Zapadno-Backi,1300,20900,11600,37600,22200,before the first count
 Balkans,Zlatiborski,1300,48300,24700,94500,55200,before the first count
 Balkans,Šumadijski,1300,24500,11200,53300,25000,before the first count
-Balkans,whole country,1300,366700,250900,536100,220700,before the first count
+Balkans,whole country,1300,367100,251100,536500,220700,before the first count
 Balkans,Balikesir,1300,3400,800,14500,3900,no old count
 Balkans,Bursa,1300,500,100,4300,800,no old count
 Balkans,Edirne,1300,68300,36700,127100,73500,before the first count
 Balkans,Istanbul,1300,153900,83100,285200,209700,no old count
-Balkans,Kirklareli,1300,105500,60000,185600,118100,before the first count
+Balkans,Kirklareli,1300,105500,60000,185500,118100,before the first count
 Balkans,Tekirdag,1300,68300,36700,127100,69900,before the first count
 Balkans,Yalova,1300,2300,500,11200,2900,no old count
 Balkans,Çanakkale,1300,9500,3000,30100,9600,no old count
@@ -688,13 +688,13 @@ Balkans,Dibër,1400,14300,6400,31600,10200,before the first count
 Balkans,Elbasan,1400,28600,14400,56600,23500,before the first count
 Balkans,Fier,1400,26000,10500,64200,23100,no old count
 Balkans,Gjirokastër,1400,16900,7800,36300,8400,before the first count
-Balkans,Korçë,1400,24700,12200,49900,18600,before the first count
+Balkans,Korçë,1400,24600,12200,49900,18600,before the first count
 Balkans,Kukës,1400,16000,7400,34800,10500,before the first count
-Balkans,Lezhë,1400,12400,5500,28200,9900,before the first count
+Balkans,Lezhë,1400,12400,5500,28100,9900,before the first count
 Balkans,Shkodër,1400,22200,10800,45700,16100,before the first count
 Balkans,Tiranë,1400,48300,26200,89000,46000,before the first count
 Balkans,Vlorë,1400,19100,7200,50300,14900,no old count
-Balkans,Blagoevgrad,1400,60200,33600,107700,28500,before the first count
+Balkans,Blagoevgrad,1400,60100,33600,107700,28500,before the first count
 Balkans,Burgas,1400,62400,35000,111200,35700,before the first count
 Balkans,Dobrich,1400,24300,11900,49200,18100,before the first count
 Balkans,Gabrovo,1400,14700,6700,32400,11700,before the first count
@@ -706,7 +706,7 @@ Balkans,Montana,1400,21300,10300,44100,16200,before the first count
 Balkans,Pazardzhik,1400,47400,25700,87500,23900,before the first count
 Balkans,Pernik,1400,14800,6700,32500,11700,before the first count
 Balkans,Pleven,1400,33900,17600,65600,27800,before the first count
-Balkans,Plovdiv,1400,101600,60300,170900,53600,before the first count
+Balkans,Plovdiv,1400,101500,60300,170900,53600,before the first count
 Balkans,Razgrad,1400,15500,7100,33800,11600,before the first count
 Balkans,Ruse,1400,28300,14300,56100,22800,before the first count
 Balkans,Shumen,1400,20500,9800,42700,15700,before the first count
@@ -737,15 +737,15 @@ Balkans,West Bosnia,1400,21500,10400,44500,39000,before the first count
 Balkans,West Herzegovina,1400,5600,2100,14800,5100,before the first count
 Balkans,Zenica-Doboj,1400,15800,7200,34300,18700,before the first count
 Balkans,Anatoliki Makedonia kai Thraki,1400,91200,53500,155400,56300,before the first count
-Balkans,Dytiki Ellada,1400,109300,69600,171500,59700,before the first count
+Balkans,Dytiki Ellada,1400,109300,69600,171400,59700,before the first count
 Balkans,Dytiki Makedonia,1400,53700,29500,97500,31300,before the first count
 Balkans,Ionioi Nisoi,1400,31200,13100,74300,24000,no old count
 Balkans,Ipeiros,1400,62700,35200,111700,30500,before the first count
-Balkans,Kentriki Makedonia,1400,197500,125900,309700,142800,before the first count
-Balkans,Kriti,1400,63400,30200,133100,43900,no old count
+Balkans,Kentriki Makedonia,1400,197400,125900,309600,142800,before the first count
+Balkans,Kriti,1400,63400,30200,133000,43900,no old count
 Balkans,Notio Aigaio,1400,27100,11100,66500,17800,no old count
-Balkans,Peloponnisos,1400,122000,84200,176900,57900,before the first count
-Balkans,Stereá Elláda,1400,289800,200800,418200,301400,before the first count
+Balkans,Peloponnisos,1400,122000,84200,176800,57900,before the first count
+Balkans,Stereá Elláda,1400,289700,200700,418200,301400,before the first count
 Balkans,Thessalia,1400,77100,47500,125200,64900,before the first count
 Balkans,Voreio Aigaio,1400,17300,6400,46500,9800,no old count
 Balkans,Bjelovarsko-bilogorska,1400,45700,30000,69500,17600,before the first count
@@ -769,7 +769,7 @@ Balkans,Šibensko-Kninska,1400,17700,8800,35700,14300,before the first count
 Balkans,Dečani,1400,2200,700,7300,1700,before the first count
 Balkans,Dragaš,1400,2500,800,8000,1000,before the first count
 Balkans,Glogovac,1400,3800,1300,11000,2600,before the first count
-Balkans,Gnjilane,1400,7400,2900,18500,6300,before the first count
+Balkans,Gnjilane,1400,7400,2900,18400,6300,before the first count
 Balkans,Istok,1400,5500,2100,14600,3900,before the first count
 Balkans,Kačanik,1400,4200,1500,11800,3500,before the first count
 Balkans,Klina,1400,2900,1000,9000,2100,before the first count
@@ -827,11 +827,11 @@ Balkans,Zajecarski,1400,21800,10500,44900,24000,before the first count
 Balkans,Zapadno-Backi,1400,18300,11100,30200,17500,before the first count
 Balkans,Zlatiborski,1400,42200,22500,79200,43100,before the first count
 Balkans,Šumadijski,1400,21700,10500,44900,19400,before the first count
-Balkans,whole country,1400,348800,240700,505300,223600,before the first count
+Balkans,whole country,1400,349100,241000,505700,223600,before the first count
 Balkans,Balikesir,1400,3200,700,13400,3200,no old count
 Balkans,Bursa,1400,400,0,3800,600,no old count
 Balkans,Edirne,1400,64400,36300,114400,59000,before the first count
-Balkans,Istanbul,1400,143700,77700,265900,168900,no old count
+Balkans,Istanbul,1400,143700,77600,265900,168900,no old count
 Balkans,Kirklareli,1400,99600,59100,168000,95100,before the first count
 Balkans,Tekirdag,1400,64400,36300,114300,56300,before the first count
 Balkans,Yalova,1400,2100,400,10200,2400,no old count
@@ -847,8 +847,8 @@ Balkans,Lezhë,1500,12300,6000,25200,9900,count within 60 years
 Balkans,Shkodër,1500,22100,11800,41500,16300,count within 60 years
 Balkans,Tiranë,1500,47600,28000,81200,46000,count within 60 years
 Balkans,Vlorë,1500,19000,7200,50100,14900,no old count
-Balkans,Blagoevgrad,1500,64800,39300,106700,41100,count within 60 years
-Balkans,Burgas,1500,65700,39900,107900,51300,count within 60 years
+Balkans,Blagoevgrad,1500,64800,39300,106600,41100,count within 60 years
+Balkans,Burgas,1500,65600,39900,107900,51300,count within 60 years
 Balkans,Dobrich,1500,24200,13100,44800,26300,count within 60 years
 Balkans,Gabrovo,1500,14800,7400,29400,17000,count within 60 years
 Balkans,Haskovo,1500,41600,24000,72000,27300,count within 60 years
@@ -856,7 +856,7 @@ Balkans,Kardzhali,1500,33600,18900,59700,21500,count within 60 years
 Balkans,Kyustendil,1500,30100,16700,54200,21500,count within 60 years
 Balkans,Lovech,1500,18600,9700,35800,19100,count within 60 years
 Balkans,Montana,1500,21200,11300,40000,23800,count within 60 years
-Balkans,Pazardzhik,1500,51200,30300,86600,34700,count within 60 years
+Balkans,Pazardzhik,1500,51200,30300,86500,34700,count within 60 years
 Balkans,Pernik,1500,14800,7400,29300,16900,count within 60 years
 Balkans,Pleven,1500,34000,19100,60200,40800,count within 60 years
 Balkans,Plovdiv,1500,110300,70700,172000,78000,count within 60 years
@@ -869,12 +869,12 @@ Balkans,Smolyan,1500,30100,16700,54300,20800,count within 60 years
 Balkans,Sofia,1500,35900,20400,63200,47600,count within 60 years
 Balkans,Stara Zagora,1500,60900,36700,100900,41600,count within 60 years
 Balkans,Targovishte,1500,15100,7600,29900,16800,count within 60 years
-Balkans,Varna,1500,41100,23700,71300,52000,count within 60 years
+Balkans,Varna,1500,41100,23700,71200,52000,count within 60 years
 Balkans,Veliko Tarnovo,1500,31400,17500,56300,35300,count within 60 years
 Balkans,Vidin,1500,15400,7800,30400,17400,count within 60 years
 Balkans,Vratsa,1500,27500,15100,50100,31300,count within 60 years
 Balkans,Yambol,1500,39000,22400,68100,23600,count within 60 years
-Balkans,Banja Luka,1500,35000,19800,61900,44800,count within 60 years
+Balkans,Banja Luka,1500,35000,19800,61800,44800,count within 60 years
 Balkans,Bijeljina,1500,8100,3700,17700,9700,count within 60 years
 Balkans,Central Bosnia,1500,21700,11600,40800,34200,count within 60 years
 Balkans,Doboj,1500,14900,7500,29600,17100,count within 60 years
@@ -887,18 +887,18 @@ Balkans,Tuzla,1500,22900,12300,42700,28300,count within 60 years
 Balkans,Una-Sana,1500,30000,16700,54100,53300,count within 60 years
 Balkans,Vlasenica,1500,10700,5100,22400,17300,count within 60 years
 Balkans,West Bosnia,1500,20500,10800,38800,40800,count within 60 years
-Balkans,West Herzegovina,1500,5600,2400,13200,5300,count within 60 years
+Balkans,West Herzegovina,1500,5600,2400,13100,5300,count within 60 years
 Balkans,Zenica-Doboj,1500,15800,8000,31000,19600,count within 60 years
 Balkans,Anatoliki Makedonia kai Thraki,1500,95500,60300,151000,63000,count within 60 years
 Balkans,Dytiki Ellada,1500,118400,82100,170600,66300,count within 60 years
-Balkans,Dytiki Makedonia,1500,56000,33400,93600,34700,count within 60 years
+Balkans,Dytiki Makedonia,1500,55900,33400,93600,34700,count within 60 years
 Balkans,Ionioi Nisoi,1500,32700,13900,77100,26700,no old count
 Balkans,Ipeiros,1500,67600,41200,110700,33800,count within 60 years
 Balkans,Kentriki Makedonia,1500,206400,140200,304000,158800,count within 60 years
 Balkans,Kriti,1500,66100,31800,137300,48800,no old count
 Balkans,Notio Aigaio,1500,28300,11600,68600,19800,no old count
 Balkans,Peloponnisos,1500,132600,101100,173800,64300,count within 60 years
-Balkans,Stereá Elláda,1500,291200,214900,394500,334900,count within 60 years
+Balkans,Stereá Elláda,1500,291100,214900,394500,334900,count within 60 years
 Balkans,Thessalia,1500,77400,51900,115300,72100,count within 60 years
 Balkans,Voreio Aigaio,1500,17900,6700,47700,10900,no old count
 Balkans,Bjelovarsko-bilogorska,1500,47500,35600,63500,18400,count within 60 years
@@ -949,13 +949,13 @@ Balkans,Zvečan,1500,500,100,2100,600,count within 60 years
 Balkans,Đakovica,1500,4800,2000,11400,3400,count within 60 years
 Balkans,Štimlje,1500,1200,400,3900,900,count within 60 years
 Balkans,Štrpce,1500,1300,400,4100,700,count within 60 years
-Balkans,whole country,1500,198700,134500,293600,179600,count within 60 years
+Balkans,whole country,1500,198700,134500,293500,179600,count within 60 years
 Balkans,Cetinje,1500,20900,11000,39500,2100,count within 60 years
 Balkans,Kolašin,1500,17500,9000,33900,18400,count within 60 years
 Balkans,Nikšic,1500,6300,2800,14500,4300,count within 60 years
 Balkans,Pljevlja,1500,7900,3600,17400,9800,count within 60 years
 Balkans,Plužine,1500,5300,2200,12400,6400,count within 60 years
-Balkans,Podgorica,1500,11600,5700,24000,9400,count within 60 years
+Balkans,Podgorica,1500,11600,5600,24000,9400,count within 60 years
 Balkans,Borski,1500,18800,9800,36000,38800,count within 60 years
 Balkans,Branicevski,1500,21100,11200,39800,57000,count within 60 years
 Balkans,Grad Beograd,1500,49900,29500,84600,54800,count within 60 years
@@ -980,7 +980,7 @@ Balkans,Zajecarski,1500,21300,11300,40100,30800,count within 60 years
 Balkans,Zapadno-Backi,1500,16000,11200,22700,22300,count within 60 years
 Balkans,Zlatiborski,1500,41800,24200,72300,55300,count within 60 years
 Balkans,Šumadijski,1500,22000,11700,41300,25000,count within 60 years
-Balkans,whole country,1500,357700,253900,503800,233900,before the first count
+Balkans,whole country,1500,358000,254200,504300,233900,before the first count
 Balkans,Balikesir,1500,2900,700,12800,3400,no old count
 Balkans,Bursa,1500,400,0,3300,700,no old count
 Balkans,Edirne,1500,60600,36500,100500,63700,count within 60 years
@@ -993,16 +993,16 @@ Balkans,Berat,1600,23100,8600,61800,15500,no old count
 Balkans,Dibër,1600,18300,8700,38700,10200,before the first count
 Balkans,Elbasan,1600,36600,19300,69400,23500,before the first count
 Balkans,Fier,1600,33200,13400,82300,23100,no old count
-Balkans,Gjirokastër,1600,20100,9700,41900,8400,before the first count
+Balkans,Gjirokastër,1600,20100,9700,41800,8400,before the first count
 Balkans,Korçë,1600,31700,16300,61400,18600,before the first count
 Balkans,Kukës,1600,19900,9600,41500,10700,before the first count
 Balkans,Lezhë,1600,15900,7300,34400,9900,before the first count
 Balkans,Shkodër,1600,28400,14400,55900,16500,before the first count
 Balkans,Tiranë,1600,61500,34800,108900,46000,before the first count
-Balkans,Vlorë,1600,24200,9200,64200,14900,no old count
+Balkans,Vlorë,1600,24200,9100,64200,14900,no old count
 Balkans,Blagoevgrad,1600,84000,49300,143100,63900,before the first count
 Balkans,Burgas,1600,90300,53500,152500,79600,before the first count
-Balkans,Dobrich,1600,38700,20500,72900,40700,before the first count
+Balkans,Dobrich,1600,38700,20500,72800,40700,before the first count
 Balkans,Gabrovo,1600,23800,11800,48200,26600,before the first count
 Balkans,Haskovo,1600,54200,30100,97500,42700,before the first count
 Balkans,Kardzhali,1600,43800,23700,81100,33600,before the first count
@@ -1012,7 +1012,7 @@ Balkans,Montana,1600,33400,17400,64300,35100,before the first count
 Balkans,Pazardzhik,1600,66900,38200,117100,54200,before the first count
 Balkans,Pernik,1600,23700,11700,48000,26300,before the first count
 Balkans,Pleven,1600,54000,30000,97300,61200,before the first count
-Balkans,Plovdiv,1600,144400,90200,231300,121900,before the first count
+Balkans,Plovdiv,1600,144400,90200,231200,121900,before the first count
 Balkans,Razgrad,1600,24900,12400,50100,26400,before the first count
 Balkans,Ruse,1600,45400,24600,83600,50300,before the first count
 Balkans,Shumen,1600,33000,17100,63600,35700,before the first count
@@ -1027,14 +1027,14 @@ Balkans,Veliko Tarnovo,1600,50300,27700,91300,54500,before the first count
 Balkans,Vidin,1600,24200,12000,48900,25700,before the first count
 Balkans,Vratsa,1600,43600,23600,80800,47200,before the first count
 Balkans,Yambol,1600,50600,27800,91800,36800,before the first count
-Balkans,Banja Luka,1600,53600,29800,96700,54700,before the first count
+Balkans,Banja Luka,1600,53600,29800,96600,54700,before the first count
 Balkans,Bijeljina,1600,12200,5400,27600,11900,before the first count
 Balkans,Central Bosnia,1600,33300,17300,64100,41800,before the first count
 Balkans,Doboj,1600,22600,11100,46100,20900,before the first count
 Balkans,Foča,1600,21300,10300,43800,34400,before the first count
 Balkans,Herzegovina-Neretva,1600,27700,14000,54700,34700,before the first count
 Balkans,Sarajevo,1600,18300,8700,38700,20100,before the first count
-Balkans,Sarajevo-romanija,1600,12900,5800,29000,18600,before the first count
+Balkans,Sarajevo-romanija,1600,12900,5800,28900,18600,before the first count
 Balkans,Trebinje,1600,11600,5100,26500,11400,before the first count
 Balkans,Tuzla,1600,34400,17900,65800,34600,before the first count
 Balkans,Una-Sana,1600,46400,25300,85200,65100,before the first count
@@ -1047,7 +1047,7 @@ Balkans,Dytiki Ellada,1600,129100,85500,194900,99500,before the first count
 Balkans,Dytiki Makedonia,1600,67300,38500,117800,51300,before the first count
 Balkans,Ionioi Nisoi,1600,39100,16300,93700,40100,no old count
 Balkans,Ipeiros,1600,74800,43300,129200,50300,before the first count
-Balkans,Kentriki Makedonia,1600,247500,163500,374800,237700,before the first count
+Balkans,Kentriki Makedonia,1600,247500,163400,374800,237700,before the first count
 Balkans,Kriti,1600,79700,37900,167500,73200,no old count
 Balkans,Notio Aigaio,1600,34500,14000,84800,29700,no old count
 Balkans,Peloponnisos,1600,142900,103900,196500,96500,before the first count
@@ -1071,7 +1071,7 @@ Balkans,Viroviticko-Podravska,1600,31300,20200,48400,16300,between counts
 Balkans,Vukovarsko-Srijemska,1600,45200,24500,83300,30300,between counts
 Balkans,Zadarska,1600,52100,31600,86000,19000,before the first count
 Balkans,Zagrebacka,1600,66600,38000,116600,159900,between counts
-Balkans,Šibensko-Kninska,1600,25200,14000,45300,18300,before the first count
+Balkans,Šibensko-Kninska,1600,25200,14000,45400,18300,before the first count
 Balkans,Dečani,1600,2800,900,8800,2600,before the first count
 Balkans,Dragaš,1600,3200,1100,9600,1600,before the first count
 Balkans,Glogovac,1600,4900,1800,13300,4100,before the first count
@@ -1102,7 +1102,7 @@ Balkans,Zvečan,1600,600,100,3000,700,before the first count
 Balkans,Đakovica,1600,5700,2200,15100,4100,before the first count
 Balkans,Štimlje,1600,1400,400,5400,1100,before the first count
 Balkans,Štrpce,1600,1500,400,5600,800,before the first count
-Balkans,whole country,1600,246800,163000,373900,219400,before the first count
+Balkans,whole country,1600,246800,162900,373800,219400,before the first count
 Balkans,Cetinje,1600,26200,13300,51400,2600,between counts
 Balkans,Kolašin,1600,22900,11300,46700,22500,before the first count
 Balkans,Nikšic,1600,8200,3400,20000,5200,before the first count
@@ -1111,8 +1111,8 @@ Balkans,Plužine,1600,7000,2800,17600,7900,before the first count
 Balkans,Podgorica,1600,15000,6900,32800,11500,before the first count
 Balkans,Borski,1600,40300,21500,75400,46600,before the first count
 Balkans,Branicevski,1600,52600,29100,95000,69400,before the first count
-Balkans,Grad Beograd,1600,80000,46700,137100,67000,before the first count
-Balkans,Jablanicki,1600,34600,18100,66100,40700,before the first count
+Balkans,Grad Beograd,1600,80000,46700,137000,67000,before the first count
+Balkans,Jablanicki,1600,34500,18000,66100,40700,before the first count
 Balkans,Južno-Backi,1600,17000,10600,27300,53000,between counts
 Balkans,Južno-Banatski,1600,9700,4200,22500,57200,between counts
 Balkans,Kolubarski,1600,22700,11100,46300,23900,before the first count
@@ -1133,12 +1133,12 @@ Balkans,Zajecarski,1600,29900,15300,58500,37800,before the first count
 Balkans,Zapadno-Backi,1600,12400,7500,20600,27000,between counts
 Balkans,Zlatiborski,1600,58100,32600,103700,67500,before the first count
 Balkans,Šumadijski,1600,30100,15400,58900,30500,before the first count
-Balkans,whole country,1600,465000,342900,630700,245400,before the first count
+Balkans,whole country,1600,465500,343300,631300,245400,before the first count
 Balkans,Balikesir,1600,3700,800,16400,4300,no old count
 Balkans,Bursa,1600,500,100,4400,800,no old count
 Balkans,Edirne,1600,72900,42100,126400,81800,before the first count
 Balkans,Istanbul,1600,165800,88700,309700,233000,no old count
-Balkans,Kirklareli,1600,111900,68000,184300,131200,before the first count
+Balkans,Kirklareli,1600,111900,67900,184300,131200,before the first count
 Balkans,Tekirdag,1600,73000,42200,126500,77700,before the first count
 Balkans,Yalova,1600,2400,500,12500,3200,no old count
 Balkans,Çanakkale,1600,10200,3100,33400,10700,no old count
@@ -1146,14 +1146,14 @@ Balkans,Berat,1700,20300,7400,56200,23300,no old count
 Balkans,Dibër,1700,16400,7000,38500,15300,before the first count
 Balkans,Elbasan,1700,32500,15600,67400,35300,before the first count
 Balkans,Fier,1700,29300,11500,74600,34600,no old count
-Balkans,Gjirokastër,1700,15700,6600,37200,12700,before the first count
+Balkans,Gjirokastër,1700,15700,6600,37100,12700,before the first count
 Balkans,Korçë,1700,28300,13300,60100,27900,before the first count
 Balkans,Kukës,1700,16800,7200,39300,15800,before the first count
-Balkans,Lezhë,1700,14200,5900,34200,14800,before the first count
+Balkans,Lezhë,1700,14200,5900,34100,14800,before the first count
 Balkans,Shkodër,1700,25500,11800,55200,24200,before the first count
 Balkans,Tiranë,1700,53900,28100,103600,69000,before the first count
 Balkans,Vlorë,1700,21300,7800,58300,22400,no old count
-Balkans,Blagoevgrad,1700,73400,40000,134900,63900,before the first count
+Balkans,Blagoevgrad,1700,73400,40000,134800,63900,before the first count
 Balkans,Burgas,1700,84800,47100,152700,79800,before the first count
 Balkans,Dobrich,1700,44500,22500,87900,40900,before the first count
 Balkans,Gabrovo,1700,27200,12700,58200,26600,before the first count
@@ -1169,13 +1169,13 @@ Balkans,Plovdiv,1700,124600,72700,213500,121900,before the first count
 Balkans,Razgrad,1700,28500,13400,60500,26400,before the first count
 Balkans,Ruse,1700,51800,26800,100100,51200,before the first count
 Balkans,Shumen,1700,37700,18600,76500,35700,before the first count
-Balkans,Silistra,1700,29800,14200,62900,27100,before the first count
+Balkans,Silistra,1700,29800,14200,62800,27100,before the first count
 Balkans,Sliven,1700,42300,21200,84200,38200,before the first count
 Balkans,Smolyan,1700,34900,17000,71700,32500,before the first count
 Balkans,Sofia,1700,79100,43500,143800,74400,before the first count
 Balkans,Stara Zagora,1700,69200,37400,128200,64900,before the first count
 Balkans,Targovishte,1700,27800,13100,59300,26300,before the first count
-Balkans,Varna,1700,75900,41500,138700,81300,before the first count
+Balkans,Varna,1700,75800,41500,138700,81300,before the first count
 Balkans,Veliko Tarnovo,1700,57500,30200,109400,54800,before the first count
 Balkans,Vidin,1700,28200,13200,59900,26200,before the first count
 Balkans,Vratsa,1700,50100,25800,97300,47900,before the first count
@@ -1200,9 +1200,9 @@ Balkans,Dytiki Ellada,1700,107000,65500,174800,99500,before the first count
 Balkans,Dytiki Makedonia,1700,63200,33700,118600,51700,before the first count
 Balkans,Ionioi Nisoi,1700,36800,15100,89500,40100,no old count
 Balkans,Ipeiros,1700,62800,33400,117900,50700,before the first count
-Balkans,Kentriki Makedonia,1700,233000,146500,370700,237700,before the first count
+Balkans,Kentriki Makedonia,1700,233000,146500,370600,237700,before the first count
 Balkans,Kriti,1700,75200,35400,159900,73200,no old count
-Balkans,Notio Aigaio,1700,33000,13300,82100,29700,no old count
+Balkans,Notio Aigaio,1700,33000,13300,82000,29700,no old count
 Balkans,Peloponnisos,1700,115700,77100,173600,96500,before the first count
 Balkans,Stereá Elláda,1700,434900,306300,617600,502300,before the first count
 Balkans,Thessalia,1700,115600,71400,187200,108200,before the first count
@@ -1255,7 +1255,7 @@ Balkans,Zvečan,1700,600,100,3200,700,before the first count
 Balkans,Đakovica,1700,5000,1600,15200,4100,before the first count
 Balkans,Štimlje,1700,1300,300,5800,1100,before the first count
 Balkans,Štrpce,1700,1300,300,6000,800,before the first count
-Balkans,whole country,1700,228700,143500,364600,219700,before the first count
+Balkans,whole country,1700,228700,143500,364500,219700,before the first count
 Balkans,Cetinje,1700,24800,12400,49600,2600,between counts
 Balkans,Kolašin,1700,22100,10000,49000,22500,before the first count
 Balkans,Nikšic,1700,7900,2900,21500,5200,before the first count
@@ -1263,13 +1263,13 @@ Balkans,Pljevlja,1700,10200,4000,26300,12000,before the first count
 Balkans,Plužine,1700,6900,2500,19500,7900,before the first count
 Balkans,Podgorica,1700,14300,5900,34400,11500,before the first count
 Balkans,Borski,1700,42000,21100,83700,47600,before the first count
-Balkans,Branicevski,1700,55300,28900,105700,69700,before the first count
+Balkans,Branicevski,1700,55200,28900,105700,69700,before the first count
 Balkans,Grad Beograd,1700,81500,45000,147600,67000,before the first count
 Balkans,Jablanicki,1700,35900,17600,73400,40700,before the first count
 Balkans,Južno-Backi,1700,16900,8400,33800,53000,count within 60 years
 Balkans,Južno-Banatski,1700,9600,4400,21200,57300,count within 60 years
 Balkans,Kolubarski,1700,23500,10700,51600,23900,before the first count
-Balkans,Macvanski,1700,40900,20500,82000,41800,before the first count
+Balkans,Macvanski,1700,40900,20400,81900,41800,before the first count
 Balkans,Moravicki,1700,27700,13000,59100,28800,before the first count
 Balkans,Nišavski,1700,41700,20900,83300,42400,before the first count
 Balkans,Pcinjski,1700,35500,17300,72700,43700,before the first count
@@ -1286,7 +1286,7 @@ Balkans,Zajecarski,1700,31600,15100,65900,37800,before the first count
 Balkans,Zapadno-Backi,1700,12600,6000,26500,27200,count within 60 years
 Balkans,Zlatiborski,1700,60600,32100,114400,67500,before the first count
 Balkans,Šumadijski,1700,30800,14700,64600,30500,before the first count
-Balkans,whole country,1700,515800,400400,664600,254200,before the first count
+Balkans,whole country,1700,516400,400800,665200,254200,before the first count
 Balkans,Balikesir,1700,3800,900,16800,4600,no old count
 Balkans,Bursa,1700,500,100,4700,900,no old count
 Balkans,Edirne,1700,71200,38600,131300,86800,before the first count
@@ -1297,30 +1297,30 @@ Balkans,Yalova,1700,2600,500,13000,3400,no old count
 Balkans,Çanakkale,1700,10200,3100,33500,11400,no old count
 Balkans,Berat,1800,32300,11700,89100,31700,no old count
 Balkans,Dibër,1800,25800,10400,64200,21300,before the first count
-Balkans,Elbasan,1800,51500,23600,112200,48700,before the first count
+Balkans,Elbasan,1800,51400,23600,112200,48700,before the first count
 Balkans,Fier,1800,46700,18400,118900,48600,no old count
 Balkans,Gjirokastër,1800,23800,9400,60200,16800,before the first count
 Balkans,Korçë,1800,44600,19900,99700,39200,before the first count
 Balkans,Kukës,1800,26100,10500,64800,21500,before the first count
 Balkans,Lezhë,1800,22400,8700,57300,20100,before the first count
 Balkans,Shkodër,1800,40100,17600,91500,33100,before the first count
-Balkans,Tiranë,1800,86400,43200,172800,93900,before the first count
+Balkans,Tiranë,1800,86400,43200,172700,93900,before the first count
 Balkans,Vlorë,1800,33600,12300,91900,30000,no old count
 Balkans,Blagoevgrad,1800,109000,56500,210400,102900,before the first count
 Balkans,Burgas,1800,126500,67000,238900,121300,before the first count
 Balkans,Dobrich,1800,69700,33700,144400,64600,before the first count
 Balkans,Gabrovo,1800,42600,18900,96100,42600,before the first count
 Balkans,Haskovo,1800,70000,33800,144800,68600,before the first count
-Balkans,Kardzhali,1800,56600,26400,121400,51500,before the first count
+Balkans,Kardzhali,1800,56600,26400,121300,51500,before the first count
 Balkans,Kyustendil,1800,50700,23200,110800,47800,before the first count
 Balkans,Lovech,1800,53600,24800,116100,47800,before the first count
 Balkans,Montana,1800,61200,28900,129500,58400,before the first count
 Balkans,Pazardzhik,1800,86200,43100,172500,87500,before the first count
-Balkans,Pernik,1800,42600,18900,96000,41700,before the first count
-Balkans,Pleven,1800,97900,49900,192000,99900,before the first count
+Balkans,Pernik,1800,42500,18900,96000,41700,before the first count
+Balkans,Pleven,1800,97800,49900,191900,99900,before the first count
 Balkans,Plovdiv,1800,185600,103800,332000,200600,before the first count
-Balkans,Razgrad,1800,44800,20000,100100,43000,before the first count
-Balkans,Ruse,1800,82200,40800,165800,87200,before the first count
+Balkans,Razgrad,1800,44800,20000,100000,43000,before the first count
+Balkans,Ruse,1800,82200,40800,165700,87200,before the first count
 Balkans,Shumen,1800,59200,27800,125900,57700,before the first count
 Balkans,Silistra,1800,47100,21300,104400,44100,before the first count
 Balkans,Sliven,1800,62800,29800,132400,62000,before the first count
@@ -1345,19 +1345,19 @@ Balkans,Trebinje,1800,22700,8900,58000,14700,before the first count
 Balkans,Tuzla,1800,69900,33800,144600,71500,before the first count
 Balkans,Una-Sana,1800,91600,46200,181600,90700,before the first count
 Balkans,Vlasenica,1800,32700,13800,77500,30300,before the first count
-Balkans,West Bosnia,1800,62500,29600,131700,53400,before the first count
-Balkans,West Herzegovina,1800,17200,6400,46700,14300,before the first count
+Balkans,West Bosnia,1800,62400,29600,131700,53400,before the first count
+Balkans,West Herzegovina,1800,17200,6400,46600,14300,before the first count
 Balkans,Zenica-Doboj,1800,48100,21800,106100,44800,before the first count
-Balkans,Anatoliki Makedonia kai Thraki,1800,160700,88100,293100,136000,before the first count
-Balkans,Dytiki Ellada,1800,156100,90800,268300,144900,before the first count
+Balkans,Anatoliki Makedonia kai Thraki,1800,160600,88000,293100,136000,before the first count
+Balkans,Dytiki Ellada,1800,156100,90800,268200,144900,before the first count
 Balkans,Dytiki Makedonia,1800,94200,47700,185800,72600,before the first count
-Balkans,Ionioi Nisoi,1800,55200,22400,135700,58600,no old count
+Balkans,Ionioi Nisoi,1800,55200,22400,135600,58600,no old count
 Balkans,Ipeiros,1800,91800,46300,181800,73400,before the first count
-Balkans,Kentriki Makedonia,1800,347400,210500,573300,338100,before the first count
+Balkans,Kentriki Makedonia,1800,347400,210500,573200,338100,before the first count
 Balkans,Kriti,1800,112100,52200,240900,102500,no old count
 Balkans,Notio Aigaio,1800,49500,19700,124500,43000,no old count
-Balkans,Peloponnisos,1800,167400,105500,265600,136600,before the first count
-Balkans,Stereá Elláda,1800,671700,459100,982800,734400,before the first count
+Balkans,Peloponnisos,1800,167400,105400,265600,136600,before the first count
+Balkans,Stereá Elláda,1800,671700,459000,982700,734400,before the first count
 Balkans,Thessalia,1800,178500,105600,301800,158100,before the first count
 Balkans,Voreio Aigaio,1800,32500,11800,89600,23900,no old count
 Balkans,Bjelovarsko-bilogorska,1800,63600,47800,84700,32600,count within 60 years
@@ -1410,7 +1410,7 @@ Balkans,Štimlje,1800,1900,400,9700,1500,before the first count
 Balkans,Štrpce,1800,2000,400,10200,1400,before the first count
 Balkans,whole country,1800,339300,205000,561500,306100,before the first count
 Balkans,Cetinje,1800,37900,20400,70300,4600,count within 60 years
-Balkans,Kolašin,1800,31700,13300,75700,21800,before the first count
+Balkans,Kolašin,1800,31700,13300,75600,21800,before the first count
 Balkans,Nikšic,1800,11500,3900,34200,5500,before the first count
 Balkans,Pljevlja,1800,14400,5100,40700,9900,before the first count
 Balkans,Plužine,1800,9500,3100,29800,5000,before the first count
@@ -1422,13 +1422,13 @@ Balkans,Jablanicki,1800,54600,25300,117800,53700,before the first count
 Balkans,Južno-Backi,1800,110600,85500,143100,89000,count within 60 years
 Balkans,Južno-Banatski,1800,99000,76100,128800,77200,count within 60 years
 Balkans,Kolubarski,1800,36100,15500,83900,33400,before the first count
-Balkans,Macvanski,1800,63900,30400,134100,63900,before the first count
+Balkans,Macvanski,1800,63800,30400,134100,63900,before the first count
 Balkans,Moravicki,1800,42300,18700,95500,39200,before the first count
 Balkans,Nišavski,1800,65900,31500,137700,68700,before the first count
 Balkans,Pcinjski,1800,52900,24400,114800,50500,before the first count
 Balkans,Pirotski,1800,33500,14200,79000,29800,before the first count
-Balkans,Podunavski,1800,42300,18700,95500,45500,before the first count
-Balkans,Pomoravski,1800,109500,56800,211100,110800,before the first count
+Balkans,Podunavski,1800,42300,18700,95400,45500,before the first count
+Balkans,Pomoravski,1800,109400,56700,211100,110800,before the first count
 Balkans,Raški,1800,57300,26800,122700,53200,before the first count
 Balkans,Severno-Backi,1800,48600,36000,65700,31600,count within 60 years
 Balkans,Severno-Banatski,1800,66200,49800,88000,44400,count within 60 years
@@ -1439,12 +1439,12 @@ Balkans,Zajecarski,1800,46800,21100,103800,41300,before the first count
 Balkans,Zapadno-Backi,1800,81600,62100,107200,40700,count within 60 years
 Balkans,Zlatiborski,1800,91900,46400,182100,85200,before the first count
 Balkans,Šumadijski,1800,48400,22000,106700,48800,before the first count
-Balkans,whole country,1800,804200,670700,964300,377500,count within 60 years
+Balkans,whole country,1800,805100,671400,965300,377500,count within 60 years
 Balkans,Balikesir,1800,5600,1200,25300,5400,no old count
 Balkans,Bursa,1800,700,100,6400,600,no old count
 Balkans,Edirne,1800,101900,52300,198700,100300,before the first count
 Balkans,Istanbul,1800,257300,137200,482700,299000,no old count
-Balkans,Kirklareli,1800,156400,85400,286500,160200,before the first count
+Balkans,Kirklareli,1800,156400,85400,286400,160200,before the first count
 Balkans,Tekirdag,1800,101900,52300,198700,95200,before the first count
 Balkans,Yalova,1800,3700,700,19300,3400,no old count
 Balkans,Çanakkale,1800,14700,4400,49500,12600,no old count
