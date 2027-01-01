@@ -71,7 +71,7 @@ for k,u in JK.items():
 print('Japan',len(ja),'missing',[u for u in E1.index if u not in ja][:8],[k for k in jr if JK[k] not in ja],[round(sum(v[1][i] for v in ja.values())/1e6,2) for i in range(5)]); ja['Ezo']=([('JPN:Ezo',1.)],[0,0,0,0,7100]+[{1721:18700,1750:26200,1756:27200,1786:31600,1792:32900,1798:34500,1804:54500,1822:74300,1828:78000,1834:81400,1840:77200,1846:85100}.get(y,0) for y in E1.columns]); add('Japan','kuni',[725,800,900,1150,1600]+E1.columns.tolist(),ja,'JPN')
 C_=0
 SW=rd('sweden_noncommercial.csv').pivot(index='unit',columns='year',values='people'); g=SW.groupby([O.SWS.get(u,u) for u in SW.index]).sum(); add('Sweden','counties',g.columns.tolist(),{u:(O.SWU.get(u,u),g.loc[u].tolist()) for u in g.index},'SWE')
-import data_more as N; add('Sweden','counties 1805',[1805],{u:(u,[v]) for u,v in N.SE1805.items()},'SWE')   # the first count of every single county
+import data_more as N; add('Sweden','single counties',[1805],{u:(u,[v]) for u,v in N.SE1805.items()},'SWE')   # the first count of every single county
 IR=rd('ireland.csv').pivot(index='unit',columns='year',values='people'); g=IR.groupby([O.IRS.get(u,u) for u in IR.index]).sum(); add('Ireland','counties',g.columns.tolist(),{u:([('IRL:Ulster, north-east',1.)] if u[:3]=='Uls' else O.IRU.get(u,u),g.loc[u].tolist()) for u in g.index},'IRL'); add('Czechoslovakia','abs',[1495,1787],O.HU1,'SVK'); add('Romania','abs',[1495,1787],O.HU2,'ROU')
 import data_more as N, openpyxl
 import scotland as SCOT_; add('Scotland','counties',[1755,1801],{u:([('SCO:'+b,w) for b,w in q],v) for u,(q,v) in SCOT_.units().items()},'SCO')   # by parish where a shire holds several regions of today
