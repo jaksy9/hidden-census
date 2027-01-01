@@ -1,4 +1,5 @@
 land,region_id,of_region
+Austrian Silesia,POL:Silesian,0.091
 Bosnia,BIH:Banja Luka,1.0
 Bosnia,BIH:Bijeljina,1.0
 Bosnia,BIH:Central Bosnia,1.0
@@ -14,7 +15,7 @@ Bosnia,BIH:Vlasenica,1.0
 Bosnia,BIH:West Bosnia,1.0
 Bosnia,BIH:West Herzegovina,1.0
 Bosnia,BIH:Zenica-Doboj,1.0
-Bukovina,ROU:Suceava,0.732
+Bukovina,ROU:Suceava,0.729
 Bulgaria 1881,BGR:Blagoevgrad,0.015
 Bulgaria 1881,BGR:Burgas,0.838
 Bulgaria 1881,BGR:Dobrich,1.0
@@ -102,7 +103,7 @@ Hungary,ROU:Covasna,1.0
 Hungary,ROU:Harghita,1.0
 Hungary,ROU:Hunedoara,1.0
 Hungary,ROU:Maramures,1.0
-Hungary,ROU:Mehedinti,0.029
+Hungary,ROU:Mehedinti,0.051
 Hungary,ROU:Mures,1.0
 Hungary,ROU:Salaj,1.0
 Hungary,ROU:Satu Mare,1.0
@@ -142,11 +143,11 @@ Kingdom of Romania,ROU:Gorj,1.0
 Kingdom of Romania,ROU:Ialomita,1.0
 Kingdom of Romania,ROU:Iasi,1.0
 Kingdom of Romania,ROU:Ilfov,1.0
-Kingdom of Romania,ROU:Mehedinti,0.971
+Kingdom of Romania,ROU:Mehedinti,0.949
 Kingdom of Romania,ROU:Neamt,1.0
 Kingdom of Romania,ROU:Olt,1.0
 Kingdom of Romania,ROU:Prahova,1.0
-Kingdom of Romania,ROU:Suceava,0.268
+Kingdom of Romania,ROU:Suceava,0.271
 Kingdom of Romania,ROU:Teleorman,1.0
 Kingdom of Romania,ROU:Tulcea,1.0
 Kingdom of Romania,ROU:Vaslui,1.0

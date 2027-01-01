@@ -2,12 +2,12 @@
 
 The census volume (Recensământul general 1930, volume 1) lists every commune and village with its people. The text of the scan was read by
 a program, line by line: a name and the first number after it. Each name is looked for in GeoNames (CC BY 4.0) within 115 km of the
-county town. Of several places with one name we take the one next to the other villages of its county.
+county town (FAR). Of several places with one name we take the one next to the other villages of its county.
 Nobody has checked these numbers against the print. They only serve as weights, scaled to the printed number of people in all villages
 of the county. That one and the people of the towns stand in printed/romania_1930.csv, copied by hand. Village numbers above 12,000 are
 left out, nearly all are misread. Where the border to Ukraine cuts Dorohoi and Rădăuți, the villages of Herța and the mountain district around Putyla were
-copied by hand (printed/herta_1930.csv, printed/bukovina_1930.csv), and so were 25 villages whose number the program misread or could not
-be sure of (printed/romania_villages_1930.csv). Then fit() corrects what the program missed or misread: every county keeps
+copied by hand (printed/herta_1930.csv, printed/bukovina_1930.csv), and so were 34 villages whose number the program misread or could not
+be sure of, or that lie around Orșova, in Mehedinți today (printed/romania_villages_1930.csv). Then fit() corrects what the program missed or misread: every county keeps
 its printed total, and every region of today gets its number in HANZE 2 in 1930, which is a count.
 
   python research/timespan/counts/eastern_1900/romania.py FOLDER     FOLDER holds the files of the private data set
@@ -49,6 +49,8 @@ COUNTIES = {
     "Trei Scaune": (301, "Sfântu Gheorghe"), "Tulcea": (303, "Tulcea"), "Turda": (305, "Turda"), "Tutova": (307, "Bârlad"),
     "Vâlcea": (311, "Râmnicu Vâlcea"), "Vaslui": (316, "Vaslui"), "Vlașca": (319, "Giurgiu"),}
 END = 323
+BY_HAND = 40                                                            # how far a village copied by hand may lie from the next ones, in km. For the others 15
+FAR = {"Severin": 135}                                                 # km from the county town to the last village. 115 is enough elsewhere
 LINE = re.compile(r"\s*(?:[\d!)<(}\]Il]{1,4}\s+)?([A-ZŞŢĂÎÂŠa-z][^\d]{2,45}?)[\s._\-—=]{2,}[^\d]{0,4}?((?:\d ?){1,7})(?:\s{1,}|$)")
 NOT = re.compile(r"(?i)p.{0,2}[li!].{0,2}s ?a |total|or.?a[ sţş].?u|jud|necăs|ocup|masc|fem|popul|văduv|divor")          # heads and sums
 
@@ -76,7 +78,7 @@ def villages(pages, county):
                         people = None
                 if people and people <= 12000 and plain(name) not in by_hand:
                     yield name, people, 15
-    yield from ((name, people, 40) for name, people in by_hand.items())      # these may lie farther from the next village
+    yield from ((name, people, BY_HAND) for name, people in by_hand.items())
 
 
 def home(places, lonlat):
@@ -97,8 +99,8 @@ def home(places, lonlat):
 
 
 def fit(rows):
-    """Scale the villages of each county in each region until both totals are right. What was copied by hand stays as it is: the towns, Herța and
-    Putyla. Free are Constanța, where the counties of Bulgaria today are missing, and Ukraine."""
+    """Scale the villages of each county in each region until both totals are right. What was copied by hand stays as it is: the towns, 34 villages, Herța
+    and Putyla. Free are Constanța, where the counties of Bulgaria today are missing, and Ukraine."""
     with open(HERE.parent / "hanze" / "counts.csv", encoding="utf-8") as f:
         want = {r["unit"]: int(r["number"]) for r in csv.DictReader(f) if r["count"] == "HANZE 2, 1930" and r["unit"][:4] == "ROU:"}
     pieces, county, region = defaultdict(float), Counter(), Counter()
@@ -158,7 +160,7 @@ def main(folder):
         if town is None:
             continue
         seat = max((k for k, r in enumerate(places) if r[1] == town), key=lambda k: int(places[k][14]))
-        round_it = set(np.flatnonzero(np.hypot(*(km - km[seat]).T) < 115).tolist())
+        round_it = set(np.flatnonzero(np.hypot(*(km - km[seat]).T) < FAR.get(county, 115)).tolist())
         local = {n: ks & round_it for n, ks in named.items() if ks & round_it}
         found = []
         for name, people, far in villages(pages[page - 1:end - 1], county):
@@ -186,7 +188,9 @@ def main(folder):
             if d.min() < far and k not in done and (county != "Dorohoi" or region[k][:3] == "ROU"):
                 done.add(k)
                 near[county, places[k][0]] = d.min()
-                rows.append([county, places[k][1], places[k][0], places[k][5], places[k][4], region[k], people, "village"])
+                kind = "by hand" if far == BY_HAND else "village"
+                villages_of[county] -= people if kind == "by hand" else 0
+                rows.append([county, places[k][1], places[k][0], places[k][5], places[k][4], region[k], people, kind])
         for r in towns:
             if r["county"] == county and r["place"] not in ("all", "villages"):
                 ks = local.get(plain(r["place"]))

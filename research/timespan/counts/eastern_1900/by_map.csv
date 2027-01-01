@@ -1,0 +1,173 @@
+land,unit,region_id,by_land,by_hyde,by_places,part
+Galicia,Lemberg (Stadt),UKR:L'viv,1.0,1.0,1.0,1.0
+Galicia,Krakau (Stadt),POL:Lesser Poland,1.0,1.0,1.0,1.0
+Galicia,Biala,POL:Lesser Poland,0.429,0.319,0.484,0.411
+Galicia,Biala,POL:Silesian,0.571,0.681,0.516,0.589
+Galicia,Bóbrka,UKR:Ivano-Frankivs'k,0,0,0.01,0.003
+Galicia,Bóbrka,UKR:L'viv,1.0,1.0,0.99,0.997
+Galicia,Bochnia,POL:Lesser Poland,1.0,1.0,1.0,1.0
+Galicia,Bohorodczany,UKR:Ivano-Frankivs'k,1.0,1.0,1.0,1.0
+Galicia,Borszczów,UKR:Ternopil',1.0,1.0,1.0,1.0
+Galicia,Brody,UKR:L'viv,0.866,0.872,0.85,0.863
+Galicia,Brody,UKR:Ternopil',0.134,0.128,0.15,0.137
+Galicia,Brzesko,POL:Lesser Poland,1.0,1.0,1.0,1.0
+Galicia,Brzezany,UKR:Ivano-Frankivs'k,0,0,0.014,0.005
+Galicia,Brzezany,UKR:L'viv,0.012,0.01,0,0.007
+Galicia,Brzezany,UKR:Ternopil',0.988,0.99,0.986,0.988
+Galicia,Brzozów,POL:Subcarpathian,1.0,1.0,1.0,1.0
+Galicia,Buczacz,UKR:Ivano-Frankivs'k,0.023,0.031,0.026,0.027
+Galicia,Buczacz,UKR:Ternopil',0.977,0.969,0.974,0.973
+Galicia,Chrzanów,POL:Lesser Poland,0.754,0.625,0.83,0.737
+Galicia,Chrzanów,POL:Silesian,0.246,0.375,0.17,0.263
+Galicia,Cieszanów,POL:Subcarpathian,1.0,1.0,1.0,1.0
+Galicia,Czortków,UKR:Ternopil',1.0,1.0,1.0,1.0
+Galicia,Dabrowa,POL:Lesser Poland,0.98,0.988,0.986,0.985
+Galicia,Dabrowa,POL:Subcarpathian,0.02,0.012,0.014,0.015
+Galicia,Dobromil,POL:Subcarpathian,0.76,0.758,0.76,0.759
+Galicia,Dobromil,UKR:L'viv,0.24,0.242,0.24,0.241
+Galicia,Dolina,UKR:Ivano-Frankivs'k,0.916,0.887,0.918,0.907
+Galicia,Dolina,UKR:L'viv,0.084,0.113,0.082,0.093
+Galicia,Drohobycz,UKR:L'viv,1.0,1.0,1.0,1.0
+Galicia,Gorlice,POL:Lesser Poland,0.97,0.971,0.971,0.971
+Galicia,Gorlice,POL:Subcarpathian,0.03,0.029,0.029,0.029
+Galicia,Grodek,UKR:L'viv,1.0,1.0,1.0,1.0
+Galicia,Grybów,POL:Lesser Poland,1.0,1.0,1.0,1.0
+Galicia,Horodenka,UKR:Ivano-Frankivs'k,0.942,0.955,0.915,0.938
+Galicia,Horodenka,UKR:Ternopil',0.058,0.045,0.085,0.062
+Galicia,Husiatyn,UKR:Ternopil',1.0,1.0,1.0,1.0
+Galicia,Jaroslau,POL:Subcarpathian,1.0,1.0,1.0,1.0
+Galicia,Jaslo,POL:Lesser Poland,0.097,0.085,0.053,0.078
+Galicia,Jaslo,POL:Subcarpathian,0.903,0.915,0.947,0.922
+Galicia,Jaworów,POL:Subcarpathian,0.132,0.167,0.132,0.144
+Galicia,Jaworów,UKR:L'viv,0.868,0.833,0.868,0.856
+Galicia,Kalusz,UKR:Ivano-Frankivs'k,1.0,1.0,1.0,1.0
+Galicia,Kamionka Strumilowa,UKR:L'viv,1.0,1.0,1.0,1.0
+Galicia,Kolbuszówa,POL:Subcarpathian,1.0,1.0,1.0,1.0
+Galicia,Kolomea,UKR:Ivano-Frankivs'k,1.0,1.0,1.0,1.0
+Galicia,Kosów,UKR:Ivano-Frankivs'k,1.0,1.0,1.0,1.0
+Galicia,Krakau (Umgebung),POL:Lesser Poland,1.0,1.0,1.0,1.0
+Galicia,Krosno,POL:Subcarpathian,1.0,1.0,1.0,1.0
+Galicia,Łańcut,POL:Subcarpathian,1.0,1.0,1.0,1.0
+Galicia,Lemberg (Umgebung),UKR:L'viv,1.0,1.0,1.0,1.0
+Galicia,Limanova,POL:Lesser Poland,1.0,1.0,1.0,1.0
+Galicia,Lisko,POL:Subcarpathian,1.0,1.0,1.0,1.0
+Galicia,Mielec,POL:Lesser Poland,0.013,0.01,0,0.008
+Galicia,Mielec,POL:Subcarpathian,0.987,0.99,1.0,0.992
+Galicia,Mościska,POL:Subcarpathian,0.038,0.044,0.038,0.04
+Galicia,Mościska,UKR:L'viv,0.962,0.956,0.962,0.96
+Galicia,Myślenice,POL:Lesser Poland,1.0,1.0,1.0,1.0
+Galicia,Nadwórna,UKR:Ivano-Frankivs'k,1.0,1.0,1.0,1.0
+Galicia,Neumarkt,POL:Lesser Poland,1.0,1.0,1.0,1.0
+Galicia,Neu-Sandec,POL:Lesser Poland,1.0,1.0,1.0,1.0
+Galicia,Nisko,POL:Subcarpathian,1.0,1.0,1.0,1.0
+Galicia,Peczeniżyn,UKR:Ivano-Frankivs'k,1.0,1.0,1.0,1.0
+Galicia,Pilzno,POL:Lesser Poland,0.077,0.08,0.056,0.071
+Galicia,Pilzno,POL:Subcarpathian,0.923,0.92,0.944,0.929
+Galicia,Podgórze,POL:Lesser Poland,1.0,1.0,1.0,1.0
+Galicia,Podhajce,UKR:Ivano-Frankivs'k,0,0.012,0,0.004
+Galicia,Podhajce,UKR:Ternopil',1.0,0.988,1.0,0.996
+Galicia,Przemysl,POL:Subcarpathian,0.813,0.861,0.813,0.829
+Galicia,Przemysl,UKR:L'viv,0.187,0.139,0.187,0.171
+Galicia,Przemyslany,UKR:L'viv,1.0,1.0,1.0,1.0
+Galicia,Przeworsk,POL:Subcarpathian,1.0,1.0,1.0,1.0
+Galicia,Rawa Ruska,POL:Subcarpathian,0.121,0.132,0.121,0.125
+Galicia,Rawa Ruska,UKR:L'viv,0.879,0.868,0.879,0.875
+Galicia,Rohatyn,UKR:Ivano-Frankivs'k,0.947,0.949,0.978,0.958
+Galicia,Rohatyn,UKR:L'viv,0.035,0.034,0.011,0.027
+Galicia,Rohatyn,UKR:Ternopil',0.018,0.017,0.011,0.015
+Galicia,Ropczyce,POL:Subcarpathian,1.0,1.0,1.0,1.0
+Galicia,Rudki,UKR:L'viv,1.0,1.0,1.0,1.0
+Galicia,Rzeszów,POL:Subcarpathian,1.0,1.0,1.0,1.0
+Galicia,Sambor,UKR:L'viv,1.0,1.0,1.0,1.0
+Galicia,Sanok,POL:Subcarpathian,1.0,1.0,1.0,1.0
+Galicia,Saybusch,POL:Lesser Poland,0.125,0.073,0.154,0.117
+Galicia,Saybusch,POL:Silesian,0.875,0.927,0.846,0.883
+Galicia,Skalat,UKR:Ternopil',1.0,1.0,1.0,1.0
+Galicia,Sniatyn,UKR:Ivano-Frankivs'k,1.0,1.0,1.0,1.0
+Galicia,Sokal,UKR:L'viv,1.0,1.0,1.0,1.0
+Galicia,Stanislau,UKR:Ivano-Frankivs'k,1.0,1.0,1.0,1.0
+Galicia,Stary Sambor,POL:Subcarpathian,0.018,0.017,0.018,0.018
+Galicia,Stary Sambor,UKR:L'viv,0.982,0.983,0.982,0.982
+Galicia,Stryj,UKR:L'viv,1.0,1.0,1.0,1.0
+Galicia,Strzyżów,POL:Subcarpathian,1.0,1.0,1.0,1.0
+Galicia,Tarnobrzeg,POL:Subcarpathian,1.0,1.0,1.0,1.0
+Galicia,Tarnopol,UKR:Ternopil',1.0,1.0,1.0,1.0
+Galicia,Tarnów,POL:Lesser Poland,0.951,0.973,0.967,0.964
+Galicia,Tarnów,POL:Subcarpathian,0.049,0.027,0.033,0.036
+Galicia,Tlumacz,UKR:Ivano-Frankivs'k,0.966,0.968,0.966,0.967
+Galicia,Tlumacz,UKR:Ternopil',0.034,0.032,0.034,0.033
+Galicia,Trembowla,UKR:Ternopil',1.0,1.0,1.0,1.0
+Galicia,Turka,POL:Subcarpathian,0.094,0.086,0.094,0.092
+Galicia,Turka,UKR:L'viv,0.906,0.914,0.906,0.908
+Galicia,Wadowice,POL:Lesser Poland,0.973,0.977,0.985,0.979
+Galicia,Wadowice,POL:Silesian,0.027,0.023,0.015,0.021
+Galicia,Wieliczka,POL:Lesser Poland,1.0,1.0,1.0,1.0
+Galicia,Zaleszczyki,UKR:Ivano-Frankivs'k,0.017,0.013,0,0.01
+Galicia,Zaleszczyki,UKR:Ternopil',0.983,0.987,1.0,0.99
+Galicia,Zbaraż,UKR:Ternopil',1.0,1.0,1.0,1.0
+Galicia,Zloczów,UKR:L'viv,0.68,0.783,0.682,0.715
+Galicia,Zloczów,UKR:Ternopil',0.32,0.217,0.318,0.285
+Galicia,Żolkiew,UKR:L'viv,1.0,1.0,1.0,1.0
+Galicia,Żydaczów,UKR:Ivano-Frankivs'k,0.05,0.044,0.02,0.038
+Galicia,Żydaczów,UKR:L'viv,0.95,0.956,0.98,0.962
+Austrian Silesia,"Troppau, Stadt",CZE:Moravskoslezský,1.0,1.0,1.0,1.0
+Austrian Silesia,"Bielitz, Stadt",POL:Silesian,1.0,1.0,1.0,1.0
+Austrian Silesia,"Friedek, Stadt",CZE:Moravskoslezský,1.0,1.0,1.0,1.0
+Austrian Silesia,Bielitz,POL:Silesian,1.0,1.0,1.0,1.0
+Austrian Silesia,Freistadt,CZE:Moravskoslezský,0.8,0.849,0.8,0.816
+Austrian Silesia,Freistadt,POL:Silesian,0.2,0.151,0.2,0.184
+Austrian Silesia,Freiwaldau,CZE:Moravskoslezský,0.059,0.038,0.019,0.039
+Austrian Silesia,Freiwaldau,CZE:Olomoucký,0.941,0.962,0.981,0.961
+Austrian Silesia,Freudenthal,CZE:Moravskoslezský,0.974,1.0,1.0,0.991
+Austrian Silesia,Freudenthal,CZE:Olomoucký,0.026,0,0,0.009
+Austrian Silesia,Friedek,CZE:Moravskoslezský,1.0,1.0,1.0,1.0
+Austrian Silesia,Jägerndorf,CZE:Moravskoslezský,1.0,1.0,1.0,1.0
+Austrian Silesia,Teschen,CZE:Moravskoslezský,0.767,0.719,0.767,0.751
+Austrian Silesia,Teschen,POL:Silesian,0.233,0.281,0.233,0.249
+Austrian Silesia,Troppau,CZE:Moravskoslezský,0.983,0.983,1.0,0.989
+Austrian Silesia,Troppau,CZE:Olomoucký,0.017,0.017,0,0.011
+Austrian Silesia,Wagstadt,CZE:Moravskoslezský,1.0,1.0,1.0,1.0
+Tyrol,"Innsbruck, Stadt",AUT:Tirol,1.0,1.0,1.0,1.0
+Tyrol,"Bozen, Stadt",ITA:Bolzano,1.0,1.0,1.0,1.0
+Tyrol,"Rovereto, Stadt",ITA:Trento,1.0,1.0,1.0,1.0
+Tyrol,"Trient, Stadt",ITA:Trento,1.0,1.0,1.0,1.0
+Tyrol,Ampezzo,ITA:Belluno,0.943,0.969,1.0,0.971
+Tyrol,Ampezzo,ITA:Bolzano,0.057,0.031,0,0.029
+Tyrol,Borgo,ITA:Trento,1.0,1.0,1.0,1.0
+Tyrol,Bozen,ITA:Bolzano,0.984,0.983,1.0,0.989
+Tyrol,Bozen,ITA:Trento,0.016,0.017,0,0.011
+Tyrol,Brixen,AUT:Tirol,0.041,0.017,0,0.019
+Tyrol,Brixen,ITA:Bolzano,0.959,0.983,1.0,0.981
+Tyrol,Bruneck,ITA:Belluno,0.017,0.01,0,0.009
+Tyrol,Bruneck,ITA:Bolzano,0.983,0.99,1.0,0.991
+Tyrol,Cavalese,ITA:Belluno,0.034,0.026,0.012,0.024
+Tyrol,Cavalese,ITA:Bolzano,0.055,0.084,0.083,0.074
+Tyrol,Cavalese,ITA:Trento,0.911,0.89,0.905,0.902
+Tyrol,Cles,ITA:Bolzano,0.134,0.153,0.089,0.125
+Tyrol,Cles,ITA:Trento,0.866,0.847,0.911,0.875
+Tyrol,Imst,AUT:Tirol,0.971,1.0,1.0,0.99
+Tyrol,Imst,ITA:Bolzano,0.029,0,0,0.01
+Tyrol,Innsbruck,AUT:Tirol,0.989,1.0,1.0,0.996
+Tyrol,Innsbruck,ITA:Bolzano,0.011,0,0,0.004
+Tyrol,Kitzbühel,AUT:Tirol,1.0,1.0,1.0,1.0
+Tyrol,Kufstein,AUT:Tirol,1.0,1.0,1.0,1.0
+Tyrol,Landeck,AUT:Tirol,0.797,0.951,0.838,0.862
+Tyrol,Landeck,AUT:Vorarlberg,0.043,0.013,0,0.019
+Tyrol,Landeck,ITA:Bolzano,0.161,0.036,0.162,0.119
+Tyrol,Lienz,AUT:Tirol,0.88,0.896,0.88,0.886
+Tyrol,Lienz,ITA:Belluno,0.012,0,0,0.004
+Tyrol,Lienz,ITA:Bolzano,0.108,0.104,0.12,0.11
+Tyrol,Meran,ITA:Bolzano,1.0,1.0,1.0,1.0
+Tyrol,Mezolombardo,ITA:Trento,1.0,1.0,1.0,1.0
+Tyrol,Primiero,ITA:Belluno,0.028,0.027,0,0.018
+Tyrol,Primiero,ITA:Trento,0.972,0.973,1.0,0.982
+Tyrol,Reutte,AUT:Tirol,0.987,1.0,1.0,0.996
+Tyrol,Reutte,AUT:Vorarlberg,0.013,0,0,0.004
+Tyrol,Riva,ITA:Trento,1.0,1.0,1.0,1.0
+Tyrol,Rovereto,ITA:Trento,1.0,1.0,1.0,1.0
+Tyrol,Schlanders,AUT:Tirol,0.047,0,0,0.016
+Tyrol,Schlanders,ITA:Bolzano,0.953,1.0,1.0,0.984
+Tyrol,Schwaz,AUT:Tirol,0.938,1.0,1.0,0.979
+Tyrol,Schwaz,ITA:Bolzano,0.062,0,0,0.021
+Tyrol,Tione,ITA:Trento,1.0,1.0,1.0,1.0
+Tyrol,Trient,ITA:Trento,1.0,1.0,1.0,1.0

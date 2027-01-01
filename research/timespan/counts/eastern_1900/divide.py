@@ -1,6 +1,7 @@
 """Which part of every old district near 1900 lies in which region of today?
 
-No free map has these districts, so their towns stand for them (seats.csv, with the numbers of GeoNames, CC BY 4.0). Every cell of our map
+Galicia, Austrian Silesia and Tyrol are divided by the old maps of the Austrian Academy of Sciences (../old_maps.py). Galicia is here only for its border
+to the Kingdom of Poland. No free map has the other districts, so their towns stand for them (seats.csv, with the numbers of GeoNames, CC BY 4.0). Every cell of our map
 goes to the district with the nearest town. A city that was counted apart first gets the cells around it, as many as its printed area fills
 (at least one). Then districts that come out too small grow and those too large shrink, until each has about
 its printed area: the distance to each district gets an addition, the same everywhere. AREAS lists the lands where this is done. A county of
@@ -30,8 +31,9 @@ import numpy as np
 import shapefile
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent / "before_1870"))
+sys.path[:0] = [str(HERE.parent / "before_1870"), str(HERE.parent)]
 import divide as before  # noqa: E402
+import shares  # noqa: E402
 
 # the regions of today that each old land can touch: the first letters of their region_id. "side" lands follow the old borders of part 4
 LANDS = {
@@ -127,7 +129,7 @@ def vojvodina(parts):
     """Move the borders inside Temes, Torontál and Bács-Bodrog so that every region in Serbia gets the same part of the Banat or the Bačka as in 1857."""
     old = {(r["land"], r["kreis"], r["district"]): int(r["people"]) for r in table(HERE.parent / "before_1870" / "printed" / "austria_1857.csv")}
     then = {"Banat": defaultdict(float), "Bačka": defaultdict(float)}
-    for r in table(HERE.parent / "before_1870" / "divided.csv"):
+    for r in shares.austria_1857():
         kreis = r["unit"] if r["kreis"] in ("Regiments", "Towns") else r["kreis"]
         if "Banat" not in r["land"] or r["unit"] in ("Temesvár, Stadt", "Werschetz, Stadt", "Pancsova", "Neusatz, Stadt", "Maria-Theresiopel, Stadt", "Zombor, Stadt", "Illok", "Ruma"):
             continue                                                    # not these lands, a city that was apart in 1900 too, or Syrmia
@@ -135,6 +137,8 @@ def vojvodina(parts):
                                   ("Bačka", ("Neusatz", "Zombor", "Titeler"), "SRB:Južno-Bački")):
             if kreis.startswith(begin):                                 # rest: single cells across the Danube
                 region = rest if r["region_id"] in ("SRB:Grad Beograd", "SRB:Sremski") or (land, r["region_id"]) == ("Bačka", "SRB:Srednje-Banatski") else r["region_id"]
+                if land == "Banat":                                     # single points across the Tisza
+                    region = {"SRB:Severno-Bački": "SRB:Severno-Banatski", "SRB:Južno-Bački": "SRB:Srednje-Banatski"}.get(region, region)
                 then[land][region] += old[r["land"], r["kreis"], r["unit"]] * float(r["part"])
     people = {r["unit"]: int(r["people"] or 0) for r in table(HERE / "printed" / "hungary_1900.csv")}
     for land, cut, whole in (("Banat", ("Temes", "Torontál"), BANAT), ("Bačka", BACKA, (*BACKA, "Baja (Stadt)"))):         # Baja was not apart in 1857
@@ -220,7 +224,8 @@ def main(folder):
             free[mine] = False
             for k in mine:
                 covered[land, str(region[k])] += people[k]
-            parts.append([land, unit, str(region[mine[0]]), 1, 1])
+            if land != "Galicia":
+                parts.append([land, unit, str(region[mine[0]]), 1, 1])
         d = far(lon, lat, region, units, np.arange(len(lon)))
         near = free & (d.min(1) < 100)
         d, x, y, reg, n = d[near], lon[near], lat[near], region[near], people[near]
@@ -246,7 +251,7 @@ def main(folder):
                 print(f"{land}: areas miss by {abs(was - want)[k].sum() / want[k].sum():.0%} before and {abs(has - want)[k].sum() / want[k].sum():.0%} after")
         for u in dict.fromkeys(u[:2] for u in units):
             mine_of = [i for i, w in enumerate(units) if w[:2] == u]
-            if u[0] in ("Serbia", "Serbia after 1878", "Greece", "Dalmatia") or year != "1900" and u[0] == "Ottoman Empire":
+            if u[0] in ("Serbia", "Serbia after 1878", "Greece", "Dalmatia", "Galicia") or year != "1900" and u[0] == "Ottoman Empire":
                 continue
             found = []
             for of in (home, first):
@@ -279,6 +284,8 @@ def main(folder):
         for i, r, m in zip(home, reg, n):                               # the Ottoman provinces one by one, the other lands whole
             if year == "1900" or units[i][0] in ("Bulgaria 1881", "Serbia 1854"):
                 covered[units[i][1] if units[i][0] == "Ottoman Empire" else units[i][0], str(r)] += m
+    for r, n in zip(region[side == "Austrian Silesia"], people[side == "Austrian Silesia"]):
+        covered["Austrian Silesia", str(r)] += n
     vojvodina(parts)
     write("divided.csv", parts[:1] + sorted(parts[1:], key=lambda r: r[:3]))
     for a, r in [k for k in covered if k[1][:3] == "ROU"]:              # Romania by the people of 1930
