@@ -1,7 +1,7 @@
 {
  "name": "hidden-census-open-map",
- "title": "People by region of Europe and East Asia, 1000 to 1800",
- "description": "Worked out only from counts that may be passed on. Every number has a range, the counts behind it and their sources. Read README.md for the limits.",
+ "title": "People by region of Europe and East Asia, 1000 to 2020",
+ "description": "Worked out only from numbers that may be passed on, or that the owner of this repository decided to use (DATA_LICENCES.md). Every number has a range, the counts behind it and their sources. Read README.md for the limits.",
  "homepage": "https://github.com/jaksy9/hidden-census",
  "version": "1.0.0",
  "licenses": [
@@ -24,7 +24,7 @@
   {
    "name": "estimates",
    "path": "estimates.csv",
-   "title": "People by region and century: the map itself",
+   "title": "People by region, 1000 to 2020: the map itself",
    "format": "csv",
    "encoding": "utf-8",
    "schema": {
@@ -47,7 +47,7 @@
      {
       "name": "year",
       "type": "integer",
-      "description": "1000, 1100 ... 1800"
+      "description": "1000, 1100 ... 1800, 1850, 1900, 1950, 2000, 2020"
      },
      {
       "name": "people",
@@ -72,12 +72,12 @@
      {
       "name": "evidence",
       "type": "string",
-      "description": "count within 60 years | between counts | before the first count | no old count"
+      "description": "up to 1800: count within 60 years | between counts | before the first count | no old count. After 1800: count within 15 years | data set within 15 years (HANZE or GHS-POP, not a count) | estimate within 15 years | steady change (no number within 15 years)"
      },
      {
       "name": "closest_count",
       "type": "integer",
-      "description": "year of the closest count that covers more than half of the region"
+      "description": "year of the closest count that covers more than half of the region; after 1800 of the closest number of any kind, and evidence says which kind"
      },
      {
       "name": "years_to_closest_count",
@@ -156,7 +156,7 @@
   {
    "name": "countries",
    "path": "countries.csv",
-   "title": "People by country and century, the totals that are divided among the regions",
+   "title": "People by country, 1000 to 2020: up to 1800 the totals that are divided among the regions, after 1800 the sums of the regions",
    "format": "csv",
    "encoding": "utf-8",
    "schema": {
@@ -197,7 +197,7 @@
   {
    "name": "counts",
    "path": "counts.csv",
-   "title": "Every old count behind the map",
+   "title": "Every old count behind the map up to 1800. Some are of 1801 to 1871 and also serve the years after 1800",
    "format": "csv",
    "encoding": "utf-8",
    "schema": {
@@ -248,7 +248,7 @@
   {
    "name": "places",
    "path": "places.csv",
-   "title": "Which regions of today lie in an old unit",
+   "title": "Which regions of today lie in an old unit of counts.csv",
    "format": "csv",
    "encoding": "utf-8",
    "schema": {
@@ -328,9 +328,147 @@
    }
   },
   {
+   "name": "counts_after_1800",
+   "path": "counts_after_1800.csv",
+   "title": "Every number that was added for the years after 1800",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "country",
+      "type": "string",
+      "description": "group of countries"
+     },
+     {
+      "name": "count",
+      "type": "string",
+      "description": "name of the count"
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "year"
+     },
+     {
+      "name": "unit",
+      "type": "string",
+      "description": "old unit (county, province ...)"
+     },
+     {
+      "name": "number",
+      "type": "number",
+      "description": "number as in the source. Only China 1820 is worked out: every province by Broadberry and Guan 2026, inside a province the shares of the handbook of 1820"
+     },
+     {
+      "name": "raised_by",
+      "type": "number",
+      "description": "the map takes the number times this, so that the table fits a published total (China 1910 and 1919, Korea 1911 and 1938). In most places it is above 1, in four provinces of China in 1919 a little below (Jiangsu, Guangxi, Fujian, Zhejiang)"
+     },
+     {
+      "name": "counted",
+      "type": "string",
+      "description": "what was counted"
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "count | data set (HANZE, GHS-POP: no count) | estimate"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "see sources.csv, two of them with ; between"
+     }
+    ]
+   }
+  },
+  {
+   "name": "places_after_1800",
+   "path": "places_after_1800.csv",
+   "title": "Which regions of today lie in a unit of counts_after_1800.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "country",
+      "type": "string",
+      "description": "group of countries"
+     },
+     {
+      "name": "count",
+      "type": "string",
+      "description": "name of the count"
+     },
+     {
+      "name": "unit",
+      "type": "string",
+      "description": "old unit"
+     },
+     {
+      "name": "region_id",
+      "type": "string",
+      "description": "region"
+     },
+     {
+      "name": "part",
+      "type": "number",
+      "description": "part of the region that lay in the unit, 0 to 1"
+     }
+    ]
+   }
+  },
+  {
+   "name": "totals_after_1800",
+   "path": "totals_after_1800.csv",
+   "title": "Published totals for lands without a count by region near that year",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "where",
+      "type": "string",
+      "description": "places that the code understands, separated by semicolons; a minus sign takes a place out"
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "year"
+     },
+     {
+      "name": "people",
+      "type": "integer",
+      "description": "people of all these places together"
+     },
+     {
+      "name": "low",
+      "type": "integer",
+      "description": "low end"
+     },
+     {
+      "name": "high",
+      "type": "integer",
+      "description": "high end"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "see sources.csv; several are separated by semicolons"
+     },
+     {
+      "name": "how_we_got_the_number",
+      "type": "string",
+      "description": "what the source says and what we made of it"
+     }
+    ]
+   }
+  },
+  {
    "name": "disasters",
    "path": "disasters.csv",
-   "title": "Great disasters of Europe, 1315 to 1741, used for the years between two centuries",
+   "title": "Great disasters, used for the years between two numbers: Europe from 1315, East Asia only from 1853 on",
    "format": "csv",
    "encoding": "utf-8",
    "schema": {
@@ -391,7 +529,7 @@
   {
    "name": "hyde",
    "path": "hyde.csv",
-   "title": "HYDE added up by region, the background of the rule",
+   "title": "HYDE added up by region: up to 1800 the background of the rule, after 1800 only for comparison",
    "format": "csv",
    "encoding": "utf-8",
    "schema": {
@@ -460,6 +598,31 @@
       "name": "1800",
       "type": "number",
       "description": "people in 1800"
+     },
+     {
+      "name": "1850",
+      "type": "number",
+      "description": "people in 1850"
+     },
+     {
+      "name": "1900",
+      "type": "number",
+      "description": "people in 1900"
+     },
+     {
+      "name": "1950",
+      "type": "number",
+      "description": "people in 1950"
+     },
+     {
+      "name": "2000",
+      "type": "number",
+      "description": "people in 2000"
+     },
+     {
+      "name": "2020",
+      "type": "number",
+      "description": "people in 2020"
      }
     ],
     "primaryKey": "region_id"
@@ -499,7 +662,7 @@
   {
    "name": "tests",
    "path": "tests.csv",
-   "title": "Counts that were hidden and worked out from the others: percent of the people in the wrong old unit",
+   "title": "Counts up to 1800 that were hidden and worked out from the others: percent of the people in the wrong old unit",
    "format": "csv",
    "encoding": "utf-8",
    "schema": {
@@ -558,6 +721,97 @@
       "name": "can_be_repeated",
       "type": "string",
       "description": "can you repeat it with the files here"
+     }
+    ]
+   }
+  },
+  {
+   "name": "tests_after_1800",
+   "path": "tests_after_1800.csv",
+   "title": "Numbers after 1800 that were hidden, with all others of their country within 15 years, and worked out from the rest",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "country",
+      "type": "string",
+      "description": "group of countries"
+     },
+     {
+      "name": "hidden",
+      "type": "string",
+      "description": "name of the count"
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "year"
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "what was hidden: count | data set | estimate"
+     },
+     {
+      "name": "units",
+      "type": "integer",
+      "description": "units"
+     },
+     {
+      "name": "years_to_closest_number",
+      "type": "integer",
+      "description": "distance to the closest number left, middle of all people"
+     },
+     {
+      "name": "our_rule",
+      "type": "number",
+      "description": "percent of the people in the wrong unit, our rule; empty if there is only one unit"
+     },
+     {
+      "name": "without_disasters",
+      "type": "number",
+      "description": "percent of the people in the wrong unit, our rule without the great disasters; empty if there is only one unit"
+     },
+     {
+      "name": "closest_number_copied",
+      "type": "number",
+      "description": "percent of the people in the wrong unit, closest number copied; empty if there is only one unit"
+     },
+     {
+      "name": "HYDE",
+      "type": "number",
+      "description": "percent of the people in the wrong unit, HYDE; empty if there is only one unit"
+     },
+     {
+      "name": "our_rule_total_off",
+      "type": "number",
+      "description": "percent by which the sum of all units is too high or too low, our rule"
+     },
+     {
+      "name": "without_disasters_total_off",
+      "type": "number",
+      "description": "percent by which the sum of all units is too high or too low, our rule without the great disasters"
+     },
+     {
+      "name": "closest_number_copied_total_off",
+      "type": "number",
+      "description": "percent by which the sum of all units is too high or too low, closest number copied"
+     },
+     {
+      "name": "HYDE_total_off",
+      "type": "number",
+      "description": "percent by which the sum of all units is too high or too low, HYDE"
+     },
+     {
+      "name": "ranges_held",
+      "type": "integer",
+      "description": "units whose number lay in the range"
+     },
+     {
+      "name": "behind_1800",
+      "type": "boolean",
+      "description": "True: the old districts of this number also divide the map of 1800, from which the rule starts, so this test is easier than it looks"
      }
     ]
    }

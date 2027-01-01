@@ -1,6 +1,6 @@
 # Plan: 1000 to 2020, the same in every country
 
-Plan of 30 December 2026, nothing is built. A fresh thread builds it after the OK of jaksy9.
+Plan of 30 December 2026. **Steps 1 to 3 are done** since 1 January 2027: [the map up to 2020](../open_map/README.md#the-years-after-1800-since-1-january-2027). One thing came out otherwise than planned: after 1800 a simpler rule does better than the old one. Step 4 waits for the OK of jaksy9. The text below is the plan as it was.
 
 **Goal.** The open map ends in 1800 and will end in 2020. Whoever needs a line up to today no longer has to change to HYDE in 1800, where [13 % of the people of Europe](../research/hyde_format/README.md#side-by-side-with-hyde) are in another region than on our map, so that the numbers jump.
 

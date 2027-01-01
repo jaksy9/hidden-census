@@ -20,3 +20,15 @@ They show how the old books became the tables. They run together with the code i
 | `tests.py` | the list of hidden counts |
 | `export_open.py` | writes the tables of `open_map/`, except `disasters.csv`, which is written by hand, and `tests.csv`, which comes from the public code. Do not copy its output over `open_map/`: the other names of nine towns in `towns.csv` and the entry for `disasters.csv` in `datapackage.json` were added later and would be lost |
 | `larger_regions.csv` | which larger region of today (such as Tuscany) a region of Italy, France or Spain lies in, from Natural Earth |
+
+## The years after 1800
+
+| Script | What it does |
+|---|---|
+| `after_1800.py` | puts the seven parts of [research/timespan/counts](../../research/timespan/counts/README.md) together and writes `counts_after_1800.csv`, `places_after_1800.csv` and `totals_after_1800.csv`. It says which numbers are left out and why, and how four tables were raised to a published total. Runs in the repository, at any time; `--check` only compares |
+| `hyde_after_1800.py` | adds up HYDE 3.5 after 1800 in our regions. Needs HYDE's files and the private list of cells. It adds up 1800 again first, as a check |
+| `old_rule_after_1800.py` | the same hidden numbers with the rule of the years before 1800, for comparison. Runs in the repository, 15 seconds |
+| `range_after_1800.py` | fits the width of the ranges on the hidden numbers, also without each country in turn. Then it puts counted neighbours together and divides them again, for the regions that nobody counted alone. Runs in the repository, 30 seconds, writes nothing |
+| `tests_after_1800.py` | hides every number after 1800 once, also from the map of 1800, and writes `tests_after_1800.csv`. Runs in the repository, one minute |
+
+After a change: the first script, then `python -m hidden_census rebuild --save`, then `tests_after_1800.py`. The rows of `disasters.csv` are written by hand.

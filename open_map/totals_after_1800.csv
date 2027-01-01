@@ -1,0 +1,11 @@
+where,year,people,low,high,source_id,how_we_got_the_number
+"China;Manchuria and Inner Mongolia;Xinjiang, Tibet and Qinghai",1875,389213000,360382000,420350000,mcevedy1978;gapminder2022,"middle of McEvedy and Jones and Gapminder, the range holds both"
+"China;Manchuria and Inner Mongolia;Xinjiang, Tibet and Qinghai",1900,436869000,398739000,475000000,mcevedy1978;gapminder2022,"middle of McEvedy and Jones and Gapminder, the range holds both"
+"China;Manchuria and Inner Mongolia;Xinjiang, Tibet and Qinghai",1925,503836000,466515000,544143000,mcevedy1978;gapminder2022,"middle of McEvedy and Jones and Gapminder, the range holds both"
+"China;Manchuria and Inner Mongolia;Xinjiang, Tibet and Qinghai",1950,553816000,527444000,581507000,un_wpp2024,"United Nations, with Hong Kong, Macau and Taiwan"
+Korea,1850,16400000,12000000,17500000,kwonshin1977,"Kwon and Shin, the source of our totals before 1800. The range is ours. Gapminder has 14.0 million, inside it, and McEvedy and Jones 9 million, far below it"
+Korea,1950,30874000,29404000,32418000,un_wpp2024,"United Nations, both states"
+Ukraine;RUS:Crimea,1950,37311000,35534000,39176000,un_wpp2024,"United Nations, with Crimea"
+Belarus,1950,7128000,6788000,7484000,un_wpp2024,United Nations
+Moldova,1950,2528000,2408000,2655000,un_wpp2024,United Nations
+Russia;-RUS:Crimea,1950,74388000,69521000,79595000,un_wpp2024;ussr1975,"United Nations for all of Russia, times the part of its people on our map in 1939 and 1959 (75.1 and 68.8 %; seven oblasts that the map cuts have their part of 1959 in both)"

@@ -2,7 +2,7 @@
 
 Step 2 of the [plan](../../../../docs/plan-timespan.md). HANZE 2 ends at the Urals, so everything here comes from the offices and the books of these countries: 688 numbers for 355 of our 356 regions in East Asia. Only Taiwan has none.
 
-**Nothing here changes the map.** `open_map/` still ends in 1800. These files wait for step 3.
+**These numbers are on the map since 1 January 2027** ([step 3](../../../../open_map/README.md#the-years-after-1800-since-1-january-2027)). This page is from before it, and its comparisons are with the map as it was then.
 
 Made on 31 December 2026 with an AI model, Claude. No historian has checked it.
 

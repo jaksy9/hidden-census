@@ -54,7 +54,7 @@ def test_the_numbers_are_those_of_people():
         assert set(x) == set(om.table("regions").query("country == @name").region_id)
         for rid in list(x)[::45]:
             r = om.table("regions").set_index("region_id", drop=False).loc[rid]
-            near = v.closest(r, om.counts(rid), years)
+            near = v.closest(r, om.counts(rid, later=False), years)
             for k, y in enumerate(years):
                 p = om.people(rid, y)
                 assert (p["people"], p["low"], p["high"], p["hyde_people"]) == tuple(x[rid][c][k] for c in ("people", "low", "high", "hyde")), (rid, y)
@@ -62,12 +62,12 @@ def test_the_numbers_are_those_of_people():
 
 
 def test_every_number_count_and_source_of_the_centuries_is_in_the_file(d):
-    e = om.table("estimates")
+    e = om.table("estimates").query("year <= 1800")
     for r in d["regions"]:
         x = e[e.region_id == r["id"]]
         assert r["people"] == list(x.people) and r["low"] == list(x.low) and r["high"] == list(x.high) and r["hyde"] == list(x.hyde_people)
     for r in d["regions"][::25]:
-        c = om.counts(r["id"])
+        c = om.counts(r["id"], later=False)
         assert [(k[0], k[1], k[3], k[4], k[5], d["sources"][k[6]][0], d["sources"][k[6]][2]) for k in r["counts"]] == [(x.year, x.unit, f"{x.number:,.0f}", x.counted, x.kind, x.source, x.licence) for x in c.itertuples()]
 
 

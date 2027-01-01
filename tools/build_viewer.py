@@ -120,10 +120,10 @@ class Names(list):
 def region(job: tuple) -> dict:
     """All that the viewer knows about one region."""
     r, v, years = job
-    c = om.counts(r.region_id)
+    c = om.counts(r.region_id, later=False)
     near = closest(r, c, years)
     D, part = om.table("disasters"), om._losses()["loss"].attrs["part"].loc[r.region_id]
-    hit = [i for i, d in enumerate(D.itertuples()) if any(r.region_id in om._where()[p] for p in d.where.split(";"))]
+    hit = [i for i, d in enumerate(D.itertuples()) if any(r.region_id in om._where()[p] for p in d.where.split(";")) and d.start <= TO]
     where = [x for x in (r.larger_region, r.state_today, r.country) if isinstance(x, str)]
     return dict(
         id=r.region_id, name=r.region, other=r.other_names if isinstance(r.other_names, str) else "", country=r.country, where=", ".join(dict.fromkeys(where)), land=float(r.land_km2), lat=float(r.lat), lon=float(r.lon),
@@ -163,7 +163,7 @@ def data(years: list[int] = YEARS) -> dict:
     empty = om.table("regions")[~om.table("regions").region_id.isin(reg.region_id)]
     return dict(version=__version__, commit=commit(), made=date.today().isoformat(), years=years, box=[ROWS[0], ROWS[1] - ROWS[0], COLS[0], COLS[1] - COLS[0]], regions=out, towns=towns(list(reg.region_id)), grid=grid(list(reg.region_id)),
                 held={n: held.get(n) for n in names}, sources=src, between=words, hyde=[hyde.source, hyde.link, hyde.licence], hydeYears=[y for y in om.HYDE_YEARS if y % 100],
-                disasters=[[d.disaster, d.start, d.end, d.source, d.link if isinstance(d.link, str) else None] for d in om.table("disasters").itertuples()],
+                disasters=[[d.disaster, d.start, d.end, d.source, d.link if isinstance(d.link, str) else None] for d in om.table("disasters").itertuples() if d.start <= TO],
                 empty=dict(regions=len(empty), china=int((empty.country == "China").sum()), around=sorted(set(empty.country) - {"China"}), names=left_out(list(reg.region_id))))
 
 

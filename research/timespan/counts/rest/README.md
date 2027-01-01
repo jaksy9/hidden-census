@@ -2,7 +2,7 @@
 
 Step 2 of the [plan](../../../../docs/plan-timespan.md). Parts 1 to 6 left 390 of our 1,282 regions without a number near 2000 and 2020, and 284 near 1950, 273 of them in China. This part fills them: 1,070 numbers. After it every region has a number near 1950, 2000 and 2020, though near 1950 it is a very rough one for China (1975).
 
-**Nothing here changes the map.** `open_map/` still ends in 1800. These files wait for step 3.
+**These numbers are on the map since 1 January 2027** ([step 3](../../../../open_map/README.md#the-years-after-1800-since-1-january-2027)). This page is from before it, and its comparisons are with the map as it was then.
 
 Made on 31 December 2026 with an AI model, Claude. No historian has checked it.
 

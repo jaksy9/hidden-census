@@ -4,7 +4,7 @@ Step 2 of the [plan](../../../docs/plan-timespan.md): old counts by region for t
 
 [Part 2](hanze/README.md) holds most of the rest of Europe: HANZE 2, with Ireland, Greece and Sweden from their own censuses. [Part 3](censuses/README.md) holds Great Britain and Portugal. [Part 4](before_1870/README.md) holds Europe before 1870. [Part 5](eastern_1900/README.md) holds eastern and south-eastern Europe near 1900. [Part 6](east_asia/README.md) holds Japan, Korea, Mongolia and China. [Part 7](rest/README.md) holds 2000 and 2020 for every region that the other parts leave open.
 
-**Nothing here changes the map.** `open_map/` still ends in 1800. These files wait for step 3.
+**These numbers are on the map since 1 January 2027** ([step 3](../../../open_map/README.md#the-years-after-1800-since-1-january-2027)). This page is from before it, and its comparisons are with the map as it was then.
 
 Made on 31 December 2026 with an AI model, Claude. No historian has checked it.
 

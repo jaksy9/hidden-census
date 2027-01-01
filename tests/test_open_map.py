@@ -22,7 +22,7 @@ def load(name):
 
 def test_every_number_can_be_worked_out_again():
     m = om.rebuild().merge(om.table("estimates"), on=["region_id", "year"], suffixes=("", "_file"))
-    assert len(m) == len(om.table("estimates")) == 9 * len(om.table("regions"))
+    assert len(m) == len(om.table("estimates")) == len(om.YEARS) * len(om.table("regions"))
     for c in ("people", "low", "high"):
         assert (np.abs(m[c] - m[c + "_file"]) <= .006 * m[c + "_file"] + 1).all()   # the file has three digits
     assert (m.evidence == m.evidence_file).all()
@@ -49,7 +49,7 @@ def test_regions_add_up_to_the_country_and_ranges_hold_the_estimate():
 
 def test_every_count_has_a_source_and_a_place():
     c, p, s = om.table("counts"), om.table("places"), om.table("sources")
-    assert set(c.source_id) <= set(s.source_id) and s.link.str.startswith("http").all() and s.licence.notna().all()
+    assert set(c.source_id) | {k for v in om.table("counts_after_1800").source_id for k in v.split(";")} <= set(s.source_id) and s.link.str.startswith("http").all() and s.licence.notna().all()
     assert set(p.region_id) <= set(om.table("regions").region_id)
     own = c[(c.country != "China") & (c.unit != "rest")]
     assert set(map(tuple, own[["country", "count", "unit"]].values)) <= set(map(tuple, p[["country", "count", "unit"]].values))
@@ -178,8 +178,9 @@ def test_questions():
         om.people("Atlantis", 1500)
     with pytest.raises(LookupError):
         om.people(lat=30.3, lon=120.2, year=1500)   # China has no cells
-    with pytest.raises(ValueError):
-        om.people("Florence", 1900)
+    for y in (999, 2021):
+        with pytest.raises(ValueError, match="1000 to 2020"):
+            om.people("Florence", y)
 
 
 def test_great_disasters_between_the_centuries():
@@ -220,7 +221,7 @@ def test_places_together():
     assert all(abs(one[0][k] / one[1][k] - 1) < .006 for k in ("people", "low", "high"))
     assert om.area(["England", "Wales"], 1700)["people"] == om.area(["England and Wales"], 1700)["people"]
     t = om.over_time("Scotland")
-    assert list(t.year) == om.CENTURIES and t.attrs["counts"] == [1755, 1801]
+    assert list(t.year) == om.YEARS and t.attrs["counts"][:2] == [1755, 1801] and t.attrs["other"][0] > 1801
     e = om.table("countries")
     e = e[(e.year == 1500) & ~e.country.isin(om.EAST_ASIA)]
     assert om.area("Europe", 1500)["people"] == pytest.approx(e.people.sum(), rel=.01) and om.area("Europe", 1500)["low"] == pytest.approx(e.low.sum(), rel=.01)
@@ -244,3 +245,33 @@ def test_the_citation_is_the_same_everywhere():
     cff = dict(re.findall(r'^([a-z-]+): "?(.+?)"?$', (root / "CITATION.cff").read_text(encoding="utf-8"), re.M))
     cite = f'"{cff["title"]}, version {cff["version"]}, {cff["url"]}", {cff["license"].replace("CC-BY-SA-", "CC BY-SA ")}'
     assert cff["version"] == __version__ and cite in (root / "AGENTS.md").read_text(encoding="utf-8")
+
+
+def test_every_table_and_module_is_packed():
+    """The installed map and the one-click file hold only what is named there. Without this the map after 1800 would have been missing in both."""
+    text = (om.DATA.parent / "pyproject.toml").read_text(encoding="utf-8")
+    tables = [f.name for f in (om.DATA.parent / "open_map").iterdir() if f.is_file()]
+    assert not [n for n in tables if f'"open_map/{n}" = "hidden_census/open_map/{n}"' not in text]
+    one_click = (om.DATA.parent / "tools/build_extension.py").read_text(encoding="utf-8")
+    assert all(f'"{n}.py"' in one_click for n in ("__init__", "openmap", "after_1800", "mcp_server"))
+
+
+def test_a_region_where_nobody_lived():
+    d = om.over_time("CHN:318", [1100, 1800, 2020])   # 0 people in 1100
+    assert d.people[0] == 0 < d.people[1] < d.people[2]
+
+
+def test_a_hidden_count_does_not_come_back_through_the_map_of_1800():
+    """Counts soon after 1800 also divide the map of 1800, where the rule after 1800 starts."""
+    from hidden_census import after_1800 as A
+    k, _, again, m = A.without("Poland", "Prussian provinces in 1817")
+    assert again == [1817]
+    full = A.of("Poland")
+    assert any(abs(m.anchors[i][0].log - full.anchors[i][0].log) > .01 for i in k.region_id)
+    t = om.table("tests_after_1800").set_index(["country", "hidden"]).our_rule
+    assert A.hidden("Poland", "Prussian provinces in 1817")["wrong"]["our_rule"] == t["Poland", "Prussian provinces in 1817"]
+
+
+def test_a_published_total_does_not_move_a_region_with_its_own_number():
+    x = om.people("Taiwan Fu", 1900)
+    assert 2_700_000 < x["people"] < 2_900_000 and x["closest_kind"] == "estimate"
