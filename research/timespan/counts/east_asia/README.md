@@ -22,7 +22,7 @@ Made on 31 December 2026 with an AI model, Claude. No historian has checked it.
 | China | about 1919 | 267 | 267 | 1,704 counties |
 | North-east of China | 1940 | 2 | 3 | 18 provinces of Manchoukuo and its capital |
 
-All 314 numbers of China are `estimate`. 41 numbers stand for more than one region, 37 of them for a Chinese province in 1850 or 1910.
+All 314 numbers of China are `estimate`, and in Japan three in 1872 and eight in 1898. 41 numbers stand for more than one region, 37 of them for a Chinese province in 1850 or 1910.
 
 | File | Content |
 |---|---|
@@ -39,19 +39,19 @@ The sources and their licences stand in [sources.csv](../sources.csv).
 
 | Table | The rows give | The book prints |
 |---|---|---|
-| Japan 2000 | 126,924,204 | 126,925,843 in the census. The file of the Cabinet Office is 1,639 lower and does not say why |
+| Japan 2000 | 126,924,204 | 126,925,843 in the census. All 1,639 people are missing in Yamanashi, which is our region Kai, probably the village of 上九一色 that two towns shared later. The census has 888,172 people there, and we use that number |
 | Korea 1935 and 1938 | 21,891,191 and 22,633,751 | the same, but one misprint in 1935 and three in 1938 are corrected, because rows and columns fit only then |
 | Korea 1944 | 16,414,361 | 16,415,361 |
-| China 1910 | 316,817,760 | 316,817,750 |
+| China 1910 | 316,817,760 | 316,817,750. We leave out the 195,496 people of the "Marches of Sichuan and Yunnan", because we do not know in which of our regions they lived |
 | North-east 1940 | 43,233,954 | the same, but five numbers of men, women and provinces are misprints |
 | China about 1919 | 438,673,590 | 438,672,287, if the 83 printed circuits are added up. 81 circuits fit, two of them only after a misprint is corrected: 宜陽 has 198,188 people (189,188 is printed) and 霑化 154,787 (254,787). The rate of school children beside them, which the book worked out itself, fits only with numbers near these, and with exactly these the sums of the circuits and of the provinces fit. The rows of Kwangtung 粵海道 are 72 lower than printed, and the sum of Kirin 依蘭道 leaves out one county, 寶清 with 1,375 |
 
 ## How the old units became our regions
 
 - **Japan 1872 and 1898:** our regions are the old provinces. The north was split after 1868, and we join its parts again.
-- **The south of Kyushu.** On 1 April 1897 six later villages around Shibushi went from Hyuga to Osumi, and three around Hishikari and the island of Sakurajima from Osumi to Satsuma. Our later counts have the new borders, the register of 1872 the old ones. The book of 1898 counts every village (`japan_1898_kagoshima.csv`), so we move the same part of the people in 1872: 6.7 % of Hyuga and 8.5 % of Osumi. These three numbers of 1872 are marked as `estimate`. Two smaller changes of 1871 and 1872 (下財部, and 米良 between Higo and Hyuga) are not settled.
+- **The south of Kyushu.** On 1 April 1897 six later villages around Shibushi went from Hyuga to Osumi, and three around Hishikari and the island of Sakurajima from Osumi to Satsuma. Our later counts have the new borders, the register of 1872 the old ones. The book of 1898 counts every village (`japan_1898_kagoshima.csv`), so we move the same part of the people in 1872: 6.7 % of Hyuga and 8.5 % of Osumi. These three numbers of 1872 are marked as `estimate`. Two smaller changes of 1871 and 1872 (下財部, and 米良 between Higo and Hyuga) are not settled. A third one is left as it is: seven villages of Shimousa west of the Edo river (中葛飾郡) went to Saitama in 1875 and count as Musashi from 1898 on, but as Shimousa in 1872.
 - **Amami** belongs to Ryukyu on our map, but to Satsuma in the register of 1872 and to Osumi in the book of 1898. We move its people: 108,426 registered in 1873, and 158,603 present in 1898 (page 313, with 2,349 people on ten small islands north of it, whom the register of 1872 has in Satsuma).
-- **Japan 1898, people present.** The book has two numbers for every province. The registered people say where a family belongs, not where it lives: for Hokkaido they are 20 % too low. The people present are 3.9 % too many in all, because moving out was often not reported. The office later corrected this for the 47 prefectures, most of all for Hokkaido and Tokyo (11 % less). 21 prefectures hold only parts of provinces or share one with another prefecture. The totals of the prefectures and of the provinces settle how many people each of these parts had, and all 47 and 86 totals fit to the last person. So every part gets the correction of its own prefecture.
+- **Japan 1898, people present.** The book has two numbers for every province. The registered people say where a family belongs, not where it lives: for Hokkaido they are 20 % too low. The people present are 3.9 % too many in all, because moving out was often not reported. The office later corrected this for the 47 prefectures, most of all for Hokkaido and Tokyo (11 % less). 21 prefectures hold only parts of provinces or share one with another prefecture. The totals of the prefectures and of the provinces settle how many people each of these parts had, and all 47 and 86 totals fit to the last person. So every part gets the correction of its own prefecture. **The limit of this:** the office corrected by the number of people who had moved in or out, and the book does not give this by province. So a large city should lose more, and the country around it less. Prefectures without a large city mostly lose 2 to 4 %, but Tokyo loses 10.6 %, Osaka 7.2 %, Kanagawa 6.8 % and Aichi 5.2 %. The eight regions that share these four are therefore `estimate`. With a loss of 3 % Kawachi, Izumi and Sagami would have 4 to 5 % more people, and Mikawa 2 % more.
 - **Japan 1950:** where the border of an old province cuts a prefecture, the districts, towns and villages are added up one by one.
 - **Japan 2000 and 2020:** the census of 2020 also counts in the 3,369 municipalities and wards of 2000, and we put each of them into its old province. The towns of 2014, for which we have the people of 2000, follow from that. A town that lies in several old provinces today is divided by the people of 2020.
 - **Korea:** our nine regions are joined to eight units, because Seoul and Gyeonggi are one province in the books.

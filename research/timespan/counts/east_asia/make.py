@@ -17,6 +17,7 @@ HERE = Path(__file__).parent
 OPEN = HERE.parents[3] / "open_map"
 counts = [["country", "count", "year", "unit", "number", "counted", "kind", "source_id"]]
 places = [["country", "count", "unit", "region_id", "part"]]
+KAI_2000 = 1639             # people of Yamanashi that the file of 2000 leaves out. The census has 888,172 there and 126,925,843 in Japan
 AMAMI_1873 = 108426         # registered people. The register of 1872 has them in Satsuma, our map in Ryukyu
 
 
@@ -124,8 +125,13 @@ def japan():
     people["Osumi"] -= islands
     people["Ryukyu"] += islands
     del people[""]          # Ogasawara lies outside our map
+    # The office corrected by the number of moves, which the book does not give by province. Where a prefecture with a very large city has
+    # several provinces, the country around the city therefore comes out too low
+    parts = {r["prefecture"]: {region[p] for p in r["provinces"].split() if region[p]} for r in table}
+    cities = {name for prefecture, names in parts.items() if len(names) > 1 and correction[prefecture] < 0.95 for name in names}
     for name, number in people.items():
-        add("Japan", "Japan 1898", 1898, name.replace("_", " "), round(number), [jpn(name)], "people present, corrected for moves that were not reported", "japan1898")
+        add("Japan", "Japan 1898", 1898, name.replace("_", " "), round(number), [jpn(name)],
+            "people present, corrected for moves that were not reported" + (", estimate: shared with a large city" if name in cities else ""), "japan1898")
 
     people = Counter()
     for r in read("japan_1950.csv"):
@@ -150,7 +156,7 @@ def japan():
         add("Japan", "Japan 2020", 2020, name.replace("_", " "), number, [jpn(name)], "people", "japan2020")
 
     rows = read("japan_2000.csv")
-    same("Japan 2000", sum(int(r["people_2000"] or 0) for r in rows), 126924204)       # 1,639 fewer than the printed 126,925,843
+    same("Japan 2000", sum(int(r["people_2000"] or 0) for r in rows), 126925843 - KAI_2000)
     cities = sorted(r["code_2014"] for r in rows if r["code_2014"] not in now)          # large cities, printed for each ward in 2020
     for ward in list(now):
         city = max((c for c in cities if c[:2] == ward[:2] and c < ward and int(ward) - int(c) < 30), default=None)
@@ -163,6 +169,8 @@ def japan():
         for name, n in shares.items():
             people[name] += int(r["people_2000"] or 0) * n / sum(shares.values())
     del people[""]
+    same("Japan 2000, Yamanashi", people["Kai"] + KAI_2000, 888172)
+    people["Kai"] += KAI_2000
     for name, number in people.items():
         add("Japan", "Japan 2000", 2000, name.replace("_", " "), round(number), [jpn(name)], "people", "japan2000")
 

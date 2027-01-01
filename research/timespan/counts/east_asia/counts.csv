@@ -80,16 +80,16 @@ Japan,Japan 1898,1898,Hizen,1402601,"people present, corrected for moves that we
 Japan,Japan 1898,1898,Tajima,216201,"people present, corrected for moves that were not reported",count,japan1898
 Japan,Japan 1898,1898,Harima,743734,"people present, corrected for moves that were not reported",count,japan1898
 Japan,Japan 1898,1898,Awaji,182525,"people present, corrected for moves that were not reported",count,japan1898
-Japan,Japan 1898,1898,Settsu,1379342,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Settsu,1379342,"people present, corrected for moves that were not reported, estimate: shared with a large city",estimate,japan1898
 Japan,Japan 1898,1898,Ezo,766900,"people present, corrected for moves that were not reported",count,japan1898
 Japan,Japan 1898,1898,Kazusa,473723,"people present, corrected for moves that were not reported",count,japan1898
 Japan,Japan 1898,1898,Awa (Boso),167597,"people present, corrected for moves that were not reported",count,japan1898
 Japan,Japan 1898,1898,Shimousa,822819,"people present, corrected for moves that were not reported",count,japan1898
-Japan,Japan 1898,1898,Musashi,3356732,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Musashi,3356732,"people present, corrected for moves that were not reported, estimate: shared with a large city",estimate,japan1898
 Japan,Japan 1898,1898,Bungo,669832,"people present, corrected for moves that were not reported",count,japan1898
 Japan,Japan 1898,1898,Buzen,428277,"people present, corrected for moves that were not reported",count,japan1898
-Japan,Japan 1898,1898,Izumi,239426,"people present, corrected for moves that were not reported",count,japan1898
-Japan,Japan 1898,1898,Kawachi,261375,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Izumi,239426,"people present, corrected for moves that were not reported, estimate: shared with a large city",estimate,japan1898
+Japan,Japan 1898,1898,Kawachi,261375,"people present, corrected for moves that were not reported, estimate: shared with a large city",estimate,japan1898
 Japan,Japan 1898,1898,Yamato,519000,"people present, corrected for moves that were not reported",count,japan1898
 Japan,Japan 1898,1898,Hyuga,454000,"people present, corrected for moves that were not reported",count,japan1898
 Japan,Japan 1898,1898,Etchu,755500,"people present, corrected for moves that were not reported",count,japan1898
@@ -109,8 +109,8 @@ Japan,Japan 1898,1898,Bingo,560566,"people present, corrected for moves that wer
 Japan,Japan 1898,1898,Aki,844534,"people present, corrected for moves that were not reported",count,japan1898
 Japan,Japan 1898,1898,Awa (Shikoku),670600,"people present, corrected for moves that were not reported",count,japan1898
 Japan,Japan 1898,1898,Iyo,968400,"people present, corrected for moves that were not reported",count,japan1898
-Japan,Japan 1898,1898,Mikawa,580933,"people present, corrected for moves that were not reported",count,japan1898
-Japan,Japan 1898,1898,Owari,973767,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Mikawa,580933,"people present, corrected for moves that were not reported, estimate: shared with a large city",estimate,japan1898
+Japan,Japan 1898,1898,Owari,973767,"people present, corrected for moves that were not reported, estimate: shared with a large city",estimate,japan1898
 Japan,Japan 1898,1898,Sado,110250,"people present, corrected for moves that were not reported",count,japan1898
 Japan,Japan 1898,1898,Echigo,1596850,"people present, corrected for moves that were not reported",count,japan1898
 Japan,Japan 1898,1898,Shimotsuke,793300,"people present, corrected for moves that were not reported",count,japan1898
@@ -119,8 +119,8 @@ Japan,Japan 1898,1898,Omi,665300,"people present, corrected for moves that were 
 Japan,Japan 1898,1898,Higo,1131100,"people present, corrected for moves that were not reported",count,japan1898
 Japan,Japan 1898,1898,Kaga,436353,"people present, corrected for moves that were not reported",count,japan1898
 Japan,Japan 1898,1898,Noto,295747,"people present, corrected for moves that were not reported",count,japan1898
-Japan,Japan 1898,1898,Sagami,490719,"people present, corrected for moves that were not reported",count,japan1898
-Japan,Japan 1898,1898,Izu,187407,"people present, corrected for moves that were not reported",count,japan1898
+Japan,Japan 1898,1898,Sagami,490719,"people present, corrected for moves that were not reported, estimate: shared with a large city",estimate,japan1898
+Japan,Japan 1898,1898,Izu,187407,"people present, corrected for moves that were not reported, estimate: shared with a large city",estimate,japan1898
 Japan,Japan 1898,1898,Wakasa,90109,"people present, corrected for moves that were not reported",count,japan1898
 Japan,Japan 1898,1898,Echizen,516091,"people present, corrected for moves that were not reported",count,japan1898
 Japan,Japan 1898,1898,Chikuzen,596912,"people present, corrected for moves that were not reported",count,japan1898
@@ -298,7 +298,7 @@ Japan,Japan 2000,2000,Kaga,941714,people,count,japan2000
 Japan,Japan 2000,2000,Noto,239263,people,count,japan2000
 Japan,Japan 2000,2000,Echizen,744604,people,count,japan2000
 Japan,Japan 2000,2000,Wakasa,84340,people,count,japan2000
-Japan,Japan 2000,2000,Kai,886533,people,count,japan2000
+Japan,Japan 2000,2000,Kai,888172,people,count,japan2000
 Japan,Japan 2000,2000,Shinano,2214842,people,count,japan2000
 Japan,Japan 2000,2000,Mino,1945466,people,count,japan2000
 Japan,Japan 2000,2000,Hida,162560,people,count,japan2000
