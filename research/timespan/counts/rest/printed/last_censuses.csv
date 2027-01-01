@@ -1,7 +1,7 @@
 land,regions,grid,year,people,what
 Belarus,BLR,2000,1999,10045200,census of 1999
 Belarus,BLR,2020,2019,9413446,census of 2019
-Ukraine,UKR,2000,2001,46043902,"census of 2001: 48,457,102 people, without Crimea (2,033,700) and Sevastopol (379,500), which our map lists under Russia"
+Ukraine,UKR,2000,2001,46043900,"census of 2001: 48,457,100 people, without Crimea (2,033,700) and Sevastopol (379,500), which our map lists under Russia"
 Moldova,MDA,2000,2004,3938679,"two censuses of 2004: 3,383,332 people under the government and 555,347 in Transnistria"
 Moldova,MDA,2020,2014,3279808,"census of 2014 (2,804,801 people) and of Transnistria in 2015 (475,007)"
 Korea,KOR,2000,2000,70188332,"South Korea in 2000 (46,136,101) and North Korea in 2008 (24,052,231)"

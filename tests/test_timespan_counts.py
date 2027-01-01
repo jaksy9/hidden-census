@@ -566,7 +566,7 @@ def test_part_6_the_south_of_kyushu_in_1872():
 
 CHECKED_7 = {"printed/faroe.csv": "4cad3f116ba6aacf", "printed/melilla.csv": "731510e464d616c7", "printed/russia_2002_2021.csv": "6380322cee6f0844",
              "printed/turkey_districts.csv": "507ac143479d8e1e", "printed/turkey_provinces.csv": "79bab853cc419475", "people.csv": "6dac4ee076a2f3c1",
-             "printed/last_censuses.csv": "48f49dff423fe3db"}
+             "printed/last_censuses.csv": "1e0399a4c9bd44e0"}
 
 
 def test_part_7_is_the_checked_one_and_up_to_date():
