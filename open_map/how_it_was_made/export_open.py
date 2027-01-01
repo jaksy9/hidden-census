@@ -45,7 +45,9 @@ S={'hyde':('HYDE 3.5, baseline version, Klein Goldewijk and others; paper: https
 'rodrigues':('T. F. Rodrigues (ed.), História da População Portuguesa, 2008, page 177; 1801: census','https://www.cepese.pt/',Q_),
 'mazzella':('S. Mazzella, Descrittione del Regno di Napoli, 1601, page 324',A_+'bub_gb_GeNosdvCoM0C',PD_),
 'hassel':('G. Hassel, Statistischer Umriss der sämmtlichen europäischen Staaten, part 1, 1823, and part 2, 1824',A_+'10326198bsb',PD_),
-'hassel1805':('G. Hassel, Statistischer Umriss, part 1, 1805, pages 10 and 11; Galicia: S. Becher 1841 and J. A. Demian 1804; Bessarabia: Wikipedia',A_+'10326195bsb',PD_+' / '+BYSA),
+'zyablovsky1807':('Ye. F. Zyablovsky, Novejshee zemleopisanie Rossijskoj imperii, part 2, 1807, pages 4 to 227: people of the governorates, by part 1, page 90 (1807) those of the revision of 1795. Divided by their districts of 1858 (Statisticheskiya tablitsy Rossijskoj imperii 2, 1863), which are divided among the regions of today after a drawing of the districts of 1897 by Altes (Wikimedia Commons, CC BY-SA 4.0, after Hellerick), by land and the people of 1800 in HYDE 3.5 (CC BY 3.0), and set to the people of 1795 in the large areas of Bruk and Kabuzan. Bialystok from his book of 1810 (Zemleopisanie, part 6) and Bessarabia of 1817 (Wikipedia), both moved back to 1795',A_+'NovejsheezemleopisanieRossijskojimperii3',PD_+' / '+BYSA+' / CC BY 3.0'),
+'becher1841':('Galicia and Bukovina: S. Becher, Statistische Uebersicht der Bevoelkerung der oesterreichischen Monarchie, 1841, page 54, at the size of 1798 (J. A. Demian 1804, page 14). Divided by the districts of 1857 (Statistische Uebersichten, Vienna 1859)',A_+'bub_gb_DqUuAQAAIAAJ',PD_),
+'hassel1819':('G. Hassel, Erdbeschreibung der Preussischen Monarchie, 1819, pages 542 to 568: people of the districts of East Prussia about 1816, at the size of 1795 (G. Hassel, Statistischer Umriss, part 1, 1805, page 29)',A_+'10429254bsb',PD_),
 'wikiat':('German Wikipedia: Niederösterreich, and Demografie Österreichs','https://de.wikipedia.org/wiki/Demografie_%C3%96sterreichs',BYSA),
 'scb':('Statistiska centralbyrån, Historisk statistik för Sverige, part 1, 1969, table 5','https://www.scb.se/','CC BY 4.0'),
 'dst':('Danmarks Statistik, Befolkningsforholdene i Danmark i det 19. Aarhundrede, 1905, table 6','https://dst.dk/pubfile/19256/Befolk1905',PD_),
@@ -60,7 +62,7 @@ S={'hyde':('HYDE 3.5, baseline version, Klein Goldewijk and others; paper: https
 'bohemia':('Bohemia 1820: J. E. Ponfikl 1822; Moravia 1775: F. J. Schwoy 1793 and 1794; Slovakia 1805: M. von Schwartner 1811',A_+'10010909bsb',PD_),
 'salt':('Salt census of Bohemia 1702 by district, Czech Wikipedia, after Maur and Píšová','https://cs.wikipedia.org/wiki/Boleslavsk%C3%BD_kraj',BYSA),
 'gus':('Główny Urząd Statystyczny, Historia Polski w liczbach, 1994, tables 5 and 9, after Gieysztorowa and Vielrose','https://statlibr.stat.gov.pl/exlibris/aleph/a22_1/apache_media/ENGE1XTELCYA9YFD3XDCTXQ37VP5F3.pdf','free reuse with the name of the source'),
-'prussia':('Prussian provinces 1816 to 1819, German Wikipedia; Galicia: S. Becher 1841','https://de.wikipedia.org/wiki/Provinz_Schlesien',BYSA),
+'prussia':('Prussian provinces 1816 to 1819, German Wikipedia','https://de.wikipedia.org/wiki/Provinz_Schlesien',BYSA),
 'bund':('States of the German Confederation in 1816, German Wikipedia','https://de.wikipedia.org/wiki/Deutscher_Bund',BYSA),
 'territories':('21 series of single territories, listed with their sources in research/atlas/germany_territories.csv','https://github.com/jaksy9/hidden-census/blob/main/research/atlas/germany_territories.csv',BYSA),
 'bruk':('S. I. Bruk and V. M. Kabuzan, Numbers and settlement of the Russian people 1678 to 1917','https://www.politpros.com/journal/read/?ID=431',Q_),
@@ -89,7 +91,7 @@ K={('Austria','Lower Austria',None):('wikiat','people, estimated by historians',
 ('Japan','kuni',None):('japan','common people registered','count'),('Korea','provinces',None):('korea','registered people','count'),('Korea','provinces',1432):('korea1432','registered people','count'),('Netherlands','census',None):('wur','people','count'),('Netherlands','map of 1470',None):('map1470','people, worked out from hearth lists','tax list'),('Norway','counties',None):('aschehoug','people','count'),
 ('Poland','Prussian provinces',None):('prussia','people','count'),('Poland','voivodeships',None):('gus','people, estimated by historians','estimate'),('Portugal','hearths 1700',None):('rodrigues','hearths','tax list'),('Portugal','provinces',None):('rodrigues','hearths','tax list'),('Portugal','provinces',1801):('rodrigues','people','count'),
 ('Romania','Moldavia 1772',None):('moldavia','households','tax list'),('Romania','districts',None):('neigebaur','people, worked out from families, shared out over regions of today','tax list'),('Romania','part 1495',None):('engel','people, worked out from taxed households','tax list'),('Romania','part 1720',None):('kovacs','people, raised for those left out','estimate'),('Romania','part 1800',None):('schwartner','people; Transylvania: census of 1787','count'),
-('Russia','governorates',None):('hassel1805','people, shared out over regions of today','count'),('Russia','part 1495',None):('engel','people, worked out from taxed households','tax list'),('Russia','part 1805',None):('schwartner','people','count'),('Russia','regions',None):('bruk','people','count'),('Scotland','counties',None):('kyd','people','count'),
+('Russia','governorates',None):('zyablovsky1807','people, old provinces divided by their districts of 1858','count'),('Russia','part 1495',None):('engel','people, worked out from taxed households','tax list'),('Russia','part 1805',None):('schwartner','people','count'),('Russia','regions',None):('bruk','people','count'),('Scotland','counties',None):('kyd','people','count'),
 ('Spain','around 1510',None):('ladero','people, worked out from hearths','tax list'),('Spain','provinces 1594',None):('gonzalez','taxed households','tax list'),('Spain','provinces 1787',None):('gonzalez','people','count'),('Spain','regions',None):('spain1787','people','count'),('Sweden','census',None):('scb','people','count'),('Switzerland','cantons 1822',None):('hassel','people, counts of 1808 to 1821 moved to 1822','count')}
 for y in (725,800,900,1150,1600): K['Japan','kuni',y]=('kito','people, estimated by historians','estimate')
 for y in (1000,1340,1650,1790): K['Poland',f'lands {y}',None]=('gus','people, density times area','estimate')
@@ -100,6 +102,8 @@ CO,PA=X.CO,X.PA; CO=CO[(CO.country!='China')]; PA=PA[PA.country!='China']; un=la
 used=set()
 for r in CO.itertuples(index=False):
     k=K.get((r.country,r.scheme,int(r.year))) or K[r.country,r.scheme,None]
+    if r.scheme=='governorates' and r.unit in("UKR:L'viv","UKR:Ternopil'","UKR:Ivano-Frankivs'k",'UKR:Chernivtsi') or r.scheme=='Prussian provinces' and r.unit in('Subcarpathian','Lesser Poland'): k=('becher1841','people, old districts of 1837 divided by those of 1857','count')
+    if r.scheme=='governorates' and r.unit in('RUS:Kaliningrad','LTU:Klaipedos'): k=('hassel1819','people, old districts divided among the regions of today','count')
     if r.unit[:4]=='WAL:' and r.year==1801: k=('wales','people, shared out over regions of today','count')
     used.add(k[0]); cr.append((INV[r.country],r.scheme,int(r.year),un(r.unit),round(float(r.value),1),k[1],k[2] if r.unit!='rest' else 'rest of the country total',k[0]))
 ids=set(RG.region_id)

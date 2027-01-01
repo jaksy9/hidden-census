@@ -2080,158 +2080,159 @@ Finland,provinces and landscapes,1800,Landscape Finland Proper,130000.0,people,c
 Finland,provinces and landscapes,1800,Landscape Satakunta,90000.0,people,count,ruehs
 Finland,provinces and landscapes,1800,Landscape Åland,12000.0,people,count,ruehs
 Finland,provinces and landscapes,1800,Russian Finland,111402.8,people,count,ruehs
-"Russia, Ukraine, Belarus, Baltic",regions,1678,"Centre, industrial",4000000.0,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1719,"Centre, industrial",4641760.5,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1782,"Centre, industrial",6005181.3,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1678,"Centre, farming",1820128.5,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1719,"Centre, farming",3096026.5,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1782,"Centre, farming",5376564.3,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1678,North,700000.0,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1719,North,559782.6,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1782,North,757975.8,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1678,Lakes,1000000.0,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1719,Lakes,1175615.2,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1782,Lakes,1989130.4,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1678,Middle Volga,900584.8,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1719,Middle Volga,1566164.2,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1782,Middle Volga,2072530.9,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1719,Lower Volga,303030.3,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1782,Lower Volga,923076.9,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1678,North Urals,300000.0,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1719,North Urals,617841.4,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1782,North Urals,1671005.9,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1719,South Urals,180952.4,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1782,South Urals,447432.8,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1678,"Belarus, Lithuania and Smolensk",2075000.0,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1719,"Belarus, Lithuania and Smolensk",3666666.7,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1782,"Belarus, Lithuania and Smolensk",4606383.0,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1678,"Centre, industrial",4000001.8,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1719,"Centre, industrial",4641762.6,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1782,"Centre, industrial",6005184.1,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1678,"Centre, farming",1820125.4,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1719,"Centre, farming",3096021.2,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1782,"Centre, farming",5376555.2,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1678,North,696986.6,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1719,North,557372.9,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1782,North,754712.9,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1678,Lakes,999999.2,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1719,Lakes,1175614.2,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1782,Lakes,1989128.8,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1678,Middle Volga,900583.2,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1719,Middle Volga,1566161.3,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1782,Middle Volga,2072527.1,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1719,Lower Volga,299079.4,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1782,Lower Volga,911041.8,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1678,North Urals,229789.6,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1719,North Urals,473245.0,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1782,North Urals,1279932.4,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1719,South Urals,135660.6,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1782,South Urals,335441.9,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1678,"Belarus, Lithuania and Smolensk",2075007.7,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1719,"Belarus, Lithuania and Smolensk",3666680.3,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1782,"Belarus, Lithuania and Smolensk",4606400.1,people,count,bruk
 "Russia, Ukraine, Belarus, Baltic",regions,1719,Ukraine left of the Dnieper,1818181.8,people,count,bruk
 "Russia, Ukraine, Belarus, Baltic",regions,1782,Ukraine left of the Dnieper,3296296.3,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1678,New Russia and the Don,402985.1,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1719,New Russia and the Don,461538.5,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",regions,1782,New Russia and the Don,869369.4,people,count,bruk
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Moskovskaya,1357689.5,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Tula,852681.3,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Ryazan',869089.3,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Lipetsk,435889.6,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Orel,557033.3,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Leningrad,877203.9,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Ida-Viru,46754.8,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Vologda,383613.2,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Novgorod,375573.3,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Arkhangel'sk,170957.1,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Karelia,285827.0,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Nenets,35150.2,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Murmansk,49313.7,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Komi,273161.4,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kostroma,550914.1,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kirov,636282.0,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Pskov,745724.7,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Tver',1034943.5,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Vitebsk,543414.1,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Latvia,911582.0,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Yaroslavl',807920.6,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Ivanovo,513668.1,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Nizhegorod,1002081.1,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Mariy-El,171085.6,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Vladimir,592859.0,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Mordovia,344715.0,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Tambov,577478.2,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Voronezh,701486.8,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Chuvash,255042.3,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Tatarstan,542998.8,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Ul'yanovsk,395575.1,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Samara,330702.8,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kaluga,793804.3,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Bryansk,699775.3,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Smolensk,1162580.9,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Minsk,588278.0,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Gomel,538082.7,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Mogilev,446762.9,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Chernihiv,618921.0,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Sumy,513861.2,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kiev,682636.0,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Belgorod,499038.4,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Luhans'k,356353.8,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Penza,477046.1,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Saratov,510447.3,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Volgograd,275200.7,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Udmurt,286518.2,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Chelyabinsk,556326.0,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Bashkortostan,157296.5,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Orenburg,99768.6,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Rostov,128163.5,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Donets'k,309467.8,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Astrakhan',132861.6,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kalmyk,144178.2,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Stavropol',236453.5,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Krasnodar,59861.4,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Dnipropetrovs'k,273180.1,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Zaporizhzhya,109044.9,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kursk,633176.5,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Perm',333533.9,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Sverdlovsk,400791.1,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Crimea,94499.8,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kherson,119787.0,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Poltava,650487.3,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kharkiv,724099.2,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Cherkasy,397544.6,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Mykolayiv,199922.5,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kirovohrad,244992.4,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Odessa,409944.3,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Zhytomyr,459585.7,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Vinnytsya,711390.6,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Khmel'nyts'kyy,519880.2,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Chernivtsi,141112.8,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Cahul,11568.4,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Causeni,28117.5,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Cimişlia,14799.5,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Comrat,29821.5,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Edineţ,30781.8,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Făleşti,12845.1,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Hîncesti,43618.8,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Orhei,44596.5,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Rezina,29043.8,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Rîşcani,27583.1,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Sîngerei,30698.8,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Teleneşti,16156.9,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Ungheni,14361.8,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Ștefan Vodă,27202.7,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Rivne,281628.0,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Volyn,276593.6,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Ternopil',463739.0,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Brest,384870.3,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Grodno,417728.3,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,L'viv,836224.1,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Ivano-Frankivs'k,426224.4,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Alytaus,52702.3,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kauno,126797.5,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Klaipedos,77111.4,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Panevezio,74988.0,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Taurages,33589.8,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Telšiai,39949.2,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Utenos,57164.0,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Vilniaus,156371.2,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Šiauliai,86252.1,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Jõgeva,30375.1,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Pärnu,56303.1,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Põlva,27243.1,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Saare,26977.8,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Tartu,58859.8,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Valga,26602.7,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Viljandi,38573.5,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Võru,26188.3,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Harju,102598.9,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Hiiu,6112.0,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Järva,17882.8,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Lääne,14069.2,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Lääne-Viru,27760.3,"people, shared out over regions of today",count,hassel1805
-"Russia, Ukraine, Belarus, Baltic",governorates,1795,Rapla,20148.5,"people, shared out over regions of today",count,hassel1805
+"Russia, Ukraine, Belarus, Baltic",regions,1678,New Russia and the Don,402985.6,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1719,New Russia and the Don,461539.0,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",regions,1782,New Russia and the Don,869370.4,people,count,bruk
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Arkhangel'sk,309211.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Karelia,130276.8,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Murmansk,5410.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Komi,69780.6,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Nenets,4536.0,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Astrakhan',87019.4,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kalmyk,50422.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Rostov,177561.5,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Volgograd,254043.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Stavropol',22184.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Orenburg,179009.0,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Samara,314161.6,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Saratov,467551.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Penza,630875.7,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Tambov,557436.8,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Voronezh,634361.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Ul'yanovsk,418119.7,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Orhei,39576.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Teleneşti,19197.0,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Ungheni,11788.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Causeni,17057.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Hîncesti,48959.8,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Cimişlia,11702.8,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Ștefan Vodă,16396.8,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Odessa,237491.2,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Comrat,17964.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Rezina,51701.5,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Edineţ,37319.2,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Rîşcani,23084.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Sîngerei,22621.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Chernivtsi,178388.7,"people, old districts of 1837 divided by those of 1857",count,becher1841
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Făleşti,5197.8,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Cahul,7317.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Grodno,383257.7,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kauno,137770.7,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Utenos,88113.8,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Vilniaus,167613.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Minsk,543637.4,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Vitebsk,605214.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Alytaus,55063.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Taurages,51319.6,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Panevezio,110898.8,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Šiauliai,117664.6,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Klaipedos,126391.2,"people, old districts divided among the regions of today",count,hassel1819
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Telšiai,59023.7,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Gomel,351218.4,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Mogilev,434831.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Brest,381145.7,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Rivne,250713.0,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Zhytomyr,412078.5,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Volyn,237927.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Chernihiv,641216.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Smolensk,923752.2,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Pskov,754460.7,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Tver',1171486.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Latvia,947734.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Ivanovo,536024.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Vladimir,511906.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Moskovskaya,1378329.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Yaroslavl',830202.7,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Nizhegorod,1104810.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Ryazan',813418.8,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Vologda,610861.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kostroma,515619.8,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kirov,665256.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Perm',389570.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Vinnytsya,743184.5,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Khmel'nyts'kyy,590243.7,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Ternopil',513175.1,"people, old districts of 1837 divided by those of 1857",count,becher1841
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kiev,520344.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Lipetsk,557972.6,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Belgorod,605269.0,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Luhans'k,219045.2,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kursk,724769.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Udmurt,254614.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Tatarstan,759944.0,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Mariy-El,166937.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Bashkortostan,304287.0,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Krasnodar,50837.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Donets'k,216641.5,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Dnipropetrovs'k,232250.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kherson,33329.7,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Zaporizhzhya,75961.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kirovohrad,199237.4,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Poltava,748933.6,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kharkiv,550978.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Chuvash,296166.5,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kaluga,733228.8,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Tula,782685.6,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Bryansk,579978.5,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Orel,690112.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Cherkasy,538533.4,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Sumy,638310.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Pärnu,54419.8,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Valga,26263.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Ida-Viru,40546.8,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Jõgeva,32319.4,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Põlva,26220.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Tartu,55449.5,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Viljandi,43752.8,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Võru,23018.2,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Järva,24765.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Rapla,25127.5,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Saare,35913.6,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Mordovia,476140.1,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Leningrad,699422.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Novgorod,394209.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Chelyabinsk,79985.9,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Sverdlovsk,97581.2,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Mykolayiv,103510.7,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Crimea,156722.4,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Harju,75488.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Lääne,28190.3,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Hiiu,11755.0,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Lääne-Viru,24721.7,"people, old provinces divided by their districts of 1858",count,zyablovsky1807
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,L'viv,839023.0,"people, old districts of 1837 divided by those of 1857",count,becher1841
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Ivano-Frankivs'k,412938.1,"people, old districts of 1837 divided by those of 1857",count,becher1841
+"Russia, Ukraine, Belarus, Baltic",governorates,1795,Kaliningrad,420615.8,"people, old districts divided among the regions of today",count,hassel1819
 Poland,Prussian provinces,1817,Silesia,1942063.0,people,count,prussia
 Poland,Prussian provinces,1817,Posen,820000.0,people,count,prussia
 Poland,Prussian provinces,1817,West Prussia,571081.0,people,count,prussia
-Poland,Prussian provinces,1817,Subcarpathian,912563.1,people,count,prussia
-Poland,Prussian provinces,1817,Lesser Poland,981531.7,people,count,prussia
+Poland,Prussian provinces,1817,Subcarpathian,849768.4,"people, old districts of 1837 divided by those of 1857",count,becher1841
+Poland,Prussian provinces,1817,Lesser Poland,996041.0,"people, old districts of 1837 divided by those of 1857",count,becher1841
 Romania,districts,1844,Vrancea,146201.3,"people, worked out from families, shared out over regions of today",tax list,neigebaur
 Romania,districts,1844,Bacau,173536.9,"people, worked out from families, shared out over regions of today",tax list,neigebaur
 Romania,districts,1844,Buzau,123063.9,"people, worked out from families, shared out over regions of today",tax list,neigebaur
@@ -2251,7 +2252,7 @@ Romania,districts,1844,Gorj,124979.5,"people, worked out from families, shared o
 Romania,districts,1844,Mehedinti,168612.5,"people, worked out from families, shared out over regions of today",tax list,neigebaur
 Romania,districts,1844,Iasi,219331.7,"people, worked out from families, shared out over regions of today",tax list,neigebaur
 Romania,districts,1844,Botosani,157460.9,"people, worked out from families, shared out over regions of today",tax list,neigebaur
-Romania,districts,1844,Suceava,238638.1,"people, worked out from families, shared out over regions of today",tax list,neigebaur
+Romania,districts,1844,Suceava,188815.8,"people, worked out from families, shared out over regions of today",tax list,neigebaur
 Romania,districts,1844,Neamt,149611.3,"people, worked out from families, shared out over regions of today",tax list,neigebaur
 Romania,districts,1844,Vaslui,248568.0,"people, worked out from families, shared out over regions of today",tax list,neigebaur
 Romania,districts,1844,Galati,141598.0,"people, worked out from families, shared out over regions of today",tax list,neigebaur
@@ -3095,7 +3096,7 @@ Balkans,part 1805,1805,rest,9197837.7,people,rest of the country total,schwartne
 "Russia, Ukraine, Belarus, Baltic",part 1495,1495,Transcarpathia,46255.4,"people, worked out from taxed households",tax list,engel
 "Russia, Ukraine, Belarus, Baltic",part 1495,1495,rest,10292066.5,"people, worked out from taxed households",rest of the country total,engel
 "Russia, Ukraine, Belarus, Baltic",part 1805,1805,Transcarpathia,177146.0,people,count,schwartner
-"Russia, Ukraine, Belarus, Baltic",part 1805,1805,rest,40522854.0,people,rest of the country total,schwartner
+"Russia, Ukraine, Belarus, Baltic",part 1805,1805,rest,39522854.0,people,rest of the country total,schwartner
 Germany,part 1283,1283,Schleswig-Holstein,453907.1,"people, estimated",estimate,territories
 Germany,part 1283,1283,rest,7923751.3,"people, estimated",rest of the country total,territories
 Germany,part 1353,1353,Schleswig-Holstein,248568.2,"people, estimated",estimate,territories
