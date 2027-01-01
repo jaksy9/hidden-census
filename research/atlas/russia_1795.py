@@ -23,7 +23,8 @@ OURS = ("RUS", "UKR", "BLR", "LTU", "LVA", "EST", "MDA")
 URAL = ("Оренбургская губ.", "Земля Уральскаго К. В.")      # the land of the Ural Cossacks, nearly all of it beyond the edge of our map: research/timespan/counts leaves it out
 PENINSULA = ("Симферопольскій", "Евпаторійскій", "Перекопскій", "Ялтинскій", "Ѳеодосійскій")      # the districts of Taurida in the Crimea
 WHOLE = {"RUS:Crimea", "LTU:Klaipedos"}      # wholly covered, whatever the drawings say: Sevastopol has a shape of its own, and Memel's land and Russia touched each other
-KALMYKS = 79323        # of 1858: no number of about 1800 was found. That Zyablovsky's 62,000 people of Astrakhan leave them out is our reading: he names the Kalmyks there, but the number is too small for them
+KALMYKS = 79323        # of 1858. For about 1800 Zyablovsky (1807, part 2, page 119) has only tents: up to 13,155. He does not say how many people lived in one, and we have no source for it, so we do not use them. 79,323 would be 6 in a tent.
+                       # That his 62,000 people of Astrakhan leave the Kalmyks out is our reading: with 4 or more in a tent, they and the 7,500 of the other peoples would be nearly all of them
 GROWTH = .008          # a year, between 1795 and 1800 and for the two lands that Russia took later: Bialystok (200,000 about 1808) and Bessarabia (1817)
 # governorate of 1858 (first word) -> name of the old one in data_gov.py
 GOV = dict(x.split(":") for x in """Архангельская:Archangelsk Астраханская:Astrachan Виленская:Wilno Витебская:Witebsk Владимірская:Wladimir Вологодская:Wologda Волынская:Wolhynien Воронежская:Woronesh Вятская:Wjaetka Гродненская:Grodno
