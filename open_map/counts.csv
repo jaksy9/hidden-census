@@ -1895,40 +1895,64 @@ Ireland,counties,1841,Wicklow,126143.0,people,count,irecensus
 Ireland,counties,1851,Wicklow,98979.0,people,count,irecensus
 Ireland,counties,1861,Wicklow,86479.0,people,count,irecensus
 Ireland,counties,1871,Wicklow,78697.0,people,count,irecensus
-Scotland,counties,1755,North-east,208307.0,people,count,kyd
-Scotland,counties,1801,North-east,212390.0,people,count,kyd
-Scotland,counties,1755,Angus,68883.0,people,count,kyd
-Scotland,counties,1801,Angus,99053.0,people,count,kyd
-Scotland,counties,1755,Argyll and Bute,73411.0,people,count,kyd
-Scotland,counties,1801,Argyll and Bute,93068.0,people,count,kyd
-Scotland,counties,1755,Ayr,59009.0,people,count,kyd
-Scotland,counties,1801,Ayr,84207.0,people,count,kyd
-Scotland,counties,1755,Highlands,156330.0,people,count,kyd
-Scotland,counties,1801,Highlands,183038.0,people,count,kyd
-Scotland,counties,1755,Orkney,23381.0,people,count,kyd
-Scotland,counties,1801,Orkney,24445.0,people,count,kyd
-Scotland,counties,1755,Shetland,15210.0,people,count,kyd
-Scotland,counties,1801,Shetland,22379.0,people,count,kyd
-Scotland,counties,1755,Perth and Kinross,125005.0,people,count,kyd
-Scotland,counties,1801,Perth and Kinross,132308.0,people,count,kyd
-Scotland,counties,1755,"Stirling, Clackmannan and Dunbarton",59874.0,people,count,kyd
-Scotland,counties,1801,"Stirling, Clackmannan and Dunbarton",82393.0,people,count,kyd
-Scotland,counties,1755,Fife,81570.0,people,count,kyd
-Scotland,counties,1801,Fife,93743.0,people,count,kyd
-Scotland,counties,1755,Lanark,81726.0,people,count,kyd
-Scotland,counties,1801,Lanark,147692.0,people,count,kyd
-Scotland,counties,1755,Renfrew,26645.0,people,count,kyd
-Scotland,counties,1801,Renfrew,78501.0,people,count,kyd
-Scotland,counties,1755,East Lothian,29709.0,people,count,kyd
-Scotland,counties,1801,East Lothian,29986.0,people,count,kyd
-Scotland,counties,1755,Midlothian,90412.0,people,count,kyd
-Scotland,counties,1801,Midlothian,122597.0,people,count,kyd
-Scotland,counties,1755,West Lothian,16829.0,people,count,kyd
-Scotland,counties,1801,West Lothian,17844.0,people,count,kyd
-Scotland,counties,1755,Borders,71620.0,people,count,kyd
-Scotland,counties,1801,Borders,78050.0,people,count,kyd
-Scotland,counties,1755,Dumfries and Galloway,77459.0,people,count,kyd
-Scotland,counties,1801,Dumfries and Galloway,106726.0,people,count,kyd
+Scotland,counties,1755,North-east without Aberdeen,189191.0,people,count,sinclair1798
+Scotland,counties,1801,North-east without Aberdeen,181708.1,people,count,parishes1831
+Scotland,counties,1755,Angus,54018.0,people,count,sinclair1798
+Scotland,counties,1801,Angus,69355.2,people,count,parishes1831
+Scotland,counties,1755,Argyll and Bute,77024.0,people,count,sinclair1798
+Scotland,counties,1801,Argyll and Bute,98642.0,people,count,parishes1831
+Scotland,counties,1755,Ayr,59009.0,people,count,sinclair1798
+Scotland,counties,1801,Ayr,84207.0,people,count,parishes1831
+Scotland,counties,1755,Highlands without the Outer Hebrides,142707.0,people,count,sinclair1798
+Scotland,counties,1801,Highlands without the Outer Hebrides,161455.6,people,count,parishes1831
+Scotland,counties,1755,Orkney,23381.0,people,count,sinclair1798
+Scotland,counties,1801,Orkney,24445.0,people,count,parishes1831
+Scotland,counties,1755,Shetland,15210.0,people,count,sinclair1798
+Scotland,counties,1801,Shetland,22379.0,people,count,parishes1831
+Scotland,counties,1755,Perthshire and Kinross,102315.0,people,count,sinclair1798
+Scotland,counties,1801,Perthshire and Kinross,110586.4,people,count,parishes1831
+Scotland,counties,1755,Stirling,37443.0,people,count,sinclair1798
+Scotland,counties,1801,Stirling,38875.6,people,count,parishes1831
+Scotland,counties,1755,Fife,84586.0,people,count,sinclair1798
+Scotland,counties,1801,Fife,98018.3,people,count,parishes1831
+Scotland,counties,1755,South Lanarkshire,36840.0,people,count,sinclair1798
+Scotland,counties,1801,South Lanarkshire,43704.8,people,count,parishes1831
+Scotland,counties,1755,Renfrewshire,13078.0,people,count,sinclair1798
+Scotland,counties,1801,Renfrewshire,43361.8,people,count,parishes1831
+Scotland,counties,1755,East Lothian,34354.0,people,count,sinclair1798
+Scotland,counties,1801,East Lothian,36570.8,people,count,parishes1831
+Scotland,counties,1755,Midlothian,14043.0,people,count,sinclair1798
+Scotland,counties,1801,Midlothian,18266.8,people,count,parishes1831
+Scotland,counties,1755,West Lothian,13802.0,people,count,sinclair1798
+Scotland,counties,1801,West Lothian,14388.5,people,count,parishes1831
+Scotland,counties,1755,Borders,73123.0,people,count,sinclair1798
+Scotland,counties,1801,Borders,80239.6,people,count,parishes1831
+Scotland,counties,1755,Dumfries and Galloway,77459.0,people,count,sinclair1798
+Scotland,counties,1801,Dumfries and Galloway,106726.0,people,count,parishes1831
+Scotland,counties,1755,Aberdeen,19116.0,people,count,sinclair1798
+Scotland,counties,1801,Aberdeen,30681.9,people,count,parishes1831
+Scotland,counties,1755,Dundee,14865.0,people,count,sinclair1798
+Scotland,counties,1801,Dundee,29697.8,people,count,parishes1831
+Scotland,counties,1755,Edinburgh,69416.0,people,count,sinclair1798
+Scotland,counties,1801,Edinburgh,94728.2,people,count,parishes1831
+Scotland,counties,1755,Falkirk,17707.0,people,count,sinclair1798
+Scotland,counties,1801,Falkirk,25988.0,people,count,parishes1831
+Scotland,counties,1755,Glasgow,33952.0,people,count,sinclair1798
+Scotland,counties,1801,Glasgow,89855.4,people,count,parishes1831
+Scotland,counties,1755,North Lanarkshire,16273.0,people,count,sinclair1798
+Scotland,counties,1801,North Lanarkshire,22148.0,people,count,parishes1831
+Scotland,counties,1755,Inverclyde,8638.0,people,count,sinclair1798
+Scotland,counties,1801,Inverclyde,23955.8,people,count,parishes1831
+Scotland,counties,1755,East Renfrewshire,3288.0,people,count,sinclair1798
+Scotland,counties,1801,East Renfrewshire,6724.1,people,count,parishes1831
+Scotland,counties,1755,West Dunbartonshire,4855.0,people,count,sinclair1798
+Scotland,counties,1801,West Dunbartonshire,8724.0,people,count,parishes1831
+Scotland,counties,1755,East Dunbartonshire,5106.0,people,count,sinclair1798
+Scotland,counties,1801,East Dunbartonshire,9224.0,people,count,parishes1831
+Scotland,counties,1755,Clackmannanshire,10958.0,people,count,sinclair1798
+Scotland,counties,1801,Clackmannanshire,12179.7,people,count,parishes1831
+Scotland,counties,1755,Eilean Siar,13623.0,people,count,sinclair1798
+Scotland,counties,1801,Eilean Siar,21582.4,people,count,parishes1831
 Poland,voivodeships,1578,Poznan and Kalisz,591500.0,"people, estimated by historians",estimate,gus
 Poland,voivodeships,1662,Poznan and Kalisz,475300.0,"people, estimated by historians",estimate,gus
 Poland,voivodeships,1578,Sieradz and Leczyca,363800.0,"people, estimated by historians",estimate,gus
@@ -2228,7 +2252,10 @@ Finland,provinces and landscapes,1800,Russian Finland,111402.8,people,count,rueh
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,L'viv,839023.0,"people, old districts of 1837 divided by those of 1857",count,becher1841
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Ivano-Frankivs'k,412938.1,"people, old districts of 1837 divided by those of 1857",count,becher1841
 "Russia, Ukraine, Belarus, Baltic",governorates,1795,Kaliningrad,420615.8,"people, old districts divided among the regions of today",count,hassel1819
-Poland,Prussian provinces,1817,Silesia,1942063.0,people,count,prussia
+Poland,Prussian provinces,1817,"Silesia, now Opole",376056.6,"people, the province divided by its districts of about 1816 and 1849",count,hassel1819
+Poland,Prussian provinces,1817,"Silesia, now Silesian",179017.3,"people, the province divided by its districts of about 1816 and 1849",count,hassel1819
+Poland,Prussian provinces,1817,"Silesia, now Lower Silesian",1140551.6,"people, the province divided by its districts of about 1816 and 1849",count,hassel1819
+Poland,Prussian provinces,1817,"Silesia, now Lubusz",123806.0,"people, the province divided by its districts of about 1816 and 1849",count,hassel1819
 Poland,Prussian provinces,1817,Posen,820000.0,people,count,prussia
 Poland,Prussian provinces,1817,West Prussia,571081.0,people,count,prussia
 Poland,Prussian provinces,1817,Subcarpathian,849768.4,"people, old districts of 1837 divided by those of 1857",count,becher1841
@@ -2680,6 +2707,27 @@ Sweden,census,1772,"Norrbotten,Västerbotten",44185.0,people,count,scb
 Sweden,census,1800,"Norrbotten,Västerbotten",71372.0,people,count,scb
 Sweden,census,1830,"Norrbotten,Västerbotten",93881.0,people,count,scb
 Sweden,census,1860,"Norrbotten,Västerbotten",150703.0,people,count,scb
+Sweden,single counties,1805,Stockholm,172029.0,people,count,scb
+Sweden,single counties,1805,Uppsala,84141.0,people,count,scb
+Sweden,single counties,1805,Södermanland,98761.0,people,count,scb
+Sweden,single counties,1805,Östergötland,162859.0,people,count,scb
+Sweden,single counties,1805,Jönköping,117381.0,people,count,scb
+Sweden,single counties,1805,Kronoberg,89631.0,people,count,scb
+Sweden,single counties,1805,Kalmar,136296.0,people,count,scb
+Sweden,single counties,1805,Gotland,32988.0,people,count,scb
+Sweden,single counties,1805,Blekinge,67200.0,people,count,scb
+Sweden,single counties,1805,Skåne,270439.0,people,count,scb
+Sweden,single counties,1805,Halland,73594.0,people,count,scb
+Sweden,single counties,1805,Västra Götaland,413110.0,people,count,scb
+Sweden,single counties,1805,Värmland,140100.0,people,count,scb
+Sweden,single counties,1805,Orebro,100428.0,people,count,scb
+Sweden,single counties,1805,Västmanland,84808.0,people,count,scb
+Sweden,single counties,1805,Dalarna,124816.0,people,count,scb
+Sweden,single counties,1805,Gävleborg,84799.0,people,count,scb
+Sweden,single counties,1805,Västernorrland,59684.0,people,count,scb
+Sweden,single counties,1805,Jämtland,31819.0,people,count,scb
+Sweden,single counties,1805,Västerbotten,33872.0,people,count,scb
+Sweden,single counties,1805,Norrbotten,34017.0,people,count,scb
 Denmark,census of 1801,1801,Hovedstaden,192268.0,people,count,dst
 Denmark,census of 1801,1801,Sjælland,222664.0,people,count,dst
 Denmark,census of 1801,1801,Midtjylland,202888.4,people,count,dst
@@ -3058,15 +3106,23 @@ Romania,part 1495,1495,Salaj,33366.7,"people, worked out from taxed households",
 Romania,part 1495,1495,Satu Mare,41575.7,"people, worked out from taxed households",tax list,engel
 Romania,part 1495,1495,Sibiu,7872.8,"people, worked out from taxed households",tax list,engel
 Romania,part 1495,1495,rest,1573192.4,"people, worked out from taxed households",rest of the country total,engel
-Romania,part 1800,1800,Arad,242110.8,people; Transylvania: census of 1787,count,schwartner
-Romania,part 1800,1800,Bihor,234936.2,people; Transylvania: census of 1787,count,schwartner
-Romania,part 1800,1800,Bistrita-Nasaud,4780.5,people; Transylvania: census of 1787,count,schwartner
-Romania,part 1800,1800,Caras-Severin,77826.3,people; Transylvania: census of 1787,count,schwartner
-Romania,part 1800,1800,Maramures,81511.7,people; Transylvania: census of 1787,count,schwartner
-Romania,part 1800,1800,Satu Mare,101423.0,people; Transylvania: census of 1787,count,schwartner
-Romania,part 1800,1800,Timis,353754.9,people; Transylvania: census of 1787,count,schwartner
-Romania,part 1800,1800,Transylvania,1557882.6,people; Transylvania: census of 1787,count,schwartner
-Romania,part 1800,1800,rest,2845773.9,people; Transylvania: census of 1787,rest of the country total,schwartner
+Romania,part 1800,1800,Alba,171601.9,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Romania,part 1800,1800,Arad,268609.9,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Romania,part 1800,1800,Bihor,245948.9,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Romania,part 1800,1800,Bistrita-Nasaud,128262.1,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Romania,part 1800,1800,Brasov,140898.4,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Romania,part 1800,1800,Caras-Severin,143778.2,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Romania,part 1800,1800,Cluj,222366.8,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Romania,part 1800,1800,Covasna,90627.1,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Romania,part 1800,1800,Harghita,118096.2,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Romania,part 1800,1800,Hunedoara,172034.2,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Romania,part 1800,1800,Maramures,149431.4,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Romania,part 1800,1800,Mures,225238.6,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Romania,part 1800,1800,Salaj,122803.0,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Romania,part 1800,1800,Satu Mare,142584.3,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Romania,part 1800,1800,Sibiu,188847.3,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Romania,part 1800,1800,Timis,293456.0,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Romania,part 1800,1800,rest,2675415.7,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",rest of the country total,habsburg1805
 Balkans,part 1495,1495,Bjelovarsko-bilogorska,25900.3,"people, worked out from taxed households",tax list,engel
 Balkans,part 1495,1495,Brodsko-Posavska,30332.6,"people, worked out from taxed households",tax list,engel
 Balkans,part 1495,1495,Karlovacka,3899.8,"people, worked out from taxed households",tax list,engel
@@ -3077,22 +3133,35 @@ Balkans,part 1495,1495,Sisacko-Moslavacka,27356.0,"people, worked out from taxed
 Balkans,part 1495,1495,Varaždinska,39691.4,"people, worked out from taxed households",tax list,engel
 Balkans,part 1495,1495,Viroviticko-Podravska,18451.5,"people, worked out from taxed households",tax list,engel
 Balkans,part 1495,1495,Zagrebacka,150963.2,"people, worked out from taxed households",tax list,engel
-Balkans,part 1495,1495,rest,4241716.9,"people, worked out from taxed households",rest of the country total,engel
-Balkans,part 1805,1805,Bjelovarsko-bilogorska,2898.4,people,count,schwartner
-Balkans,part 1805,1805,Brodsko-Posavska,69325.8,people,count,schwartner
-Balkans,part 1805,1805,Koprivničko-Križevačka,3739.6,people,count,schwartner
-Balkans,part 1805,1805,Osjecko-Baranjska,104002.5,people,count,schwartner
-Balkans,part 1805,1805,Varaždinska,33165.8,people,count,schwartner
-Balkans,part 1805,1805,Viroviticko-Podravska,31116.8,people,count,schwartner
-Balkans,part 1805,1805,Vukovarsko-Srijemska,25005.4,people,count,schwartner
-Balkans,part 1805,1805,Južno-Backi,101911.2,people,count,schwartner
-Balkans,part 1805,1805,Južno-Banatski,21234.5,people,count,schwartner
-Balkans,part 1805,1805,Severno-Backi,43222.8,people,count,schwartner
-Balkans,part 1805,1805,Severno-Banatski,66804.9,people,count,schwartner
-Balkans,part 1805,1805,Srednje-Banatski,75988.3,people,count,schwartner
-Balkans,part 1805,1805,Sremski,47419.9,people,count,schwartner
-Balkans,part 1805,1805,Zapadno-Backi,56326.5,people,count,schwartner
-Balkans,part 1805,1805,rest,9197837.7,people,rest of the country total,schwartner
+Balkans,part 1495,1495,rest,4630753.5,"people, worked out from taxed households",rest of the country total,engel
+Balkans,part 1800,1800,Bjelovarsko-bilogorska,63589.9,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Brodsko-Posavska,113247.1,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Dubrovacko-Neretvanska,46636.5,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Istarska,77553.4,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Karlovacka,102591.4,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Koprivničko-Križevačka,64446.9,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Krapinsko-Zagorska,75569.5,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Licko-Senjska,83409.1,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Osjecko-Baranjska,115106.3,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Primorsko-Goranska,109033.4,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Sisacko-Moslavacka,169802.5,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Splitsko-Dalmatinska,111057.4,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Varaždinska,109240.1,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Viroviticko-Podravska,50624.0,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Vukovarsko-Srijemska,72471.2,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Zadarska,84738.0,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Zagrebacka,108065.1,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Šibensko-Kninska,40503.9,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Cetinje,28314.2,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Južno-Banatski,98998.4,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Južno-Bački,110592.6,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Severno-Banatski,66217.2,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Severno-Bački,48622.0,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Srednje-Banatski,85021.4,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Sremski,99931.8,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Zapadno-Bački,81604.4,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,Slovenia,805061.8,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",count,habsburg1805
+Balkans,part 1800,1800,rest,7670950.5,"people, counts of 1785 to 1817 set to 1805 (those of 1816 and 1817 unchanged) and moved to 1800, old lands divided by their districts of 1857",rest of the country total,habsburg1805
 "Russia, Ukraine, Belarus, Baltic",part 1495,1495,Transcarpathia,46255.4,"people, worked out from taxed households",tax list,engel
 "Russia, Ukraine, Belarus, Baltic",part 1495,1495,rest,10292066.5,"people, worked out from taxed households",rest of the country total,engel
 "Russia, Ukraine, Belarus, Baltic",part 1805,1805,Transcarpathia,177146.0,people,count,schwartner
@@ -3105,7 +3174,7 @@ Romania,part 1720,1720,Banat,48712.2,"people, raised for those left out",estimat
 Romania,part 1720,1720,rest,2878300.0,"people, raised for those left out",rest of the country total,kovacs
 Balkans,part 1720,1720,Bačka,41125.5,"people, raised for those left out",estimate,kovacs
 Balkans,part 1720,1720,Serbian Banat,26229.7,"people, raised for those left out",estimate,kovacs
-Balkans,part 1720,1720,rest,6808379.5,"people, raised for those left out",rest of the country total,kovacs
+Balkans,part 1720,1720,rest,7339315.8,"people, raised for those left out",rest of the country total,kovacs
 China,1102,1080,Lei Zhou (2),13784.0,"households, dated by the book to 1078 to 1085",tax list,songshi1080
 China,1102,1080,Hua Zhou (3),9373.0,"households, dated by the book to 1078 to 1085",tax list,songshi1080
 China,1102,1080,Gao Zhou (4),11766.0,"households, dated by the book to 1078 to 1085",tax list,songshi1080

@@ -1,0 +1,113 @@
+book,page,unit,year,people,role,remark
+hassel1823,11,Steiermark,1801,811114,total,
+hassel1823,11,Steiermark,1810,800291,total,
+hassel1823,11,Steiermark,1816,767297,total,the five districts below add up to 766261
+hassel1823,11,Grätz,1816,286442,part,
+hassel1823,11,Marburg,1816,167498,part,
+hassel1823,11,Cilly,1816,162395,part,
+hassel1823,11,Bruck,1816,62538,part,
+hassel1823,11,Judenburg,1816,87388,part,
+hassel1823,12,Laibach,1817,136803,part,
+hassel1823,12,Neustädtl,1817,162966,part,
+hassel1823,12,Adelsberg,1817,76519,part,
+hassel1823,12,Klagenfurt,1817,156298,part,
+hassel1823,12,Villach,1817,110717,part,the five districts add up to 643303: the printed count of 1817 without strangers
+hassel1823,13,Trieste,1816,175935,part,with the town and Istria
+hassel1823,13,Görz,1816,114347,part,
+hassel1823,13,Fiume,1816,131484,part,
+hassel1823,13,Karlstadt,1816,103531,part,civil Croatia south of the Sava; the four districts add up to 525297: printed as v. Liechtenstern's number of 1815
+hassel1823,13,Triester Stadtgebiet,1816,44413,inside Trieste,
+hassel1823,18,Posega,1805,67405,part,
+hassel1823,18,Veröcz,1805,130271,part,
+hassel1823,18,Syrmien,1805,90192,part,
+hassel1823,18,Das Slawonische Provinzial,1805,287868,total,
+hassel1823,18,Agram,1805,71357,part,
+hassel1823,18,Warasdin,1805,104023,part,
+hassel1823,18,Kreuz,1805,66885,part,
+hassel1823,18,Das Kroatische Provinzial,1805,242265,total,north of the Sava
+hassel1823,21,Likka,1815,53755,part,
+hassel1823,21,Ottochacz,1815,49467,part,
+hassel1823,21,Ogulin,1815,47465,part,
+hassel1823,21,Szluin,1815,43708,part,
+hassel1823,21,Erstes Banalreg.,1815,46561,part,
+hassel1823,21,Zweites Banalreg.,1815,50620,part,
+hassel1823,21,Kreutz,1815,52142,part,
+hassel1823,21,St. Georgen,1815,55447,part,
+hassel1823,21,Gradiska,1815,59124,part,
+hassel1823,21,Brod,1815,62482,part,
+hassel1823,21,Peterwardein,1815,88614,part,
+hassel1823,21,Deutsch Banat,1815,93317,part,
+hassel1823,21,Wlachisch Banat,1815,81727,part,
+hassel1823,21,Erstes Wlachen,1815,21657,part,
+hassel1823,21,Zweites Wlachen,1815,29342,part,
+hassel1823,21,Erstes Szekler,1815,33902,part,
+hassel1823,21,Zweites Szekler,1815,29311,part,
+hassel1823,21,Szekler Husaren,1815,21613,part,
+hassel1823,21,Tschaikisten-Bataillon,1815,22032,part,
+hassel1823,21,Die Militärgränze,1803,871237,total,
+hassel1823,21,Die Militärgränze,1807,911760,total,
+hassel1823,21,Die Militärgränze,1814,942285,total,the 18 regiments and the battalion above add up to 942286; the count of 1815 is printed as 940598
+hassel1823,22,Zara,1817,112382,part,
+hassel1823,22,Spalatro,1817,82949,part,
+hassel1823,22,Makarska,1817,38720,part,
+hassel1823,22,Ragusa,1817,,part,no number printed: what the total leaves
+hassel1823,22,Cattaro,1817,29899,part,
+hassel1823,22,Dalmatien,1817,304055,total,
+goehlert,64,Krain,1786,412409,part,
+goehlert,64,Steiermark,1786,819449,part,
+goehlert,64,"Görz, Gradisca und Triest",1786,139558,part,
+goehlert,66,Krayn mit Görz und Gradisca,1754,446901,part,pages 66 and 67
+goehlert,66,Steiermarkt,1754,696606,part,pages 66 and 67
+thirring,32,Károlyvárosi határőrvidék,1798,167771,part,note 24
+thirring,32,Báni határőrvidék,1798,82027,part,note 24
+thirring,32,Varasdi határőrvidék,1798,105744,part,note 24
+thirring,32,Szlavón határőrvidék,1798,171050,part,note 24
+thirring,32,Csajkások zászlóalja,1798,11445,part,note 24
+thirring,32,Bánáti határőrvidék,1798,125807,part,note 24
+thirring,32,Erdélyi határőrvidék,1798,134144,part,note 24
+thirring,32,Mindössze,1798,797988,total,note 24
+thirring,32,Károlyvárosi határőrvidék,1802,182733,part,note 24
+thirring,32,Báni határőrvidék,1802,91545,part,note 24
+thirring,32,Varasdi határőrvidék,1802,101902,part,note 24
+thirring,32,Szlavón határőrvidék,1802,189018,part,note 24
+thirring,32,Csajkások zászlóalja,1802,14939,part,note 24
+thirring,32,Bánáti határőrvidék,1802,129216,part,note 24
+thirring,32,Erdélyi határőrvidék,1802,131942,part,note 24
+thirring,32,Mindössze,1802,841295,total,note 24
+thirring,121,Varasd,1787,86890,part,county without the town
+thirring,121,Varasd város,1787,4814,part,
+thirring,121,Zágráb,1787,149533,part,county without the town
+thirring,121,Zágráb város,1787,2815,part,
+thirring,121,Körös,1787,64077,part,county without the towns
+thirring,121,Körös város,1787,1705,part,
+thirring,121,Kapronca,1787,3417,part,
+thirring,121,Szerém,1787,82261,part,
+thirring,121,Verőce,1787,116990,part,
+thirring,122,Pozsega,1787,64417,part,county without the town
+thirring,122,Pozsega város,1787,2002,part,
+thirring,122,Szeverin,1787,53189,part,county without the towns
+thirring,122,Károlyváros,1787,2740,part,
+thirring,122,Fiume,1787,5956,part,
+thirring,122,Buccari,1787,7656,part,
+thirring,122,Horvátország,1787,648462,total,
+thirring,122,Alsó-Fehér,1785,138966,part,1785 and 1786; county without the town
+thirring,122,Gyulafehérvár,1785,4777,part,1785 and 1786
+thirring,122,Hunyad,1785,167437,part,1785 and 1786
+thirring,122,Szeben,1785,115649,part,1785 and 1786; county without the towns
+thirring,122,Nagyszeben,1785,13313,part,1785 and 1786
+thirring,122,Medgyes,1785,4484,part,1785 and 1786
+thirring,122,Szászváros,1785,3190,part,1785 and 1786
+thirring,122,Fogaras,1785,112399,part,1785 and 1786; county without the town
+thirring,122,Segesvár,1785,5481,part,1785 and 1786
+thirring,122,Háromszék,1785,89518,part,1785 and 1786; county without the town
+thirring,122,Brassó,1785,17671,part,1785 and 1786
+thirring,122,Udvarhely,1785,66726,part,1785 and 1786
+thirring,122,Küküllő,1785,124578,part,1785 and 1786; county without the town
+thirring,122,Marosvásárhely,1785,5196,part,1785 and 1786
+thirring,122,Torda,1785,162536,part,1785 and 1786; county without the town
+thirring,122,Beszterce,1785,4566,part,1785 and 1786
+thirring,122,Belső-Szolnok,1785,134006,part,1785 and 1786
+thirring,122,Kolozs,1785,110896,part,1785 and 1786; county without the town
+thirring,122,Kolozsvár,1785,12603,part,1785 and 1786
+thirring,122,Közép-Szolnok,1785,149379,part,1785 and 1786
+thirring,122,Erdély,1785,1443371,total,1785 and 1786

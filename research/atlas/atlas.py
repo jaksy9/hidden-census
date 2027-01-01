@@ -33,10 +33,11 @@ def addpart(name,g_,y,units,by='part'):
             if b in s: s[b]+=w
     known=sum(v for v,_ in units.values()); c.append((name,y,sc,'rest',tot-known)); p+=[(name,sc,'rest',b,1-w) for b,w in s.items() if w<.98]; print(name,y,'known',round(known),'rest',round(tot-known))
     CO=pd.concat([CO,pd.DataFrame(c,columns=CO.columns)]); PA=pd.concat([PA,pd.DataFrame(p,columns=PA.columns)])
-CP={(n,y):d for n,y,d in pickle.load(open(B+'central_parts.pkl','rb'))}; tr=[(b,w) for b,w in M.PA[(M.PA.country=='Romania')&(M.PA.scheme=='abs')][['base','weight']].drop_duplicates().values]
+CP={(n,y):d for n,y,d in pickle.load(open(B+'central_parts.pkl','rb'))}
 addpart('Czechoslovakia','Czech lands and Slovakia',1495,CP['Czechoslovakia',1495]); addpart('Romania','Romania',1495,CP['Romania',1495])
-addpart('Romania','Romania',1800,{**{u:(v*np.exp(-.03),q) for u,(v,q) in CP['Romania',1805].items()},'Transylvania':(1440986*np.exp(.006*13),tr)})   # counts of 1805 and 1787 moved to 1800
-addpart('Balkans','Balkans',1495,CP['Balkans',1495]); addpart('Balkans','Balkans',1805,CP['Balkans',1805]); addpart('Russia','Russia, Ukraine, Belarus, Baltic',1495,CP['Russia',1495]); addpart('Russia','Russia, Ukraine, Belarus, Baltic',1805,CP['Russia',1805])
+import habsburg_1805 as HAB; HU={n:{u.replace('Bački','Backi'):(v,[(b.replace('Bački','Backi'),w) for b,w in q]) for u,(v,q) in d.items()} for n,d in HAB.units(HAB.counties_1805()).items()}; assert all(u in set(C.base) for d in HU.values() for u in d)   # Slovenia, Croatia, northern Serbia, Transylvania and the Banat around 1805, every old land by its districts of 1857
+for n_ in ('Romania','Balkans'): addpart(n_,n_,1800,{u:(v*np.exp(-.03),q) for u,(v,q) in HU[n_].items()})   # from 1805 to 1800 with 0.6 % a year
+addpart('Balkans','Balkans',1495,CP['Balkans',1495]); addpart('Russia','Russia, Ukraine, Belarus, Baltic',1495,CP['Russia',1495]); addpart('Russia','Russia, Ukraine, Belarus, Baltic',1805,CP['Russia',1805])
 for y,v0 in {1283:420/618.1*.0400*16.7e6,1353:230/618.1*.0400*16.7e6}.items(): addpart('Germany','Germany',y,{'Schleswig-Holstein':(v0,[('DEU:Schleswig-Holstein',1.)])})
 import data_new as W2; h_=W2.HU1720; f_=h_['factor']   # the empty south after the Turkish wars
 addpart('Hungary','Hungary',1720,{'Fejér':(h_['Fejer']*f_,[('HUN:Fejér',1.)]),'Tolna':(h_['Tolna']*f_,[('HUN:Tolna',1.)]),'Békés and Csongrád':(h_['Bekes_Csanad_Csongrad']*f_,[('HUN:Békés',1.),('HUN:Csongrád',1.)])})

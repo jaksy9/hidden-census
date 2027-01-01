@@ -96,19 +96,25 @@ Our regions have the borders of a map that is older than HANZE's units. We laid 
 
 ## Our map of 1800 beside these counts
 
-[odd_1800.csv](odd_1800.csv) lists 39 numbers. Before the [repair of Russia, Galicia and East Prussia](../../../../open_map/README.md#russia-galicia-and-east-prussia-divided-by-their-districts-since-1-january-2027) on 1 January 2027 it listed 43: Kaliningrad, Klaipėda, Chernivtsi and the south-west of Lithuania have left it. 33 of them are at least 2.5 times those of our map in 1800, or at most three quarters of them. The other six are of 1880 to 1904 from [part 5](../eastern_1900/README.md#our-map-of-1800-beside-these-counts), and there it takes only what is at least 4 times our map, or no more than it. For every region it takes the oldest count we have: of 1845 to 1861 from [part 4](../before_1870/README.md), of 1850, 1851 or 1864 in Sweden, Great Britain, Ireland and Portugal, and of 1870 only where there is nothing older, and of 1854 to 1904 from part 5 where even that is missing. For Scotland and Wales it also has the 12 numbers of HANZE that we did not take, because they are finer than the old counties. "(17 %)" behind a region means that only this part of its people was counted. In the middle the factor is 1.4 until the counts around 1850 and 1.5 until 1870. Large cities and coal lands, such as Edinburgh and South Wales, may really have grown like that. For the places in the table a fault of the map is more likely. The [list from Russia](../README.md#what-does-not-fit-our-map-of-1800-in-the-east-of-russia) is repaired.
+[odd_1800.csv](odd_1800.csv) lists 28 numbers. Before the two repairs of 1 January 2027 there were 43. Kaliningrad, Klaipėda, Chernivtsi and the south-west of Lithuania left the list with the [repair of Russia, Galicia and East Prussia](../../../../open_map/README.md#russia-galicia-and-east-prussia-divided-by-their-districts-since-1-january-2027). Slovenia, all of Croatia, Zapadno-Bački, Bistrița-Năsăud, Jämtland, Västernorrland, the Prussian part of Silesian and the Outer Hebrides left it with [the second repair](../../../../open_map/README.md#slovenia-croatia-transylvania-silesia-scotland-and-sweden-divided-by-their-own-old-districts-since-1-january-2027).
 
-| Where | Our map, 1800 | Count | What we see |
-|---|---|---|---|
-| Slovenia | 388,000 | 1,102,000 in 1857 | 2.8 times |
-| Croatia | 1,138,000 | 2,181,000 in 1857 | 1.9 times as a whole, but Sisak-Moslavina 4.4, Krapina-Zagorje 4.1, Karlovac 3.9, and Lika-Senj, Zadar and Šibenik-Knin together 3.5 times |
-| Greece | Stereá Elláda with Athens 683,000, Peloponnese 170,000 | 234,000 and 413,000 in 1852 | 0.3 and 2.4 times, so the map divides them wrongly. The Ionian Islands have 56,000 on our map and 212,000 in 1870 |
-| Romania | Bistrița-Năsăud 50,000 | 160,000 in 1857 | 3.2 times |
-| Polish Silesia, the Prussian and the Austrian part | 522,000 and 253,000 | 362,000 in 1849 and 216,000 in 1857 | 0.7 and 0.9 times, so the map probably has too many people in the whole region |
-| Finland | Central Finland 16,000 | 113,000 in 1870 | 6.9 times, the whole country 1.8 times |
-| Sweden | Västernorrland 31,000, Jämtland 75,000 | 100,000 and 52,000 in 1850 | 3.3 and 0.7 times, and they lie side by side. The whole country grows 1.5 times. Örebro (62,000 and 138,000) and Gävleborg (58,000 and 120,000) have more than twice as many, but are not on the list. The same book has 95,000 and 83,000 people there in 1800, so our map divides joined counts wrongly |
-| Scotland | Glasgow 24,000, Falkirk 9,000 | 631,000 and 62,000 in 1870, by HANZE | 27 and 6.9 times. The county of Lanark as a whole grows 3.9 times until 1851, so the map divides it wrongly |
-| Lot in France, just outside the list | 388,000 | 296,000 in 1851 | our own counts fall from 377,000 (1801) to 268,000 (1811). It may have become smaller in between |
+22 of the 28 are at least 2.5 times those of our map in 1800, or at most three quarters of them. The other six are of 1880 to 1904 from [part 5](../eastern_1900/README.md#our-map-of-1800-beside-these-counts), and there it takes only what is at least 4 times our map, or no more than it. For every region it takes the oldest count we have: of 1845 to 1861 from [part 4](../before_1870/README.md), of 1850, 1851 or 1864 in Sweden, Great Britain, Ireland and Portugal, and of 1870 only where there is nothing older, and of 1854 to 1904 from part 5 where even that is missing. For Scotland and Wales it also has the 12 numbers of HANZE that we did not take, because they are finer than the old counties. "(17 %)" behind a region means that only this part of its people was counted. In the middle the factor was 1.4 until the counts around 1850 and 1.5 until 1870, with the map before the repairs.
+
+What is still there, and what was repaired:
+
+| Where | Our map, 1800, before | and now | Count | What we see |
+|---|---|---|---|---|
+| Slovenia | 388,000 | 805,000 | 1,102,000 in 1857 | repaired, 1.4 times |
+| Croatia | 1,138,000 | 1,598,000 | 2,181,000 in 1857 | repaired, 1.4 times |
+| Romania | Bistrița-Năsăud 50,000 | 128,000 | 160,000 in 1857 | repaired, 1.3 times |
+| Sweden | Västernorrland 31,000, Jämtland 75,000 | 55,500 and 29,600 | 100,000 and 52,000 in 1850 | repaired, 1.8 times both |
+| Scotland | Glasgow 24,000, Falkirk 9,000 | 83,400 and 24,300 | 631,000 and 62,000 in 1870, by HANZE | repaired, 7.6 and 2.5 times. The rest is real: the county of Lanark had 148,000 people in 1801 and 530,000 in 1851. By the same count of 1801 two others fit worse than before: North Lanarkshire (42,600 before, 20,700 now) goes from 2.8 to 5.8 times, and West Lothian (16,800, 13,500) is new on the list with 3.0 times |
+| Silesian in Poland, the part that was Austrian | 253,000 | 82,600 | 216,000 in 1857 | 0.9 times before, 2.6 times now. We have no count of this part near 1800, it follows from the rest of the region. So it may be too low now |
+| Greece | Stereá Elláda with Athens 683,000, Peloponnese 170,000 | 672,000 and 167,000 | 234,000 and 413,000 in 1852 | 0.3 and 2.5 times, so the map divides them wrongly. The Ionian Islands have 55,000 on our map and 212,000 in 1870. No count near 1800 found |
+| Finland | Central Finland 16,000 | as before | 113,000 in 1870 | 6.9 times, the whole country 1.8 times. A repair made hidden counts worse, see the [log](../../../../docs/log.md) |
+| Lot in France, just outside the list | 388,000 | as before | 296,000 in 1851 | our own counts fall from 377,000 (1801) to 268,000 (1811). It may have become smaller in between |
+
+Large cities and coal lands, such as Edinburgh, Lancashire and South Wales, may really have grown like that.
 
 ## Repeat it
 
@@ -123,4 +129,4 @@ python research/timespan/counts/censuses/make.py
 
 All files lie in the private data set too.
 
-Made with: code `0476e6e20d513ad30670b87155ab537e838132d6`, private data set `70d1f5b4e12f7619b0f296c4b92f9182411a75b3`. `odd_1800.csv`: code `ace1da2f30756ac355bfb6e87c36a868da4516b0` with the map of version 2027.1.1.1, private data set not used.
+Made with: code `0476e6e20d513ad30670b87155ab537e838132d6`, private data set `70d1f5b4e12f7619b0f296c4b92f9182411a75b3`. `odd_1800.csv`: code `718d9bb9b9d46d87859da916a59c0fd735f0a49b` with the map of version 2027.1.1.2, private data set not used.

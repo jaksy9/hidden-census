@@ -142,7 +142,7 @@ def england_and_wales():
 
 
 def scotland():
-    """The counties of 1851, 1901 and 1951, joined as in the counts of 1755 and 1801 in open_map/, and the councils of 2001 and 2020.
+    """The counties of 1851, 1901 and 1951, joined as the counts of 1755 and 1801 were in open_map/ until 1 January 2027, and the councils of 2001 and 2020.
 
     1951 is the first result of the census, 446 people below the final one."""
     groups = {"North-east": "Aberdeen Banff Kincardine Moray", "Angus": "Angus", "Argyll and Bute": "Argyll Bute", "Ayr": "Ayr", "Orkney": "Orkney", "Shetland": "Shetland",
@@ -150,12 +150,13 @@ def scotland():
               "Stirling, Clackmannan and Dunbarton": "Stirling Clackmannan Dunbarton", "East Lothian": "East+Lothian", "Midlothian": "Midlothian",
               "West Lothian": "West+Lothian", "Borders": "Berwick Roxburgh Selkirk Peebles", "Dumfries and Galloway": "Dumfries Kirkcudbright Wigtown"}
     old = {"Elgin (or Moray)": "Moray", "Forfar": "Angus", "Dumbarton": "Dunbarton", "Linlithgow": "West Lothian", "Edinburgh": "Midlothian", "Haddington": "East Lothian", "Zetland": "Shetland"}
-    parts = defaultdict(dict)
-    for r in csv.DictReader(open(OPEN / "places.csv", encoding="utf-8")):
-        if r["country"] == "Scotland" and r["count"] == "counties":
-            parts[r["unit"]][r["region_id"]] = float(r["part"])
+    sys.path.insert(0, str(OPEN.parent / "research/atlas"))
+    from data_more import SCOT      # since 1 January 2027 the open map has finer units in 1755 and 1801, made from these by research/atlas/scotland.py
+    parts = {}
+    for unit, _, regions in (line.split(" | ") for line in SCOT.split("\n")):
+        parts[unit] = {"SCO:" + name: float(part or 1) for name, _, part in (r.partition(":") for r in regions.split(","))}
     if set(parts) != set(groups):
-        raise SystemExit("Scotland: the groups of counties are not those of open_map/places.csv")
+        raise SystemExit("Scotland: the groups of counties are not those of data_more.py")
     for file, name, years, source in (("scotland_1901.csv", "county", ("1851", "1901"), "census1901sc"), ("scotland_1951.csv", "area", ("1951",), "hansard1951")):
         rows = [r for r in read(file) if r.get("kind") != "city"]
         for year in years:
