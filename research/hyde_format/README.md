@@ -2,7 +2,7 @@
 
 31 December 2026, open map version 2026.12.31.1. **Whoever reads HYDE's people per cell today changes the folder and nothing else, and has our people in Europe, Japan, Korea and Mongolia, with a low and a high end.**
 
-**The files** (661 MB) are too large for this repository. They will lie in the [releases](https://github.com/jaksy9/hidden-census/releases) once the map reaches 2020, as jaksy9 decided on 30 December 2026. Until then you make them yourself in about a minute, see below. The texts and comparisons here are those of version 2026.12.31.1. The [repair of Russia](../../open_map/README.md#russia-galicia-and-east-prussia-divided-by-their-districts-since-1-january-2027) of 1 January 2027 is not in them yet, they are made again for the release.
+**The files** (661 MB) are too large for this repository. They will lie in the [releases](https://github.com/jaksy9/hidden-census/releases) once the map reaches 2020, as jaksy9 decided on 30 December 2026. Until then you make them yourself in about a minute, see below. The texts and comparisons here are those of version 2026.12.31.1. The two repairs of 1 January 2027 ([Russia](../../open_map/README.md#russia-galicia-and-east-prussia-divided-by-their-districts-since-1-january-2027), [Slovenia to Sweden](../../open_map/README.md#slovenia-croatia-transylvania-silesia-scotland-and-sweden-divided-by-their-own-old-districts-since-1-january-2027)) are not in them yet, they are made again for the release.
 
 | File | Content |
 |---|---|

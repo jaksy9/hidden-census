@@ -19,7 +19,7 @@ import russia_rows as R
 BEFORE = "9039a99"
 # country, its count before (None: a new one, it goes behind the last count of the country), its count now
 ROWS = [("Balkans", "part 1805", "part 1800"), ("Poland", "Prussian provinces", "Prussian provinces"), ("Romania", "part 1800", "part 1800"), ("Scotland", "counties", "counties"), ("Sweden", None, "single counties")]
-NEW_SOURCES = ("habsburg1805", "parishes1831")
+NEW_SOURCES = ("habsburg1805", "parishes1831", "sinclair1798")
 COUNTRIES = tuple(c for c, _, _ in ROWS)
 
 
@@ -47,9 +47,7 @@ def take_over() -> None:
     old, new = read(R.MAP / "sources.csv"), read(run / "sources.csv").set_index("source_id")
     if NEW_SOURCES[0] not in set(old.source_id):
         old = pd.concat([old, new.loc[list(NEW_SOURCES)].reset_index()], ignore_index=True)
-    for s in ("hassel1819", "kyd"):
-        for column in ("source", "licence"):
-            old.loc[old.source_id == s, column] = new.at[s, column]
+    old.loc[old.source_id == "hassel1819", "source"] = new.at["hassel1819", "source"]
     old.to_csv(R.MAP / "sources.csv", index=False)
     law, now = [json.loads((d / "range.json").read_text()) for d in (R.MAP, run)]      # the widths of the ranges stay, only how often they held is told anew
     for c in COUNTRIES:

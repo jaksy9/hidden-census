@@ -2,7 +2,7 @@
 
 **Goal.** The best open map of how many people lived where from 1000 to 2020 (today it ends in 1800), with honest ranges, that researchers and their AI use instead of HYDE.
 
-**What we have.** 1,282 regions of Europe and East Asia, 1000 to 1800, every number with a range and its sources. On 72 hidden counts it puts 9.2 % of the people into the wrong region, HYDE 14.1 %.
+**What we have.** 1,282 regions of Europe and East Asia, 1000 to 1800, every number with a range and its sources. On 72 hidden counts it puts 9.2 % of the people into the wrong region, HYDE 14.3 %.
 
 **What we do not build**
 - a game, or a simulation of single people
@@ -69,7 +69,11 @@ Not decided. Add one line each.
 - For 139 regions, `people` says in some century "There is no count of this region from this time or before", although an older count covers at least half of the region. In 126 of them because `_spread` in `hidden_census/openmap.py` also calls the time after the last count of a region "before the first count" (such as Dibër in 1700 with its count of 1525). In Zürich in 1700 because `_coverage` leaves out a unit with 60 % or more of a count, here that of 1678. We have not looked into the other 12. The people in `estimates.csv` do not hang on it, only the words, and for Zürich the width of the range.
 - In the counts of 1857, about 7,500 people of the districts of Radna and Makó stand in Timiș, on the wrong side of the Mureș (`research/timespan/counts/before_1870/divided.csv`). The maps of the Austrian Academy will show it.
 
+- **Totals of 1800 that do not fit our own counts.** The division was repaired on 1 January 2027, not the sums: Scotland has 7 % fewer people on the map than in the count of 1801 (1,497,000 and 1,608,420), Portugal 6 % fewer, Sweden 2 % fewer, Belgium 8 % more and the Netherlands 7 % more. These totals come from estimates by researchers.
+- **Finland in 1800 by parish.** Our two lists do not fit each other, and Central Finland is probably far too low (16,300 people). The parish data behind Voutilainen and others (2020) could settle it, if somebody gives us the names of their units.
+
 ## Done
+- 1 January 2027: Slovenia, Croatia, northern Serbia, Transylvania, Polish Silesia, Scotland and Sweden are divided by their own old districts too, version 2027.1.1.2. This ends the repair that jaksy9 decided on 31 December 2026. [What was wrong and what moved](open_map/README.md#slovenia-croatia-transylvania-silesia-scotland-and-sweden-divided-by-their-own-old-districts-since-1-january-2027)
 - 1 January 2027: the old provinces of Russia, Galicia and East Prussia are divided by their own districts, version 2027.1.1.1. jaksy9 decided on 31 December 2026 that this comes before the map to 2020. [What was wrong and what moved](open_map/README.md#russia-galicia-and-east-prussia-divided-by-their-districts-since-1-january-2027)
 - 31 December 2026: the files in HYDE's format also hold our numbers for Japan, Korea and Mongolia, as jaksy9 decided on 30 December, and are made from version 2026.12.31.1. China stays HYDE's. [What came out](research/hyde_format/README.md)
 - 31 December 2026: HYDE 3.5 in all years of both maps, as jaksy9 decided on 30 December, version 2026.12.31.1. Two regions of Russia no longer jump. [What moved and how it did](open_map/README.md#hyde-35-in-all-years-since-31-december-2026)
