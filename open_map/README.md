@@ -345,7 +345,7 @@ What was wrong is the same everywhere: one number stood for a large old land, or
 | Croatia | 1,138,000 | 1,598,000 | 2,181,000 (1857) |
 | Lika-Senj | 21,200 | 83,400 | with a part of Zadar 155,000 (1857) |
 | Zagreb county | 215,000 | 108,000 | |
-| Bistrița-Năsăud | 49,700 | 128,000 | 160,000 (1857) |
+| Bistrița-Năsăud | 49,700 | 128,000 | 152,000 (1857) |
 | Silesian (Poland) | 1,180,000 | 386,000 | |
 | Lower Silesian (Poland) | 833,000 | 1,040,000 | |
 | Glasgow | 23,600 | 83,400 | |

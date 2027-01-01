@@ -1,10 +1,10 @@
 """Eastern and south-eastern Europe near 1900, and Serbia and Bulgaria before that, in the regions of our map.
 
-  python research/timespan/counts/eastern_1900/make.py           works out counts.csv and places.csv from printed/, divided.csv, covered.csv and serbia_parts.csv
+  python research/timespan/counts/eastern_1900/make.py           works out counts.csv and places.csv from printed/, by_map.csv, divided.csv, covered.csv and serbia_parts.csv
   python research/timespan/counts/eastern_1900/make.py --check   says only whether they are up to date
 
 Every table must add up to its printed total, or the script stops. Where the book itself is wrong, the difference stands here (adds_up).
-Which part of a district lies in which region of today: divide.py, romania.py and serbia_map.py. The sources stand in ../sources.csv.
+Which part of a district lies in which region of today: ../old_maps.py, divide.py, romania.py and serbia_map.py. The sources stand in ../sources.csv.
 Nothing here changes the map: that is step 3 of docs/plan-timespan.md.
 """
 import csv
@@ -14,6 +14,9 @@ from collections import defaultdict
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent))
+import shares  # noqa: E402
+
 OPEN = HERE.parents[3] / "open_map"
 counts = [["country", "count", "year", "unit", "number", "counted", "kind", "source_id"]]
 places = [["country", "count", "unit", "region_id", "part"]]
@@ -98,6 +101,28 @@ def by_region(land, people, count, year, source, regions="", more=None, covered=
     return ours
 
 
+def by_map(land, people):
+    """{region: [its people, and the same in each of the three ways]} by the maps of the old districts"""
+    out, done = defaultdict(lambda: [0.0] * 4), set()
+    for r in table(HERE / "by_map.csv"):
+        if r["land"] == land:
+            done.add(r["unit"])
+            for k, way in enumerate(("part", *shares.WAYS)):
+                out[r["region_id"]][k] += people[r["unit"]] * float(r[way])
+    if done != set(people) or abs(sum(n for n, *_ in out.values()) - sum(people.values())) > 1:
+        raise SystemExit(f"{land}: not divided completely: {done ^ set(people)}")
+    return dict(sorted(out.items()))
+
+
+def littoral(region):
+    """Which part of the people of Görz and of Istria lived in this region in 1857, without the city of Trieste"""
+    parts, printed = defaultdict(float), {(r["land"], r["kreis"], r["district"]): int(r["people"]) for r in table(HERE.parent / "before_1870" / "printed" / "austria_1857.csv")}
+    for r in shares.austria_1857():
+        if r["land"] == "Littoral" and r["region_id"] == region:
+            parts[r["kreis"]] += printed[r["land"], r["kreis"], r["unit"]] * float(r["part"]) / printed[r["land"], r["kreis"], "Total"]
+    return parts["Görz"], parts["Istria"]
+
+
 def hungary():
     """The census of 31 December 1900. Syrmia belonged to Croatia: of its people those of our region Vukovar (HANZE 2, 1900) are taken off,
     and the rest is divided like the same land in 1857 (before_1870/)."""
@@ -113,14 +138,14 @@ def hungary():
     syrmia = int(read("syrmia_1901.csv")[0]["people"]) - next(int(r["number"]) for r in table(HERE.parent / "hanze" / "counts.csv")
                                                              if (r["count"], r["unit"]) == ("HANZE 2, 1900", "HRV:Vukovarsko-Srijemska"))
     then, old = defaultdict(float), {(r["land"], r["kreis"], r["district"]): int(r["people"]) for r in table(HERE.parent / "before_1870" / "printed" / "austria_1857.csv")}
-    for r in table(HERE.parent / "before_1870" / "divided.csv"):
+    for r in shares.austria_1857():
         if r["unit"] in ("Illok", "Ruma", "Peterwardeiner", "Karlowitz", "Semlin") and r["region_id"][:3] == "SRB":
             then[r["region_id"]] += old[r["land"], r["kreis"], r["unit"]] * float(r["part"])
-    shares = {r: syrmia * n / sum(then.values()) for r, n in then.items()}
-    ours = by_region("Hungary", people, "Hungary 1900", 1900, "meyers1908", "ROU SRB UKR", {"SRB:Južno-Bački": shares["SRB:Južno-Bački"]})
-    add("Hungary 1900", 1900, shares["SRB:Sremski"], {"SRB:Sremski": 1}, BORDER, "meyers1908")
+    serbian = {r: syrmia * n / sum(then.values()) for r, n in then.items()}
+    ours = by_region("Hungary", people, "Hungary 1900", 1900, "meyers1908", "ROU SRB UKR", {"SRB:Južno-Bački": serbian["SRB:Južno-Bački"]})
+    add("Hungary 1900", 1900, serbian["SRB:Sremski"], {"SRB:Sremski": 1}, BORDER, "meyers1908")
     belgrade = 1 - next(float(r["part"]) for r in table(HERE.parent / "before_1870" / "places.csv") if r["region_id"] == "SRB:Grad Beograd")
-    add("Hungary 1900", 1900, shares["SRB:Grad Beograd"], {"SRB:Grad Beograd": round(1 - belgrade, 3)}, BORDER, "meyers1908", "Zemun and the land around it")
+    add("Hungary 1900", 1900, serbian["SRB:Grad Beograd"], {"SRB:Grad Beograd": round(1 - belgrade, 3)}, BORDER, "meyers1908", "Zemun and the land around it")
     return ours, belgrade
 
 
@@ -200,7 +225,13 @@ def poland():
     adds_up("Galicia 1900", people.values(), total, -450)                             # the book's own mistake
     russian = {r["region_id"]: float(r["part"]) for r in table(HERE.parent / "places.csv") if r["count"] == "districts 1897"}
     inside = {r: 1 - russian[r] if r == "UKR:Ternopil'" else p for r, p in COVERED["Galicia"].items()}
-    by_region("Galicia", people, "Galicia 1900", 1900, "meyers1904", covered=inside)
+    silesia = {r["district"]: int(r["people"]) for r in read("silesia_1900.csv")}
+    total = silesia.pop("Total")
+    adds_up("Austrian Silesia 1900", silesia.values(), total)
+    for land, rows, source, inside in (("Galicia", people, "meyers1904", inside), ("Austrian Silesia", silesia, "meyers1907", COVERED["Austrian Silesia"])):
+        for region, (n, *ways) in by_map(land, rows).items():
+            if region[:3] != "CZE" and holds(land + " 1900", inside, region, n):                # Czechia stands in HANZE 2
+                add(land + " 1900", 1900, n, {region: part(inside[region])}, BORDER if shares.far_apart(ways, n) else "people", source)
     rows = read("poland_1897.csv")
     people = {f"{r['governorate']}: {r['unit']}": int(r["people"]) for r in rows if r["unit"] != "TOTAL"}
     for r in rows:
@@ -260,14 +291,15 @@ def islands_and_alps():
         add("Greece 1907, more", 1907, greek[unit], {region: part(COVERED["Greece"][region])}, "people", "britannica1911", unit)
     tyrol = {r["district"]: int(r["people"]) for r in read("tyrol_1900.csv")}
     adds_up("Tyrol 1900", [n for d, n in tyrol.items() if d != "Total"], tyrol["Total"], 30)                                  # the book's own mistake
-    names = {"ITA:Bolzano": "Bozen Brixen Bruneck Meran Schlanders", "ITA:Trento": "Borgo Cavalese Cles Mezolombardo Primiero Riva Rovereto Tione Trient"}
-    for region, begin in names.items():
-        add("Austria 1900", 1900, sum(n for d, n in tyrol.items() if d.startswith(tuple(begin.split()))), {region: 1}, "people", "meyers1908")
+    del tyrol["Total"]
+    for region, (n, *_) in by_map("Tyrol", tyrol).items():
+        if region in ("ITA:Bolzano", "ITA:Trento"):
+            add("Austria 1900", 1900, n, {region: 1}, "people", "meyers1908")
     lands = gotha("Austria, some of its lands")
-    add("Austria 1900", 1900, lands["Trieste and territory"], {"ITA:Trieste": 1}, "people of the city and its land, in the borders of the time", "gotha1904")
-    then = next(int(r["number"]) for r in table(HERE.parent / "before_1870" / "counts.csv") if r["unit"] == "ITA:Gorizia")
-    whole = next(int(r["people"]) for r in table(HERE.parent / "before_1870" / "printed" / "austria_1857.csv") if (r["kreis"], r["district"]) == ("Görz", "Total"))
-    add("Austria 1900", 1900, lands["Goritz and Gradisca"] * then / whole, {"ITA:Gorizia": 1}, "people, estimate: the land of Gorizia divided as in 1857", "gotha1904")
+    for region, city, counted in (("ITA:Trieste", lands["Trieste and territory"], "people, the land outside the territory of the city divided as in 1857"),
+                                  ("ITA:Gorizia", 0, "people, estimate: the land of Gorizia divided as in 1857")):
+        gorizia, istria = littoral(region)
+        add("Austria 1900", 1900, city + lands["Goritz and Gradisca"] * gorizia + lands["Istria"] * istria, {region: 1}, counted, "gotha1904")
 
 
 def main(check):

@@ -1,51 +1,51 @@
 country,count,year,unit,number,counted,kind,source_id
-Austria,Austria 1857,1857,AUT:Burgenland,187275,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Austria,Austria 1857,1857,AUT:Kärnten,323192,people,count,austria1857
-Austria,Austria 1857,1857,AUT:Niederösterreich,1661569,people,count,austria1857
+Austria,Austria 1857,1857,AUT:Burgenland,201854,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Austria,Austria 1857,1857,AUT:Kärnten,315335,people,count,austria1857
+Austria,Austria 1857,1857,AUT:Niederösterreich,1664530,people,count,austria1857
 Austria,Austria 1857,1857,AUT:Oberösterreich,707450,people,count,austria1857
 Austria,Austria 1857,1857,AUT:Salzburg,146769,people,count,austria1857
-Austria,Austria 1857,1857,AUT:Steiermark,672637,people,count,austria1857
-Austria,Austria 1857,1857,AUT:Tirol,236804,people,count,austria1857
-Austria,Austria 1857,1857,AUT:Vorarlberg,100932,people,count,austria1857
-Czech lands and Slovakia,Austria 1857,1857,CZE:Jihomoravský,626294,people,count,austria1857
-Czech lands and Slovakia,Austria 1857,1857,CZE:Jihočeský,620021,people,count,austria1857
-Czech lands and Slovakia,Austria 1857,1857,CZE:Karlovarský,288161,people,count,austria1857
-Czech lands and Slovakia,Austria 1857,1857,CZE:Královéhradecký,550091,people,count,austria1857
-Czech lands and Slovakia,Austria 1857,1857,CZE:Liberecký,438621,people,count,austria1857
-Czech lands and Slovakia,Austria 1857,1857,CZE:Moravskoslezský,437096,people,count,austria1857
-Czech lands and Slovakia,Austria 1857,1857,CZE:Olomoucký,504220,people,count,austria1857
-Czech lands and Slovakia,Austria 1857,1857,CZE:Pardubický,451843,people,count,austria1857
-Czech lands and Slovakia,Austria 1857,1857,CZE:Plzeňský,519957,people,count,austria1857
-Czech lands and Slovakia,Austria 1857,1857,CZE:Středočeský,1126729,people,count,austria1857
-Czech lands and Slovakia,Austria 1857,1857,CZE:Vysočina,495437,people,count,austria1857
-Czech lands and Slovakia,Austria 1857,1857,CZE:Zlínský,310156,people,count,austria1857
-Czech lands and Slovakia,Austria 1857,1857,CZE:Ústecký,564534,people,count,austria1857
-Hungary,Austria 1857,1857,HUN:Baranya,258415,people,count,austria1857
-Hungary,Austria 1857,1857,HUN:Borsod-Abaúj-Zemplén,325796,people,count,austria1857
-Hungary,Austria 1857,1857,HUN:Bács-Kiskun,298486,people,count,austria1857
-Hungary,Austria 1857,1857,HUN:Békés,242882,people,count,austria1857
-Hungary,Austria 1857,1857,HUN:Csongrád,233369,people,count,austria1857
-Hungary,Austria 1857,1857,HUN:Fejér,199332,people,count,austria1857
-Hungary,Austria 1857,1857,HUN:Gyor-Moson-Sopron,241729,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Hungary,Austria 1857,1857,HUN:Hajdú-Bihar,264615,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Hungary,Austria 1857,1857,HUN:Heves,185246,people,count,austria1857
-Hungary,Austria 1857,1857,HUN:Jász-Nagykun-Szolnok,223653,people,count,austria1857
-Hungary,Austria 1857,1857,HUN:Komárom-Esztergom,109284,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Hungary,Austria 1857,1857,HUN:Nógrád,114142,people,count,austria1857
-Hungary,Austria 1857,1857,HUN:Pest,514937,people,count,austria1857
-Hungary,Austria 1857,1857,HUN:Somogy,220994,people,count,austria1857
-Hungary,Austria 1857,1857,HUN:Szabolcs-Szatmár-Bereg,228411,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Hungary,Austria 1857,1857,HUN:Tolna,217601,people,count,austria1857
-Hungary,Austria 1857,1857,HUN:Vas,196624,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Hungary,Austria 1857,1857,HUN:Veszprém,242366,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Hungary,Austria 1857,1857,HUN:Zala,142100,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Italy,Austria 1857,1857,ITA:Belluno,159430,people,count,austria1857
+Austria,Austria 1857,1857,AUT:Steiermark,674281,people,count,austria1857
+Austria,Austria 1857,1857,AUT:Tirol,231253,people,count,austria1857
+Austria,Austria 1857,1857,AUT:Vorarlberg,101411,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Jihomoravský,625299,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Jihočeský,642848,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Karlovarský,285232,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Královéhradecký,536384,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Liberecký,425203,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Moravskoslezský,453541,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Olomoucký,508604,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Pardubický,475803,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Plzeňský,524714,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Středočeský,1134357,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Vysočina,473889,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Zlínský,302136,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,CZE:Ústecký,559494,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Baranya,241020,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Borsod-Abaúj-Zemplén,343743,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Bács-Kiskun,320908,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Békés,269874,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Csongrád,259015,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Fejér,183341,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Gyor-Moson-Sopron,254451,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Hajdú-Bihar,246313,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Heves,192360,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Jász-Nagykun-Szolnok,249864,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Komárom-Esztergom,115952,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Nógrád,119537,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Pest,509193,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Somogy,222648,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Szabolcs-Szatmár-Bereg,247956,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Tolna,214358,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Vas,176115,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Veszprém,209574,people,count,austria1857
+Hungary,Austria 1857,1857,HUN:Zala,179551,people,count,austria1857
+Italy,Austria 1857,1857,ITA:Belluno,160317,people,count,austria1857
 Italy,Austria 1857,1857,ITA:Bergamo,340103,people,count,austria1857
-Italy,Austria 1857,1857,ITA:Bolzano,186392,people,count,austria1857
-Italy,Austria 1857,1857,ITA:Brescia,415767,people,count,austria1857
+Italy,Austria 1857,1857,ITA:Bolzano,197694,people,count,austria1857
+Italy,Austria 1857,1857,ITA:Brescia,418959,people,count,austria1857
 Italy,Austria 1857,1857,ITA:Como,211881,people,count,austria1857
 Italy,Austria 1857,1857,ITA:Cremona,273562,people,count,austria1857
-Italy,Austria 1857,1857,ITA:Gorizia,65272,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Italy,Austria 1857,1857,ITA:Gorizia,62749,people,count,austria1857
 Italy,Austria 1857,1857,ITA:Lecco,108232,people,count,austria1857
 Italy,Austria 1857,1857,ITA:Lodi,157066,people,count,austria1857
 Italy,Austria 1857,1857,ITA:Mantova,263987,people,count,austria1857
@@ -55,56 +55,56 @@ Italy,Austria 1857,1857,ITA:Padova,308329,people,count,austria1857
 Italy,Austria 1857,1857,ITA:Pordenone,139925,people,count,austria1857
 Italy,Austria 1857,1857,ITA:Rovigo,174684,people,count,austria1857
 Italy,Austria 1857,1857,ITA:Sondrio,103780,people,count,austria1857
-Italy,Austria 1857,1857,ITA:Trento,321220,people,count,austria1857
+Italy,Austria 1857,1857,ITA:Trento,310911,people,count,austria1857
 Italy,Austria 1857,1857,ITA:Treviso,298030,people,count,austria1857
-Italy,Austria 1857,1857,ITA:Trieste,104707,people,count,austria1857
-Italy,Austria 1857,1857,ITA:Udine,315019,people,count,austria1857
+Italy,Austria 1857,1857,ITA:Trieste,116605,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Italy,Austria 1857,1857,ITA:Udine,317333,people,count,austria1857
 Italy,Austria 1857,1857,ITA:Varese,246587,people,count,austria1857
 Italy,Austria 1857,1857,ITA:Venezia,298950,people,count,austria1857
 Italy,Austria 1857,1857,ITA:Verona,314933,people,count,austria1857
 Italy,Austria 1857,1857,ITA:Vicenza,318137,people,count,austria1857
-Poland,Austria 1857,1857,POL:Lesser Poland,906975,people,count,austria1857
-Poland,Austria 1857,1857,POL:Silesian,215536,people,count,austria1857
-Poland,Austria 1857,1857,POL:Subcarpathian,961440,people,count,austria1857
-Romania,Austria 1857,1857,ROU:Alba,219796,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Romania,Austria 1857,1857,ROU:Arad,385406,people,count,austria1857
-Romania,Austria 1857,1857,ROU:Bihor,345367,people,count,austria1857
-Romania,Austria 1857,1857,ROU:Bistrita-Nasaud,160215,people,count,austria1857
-Romania,Austria 1857,1857,ROU:Brasov,191989,people,count,austria1857
-Romania,Austria 1857,1857,ROU:Caras-Severin,219520,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Romania,Austria 1857,1857,ROU:Cluj,277868,people,count,austria1857
-Romania,Austria 1857,1857,ROU:Covasna,123489,people,count,austria1857
-Romania,Austria 1857,1857,ROU:Harghita,160655,people,count,austria1857
-Romania,Austria 1857,1857,ROU:Hunedoara,220487,people,count,austria1857
-Romania,Austria 1857,1857,ROU:Maramures,207949,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Romania,Austria 1857,1857,ROU:Mehedinti,13620,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Romania,Austria 1857,1857,ROU:Mures,284244,people,count,austria1857
-Romania,Austria 1857,1857,ROU:Salaj,151304,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Romania,Austria 1857,1857,ROU:Satu Mare,196055,people,count,austria1857
-Romania,Austria 1857,1857,ROU:Sibiu,243823,people,count,austria1857
-Romania,Austria 1857,1857,ROU:Suceava,176228,people,count,austria1857
-Romania,Austria 1857,1857,ROU:Timis,442078,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Balkans,Austria 1857,1857,SRB:Grad Beograd,21017,people,count,austria1857
-Balkans,Austria 1857,1857,SRB:Južno-Banatski,178926,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Balkans,Austria 1857,1857,SRB:Južno-Bački,195000,people,count,austria1857
-Balkans,Austria 1857,1857,SRB:Severno-Banatski,126402,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Balkans,Austria 1857,1857,SRB:Severno-Bački,88885,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Balkans,Austria 1857,1857,SRB:Srednje-Banatski,167002,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Balkans,Austria 1857,1857,SRB:Sremski,116599,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Balkans,Austria 1857,1857,SRB:Zapadno-Bački,149180,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Czech lands and Slovakia,Austria 1857,1857,SVK:Banskobystrický,364899,people,count,austria1857
-Czech lands and Slovakia,Austria 1857,1857,SVK:Bratislavský,142062,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Czech lands and Slovakia,Austria 1857,1857,SVK:Košický,327624,people,count,austria1857
-Czech lands and Slovakia,Austria 1857,1857,SVK:Nitriansky,363450,"people, estimate where a border of today cuts old districts",estimate,austria1857
-Czech lands and Slovakia,Austria 1857,1857,SVK:Prešov,329396,people,count,austria1857
-Czech lands and Slovakia,Austria 1857,1857,SVK:Trenciansky,210514,people,count,austria1857
-Czech lands and Slovakia,Austria 1857,1857,SVK:Trnavský,235174,people,count,austria1857
-Czech lands and Slovakia,Austria 1857,1857,SVK:Žilinský,311138,people,count,austria1857
-"Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:Chernivtsi,281828,people,count,austria1857
-"Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:Ivano-Frankivs'k,703023,people,count,austria1857
-"Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:L'viv,1174099,people,count,austria1857
-"Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:Ternopil',739912,people,count,austria1857
-"Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:Transcarpathia,303304,people,count,austria1857
+Poland,Austria 1857,1857,POL:Lesser Poland,908461,people,count,austria1857
+Poland,Austria 1857,1857,POL:Silesian,201893,people,count,austria1857
+Poland,Austria 1857,1857,POL:Subcarpathian,990015,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Alba,239362,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Arad,363508,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Bihor,310900,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Bistrita-Nasaud,152086,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Romania,Austria 1857,1857,ROU:Brasov,178548,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Caras-Severin,238161,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Cluj,266739,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Covasna,127031,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Harghita,164371,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Romania,Austria 1857,1857,ROU:Hunedoara,215126,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Maramures,193969,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Mehedinti,9279,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Romania,Austria 1857,1857,ROU:Mures,286480,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Salaj,151443,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Satu Mare,184375,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Sibiu,251292,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Suceava,160702,people,count,austria1857
+Romania,Austria 1857,1857,ROU:Timis,440006,people,count,austria1857
+Balkans,Austria 1857,1857,SRB:Grad Beograd,23452,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Balkans,Austria 1857,1857,SRB:Južno-Banatski,193331,people,count,austria1857
+Balkans,Austria 1857,1857,SRB:Južno-Bački,191608,people,count,austria1857
+Balkans,Austria 1857,1857,SRB:Severno-Banatski,108839,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Balkans,Austria 1857,1857,SRB:Severno-Bački,106494,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Balkans,Austria 1857,1857,SRB:Srednje-Banatski,158173,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Balkans,Austria 1857,1857,SRB:Sremski,124992,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Balkans,Austria 1857,1857,SRB:Zapadno-Bački,126092,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,SVK:Banskobystrický,369183,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,SVK:Bratislavský,138998,"people, estimate where a border of today cuts old districts",estimate,austria1857
+Czech lands and Slovakia,Austria 1857,1857,SVK:Košický,324292,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,SVK:Nitriansky,344173,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,SVK:Prešov,315421,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,SVK:Trenciansky,219456,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,SVK:Trnavský,232871,people,count,austria1857
+Czech lands and Slovakia,Austria 1857,1857,SVK:Žilinský,287596,people,count,austria1857
+"Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:Chernivtsi,297225,people,count,austria1857
+"Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:Ivano-Frankivs'k,694475,people,count,austria1857
+"Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:L'viv,1152534,people,count,austria1857
+"Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:Ternopil',731399,people,count,austria1857
+"Russia, Ukraine, Belarus, Baltic",Austria 1857,1857,UKR:Transcarpathia,312376,people,count,austria1857
 Balkans,Croatia 1857,1857,HRV:Bjelovarsko-bilogorska,84893,"people, moved to the counties of today by the statistics office",count,dzs2005
 Balkans,Croatia 1857,1857,HRV:Brodsko-Posavska,122013,"people, moved to the counties of today by the statistics office",count,dzs2005
 Balkans,Croatia 1857,1857,HRV:Dubrovacko-Neretvanska,63379,"people, moved to the counties of today by the statistics office",count,dzs2005

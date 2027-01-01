@@ -10,6 +10,7 @@ Romania,Hungary 1900,ROU:Covasna,ROU:Covasna,1
 Romania,Hungary 1900,ROU:Harghita,ROU:Harghita,1
 Romania,Hungary 1900,ROU:Hunedoara,ROU:Hunedoara,1
 Romania,Hungary 1900,ROU:Maramures,ROU:Maramures,1
+Romania,Hungary 1900,ROU:Mehedinti,ROU:Mehedinti,0.051
 Romania,Hungary 1900,ROU:Mures,ROU:Mures,1
 Romania,Hungary 1900,ROU:Salaj,ROU:Salaj,1
 Romania,Hungary 1900,ROU:Satu Mare,ROU:Satu Mare,1
@@ -39,17 +40,17 @@ Romania,Romania 1899,ROU:Gorj,ROU:Gorj,1
 Romania,Romania 1899,ROU:Ialomita,ROU:Ialomita,1
 Romania,Romania 1899,ROU:Iasi,ROU:Iasi,1
 Romania,Romania 1899,ROU:Ilfov,ROU:Ilfov,1
-Romania,Romania 1899,ROU:Mehedinti,ROU:Mehedinti,1
+Romania,Romania 1899,ROU:Mehedinti,ROU:Mehedinti,0.949
 Romania,Romania 1899,ROU:Neamt,ROU:Neamt,1
 Romania,Romania 1899,ROU:Olt,ROU:Olt,1
 Romania,Romania 1899,ROU:Prahova,ROU:Prahova,1
-Romania,Romania 1899,ROU:Suceava,ROU:Suceava,0.268
+Romania,Romania 1899,ROU:Suceava,ROU:Suceava,0.271
 Romania,Romania 1899,ROU:Teleorman,ROU:Teleorman,1
 Romania,Romania 1899,ROU:Tulcea,ROU:Tulcea,1
 Romania,Romania 1899,ROU:Vaslui,ROU:Vaslui,1
 Romania,Romania 1899,ROU:Vrancea,ROU:Vrancea,1
 Romania,Romania 1899,ROU:Vâlcea,ROU:Vâlcea,1
-Romania,Austria 1900,ROU:Suceava,ROU:Suceava,0.732
+Romania,Austria 1900,ROU:Suceava,ROU:Suceava,0.729
 "Russia, Ukraine, Belarus, Baltic",Austria 1900,UKR:Chernivtsi,UKR:Chernivtsi,0.622
 Balkans,Bulgaria 1900,BGR:Burgas,BGR:Burgas,0.838
 Balkans,Bulgaria 1900,BGR:Dobrich,BGR:Dobrich,1
@@ -143,6 +144,7 @@ Poland,Galicia 1900,POL:Subcarpathian,POL:Subcarpathian,1
 "Russia, Ukraine, Belarus, Baltic",Galicia 1900,UKR:Ivano-Frankivs'k,UKR:Ivano-Frankivs'k,1
 "Russia, Ukraine, Belarus, Baltic",Galicia 1900,UKR:L'viv,UKR:L'viv,1
 "Russia, Ukraine, Belarus, Baltic",Galicia 1900,UKR:Ternopil',UKR:Ternopil',0.832
+Poland,Austrian Silesia 1900,POL:Silesian,POL:Silesian,0.091
 Poland,Kingdom of Poland 1897,POL:Greater Poland,POL:Greater Poland,0.224
 Poland,Kingdom of Poland 1897,POL:Kuyavian-Pomeranian,POL:Kuyavian-Pomeranian,0.33
 Poland,Kingdom of Poland 1897,POL:Lesser Poland,POL:Lesser Poland,0.15

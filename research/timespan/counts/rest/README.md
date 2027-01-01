@@ -47,7 +47,7 @@ A grid of people is not a count. It takes the censuses by district, moves them t
 | GHS-POP 1975 | the Soviet estimate for 1974 | 74 | 4.1 % | 81 % |
 | WorldPop 2020, not used yet | counts of 2018 to 2022 | 713 | 2.2 % | 88 % |
 
-None of these 713 regions lies in the lands that need the grid most. For them we have only the last census of the whole land (`printed/last_censuses.csv`):
+None of these 713 regions lies in the lands that need the grid most. For them we have only the last census of the whole land (`printed/last_censuses.csv`, without China's):
 
 | Land | Grid of 2000 | Grid of 2020 |
 |---|---|---|
@@ -55,6 +55,9 @@ None of these 713 regions lies in the lands that need the grid most. For them we
 | Ukraine without Crimea | +0.9 % (2001) | no census after 2001 |
 | Moldova with Transnistria | +6.7 % (2004) | -6.8 % (2014 and 2015) |
 | Korea, both states | -0.3 % (south 2000, north 2008) | +2.2 % (south 2020, north 2008) |
+| China, its 31 provinces of today together | +1.7 % (2000) | +1.0 % (2020) |
+
+For China these are only comparisons, because the numbers of its statistics office may not be passed on. In 2000 every single province is close too: the grid has 0.5 to 3.9 % too many people, most in Jiangsu. In 2020 only the sum is close, single provinces are far off (see below).
 
 In South Korea the census of 2020 by province lets us look closer: Seoul -0.2 %, Gyeonggi with Incheon +2.0 %, Gyeongsang +0.8 %, Chungcheong -4.0 %, Jeolla with Jeju -5.5 % (one row of this table on Wikipedia is 55,932 people too low, as its total shows, and we add them here). Its office has not shown us its terms yet (the site refuses our connection), so the numbers themselves are not used here. Some years lie between grid and census, so a part of these differences is real change.
 
@@ -70,7 +73,7 @@ Our cells are coarse. In a few small regions by a border, above all Genève, peo
 - **Krasnodar and Stavropol in 1959** are without Adygea and Karachay-Cherkessia. The Soviet volume counts them inside, but they are regions of their own today and lie south of our map.
 - **Istanbul and Çanakkale** have only their side in Europe on our map: 25 of the 39 districts of Istanbul in 2020, and Gelibolu, Eceabat and the island of Gökçeada. The districts are counted, so these numbers are counts.
 - **Balıkesir, Bursa and Yalova** have only a strip by the sea on our map, with 0.001 to 7 % of the people of their province. Their part comes from the grid.
-- **China:** the grid is added up inside the prefectures of 1820. The borders may not be passed on, only these sums. Taiwan, Hong Kong and Macau are in them. The drawn prefectures leave gaps, by the sea, along lakes and between each other. People there go to the nearest prefecture, if it is not further than 20 cells of the grid and they live in China of today. That is 34 of 1,458 million people in 2020, only 5 million of them outside of the coast of today. Of these 17 % live in Guangdong and 16 % in Jiangsu, and single regions get a fifth of their people this way (Nankang Fu 20 %). Some old prefectures reach into other states of today: 1.2 million people in Myanmar, Vietnam and Laos live inside them and are counted.
+- **China:** the grid is added up inside the prefectures of 1820. The borders may not be passed on, only these sums. Taiwan, Hong Kong and Macau are in them. The drawn prefectures leave gaps, by the sea, along lakes and between each other. People there go to the nearest prefecture, if it is not further than 20 cells of the grid and they live in China of today. That is 34 of 1,458 million people in 2020, only 5 million of them outside of the coast of today. Of these 17 % live in Guangdong and 16 % in Jiangsu, and single regions get a fifth of their people this way (Nankang Fu 20 %). Some old prefectures reach into other states of today: 1.2 million people in Myanmar, Vietnam and Laos live inside them and are counted. They matter in a few places: in 2020 they are 20 % of Tengyue Ting (`CHN:231`), 8 % of Yongchang Fu (`CHN:281`), 6 % of Linan Fu (`CHN:136`) and 4 % of Shunning Fu (`CHN:206`), elsewhere less than 3 %.
 - **Korea, Ukraine, Belarus and Moldova:** whole provinces of today ([Natural Earth](https://www.naturalearthdata.com/), public domain).
 
 ## Read with care

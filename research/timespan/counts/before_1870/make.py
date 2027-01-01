@@ -1,10 +1,10 @@
 """Europe before 1870: the counts of 1849 to 1861 in the regions of our map.
 
-  python research/timespan/counts/before_1870/make.py           works out counts.csv and places.csv from printed/, divided.csv and covered.csv
+  python research/timespan/counts/before_1870/make.py           works out counts.csv and places.csv from printed/, by_map.csv, divided.csv and covered.csv
   python research/timespan/counts/before_1870/make.py --check   says only whether they are up to date
 
-Every table must add up to its printed total, or the script stops. Which district lies in which region of today: divide.py for
-Austria and eastern Prussia, the lists below for the rest. The sources stand in ../sources.csv.
+Every table must add up to its printed total, or the script stops. Which district lies in which region of today: ../old_maps.py for
+Austria, divide.py for eastern Prussia, Lombardy and Venetia, the lists below for the rest. The sources stand in ../sources.csv.
 Nothing here changes the map: that is step 3 of docs/plan-timespan.md.
 """
 import csv
@@ -14,7 +14,10 @@ import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
-HERE = Path(__file__).parent
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent))
+import shares  # noqa: E402
+
 OPEN = HERE.parents[3] / "open_map"
 counts = [["country", "count", "year", "unit", "number", "counted", "kind", "source_id"]]
 places = [["country", "count", "unit", "region_id", "part"]]
@@ -53,8 +56,12 @@ def adds_up(name, parts, total):
 
 
 def covered(state):
-    """Which part of each region lay in this old state. More than 95 % is all of it, less than 5 % nothing."""
+    """Which part of each region lay in this old state. More than 95 % is all of it, less than 5 % nothing. Inside Romania the villages of 1930
+    say it, as they divide the districts there and as in part 5: HYDE gave 7.9 instead of 5.1 % of Mehedinți and 88 instead of 73 % of Suceava to Austria."""
     parts = {r["region_id"]: float(r["of_region"]) for r in table(HERE / "covered.csv") if r["state"] == state}
+    if state == "Austria":
+        parts.update({r["region_id"]: float(r["of_region"]) for r in table(HERE.parent / "eastern_1900" / "covered.csv")
+                      if r["region_id"][:3] == "ROU" and r["land"] in ("Hungary", "Bukovina")})
     return {r: 1 if p > .95 else p for r, p in parts.items() if p >= .05}
 
 
@@ -66,26 +73,23 @@ def russian():
     return parts
 
 
-def divided(state, people, count, year, source, leave_out=()):
-    """Add up the districts of Austria or Prussia by region. A region is an estimate where the two ways of dividing them in
-    divide.py differ by more than a tenth."""
-    total, towns, near = defaultdict(float), defaultdict(float), defaultdict(float)
-    done = set()
-    for r in table(HERE / "divided.csv"):
-        key = r["land"], r["kreis"], r["unit"]
-        if (r["land"] == "Prussia") == (state == "Prussia"):
-            done.add(key)
-            for column, sums in (("part", total), ("by_town", towns), ("by_cells", near)):
-                sums[r["region_id"]] += people[key] * float(r[column])
+def divided(rows, state, people, count, year, source, leave_out=()):
+    """Add up the districts of Austria or Prussia by region. rows: the shares of the districts. A region is an estimate where the ways
+    of dividing them differ by more than a tenth."""
+    total, ways = defaultdict(float), defaultdict(lambda: [0.0] * 3)
+    for r in rows:
+        n = people[r["land"], r["kreis"], r["unit"]]
+        total[r["region_id"]] += n * float(r["part"])
+        for k, way in enumerate(shares.WAYS):
+            ways[r["region_id"]][k] += n * float(r[way])
     parts, east = covered(state), russian()
     for region, n in sorted(total.items()):
         if n and not region.startswith(tuple(leave_out)):
-            rough = abs(towns[region] - near[region]) > .1 * n and (region[:3] != "ITA" or region == "ITA:Gorizia")   # Italy: by town alone
             part = parts.get(region, 1)
             if region[:3] in ("UKR", "LTU"):                    # the borders of part 1 are the better ones here
                 part = round(1 - east[region], 3)
-            add(count, year, n, {region: part}, BORDER if rough else "people", source)
-    return done, total
+            add(count, year, n, {region: part}, BORDER if shares.far_apart(ways[region], n) else "people", source)
+    return {(r["land"], r["kreis"], r["unit"]) for r in rows}, total
 
 
 def austria():
@@ -101,7 +105,7 @@ def austria():
         if found != n + 2 * (k == "Chrudim"):                   # the book's own mistake
             raise SystemExit(f"Austria 1857: {k} gives {found}, printed {n}")
     adds_up("Austria 1857", kreis.values(), 37129867)
-    done, total = divided("Austria", people, "Austria 1857", 1857, "austria1857", ("HRV", "SVN", "MNE", "ITA:Pavia"))
+    done, total = divided(shares.austria_1857(), "Austria", people, "Austria 1857", 1857, "austria1857", ("HRV", "SVN", "MNE", "ITA:Pavia", "POL:Lublin"))
     left = {land for land, *_ in set(people) - done}
     if left != {"Croatian-Slavonian Military Frontier"}:
         raise SystemExit(f"Austria 1857: no region for {left}")
@@ -161,7 +165,8 @@ def germany():
     for (_, d, _), n in district.items():
         adds_up("Prussia 1849, " + d, [v for (_, a, _), v in kreise.items() if a == d], n)
     adds_up("Prussia 1849", district.values(), 16285013)
-    done, east = divided("Prussia", kreise, "Prussia 1849", 1849, "prussia1851", ("DEU",))
+    rows = [{**r, "by_land": r["by_town"], "by_hyde": r["by_cells"], "by_places": r["part"]} for r in table(HERE / "divided.csv") if r["land"] == "Prussia"]
+    done, east = divided(rows, "Prussia", kreise, "Prussia 1849", 1849, "prussia1851", ("DEU",))
     west = {k[1:]: n for k, n in kreise.items() if k not in done}
 
     def prussia(*names):
