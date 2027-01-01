@@ -68,9 +68,9 @@ def take_over() -> None:
     print("sources that no count uses:", set(old.source_id) - set(read(MAP / "counts.csv").source_id))
 
 
-def before() -> None:
-    H.BEFORE = BEFORE
-    names, out = ("hyde", "countries", "counts", "places", "estimates"), HERE / "russia_rows_tests.csv"
+def before(commit=BEFORE, out=HERE / "russia_rows_tests.csv", countries=(H.RUSSIA, "Romania")) -> None:
+    H.BEFORE = commit
+    names = "hyde", "countries", "counts", "places", "estimates"
     H.before(names, out)
     # the old numbers of 1795 were themselves divided by HYDE, so the old map met them easily. Therefore also: the map before, without the hidden count, measured on the numbers of now
     import io
@@ -79,8 +79,8 @@ def before() -> None:
     import numpy as np
     from hidden_census import openmap
     d = pd.read_csv(out, dtype={"also_hidden": str})
-    old, now = {n: pd.read_csv(io.StringIO(subprocess.run(["git", "show", f"{BEFORE}:open_map/{n}.csv"], cwd=MAP, capture_output=True, text=True, check=True).stdout)) for n in names}, openmap.table
-    rows = d.index[d.country.isin([H.RUSSIA, "Romania"])]
+    old, now = {n: pd.read_csv(io.StringIO(subprocess.run(["git", "show", f"{commit}:open_map/{n}.csv"], cwd=MAP, capture_output=True, text=True, check=True).stdout)) for n in names}, openmap.table
+    rows = d.index[d.country.isin(countries)]
     counted = {i: [a for a in openmap.Country(d.country[i]).counts if a[0] == d.hidden_year[i]] for i in rows}
     openmap.table = lambda n: old[n] if n in old else now(n)
     [f.cache_clear() for f in (openmap._ground, openmap._losses, openmap._country)]

@@ -46,7 +46,7 @@ python -m hidden_census rebuild            # works out all 11,538 numbers again 
 python -m hidden_census hide Italy 1595    # takes a count away, works it out from the others, scores it
 ```
 
-We hid 72 counts of 24 countries like this ([tests.csv](tests.csv)). **On average the open map puts 9.2 % of the people into the wrong region, HYDE 14.1 %.** It is closer than HYDE in 64 of 72. HYDE is as good or better for France in 1328 and 1700, Hungary in 1495, the Netherlands in 1795, Korea in 1432, Poland in 1662, Romania in 1772 and the Venetian lands around 1620. For the Kingdom of Naples in 1669 it is better too, as long as the counts around it are not hidden. Copying the closest other count gives 9.8 %, so most of the gain comes from the counts and not from our rule. The rule was fixed before the old books of this version were read, but it was shaped on similar counts, so this is not a blind test. You can repeat all tests except the seven of China.
+We hid 72 counts of 24 countries like this ([tests.csv](tests.csv)). **On average the open map puts 9.2 % of the people into the wrong region, HYDE 14.3 %.** It is closer than HYDE in 65 of 72. HYDE is as good or better for France in 1328 and 1700, Hungary in 1495, the Netherlands in 1795, Korea in 1432, Romania in 1772 and the Venetian lands around 1620. For the Kingdom of Naples in 1669 it is better too, as long as the counts around it are not hidden. Copying the closest other count gives 9.9 %, so most of the gain comes from the counts and not from our rule. The rule was fixed before the old books of this version were read, but it was shaped on similar counts, so this is not a blind test. You can repeat all tests except the seven of China.
 
 ## Files
 
@@ -55,10 +55,10 @@ We hid 72 counts of 24 countries like this ([tests.csv](tests.csv)). **On averag
 | `estimates.csv` | **the map**: people by region and century, low, high, HYDE's number, evidence, distance to the closest count |
 | `regions.csv` | the regions: name, country, larger region, centre, inhabited land |
 | `countries.csv` | the country totals that are divided among the regions |
-| `counts.csv` | the 4,421 old numbers that the map uses, with what was counted and the source (and 16 rests of country totals) |
+| `counts.csv` | the 4,490 old numbers that the map uses, with what was counted and the source (and 16 rests of country totals) |
 | `places.csv` | which regions of today lie in which old unit |
 | `disasters.csv` | 50 rows: the great disasters of Europe from 1315 to 1741, with the share of people lost, low, high and source |
-| `sources.csv` | 65 sources with links and licences |
+| `sources.csv` | 68 sources with links and licences |
 | `tests.csv` | the hidden counts and how far each method was off |
 | `printed_counts.csv` | 673 numbers read from books for this version, as printed, among them the tax households of the Kingdom of Hungary by county in 1494 and 1495 |
 | `hyde.csv`, `china_shares.csv`, `range.json`, `cells.csv.gz`, `towns.csv` | what the code needs: HYDE by region, the shares of China's prefectures, the width of the ranges, a map of cells, towns to find a region by name |
@@ -269,7 +269,7 @@ Made with the code of commit `6cd8dd153d9ecdd241d28f155717b6bd3e5fa26e`. Private
 
 ## Russia, Galicia and East Prussia divided by their districts, since 1 January 2027
 
-The [counts after 1800](../research/timespan/counts/README.md#what-does-not-fit-our-map-of-1800-in-the-east-of-russia) showed that the map was wrong in the east of Russia: Bashkortostan had 164,000 people in 1800 and 951,000 in 1858, and Chelyabinsk seemed to fall from 581,000 to 321,000. jaksy9 decided on 31 December 2026 to repair this before the map goes to 2020. The guess was that the old provinces were divided wrongly among the regions of today. It was right, and there were four more mistakes. The older sections of this page, such as the one above, still have the numbers from before this repair.
+The [counts after 1800](../research/timespan/counts/README.md#what-does-not-fit-our-map-of-1800-in-the-east-of-russia) showed that the map was wrong in the east of Russia: Bashkortostan had 164,000 people in 1800 and 951,000 in 1858, and Chelyabinsk seemed to fall from 581,000 to 321,000. jaksy9 decided on 31 December 2026 to repair this before the map goes to 2020. The guess was that the old provinces were divided wrongly among the regions of today. It was right, and there were four more mistakes. The older sections of this page, such as the one above, still have the numbers from before this repair, and this one those from before [the next](#slovenia-croatia-transylvania-silesia-scotland-and-sweden-divided-by-their-own-old-districts-since-1-january-2027).
 
 1. **The old governorates were divided by HYDE**, and HYDE has the people of the east and north in other places than the counts. Now every governorate is divided by its districts of 1858, in the borders it had around 1803 (16 districts changed their governorate in between).
 2. **The large areas of Bruk and Kabuzan** (1678 to 1795) lay on a hand-made list of regions. Now they consist of their governorates.
@@ -328,11 +328,72 @@ To repeat it: `bash research/atlas/all.sh open`, then [russia_rows.py](how_it_wa
 
 Made with the code of commit `51af0e35cdd932dc9cc00e869bb5fdc481e45dd8`. Private data set: `acebf945fe2839611fca5a568634226f2df9abfe`.
 
+## Slovenia, Croatia, Transylvania, Silesia, Scotland and Sweden divided by their own old districts, since 1 January 2027
+
+This is the second half of the repair that jaksy9 decided on 31 December 2026. His decision names the east of Russia. Its reason, no false jumps after 1800, also holds for other places on the [list of numbers that do not fit](../research/timespan/counts/hanze/README.md#our-map-of-1800-beside-these-counts). Here we repaired those for which we found a count of their own near 1800. The sections above still have the numbers from before.
+
+What was wrong is the same everywhere: one number stood for a large old land, or there was none at all, and HYDE divided it. Now the land is divided by its own old districts.
+
+1. **Slovenia, Croatia, northern Serbia, Transylvania and the Banat.** Carniola, southern Styria, Istria, Dalmatia, civil Croatia and the whole Military Frontier had no count in our map. Now 34 old lands have the people of a printed count between 1785 and 1817 (Hassel 1823, Thirring 1938, Schwartner 1811), set to 1805 and then moved to 1800 by 0.6 % a year, and inside each land its districts of 1857 divide them ([habsburg_1805.py](../research/atlas/habsburg_1805.py)).
+2. **Polish Silesia.** One number stood for the whole Prussian province. Now the districts of 1816 and 1817 in Hassel's book of 1819 divide it ([silesia_1817.py](../research/atlas/silesia_1817.py)).
+3. **Scotland in 1755 and 1801.** The cities were only a part of an old shire. Now 126 parishes go to the council of today where most of each lies ([scotland.py](../research/atlas/scotland.py)).
+4. **Sweden.** The series had joined some counties. Now there is also the count of 1805, the first with every county of today on its own.
+
+| People in 1800 | before | now | later count |
+|---|---:|---:|---:|
+| Slovenia | 388,000 | 805,000 | 1,102,000 (1857) |
+| Croatia | 1,138,000 | 1,598,000 | 2,181,000 (1857) |
+| Lika-Senj | 21,200 | 83,400 | with a part of Zadar 155,000 (1857) |
+| Zagreb county | 215,000 | 108,000 | |
+| Bistrița-Năsăud | 49,700 | 128,000 | 160,000 (1857) |
+| Silesian (Poland) | 1,180,000 | 386,000 | |
+| Lower Silesian (Poland) | 833,000 | 1,040,000 | |
+| Glasgow | 23,600 | 83,400 | |
+| Dundee | 5,750 | 27,600 | |
+| Edinburgh, city | 73,000 | 88,900 | |
+| Midlothian | 41,800 | 17,000 | |
+| Jämtland | 75,100 | 29,600 | 52,300 (1850) |
+| Västernorrland | 30,500 | 55,500 | 99,600 (1850) |
+| Örebro | 61,700 | 94,000 | 138,000 (1850) |
+
+- **Slovenia has a rough test from outside.** Goehlert (1854) prints the counts of 1754 and 1786 for Styria, Carniola and Görz. For Slovenia the map does not use them. Divided like the count around 1800, and without the coast at Koper and Piran, which was Venetian, they give Slovenia 671,000 and 805,000 people. On the same ground the map now says 637,000 and 730,000, which is 5 and 9 % less. Before, it said 307,000 and 351,000. This tests the number of people, not the way we divide them, because both use the same districts of 1857. Three things explain a part of it. Old Styria had fewer people in 1816 (767,297) than in 1786 (819,449), and a map with steady growth cannot show that. And Carniola probably still held a county in Istria in 1786, so the two old numbers are a little too high. A list of places of the Austrian Academy of Sciences gives the Slovenian part of Styria 300,000 people in 1800, and there too the map has 5 % fewer. Most of that gap comes from the third thing: we set Styria to 1805 and then take five years of growth away, although it did not grow. Its count of 1801 alone would give 295,000.
+- **The countries.** Scotland, Poland, Romania and Sweden have as many people as before, only in other places. The Balkans have 10.7 million in 1800 instead of 9.9. All of this comes from the lands of former Yugoslavia, which now have 5.5 million: 3.03 million in Slovenia, Croatia, northern Serbia and on the coast of Montenegro by the counts, and 2.42 million (before 2.46) in the other lands, which nobody counted.
+- **Before 1800, former Yugoslavia is raised too, by 17 %.** On the finished map it comes out as 14 to 20 % more, depending on the century. Nobody counted it then. Its total came from HYDE and two books, and in 1800 these are too low. So the earlier total keeps its shape and grows by the same factor. Otherwise the other Balkan lands would lose 5 to 9 % of their people before 1800, Albania up to 13 %, without any new count. Now they move by 3 % at most, Albania by up to 5 %. The two older counts that cover a part of the Balkans, of 1495 and 1720, have a row for the rest of the country, and it moves with the total. This is a choice of ours. The test of 1754 and 1786 fits it, because without it Slovenia would be still lower then, but it does not prove it.
+- **What moved before 1800.** The earlier numbers start from 1800, so the same places move in all centuries. In 1700 Slovenia goes from 250,000 to 516,000, Silesian from 677,000 to 232,000, Lower Silesian from 532,000 to 657,000, Glasgow from 6,110 to 14,800 and Bistrița-Năsăud from 26,700 to 62,000. In 1800, 11 % of the people of Scotland live in another region than before, 9 % in the Balkans and 9 % in Poland, and in 1700 5, 9 and 8 %. Since the total of Poland stays, Lesser Poland, Lower Silesian and Lubusz get most of what Silesian loses.
+- **The hidden counts stay as good as they were.** People in the wrong old unit:
+
+| Hidden count | map before | map now | map before, on the numbers of now | HYDE, on the numbers of now |
+|---|---:|---:|---:|---:|
+| Scotland 1755 (17 units before, 29 now) | 7.4 % | **7.6 %** | 12.1 % | 16.3 % |
+| Sweden 1751 | 2.5 % | **2.7 %** | 2.5 % | 10.8 % |
+| Sweden 1751 (1772 hidden too) | 4.0 % | 3.9 % | 4.0 % | 10.8 % |
+| Poland 1000 (1340 hidden too) | 6.2 % | 5.8 % | 6.2 % | 7.8 % |
+| Poland 1340 (1000 hidden too) | 9.0 % | 8.8 % | 9.0 % | 11.4 % |
+| Poland 1578 | 8.6 % | **8.8 %** | 8.6 % | 10.9 % |
+| Poland 1662 (1650 hidden too) | 9.9 % | 9.8 % | 9.9 % | 9.9 % |
+| Balkans 1525 | 11.1 % | 10.9 % | 11.1 % | 12.3 % |
+
+- Three of the eight are a little worse, five a little better. The others stay. All 72 together: 9.2 % before and now, HYDE 14.1 % before and 14.3 % now, because Scotland has finer units. We are closer than HYDE in 65 instead of 64, the new one is Poland in 1662 with a tenth of a point ([all tests](how_it_was_made/rows_1800_tests.csv)). None of the new counts of Slovenia, Croatia and Silesia is tested here, because there is no older count of theirs to hide. The ranges held the hidden number in 74 % of the regions of Poland (before 65 %), 90 % in Scotland (88 %) and 97 % in Sweden (100 %). Their width is the same as before.
+
+**What stays weak:**
+- **The dates are rough.** Carniola, Görz, Istria, Fiume, Karlstadt and Dalmatia were counted in 1816 and 1817, 1.16 million people. We use these numbers for 1805 as they are, because Styria had fewer people in 1816 than in 1801, so these years of war and hunger brought no growth there. With growth of 0.6 % a year from their real year, Slovenia would have 772,000 people in 1800 (4 % fewer), Croatia 1,559,000 (2 % fewer), and Istria and most of Dalmatia 7 % fewer. For Styria it goes the other way: the map works with 782,000 people in 1800, and the count of 1801 has 811,114.
+- **We take it that the districts of one old land grew alike until 1857.** The old lands themselves grew between 1.04 and 1.98 times. The plain in the south of old Hungary filled up fastest: the Banat frontier 1.98 (its number of 1805 may also be too low, because it had 129,216 people in 1802 and 175,044 in 1815), Torontal 1.89, Bács 1.77 and the battalion of Titel 1.71 times. Inside these lands the division is least sure.
+- **Old borders moved between 1805 and 1857.** We moved back what we found: the north of southern Styria (69,308 people of 1857) and Muraköz (57,121). In the first round we had missed both, and the checker found them. There may be smaller ones. That the river Mur was the northern border of southern Styria at Leibnitz is our reading of a list of offices, not printed.
+- **Transylvania may be up to 4 % too high.** We add the frontier (131,942 people in 1802) to the census of 1785 and 1786. Thirring says that the census left out only about 60,000 people there, so up to 72,000 could count twice.
+- **Cetinje** is the coast of Cattaro, and we take the land behind it, a quarter of the region, to be as full. Nobody counted it.
+- **Silesia:** some of the 19 districts have numbers of 1803 or 1806, and the west of the province is divided by its people of 1849. Silesian still says "no old count", because less than half of its people were counted near 1800. The rest follows from the old numbers of Lesser and Greater Poland.
+- **Scotland:** a parish goes to one council as a whole. For three parishes at the edge of Dundee and for Cardross we found no source for the right side. Cadder goes to North Lanarkshire as a whole (2,120 people in 1801), but a part of it, with Bishopbriggs, lies in East Dunbartonshire today. Renfrew and Lanark still have their old shape outside these parishes. The parish numbers of 1755 are Webster's, printed in 1798 (Sinclair, volume 20). Some parishes stand in another shire there than in our list, which follows Kyd, so 16 of the 33 shires differ. The total is the same.
+- **Not repaired, because we found no count of their own near 1800:** Greece, Manchuria, Inner Mongolia, Xinjiang, Qinghai, Tibet, Istanbul, the south-west of Lithuania and the south of Wales inside its counties. **Finland** has two lists of 1800 that do not fit each other. Without the one by landscape, Central Finland would have 54,500 people instead of 16,300, but the hidden counts of 1754 and 1769 get worse (6.5 to 7.8 % and 6.0 to 7.4 %). So we left it.
+
+To repeat it: `bash research/atlas/all.sh open`, then [rows_1800.py](how_it_was_made/rows_1800.py), which says the other steps. The first step needs our private data set. The three scripts named above show every step of the division from this repository alone. `habsburg_1805.py` also shows the test for Slovenia.
+
+Made with the code of commit `718d9bb9b9d46d87859da916a59c0fd735f0a49b`. Private data set: `acebf945fe2839611fca5a568634226f2df9abfe`.
+
 ## How it differs from the full map
 
 The [full map](../research/atlas/README.md) also uses tables that we may not pass on. In the open map these are replaced by old books: England 1086 and 1377, the Netherlands 1795, Sweden from 1751, Denmark 1801, Ireland 1712 to 1790, Italy from 1505, Austria from 1754, Switzerland from 1678, Hungary 1494 and 1495.
 
-These three numbers are from before the older counts for Italy, Austria, Switzerland, France and Hungary came in, before the repair of China, before HYDE 3.5 in all years and before the repair of Russia:
+These three numbers are from before the older counts for Italy, Austria, Switzerland, France and Hungary came in, before the repair of China, before HYDE 3.5 in all years and before the two repairs of 1 January 2027:
 
 - The two maps place 1 to 4 % of the people in different regions, depending on the century.
 - 98 % of the open numbers lie inside the range of the full map. The ranges are about as wide.
@@ -346,7 +407,7 @@ These three numbers are from before the older counts for Italy, Austria, Switzer
 - **France in 1700:** most provinces are divided by the hearths of their tax districts, the others (Brittany, Provence, Dauphiné, Montauban, Béarn, Artois, Flanders, Roussillon, the Three Bishoprics) stay whole. Burgundy has no number, because none of that time holds: the map fills it from its neighbours, and says "before the first count" for Ain, Côte-d'Or and Saône-et-Loire. Yonne says "count within 60 years", but about 40 % of its people lived in Burgundy too. Flanders is only roughly right, because its number holds 55,000 to 70,000 people of today's Belgium, and Berry may be too low. We have no hearths for the towns Orléans and Chartres. Between 1328 and 1700 there is no count.
 - **Hungary in 1720** is a tax list. It has 2.6 million people for Hungary and Transylvania, without Croatia and the military border. [Other estimates](https://en.wikipedia.org/wiki/Demographics_of_Hungary) of 1720 go up to 4.5 million, and nobody knows if the list missed the same part everywhere. It probably missed fewer in the west. In the book, Szatmár includes Kővár, and Bács-Bodrog the border guard.
 - **Hungary in 1495** lacks the south and the lands of the Saxons and Székelys. They kept their tax and are not in the accounts.
-- **The ranges are too narrow** for Russia, Hungary, Romania, China and Poland. There they held only 50 to 65 % of the hidden numbers instead of 80 %. The numbers for Italy (89 %), Austria (100 %), France (87 %) and Hungary (53 %) in `range.json` are from before the older counts came in.
+- **The ranges are too narrow** for Russia, Hungary, Romania, China and Poland. There they held only 50 to 74 % of the hidden numbers instead of 80 %. The numbers for Italy (89 %), Austria (100 %), France (87 %) and Hungary (53 %) in `range.json` are from before the older counts came in.
 - **Between two centuries** the numbers follow steady growth and the [great disasters](disasters.csv). The losses are rough numbers from books, one for a whole area. Where they do not fit the people at the two ends of the century, the map takes a smaller or larger loss; `people` shows both numbers. Smaller plagues, wars and famines are missing, and all of those in East Asia. This brings totals closer to published ones (north and centre of Italy by decade 6.7 % off instead of 8.6 %, Germany 4.1 % instead of 5.4 %, both tested before the older counts for Italy came in), but it does not change where people lived for the better or the worse. [How we tested it](../research/simulation/README.md)
 - **Counts are not the truth.** Hearths, taxpayers and communicants stand for people, and we take the same number of people per hearth everywhere in a country.
 - Old units were placed on today's regions by hand, with rough shares where borders cut through.
