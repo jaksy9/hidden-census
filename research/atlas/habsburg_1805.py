@@ -173,12 +173,28 @@ def work_out(counties):
 
 
 def units(counties):
-    "for atlas.py: {country: {region: (people around 1805, [(region, 1)])}}"
+    """for atlas.py: {country: {region: (people around 1805, [(region, part of it that the old lands hold)])}}
+    Cetinje is the coast of Cattaro and a quarter of it the land of Montenegro, which nobody counted (research/timespan/counts/eastern_1900)."""
+    part = {r["region_id"]: 1 - float(r["part"]) for r in rows(OLD.parent / "eastern_1900/places.csv") if r["count"] == "Montenegro 1904" and r["region_id"] == "MNE:Cetinje"}
     out = {"Romania": {}, "Balkans": {}}
     for r, n in sorted(work_out(counties)[0].items()):
         if r[:3] in ("ROU", "SVN", "HRV", "SRB", "MNE") and r not in EDGE:
-            out["Romania" if r[:3] == "ROU" else "Balkans"][r] = n, [(r, 1.)]
+            out["Romania" if r[:3] == "ROU" else "Balkans"][r] = n, [(r, part.get(r, 1.))]
     return out
+
+
+def slovenia(lands):
+    """Slovenia in 1754 and 1786 after Goehlert, a check from outside: these counts do not go into the map. We take it that southern Styria had the same part of Styria as in 1816, and Görz with Triest the same part beside Carniola as in 1786.
+    The part that was Hungarian (Prekmurje) was not counted in either year, so it stays as around 1805."""
+    P, part, old = printed(), {}, 0.
+    for name, n, p in lands:
+        part[name] = p.get("SVN:all", 0) / sum(p.values())
+        old += n * part[name] if name in ("Vas", "Zala") else 0
+    south = (P["Marburg", 1816] + P["Cilly", 1816]) / sum(P[k, 1816] for k in ("Grätz", "Marburg", "Cilly", "Bruck", "Judenburg"))
+    krain, goerz = P["Krain", 1786], P["Görz, Gradisca und Triest", 1786]
+    both = P["Krayn mit Görz und Gradisca", 1754]
+    f = lambda styria, k, g: styria * south * part["Styria, south"] + k * part["Carniola"] + g * part["Görz, Istria and Fiume"] + old
+    return {1754: f(P["Steiermarkt", 1754], both * krain / (krain + goerz), both * goerz / (krain + goerz)), 1786: f(P["Steiermark", 1786], krain, goerz)}
 
 
 def counties_1805():
@@ -202,3 +218,4 @@ if __name__ == "__main__":
                 print(f"{b:32}{r[b]:12,.0f}{float(now[b]['people']):12,.0f}{float(now[b]['hyde_people']):12,.0f}")
         for c in ("SVN", "HRV", "SRB", "ROU"):
             print(c, f"{sum(v for b, v in r.items() if b[:3] == c):,.0f}")
+        print("3. Slovenia in counts that the map does not know:", {y: round(n) for y, n in slovenia(lands).items()}, "python -m hidden_census people SVN:all 1754 shows the map")
