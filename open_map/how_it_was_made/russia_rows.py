@@ -70,7 +70,29 @@ def take_over() -> None:
 
 def before() -> None:
     H.BEFORE = BEFORE
-    H.before(("hyde", "countries", "counts", "places", "estimates"), HERE / "russia_rows_tests.csv")
+    names, out = ("hyde", "countries", "counts", "places", "estimates"), HERE / "russia_rows_tests.csv"
+    H.before(names, out)
+    # the old numbers of 1795 were themselves divided by HYDE, so the old map met them easily. Therefore also: the map before, without the hidden count, measured on the numbers of now
+    import io
+    import subprocess
+
+    import numpy as np
+    from hidden_census import openmap
+    d = pd.read_csv(out, dtype={"also_hidden": str})
+    old, now = {n: pd.read_csv(io.StringIO(subprocess.run(["git", "show", f"{BEFORE}:open_map/{n}.csv"], cwd=MAP, capture_output=True, text=True, check=True).stdout)) for n in names}, openmap.table
+    rows = d.index[d.country.isin([H.RUSSIA, "Romania"])]
+    counted = {i: [a for a in openmap.Country(d.country[i]).counts if a[0] == d.hidden_year[i]] for i in rows}
+    openmap.table = lambda n: old[n] if n in old else now(n)
+    [f.cache_clear() for f in (openmap._ground, openmap._losses, openmap._country)]
+    for i in rows:
+        also = [int(x) for x in d.also_hidden[i].split()] if isinstance(d.also_hidden[i], str) else []
+        v, w = np.concatenate([a[2] for a in counted[i]]), np.vstack([a[3] for a in counted[i]])
+        e = w @ np.exp(openmap.Country(d.country[i], hide=(d.hidden_year[i], *also)).log_shares(d.hidden_year[i]))
+        d.loc[i, "map_before_on_the_numbers_of_now"] = round(float(50 * np.abs(v / v.sum() - e / e.sum()).sum()), 1)
+    openmap.table = now
+    [f.cache_clear() for f in (openmap._ground, openmap._losses, openmap._country)]
+    d.to_csv(out, index=False)
+    print(d.loc[rows].to_string(index=False))
 
 
 if __name__ == "__main__":
