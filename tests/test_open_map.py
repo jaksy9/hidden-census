@@ -22,7 +22,7 @@ def load(name):
 
 def test_every_number_can_be_worked_out_again():
     m = om.rebuild().merge(om.table("estimates"), on=["region_id", "year"], suffixes=("", "_file"))
-    assert len(m) == len(om.table("estimates")) == 9 * len(om.table("regions"))
+    assert len(m) == len(om.table("estimates")) == len(om.YEARS) * len(om.table("regions"))
     for c in ("people", "low", "high"):
         assert (np.abs(m[c] - m[c + "_file"]) <= .006 * m[c + "_file"] + 1).all()   # the file has three digits
     assert (m.evidence == m.evidence_file).all()
@@ -49,7 +49,7 @@ def test_regions_add_up_to_the_country_and_ranges_hold_the_estimate():
 
 def test_every_count_has_a_source_and_a_place():
     c, p, s = om.table("counts"), om.table("places"), om.table("sources")
-    assert set(c.source_id) <= set(s.source_id) and s.link.str.startswith("http").all() and s.licence.notna().all()
+    assert set(c.source_id) | set(om.table("counts_after_1800").source_id) <= set(s.source_id) and s.link.str.startswith("http").all() and s.licence.notna().all()
     assert set(p.region_id) <= set(om.table("regions").region_id)
     own = c[(c.country != "China") & (c.unit != "rest")]
     assert set(map(tuple, own[["country", "count", "unit"]].values)) <= set(map(tuple, p[["country", "count", "unit"]].values))
@@ -178,8 +178,9 @@ def test_questions():
         om.people("Atlantis", 1500)
     with pytest.raises(LookupError):
         om.people(lat=30.3, lon=120.2, year=1500)   # China has no cells
-    with pytest.raises(ValueError):
-        om.people("Florence", 1900)
+    for y in (999, 2021):
+        with pytest.raises(ValueError, match="1000 to 2020"):
+            om.people("Florence", y)
 
 
 def test_great_disasters_between_the_centuries():
@@ -220,7 +221,7 @@ def test_places_together():
     assert all(abs(one[0][k] / one[1][k] - 1) < .006 for k in ("people", "low", "high"))
     assert om.area(["England", "Wales"], 1700)["people"] == om.area(["England and Wales"], 1700)["people"]
     t = om.over_time("Scotland")
-    assert list(t.year) == om.CENTURIES and t.attrs["counts"] == [1755, 1801]
+    assert list(t.year) == om.YEARS and t.attrs["counts"][:2] == [1755, 1801] and t.attrs["other"][0] > 1801
     e = om.table("countries")
     e = e[(e.year == 1500) & ~e.country.isin(om.EAST_ASIA)]
     assert om.area("Europe", 1500)["people"] == pytest.approx(e.people.sum(), rel=.01) and om.area("Europe", 1500)["low"] == pytest.approx(e.low.sum(), rel=.01)

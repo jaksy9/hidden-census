@@ -258,7 +258,7 @@ def _people_later(r, town, year: int) -> dict:
     out = dict(region_id=r.region_id, region=r.region, country=r.country, year=year, people=_three(x.people), low=_three(x.people / f), high=_three(x.people * f), hyde_people=_three(_hyde_later([r.region_id], year)[0]), interpolated=year not in YEARS, evidence=x.evidence)
     n = m.closest(r.region_id, year)
     if n:
-        out.update(closest_count=int(round(n.year)), years_to_closest_count=int(round(abs(n.year - year))), regions_in_that_unit=n.regions)
+        out.update(closest_count=int(round(n.year)), closest_kind=n.kind, years_to_closest_count=int(round(abs(n.year - year))), regions_in_that_unit=n.regions)
     c = counts(r.region_id)
     c = c[(c.unit != "rest") & (c.year > 1800)]
     out["counts"] = [dict(year=int(q.year), unit=q.unit, number=float(q.number), counted=q.counted, kind=q.kind, source=q.source, link=q.link if isinstance(q.link, str) else None) for q in c.itertuples()]
@@ -881,7 +881,7 @@ def _show(x, as_json: bool) -> str:
 
 def _text(x: dict) -> str:
     n = lambda v: f"{v:,}"
-    t = [f"{x['region']} ({x['country']}) in {x['year']}: about {n(x['people'])} people, range {n(x['low'])} to {n(x['high'])}. HYDE: {n(x['hyde_people'])}.", f"Evidence: {x['evidence']}" + (f", closest count {x['closest_count']}" if x.get("closest_count") else "") + "."]
+    t = [f"{x['region']} ({x['country']}) in {x['year']}: about {n(x['people'])} people, range {n(x['low'])} to {n(x['high'])}. HYDE: {n(x['hyde_people'])}.", f"Evidence: {x['evidence']}" + (f", closest {'count' if x.get('closest_kind', 'count') == 'count' else 'number'} {x['closest_count']}" if x.get("closest_count") else "") + "."]
     if x["counts"]:
         t += ["Counts that cover this region:"] + [f"  {c['year']}  {c['unit']}: {c['number']:,.0f} {c['counted']} [{c['kind']}] ({c['source']})" for c in x["counts"]]
     return "\n".join(t + x["notes"])
@@ -897,7 +897,7 @@ def run(o) -> int:
             print(_show(x, True) if o.json else "\n".join([f"{' + '.join(o.place)} in {x['year']}: about {x['people']:,} people, range {x['low']:,} to {x['high']:,}. HYDE: {x['hyde_people']:,}. {x['regions']} regions."] + x["notes"]))
         elif o.do == "time":
             x = over_time(o.place, o.years)
-            print(_show(x, True) if o.json else _show(x, False) + "\nYears with an old count: " + (", ".join(map(str, x.attrs["counts"])) or "none") + (f"\nNo old book settles the number of 1393 for this place or a part of it, so the range is wider in {', '.join(map(str, x.attrs['unsettled']))}." if x.attrs["unsettled"] else ""))
+            print(_show(x, True) if o.json else _show(x, False) + "\nYears with a count: " + (", ".join(map(str, x.attrs["counts"])) or "none") + (f"\nYears with a number out of a data set or an estimate: {', '.join(map(str, x.attrs['other']))}" if x.attrs["other"] else "") + (f"\nNo old book settles the number of 1393 for this place or a part of it, so the range is wider in {', '.join(map(str, x.attrs['unsettled']))}." if x.attrs["unsettled"] else ""))
         elif o.do == "compare":
             x = compare_with_hyde(o.name, o.year)
             if not o.json:

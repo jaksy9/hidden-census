@@ -34,7 +34,7 @@ def ask(*a) -> str:
 
 def wrong(page, rid: str, year: int, command_line: bool = False) -> list[str]:
     """What the page says about a region after a click, and where it differs."""
-    p, c, n = om.people(rid, year), om.counts(rid), lambda v: f"{v:,}"
+    p, c, n = om.people(rid, year), om.counts(rid, later=False), lambda v: f"{v:,}"
     t = lambda s: page.locator(s).inner_text() if page.locator(s).count() else ""
     want = {"#name": p["region"], "#people": f"about {n(p['people'])} people", "#range": f"in {year}, range {n(p['low'])} to {n(p['high'])}", "#year": str(year)}
     out = [f"{rid} {year}: {k} says {t(k)!r}, not {v!r}" for k, v in want.items() if t(k) != v]

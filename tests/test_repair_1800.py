@@ -59,7 +59,8 @@ def test_the_rest_of_a_count_fits_the_total_of_the_country():
     "a count that covers a part of a country ('part 1495') has a rest: the total of its year, between two centuries by steady growth, less the units that were counted"
     total, people = {}, {}
     for r in rows("open_map/countries.csv"):
-        total.setdefault(r["country"], {})[int(r["year"])] = float(r["people"])
+        if int(r["year"]) <= 1800:
+            total.setdefault(r["country"], {})[int(r["year"])] = float(r["people"])
     for r in rows("open_map/counts.csv"):
         if r["count"].startswith("part "):
             k = r["country"], int(r["year"])
