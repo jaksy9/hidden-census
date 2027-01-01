@@ -13,7 +13,7 @@ AREAS = {a: v[3][0] / v[3][1] * 1e5 for a, (v, _) in O.RU.items()}
 
 
 def test_lists_of_zyablovsky():
-    # the book of 1810 repeats the list of 1807 times 37/30, except in these places: a wrong digit would show here
+    # the book of 1810 repeats the list of 1807 times 37/30, except in these places. It only finds misreadings of more than half a per cent
     other = {k for k, v in Z.ZYAB.items() if abs(Z.ZYAB10[k] / v * 30 / 37 - 1) > .005}
     assert other == {"Petersburg", "Moskwa", "Kiew", "Don", "Archangelsk", "Iaroslaw", "Caucasus", "Astrachan", "Kasan", "Tschernigow", "Wiburg"}
     assert len(Z.ZYAB) == 48 and set(Z.ZYAB10) - set(Z.ZYAB) == {"Bialystok"}

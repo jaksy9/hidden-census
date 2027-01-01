@@ -103,7 +103,7 @@ def olds(tab,pre):
             if x not in BASES.index: bad.add(x); continue
             for t in b.split(','): u,w=(t.split(':')+['1'])[:2]; q.setdefault(u,[]).append((x,float(w)))
     return q
-import russia_1795 as R17   # Russia, Ukraine, Belarus, the Baltic lands, Moldova, Galicia: every old province is divided by its districts of 1857 and 1858, not by HYDE
+import russia_1795 as R17   # Russia, Ukraine, Belarus, the Baltic lands, Moldova, Galicia: every old province is divided by its districts of 1857 and 1858. HYDE only helps where a border of today cuts a district
 BK={u:[None if a is None else a[0]/a[1]*1e5 for a in v] for u,(v,p) in O.RU.items()}; cf=pd.Series(h18[ced.values]).groupby(C.base.values[ced.values]).sum(); w17=R17.work_out({u:v[3] for u,v in BK.items()},{b:float(n/cf.sum()*(1-so)) for b,n in cf.items() if b in('RUS:Leningrad','RUS:Karelia')})
 print('Zyablovsky 1807 to Bruk and Kabuzan 1795, by large area:',{u:round(v,2) for u,v in w17['factor'].items()},'all',round(w17['general'],3)); ours=lambda b:b[:3] in R17.OURS and w17['cover'][b]>=.1
 assert not [b for b in w17['whole'] if b and b not in BASES.index],'regions of the districts that the map does not know'; ru={b:v for b,v in w17['whole'].items() if ours(b)}
