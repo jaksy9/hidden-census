@@ -104,13 +104,13 @@ What is still there, and what was repaired:
 
 | Where | Our map, 1800, before | and now | Count | What we see |
 |---|---|---|---|---|
-| Slovenia | 388,000 | 814,000 | 1,102,000 in 1857 | repaired, 1.4 times |
+| Slovenia | 388,000 | 804,000 | 1,102,000 in 1857 | repaired, 1.4 times |
 | Croatia | 1,138,000 | 1,598,000 | 2,181,000 in 1857 | repaired, 1.4 times |
 | Romania | Bistrița-Năsăud 50,000 | 128,000 | 160,000 in 1857 | repaired, 1.3 times |
 | Sweden | Västernorrland 31,000, Jämtland 75,000 | 55,500 and 29,600 | 100,000 and 52,000 in 1850 | repaired, 1.8 times both |
-| Scotland | Glasgow 24,000, Falkirk 9,000 | 83,400 and 24,300 | 631,000 and 62,000 in 1870, by HANZE | repaired, 7.6 and 2.5 times. The rest is real: the county of Lanark had 148,000 people in 1801 and 530,000 in 1851 |
+| Scotland | Glasgow 24,000, Falkirk 9,000 | 83,400 and 24,300 | 631,000 and 62,000 in 1870, by HANZE | repaired, 7.6 and 2.5 times. The rest is real: the county of Lanark had 148,000 people in 1801 and 530,000 in 1851. By the same count of 1801 two others fit worse than before: North Lanarkshire (42,600 before, 20,700 now) goes from 2.8 to 5.8 times, and West Lothian (16,800, 13,500) is new on the list with 3.0 times |
 | Silesian in Poland, the part that was Austrian | 253,000 | 82,600 | 216,000 in 1857 | 0.9 times before, 2.6 times now. We have no count of this part near 1800, it follows from the rest of the region. So it may be too low now |
-| Greece | Stereá Elláda with Athens 683,000, Peloponnese 170,000 | 671,000 and 167,000 | 234,000 and 413,000 in 1852 | 0.3 and 2.5 times, so the map divides them wrongly. The Ionian Islands have 55,000 on our map and 212,000 in 1870. No count near 1800 found |
+| Greece | Stereá Elláda with Athens 683,000, Peloponnese 170,000 | 672,000 and 167,000 | 234,000 and 413,000 in 1852 | 0.3 and 2.5 times, so the map divides them wrongly. The Ionian Islands have 55,000 on our map and 212,000 in 1870. No count near 1800 found |
 | Finland | Central Finland 16,000 | as before | 113,000 in 1870 | 6.9 times, the whole country 1.8 times. A repair made hidden counts worse, see the [log](../../../../docs/log.md) |
 | Lot in France, just outside the list | 388,000 | as before | 296,000 in 1851 | our own counts fall from 377,000 (1801) to 268,000 (1811). It may have become smaller in between |
 
@@ -129,4 +129,4 @@ python research/timespan/counts/censuses/make.py
 
 All files lie in the private data set too.
 
-Made with: code `0476e6e20d513ad30670b87155ab537e838132d6`, private data set `70d1f5b4e12f7619b0f296c4b92f9182411a75b3`. `odd_1800.csv`: code `f029e4fb2807817aea32dc39ff7091cb7b01b83d` with the map of version 2027.1.1.2, private data set not used.
+Made with: code `0476e6e20d513ad30670b87155ab537e838132d6`, private data set `70d1f5b4e12f7619b0f296c4b92f9182411a75b3`. `odd_1800.csv`: code `828da74107e5a6f734bc6a678e6767e4901c19cc` with the map of version 2027.1.1.2, private data set not used.

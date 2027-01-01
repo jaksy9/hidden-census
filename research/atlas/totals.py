@@ -66,7 +66,7 @@ for g_ in [x for x in C.group.unique() if x]:
             c=float(np.exp(np.median(np.log(L)))) if len(L)>2 else float(np.exp(np.mean(np.log(L)))); lo,hi=min(min(L),c*(1-f)),max(max(L),c/(1-f))
         out.append(dict(group=g_,year=y,people=c,low=lo,high=hi,**s))
 t=pd.DataFrame(out)
-# Former Yugoslavia before 1800: HYDE and the two books are too low in 1800 by what they miss in the Habsburg lands. Nobody counted the earlier people, so their curve keeps its shape and is raised as in 1800. Else the other Balkan lands would lose 5 to 9 % without any new count
+# Former Yugoslavia before 1800: HYDE and the two books are too low in 1800 by what they miss in the Habsburg lands. Nobody counted the earlier people, so their curve keeps its shape and is raised as in 1800. Else the other Balkan lands would lose 5 to 10 %, Albania up to 11 %, without any new count
 j=(t.group=='Former Yugoslavia')&(t.year<1800); z=t[(t.group=='Former Yugoslavia')&(t.year==1800)].iloc[0]; z=z.people/np.median([z.HYDE,z.McEvedy,z.Maddison]); t.loc[j,'people']*=z; t.loc[j,'high']*=z; print('Former Yugoslavia before 1800 raised by',round(z,3))
 # China between the counts: the wars and epidemics make a straight line between counts wrong, so the published curve gives the shape
 c=t.group=='China'; M=me(10,'4c.'); own=OWN['China']

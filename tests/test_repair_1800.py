@@ -48,9 +48,16 @@ def test_old_lands():
 
 
 def test_slovenia_in_counts_that_the_map_does_not_know():
+    "open_map/README.md says 5 % less in 1754 and 9 % less in 1786"
     from hidden_census import openmap as om
-    for year, n in H.slovenia(H.old_lands(COUNTIES)).items():
-        assert abs(om.people("SVN:all", year)["people"] / n - 1) < .05
+    lands = H.old_lands(COUNTIES)
+    off = {year: om.people("SVN:all", year)["people"] * H.without_coast(lands) / n - 1 for year, n in H.slovenia(lands).items()}
+    assert round(off[1754], 2) == -.05 and round(off[1786], 2) == -.09
+
+
+def test_every_line_of_the_list_of_sources_has_all_columns():
+    lines = list(csv.reader(open(ROOT / "docs/sources.csv", encoding="utf-8-sig")))
+    assert {len(x) for x in lines} == {len(lines[0])}
 
 
 def test_scotland():

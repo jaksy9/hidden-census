@@ -1,16 +1,16 @@
 # Sources
 
-Every page, paper and data set behind this project, collected from 24 to 30 December 2026: 696 links.
+Every page, paper and data set behind this project, collected from 24 to 30 December 2026: 698 links.
 
 - **Search the table first:** [sources.csv](sources.csv) has the same list, with what each source was used for.
-- **263 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
+- **265 sources are saved as files** in the working folder `hidden-census` on the maintainer's computer. The paths below belong to that folder. The files are not in this repository, because most of them may not be passed on.
 - **Everything else was only read online.** Here are the link and what we noted. Such a page can change or disappear.
 - **"Read" says how far a source was read.** Without it, that was not noted. Many papers were read through a tool that returns a summary, so compare a number with the original before you publish it.
 - Titles come from arXiv and Crossref. Where neither knows the source, the short name from the notes is shown.
 
 ## Contents
 
-- [Tables of old counts](#tables-of-old-counts): 205
+- [Tables of old counts](#tables-of-old-counts): 207
 - [Data sets from GitHub](#data-sets-from-github): 24
 - [Evidence and data on past populations](#evidence-and-data-on-past-populations): 67
 - [Clues and great disasters, 1300 to 1800](#clues-and-great-disasters-1300-to-1800): 11
@@ -223,6 +223,8 @@ Every page, paper and data set behind this project, collected from 24 to 30 Dece
 - Great Britain, House of Commons, 1831: [Comparative account of the population of Great Britain in the years 1801, 1811, 1821 and 1831](https://archive.org/details/b30450019). people of every parish of Scotland in 1801 (pages 367 to 404) and of Dundee (page 13). Out of copyright. (Read: 125 numbers read from the page pictures. File: `tables/Great Britain 1831 - Comparative account of the population 1801 to 1831, by parish.pdf`)
 - Sinclair, John, 1798: [The Statistical Account of Scotland, volume 20](https://archive.org/details/bim_eighteenth-century_the-statistical-account-_sinclair-john-sir_1791_20). people of every parish of Scotland in 1755 (Webster) and in the 1790s, pages 587 to 621. Out of copyright. (Read: the parishes that we use, and the sums of the shires, compared with the page pictures. File: `tables/Sinclair 1798 - The Statistical Account of Scotland, volume 20, with the people of 1755 by parish.pdf`)
 - Posch, Fritz, 1968: [Vorgeschichte und Anfänge der Bezirkshauptmannschaften in der Steiermark, in: Mitteilungen des Steiermärkischen Landesarchivs 18](https://www.landesarchiv.steiermark.at/cms/dokumente/11683588/fef60c80/101%20bis%20117%20aus%20Mitteilungen%2018-Vorgeschichte%20und%20Anf%C3%A4nge%20der%20Bezirkshauptmannschaften%20in%20der%20Steiermark.pdf). which offices belonged to the Kreise of Graz and Marburg in 1849 (pages 105 and 106). Rights not free: read, no number taken. (Read: pages 104 to 110 in the text of the file. File: `papers/Posch 1968 - Vorgeschichte und Anfaenge der Bezirkshauptmannschaften in der Steiermark.pdf`)
+- Vienna Institute of Demography, Austrian Academy of Sciences, 2016: [Historisches Ortslexikon, Steiermark, part 1](https://www.oeaw.ac.at/fileadmin/subsites/Institute/VID/PDF/Publications/diverse_Publications/Historisches_Ortslexikon/Ortslexikon_Steiermark_Teil_1.pdf). people and houses of every place in Styria, 13th century to 2016. Used for one share: how many people of the district of Leibnitz lived left of the Mur (1869). No licence named, so no table is copied. (Read: the page with the sums of the land, and pages 142, 145, 164, 168 and 169. File: `tables/Vienna Institute of Demography 2016 - Historisches Ortslexikon, Steiermark, part 1.pdf`)
+- Juričić-Čargo, Daniela, 1993: [Arhivska građa za povijest Pazina i Pazinske grofovije u upravnim fondovima Arhiva Republike Slovenije 1492-1783, in: Vjesnik istarskog arhiva 2-3](https://hrcak.srce.hr/ojs/index.php/vjesnikistarskogarhiva/article/download/31831/16172/130931). that the county of Pazin (Mitterburg) was run as a part of Carniola. No number taken. (Read: page 213. File: `papers/Juricic-Cargo 1993 - Arhivska grada za povijest Pazina i Pazinske grofovije.pdf`)
 - Acsády, Ignác, 1889: [A magyar jobbágy-népesség száma a mohácsi vész után](https://real-eod.mtak.hu/900/). people of the Hungarian counties around 1553, after the tax list; the part under Turkish rule is missing, so not on the map; public domain. (Read: the tables of the counties. File: `papers/Acsády 1889 - A magyar jobbágy-népesség száma a mohácsi vész után.pdf`)
 - Acsády, Ignác, 1906: [A magyar adózás története 1598-1604-ben](https://real-eod.mtak.hu/1118/). taxed houses of the Hungarian counties around 1598; the part under Turkish rule is missing, so not on the map; public domain. (Read: the tables of the counties. File: `papers/Acsády 1906 - A magyar adózás története 1598-1604-ben.pdf`)
 - hidden-census, 2026: [Dictionnaire universel de la France, Paris 1726, as read by scripts: 40,540 entries with their place of today, and the scripts](https://archive.org/details/cihm_47574). made from the three volumes of 1726; places from GeoNames, CC BY 4.0; about 8 % of the numbers misread. (Read: made here. File: `datasets/Saugrain 1726 - read by scripts/`)

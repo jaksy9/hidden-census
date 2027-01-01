@@ -341,7 +341,7 @@ What was wrong is the same everywhere: one number stood for a large old land, or
 
 | People in 1800 | before | now | later count |
 |---|---:|---:|---:|
-| Slovenia | 388,000 | 814,000 | 1,102,000 (1857) |
+| Slovenia | 388,000 | 804,000 | 1,102,000 (1857) |
 | Croatia | 1,138,000 | 1,598,000 | 2,181,000 (1857) |
 | Lika-Senj | 21,200 | 83,400 | with a part of Zadar 155,000 (1857) |
 | Zagreb county | 215,000 | 108,000 | |
@@ -356,10 +356,10 @@ What was wrong is the same everywhere: one number stood for a large old land, or
 | Västernorrland | 30,500 | 55,500 | 99,600 (1850) |
 | Örebro | 61,700 | 94,000 | 138,000 (1850) |
 
-- **Slovenia has a test from outside.** Goehlert (1854) prints the counts of 1754 and 1786 for Styria, Carniola and Görz. The map does not use them. Divided like the count around 1800, they give Slovenia 668,000 and 800,000 people. The map now says 672,000 and 769,000. Before, it said 320,000 and 366,000. This tests the number of people, not the way we divide them, because both use the same districts of 1857.
+- **Slovenia has a rough test from outside.** Goehlert (1854) prints the counts of 1754 and 1786 for Styria, Carniola and Görz. The map does not use them. Divided like the count around 1800, and without the coast at Koper and Piran, which was Venetian, they give Slovenia 671,000 and 804,000 people. On the same ground the map now says 636,000 and 729,000, which is 5 and 9 % less. Before, it said 307,000 and 351,000. This tests the number of people, not the way we divide them, because both use the same districts of 1857. Styria and Carniola had fewer people around 1816 than in 1786, and a map with steady growth cannot show that.
 - **The countries.** Scotland, Poland, Romania and Sweden have as many people as before, only in other places. The Balkans have 10.7 million in 1800 instead of 9.9. All of this comes from the lands of former Yugoslavia, which now have 5.5 million: 3.0 million in Slovenia, Croatia, northern Serbia and on the coast of Montenegro by the counts, and 2.5 million as before in the other lands, which nobody counted.
-- **Before 1800, former Yugoslavia is raised too, by 17 %.** Nobody counted it then. Its total came from HYDE and two books, and in 1800 these are too low. So the earlier total keeps its shape and grows by the same factor. Otherwise the other Balkan lands would lose 5 to 9 % of their people without any new count. Now they move by 3 % at most in 1700. This is a choice of ours, and only the test of 1754 and 1786 speaks for it.
-- **What moved before 1800.** The earlier numbers start from 1800, so the same places move in all centuries. In 1700 Slovenia goes from 250,000 to 522,000, Silesian from 677,000 to 232,000, Lower Silesian from 532,000 to 657,000, Glasgow from 6,110 to 14,800 and Bistrița-Năsăud from 26,700 to 62,000. Poland moves most: 8 % of its people live in another region than before, in 1700 and in 1800, and since its total stays, Lesser Poland, Lower Silesian and Lubusz get most of what Silesian loses.
+- **Before 1800, former Yugoslavia is raised too, by 17 %.** Nobody counted it then. Its total came from HYDE and two books, and in 1800 these are too low. So the earlier total keeps its shape and grows by the same factor. Otherwise the other Balkan lands would lose 5 to 10 % of their people, Albania up to 11 %, without any new count. Now they move by 3 % at most in 1700. This is a choice of ours. The test of 1754 and 1786 fits it, because without it Slovenia would be still lower then, but it does not prove it.
+- **What moved before 1800.** The earlier numbers start from 1800, so the same places move in all centuries. In 1700 Slovenia goes from 250,000 to 515,000, Silesian from 677,000 to 232,000, Lower Silesian from 532,000 to 657,000, Glasgow from 6,110 to 14,800 and Bistrița-Năsăud from 26,700 to 62,000. In 1800, 11 % of the people of Scotland live in another region than before, 9 % in the Balkans and 9 % in Poland, and in 1700 5, 9 and 8 %. Since the total of Poland stays, Lesser Poland, Lower Silesian and Lubusz get most of what Silesian loses.
 - **The hidden counts stay as good as they were.** People in the wrong old unit:
 
 | Hidden count | map before | map now | map before, on the numbers of now | HYDE, on the numbers of now |
@@ -376,17 +376,17 @@ What was wrong is the same everywhere: one number stood for a large old land, or
 - Three of the eight are a little worse, five a little better. The others stay. All 72 together: 9.2 % before and now, HYDE 14.1 % before and 14.3 % now, because Scotland has finer units. We are closer than HYDE in 65 instead of 64, the new one is Poland in 1662 with a tenth of a point ([all tests](how_it_was_made/rows_1800_tests.csv)). None of the new counts of Slovenia, Croatia and Silesia is tested here, because there is no older count of theirs to hide. The ranges held the hidden number in 74 % of the regions of Poland (before 65 %), 90 % in Scotland (88 %) and 97 % in Sweden (100 %). Their width is the same as before.
 
 **What stays weak:**
-- **We take it that the districts of one old land grew alike until 1857.** The old lands themselves grew between 1.04 and 1.98 times. The plain in the south of old Hungary filled up fastest: the Banat frontier 1.98, Torontal 1.89, Bács 1.77 and the battalion of Titel 1.71 times. Inside these lands the division is least sure.
-- **Old borders moved between 1805 and 1857.** We moved back what we found: the north of southern Styria (75,755 people of 1857) and Muraköz (57,121). In the first round we had missed both, and the checker found them. There may be smaller ones.
+- **We take it that the districts of one old land grew alike until 1857.** The old lands themselves grew between 1.04 and 1.98 times. The plain in the south of old Hungary filled up fastest: the Banat frontier 1.98 (its number of 1805 may also be too low, because it had 129,216 people in 1802 and 175,044 in 1815), Torontal 1.89, Bács 1.77 and the battalion of Titel 1.71 times. Inside these lands the division is least sure.
+- **Old borders moved between 1805 and 1857.** We moved back what we found: the north of southern Styria (70,595 people of 1857) and Muraköz (57,121). In the first round we had missed both, and the checker found them. There may be smaller ones. That the river Mur was the northern border of southern Styria at Leibnitz is our reading of a list of offices, not printed.
 - **Transylvania may be up to 4 % too high.** We add the frontier (131,942 people in 1802) to the census of 1785 and 1786. Thirring says that the census left out only about 60,000 people there, so up to 72,000 could count twice.
 - **Cetinje** is the coast of Cattaro, and we take the land behind it, a quarter of the region, to be as full. Nobody counted it.
-- **Silesia:** some of the 19 districts have numbers of 1803 or 1806, and the west of the province is divided by its people of 1849.
-- **Scotland:** a parish goes to one council as a whole. For three parishes at the edge of Dundee and for Cardross we found no source for the right side. Renfrew and Lanark still have their old shape outside these parishes. The parish numbers of 1755 are Webster's, printed in 1798 (Sinclair, volume 20).
+- **Silesia:** some of the 19 districts have numbers of 1803 or 1806, and the west of the province is divided by its people of 1849. Silesian still says "no old count", because less than half of its people were counted near 1800. The rest follows from the old numbers of Lesser and Greater Poland.
+- **Scotland:** a parish goes to one council as a whole. For three parishes at the edge of Dundee and for Cardross we found no source for the right side. Renfrew and Lanark still have their old shape outside these parishes. The parish numbers of 1755 are Webster's, printed in 1798 (Sinclair, volume 20). Some parishes stand in another shire there than in our list, which follows Kyd, so 16 of the 33 shires differ. The total is the same.
 - **Not repaired, because we found no count of their own near 1800:** Greece, Manchuria, Inner Mongolia, Xinjiang, Qinghai, Tibet, Istanbul, the south-west of Lithuania and the south of Wales inside its counties. **Finland** has two lists of 1800 that do not fit each other. Without the one by landscape, Central Finland would have 54,500 people instead of 16,300, but the hidden counts of 1754 and 1769 get worse (6.5 to 7.8 % and 6.0 to 7.4 %). So we left it.
 
 To repeat it: `bash research/atlas/all.sh open`, then [rows_1800.py](how_it_was_made/rows_1800.py), which says the other steps. The first step needs our private data set. The three scripts named above show every step of the division from this repository alone. `habsburg_1805.py` also shows the test for Slovenia.
 
-Made with the code of commit `f029e4fb2807817aea32dc39ff7091cb7b01b83d`. Private data set: `acebf945fe2839611fca5a568634226f2df9abfe`.
+Made with the code of commit `828da74107e5a6f734bc6a678e6767e4901c19cc`. Private data set: `acebf945fe2839611fca5a568634226f2df9abfe`.
 
 ## How it differs from the full map
 
