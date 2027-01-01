@@ -6,9 +6,11 @@ A first complete map: 1,282 regions, every century from 1000 to 1800, each numbe
 
 ![Maps for five centuries](atlas_maps.png)
 
+The pictures on this page are of 28 December 2026, so the [repair of Russia](../../open_map/README.md#russia-galicia-and-east-prussia-divided-by-their-districts-since-1-january-2027) is not in them.
+
 | | 1000 | 1100 | 1200 | 1300 | 1400 | 1500 | 1600 | 1700 | 1800 |
 |---|---|---|---|---|---|---|---|---|---|
-| Europe, million | 36 | 44 | 57 | 81 | 61 | 75 | 99 | 113 | 185 |
+| Europe, million | 36 | 44 | 57 | 81 | 61 | 75 | 99 | 113 | 184 |
 | East Asia, million | 71 | 111 | 128 | 98 | 95 | 125 | 177 | 194 | 362 |
 
 ## Is it better than HYDE?
@@ -31,7 +33,7 @@ HYDE and our map disagree on where 20 to 32 % of all people lived, depending on 
 
 1. **Country totals.** Published estimates (McEvedy and Jones, Maddison, HYDE). Where there are counts, the counts.
 2. **Regions.** About 5,000 old numbers from 25 countries, and 21 series of single German territories. Every region has a long-run place in its country. A war or an epidemic moves it away, and it comes back slowly, over about 400 years. On the hidden counts of the first round this rule was a little better than a straight line between two counts (10.7 % against 11.4 % in the wrong region). How long the memory is, the counts do not say clearly: 400 and 800 years do equally well. HYDE's pattern is the background where nothing is known.
-3. **Ranges.** The misses on the hidden counts set the width. For a typical region the range goes from half to double. With the countries left out, ranges of 80 % held the hidden number in 81 % of the cases when every country counts the same (China 61 %, Russia 56 %), and in 70 % of all 2,442 hidden regions. So **the ranges are too narrow for China, Russia, Hungary and Poland**. China already has its own, wider ranges, because its regions rose and fell much more.
+3. **Ranges.** The misses on the hidden counts set the width. For a typical region the range goes from half to double. With the countries left out, ranges of 80 % held the hidden number in 80 % of the cases when every country counts the same (China 62 %, Russia 49 %), and in 70 % of all 2,441 hidden regions. So **the ranges are too narrow for China, Russia, Romania, Hungary and Poland**. China already has its own, wider ranges, because its regions rose and fell much more.
 4. **Inside a region** people are spread mostly evenly. In England this was better than HYDE's pattern.
 
 ## Germany
@@ -73,20 +75,22 @@ The tables of Hungary 1495, Norway 1665 and 1769, Wales 1801 and Bohemia 1820 ad
 
 | Lands | Count | Source |
 |---|---|---|
-| European Russia, Belarus, Lithuania, Ukraine, Latvia, Estonia | about 1800 by governorate (46, and two Cossack lands) | Hassel 1805 |
+| European Russia, Belarus, Lithuania, Ukraine, Latvia, Estonia | 1795 by governorate (47, and the Don), divided by their districts of 1858 | Zyablovsky 1807, book of the count of 1858 (printed 1863) |
 | the same, in eleven large areas | 1678, 1719, 1782, 1795 | Bruk and Kabuzan |
 | Galicia and Bukovina (today western Ukraine, south-east Poland, a corner of Romania) | 1837 by district, brought back to 1798 with the three districts known for that year | Becher 1841, Demian 1804 |
+| East Prussia | about 1816 by district, at the size of 1795 | Hassel 1819 and 1805 |
 | Bessarabia | 1817, one number | English Wikipedia |
 | Moldavia and Wallachia | families in 1838 (13 districts) and 1844 (18 districts) | Neigebaur 1854 |
 
-The tables of Hassel, Becher and Moldavia add up to their printed totals exactly. In the table of Wallachia two districts are misprinted by a thousand families. The columns show the right numbers, and with them the country sum fits. The sum of its towns is 6 families short of the printed 44,535.
+The tables of Becher and Moldavia add up to their printed totals exactly. In the table of Wallachia two districts are misprinted by a thousand families. The columns show the right numbers, and with them the country sum fits. The sum of its towns is 6 families short of the printed 44,535.
 
-- **Hassel's list is not used for the size of the large areas.** Compared with Bruk and Kabuzan it has too many people on the Black Sea and too few in Ukraine left of the Dnieper. So each large area has their number of 1795, and Hassel only divides it among the governorates.
-- **HYDE has the people of Ukraine too far in the south-east.** In 1800 it has 2.2 million between the Donbas and the lower Dnieper, the counts 1.1 million. West of the Dnieper with Galicia it has 3.3 million, the counts 5.4 million.
-- **Latvia** had about 950,000 people in 1800, HYDE has 440,000. **Moldova** had about 380,000, HYDE has 700,000.
+- **Since 1 January 2027 every old province is divided by its own districts, not by HYDE** ([russia_1795.py](russia_1795.py), [what was wrong and what moved](../../open_map/README.md#russia-galicia-and-east-prussia-divided-by-their-districts-since-1-january-2027)). Each large area of Bruk and Kabuzan keeps their number of 1795, and the governorates only divide it.
+- **Hassel's list of 1805, which we used before, does not fit.** Compared with Bruk and Kabuzan it has too many people on the Black Sea and too few in Ukraine left of the Dnieper and in the southern Urals. Zyablovsky's list fits every large area within 10 %, only the southern Urals have 35 % more in Bruk and Kabuzan.
+- **HYDE has the people of Ukraine too far in the south-east.** In 1800 it has 2.3 million in the regions of Donetsk, Luhansk, Zaporizhzhya, Dnipro and Kherson, our map 0.9 million. West of the Dnieper with Galicia (Kiev and Cherkasy to Lviv and Chernivtsi) it has 3.3 million, our map 5.5 million.
+- **Latvia** had about 990,000 people in 1800, HYDE has 440,000. **Moldova** had about 360,000, HYDE has 700,000.
 - **The plain on the lower Danube** (Ialomița, Călărași, Brăila) was almost empty: 100,000 people, against 260,000 in HYDE.
-- **The total was too low.** Russia and its neighbours had about 41 million people in 1800, not 34 million. The counts add up to 38.6 million around 1795. HYDE has 33 million. The total of 1700 went up from 16.6 to 19.1 million for the same reason.
-- **Hidden counts:** with the list of governorates hidden, our map puts 14 % of the people into the wrong governorate or district, HYDE 27 %. For Wallachia and Moldavia the numbers are 13.0 and 13.7 %. There we knew nothing before, so both are HYDE's pattern.
+- **The total was too low.** Russia and its neighbours had about 40 million people in 1800, not 34 million. The counts add up to 38.2 million around 1795. HYDE has 33 million. The total of 1700 went up from 16.6 to 18.9 million for the same reason.
+- **Hidden counts:** with the list of governorates hidden, our map puts 13 % of the people into the wrong governorate or district, HYDE 27 %. For Wallachia and Moldavia the numbers are 13.0 and 13.7 %. There we knew nothing before, so both are HYDE's pattern. For Moldavia in 1772, HYDE is closer than we are since the repair (13.0 and 14.4 %).
 
 ## Spain, Italy, Ireland, Sweden, Portugal, Belgium and Moldavia
 
