@@ -2,6 +2,7 @@
 import ast
 import csv
 import hashlib
+import importlib.util
 import subprocess
 import sys
 from collections import defaultdict
@@ -57,9 +58,10 @@ def test_every_unit_has_a_source_and_a_place():
         assert p["region_id"] in regions and 0 < float(p["part"]) <= 1, p
         places[p["count"], p["unit"]].append(p)
     counts = read(HERE / "counts.csv")
-    part_2 = {r["source_id"] for f in ("hanze", "censuses", "before_1870", "eastern_1900") for r in read(HERE / f / "counts.csv")}
+    part_2 = {r["source_id"] for f in ("hanze", "censuses", "before_1870", "eastern_1900", "east_asia") for r in read(HERE / f / "counts.csv")}
     assert {c["source_id"] for c in counts} | part_2 | {"un_wpp2024", "geoboundaries2026", "hyde321", "ipn2024", "lau2010", "hcbp2026", "hyde35", "geonames2026", "sablin2015",
-                                                       "naturalearth2026", "hungarycounties2026"} == sources
+                                                       "naturalearth2026", "hungarycounties2026", "korea1935", "qingshigao1928", "zhwiki2026",
+                                                       "geoboundaries_china2017"} == sources
     assert {(c["count"], c["unit"]) for c in counts} == set(places)
     assert all(int(c["number"]) > 0 for c in counts)
 
@@ -467,3 +469,100 @@ def test_part_5_the_polish_districts_keep_their_old_border():
     for r in table("eastern_1900/places.csv"):
         if r["count"] == "Kingdom of Poland 1897" and r["region_id"] in ("POL:Greater Poland", "POL:Kuyavian-Pomeranian", "POL:Silesian"):
             assert abs(west[r["region_id"]] + float(r["part"]) - 1) < .02, (r, west[r["region_id"]])
+
+CHECKED_6 = {"printed/china_1919.csv": "83d290a2b6ce0605", "printed/china_1919_circuits.csv": "0faa3345b9fd1e32",
+             "printed/china_provinces.csv": "e0f5b782cf770f47", "printed/japan_1872.csv": "7c34bc638291b15a",
+             "printed/japan_1898.csv": "351ebbb846dd85ad", "printed/japan_1898_kagoshima.csv": "2c46a4f050464449",
+             "printed/japan_1898_prefectures.csv": "7177c8faba1c6ccc", "printed/japan_1950.csv": "71f6fd9c9d0ec6a8",
+             "printed/japan_2000.csv": "c2ff607fbb694e69", "printed/japan_2020.csv": "d8b568980e5e73ed",
+             "printed/korea.csv": "786586ccf699a0f1", "printed/korea_1944.csv": "978c07cc8b9233f9",
+             "printed/manchuria_1940.csv": "bc011991ab6d3b80", "printed/mongolia.csv": "e0004d9becdcecc0",
+             "printed/ryukyu_1950.csv": "336f989da1d66565"}
+
+
+def test_part_6_is_the_checked_one_and_up_to_date():
+    assert {n: hashlib.sha256((HERE / "east_asia" / n).read_bytes()).hexdigest()[:16] for n in CHECKED_6} == CHECKED_6
+    assert {"printed/" + f.name for f in (HERE / "east_asia" / "printed").iterdir()} == set(CHECKED_6)
+    run = subprocess.run([sys.executable, str(HERE / "east_asia" / "make.py"), "--check"], capture_output=True, text=True, encoding="utf-8")
+    assert run.returncode == 0 and "688 numbers for 355 regions" in run.stdout, run.stdout + run.stderr
+
+
+def test_part_6_fits_the_map():
+    regions = {r["region_id"]: r for r in table("../../../open_map/regions.csv") if r["region_id"][:3] in ("JPN", "KOR", "MNG", "CHN")}
+    counts, places = table("east_asia/counts.csv"), table("east_asia/places.csv")
+    unit = {(r["count"], r["unit"]) for r in counts}
+    assert len(unit) == len(counts) and unit == {(r["count"], r["unit"]) for r in places}
+    assert set(regions) - {r["region_id"] for r in places} == {"CHN:223"}                      # Taiwan
+    assert all(r["kind"] == ("estimate" if "estimate" in r["counted"] or r["count"].startswith("China") else "count") and int(r["number"]) > 0 for r in counts)
+    held = defaultdict(float)
+    for r in places:
+        assert 0 < float(r["part"]) <= 1, r
+        held[r["count"], r["region_id"]] += float(r["part"])
+    assert max(held.values()) < 1.001, max(held, key=held.get)
+    for count, land, missing in (("Japan 1872", "JPN", 0), ("Japan 1898", "JPN", 0), ("Japan 1950", "JPN", 0), ("Japan 2000", "JPN", 0), ("Japan 2020", "JPN", 0),
+                                 ("Korea 1911", "KOR", 0), ("Korea 1938", "KOR", 0), ("Korea 1944", "KOR", 4), ("China 1850", "CHN", 1), ("China 1910", "CHN", 4), ("China 1919", "CHN", 9)):
+        assert sum(r[:3] == land and held[count, r] < .8 for r in regions) == missing, count
+
+
+def test_part_6_loses_nobody():
+    """What comes out is what the offices print. Only Ogasawara, the south of Gangwon, the corners of Heilongjiang and Inner Mongolia and the Marches of Sichuan and Yunnan are left out."""
+    ours = defaultdict(int)
+    for r in table("east_asia/counts.csv"):
+        ours[r["count"]] += int(r["number"])
+    printed = {"Japan 1872": 33110825 - 2358, "Japan 1950": 83199637 + 917875, "Japan 2000": 126925843 - 2824, "Japan 2020": 126146099 - 2929,
+               "Korea 1938": 22633751, "Korea 1944": 16415361 - 1000 - 1008859, "China 1919": 438764590 + 9000 - 100000 - 1787590 - 15650,
+               "China 1940": 43233954 + 1225570 - 6680846,
+               "China 1850": 411900000, "China 1910": 316817760 - 195496}
+    assert {c: ours[c] - n for c, n in printed.items() if abs(ours[c] - n) > 3} == {}
+    assert abs(ours["Japan 1898"] / 43716400 - 1) < .001            # the people present as the office corrected them
+
+
+def test_part_6_the_old_prefectures_of_the_counties():
+    """Every county stands in a prefecture of its own province, and those that a second list showed in the wrong place stay where they belong."""
+    regions = {r["region_id"]: r for r in table("../../../open_map/regions.csv")}
+    old = {"Anhwei": "Anhui", "Chekiang": "Zhejiang", "Chihli": "Zhili", "Fukien": "Fujian", "Honan": "Henan", "Hunan": "Hunan", "Hupeh": "Hubei", "Kansu": "Shaanxi and Gansu",
+           "Kiangsi": "Jiangxi", "Kiangsu": "Jiangsu", "Kwangsi": "Guangxi", "Kwangtung": "Guangdong", "Kweichow": "Guizhou", "Shansi": "Shanxi", "Shantung": "Shandong",
+           "Shensi": "Shaanxi and Gansu", "Szechwan": "Sichuan", "Yunnan": "Yunnan", "Fengtien": "", "Kirin": ""}
+    rows = table("east_asia/printed/china_1919.csv")
+    assert len(rows) == 1704 and len({(r["province"], r["circuit"], r["county"]) for r in rows}) == 1704
+    for r in rows:
+        region = regions[r["region_id"]]
+        assert region["province_1820"] == old[r["province"]] and region["region"] == r["region"], r
+    lies = {r["county"]: r["region"] for r in rows if r["province"] in ("Honan", "Kansu")}
+    assert (lies["汝南"], lies["莊浪"], lies["循化"]) == ("Runing Fu", "Pingliang Fu", "Lanzhou Fu")
+    assert {r["region_id"] for r in rows if r["county"] == "果德"} == {"CHN:156"}
+
+
+def test_part_6_every_piece_of_a_province_in_1898():
+    """The totals by prefecture and by old province settle every piece. The book prints two of them itself: the Izu islands and Amami."""
+    spec = importlib.util.spec_from_file_location("make_east_asia", HERE / "east_asia" / "make.py")
+    make = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(make)
+    book = {r["province"]: r for r in table("east_asia/printed/japan_1898.csv")[:-1]}
+    office = {r["prefecture"]: r for r in table("east_asia/printed/japan_1898_prefectures.csv")[:-1]}
+    found = make.pieces({p: (int(r["present"]), r["provinces"].split()) for p, r in office.items()}, {p: int(r["present"]) for p, r in book.items()})
+    assert len(office) == 47 and len(book) == 86 and len(found) == 100 and found["東京府", "伊豆"] == 24625
+    assert {r["unit"] for r in table("east_asia/counts.csv") if r["count"] == "Japan 1898" and r["kind"] == "estimate"} == {
+        "Musashi", "Izu", "Sagami", "Owari", "Mikawa", "Settsu", "Kawachi", "Izumi"}            # they share a prefecture with a very large city
+    ours = {r["unit"]: int(r["number"]) for r in table("east_asia/counts.csv") if r["count"] == "Japan 1898"}
+    part = {p: int(r["present_corrected"]) / int(r["present"]) for p, r in office.items()}
+    assert ours["Musashi"] == round(1175697 * part["埼玉県"] + (926884 - 526739) * part["神奈川県"] + (2101102 - 24625 - 4519) * part["東京府"])
+    assert ours["Ryukyu"] == round(454900 + 158603 * part["鹿児島県"]) and ours["Hyuga"] == 454000
+    try:
+        make.pieces({"a": (3, ["x", "y"]), "b": (3, ["x", "y"])}, {"x": 2, "y": 4})
+    except SystemExit:
+        return
+    raise AssertionError("two unknown pieces everywhere, and no word about it")
+
+
+def test_part_6_the_south_of_kyushu_in_1872():
+    """Three lands with other borders than today and the islands of Amami: nobody is lost."""
+    ours = {r["unit"]: r for r in table("east_asia/counts.csv") if r["count"] == "Japan 1872"}
+    south = {n: int(ours[n]["number"]) for n in ("Hyuga", "Osumi", "Satsuma", "Ryukyu")}
+    assert sum(south.values()) == 376527 + 256816 + 549440 + 166789 and south["Ryukyu"] == 166789 + 108426
+    assert [ours[n]["kind"] for n in south] == ["estimate"] * 3 + ["count"]
+
+
+def test_every_source_has_four_fields():
+    with open(HERE / "sources.csv", encoding="utf-8") as f:
+        assert {len(r) for r in csv.reader(f)} == {4}

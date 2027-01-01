@@ -11,13 +11,13 @@ Step 1 of the [plan for 1000 to 2020](../../docs/plan-timespan.md), made on 31 D
 - **But HANZE looks finer than it is.** In much of the Balkans, in Slovakia, in Lithuania and in the once Russian and Austrian parts of Poland its early numbers by region are one later census, moved back with one growth rate for many regions. [Where that is so](#what-hanze-really-counted) stands below. Because of this and of a few gaps, 155 of our regions in its countries had no free number of their own near 1900. [Part 5 of the counts](counts/eastern_1900/README.md) has printed numbers for 139 of them.
 - **HANZE is the only free source by region for six countries:** Albania, Bosnia and Herzegovina, Iceland, Kosovo, the Netherlands and North Macedonia. Ireland was the seventh until we found that its statistics office has every census since 1841 by county. Otherwise they have only totals, only large Ottoman provinces of 1872, or only tables whose rights are open. Denmark is not among them only because of a book of 1905 whose later years we have not seen (download 5).
 - **The Ottoman list of 1831 does not count as a number here.** It has districts from Thrace to Kosovo, but only taxable men over 15, for many places only the Muslims, and the page says that whole villages were left out. It stands in the table so that nobody has to look for it again.
-- **The numbers themselves,** since 31 December 2026: [the lands that HANZE leaves out, and the Baltic states](counts/README.md), [Europe from HANZE, with Ireland, Greece and Sweden](counts/hanze/README.md), [Great Britain and Portugal](counts/censuses/README.md), [Europe before 1870](counts/before_1870/README.md), and [eastern and south-eastern Europe near 1900](counts/eastern_1900/README.md).
+- **The numbers themselves,** since 31 December 2026: [the lands that HANZE leaves out, and the Baltic states](counts/README.md), [Europe from HANZE, with Ireland, Greece and Sweden](counts/hanze/README.md), [Great Britain and Portugal](counts/censuses/README.md), [Europe before 1870](counts/before_1870/README.md), [eastern and south-eastern Europe near 1900](counts/eastern_1900/README.md), and [Japan, Korea, Mongolia and China](counts/east_asia/README.md).
 - **The largest gap of the plan is mostly closed.** Russia, Ukraine, Belarus, Moldova and the north-west of Turkey, a fifth of Europe, are not in HANZE. Now there are counts of 1851, 1858 and 1897, for Turkey of 1927 and 1950. Older numbers for Turkey (1872, 1881 to 1893, 1914) have open rights.
 - **Between 1897 and 1975 Russia, Ukraine and Belarus rest on one Soviet volume of 1975,** only Kaliningrad has a German count of 1925 and 1933. It has every oblast in 1959, 1970 and 1974 and most of them in 1926 and 1939. No terms clearly hold for the book itself, and jaksy9 decided on 31 December 2026 that we may use it. For Moldova it has only the total. There the Romanian census of 1930 has 11 of our 14 regions whole and 3 in part, and later years depend on Pop-stat or Demoscope.
 - **China has free numbers by province in 1850 and 1910 and by county around 1919. After that nothing is free until 1975, only the north-east in 1940.** Numbers by province exist for 1912, 1928, 1936/37 and 1947. Wikipedia took them from [tables of Hitotsubashi University](https://www.ier.hit-u.ac.jp/COE/Japanese/discussionpapers/DP97.9/fhyo4.htm), which name Chinese books of 1931 to 1952 as their sources but state no terms, and the [site of the institute](https://www.ier.hit-u.ac.jp/English/) says "All Rights Reserved". We ask the institute first (question 2). The [Chinese Year Book of 1937](https://archive.org/details/chinese-year-book-1937) has a chapter on population that may hold similar numbers, we have not read it. The censuses of 1953 and 1964 stay open too: the bulletin of the statistics office is only for news and reference and nobody else may pass it on, and Wikipedia took its table from there. By prefecture we know only a book whose rights are open.
 - **What stays thin:**
   - 1850: 116 of the 822 regions in the countries of HANZE have no number of their own between the last count and 1870. Eight countries as a whole: Albania, Andorra, Bosnia and Herzegovina, Iceland, Kosovo, Liechtenstein, Montenegro and North Macedonia. 16 regions of Serbia (12 of them have numbers of 1854 since [part 5](counts/eastern_1900/README.md)), 10 of Bulgaria, 8 of Greece, and Constanta, Flevoland, Melilla and Silesian. If the tables whose rights are open may not be used, 30 more join them: 17 of Bulgaria, the other 11 Dutch ones, Nišavski in Serbia and Tulcea in Romania. For Serbia, Montenegro and Bosnia we found one total each, for Albania and Bulgaria one total without its borders. Turkey has none before 1872 (open rights), Mongolia none before 1935, and Korea only registers whose terms we have not read.
-  - 1900: when this list was made, 155 regions in the countries of HANZE had no number of their own from 1870 to 1919, see [below](#what-hanze-really-counted). [Part 5](counts/eastern_1900/README.md) has since found printed numbers for 139 of them, for 57 of these mostly from the estimate of a whole province or country, and for 5 of the Turkish and all 5 of the Ukrainian regions named next. Outside of them 28 more had none: Korea 9 and Mongolia 1 (nothing before 1935, the same Korean registers left aside), Turkey 8 (nothing before 1927), Ukraine 5 in the west, China 4 (Inner Mongol, Qinghai, Taiwan Fu, Xizang) and Kaliningrad.
+  - 1900: when this list was made, 155 regions in the countries of HANZE had no number of their own from 1870 to 1919, see [below](#what-hanze-really-counted). [Part 5](counts/eastern_1900/README.md) has since found printed numbers for 139 of them, for 57 of these mostly from the estimate of a whole province or country, and for 5 of the Turkish and all 5 of the Ukrainian regions named next. Outside of them 28 more had none: Korea 9 and Mongolia 1 (nothing before 1935, the same Korean registers left aside), Turkey 8 (nothing before 1927), Ukraine 5 in the west, China 4 (Inner Mongol, Qinghai, Taiwan Fu, Xizang) and Kaliningrad. For Korea [part 6](counts/east_asia/README.md) has found a register of 1911.
   - 1950: HANZE divides Slovakia, Lithuania and Estonia as in 1959 or 1960, and the same holds inside the provinces of Finland, inside Jutland and Zealand in Denmark, and for 25 regions or more in Italy. The north of Korea has its last number in 1938, and most of China its last free one around 1919.
   - In Andorra, Estonia, Finland, Iceland, Ireland, Kosovo, Liechtenstein, Luxembourg, Montenegro, Scotland and Wales the units of HANZE are larger than our regions, so something else must divide them.
 
@@ -69,7 +69,7 @@ A number in brackets says how many regions are covered, if not all. `?` means th
 | Belgium | 10 | 1802 (9) | 1849 | HANZE |
 | Bosnia and Herzegovina | 15 | 1525 | 1844, total only | 1895, HANZE from 1948, 1961 and 1971? |
 | Bulgaria | 27 | 1525 | 1844, total only, borders not stated, 1865? (17, men only) | HANZE from 1934, 1880 (7), 1881 (17), 1900 (24), about 1900 (3) |
-| China | 276 | 1820 (260) | 1850 (275) | 1910 (272), 1912?, 1928?, 1936/37? and 1947? (273), about 1918 to 1920 (270), 1940 (3), 1953?, 1964? (275) |
+| China | 276 | 1820 (260) | 1850 (275) | 1910 (272), 1912?, 1928?, 1936/37? and 1947? (273), about 1918 to 1920 (267), 1940 (3), 1953?, 1964? (275) |
 | Croatia | 18 | 1805 (7) | 1857 to 2001 | HANZE |
 | Czechia | 13 | 1800 | 1857 | HANZE |
 | Denmark | 5 | 1801 | 19th century, 1850 and 1860? | HANZE |
@@ -85,7 +85,7 @@ A number in brackets says how many regions are covered, if not all. `?` means th
 | Ireland | 31 | 1871 | 1851, 1861 | every census by county, 1841 to 2022 (30) |
 | Italy | 110 | 1800 (108) | 1857 (24), 1861 (92), 1853 (4) | HANZE, 1900 (4) |
 | Japan | 70 | 1846 (69) |  | 1872 to 1898, 1903 to 1918, 1920 to 2025 |
-| Korea | 9 | 1807 | 1837, 1852 and 1864? | 1904, 1907 and 1910?, 1935 and 1938, 1944 (5) |
+| Korea | 9 | 1807 | 1837, 1852 and 1864? | 1904, 1907 and 1910?, 1911, 1935 and 1938, 1944 (5) |
 | Kosovo | 30 | 1525 |  | about 1900, one province, HANZE from 1948, 1948 to 1971? |
 | Latvia | 1 | 1795 | 1851, 1858 | 1897, HANZE |
 | Liechtenstein | 2 | none |  | HANZE, total only |
@@ -93,7 +93,7 @@ A number in brackets says how many regions are covered, if not all. `?` means th
 | Luxembourg | 3 | 1802 | 1821 to 2016 | HANZE, total only, 1821 to 2016 |
 | Malta | 1 | none | about 1854 | HANZE |
 | Moldova | 14 | 1795 | 1851, 1858 (12) | 1897, 1930 (13), 1959?, 1970? |
-| Mongolia | 1 | none |  | 1935 to 1975 |
+| Mongolia | 1 | none |  | 1935 to 2020 |
 | Montenegro | 6 | 1525 | about 1854 (2), total only | about 1900 (5), total only, HANZE, total only, 1948 to 1971? |
 | Netherlands | 12 | 1849 | 1859 and 1869? (11) | HANZE, 1879 to 1971? (11) |
 | North Macedonia | 1 | 1525 |  | about 1900, provinces only, HANZE from 1921, 1948 to 1971? |
@@ -166,5 +166,5 @@ For old states, a region is covered when at least half of its land lay inside th
 - In 1858 a strip in the south of Moldova did not belong to Russia, so the table of that year leaves out two regions.
 - In the Soviet volume of 1975 the oblasts at the old western border seem to have only their Soviet part in 1926: Minsk without its city goes from 1,001,000 to 1,599,000 people in 1939. That is not growth alone.
 - Ukraine and Belarus: their west belonged to Poland, Romania and Czechoslovakia between the wars, so it is missing in 1926.
-- Japan's prefectures are not the old provinces of our map. They need a table by district to be joined.
+- Japan's prefectures are not the old provinces of our map. They need a table by district to be joined. [Part 6](counts/east_asia/README.md) did that for 1950, 2000 and 2020.
 - The text of the scans has reading errors. Every number must be read from the picture, with the printed total.
