@@ -1,0 +1,204 @@
+"""People of every region of Slovenia, Croatia, northern Serbia, Transylvania and the Banat around 1805.
+
+    python research/atlas/habsburg_1805.py      shows the checks and the result. Needs only this repository
+
+Before, HYDE divided these lands, and most of them had no count at all: Carniola, southern Styria, Istria, Dalmatia, civil Croatia and the whole Military Frontier.
+Now every old land has the people of a printed count (habsburg_printed.csv: Hassel 1823, Thirring 1938, Goehlert 1854). Inside the land they are divided by its districts of 1857
+(research/timespan/counts/before_1870). So we take it that the districts of one old land grew alike between about 1805 and 1857.
+"""
+import csv
+import math
+from collections import defaultdict
+from pathlib import Path
+
+import numpy as np
+
+HERE = Path(__file__).resolve().parent
+OLD = HERE.parents[1] / "research/timespan/counts/before_1870"
+EDGE = ("SRB:Grad Beograd", "ROU:Mehedinti", "ROU:Suceava")      # the old lands hold only a small part of these regions (11, 8 and below 1 % of their land), so they stay as they were
+# The counties of 1785 in Transylvania, joined to four groups, and the districts of 1857 in each. The reform of 1784 cut the old counties in pieces (Thirring, pages 14 and 15), and the districts of 1857 cross
+# the borders between its counties. In groups this matters little: they grew by 1.26 to 1.41 from 1805 to 1857, the single counties by 1.1 to 1.9, which can only be wrong borders.
+GROUPS = {
+    "Transylvania, south-west": ("Alsó-Fehér Gyulafehérvár Hunyad Szeben Nagyszeben Medgyes Szászváros", ("Erstes Wlachen",),
+        "Abrudbánya;Algyógy;Blasendorf;Enyed, Gross-;Karlsburg;Tövis;Broos;Déva;Halmágy;Hatszeg;Illye, Maros-;Körösbánya;Puj;Solymos, Maros-;Vajda-Hunyad;Hermannstadt, Stadt;Hermannstadt, Umgebung;Frek;Orlath;Markt-Schelken;Mediasch;Mühlbach;Reussmarkt"),
+    "Transylvania, east": ("Fogaras Segesvár Háromszék Brassó Udvarhely", ("Erstes Szekler", "Zweites Szekler", "Szekler Husaren"),
+        "Fogaras;Sárkany;Agnethlen;Schenk, Gross-;Leschkirch;Reps;Schässburg;Barátos;Hoszufalu;Kronstadt;Marienburg;Sepsi-Sz. György;Törzburg;Vásárhely, Kézdi-;Barót;Csik-Szereda;Györgyó Sz. Miklós;Kereszt., Székely-;Kozmás;Udvarhely, Székely-"),
+    "Transylvania, north": ("Küküllő Marosvásárhely Torda Beszterce Belső-Szolnok Kolozs Kolozsvár", ("Zweites Wlachen",),
+        "Elisabethstadt;Dicsö-Sz. Marton;Makfalva;Vásárhely, Maros-;Radnoth;Madaras, Mezö-;Bistritz;Borgoprund;Görgeny Szt. Imre;Lechnitz;Naszód;Regen, Sächsisch-;Rodna, Alt-;Schogen, Gross-;Teckendorf;Zah;Mocs;"
+        "Bánfy-Hunyad;Gyalú;Klausenburg;Thorda (Thorenburg);Bagyon;Dees;Retteg;Szamos-Ujvár;Bethlen;Semesnye;Lápos, Magyar-;Válaszut;Hidalmás"),
+    "Transylvania, north-west": ("Közép-Szolnok", (), "Kápolnak-Monostor;Somkut, Nagy-;Szilágy-Cseh;Szilágy-Somlyó;Tasnád;Ziláh;Zovány")}
+# regiments of the Croatian and Slavonian frontier (their name in 1815, in 1857) and the regions that they can touch. The book of 1857 names only the regiments and not their villages. So
+# fit_croatia() shares them out.
+REGIMENTS = {"Karlstadt frontier, Likka and Ottochacz": ("Likka", "Ottochacz"), "Karlstadt frontier, Ogulin and Szluin": ("Ogulin", "Szluin"), "Banal frontier": ("Erstes Banalreg.", "Zweites Banalreg."),
+             "Warasdin frontier": ("Kreutz", "St. Georgen"), "Slavonian frontier, Gradiska and Brod": ("Gradiska", "Brod")}
+IN_1857 = {"Karlstadt frontier, Likka and Ottochacz": ("Likaner", "Otočaner", "Carlopago", "Zengg"), "Karlstadt frontier, Ogulin and Szluin": ("Oguliner", "Sluiner"), "Banal frontier": ("First Banal", "Second Banal", "Kostainica", "Petrinia"),
+           "Warasdin frontier": ("Kreuzer", "St. Georger", "Belovar", "Ivanić"), "Slavonian frontier, Gradiska and Brod": ("Gradiskaner", "Broder", "Brod")}
+TOUCH = {"Karlstadt frontier, Likka and Ottochacz": ("HRV:Licko-Senjska", "HRV:Zadarska"), "Karlstadt frontier, Ogulin and Szluin": ("HRV:Karlovacka", "HRV:Sisacko-Moslavacka"), "Banal frontier": ("HRV:Sisacko-Moslavacka",),
+         "Warasdin frontier": ("HRV:Bjelovarsko-bilogorska", "HRV:Koprivničko-Križevačka", "HRV:Zagrebacka", "HRV:Sisacko-Moslavacka"),
+         "Slavonian frontier, Gradiska and Brod": ("HRV:Brodsko-Posavska", "HRV:Vukovarsko-Srijemska", "HRV:Sisacko-Moslavacka")}
+AREA = {"Likka": "Károlyvárosi", "Ottochacz": "Károlyvárosi", "Ogulin": "Károlyvárosi", "Szluin": "Károlyvárosi", "Erstes Banalreg.": "Báni", "Zweites Banalreg.": "Báni", "Kreutz": "Varasdi", "St. Georgen": "Varasdi",
+        "Gradiska": "Szlavón", "Brod": "Szlavón", "Peterwardein": "Szlavón", "Deutsch Banat": "Bánáti", "Wlachisch Banat": "Bánáti", "Tschaikisten-Bataillon": "Csajkások",
+        "Erstes Wlachen": "Erdélyi", "Zweites Wlachen": "Erdélyi", "Erstes Szekler": "Erdélyi", "Zweites Szekler": "Erdélyi", "Szekler Husaren": "Erdélyi"}
+
+
+def rows(path):
+    with open(path, encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def printed():
+    return {(r["unit"], int(r["year"])): float(r["people"]) for r in rows(HERE / "habsburg_printed.csv") if r["people"]}
+
+
+def districts():
+    "{(land, Kreis, district): {region: people of 1857}}"
+    n = {(r["land"], r["kreis"], r["district"]): float(r["people"]) for r in rows(OLD / "printed/austria_1857.csv")}
+    out = defaultdict(dict)
+    for r in rows(OLD / "divided.csv"):
+        if r["land"] != "Prussia":
+            k = r["land"], r["kreis"], r["unit"]
+            out[k][r["region_id"]] = n[k] * float(r["part"])
+    return out
+
+
+def of_1857(D, *want):
+    "the people of 1857 by region in all districts that fit: (land, Kreis or None, districts or None)"
+    out = defaultdict(float)
+    for (land, kreis, unit), p in D.items():
+        if any(land == a and (b is None or kreis.split(",")[0] == b) and (c is None or unit in c) for a, b, c in want):
+            for r, x in p.items():
+                out[r] += x
+    return out
+
+
+def croatia():
+    "the people of 1857 by region after the statistics office. Its 18 counties of 2001 cross our 18 regions: part of a region x its people, added up over the regions, gives the people of a county"
+    n = {r["unit"]: float(r["number"]) for r in rows(OLD / "counts.csv") if r["count"] == "Croatia 1857"}
+    units, w = list(n), defaultdict(float)
+    for r in rows(OLD / "places.csv"):
+        if r["count"] == "Croatia 1857":
+            w[r["unit"], r["region_id"]] = float(r["part"])
+    regions = sorted({r for _, r in w})
+    return dict(zip(regions, np.linalg.solve([[w[u, r] for r in regions] for u in units], [n[u] for u in units])))
+
+
+def fit_croatia(lands):
+    """Adds the frontier to the old lands, and fits the table of old lands by regions inside Croatia to both sums: the people of 1857 of every old land (the Austrian book) and of every region (the statistics office).
+    The office moved the villages to the borders of today, so its sums are better than our division of the districts. Returns {old land: {region: people of 1857}}, and how far our division was off in each region."""
+    n = {r["district"]: float(r["people"]) for r in rows(OLD / "printed/austria_1857.csv") if r["land"] == "Croatian-Slavonian Military Frontier"}
+    m = {(k, r): x for k, p in lands.items() for r, x in p.items() if r[:3] == "HRV" and x > .02 * sum(p.values())}      # no slivers: the fitting would blow them up
+    row = defaultdict(float)
+    for (k, _), x in m.items():
+        row[k] += x
+    row.update({k: sum(n[x] for x in names) for k, names in IN_1857.items()})
+    m.update({(k, r): row[k] / len(TOUCH[k]) for k in TOUCH for r in TOUCH[k]})
+    col = croatia()
+    f = sum(row.values()) / sum(col.values())
+    first = defaultdict(float)
+    for (_, r), x in m.items():
+        first[r] += x
+    for _ in range(1000):
+        for side, goal in ((1, {r: x * f for r, x in col.items()}), (0, row)):
+            t = defaultdict(float)
+            for k, x in m.items():
+                t[k[side]] += x
+            m = {k: x * goal[k[side]] / t[k[side]] for k, x in m.items()}
+    out = {k: {r: x for r, x in p.items() if r[:3] != "HRV"} for k, p in lands.items()}
+    for (k, r), x in m.items():
+        out.setdefault(k, {})[r] = x
+    return out, f, {r: first[r] / (col[r] * f) for r in col}
+
+
+def frontier(P, regiments):
+    "the people of regiments in 1802: the number of their frontier, divided by the regiments of 1815"
+    out = 0
+    for g in regiments:
+        a = AREA[g]
+        number = next(v for (u, y), v in P.items() if y == 1802 and u.startswith(a))
+        out += number * P[g, 1815] / sum(P[x, 1815] for x, b in AREA.items() if b == a)
+    return out
+
+
+def old_lands(counties):
+    """[(old land, its people, {region: people of 1857})]. counties: the counties of Hungary in 1805 after Schwartner."""
+    P, D = printed(), districts()
+    at = lambda a, b, y=1805: math.exp(math.log(a[1]) + (math.log(b[1]) - math.log(a[1])) * (y - a[0]) / (b[0] - a[0]))      # between two counts
+    styria = at((1801, P["Steiermark", 1801]), (1810, P["Steiermark", 1810]))
+    share = (P["Marburg", 1816] + P["Cilly", 1816]) / sum(P[k, 1816] for k in ("Grätz", "Marburg", "Cilly", "Bruck", "Judenburg"))
+    krain = at((1786, P["Krain", 1786]), (1817, sum(P[k, 1817] for k in ("Laibach", "Neustädtl", "Adelsberg"))))
+    coast = P["Trieste", 1816] + P["Görz", 1816] + P["Fiume", 1816] - P["Triester Stadtgebiet", 1816]
+    ragusa = P["Dalmatien", 1817] - sum(P[k, 1817] for k in ("Zara", "Spalatro", "Makarska", "Cattaro"))
+    cs, sb, mf, gw = "Croatia-Slavonia", "Serbia and Temeser Banat", "Serbian-Banat Military Frontier", "Hungary, Grosswardein"
+    syrmia = "Vukovar", "Illok", "Ruma"
+    essek = [u for (a, b, u) in D if a == cs and b == "Essek" and u not in syrmia]
+    bacs = [u for (a, b, u) in D if a == sb and b.split(",")[0] in ("Zombor", "Neusatz") and u not in syrmia]
+    assert all(any(k[2] == s for k in D) for s in syrmia), [k for k in D if k[:2] == (cs, "Essek")]
+    out = [("Styria, south", styria * share, of_1857(D, ("Styria", "Marburg", None))), ("Carniola", krain, of_1857(D, ("Carniola", None, None))),
+           ("Görz, Istria and Fiume", coast, of_1857(D, ("Littoral", "Görz", None), ("Littoral", "Istria", None), (cs, "Fiume", None))),
+           ("Croatia", P["Das Kroatische Provinzial", 1805] + P["Karlstadt", 1816], of_1857(D, (cs, "Agram", None), (cs, "Warasdin", None))),
+           ("Posega and Veröcz", P["Posega", 1805] + P["Veröcz", 1805], of_1857(D, (cs, "Požega", None), (cs, "Essek", essek))), ("Syrmia", P["Syrmien", 1805], of_1857(D, (cs, "Essek", syrmia), (sb, "Neusatz", syrmia))),
+           ("Dalmatia, Zara", P["Zara", 1817], of_1857(D, ("Dalmatia", "Zara", None))), ("Dalmatia, Spalato", P["Spalatro", 1817] + P["Makarska", 1817], of_1857(D, ("Dalmatia", "Spalato", None))),
+           ("Dalmatia, Ragusa", ragusa, of_1857(D, ("Dalmatia", "Ragusa", None))), ("Dalmatia, Cattaro", P["Cattaro", 1817], of_1857(D, ("Dalmatia", "Cattaro", None))),
+           ("Bács", counties["Bacs"], of_1857(D, (sb, "Zombor", None), (sb, "Neusatz", bacs))), ("Torontal", counties["Torontal"], of_1857(D, (sb, "Gross-Becskerek", None))),
+           ("Temes", counties["Temesvar"], of_1857(D, (sb, "Temesvár", None))), ("Krassó", counties["Krasso"], of_1857(D, (sb, "Lugos", None))),
+           ("Arad", counties["Arad"], of_1857(D, (gw, "Arad", None))), ("Bihar", counties["Bihar"], of_1857(D, (gw, "Nord-Bihar", None), (gw, "Süd-Bihar", None), (gw, "Grosswardein", None))),
+           ("Szatmár", counties["Szathmar"], of_1857(D, (gw, "Szathmár", None))), ("Máramaros", counties["Marmaros"], of_1857(D, ("Hungary, Kaschau", "Marmaros", None))),
+           ("Vas", counties["Eisenburg"], of_1857(D, ("Hungary, Oedenburg", "Eisenburg", None))), ("Zala", counties["Szala"], of_1857(D, ("Hungary, Oedenburg", "Zala", None))),
+           ("Baranya", counties["Baranya"], of_1857(D, ("Hungary, Oedenburg", "Baranya", None))),
+           ("Peterwardein regiment", frontier(P, ("Peterwardein",)), of_1857(D, (mf, None, ("Peterwardeiner", "Karlowitz", "Peterwardein", "Semlin")))),
+           ("Banat frontier", frontier(P, ("Deutsch Banat", "Wlachisch Banat")), of_1857(D, (mf, None, ("Deutsch-Banater", "Romanen-Banater", "Illirisch-Banater", "Pancsova", "Weisskirchen")))),
+           ("Battalion of Titel", frontier(P, ("Tschaikisten-Bataillon",)), of_1857(D, (mf, None, ("Titeler Bataillon",))))]
+    fitted = fit_croatia({name: p for name, _, p in out})[0]
+    out = [(name, n, fitted[name]) for name, n, _ in out] + [(name, frontier(P, regs), fitted[name]) for name, regs in REGIMENTS.items()]
+    moved = P["Erdély", 1785]
+    for name, (cs_, regs, ds) in GROUPS.items():
+        ds = ds.split(";")
+        assert all(("Transylvania", d) in {(k[0], k[2]) for k in D} for d in ds), name
+        out.append((name, sum(P[c, 1785] for c in cs_.split()) * TRANSYLVANIA / moved + frontier(P, regs), of_1857(D, ("Transylvania", None, ds))))
+    assert sum(len(g[2].split(";")) for g in GROUPS.values()) == len([k for k in D if k[0] == "Transylvania"])
+    return out
+
+
+TRANSYLVANIA = 1440986 * math.exp(.006 * 18)      # the census of 1787 without the frontier (Thirring, page 36), grown to 1805 by 0.6 % a year, as before
+
+
+def work_out(counties):
+    "region -> people around 1805, and the old lands"
+    lands, out = old_lands(counties), defaultdict(float)
+    for _, n, p in lands:
+        t = sum(p.values())
+        for r, x in p.items():
+            out[r] += n * x / t
+    return dict(out), lands
+
+
+def units(counties):
+    "for atlas.py: {country: {region: (people around 1805, [(region, 1)])}}"
+    out = {"Romania": {}, "Balkans": {}}
+    for r, n in sorted(work_out(counties)[0].items()):
+        if r[:3] in ("ROU", "SVN", "HRV", "SRB", "MNE") and r not in EDGE:
+            out["Romania" if r[:3] == "ROU" else "Balkans"][r] = n, [(r, 1.)]
+    return out
+
+
+def counties_1805():
+    "as in central.py: everybody but the nobles, and the noble men with as many women"
+    out = {}
+    for line in open(HERE / "hungary1805.txt", encoding="utf-8").read().strip().split("\n"):
+        u, a, b = (x.strip() for x in line.split(" | "))
+        out[u] = eval(a) + 2 * float(b)
+    return out
+
+
+if __name__ == "__main__":
+    for r, lands in [work_out(counties_1805())]:
+        now = {x["region_id"]: x for x in rows(HERE.parents[1] / "open_map/estimates.csv") if x["year"] == "1800"}
+        print("1. Old lands: people around 1805, of 1857, growth")
+        for name, n, p in lands:
+            print(f"{name:42}{n:12,.0f}{sum(p.values()):12,.0f}{sum(p.values()) / n:6.2f}")
+        print("2. Regions: around 1805, the map of 1800 as it stands, HYDE")
+        for b in sorted(r):
+            if b[:3] in ("SVN", "HRV", "SRB", "ROU", "MNE"):
+                print(f"{b:32}{r[b]:12,.0f}{float(now[b]['people']):12,.0f}{float(now[b]['hyde_people']):12,.0f}")
+        for c in ("SVN", "HRV", "SRB", "ROU"):
+            print(c, f"{sum(v for b, v in r.items() if b[:3] == c):,.0f}")
